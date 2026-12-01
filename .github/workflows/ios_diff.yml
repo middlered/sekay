@@ -81,15 +81,25 @@ jobs:
           python tools/scripts/publish_ios.py "$VERSION" --repo snapshots --cache cache
       - name: Sign snapshot commit
         if: steps.plan.outputs.generate == 'true'
-        uses: iarekylew00t/verified-bot-commit@3a1e72c2443cce5574f76a9b2bb36e355d667743 # v2.3.7
-        with:
-          workspace: snapshots
-          ref: refs/heads/diff
-          message: Export Sekai iOS ${{ inputs.version }}
-          files: |
-            Sekai/**
-            Assemblies/**
-          allow-empty-commit: true
+        working-directory: snapshots
+        shell: bash
+        run: |
+          set -euo pipefail
+          parent=$(git rev-parse HEAD)
+          git add -A -- Sekai Assemblies
+          tree=$(git write-tree)
+          staging="refs/heads/ios-diff-stage-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          carrier=$(git -c user.name=github-actions -c user.email=github-actions@localhost commit-tree "$tree" -p "$parent" -m "Stage iOS $VERSION")
+          git push origin "$carrier:$staging"
+          trap 'git push origin --delete "$staging"' EXIT
+          signed=$(gh api "repos/$GITHUB_REPOSITORY/git/commits" -f message="Export Sekai iOS $VERSION" \
+            -f tree="$tree" -f "parents[]=$parent" --jq '.sha')
+          gh api "repos/$GITHUB_REPOSITORY/git/commits/$signed" |
+            jq -e --arg tree "$tree" --arg parent "$parent" \
+              '.verification.verified and .tree.sha == $tree and [.parents[].sha] == [$parent]'
+          git fetch origin "$signed"
+          git push origin "$signed:refs/heads/diff"
+          git reset --soft "$signed"
       - name: Generate report
         if: steps.plan.outputs.report == 'true'
         env:
