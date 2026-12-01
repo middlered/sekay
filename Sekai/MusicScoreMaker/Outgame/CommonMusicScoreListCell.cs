@@ -15,11 +15,13 @@ class CommonMusicScoreListCell
     public override void UpdateBookmarkState(bool isBookmarked)
     {
         if (x8 == 0) goto B5;
-        if (x0 == 0) goto B5;
-        MusicScoreMaker.Outgame.MusicScoreInfoCellCommonView.UpdateBookmarkState(/* … */);
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
-        TailCall(Sekai.MusicScoreMaker.Outgame.MusicScoreInfoCellCommonView.UpdateBookmarkState);
+        MusicScoreMaker.Outgame.Common.BookmarkTag.UpdateBookmarkState(/* … */);
+        if (x8 == 0) goto B5;
+        if (x8 == 0) goto B5;
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.MusicScoreMaker.Outgame.Common.BookmarkTag.UpdateBookmarkState);
 
     B5:
         UnresolvedCall();

@@ -5,15 +5,15 @@ class ScreenLayerAreaExpAnimation
 {
     public ScreenLayerAreaExpAnimation()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        TailCall(Sekai.ScreenLayer..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public void DequeueAndPlay()
@@ -70,8 +70,7 @@ class ScreenLayerAreaExpAnimation
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B10;
-        ScreenLayer.ScreenBootDone(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         if (w8 == 0) goto B5;
 
     B2:
@@ -82,10 +81,9 @@ class ScreenLayerAreaExpAnimation
         ScreenManager.GetLayerComponent<object>(/* … */);
         TailCall(Unresolved);
 
-    B10:
+    B12:
         UnresolvedCall();
         UnresolvedCall();
-        ScreenLayer.ScreenBootDone(/* … */);
         if (w8 != 0) goto B2;
 
     B5:
@@ -254,7 +252,7 @@ class ScreenLayerAreaExpAnimation
 
     public override void OnWillExit()
     {
-        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
+        return;
     }
 
     private IEnumerator PlayCore(ScreenLayerAreaExpAnimation.PlayData data)

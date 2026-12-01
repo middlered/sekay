@@ -936,12 +936,11 @@ class LobbyController
 
     public override UniTask StartLobby()
     {
-        // Async MoveNext: 4772 bytes, 314 blocks, 116 conditional branches.
+        // Async MoveNext: 4868 bytes, 320 blocks, 119 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.ScreenManager.FadeIn x1
         // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x2
-        // Async call: Sekai.StreamingLive.LiveMultiplayController.get_Exsits x1
         // Async call: Sekai.StreamingLive.LobbyController.CreateUIScreen x1
         // Async call: Sekai.StreamingLive.LobbyCutscenePlayer..ctor x1
         // Async call: Sekai.StreamingLive.LobbyCutscenePlayer.PlayLoop x1
@@ -967,10 +966,10 @@ class LobbyController
         // Async call: UnityEngine.GameObject..ctor x1
         // Async call: UnityEngine.GameObject.get_transform x3
         // Async call: UnityEngine.Object.op_Equality x1
-        // Async call: UnityEngine.Object.op_Inequality x2
+        // Async call: UnityEngine.Object.op_Inequality x3
         // Async call: UnityEngine.Transform.set_localPosition x1
         // Async call: UnityEngine.Transform.set_parent x1
-        // Generated implementations: 2, 4784 bytes total.
+        // Generated implementations: 2, 4880 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

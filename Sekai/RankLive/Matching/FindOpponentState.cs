@@ -32,17 +32,17 @@ class FindOpponentState
 
     private void OnClickFixOpponentButton()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B41;
+        if ((w8 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B41:
+    B54:
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B27;
         _ = RankLive.Realtime.RankMatchRoomMatchingController.IsMasterClient;
-        if (w0 == 0) goto B45;
+        if (w0 == 0) goto B57;
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B27;
         UnresolvedCall();
@@ -64,7 +64,7 @@ class FindOpponentState
     B12:
         CallIndirect(x8);
 
-    B45:
+    B57:
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B27;
         if (x8 == 0) goto B27;
@@ -220,7 +220,7 @@ class FindOpponentState
     B35:
         UnresolvedCall();
         // cmp x0, x22
-        if (ArmCondition.EQ) goto B84;
+        if (ArmCondition.EQ) goto B112;
 
     B36:
         System.Delegate.Combine(/* … */);
@@ -231,7 +231,7 @@ class FindOpponentState
     B38:
         UnresolvedCall();
 
-    B84:
+    B112:
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B67;
         if (x20 == 0) goto B67;
@@ -376,16 +376,16 @@ class FindOpponentState
         if (x8 == 0) goto B62;
         if (x8 == 0) goto B62;
         if (x20 == 0) goto B62;
-        if (x0 == 0) goto B70;
+        if (x0 == 0) goto B101;
         _ = System.Threading.CancellationTokenSource.IsCancellationRequested;
-        if ((w0 & (1UL << 0)) != 0) goto B70;
+        if ((w0 & (1UL << 0)) != 0) goto B101;
         if (x0 == 0) goto B62;
         System.Threading.CancellationTokenSource.Cancel(/* … */);
         if (x0 == 0) goto B62;
         System.Threading.CancellationTokenSource.Dispose(/* … */);
         UnresolvedCall();
 
-    B70:
+    B101:
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B62;
         if (x20 == 0) goto B62;

@@ -918,15 +918,13 @@ class HarvestSiteController
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
 
     B2:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B40;
         CP.GameObjectUtility.IsNull<object>(/* … */);
-        if (w0 == 0) goto B35;
+        if (w0 == 0) goto B47;
         UnresolvedCall();
         CallConstructor<UnityEngine.GameObject>(/* … */);
         if (x21 == 0) goto B40;
@@ -935,34 +933,6 @@ class HarvestSiteController
         _ = UnityEngine.Component.transform;
         if (x23 == 0) goto B40;
         UnityEngine.Transform.SetParent(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B40;
-        _ = Mysekai.MysekaiSiteModel.SiteId;
-        if (x23 == 0) goto B40;
-        Mysekai.HarvestSiteResourceManager.GetSiteResource(/* … */);
-        if (x0 == 0) goto B12;
-        if (w8 == 0) goto B13;
-
-    B10:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B14;
-        goto B17;
-
-    B12:
-        if (w8 != 0) goto B10;
-
-    B13:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B17;
-
-    B14:
-        if (x0 == 0) goto B40;
-        _ = Mysekai.MysekaiSiteModel.SitePosition;
-        if (x23 == 0) goto B40;
-        UnityEngine.AI.NavMeshData.set_position(/* … */);
-
-    B17:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B40;
         MasterDataManager.GetMysekaiSiteLevels(/* … */);
@@ -985,7 +955,9 @@ class HarvestSiteController
         UnresolvedCall();
         if (x0 == 0) goto B40;
         Mysekai.NavMeshField.Initialize(/* … */);
-        goto B35;
+
+    B47:
+        return;
 
     B27:
         UnresolvedCall();
@@ -1003,13 +975,11 @@ class HarvestSiteController
         UnresolvedCall();
 
     B32:
-        if (w8 != 0) goto B42;
+        if (w8 != 0) goto B48;
         UnresolvedCall();
 
-    B42:
+    B48:
         CP.LogUtility.LogError(/* … */);
-
-    B35:
         return;
 
     B36:

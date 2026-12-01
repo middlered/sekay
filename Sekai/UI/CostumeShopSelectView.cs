@@ -848,25 +848,18 @@ class CostumeShopSelectView
 
     private void ShowReleaseConditions(CostumeShopCell.ViewData viewData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B14:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B11;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B11:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UI.CostumeSelectReleaseConditionsContent.ShopViewData>(/* … */);
         if (x21 == 0) goto B7;
+        if (x20 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UI.CostumeSelectInfoView.ViewData>(/* … */);
         if (x21 == 0) goto B7;
         UnresolvedCall();
         if (x0 == 0) goto B7;

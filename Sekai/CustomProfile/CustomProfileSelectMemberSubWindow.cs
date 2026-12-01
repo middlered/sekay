@@ -5,6 +5,14 @@ class CustomProfileSelectMemberSubWindow
 {
     public CustomProfileSelectMemberSubWindow()
     {
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B3:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
         TailCall(Sekai.SubWindowDialog..ctor);
     }
 
@@ -18,6 +26,11 @@ class CustomProfileSelectMemberSubWindow
         FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo(/* … */);
         // cmp w20, #0
         CustomProfile.CustomProfileSelectMemberSubWindow.SetActiveSortOptions(/* … */);
+        if (x0 == 0) goto B4;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B4;
+        // cmp w20, #2
+        UnityEngine.GameObject.SetActive(/* … */);
         CustomProfile.CustomProfileSelectMemberSubWindow.UpdateFilterView(/* … */);
         return;
 
@@ -79,8 +92,9 @@ class CustomProfileSelectMemberSubWindow
 
     public override void Setup(CustomProfileSubWindowData data)
     {
-        // Generated implementations: 1, 140 bytes total.
+        // Generated implementations: 1, 4 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -106,10 +120,18 @@ class CustomProfileSelectMemberSubWindow
         CallConstructor<CustomProfile.SelectStandImageState>(/* … */);
         if (x20 == 0) goto B13;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
+        UnresolvedCall();
+        CallConstructor<CustomProfile.SelectMemberIconState>(/* … */);
+        if (x20 == 0) goto B13;
+        FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         if (x20 == 0) goto B13;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UIPartsFilterButton.Setup(/* … */);
+        if (x0 == 0) goto B13;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B13;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B13;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B13;
@@ -154,17 +176,8 @@ class CustomProfileSelectMemberSubWindow
         if (x8 == 0) goto B11;
         CustomProfile.CustomProfileSelectMemberSubWindow.OnUpdateSortOption(/* … */);
         if (x8 == 0) goto B11;
-        if ((w8 & (1UL << 0)) != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
-        if (x0 == 0) goto B11;
-        FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo(/* … */);
-        // cmp w20, #0
-        CustomProfile.CustomProfileSelectMemberSubWindow.SetActiveSortOptions(/* … */);
-        CustomProfile.CustomProfileSelectMemberSubWindow.UpdateFilterView(/* … */);
-        CustomProfile.CustomProfileSelectMemberSubWindow.UpdateFilterView(/* … */);
-        return;
+        CustomProfile.CustomProfileSelectMemberSubWindow.OnUpdateSelectList(/* … */);
+        TailCall(Sekai.CustomProfile.CustomProfileSelectMemberSubWindow.UpdateFilterView);
 
     B11:
         UnresolvedCall();
@@ -310,9 +323,11 @@ class CustomProfileSelectMemberSubWindow
         if (x0 == 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B20;
         // cmp w8, #1
         if (ArmCondition.EQ) goto B15;
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B40;
         if (x8 == 0) goto B36;
         if (x8 == 0) goto B36;
         CharacterUtility.GetAllCharacterIds(/* … */);
@@ -340,6 +355,10 @@ class CustomProfileSelectMemberSubWindow
         TailCall(Sekai.UIPartsFilterButton.set_Filter);
 
     B20:
+        if (x0 == 0) goto B36;
+        TailCall(Sekai.UIPartsFilterButton.set_Filter);
+
+    B40:
         if (x0 == 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();

@@ -5,6 +5,14 @@ class CustomProfileSelectShapeSubWindow
 {
     public CustomProfileSelectShapeSubWindow()
     {
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B3:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
         TailCall(Sekai.SubWindowDialog..ctor);
     }
 
@@ -125,10 +133,10 @@ class CustomProfileSelectShapeSubWindow
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B4:
+    B24:
         CustomProfile.CustomProfileUtility.GetAllShapeMasterData(/* … */);
         UnresolvedCall();
         UnresolvedCall();

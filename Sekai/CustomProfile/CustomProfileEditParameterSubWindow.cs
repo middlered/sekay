@@ -5,7 +5,41 @@ class CustomProfileEditParameterSubWindow
 {
     public CustomProfileEditParameterSubWindow()
     {
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B3:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
         TailCall(Sekai.SubWindowDialog..ctor);
+    }
+
+    private void ApplyShapeParameterLayout(bool isIconOther)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if (x0 == 0) goto B11;
+        _ = UnityEngine.RectTransform.anchoredPosition;
+
+    B3:
+        if (x0 == 0) goto B11;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B11;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B11;
+        _ = UnityEngine.RectTransform.anchoredPosition;
+        if ((w20 & (1UL << 0)) == 0) goto B8;
+        goto B9;
+
+    B8:
+
+    B9:
+        if (x0 == 0) goto B11;
+        TailCall(UnityEngine.RectTransform.set_anchoredPosition);
+
+    B11:
+        UnresolvedCall();
     }
 
     private void ChangeBackground(CustomProfileEditParameterSubWindow.BackgroundSize size)
@@ -38,7 +72,7 @@ class CustomProfileEditParameterSubWindow
 
     public void ChangeEditTarget(ProfileContentViewBase target)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B72;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -48,7 +82,7 @@ class CustomProfileEditParameterSubWindow
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B72:
         UnresolvedCall();
         if (x0 == 0) goto B20;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
@@ -66,18 +100,18 @@ class CustomProfileEditParameterSubWindow
         if ((w9 & (1UL << 0)) != 0) goto B69;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
-        goto B12;
+        goto B73;
 
     B69:
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B73;
 
     B11:
         UnresolvedCall();
 
-    B12:
+    B73:
         UnresolvedCall();
         UnresolvedCall();
-        if (x22 == 0) goto B6;
+        if (x21 == 0) goto B6;
         if (x9 == 0) goto B4;
 
     B15:
@@ -96,44 +130,49 @@ class CustomProfileEditParameterSubWindow
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x20 == 0) goto B55;
+        if (x20 == 0) goto B89;
         CallIndirect(x9);
         // cmp w0, #7
-        if (ArmCondition.EQ) goto B26;
+        if (ArmCondition.EQ) goto B85;
         // cmp w0, #9
-        if (ArmCondition.NE) goto B31;
-        if (x0 == 0) goto B55;
+        // ccmp w0, #0xe, #4, ne
+        if (ArmCondition.NE) goto B26;
+        if (x0 == 0) goto B89;
         UnresolvedCall();
-        if (x22 == 0) goto B55;
+        if (x21 == 0) goto B89;
         _ = UnityEngine.RectTransform.sizeDelta;
-        goto B29;
+        UnityEngine.RectTransform.set_sizeDelta(/* … */);
+        if (x21 == 0) goto B89;
+        _ = UnityEngine.RectTransform.sizeDelta;
+        UnityEngine.RectTransform.set_sizeDelta(/* … */);
+        CallIndirect(x9);
+        // cmp w0, #0xe
+        CustomProfile.CustomProfileEditParameterSubWindow.ApplyShapeParameterLayout(/* … */);
 
     B26:
-        if (x0 == 0) goto B55;
-        UnresolvedCall();
-        if (x22 == 0) goto B55;
-        _ = UnityEngine.RectTransform.sizeDelta;
+        if (x0 == 0) goto B89;
 
-    B29:
-        UnityEngine.RectTransform.set_sizeDelta(/* … */);
-        if (x22 == 0) goto B55;
-        _ = UnityEngine.RectTransform.sizeDelta;
-        UnityEngine.RectTransform.set_sizeDelta(/* … */);
-
-    B31:
-        if (x0 == 0) goto B55;
+    B78:
         _ = UnityEngine.Component.gameObject;
         CallIndirect(x9);
-        if (x22 == 0) goto B55;
+        if (x21 == 0) goto B89;
         // cmp w0, #7
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B55;
+        if (x0 == 0) goto B89;
         _ = UnityEngine.Component.gameObject;
         CallIndirect(x9);
-        if (x22 == 0) goto B55;
         // cmp w0, #9
+        if (ArmCondition.NE) goto B81;
+        goto B82;
+
+    B81:
+        CallIndirect(x9);
+        // cmp w0, #0xe
+
+    B82:
+        if (x21 == 0) goto B89;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B55;
+        if (x0 == 0) goto B89;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B39;
 
@@ -160,7 +199,7 @@ class CustomProfileEditParameterSubWindow
     B45:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B54;
+        if (x20 == 0) goto B90;
         if (x9 == 0) goto B37;
 
     B48:
@@ -175,14 +214,25 @@ class CustomProfileEditParameterSubWindow
     B52:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B53:
+    B84:
         CustomProfile.CustomProfileEditParameterSubWindow.UpdateParameters(/* … */);
         return;
 
-    B54:
+    B85:
+        if (x0 == 0) goto B89;
+        UnresolvedCall();
+        if (x21 == 0) goto B89;
+        _ = UnityEngine.RectTransform.sizeDelta;
+        UnityEngine.RectTransform.set_sizeDelta(/* … */);
+        if (x21 == 0) goto B89;
+        _ = UnityEngine.RectTransform.sizeDelta;
+        UnityEngine.RectTransform.set_sizeDelta(/* … */);
+        if (x0 != 0) goto B78;
+
+    B89:
         UnresolvedCall();
 
-    B55:
+    B90:
         UnresolvedCall();
         goto B59;
         goto B59;
@@ -195,7 +245,7 @@ class CustomProfileEditParameterSubWindow
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x22 == 0) goto B20;
+        if (x21 == 0) goto B20;
         UnresolvedCall();
 
     B62:
@@ -209,7 +259,7 @@ class CustomProfileEditParameterSubWindow
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B53;
+        if (x20 == 0) goto B84;
         UnresolvedCall();
 
     B67:

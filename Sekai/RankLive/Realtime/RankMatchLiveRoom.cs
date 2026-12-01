@@ -5,25 +5,20 @@ class RankMatchLiveRoom
 {
     public RankMatchLiveRoom()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        CallConstructor<RankLive.Realtime.OtherPlayerLiveScoreResponse>(/* … */);
         UnresolvedCall();
-
-    B4:
-        CallConstructor<RankLive.Realtime.Response<__Il2CppFullySharedGenericStructType>>(/* … */);
-        UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B6:
-        CallConstructor<CP.Realtime.Room>(/* … */);
-        return Result();
+    B9:
+        TailCall(CP.Realtime.Room..ctor);
     }
 
     private void CheckAllPlayerStep()
@@ -184,18 +179,14 @@ class RankMatchLiveRoom
 
     protected override void OnLeavePlayer(string userId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         CP.Realtime.Room.OnLeavePlayer(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
-        CallConstructor<RankLive.Realtime.Response<__Il2CppFullySharedGenericStructType>>(/* … */);
+        CallConstructor<RankLive.Realtime.LiveDiarkisCoreResponse>(/* … */);
         if (x21 == 0) goto B14;
         if (x9 == 0) goto B9;
 
@@ -207,19 +198,19 @@ class RankMatchLiveRoom
     B9:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B17;
 
     B10:
         CallIndirect(x9);
 
-    B11:
+    B17:
         RankLive.Realtime.RankMatchLiveRoom.CheckAllPlayerStep(/* … */);
         return;
 
     B12:
         CallIndirect(x8);
         if (x0 != 0) goto B10;
-        goto B11;
+        goto B17;
 
     B14:
         UnresolvedCall();
@@ -236,7 +227,7 @@ class RankMatchLiveRoom
     B2:
         if (x20 == 0) goto B12;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B15;
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B12;
         if (x0 == 0) goto B12;
@@ -244,15 +235,11 @@ class RankMatchLiveRoom
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B12;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
-        CallConstructor<RankLive.Realtime.Response<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (x8 == 0) goto B11;
+        CallConstructor<RankLive.Realtime.UpdatePlayerStepResponse>(/* … */);
+        if (x8 == 0) goto B15;
         CallIndirect(x9);
 
-    B11:
+    B15:
         return;
 
     B12:
@@ -344,12 +331,12 @@ class RankMatchLiveRoom
 
     private void OnReceiveShareOtherPlayerLiveScore(in RankLiveScoreInfo packet, string userId, bool isReliable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B2:
-        if (x23 == 0) goto B13;
-        UnresolvedCall();
+    B16:
+        if (x0 == 0) goto B13;
+        RankLive.Realtime.OtherPlayerLiveScoreResponse.Update(/* … */);
         if (x20 == 0) goto B13;
         if (x9 == 0) goto B8;
 
@@ -411,17 +398,17 @@ class RankMatchLiveRoom
 
     private UniTask OnUpdateRoomStep(RoomStep newRoomStep)
     {
-        // Async MoveNext: 1916 bytes, 106 blocks, 39 conditional branches.
+        // Async MoveNext: 1828 bytes, 104 blocks, 38 conditional branches.
         // Async call: CP.Realtime.ServerTimestamp.get_CurrentTime x1
         // Async call: CP.Realtime.ServerTimestamp.get_IsValid x1
         // Async call: CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.ClientConfig.Live.get_InvalidateOnlineLiveDelayTimeMs x1
-        // Async call: Sekai.RankLive.Realtime.Response<__Il2CppFullySharedGenericStructType>..ctor x1
+        // Async call: Sekai.RankLive.Realtime.UpdateLiveRoomStepResponse..ctor x1
         // Async call: Sekai.TimeUtility.GetCurrentTimestamp x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item x3
         // Async call: System.Int64.ToString x3
-        // Generated implementations: 2, 1928 bytes total.
+        // Generated implementations: 2, 1840 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

@@ -5,7 +5,7 @@ class ScreenLayerCardDetail
 {
     public ScreenLayerCardDetail()
     {
-        TailCall(Sekai.ScreenLayer..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     private void CheckAndExecuteDefaultImageAPI(Action onFinished)
@@ -536,22 +536,22 @@ class ScreenLayerCardDetail
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B13:
-        if (x19 == 0) goto B14;
+    B18:
+        if (x20 == 0) goto B19;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B14;
+        if (ArmCondition.LO) goto B19;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B15;
+        if (ArmCondition.EQ) goto B20;
 
-    B14:
-        TailCall(Sekai.ScreenLayer.ScreenBootDone);
+    B19:
+        return;
 
-    B15:
+    B20:
         UnresolvedCall();
-        TailCall(Sekai.ScreenLayer.ScreenBootDone);
+        return;
     }
 
     private void OnClickAnother3dmvCutInDetailButton()
@@ -1481,7 +1481,7 @@ class ScreenLayerCardDetail
 
     public override void OnWillExit()
     {
-        // Generated implementations: 1, 72 bytes total.
+        // Generated implementations: 1, 68 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

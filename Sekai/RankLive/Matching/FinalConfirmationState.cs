@@ -20,16 +20,16 @@ class FinalConfirmationState
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B51;
+        if (x0 == 0) goto B55;
         _ = System.Threading.CancellationTokenSource.IsCancellationRequested;
-        if ((w0 & (1UL << 0)) != 0) goto B51;
+        if ((w0 & (1UL << 0)) != 0) goto B55;
         if (x0 == 0) goto B44;
         System.Threading.CancellationTokenSource.Cancel(/* … */);
         if (x0 == 0) goto B44;
         System.Threading.CancellationTokenSource.Dispose(/* … */);
         UnresolvedCall();
 
-    B51:
+    B55:
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B44;
         if (x20 == 0) goto B44;
@@ -55,28 +55,31 @@ class FinalConfirmationState
         UnresolvedCall();
         if (x0 == 0) goto B45;
         if (x9 != 0) goto B20;
-        goto B52;
+        goto B56;
 
     B19:
-        if (x9 == 0) goto B52;
+        if (x9 == 0) goto B56;
 
     B20:
 
     B21:
         // cmp x11, x22
-        if (ArmCondition.EQ) goto B53;
+        if (ArmCondition.EQ) goto B58;
         if (ArmCondition.NE) goto B21;
 
-    B52:
+    B56:
         UnresolvedCall();
-        goto B54;
+        CallIndirect(x8);
+        _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
+        if (x0 != 0) goto B26;
+        goto B44;
 
-    B53:
-
-    B54:
+    B58:
         CallIndirect(x8);
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B44;
+
+    B26:
         if (x20 == 0) goto B44;
         if (x9 == 0) goto B31;
 
@@ -290,11 +293,11 @@ class FinalConfirmationState
 
     private void OnClickFinalConfirmButton()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
 
-    B23:
+    B26:
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B15;
         // cmp w8, #2
@@ -790,10 +793,10 @@ class FinalConfirmationState
 
     B123:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B137;
+        if (ArmCondition.NE) goto B141;
         TailCall(Sekai.RankLive.Matching.FinalConfirmationState.OnDissolution);
 
-    B137:
+    B141:
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B106;
         if (x20 == 0) goto B106;
@@ -819,28 +822,31 @@ class FinalConfirmationState
         UnresolvedCall();
         if (x0 == 0) goto B107;
         if (x9 != 0) goto B70;
-        goto B138;
+        goto B142;
 
     B69:
-        if (x9 == 0) goto B138;
+        if (x9 == 0) goto B142;
 
     B70:
 
     B71:
         // cmp x11, x22
-        if (ArmCondition.EQ) goto B139;
+        if (ArmCondition.EQ) goto B144;
         if (ArmCondition.NE) goto B71;
 
-    B138:
+    B142:
         UnresolvedCall();
-        goto B140;
+        CallIndirect(x8);
+        _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
+        if (x0 != 0) goto B76;
+        goto B106;
 
-    B139:
-
-    B140:
+    B144:
         CallIndirect(x8);
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B106;
+
+    B76:
         if (x20 == 0) goto B106;
         if (x9 == 0) goto B81;
 

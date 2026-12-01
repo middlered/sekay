@@ -9,7 +9,7 @@ class GenerateShapeData
         return Result();
     }
 
-    public GenerateShapeData(ShapeContentView view)
+    public GenerateShapeData(ColorShapeContentViewBase view)
     {
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B4;

@@ -106,6 +106,66 @@ class ReleaseConditionUtility
         UnresolvedCall();
     }
 
+    public static bool IsClearOrReleasedByDate(int id)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B6;
+        goto B21;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B21;
+
+    B6:
+        UserDataManager.GetReleaseCondition(/* … */);
+        if (x0 == 0) goto B9;
+
+    B8:
+        return Result();
+
+    B9:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B21;
+        MasterDataManager.GetMasterReleaseCondition(/* … */);
+        if (x0 == 0) goto B8;
+        if (w8 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        TimeUtility.GetCurrentTime(/* … */);
+        _ = MasterReleaseCondition.ReleaseConditionType;
+        // cmp w0, #0x19
+        if (ArmCondition.NE) goto B20;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B21;
+        MasterDataManager.GetMasterEvent(/* … */);
+        if (x0 == 0) goto B20;
+        if (w8 != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        System.DateTime.op_LessThanOrEqual(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B20;
+        return Result();
+
+    B20:
+        return Result();
+
+    B21:
+        UnresolvedCall();
+    }
+
     public static bool NeedsUpdateUserDateReleaseConditions(int eventId, DateTime dateTime)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;

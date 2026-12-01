@@ -5,12 +5,12 @@ class ScreenLayerBlank
 {
     public ScreenLayerBlank()
     {
-        TailCall(Sekai.ScreenLayer..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        TailCall(Sekai.ScreenLayer.ScreenBootDone);
+        return;
     }
 
     protected override void OnExitScene()
@@ -45,7 +45,7 @@ class ScreenLayerBlank
 
     public override void OnWillExit()
     {
-        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
+        return;
     }
 
 }

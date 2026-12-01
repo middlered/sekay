@@ -5,7 +5,7 @@ class ScreenLayerArea
 {
     public ScreenLayerArea()
     {
-        TailCall(Sekai.ScreenLayer..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public void ClearUserHomeRefreshParam()
@@ -96,7 +96,7 @@ class ScreenLayerArea
 
     private IEnumerator OnBootProcess()
     {
-        // Generated implementations: 6, 1024 bytes total.
+        // Generated implementations: 6, 1020 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -240,7 +240,7 @@ class ScreenLayerArea
 
     public override void OnWillExit()
     {
-        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
+        return;
     }
 
     public void Pause()

@@ -16,7 +16,7 @@ class ShapeData
         return Result();
     }
 
-    public ShapeData(ShapeContentView content)
+    public ShapeData(ColorShapeContentViewBase content)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();

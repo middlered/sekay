@@ -548,14 +548,14 @@ class MysekaiMultiplayRoomController
 
     public UniTask JoinMysekai()
     {
-        // Async MoveNext: 1220 bytes, 72 blocks, 29 conditional branches.
+        // Async MoveNext: 1224 bytes, 72 blocks, 29 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.OpenErrorDialog x1
         // Async call: Sekai.Mysekai.MysekaiUtility.JoinSelectMysekai x1
         // Async call: Sekai.UserInformationModel.get_UserId x1
         // Async call: System.Action..ctor x1
         // Async call: UnityEngine.Application.get_internetReachability x1
-        // Generated implementations: 2, 1232 bytes total.
+        // Generated implementations: 2, 1236 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

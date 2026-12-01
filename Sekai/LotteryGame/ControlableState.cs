@@ -126,13 +126,12 @@ class ControlableState
         UnityEngine.Transform.set_localPosition(/* … */);
         // fcmp s0, #0.0
         if (ArmCondition.HI) goto B3;
-        _ = LotteryGame.LotteryGameUtility.PlayShakeSESpeed;
         if ((w8 & (1UL << 0)) == 0) goto B29;
-        if (w8 == 0) goto B38;
+        if (w8 == 0) goto B42;
 
-    B37:
-        // fcmp s8, s0
-        if (ArmCondition.HI) goto B3;
+    B41:
+        // fcmp s0, s1
+        if (ArmCondition.LT) goto B3;
         goto B21;
 
     B10:
@@ -140,19 +139,18 @@ class ControlableState
 
     B29:
         UnresolvedCall();
-        if (w8 != 0) goto B37;
+        if (w8 != 0) goto B41;
 
-    B38:
+    B42:
         UnresolvedCall();
-        // fcmp s8, s0
-        if (ArmCondition.HI) goto B3;
+        // fcmp s0, s1
+        if (ArmCondition.LT) goto B3;
 
     B21:
         CP.NativePlugin.Haptic.Light(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B19;
         SoundManager.PlaySEOneShot(/* … */);
-        _ = LotteryGame.LotteryGameUtility.PlayShakeSEIntervalTimeSec;
         return;
 
     B19:

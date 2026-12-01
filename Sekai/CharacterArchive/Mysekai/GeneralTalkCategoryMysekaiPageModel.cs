@@ -49,7 +49,7 @@ class GeneralTalkCategoryMysekaiPageModel
 
     private GeneralTalkCategoryMysekaiPageCellData[] CreateCellDataArray(IEnumerable<CharacterArchiveMysekaiCharacterTalkData> characterTalks, IReadOnlyDictionary<int, Character2DModel> character2DModels)
     {
-        // Generated implementations: 2, 148 bytes total.
+        // Generated implementations: 2, 144 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -147,7 +147,7 @@ class GeneralTalkCategoryMysekaiPageModel
 
     private IReadOnlyList<GeneralTalkCategoryMysekaiPageCellData> CreateSortedViewDataList(IEnumerable<GeneralTalkCategoryMysekaiPageCellData> filteredCellDataList)
     {
-        // Generated implementations: 4, 112 bytes total.
+        // Generated implementations: 4, 272 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if ((w8 & (1UL << 0)) == 0) goto B5;
 
@@ -570,14 +570,14 @@ class GeneralTalkCategoryMysekaiPageModel
         if (x8 == 0) goto B33;
         if (w8 == 0) goto B28;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B35;
+        if (ArmCondition.EQ) goto B38;
         // cmp w8, #1
         if (ArmCondition.NE) goto B15;
         if (x20 == 0) goto B33;
         _ = CharacterArchive.Mysekai.GeneralTalkCategoryMysekaiPageCellData.IsAlreadyRead;
         return Result();
 
-    B35:
+    B38:
         if (x20 == 0) goto B33;
         _ = CharacterArchive.Mysekai.GeneralTalkCategoryMysekaiPageCellData.IsAlreadyRead;
         return Result();

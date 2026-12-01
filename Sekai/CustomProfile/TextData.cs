@@ -32,18 +32,31 @@ class TextData
         CallConstructor<CustomProfile.ObjectData>(/* … */);
         UnresolvedCall();
         if (x20 == 0) goto B10;
-        _ = CustomProfile.TextContentView.Value;
+        _ = CustomProfile.TextContentView.ActivateTextMesh;
+        if (x0 == 0) goto B10;
+        CallIndirect(x9);
         UnresolvedCall();
         _ = CustomProfile.TextContentView.FontId;
-        _ = CustomProfile.TextContentView.Align;
-        _ = CustomProfile.TextContentView.FontColorId;
-        _ = CustomProfile.TextContentView.FontSize;
-        _ = CustomProfile.TextContentView.OutlineColorId;
-        _ = CustomProfile.TextContentView.OutlineSize;
+        _ = CustomProfile.TextContentView.ActivateTextMesh;
+        if (x0 == 0) goto B10;
+        _ = TMPro.TMP_Text.alignment;
+        if (x8 == 0) goto B19;
+        _ = CustomProfile.TextContentView.ActivateTextMesh;
+        if (x0 == 0) goto B10;
+
+    B17:
+        if (x8 == 0) goto B20;
         _ = CustomProfile.TextContentView.LineSpacing;
         return Result();
 
+    B19:
+        _ = CustomProfile.TextContentView.ActivateTextMesh;
+        if (x0 != 0) goto B17;
+
     B10:
+        UnresolvedCall();
+
+    B20:
         UnresolvedCall();
     }
 

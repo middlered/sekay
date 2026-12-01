@@ -232,15 +232,16 @@ class IOSAppleAccountAuthenticator
 
     public UniTask<PlatformAccountAuthResult> SignInAccountAsync()
     {
-        // Async MoveNext: 1956 bytes, 87 blocks, 25 conditional branches.
+        // Async MoveNext: 1912 bytes, 85 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.PlatformAuth.FirebaseAuthenticator.GetTokenAsync x1
         // Async call: Sekai.PlatformAuth.FirebaseAuthenticator.SignInFirebaseAsync x1
+        // Async call: Sekai.PlatformAuth.FirebaseGetTokenResult.get_IsSucceeded x1
         // Async call: Sekai.PlatformAuth.IOSAppleAccountAuthenticator.CreateCredential x1
         // Async call: Sekai.PlatformAuth.IOSAppleAccountAuthenticator.GenerateRandomString x1
         // Async call: Sekai.PlatformAuth.IOSAppleAccountAuthenticator.SignInAppleAsync x1
-        // Async call: System.String.IsNullOrEmpty x1
-        // Generated implementations: 2, 2048 bytes total.
+        // Async call: Sekai.PlatformAuth.IOSAppleAccountAuthenticator.UpdateAppleAuthManager x1
+        // Generated implementations: 2, 2004 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -261,7 +262,7 @@ class IOSAppleAccountAuthenticator
 
     private UniTask<IOSAppleAccountAuthenticator.AppleSignInResult> SignInAppleAsync(string rawNonce)
     {
-        // Async MoveNext: 1464 bytes, 64 blocks, 22 conditional branches.
+        // Async MoveNext: 1468 bytes, 64 blocks, 22 conditional branches.
         // Async call: AppleAuth.AppleAuthLoginArgs..ctor x1
         // Async call: AppleAuth.AppleAuthManager.LoginWithAppleId x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -269,7 +270,7 @@ class IOSAppleAccountAuthenticator
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x2
-        // Generated implementations: 5, 1924 bytes total.
+        // Generated implementations: 5, 1928 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

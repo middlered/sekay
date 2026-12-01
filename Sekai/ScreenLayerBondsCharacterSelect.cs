@@ -138,15 +138,14 @@ class ScreenLayerBondsCharacterSelect
     B6:
         ScreenManager.GetBootData<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B8;
-        goto B15;
+        goto B16;
 
     B8:
         if (x19 == 0) goto B10;
 
-    B15:
+    B16:
         // cmp w8, #0
         ScreenLayerCharacterSelectBase.OnBoot(/* … */);
-        ScreenLayer.ScreenBootDone(/* … */);
         return;
 
     B10:
@@ -426,9 +425,9 @@ class ScreenLayerBondsCharacterSelect
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B6;
 
-    B8:
+    B9:
         UnresolvedCall();
-        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
+        return;
 
     B4:
         UnresolvedCall();
@@ -437,7 +436,7 @@ class ScreenLayerBondsCharacterSelect
     B5:
         UnresolvedCall();
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B8;
+        if (x0 != 0) goto B9;
 
     B6:
         UnresolvedCall();

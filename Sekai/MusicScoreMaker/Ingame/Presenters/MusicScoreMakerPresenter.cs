@@ -250,7 +250,7 @@ class MusicScoreMakerPresenter
     private void AddNote(float lane, long ticks)
     {
         // Generated implementations: 4, 1348 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -266,9 +266,9 @@ class MusicScoreMakerPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B28:
+    B29:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass113_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass114_0>(/* … */);
         if (x19 == 0) goto B27;
         UnresolvedCall();
         // fcmp s8, #0.0
@@ -517,7 +517,7 @@ class MusicScoreMakerPresenter
     private void ApplyAreaSelection()
     {
         // Generated implementations: 2, 460 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -526,9 +526,9 @@ class MusicScoreMakerPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass237_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass238_0>(/* … */);
         if (x20 == 0) goto B13;
         UnresolvedCall();
         if (x8 == 0) goto B13;
@@ -1831,7 +1831,7 @@ class MusicScoreMakerPresenter
     private ValueTuple<Action, Action> ChangeLongNoteCategory(ChangeNoteCategoryEvent obj, MusicScoreNoteBase startNote, MusicScoreNoteBase endNote, MusicScoreNoteBase targetNote, NoteCategory afterStartNoteCategory, NoteCategory afterEndNoteCategory, NoteCategory connectedNoteCategory)
     {
         // Generated implementations: 4, 1780 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1850,9 +1850,9 @@ class MusicScoreMakerPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B30:
+    B31:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass134_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass135_0>(/* … */);
         if (x19 == 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
@@ -1934,7 +1934,7 @@ class MusicScoreMakerPresenter
     private void ChangeNoteCategory(ChangeNoteCategoryEvent obj)
     {
         // Generated implementations: 3, 816 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B39;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1949,9 +1949,9 @@ class MusicScoreMakerPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B39:
+    B40:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass133_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass134_0>(/* … */);
         if (x20 == 0) goto B38;
         UnresolvedCall();
         if (x8 == 0) goto B38;
@@ -2179,7 +2179,7 @@ class MusicScoreMakerPresenter
     private void ChangeNoteLineType(ChangeNoteLineTypeEvent obj)
     {
         // Generated implementations: 3, 736 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2193,9 +2193,9 @@ class MusicScoreMakerPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B24:
+    B25:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass132_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass133_0>(/* … */);
         if (x19 == 0) goto B23;
         UnresolvedCall();
         if (x8 == 0) goto B23;
@@ -2260,7 +2260,7 @@ class MusicScoreMakerPresenter
     private void ChangeNoteSkip(ChangeNoteSkipEvent obj)
     {
         // Generated implementations: 3, 416 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2274,9 +2274,9 @@ class MusicScoreMakerPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B24:
+    B25:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass141_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass142_0>(/* … */);
         if (x19 == 0) goto B23;
         UnresolvedCall();
         if (x8 == 0) goto B23;
@@ -2340,16 +2340,16 @@ class MusicScoreMakerPresenter
 
     private static void ChangeNoteType(ChangeNoteTypeEvent obj, MusicScoreNoteBase targetNote)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass129_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass130_0>(/* … */);
         if (x19 == 0) goto B8;
         UnresolvedCall();
         if (x20 == 0) goto B8;
@@ -2369,7 +2369,7 @@ class MusicScoreMakerPresenter
 
     private void ChangeNoteType(ChangeNoteTypeEvent obj)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2382,9 +2382,9 @@ class MusicScoreMakerPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B29:
+    B30:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass127_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass128_0>(/* … */);
         if (x22 == 0) goto B28;
         UnresolvedCall();
         if (x8 == 0) goto B28;
@@ -2462,7 +2462,7 @@ class MusicScoreMakerPresenter
     private void ChangeNotesType(ChangeNoteTypeEvent obj, List<MusicScoreNoteBase> noteList)
     {
         // Generated implementations: 4, 1528 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2475,9 +2475,9 @@ class MusicScoreMakerPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
+    B26:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass128_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass129_0>(/* … */);
         if (x20 == 0) goto B22;
         UnresolvedCall();
         ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
@@ -2883,7 +2883,7 @@ class MusicScoreMakerPresenter
     private void ClearSelectedList()
     {
         // Generated implementations: 2, 1120 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2892,9 +2892,9 @@ class MusicScoreMakerPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B15:
+    B16:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass136_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass137_0>(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
         if (x8 == 0) goto B14;
@@ -3070,7 +3070,7 @@ class MusicScoreMakerPresenter
     private void CollectSnapshotsForChangeNoteData(List<int> selectedNoteIdList, ChangeNoteDataEvent obj, Dictionary<int, MusicScoreNoteBase> noteIdCache, List<MusicScoreMakerPresenter.NoteDataSnapshot> snapshots, HashSet<int> addedNoteIdSet, List<MusicScoreNoteBase> connectedNotesBuffer, List<MusicScoreMakerPresenter.ConnectedNoteTypeChangeInfo> connectedNotesForTypeChange, List<MusicScoreMakerPresenter.ConnectedNoteGuideConversionInfo> connectedNotesForGuideConversion, List<MusicScoreNoteBase> connectedNotesToDeleteForGuideConversion)
     {
         // Generated implementations: 1, 232 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B54;
+        if ((w8 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3082,9 +3082,9 @@ class MusicScoreMakerPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B54:
+    B56:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass151_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass152_0>(/* … */);
         if (x25 == 0) goto B53;
         UnresolvedCall();
         UnresolvedCall();
@@ -3094,8 +3094,8 @@ class MusicScoreMakerPresenter
         if (ArmCondition.LT) goto B48;
         goto B9;
 
-    B55:
-        MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass151_0.<CollectSnapshotsForChangeNoteData>g__AddSnapshot|0(/* … */);
+    B57:
+        MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass152_0.<CollectSnapshotsForChangeNoteData>g__AddSnapshot|0(/* … */);
 
     B8:
         // cmp w26, w8
@@ -3131,7 +3131,7 @@ class MusicScoreMakerPresenter
         // cmp w8, #1
         if (ArmCondition.NE) goto B31;
         // cmn w8, #1
-        if (ArmCondition.EQ) goto B55;
+        if (ArmCondition.EQ) goto B57;
         goto B31;
 
     B22:
@@ -3144,9 +3144,9 @@ class MusicScoreMakerPresenter
         // cmp w8, #0xb
         if (ArmCondition.EQ) goto B34;
         // cmp w8, #0xa
-        if (ArmCondition.NE) goto B55;
+        if (ArmCondition.NE) goto B57;
         // cmp w8, #0xa
-        if (ArmCondition.EQ) goto B55;
+        if (ArmCondition.EQ) goto B57;
         goto B8;
 
     B28:
@@ -3171,7 +3171,7 @@ class MusicScoreMakerPresenter
 
     B34:
         // cmp w8, #0xb
-        if (ArmCondition.EQ) goto B55;
+        if (ArmCondition.EQ) goto B57;
         goto B8;
 
     B36:
@@ -3708,14 +3708,14 @@ class MusicScoreMakerPresenter
     private static Action CreateDoActionForChangeNoteData(ChangeNoteDataEvent obj, List<MusicScoreMakerPresenter.NoteDataSnapshot> snapshots, List<MusicScoreMakerPresenter.ConnectedNoteTypeChangeInfo> connectedNotesForTypeChange, List<MusicScoreMakerPresenter.ConnectedNoteGuideConversionInfo> connectedNotesForGuideConversion, List<MusicScoreNoteBase> connectedNotesToDeleteForGuideConversion, Dictionary<int, MusicScoreNoteBase> noteIdCache, List<MusicScoreNoteBase> connectedNotesBuffer)
     {
         // Generated implementations: 2, 2324 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass155_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass156_0>(/* … */);
         if (x23 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -3890,14 +3890,14 @@ class MusicScoreMakerPresenter
     private static Action CreateUndoActionForChangeNoteData(List<MusicScoreMakerPresenter.NoteDataSnapshot> snapshots, List<MusicScoreMakerPresenter.ConnectedNoteTypeChangeInfo> connectedNotesForTypeChange, List<MusicScoreMakerPresenter.ConnectedNoteGuideConversionInfo> connectedNotesForGuideConversion, List<MusicScoreNoteBase> connectedNotesToDeleteForGuideConversion)
     {
         // Generated implementations: 3, 2468 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass154_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass155_0>(/* … */);
         if (x22 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -6583,7 +6583,7 @@ class MusicScoreMakerPresenter
     private void FlipSelectedNotesHorizontally(FlipSelectedNotesHorizontallyEvent obj)
     {
         // Generated implementations: 1, 2072 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B81;
+        if ((w8 & (1UL << 0)) != 0) goto B82;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -6603,9 +6603,9 @@ class MusicScoreMakerPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B81:
+    B82:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass142_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass143_0>(/* … */);
         if (x21 == 0) goto B51;
         UnresolvedCall();
         if (x8 == 0) goto B51;
@@ -6805,7 +6805,7 @@ class MusicScoreMakerPresenter
     private void FlipSelectedNotesVertically(FlipSelectedNotesVerticallyEvent obj)
     {
         // Generated implementations: 1, 3740 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B102;
+        if ((w8 & (1UL << 0)) != 0) goto B103;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -6825,9 +6825,9 @@ class MusicScoreMakerPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B102:
+    B103:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass145_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass146_0>(/* … */);
         if (x20 == 0) goto B64;
         UnresolvedCall();
         if (x8 == 0) goto B64;
@@ -7080,16 +7080,16 @@ class MusicScoreMakerPresenter
     private Action GenerateAddNoteListEventAction(PointerEventData pointerEventData, int noteId, NoteCategory noteCategory, NoteLineType noteLineType, bool isSkip)
     {
         // Generated implementations: 1, 212 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B16:
+    B17:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass236_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass237_0>(/* … */);
         if (x19 == 0) goto B15;
         if (x0 == 0) goto B15;
         _ = MusicScoreMaker.Ingame.Views.MusicScoreMakerView.NotesViewRectTransform;
@@ -7457,16 +7457,16 @@ class MusicScoreMakerPresenter
     private Action GenerateSelectCategoryAndAddNoteEventAction(PointerEventData pointerEventData, MusicScoreMakerUtility.ToolType noteCategory)
     {
         // Generated implementations: 1, 196 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B13:
+    B14:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass223_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass224_0>(/* … */);
         if (x19 == 0) goto B12;
         if (x0 == 0) goto B12;
         _ = MusicScoreMaker.Ingame.Views.MusicScoreMakerView.NotesViewRectTransform;
@@ -9185,7 +9185,7 @@ class MusicScoreMakerPresenter
     private bool OnEditGuardForFullCombo(Action proceedAction)
     {
         // Generated implementations: 1, 88 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -9195,9 +9195,9 @@ class MusicScoreMakerPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B16:
+    B17:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass316_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass317_0>(/* … */);
         if (x20 == 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
@@ -10287,7 +10287,7 @@ class MusicScoreMakerPresenter
     private void OnTestPlay(OnTestPlayEvent evt)
     {
         // Generated implementations: 1, 52 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -10301,9 +10301,9 @@ class MusicScoreMakerPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B21:
+    B22:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass309_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass310_0>(/* … */);
         if (x21 == 0) goto B20;
         UnresolvedCall();
         MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.RecalculateInvalidPlacementsForTestPlay(/* … */);
@@ -10483,7 +10483,7 @@ class MusicScoreMakerPresenter
     private void OpenLoadScreenSaveConfirmationDialog()
     {
         // Generated implementations: 3, 104 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -10504,9 +10504,9 @@ class MusicScoreMakerPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass326_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass327_0>(/* … */);
         if (x21 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
@@ -10575,7 +10575,7 @@ class MusicScoreMakerPresenter
     private void OpenMusicSelectorDialog()
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -10584,9 +10584,9 @@ class MusicScoreMakerPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass93_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass94_0>(/* … */);
         if (x21 == 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
@@ -10756,7 +10756,7 @@ class MusicScoreMakerPresenter
     private void PasteFromClipboardCache(PasteFromClipboardCacheEvent evt)
     {
         // Generated implementations: 2, 2424 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B197;
+        if ((w8 & (1UL << 0)) != 0) goto B198;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -10799,9 +10799,9 @@ class MusicScoreMakerPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B197:
+    B198:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass243_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass244_0>(/* … */);
         if (x27 == 0) goto B125;
         UnresolvedCall();
         if (x8 == 0) goto B125;
@@ -11268,13 +11268,13 @@ class MusicScoreMakerPresenter
 
     private void PauseMusic()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.StopLongNoteSe(/* … */);
         Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -11301,13 +11301,15 @@ class MusicScoreMakerPresenter
 
     private UniTask PlayMusic()
     {
-        // Async MoveNext: 2152 bytes, 151 blocks, 54 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
+        // Async MoveNext: 2164 bytes, 142 blocks, 47 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: CriWare.CriAtomExPlayback.get_status x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x2
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
-        // Async call: Sekai.MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.PauseMusic x1
+        // Async call: Sekai.MusicScoreMaker.Ingame.Events.MusicScoreMakerEventDispatcher.Publish<object> x1
+        // Async call: Sekai.MusicScoreMaker.Ingame.Events.PauseMusicEvent..ctor x1
+        // Async call: Sekai.MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.PauseMusic x2
         // Async call: Sekai.MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.UpdatePlayingMusicCurrentMusicScoreStartTicks x1
         // Async call: Sekai.MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.WaitForValidPlaybackTime x1
         // Async call: Sekai.MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.ConvertMusicScoreInfo x1
@@ -11316,7 +11318,7 @@ class MusicScoreMakerPresenter
         // Async call: Sekai.SoundManager.PrepareIngameBGM x1
         // Async call: Sekai.SoundManager.ResumePreparedPlaybackIngame x1
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x3
-        // Generated implementations: 2, 2164 bytes total.
+        // Generated implementations: 2, 2176 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -11886,7 +11888,7 @@ class MusicScoreMakerPresenter
     private void RegisterAndExecuteOperationAction(SelectedTargetOperation operation)
     {
         // Generated implementations: 2, 88 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B43;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -11902,9 +11904,9 @@ class MusicScoreMakerPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B43:
+    B44:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass170_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass171_0>(/* … */);
         if (x22 == 0) goto B34;
         UnresolvedCall();
         MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.CalcBeforeAfterNotesData(/* … */);
@@ -12203,7 +12205,7 @@ class MusicScoreMakerPresenter
 
     private void RemoveNote(int noteId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B46;
+        if ((w8 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -12230,9 +12232,9 @@ class MusicScoreMakerPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B46:
+    B47:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass121_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass122_0>(/* … */);
         if (x20 == 0) goto B45;
         UnresolvedCall();
         MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.FindRemoveNoteList(/* … */);
@@ -12749,7 +12751,7 @@ class MusicScoreMakerPresenter
     private void RemoveSelectedAndTemporaryNotesAndEventList(int deleteNoteId = -1)
     {
         // Generated implementations: 2, 2912 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B143;
+        if ((w8 & (1UL << 0)) != 0) goto B144;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -12786,9 +12788,9 @@ class MusicScoreMakerPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B143:
+    B144:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass240_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass241_0>(/* … */);
         if (x20 == 0) goto B89;
         UnresolvedCall();
         if (x8 == 0) goto B89;
@@ -14544,16 +14546,16 @@ class MusicScoreMakerPresenter
     private void SetSelectedNoteDirection(SetSelectedNoteDirectionEvent obj)
     {
         // Generated implementations: 2, 88 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass139_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass140_0>(/* … */);
         if (x20 == 0) goto B9;
         UnresolvedCall();
         if (x8 == 0) goto B9;
@@ -14578,16 +14580,16 @@ class MusicScoreMakerPresenter
     private void SetSelectedNoteLineType(SetSelectedNoteLineTypeEvent obj)
     {
         // Generated implementations: 2, 88 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass140_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass141_0>(/* … */);
         if (x20 == 0) goto B9;
         UnresolvedCall();
         if (x8 == 0) goto B9;
@@ -14612,16 +14614,16 @@ class MusicScoreMakerPresenter
     private void SetSelectedNoteType(SetSelectedNoteTypeEvent obj)
     {
         // Generated implementations: 2, 88 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass138_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass139_0>(/* … */);
         if (x20 == 0) goto B9;
         UnresolvedCall();
         if (x8 == 0) goto B9;
@@ -16829,7 +16831,7 @@ class MusicScoreMakerPresenter
     private bool TryAddNoteList(AddNoteListEvent obj)
     {
         // Generated implementations: 3, 1228 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B87;
+        if ((w8 & (1UL << 0)) != 0) goto B88;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -16852,9 +16854,9 @@ class MusicScoreMakerPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B87:
+    B88:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass131_0>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.<>c__DisplayClass132_0>(/* … */);
         if (x19 == 0) goto B86;
         UnresolvedCall();
         UnresolvedCall();
@@ -17748,13 +17750,14 @@ class MusicScoreMakerPresenter
         if (x0 == 0) goto B11;
         SoundManager.GetAudioSyncedUnityTimer(/* … */);
         // cmp x0, #0
-        if (ArmCondition.LE) goto B7;
+        if (ArmCondition.LE) goto B15;
         if (x8 == 0) goto B11;
         // cmp x0, x9
         if (ArmCondition.GT) goto B10;
         return Result();
 
-    B7:
+    B15:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         if (x8 == 0) goto B11;
         // fcmp s0, #0.0
         if (ArmCondition.LE) goto B10;
@@ -17893,19 +17896,26 @@ class MusicScoreMakerPresenter
         UnresolvedCall();
     }
 
-    private UniTask WaitForValidPlaybackTime(CancellationTokenSource cancellationTokenSource)
+    private UniTask<bool> WaitForValidPlaybackTime(CancellationTokenSource cancellationTokenSource)
     {
-        // Async MoveNext: 1284 bytes, 84 blocks, 35 conditional branches.
+        // Async MoveNext: 1212 bytes, 77 blocks, 30 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.SoundManager.GetAudioSyncedUnityTimer x1
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 1296 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1304 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B0;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B0:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

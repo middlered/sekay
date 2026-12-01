@@ -14,10 +14,10 @@ class ScreenLayerMusicScoreDetailPresenter
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
         CallConstructor<MusicScoreMaker.OutGame.MusicScoreDetailViewData>(/* … */);
         UnresolvedCall();
@@ -38,22 +38,21 @@ class ScreenLayerMusicScoreDetailPresenter
 
     public void Dispose()
     {
-        if (x0 == 0) goto B6;
-        TailCall(Sekai.MusicScoreMaker.OutGame.ScreenLayerMusicScoreDetailView.Dispose);
+        if (x19 == 0) goto B10;
+        if (x0 == 0) goto B10;
+        MusicScoreMaker.OutGame.MusicScoreDetailInfoView.Dispose(/* … */);
+        if (x0 == 0) goto B10;
+        TailCall(Sekai.MusicScoreMaker.OutGame.MusicScorePreviewInfoView.Dispose);
 
-    B6:
+    B10:
         UnresolvedCall();
     }
 
     public void InitializeInAnimation()
     {
         if (x8 == 0) goto B3;
-        if (x19 == 0) goto B3;
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
-        TailCall(Sekai.Extensions.AnimatorExtensions.InitializeState);
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.MusicScoreMaker.OutGame.MusicScoreDetailInfoView.InitializeInAnimation);
 
     B3:
         UnresolvedCall();
@@ -70,12 +69,11 @@ class ScreenLayerMusicScoreDetailPresenter
         if (ArmCondition.NE) goto B10;
         _ = UnityEngine.Time.deltaTime;
         if (x8 == 0) goto B11;
-        if (x8 == 0) goto B11;
-        if (x8 == 0) goto B11;
-        if (x8 == 0) goto B11;
-        if (x9 == 0) goto B11;
         if (x0 == 0) goto B11;
-        TailCall(Sekai.MusicScoreMaker.Ingame.Controllers.StandaloneMusicScorePreviewController.SyncWithMusicPlayback);
+        MusicScoreMaker.OutGame.MusicScorePreviewInfoViewData.AddCurrentMusicTime(/* … */);
+        if (x8 == 0) goto B11;
+        if (x0 == 0) goto B11;
+        TailCall(Sekai.MusicScoreMaker.OutGame.MusicScorePreviewInfoView.SyncWithMusicPlayback);
 
     B10:
         return;

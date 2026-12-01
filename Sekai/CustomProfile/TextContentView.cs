@@ -385,10 +385,10 @@ class TextContentView
         _ = CustomProfile.TextContentView.ActivateTextMesh;
         if (x0 == 0) goto B19;
         CallIndirect(x9);
-        if ((w8 & (1UL << 0)) != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
-    B29:
+    B30:
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
         _ = CustomProfile.TextContentView.ActivateTextMesh;
         if (x0 == 0) goto B19;

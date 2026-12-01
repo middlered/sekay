@@ -27,27 +27,44 @@ class GraphicButtonTapEffect
 
     private void FadeIn(float duration)
     {
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+
+    B3:
         CallIndirect(x9);
         DG.Tweening.ShortcutExtensions46.DOColor(/* … */);
         UnresolvedCall();
+        if (w8 == 0) goto B6;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B7;
+
+    B5:
         DG.Tweening.ShortcutExtensions46.DOColor(/* … */);
         TailCall(Unresolved);
+
+    B6:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B5;
+
+    B7:
+        return;
     }
 
     private void FadeOut(float duration, Action onComplete)
     {
-        // Generated implementations: 2, 56 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        // Generated implementations: 1, 28 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x21 == 0) goto B4;
         UnresolvedCall();
         CallIndirect(x9);
         DG.Tweening.ShortcutExtensions46.DOColor(/* … */);
@@ -55,11 +72,21 @@ class GraphicButtonTapEffect
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         DG.Tweening.TweenSettingsExtensions.OnComplete<object>(/* … */);
         UnresolvedCall();
+        if (w8 == 0) goto B11;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B12;
+
+    B10:
         DG.Tweening.ShortcutExtensions46.DOColor(/* … */);
-        UnresolvedCall();
-        CallConstructor<DG.Tweening.TweenCallback>(/* … */);
-        DG.Tweening.TweenSettingsExtensions.OnComplete<object>(/* … */);
         TailCall(Unresolved);
+
+    B11:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B10;
+
+    B12:
+        return;
 
     B4:
         UnresolvedCall();
@@ -81,11 +108,7 @@ class GraphicButtonTapEffect
     public override void OnPressed()
     {
         CallIndirect(x9);
-        CallIndirect(x9);
-        DG.Tweening.ShortcutExtensions46.DOColor(/* … */);
-        UnresolvedCall();
-        DG.Tweening.ShortcutExtensions46.DOColor(/* … */);
-        TailCall(Unresolved);
+        TailCall(Sekai.UI.GraphicButtonTapEffect.FadeIn);
     }
 
     public override void OnReleased()

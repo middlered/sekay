@@ -322,10 +322,8 @@ class MusicScorePreviewInfoView
         UI.CustomTextMesh.SetActive(/* … */);
         if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B15;
-        // cmp w20, #1
-        UnityEngine.GameObject.SetActive(/* … */);
+        // cmp w8, #1
+        MusicScoreMaker.OutGame.MusicScoreTagsView.SetActive(/* … */);
         if (x0 == 0) goto B15;
         _ = UnityEngine.Component.gameObject;
         if (x8 == 0) goto B15;

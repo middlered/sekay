@@ -330,9 +330,8 @@ class ScreenLayerCheerfulCarnivalSelectTeam
 
     private void OnSelectedTeam(int teamId)
     {
-        // Async MoveNext: 4780 bytes, 292 blocks, 111 conditional branches.
+        // Async MoveNext: 4792 bytes, 293 blocks, 112 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
-        // Async call: CP.SystemUtility.SafeCallback x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x2
         // Async call: Sekai.CheerfulCarnival.SelectTeamController.DeselectAll x2
@@ -355,7 +354,7 @@ class ScreenLayerCheerfulCarnivalSelectTeam
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Transform.GetEnumerator x1
-        // Generated implementations: 8, 4956 bytes total.
+        // Generated implementations: 8, 4984 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

@@ -1696,8 +1696,6 @@ class DeliverySiteController
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
 
     B41:
         UnresolvedCall();
@@ -1714,34 +1712,6 @@ class DeliverySiteController
         _ = UnityEngine.Component.transform;
         if (x23 == 0) goto B40;
         UnityEngine.Transform.SetParent(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B40;
-        _ = Mysekai.MysekaiSiteModel.SiteId;
-        if (x23 == 0) goto B40;
-        Mysekai.HarvestSiteResourceManager.GetSiteResource(/* … */);
-        if (x0 == 0) goto B12;
-        if (w8 == 0) goto B13;
-
-    B10:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B14;
-        goto B17;
-
-    B12:
-        if (w8 != 0) goto B10;
-
-    B13:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B17;
-
-    B14:
-        if (x0 == 0) goto B40;
-        _ = Mysekai.MysekaiSiteModel.SitePosition;
-        if (x23 == 0) goto B40;
-        UnityEngine.AI.NavMeshData.set_position(/* … */);
-
-    B17:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B40;
         MasterDataManager.GetMysekaiSiteLevels(/* … */);

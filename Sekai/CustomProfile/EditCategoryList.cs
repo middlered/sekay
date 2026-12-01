@@ -3,6 +3,19 @@ namespace Sekai.CustomProfile;
 
 class EditCategoryList
 {
+    static EditCategoryList()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
+        TailCall(Unresolved);
+    }
+
     public EditCategoryList()
     {
         TailCall(UnityEngine.MonoBehaviour..ctor);
@@ -74,80 +87,70 @@ class EditCategoryList
     public void Initialize()
     {
         // Generated implementations: 3, 356 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B26;
+        if (w8 == 0) goto B27;
 
-    B2:
+    B24:
+        if (x20 != 0) goto B28;
+        goto B21;
+
+    B26:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B24;
+
+    B27:
+        UnresolvedCall();
+        if (x20 == 0) goto B21;
+
+    B28:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
+        if (x22 == 0) goto B21;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B33;
+
+    B31:
         UnresolvedCall();
         CallConstructor<UI.UIPartsLeftTabListCellBase.ViewData>(/* … */);
         if (x0 == 0) goto B21;
         UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<UI.UIPartsLeftTabListCellBase.ViewData>(/* … */);
-        if (x0 == 0) goto B21;
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<UI.UIPartsLeftTabListCellBase.ViewData>(/* … */);
-        if (x0 == 0) goto B21;
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<UI.UIPartsLeftTabListCellBase.ViewData>(/* … */);
-        if (x0 == 0) goto B21;
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<UI.UIPartsLeftTabListCellBase.ViewData>(/* … */);
-        if (x0 == 0) goto B21;
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<UI.UIPartsLeftTabListCellBase.ViewData>(/* … */);
-        if (x0 == 0) goto B21;
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<UI.UIPartsLeftTabListCellBase.ViewData>(/* … */);
-        if (x0 == 0) goto B21;
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<UI.UIPartsLeftTabListCellBase.ViewData>(/* … */);
-        if (x0 == 0) goto B21;
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<UI.UIPartsLeftTabListCellBase.ViewData>(/* … */);
-        if (x0 == 0) goto B21;
-        UnresolvedCall();
+        // cmp x23, x8
+        if (ArmCondition.LT) goto B31;
+
+    B33:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B21;
         UnresolvedCall();
         if (x0 == 0) goto B21;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
-        if (w8 == 0) goto B17;
-        if (x23 == 0) goto B18;
+        if (w8 == 0) goto B37;
+        if (x1 == 0) goto B18;
 
-    B15:
+    B35:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x21 == 0) goto B21;
 
-    B16:
+    B36:
         CallIndirect(x9);
         CustomProfile.EditCategoryList.AllDeselect(/* … */);
         return;
 
-    B17:
+    B37:
         UnresolvedCall();
-        if (x23 != 0) goto B15;
+        if (x1 != 0) goto B35;
 
     B18:
         if (w9 != 0) goto B20;
@@ -158,7 +161,7 @@ class EditCategoryList
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x21 != 0) goto B16;
+        if (x21 != 0) goto B36;
 
     B21:
         UnresolvedCall();

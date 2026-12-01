@@ -713,8 +713,13 @@ class ScreenLayerMusicScoreMakerSearchPresenter
 
     B2:
         if (x8 == 0) goto B9;
+        if (x21 == 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
         if (x0 == 0) goto B9;
-        MusicScoreMaker.OutGame.Search.MusicScoreMakerSearchConfig.GetCategoryInfoArray(/* … */);
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B9;

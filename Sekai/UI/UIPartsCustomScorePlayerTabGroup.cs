@@ -20,7 +20,7 @@ class UIPartsCustomScorePlayerTabGroup
 
     private void SetCellCallback()
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 96 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -34,7 +34,7 @@ class UIPartsCustomScorePlayerTabGroup
         // cmp w23, w8
         if (ArmCondition.GE) goto B11;
         UnresolvedCall();
-        CallConstructor<UI.UIPartsCustomScorePlayerTabGroup.<>c__DisplayClass13_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B10;
         UnresolvedCall();
         if (x8 == 0) goto B10;

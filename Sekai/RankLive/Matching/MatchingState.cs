@@ -25,7 +25,7 @@ class MatchingState
 
     private void ExecuteMasterLiveStartApi()
     {
-        // Generated implementations: 2, 364 bytes total.
+        // Generated implementations: 2, 356 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -72,7 +72,7 @@ class MatchingState
 
     private void ExecuteSlaveLiveStartApi(string liveId)
     {
-        // Generated implementations: 2, 312 bytes total.
+        // Generated implementations: 2, 304 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -211,11 +211,11 @@ class MatchingState
 
     private void LeaveRoom(Action onLeaved)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
 
-    B22:
+    B25:
         UnresolvedCall();
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B11;
@@ -451,28 +451,31 @@ class MatchingState
         UnresolvedCall();
         if (x0 == 0) goto B109;
         if (x9 != 0) goto B54;
-        goto B123;
+        goto B135;
 
     B53:
-        if (x9 == 0) goto B123;
+        if (x9 == 0) goto B135;
 
     B54:
 
     B55:
         // cmp x11, x22
-        if (ArmCondition.EQ) goto B124;
+        if (ArmCondition.EQ) goto B137;
         if (ArmCondition.NE) goto B55;
 
-    B123:
+    B135:
         UnresolvedCall();
-        goto B125;
+        CallIndirect(x8);
+        _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
+        if (x0 != 0) goto B60;
+        goto B108;
 
-    B124:
-
-    B125:
+    B137:
         CallIndirect(x8);
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B108;
+
+    B60:
         if (x20 == 0) goto B108;
         if (x9 == 0) goto B65;
 
@@ -496,28 +499,31 @@ class MatchingState
         UnresolvedCall();
         if (x0 == 0) goto B109;
         if (x9 != 0) goto B72;
-        goto B126;
+        goto B138;
 
     B71:
-        if (x9 == 0) goto B126;
+        if (x9 == 0) goto B138;
 
     B72:
 
     B73:
         // cmp x11, x22
-        if (ArmCondition.EQ) goto B127;
+        if (ArmCondition.EQ) goto B140;
         if (ArmCondition.NE) goto B73;
 
-    B126:
+    B138:
         UnresolvedCall();
-        goto B128;
+        CallIndirect(x8);
+        _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
+        if (x0 != 0) goto B78;
+        goto B108;
 
-    B127:
-
-    B128:
+    B140:
         CallIndirect(x8);
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B108;
+
+    B78:
         if (x20 == 0) goto B108;
         if (x9 == 0) goto B83;
 
@@ -617,7 +623,7 @@ class MatchingState
 
     public void OnExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -627,7 +633,7 @@ class MatchingState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B47:
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B38;
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
@@ -681,14 +687,14 @@ class MatchingState
     B24:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B45;
+        if (x0 != 0) goto B49;
         goto B38;
 
     B26:
         CallIndirect(x8);
         if (x0 == 0) goto B38;
 
-    B45:
+    B49:
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Exit(/* … */);
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         UnresolvedCall();
@@ -812,11 +818,11 @@ class MatchingState
 
     private void OnInvalidTermAPI()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
 
-    B13:
+    B14:
         UnresolvedCall();
         CallConstructor<RankLive.Realtime.DisconnectRequest>(/* … */);
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
@@ -1019,7 +1025,7 @@ class MatchingState
 
     B19:
         // cmp w8, #4
-        if (ArmCondition.EQ) goto B50;
+        if (ArmCondition.EQ) goto B56;
         // cmp w8, #1
         if (ArmCondition.NE) goto B10;
         if (w8 != 0) goto B23;
@@ -1040,7 +1046,7 @@ class MatchingState
         if (x0 != 0) goto B36;
         goto B37;
 
-    B50:
+    B56:
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B37;
         _ = RankLive.Realtime.RankMatchRoomMatchingController.IsMasterClient;
@@ -1070,14 +1076,14 @@ class MatchingState
 
     private void OnSuccessMasterLiveStartApi(MasterRankLiveStartResponse response)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B33:
+    B37:
         System.Int64.ToString(/* … */);
         UnresolvedCall();
         CallConstructor<RankLive.Realtime.UpdatePlayerStatusRequest>(/* … */);
@@ -1133,11 +1139,11 @@ class MatchingState
 
     private void OnSuccessSlaveLiveStartApi(SlaveRankLiveStartResponse response)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
 
-    B18:
+    B20:
         System.Int64.ToString(/* … */);
         UnresolvedCall();
         CallConstructor<RankLive.Realtime.UpdatePlayerStatusRequest>(/* … */);

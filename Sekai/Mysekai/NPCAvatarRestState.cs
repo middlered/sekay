@@ -35,6 +35,8 @@ class NPCAvatarRestState
     B2:
         if (x0 == 0) goto B18;
         Mysekai.NPCAvatarPresenter.Stop(/* … */);
+        if (x8 == 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B18;
         if (x8 == 0) goto B18;

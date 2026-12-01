@@ -643,7 +643,7 @@ class BoostRecoveryDialog
 
     private void OnExecutedJewelBehaviorAPICallBackResponce(APICore<EmptyRequest, SuiteUserCommonResponse> param)
     {
-        // Async MoveNext: 1152 bytes, 73 blocks, 30 conditional branches.
+        // Async MoveNext: 1148 bytes, 73 blocks, 30 conditional branches.
         // Async call: CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType> x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Purchase.PurchaseManager.Refund x1
@@ -651,7 +651,7 @@ class BoostRecoveryDialog
         // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.UI.BoostRecoveryDialog.OnCompleteRecoverBoost x1
-        // Generated implementations: 2, 1164 bytes total.
+        // Generated implementations: 2, 1160 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -940,21 +940,23 @@ class BoostRecoveryDialog
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         System.Delegate.Combine(/* … */);
-        if (x0 == 0) goto B24;
+        if (x0 == 0) goto B27;
         // cmp x9, x1
         if (ArmCondition.NE) goto B22;
         // cmp x9, x1
         if (ArmCondition.NE) goto B22;
         UnresolvedCall();
-        if (x0 != 0) goto B25;
+        if (x20 != 0) goto B28;
         goto B21;
 
-    B24:
+    B27:
         UnresolvedCall();
-        if (x0 == 0) goto B21;
+        if (x20 == 0) goto B21;
 
-    B25:
-        UI.UIPartsTabGroup.Setup(/* … */);
+    B28:
+        UI.UIPartsTabGroup.SetCellViewData(/* … */);
+        UI.UIPartsTabGroup.SetCellCallback(/* … */);
+        UI.UIPartsTabGroup.SetupCell(/* … */);
         UI.BoostRecoveryDialog.OnLiveBoostUseContentTabChangeTab(/* … */);
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B21;

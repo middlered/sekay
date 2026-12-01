@@ -54,11 +54,11 @@ class ScreenLayerCheerfulCarnivalVersusMatchAnimation
     private void OnAnimationFinished()
     {
         // Generated implementations: 1, 156 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         TailCall(CP.SystemUtility.DelayCall);

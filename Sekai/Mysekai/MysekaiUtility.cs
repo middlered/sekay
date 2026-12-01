@@ -2980,9 +2980,9 @@ class MysekaiUtility
         return Result();
     }
 
-    public static UniTask JoinSelectMysekai(long userId, Action onMatchingSuccess, Action onMatchingFailed, MultiRoomMatchingOrganizer.Mode mode, MysekaiVisitType mysekaiVisitType, bool homeToMysekai = false, Action onMaintenanceCallback)
+    public static UniTask JoinSelectMysekai(long userId, Action onMatchingSuccess, Action onMatchingFailed, MultiRoomMatchingOrganizer.Mode mode, MysekaiVisitType mysekaiVisitType, bool homeToMysekai = false, Action onMaintenanceCallback, Action onMatchingCancelled)
     {
-        // Async MoveNext: 6444 bytes, 390 blocks, 140 conditional branches.
+        // Async MoveNext: 6364 bytes, 385 blocks, 137 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.Realtime.MultiplayCore<object>.get_IsConnected x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x13
@@ -3010,11 +3010,12 @@ class MysekaiUtility
         // Async call: System.Action..ctor x6
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Component.get_gameObject x1
-        // Generated implementations: 10, 7844 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        // Generated implementations: 10, 7788 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3907,7 +3908,7 @@ class MysekaiUtility
 
     public static void ShowJoinOtherPlayerMysekaiVisitDialog(long userId, string userName, Action onMatchingSuccess, Action onMatchingFailed, MysekaiVisitType mysekaiVisitType)
     {
-        // Generated implementations: 1, 180 bytes total.
+        // Generated implementations: 1, 192 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -4241,7 +4242,7 @@ class MysekaiUtility
 
     private static void StartSelectRoomMatching(long userId, Action onMatchingSuccess, Action onMatchingFailed, Action onCanceled, MultiRoomMatchingOrganizer.Mode mode, bool showsCancelButton, string waitingDialogKey = "MSG_MYSEKAI_MATCHING_NOW_DESCRIPTION")
     {
-        // Generated implementations: 3, 904 bytes total.
+        // Generated implementations: 3, 936 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -4261,10 +4262,10 @@ class MysekaiUtility
         UnresolvedCall();
         CallConstructor<Mysekai.Multi.MultiRoomMatchingOrganizer>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B5:
+    B13:
         WordingManager.Get(/* … */);
         ConnectingSubWindowDialog.Create(/* … */);
         UnresolvedCall();

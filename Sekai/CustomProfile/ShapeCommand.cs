@@ -3,7 +3,7 @@ namespace Sekai.CustomProfile;
 
 class ShapeCommand
 {
-    public ShapeCommand(ShapeContentView content, GenerateShapeData prevData)
+    public ShapeCommand(ColorShapeContentViewBase content, GenerateShapeData prevData)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -17,7 +17,7 @@ class ShapeCommand
         TailCall(Unresolved);
     }
 
-    public ShapeCommand(ShapeContentView content, GenerateShapeData prevData, GenerateShapeData newData)
+    public ShapeCommand(ColorShapeContentViewBase content, GenerateShapeData prevData, GenerateShapeData newData)
     {
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -38,7 +38,7 @@ class ShapeCommand
     public override void Redo()
     {
         if (x0 == 0) goto B5;
-        TailCall(Sekai.CustomProfile.ShapeContentView.Refresh);
+        TailCall(Sekai.CustomProfile.ColorShapeContentViewBase.Refresh);
 
     B5:
         UnresolvedCall();
@@ -47,7 +47,7 @@ class ShapeCommand
     public override void Undo()
     {
         if (x0 == 0) goto B5;
-        TailCall(Sekai.CustomProfile.ShapeContentView.Refresh);
+        TailCall(Sekai.CustomProfile.ColorShapeContentViewBase.Refresh);
 
     B5:
         UnresolvedCall();

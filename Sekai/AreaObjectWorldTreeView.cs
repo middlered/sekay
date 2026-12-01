@@ -126,7 +126,7 @@ class AreaObjectWorldTreeView
 
     B2:
         UnityEngine.Object.op_Implicit(/* … */);
-        if (w0 != 0) goto B6;
+        if (w0 != 0) goto B11;
 
     B3:
         return;
@@ -140,8 +140,8 @@ class AreaObjectWorldTreeView
         UnityEngine.Object.op_Implicit(/* … */);
         if (w0 == 0) goto B3;
 
-    B6:
-        // cmp w8, #4
+    B11:
+        // cmp w8, #8
         if (ArmCondition.HI) goto B3;
         if (x0 == 0) goto B10;
         _ = Spine.Unity.SkeletonAnimation.AnimationState;
@@ -442,7 +442,7 @@ class AreaObjectWorldTreeView
 
     B2:
         UnityEngine.Object.op_Implicit(/* … */);
-        if (w0 != 0) goto B6;
+        if (w0 != 0) goto B11;
 
     B3:
         return;
@@ -456,8 +456,8 @@ class AreaObjectWorldTreeView
         UnityEngine.Object.op_Implicit(/* … */);
         if (w0 == 0) goto B3;
 
-    B6:
-        // cmp w8, #4
+    B11:
+        // cmp w8, #8
         if (ArmCondition.HI) goto B3;
         if (x0 == 0) goto B10;
         _ = Spine.Unity.SkeletonAnimation.AnimationState;

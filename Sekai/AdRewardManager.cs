@@ -815,12 +815,22 @@ class AdRewardManager
 
     public void OnInterruption()
     {
-        if (x8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B8;
+        AppLovinManager.TryRestoreAudio(/* … */);
+        if (x8 == 0) goto B7;
         CallIndirect(x9);
         UnresolvedCall();
 
-    B2:
+    B7:
         return;
+
+    B8:
+        UnresolvedCall();
     }
 
     private void OnRetryPostUserAdRewardAPI()

@@ -5,7 +5,7 @@ class CharacterArchiveCommonFilterDialog
 {
     public CharacterArchiveCommonFilterDialog()
     {
-        TailCall(Sekai.CharacterArchive.CharacterArchiveSortFilterDialogBase..ctor);
+        TailCall(Sekai.Common2ButtonDialog..ctor);
     }
 
     protected override void Awake()

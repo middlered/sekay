@@ -731,14 +731,14 @@ class NPCAvatarPresenter
         if (ArmCondition.GE) goto B35;
 
     B13:
-        if (w8 == 0) goto B16;
-        Mysekai.NPCAvatarPresenter.<ExecuteRandomFixtureAction>g__IsTargetFixture|245_0(/* … */);
+        if (w8 == 0) goto B72;
+        Mysekai.NPCAvatarPresenter.<ExecuteRandomFixtureAction>g__IsTargetFixture|248_0(/* … */);
         if (w0 == 0) goto B64;
         goto B17;
 
-    B16:
+    B72:
         UnresolvedCall();
-        Mysekai.NPCAvatarPresenter.<ExecuteRandomFixtureAction>g__IsTargetFixture|245_0(/* … */);
+        Mysekai.NPCAvatarPresenter.<ExecuteRandomFixtureAction>g__IsTargetFixture|248_0(/* … */);
         if (w0 == 0) goto B64;
 
     B17:
@@ -769,14 +769,14 @@ class NPCAvatarPresenter
         if (ArmCondition.GE) goto B35;
 
     B27:
-        if (w8 == 0) goto B30;
-        Mysekai.NPCAvatarPresenter.<ExecuteRandomFixtureAction>g__IsTargetFixture|245_0(/* … */);
+        if (w8 == 0) goto B74;
+        Mysekai.NPCAvatarPresenter.<ExecuteRandomFixtureAction>g__IsTargetFixture|248_0(/* … */);
         if (w0 == 0) goto B26;
         goto B31;
 
-    B30:
+    B74:
         UnresolvedCall();
-        Mysekai.NPCAvatarPresenter.<ExecuteRandomFixtureAction>g__IsTargetFixture|245_0(/* … */);
+        Mysekai.NPCAvatarPresenter.<ExecuteRandomFixtureAction>g__IsTargetFixture|248_0(/* … */);
         if (w0 == 0) goto B26;
 
     B31:
@@ -1121,7 +1121,7 @@ class NPCAvatarPresenter
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B71;
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCAvatarPresenter.<>c__DisplayClass244_0>(/* … */);
+        CallConstructor<Mysekai.NPCAvatarPresenter.<>c__DisplayClass247_0>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B153;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B34;
@@ -3786,7 +3786,7 @@ class NPCAvatarPresenter
     private void OnReceiveTweetUI(MysekaiEventDataBase obj)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3794,9 +3794,9 @@ class NPCAvatarPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
+    B26:
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCAvatarPresenter.<>c__DisplayClass98_0>(/* … */);
+        CallConstructor<Mysekai.NPCAvatarPresenter.<>c__DisplayClass101_0>(/* … */);
         if (x20 == 0) goto B23;
         if (x22 == 0) goto B8;
         // cmp w11, w9
@@ -5238,7 +5238,7 @@ class NPCAvatarPresenter
     private void TeleportToNearestMovablePosition()
     {
         // Generated implementations: 1, 140 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B55;
+        if ((w8 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5254,9 +5254,9 @@ class NPCAvatarPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B55:
+    B56:
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCAvatarPresenter.<>c__DisplayClass177_0>(/* … */);
+        CallConstructor<Mysekai.NPCAvatarPresenter.<>c__DisplayClass180_0>(/* … */);
         _ = Mysekai.Site.SiteManager.Instance;
         if (x8 == 0) goto B48;
         if (x8 == 0) goto B48;
@@ -7255,6 +7255,15 @@ class NPCAvatarPresenter
         return Result();
     }
 
+    public bool get_IsInFixtureTimeline()
+    {
+        if (x8 == 0) goto B2;
+        return Result();
+
+    B2:
+        UnresolvedCall();
+    }
+
     public bool get_IsTalking()
     {
         if (x8 == 0) goto B3;
@@ -7503,6 +7512,15 @@ class NPCAvatarPresenter
     private void set_IsEnableTalkIK(bool value)
     {
         return;
+    }
+
+    public void set_IsInFixtureTimeline(bool value)
+    {
+        if (x8 == 0) goto B2;
+        return;
+
+    B2:
+        UnresolvedCall();
     }
 
     private void set_Name(string value)

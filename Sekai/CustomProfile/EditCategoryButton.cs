@@ -28,7 +28,8 @@ class EditCategoryButton
 
     private string GetCategoryName(ContentCategoryType type)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -41,8 +42,8 @@ class EditCategoryButton
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w9, #8
+    B9:
+        // cmp w9, #9
         if (ArmCondition.HI) goto B5;
         if (w8 != 0) goto B6;
         goto B7;

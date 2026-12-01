@@ -51,16 +51,7 @@ class ScreenLayer
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         if (x0 == 0) goto B10;
         CallIndirect(x9);
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        if (w20 == 0) goto B17;
-        if (x0 == 0) goto B10;
-        UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
-        UnresolvedCall();
-
-    B17:
+        ScreenAlphaInOut.set_IncludeChild(/* … */);
         CallIndirect(x9);
         return Result();
 
@@ -333,21 +324,17 @@ class ScreenLayer
 
     public IEnumerator OnScreenLayerBoot(ScreenLayerData screenData, ScreenLayer.BootArgBase bootArg)
     {
-        // Generated implementations: 6, 544 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        // Generated implementations: 6, 540 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         UnresolvedCall();
-        CallConstructor<ScreenLayer.<OnScreenLayerBoot>d__46>(/* … */);
-        if (x22 == 0) goto B8;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         return Result();
-
-    B8:
-        UnresolvedCall();
     }
 
     public void OnScreenLayerExitScene()
@@ -357,19 +344,15 @@ class ScreenLayer
 
     public IEnumerator OnScreenLayerExitStart()
     {
-        // Generated implementations: 6, 416 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        // Generated implementations: 6, 404 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         UnresolvedCall();
-        CallConstructor<ScreenLayer.<OnScreenLayerExitStart>d__62>(/* … */);
-        if (x20 == 0) goto B8;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B8:
-        UnresolvedCall();
     }
 
     public void OnScreenLayerExited()

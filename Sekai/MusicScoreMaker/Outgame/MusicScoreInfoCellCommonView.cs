@@ -226,8 +226,12 @@ class MusicScoreInfoCellCommonView
         if (x0 == 0) goto B36;
         UIPartsMusicDifficultyClearStatus.Setup(/* … */);
         if (x8 == 0) goto B36;
+        if (x19 == 0) goto B36;
+        // cmp w8, #0
+        _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B36;
-        MusicScoreMaker.Outgame.Common.BookmarkTag.Initialize(/* … */);
+        UnityEngine.GameObject.SetActive(/* … */);
+        MusicScoreMaker.Outgame.Common.BookmarkTag.RestoreAnimatorState(/* … */);
         return;
 
     B23:
@@ -270,42 +274,10 @@ class MusicScoreInfoCellCommonView
 
     public void UpdateBookmarkState(bool isBookmarked)
     {
-        if (x19 == 0) goto B15;
-        if (w8 == 0) goto B6;
-        // cmp w1, #0
-        // cmp w8, w21
-        if (ArmCondition.EQ) goto B14;
-        if (w1 == 0) goto B10;
-        if ((w8 & (1UL << 0)) == 0) goto B11;
-        goto B12;
+        if (x0 == 0) goto B18;
+        TailCall(Sekai.MusicScoreMaker.Outgame.Common.BookmarkTag.UpdateBookmarkState);
 
-    B6:
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B15;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B9:
-        // cmp w20, #0
-        goto B13;
-
-    B10:
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-
-    B11:
-        UnresolvedCall();
-
-    B12:
-
-    B13:
-        MusicScoreMaker.Outgame.Common.BookmarkTag.PlayAnimation(/* … */);
-
-    B14:
-        return;
-
-    B15:
+    B18:
         UnresolvedCall();
     }
 

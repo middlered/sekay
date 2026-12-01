@@ -39,12 +39,15 @@ class NPCAvatarAIController
     {
         if (x1 == 0) goto B10;
         if (x8 == 0) goto B10;
-        // cmp w8, #4
-        if (ArmCondition.NE) goto B4;
+        if ((w9 & (1UL << 0)) != 0) goto B3;
+        if (x9 == 0) goto B10;
+        // cmp w9, #4
+        if (ArmCondition.NE) goto B11;
+
+    B3:
         return Result();
 
-    B4:
-        if (x8 == 0) goto B10;
+    B11:
         if ((w9 & (1UL << 0)) != 0) goto B12;
         if (x8 == 0) goto B10;
         if (x8 == 0) goto B12;
@@ -754,14 +757,14 @@ class NPCAvatarAIController
 
     public UniTaskVoid StartAIAsync(NPCBehaviourReferences reference, CancellationToken disposeCancellationToken)
     {
-        // Async MoveNext: 4128 bytes, 277 blocks, 119 conditional branches.
+        // Async MoveNext: 4136 bytes, 278 blocks, 120 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Mysekai.NPCAvatarAIController.DecideObjective x1
         // Async call: Sekai.Mysekai.NPCAvatarAIController.SetUp x1
         // Async call: Sekai.Mysekai.NPCAvatarAIModel.ForceUpdateTutorialRandomWalkObjective x1
         // Async call: Sekai.Mysekai.NPCAvatarModel.ForceUpdateObjective x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 2, 4140 bytes total.
+        // Generated implementations: 2, 4148 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

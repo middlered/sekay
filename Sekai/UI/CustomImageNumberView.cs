@@ -5,7 +5,7 @@ class CustomImageNumberView
 {
     public CustomImageNumberView()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.UI.NumberViewBase..ctor);
     }
 
     public override void Setup()

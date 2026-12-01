@@ -1021,7 +1021,7 @@ class ScreenLayerOtherProfileBase
 
     private void SetupGotoMysekaiButton()
     {
-        // Generated implementations: 3, 812 bytes total.
+        // Generated implementations: 3, 824 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

@@ -1588,10 +1588,11 @@ class ScreenLayerHome
 
     private UniTask InitComponentAsync()
     {
-        // Async MoveNext: 3864 bytes, 259 blocks, 106 conditional branches.
+        // Async MoveNext: 3872 bytes, 259 blocks, 106 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.AreaController.RefreshMemoryEffect x1
         // Async call: Sekai.AreaController.get_IsChangingArea x1
+        // Async call: Sekai.GoogleAchievementUtility.ReportAchievementsByUserRank x1
         // Async call: Sekai.Mysekai.HarvestUtility.ShowHarvestPointSummary x1
         // Async call: Sekai.Mysekai.MysekaiUtility.ShowPlayerRankUpDialogIfNeededAsync x1
         // Async call: Sekai.OutGameController.PlayBgm x1
@@ -1604,7 +1605,7 @@ class ScreenLayerHome
         // Async call: Sekai.TimeUtility.IsDateChange x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 3, 4064 bytes total.
+        // Generated implementations: 3, 4072 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1991,8 +1992,9 @@ class ScreenLayerHome
 
     public void OnClickJoinMysekai()
     {
-        // Generated implementations: 2, 224 bytes total.
+        // Generated implementations: 3, 232 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2009,10 +2011,12 @@ class ScreenLayerHome
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (w8 != 0) goto B6;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B6:
+    B11:
         Mysekai.MysekaiUtility.JoinSelectMysekai(/* … */);
         TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
 

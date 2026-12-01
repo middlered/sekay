@@ -112,7 +112,7 @@ class BinaryTree<__Il2CppFullySharedGenericType>
         UnresolvedCall();
     }
 
-    Sekai_BinaryTreeNode_T__o* Sekai_BinaryTree___Il2CppFullySharedGenericType___Find (Sekai_BinaryTree_T__o* __this, Sekai_BinaryTreeNode_T__o* parent, Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o value, const MethodInfo_47951A8* method) // Native signature
+    Sekai_BinaryTreeNode_T__o* Sekai_BinaryTree___Il2CppFullySharedGenericType___Find (Sekai_BinaryTree_T__o* __this, Sekai_BinaryTreeNode_T__o* parent, Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o value, const MethodInfo_4797DF0* method) // Native signature
     {
         if ((w9 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -168,7 +168,7 @@ class BinaryTree<__Il2CppFullySharedGenericType>
         UnresolvedCall();
     }
 
-    Sekai_BinaryTreeNode_T__o* Sekai_BinaryTree___Il2CppFullySharedGenericType___Find (Sekai_BinaryTree_T__o* __this, Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o value, const MethodInfo_479498C* method) // Native signature
+    Sekai_BinaryTreeNode_T__o* Sekai_BinaryTree___Il2CppFullySharedGenericType___Find (Sekai_BinaryTree_T__o* __this, Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o value, const MethodInfo_47975D4* method) // Native signature
     {
         // cmp w8, #0
         UnresolvedCall();
@@ -197,7 +197,7 @@ class BinaryTree<__Il2CppFullySharedGenericType>
         UnresolvedCall();
     }
 
-    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_BinaryTree___Il2CppFullySharedGenericType___GetMinValue (Sekai_BinaryTree_T__o* __this, Sekai_BinaryTreeNode_T__o* node, const MethodInfo_4795440* method) // Native signature
+    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_BinaryTree___Il2CppFullySharedGenericType___GetMinValue (Sekai_BinaryTree_T__o* __this, Sekai_BinaryTreeNode_T__o* node, const MethodInfo_4798088* method) // Native signature
     {
         if (x1 == 0) goto B8;
         UnresolvedCall();
@@ -235,7 +235,7 @@ class BinaryTree<__Il2CppFullySharedGenericType>
         UnresolvedCall();
     }
 
-    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_BinaryTree___Il2CppFullySharedGenericType___GetMinValue (Sekai_BinaryTree_T__o* __this, const MethodInfo_4794ACC* method) // Native signature
+    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_BinaryTree___Il2CppFullySharedGenericType___GetMinValue (Sekai_BinaryTree_T__o* __this, const MethodInfo_4797714* method) // Native signature
     {
         BinaryTree<__Il2CppFullySharedGenericType>.GetMinValue(/* … */);
         UnresolvedCall();
@@ -247,7 +247,7 @@ class BinaryTree<__Il2CppFullySharedGenericType>
         UnresolvedCall();
     }
 
-    System_Collections_Generic_List_BinaryTreeNode_T___o* Sekai_BinaryTree___Il2CppFullySharedGenericType___GetTraversalNodes (Sekai_BinaryTree_T__o* __this, const MethodInfo_4794B68* method) // Native signature
+    System_Collections_Generic_List_BinaryTreeNode_T___o* Sekai_BinaryTree___Il2CppFullySharedGenericType___GetTraversalNodes (Sekai_BinaryTree_T__o* __this, const MethodInfo_47977B0* method) // Native signature
     {
         if (x8 == 0) goto B4;
         if ((w8 & (1UL << 0)) != 0) goto B3;
@@ -263,7 +263,7 @@ class BinaryTree<__Il2CppFullySharedGenericType>
         return Result();
     }
 
-    void Sekai_BinaryTree___Il2CppFullySharedGenericType___GetTraversalNodes (Sekai_BinaryTree_T__o* __this, Sekai_BinaryTreeNode_T__o* node, System_Collections_Generic_List_BinaryTreeNode_T___o** list, const MethodInfo_4795648* method) // Native signature
+    void Sekai_BinaryTree___Il2CppFullySharedGenericType___GetTraversalNodes (Sekai_BinaryTree_T__o* __this, Sekai_BinaryTreeNode_T__o* node, System_Collections_Generic_List_BinaryTreeNode_T___o** list, const MethodInfo_4798290* method) // Native signature
     {
         if (x1 == 0) goto B5;
 
@@ -283,7 +283,7 @@ class BinaryTree<__Il2CppFullySharedGenericType>
         UnresolvedCall();
     }
 
-    Sekai_BinaryTreeNode_T__o* Sekai_BinaryTree___Il2CppFullySharedGenericType___Remove (Sekai_BinaryTree_T__o* __this, Sekai_BinaryTreeNode_T__o* parent, Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o value, const MethodInfo_4794C14* method) // Native signature
+    Sekai_BinaryTreeNode_T__o* Sekai_BinaryTree___Il2CppFullySharedGenericType___Remove (Sekai_BinaryTree_T__o* __this, Sekai_BinaryTreeNode_T__o* parent, Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o value, const MethodInfo_479785C* method) // Native signature
     {
         if ((w9 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -394,7 +394,7 @@ class BinaryTree<__Il2CppFullySharedGenericType>
         UnresolvedCall();
     }
 
-    bool Sekai_BinaryTree___Il2CppFullySharedGenericType___Remove (Sekai_BinaryTree_T__o* __this, Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o value, const MethodInfo_4794798* method) // Native signature
+    bool Sekai_BinaryTree___Il2CppFullySharedGenericType___Remove (Sekai_BinaryTree_T__o* __this, Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o value, const MethodInfo_47973E0* method) // Native signature
     {
         // cmp w8, #0
         UnresolvedCall();

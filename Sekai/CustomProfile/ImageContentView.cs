@@ -81,7 +81,7 @@ class ImageContentView
 
     public override bool get_Duplicatable()
     {
-        // cmp w8, #0xc
+        // cmp w8, #0xe
         return Result();
     }
 

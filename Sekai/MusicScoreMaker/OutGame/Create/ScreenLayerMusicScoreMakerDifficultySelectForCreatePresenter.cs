@@ -20,16 +20,16 @@ class ScreenLayerMusicScoreMakerDifficultySelectForCreatePresenter
     private void OnDecide(MusicDifficulty difficulty)
     {
         // Generated implementations: 2, 192 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicScoreMaker.OutGame.Create.ScreenLayerMusicScoreMakerDifficultySelectForCreatePresenter.<>c__DisplayClass3_0>(/* … */);
         if (x8 == 0) goto B7;
         MusicScoreMaker.OutGame.MusicScoreMakerUtility.RequestTransitionToInGame(/* … */);
         if (x19 == 0) goto B7;
@@ -57,13 +57,13 @@ class ScreenLayerMusicScoreMakerDifficultySelectForCreatePresenter
     B2:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B4:
+    B11:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicScoreMaker.OutGame.Create.ScreenLayerMusicScoreMakerDifficultySelectForCreateViewData>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B10;

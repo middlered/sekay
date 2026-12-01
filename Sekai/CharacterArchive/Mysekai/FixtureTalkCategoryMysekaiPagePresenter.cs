@@ -5,10 +5,10 @@ class FixtureTalkCategoryMysekaiPagePresenter
 {
     public FixtureTalkCategoryMysekaiPagePresenter(FixtureTalkCategoryMysekaiPageView view, int pageCharacterId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -148,32 +148,22 @@ class FixtureTalkCategoryMysekaiPagePresenter
         if (x0 == 0) goto B15;
         CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageModel.GetCellData(/* … */);
         if (x0 == 0) goto B8;
-        if (x8 == 0) goto B15;
-        if (w9 == 0) goto B16;
-        if (x8 == 0) goto B15;
+        _ = CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageCellData.MainFixture;
+        if (x0 == 0) goto B15;
         // cmp w8, #5
-        if (ArmCondition.NE) goto B21;
+        if (ArmCondition.NE) goto B24;
 
     B8:
         return;
 
-    B21:
+    B24:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;
         SoundManager.PlaySE(/* … */);
-        if (x8 == 0) goto B13;
-        if (w9 == 0) goto B16;
-        goto B14;
-
-    B13:
-
-    B14:
+        _ = CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageCellData.MainFixture;
         TailCall(Sekai.Mysekai.FixtureDescriptionDialog.Show);
 
     B15:
-        UnresolvedCall();
-
-    B16:
         UnresolvedCall();
     }
 
@@ -182,28 +172,12 @@ class FixtureTalkCategoryMysekaiPagePresenter
         if (x1 == 0) goto B10;
         if (x0 == 0) goto B10;
         CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageModel.SetFilterData(/* … */);
-        if (x8 == 0) goto B10;
-        if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
-
-    B5:
-        PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 == 0) goto B9;
-
-    B6:
+        if (x0 == 0) goto B10;
+        CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageModel.SaveSortFilterData(/* … */);
+        if (x19 == 0) goto B15;
         TailJumpIndirect(x2);
 
-    B7:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B5;
-
-    B8:
-        UnresolvedCall();
-        PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 != 0) goto B6;
-
-    B9:
+    B15:
         return;
 
     B10:
@@ -214,21 +188,8 @@ class FixtureTalkCategoryMysekaiPagePresenter
     {
         if (x0 == 0) goto B7;
         CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageModel.SetSortOrder(/* … */);
-        if (x8 == 0) goto B7;
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
-
-    B4:
-        TailCall(Sekai.PersistentDataUtility.Save<__Il2CppFullySharedGenericType>);
-
-    B5:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B4;
-
-    B6:
-        UnresolvedCall();
-        TailCall(Sekai.PersistentDataUtility.Save<__Il2CppFullySharedGenericType>);
+        if (x0 == 0) goto B7;
+        TailCall(Sekai.CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageModel.SaveSortFilterData);
 
     B7:
         UnresolvedCall();
@@ -236,7 +197,7 @@ class FixtureTalkCategoryMysekaiPagePresenter
 
     public void OpenFilerDialog(Action onDecideFilter)
     {
-        // Generated implementations: 1, 32 bytes total.
+        // Generated implementations: 1, 116 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -257,20 +218,13 @@ class FixtureTalkCategoryMysekaiPagePresenter
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B14;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
-        if (x22 == 0) goto B14;
-        if ((w8 & (1UL << 0)) != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
-        if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        _ = CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageModel.CurrentSortFilterData;
         if (x8 == 0) goto B14;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B14;
-        CharacterArchive.CharacterArchiveMysekaiTalkFilterDialog.Setup(/* … */);
-        return;
+        TailCall(Sekai.CharacterArchive.CharacterArchiveMysekaiTalkFilterDialog.Setup);
 
     B14:
         UnresolvedCall();
@@ -303,21 +257,8 @@ class FixtureTalkCategoryMysekaiPagePresenter
     {
         if (x0 == 0) goto B7;
         CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageModel.SetUnitType(/* … */);
-        if (x8 == 0) goto B7;
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
-
-    B4:
-        TailCall(Sekai.PersistentDataUtility.Save<__Il2CppFullySharedGenericType>);
-
-    B5:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B4;
-
-    B6:
-        UnresolvedCall();
-        TailCall(Sekai.PersistentDataUtility.Save<__Il2CppFullySharedGenericType>);
+        if (x0 == 0) goto B7;
+        TailCall(Sekai.CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageModel.SaveSortFilterData);
 
     B7:
         UnresolvedCall();
@@ -325,17 +266,10 @@ class FixtureTalkCategoryMysekaiPagePresenter
 
     public void SetTalkData(IReadOnlyList<CharacterArchiveMysekaiCharacterTalkData> characterTalks, IReadOnlyDictionary<int, Character2DModel> character2Ds)
     {
-        if (x19 == 0) goto B2;
-        CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageModel.CreateCellDataArray(/* … */);
-        UnresolvedCall();
-        CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageModel.CreateFilteredViewDataList(/* … */);
-        CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageModel.CreateSortedViewDataList(/* … */);
-        UnresolvedCall();
-        CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageModel.GetPageCount(/* … */);
-        CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageModel.GetCellDataList(/* … */);
-        TailCall(Unresolved);
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageModel.SetTalkDataList);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -447,7 +381,7 @@ class FixtureTalkCategoryMysekaiPagePresenter
 
     public IEnumerator UpdateCells(CharacterArchivePageBase page, int pageIndex)
     {
-        // Generated implementations: 6, 1032 bytes total.
+        // Generated implementations: 6, 1012 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -547,37 +481,30 @@ class FixtureTalkCategoryMysekaiPagePresenter
         TailCall(CP.LogUtility.LogError);
 
     B29:
-        if (x0 != 0) goto B31;
+        if (x0 != 0) goto B38;
 
     B30:
         UnresolvedCall();
 
-    B31:
+    B38:
         CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageModel.GetCellData(/* … */);
         UnresolvedCall();
     }
 
     public void UpdatePageIndex(int pageIndex)
     {
-        if (x19 == 0) goto B2;
-        CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageModel.GetCellDataList(/* … */);
-        TailCall(Unresolved);
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageModel.UpdatePage);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public UnitType get_CurrentFilterUnitType()
     {
-        if (x19 == 0) goto B7;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
-
-    B3:
-        if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B7;
+        _ = CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageModel.CurrentSortFilterData;
+        if (x0 == 0) goto B7;
         return Result();
 
     B7:
@@ -586,43 +513,19 @@ class FixtureTalkCategoryMysekaiPagePresenter
 
     public bool get_ExistsViewData()
     {
-        if (x19 == 0) goto B11;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
+        if (x0 == 0) goto B14;
+        TailCall(Sekai.CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageModel.get_ExistsViewData);
 
-    B3:
-        if (x19 == 0) goto B11;
-        if (x9 == 0) goto B8;
-
-    B6:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
-        if (ArmCondition.NE) goto B6;
-
-    B8:
-        UnresolvedCall();
-        goto B10;
-
-    B9:
-
-    B10:
-        CallIndirect(x8);
-        // cmp w0, #0
-        return Result();
-
-    B11:
+    B14:
         UnresolvedCall();
     }
 
     public bool get_IsEnabledUnitFilter()
     {
-        if (x8 == 0) goto B3;
-        if (x0 == 0) goto B3;
-        _ = MasterGameCharacter.SupportUnitType;
-        // cmp w0, #1
-        return Result();
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageModel.get_IsEnabledUnitFilter);
 
-    B3:
+    B5:
         UnresolvedCall();
     }
 

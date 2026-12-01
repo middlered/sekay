@@ -5,6 +5,14 @@ class CustomProfileSelectBackgroundSubWindow
 {
     public CustomProfileSelectBackgroundSubWindow()
     {
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B3:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
         TailCall(Sekai.SubWindowDialog..ctor);
     }
 
@@ -63,18 +71,44 @@ class CustomProfileSelectBackgroundSubWindow
         UnresolvedCall();
     }
 
-    private void OnToggleChange(int index, bool resetScroll)
+    private void OnToggleChange(int index)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
+
+    B12:
+        if (x22 != 0) goto B16;
+        goto B9;
+
+    B14:
         UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+
+    B15:
+        UnresolvedCall();
+        if (x22 == 0) goto B9;
+
+    B16:
+        FixedSizeReuseScroller.GetScrollPosition(/* … */);
+        if (x21 == 0) goto B9;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        if (x0 == 0) goto B9;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B9;
+        if (x21 == 0) goto B9;
+        FixedSizeReuseScroller.Refresh(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
         if (x0 == 0) goto B9;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B9;
-        if (x22 == 0) goto B9;
-        FixedSizeReuseScroller.Refresh(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w0 == 0) goto B24;
+        if (x20 == 0) goto B9;
+        FixedSizeReuseScroller.SetScrollPosition(/* … */);
+
+    B24:
         if (x0 == 0) goto B9;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B9;
@@ -156,7 +190,7 @@ class CustomProfileSelectBackgroundSubWindow
 
     public override void Setup(CustomProfileSubWindowData data)
     {
-        // Generated implementations: 2, 48 bytes total.
+        // Generated implementations: 2, 44 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -199,10 +233,10 @@ class CustomProfileSelectBackgroundSubWindow
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B138;
         UnresolvedCall();
 
-    B4:
+    B138:
         CustomProfile.CustomProfileUtility.GetAllGeneralBackgroundMasterData(/* … */);
         if (x22 == 0) goto B93;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);

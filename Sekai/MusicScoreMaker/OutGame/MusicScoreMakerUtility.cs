@@ -157,8 +157,7 @@ class MusicScoreMakerUtility
     B20:
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         if (x0 == 0) goto B22;
-        if (x0 == 0) goto B22;
-        TailJumpIndirect(x3);
+        TailCall(Sekai.MusicScoreMaker.OutGame.MusicScoreMakerMusicScoreIdCopyCompleteSubWindowDialog.Setup);
 
     B22:
         UnresolvedCall();

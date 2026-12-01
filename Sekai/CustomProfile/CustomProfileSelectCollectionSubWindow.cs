@@ -5,10 +5,18 @@ class CustomProfileSelectCollectionSubWindow
 {
     public CustomProfileSelectCollectionSubWindow()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B5:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         TailCall(Sekai.SubWindowDialog..ctor);
     }
@@ -101,15 +109,15 @@ class CustomProfileSelectCollectionSubWindow
     B13:
         if (w8 == 0) goto B25;
 
-    B14:
+    B27:
         CustomProfile.CustomProfileUtility.OpenSelectOmikujiDaialog(/* … */);
         return;
 
     B15:
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B17:
+    B28:
         CustomProfile.CustomProfileUtility.OpenCollectionUseLimitDialog(/* … */);
         return;
 
@@ -133,11 +141,11 @@ class CustomProfileSelectCollectionSubWindow
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B27;
 
     B25:
         UnresolvedCall();
-        goto B14;
+        goto B27;
 
     B26:
         UnresolvedCall();
@@ -255,10 +263,10 @@ class CustomProfileSelectCollectionSubWindow
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B32;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w9 != 0) goto B35;
+        if (w9 != 0) goto B36;
         UnresolvedCall();
 
-    B35:
+    B36:
         CustomProfile.CustomProfileUtility.GetValidateRemainCollectionResources(/* … */);
         UnresolvedCall();
         CustomProfile.CustomProfileUtility.GetAllCollectionMasterData(/* … */);

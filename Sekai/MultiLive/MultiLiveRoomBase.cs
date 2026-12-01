@@ -435,37 +435,29 @@ class MultiLiveRoomBase
 
     private IEnumerator ExecuteCountDown(float initializeSec)
     {
-        // Generated implementations: 6, 508 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 6, 532 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<MultiLive.MultiLiveRoomBase.<ExecuteCountDown>d__195>(/* … */);
-        if (x20 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     private IEnumerator ExecuteDisconnectCountDown(float initializeSec, Action onFinish)
     {
-        // Generated implementations: 6, 540 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 6, 788 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<MultiLive.MultiLiveRoomBase.<ExecuteDisconnectCountDown>d__161>(/* … */);
-        if (x21 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     public CustomRoomSettingData GetCustomRoomSettingData()
@@ -912,16 +904,16 @@ class MultiLiveRoomBase
     public PlayerInfo GetPlayerInfo(string userId)
     {
         // Generated implementations: 1, 20 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<MultiLive.MultiLiveRoomBase.<>c__DisplayClass147_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B7;
         UnresolvedCall();
         if (x22 == 0) goto B7;
@@ -938,7 +930,7 @@ class MultiLiveRoomBase
         UnresolvedCall();
     }
 
-    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_MultiLive_MultiLiveRoomBase__GetPlayerProperty___Il2CppFullySharedGenericType_ (Sekai_MultiLive_MultiLiveRoomBase_o* __this, CP_Realtime_Player_o* player, System_String_o* key, const MethodInfo_45DE314* method) // Native signature
+    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_MultiLive_MultiLiveRoomBase__GetPlayerProperty___Il2CppFullySharedGenericType_ (Sekai_MultiLive_MultiLiveRoomBase_o* __this, CP_Realtime_Player_o* player, System_String_o* key, const MethodInfo_45E0F5C* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -981,7 +973,7 @@ class MultiLiveRoomBase
         UnresolvedCall();
     }
 
-    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_MultiLive_MultiLiveRoomBase__GetPlayerProperty___Il2CppFullySharedGenericType_ (Sekai_MultiLive_MultiLiveRoomBase_o* __this, System_String_o* userId, System_String_o* key, const MethodInfo_45DE4AC* method) // Native signature
+    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_MultiLive_MultiLiveRoomBase__GetPlayerProperty___Il2CppFullySharedGenericType_ (Sekai_MultiLive_MultiLiveRoomBase_o* __this, System_String_o* userId, System_String_o* key, const MethodInfo_45E10F4* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -1265,7 +1257,7 @@ class MultiLiveRoomBase
 
     public override void Initialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1276,11 +1268,11 @@ class MultiLiveRoomBase
         UnresolvedCall();
         UnresolvedCall();
 
-    B4:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MultiLive.MultiLiveRoomBase.CountDownInfo>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         CP.Realtime.Room.Initialize(/* … */);
         UnresolvedCall();
@@ -2577,9 +2569,7 @@ class MultiLiveRoomBase
     B7:
         CP.Realtime.Room.IsValid(/* … */);
         if (w0 != 0) goto B13;
-
-    B32:
-        return;
+        goto B42;
 
     B28:
         UnresolvedCall();
@@ -2598,13 +2588,13 @@ class MultiLiveRoomBase
     B12:
         UnresolvedCall();
         CP.Realtime.Room.IsValid(/* … */);
-        if (w0 == 0) goto B32;
+        if (w0 == 0) goto B42;
 
     B13:
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B25;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B32;
+        if (ArmCondition.NE) goto B42;
         if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
@@ -2613,19 +2603,20 @@ class MultiLiveRoomBase
         if (x0 == 0) goto B25;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B32;
+        if (ArmCondition.EQ) goto B42;
         if (x8 == 0) goto B25;
-        if ((w8 & (1UL << 0)) != 0) goto B34;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
 
-    B34:
+    B40:
         UnresolvedCall();
-        CallConstructor<MultiLive.MultiLiveRoomBase.<ExecuteCountDown>d__195>(/* … */);
-        if (x20 == 0) goto B25;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B25;
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
+
+    B42:
         return;
 
     B25:
@@ -2671,13 +2662,12 @@ class MultiLiveRoomBase
         if (w0 == 0) goto B19;
 
     B11:
-        if ((w8 & (1UL << 0)) != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
-    B31:
+    B33:
         UnresolvedCall();
-        CallConstructor<MultiLive.MultiLiveRoomBase.<ExecuteDisconnectCountDown>d__161>(/* … */);
-        if (x21 == 0) goto B20;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2721,41 +2711,38 @@ class MultiLiveRoomBase
         if (x0 == 0) goto B12;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         // cmp w8, #1
-        if (ArmCondition.NE) goto B14;
+        if (ArmCondition.NE) goto B23;
         _ = MultiLive.MultiLiveRoomBase.IsPrivateRoomPublished;
-        if ((w0 & (1UL << 0)) == 0) goto B18;
+        if ((w0 & (1UL << 0)) == 0) goto B26;
 
-    B14:
+    B23:
         CP.SystemUtility.StopCoroutine(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B15:
+    B24:
         UnresolvedCall();
-        CallConstructor<MultiLive.MultiLiveRoomBase.<WaitMatchingBackgroundProcess>d__192>(/* … */);
-        if (x22 == 0) goto B12;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 != 0) goto B21;
-        goto B12;
+        if (x0 == 0) goto B12;
 
-    B18:
+    B25:
+        UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
+        return;
+
+    B26:
         CP.SystemUtility.StopCoroutine(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
-    B19:
+    B27:
         UnresolvedCall();
-        CallConstructor<MultiLive.MultiLiveRoomBase.<WaitMatchingBackgroundProcessPrivateRoom>d__193>(/* … */);
-        if (x22 == 0) goto B12;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B12;
-
-    B21:
-        UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
-        return;
+        if (x0 != 0) goto B25;
 
     B12:
         UnresolvedCall();
@@ -2958,54 +2945,42 @@ class MultiLiveRoomBase
 
     private IEnumerator WaitMatchingBackgroundProcess(int executeRoomStep, Action freematchRegisterMatchmake)
     {
-        // Generated implementations: 6, 868 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 6, 1052 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<MultiLive.MultiLiveRoomBase.<WaitMatchingBackgroundProcess>d__192>(/* … */);
-        if (x21 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     private IEnumerator WaitMatchingBackgroundProcessPrivateRoom(int executeRoomStep)
     {
-        // Generated implementations: 6, 288 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 6, 400 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<MultiLive.MultiLiveRoomBase.<WaitMatchingBackgroundProcessPrivateRoom>d__193>(/* … */);
-        if (x21 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     protected IEnumerator WaitRoomStep(int roomStep, Action onFinished)
     {
-        // Generated implementations: 6, 268 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 6, 384 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<MultiLive.MultiLiveRoomBase.<WaitRoomStep>d__188>(/* … */);
-        if (x22 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     public MultiLivePlayableCustomMusicScoresModel get_AllPlayersPlayableCustomMusicScores()

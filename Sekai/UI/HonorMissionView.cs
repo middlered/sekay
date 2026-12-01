@@ -161,7 +161,7 @@ class HonorMissionView
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B251;
         UnresolvedCall();
-        CallConstructor<UI.HonorMissionView.<>c__DisplayClass9_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B130;
         if (x9 == 0) goto B51;
 
@@ -286,7 +286,7 @@ class HonorMissionView
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B115;
         UnresolvedCall();
-        CallConstructor<UI.HonorMissionView.<>c__DisplayClass9_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B133;
         if (x9 == 0) goto B103;
 
@@ -830,7 +830,7 @@ class HonorMissionView
     private void SortHonorMission()
     {
         // Generated implementations: 2, 196 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -842,9 +842,9 @@ class HonorMissionView
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
-        CallConstructor<UI.HonorMissionView.<>c__DisplayClass10_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B13;
         MasterDataManager.GetMasterHonorMissionTypeOrders(/* … */);

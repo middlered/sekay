@@ -1101,5 +1101,10 @@ class ScenarioUtility
         UnresolvedCall();
     }
 
+    public static bool get_IsMemoryLeakFixEnabled()
+    {
+        TailCall(Sekai.ClientConfig.Scenario.get_IsMemoryLeakFixEnabled);
+    }
+
     // Generated implementations without a unique parent method: 33.
 }

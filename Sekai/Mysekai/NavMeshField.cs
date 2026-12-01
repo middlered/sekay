@@ -12,10 +12,9 @@ class NavMeshField
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
-    public void Initialize(MysekaiSiteType siteType, NavMeshData navMeshData, float x, float y, float z, Action onCompletedRebuildNavMesh)
+    public void Initialize(MysekaiSiteType siteType, float width, float height, float depth, Action onCompletedRebuildNavMesh)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -24,35 +23,30 @@ class NavMeshField
 
     B2:
         CP.GameObjectUtility.IsNull<object>(/* … */);
-        if (w0 == 0) goto B5;
+        if (w0 == 0) goto B46;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B33;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         UnresolvedCall();
 
-    B5:
-        // cmp w23, #4
+    B46:
+        // cmp w22, #4
         if (ArmCondition.LO) goto B9;
-        if (ArmCondition.NE) goto B12;
+        // cmn w9, #5
+        if (ArmCondition.HS) goto B12;
         if (x8 == 0) goto B33;
-        goto B14;
+        goto B49;
 
     B9:
         if (x8 == 0) goto B33;
-        if (w8 != 0) goto B15;
-        goto B17;
+        _ = UnityEngine.Component.transform;
+        if ((w8 & (1UL << 0)) == 0) goto B36;
+        goto B37;
 
     B12:
         if (x8 == 0) goto B33;
 
-    B14:
-        if (w8 == 0) goto B17;
-
-    B15:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B18;
-
-    B35:
+    B49:
         _ = UnityEngine.Component.transform;
         if ((w8 & (1UL << 0)) != 0) goto B37;
 
@@ -77,22 +71,6 @@ class NavMeshField
         if (x23 == 0) goto B33;
         if (x8 == 0) goto B33;
         TailCall(Sekai.Mysekai.NavMeshField.SetUp);
-
-    B17:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B35;
-
-    B18:
-        if (x0 == 0) goto B33;
-        UnityEngine.AI.NavMeshSurface.RemoveData(/* … */);
-        if (x0 == 0) goto B33;
-        UnresolvedCall();
-        if (x0 == 0) goto B33;
-        UnityEngine.AI.NavMeshSurface.AddData(/* … */);
-        _ = UnityEngine.Component.transform;
-        if ((w8 & (1UL << 0)) == 0) goto B36;
-        goto B37;
 
     B33:
         UnresolvedCall();
@@ -199,7 +177,8 @@ class NavMeshField
     {
         // cmp w0, #4
         if (ArmCondition.LO) goto B4;
-        if (ArmCondition.NE) goto B6;
+        // cmn w8, #5
+        if (ArmCondition.HS) goto B6;
         if (x1 == 0) goto B8;
         return;
 
@@ -227,15 +206,18 @@ class NavMeshField
         if (x0 == 0) goto B8;
         // cmp w8, #4
         if (ArmCondition.LO) goto B10;
-        if (ArmCondition.NE) goto B8;
-        if (x19 == 0) goto B12;
-        return;
+        // cmn w8, #5
+        if (ArmCondition.HS) goto B14;
 
     B8:
         if (x19 == 0) goto B12;
         return;
 
     B10:
+        if (x19 == 0) goto B12;
+        return;
+
+    B14:
         if (x19 == 0) goto B12;
         return;
 
@@ -290,7 +272,7 @@ class NavMeshField
         UnresolvedCall();
     }
 
-    public void SetUp(float x, float y, float z, Action onCompleted)
+    public void SetUp(float width, float height, float depth, Action onCompleted)
     {
         // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;

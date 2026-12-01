@@ -111,16 +111,50 @@ class ResultCharacter3D
 
     private void OnFinishedVoice()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        if (x8 == 0) goto B15;
+
+    B7:
+        if ((w8 & (1UL << 0)) == 0) goto B16;
+
+    B8:
+        if (w8 == 0) goto B17;
+
+    B9:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
+    B10:
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        CP.LogUtility.WriteLog(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B18;
         SoundManager.UnloadSoundBundle(/* … */);
         return;
 
-    B4:
+    B14:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 != 0) goto B7;
+
+    B15:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+
+    B16:
+        UnresolvedCall();
+        if (w8 != 0) goto B9;
+
+    B17:
+        UnresolvedCall();
+        goto B9;
+
+    B18:
         UnresolvedCall();
     }
 
@@ -148,6 +182,9 @@ class ResultCharacter3D
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x8 == 0) goto B12;
@@ -160,17 +197,33 @@ class ResultCharacter3D
 
     B6:
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B8;
+        if ((w0 & (1UL << 0)) == 0) goto B26;
 
     B7:
         return;
 
-    B8:
+    B26:
+        UnresolvedCall();
         if (x0 == 0) goto B13;
+        _ = MasterLiveClearVoiceModel.VoiceFileName;
+        if (x20 == 0) goto B14;
+        if (x0 == 0) goto B30;
+        UnresolvedCall();
+        if (x0 == 0) goto B37;
+
+    B30:
+        if (w8 == 0) goto B34;
+        UnresolvedCall();
+        if (w8 != 0) goto B33;
+        UnresolvedCall();
+
+    B33:
+        CP.LogUtility.WriteLog(/* … */);
+        if (x0 == 0) goto B35;
         _ = MasterLiveClearVoiceModel.VoiceFileName;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B14;
+        if (x20 == 0) goto B36;
         UIParts3DCharacterViewer.PlaySystemVoice(/* … */);
 
     B11:
@@ -186,6 +239,26 @@ class ResultCharacter3D
     B14:
         UnresolvedCall();
         goto B23;
+
+    B34:
+        UnresolvedCall();
+        goto B23;
+
+    B35:
+        UnresolvedCall();
+        goto B23;
+
+    B36:
+        UnresolvedCall();
+        goto B23;
+
+    B37:
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B23;
+        goto B17;
+        goto B17;
+        goto B17;
         goto B17;
         goto B17;
 

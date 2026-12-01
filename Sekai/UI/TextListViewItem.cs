@@ -5,7 +5,7 @@ class TextListViewItem
 {
     public TextListViewItem()
     {
-        TailCall(Sekai.UI.ListViewItem..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public override void SetData(int index)

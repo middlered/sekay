@@ -34,9 +34,8 @@ class PracticeResultEffectBase
 
     public virtual UniTask Play()
     {
-        // Async MoveNext: 968 bytes, 62 blocks, 26 conditional branches.
-        // Async call: Sekai.PracticeResultEffectBase.PlayAnimator x1
-        // Generated implementations: 2, 980 bytes total.
+        // Async MoveNext: 1076 bytes, 64 blocks, 27 conditional branches.
+        // Generated implementations: 2, 1088 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

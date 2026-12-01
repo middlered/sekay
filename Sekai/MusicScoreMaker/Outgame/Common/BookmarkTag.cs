@@ -36,18 +36,11 @@ class BookmarkTag
 
     public void Initialize(bool isBookmarked)
     {
+        // cmp w1, #0
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B5;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x19 == 0) goto B5;
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B4:
-        // cmp w20, #0
-        MusicScoreMaker.Outgame.Common.BookmarkTag.PlayAnimation(/* … */);
-        return;
+        TailCall(Sekai.MusicScoreMaker.Outgame.Common.BookmarkTag.RestoreAnimatorState);
 
     B5:
         UnresolvedCall();
@@ -55,17 +48,7 @@ class BookmarkTag
 
     private void OnEnable()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
-        if (w8 == 0) goto B4;
-        // cmp w8, #2
-        TailCall(Sekai.MusicScoreMaker.Outgame.Common.BookmarkTag.PlayAnimation);
-
-    B4:
-        return;
+        TailCall(Sekai.MusicScoreMaker.Outgame.Common.BookmarkTag.RestoreAnimatorState);
     }
 
     public void PlayActivatingAnimation()
@@ -120,23 +103,62 @@ class BookmarkTag
         TailCall(Sekai.MusicScoreMaker.Outgame.Common.BookmarkTag.PlayAnimation);
     }
 
-    public void UpdateBookmarkState(bool isBookmarked)
+    private void RestoreAnimatorState()
     {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
-        // cmp w1, #0
-        // cmp w8, w20
-        if (ArmCondition.EQ) goto B9;
-        if (w1 == 0) goto B6;
-        if ((w8 & (1UL << 0)) == 0) goto B7;
-        goto B8;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B10;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
 
     B5:
-        TailCall(Sekai.MusicScoreMaker.Outgame.Common.BookmarkTag.Initialize);
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B10;
+
+    B6:
+        if (w8 == 0) goto B10;
+        if (x0 == 0) goto B11;
+        // cmp w8, #2
+        UnityEngine.Animator.Play(/* … */);
+        if (x0 == 0) goto B11;
+        TailCall(UnityEngine.Animator.Update);
+
+    B10:
+        return;
+
+    B11:
+        UnresolvedCall();
+    }
+
+    public void UpdateBookmarkState(bool isBookmarked)
+    {
+        // cmp w1, #0
+        if (w8 == 0) goto B12;
+        // cmp w8, w21
+        if (ArmCondition.EQ) goto B9;
+        if (w1 == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        goto B8;
+
+    B12:
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B15;
+        UnityEngine.GameObject.SetActive(/* … */);
+        TailCall(Sekai.MusicScoreMaker.Outgame.Common.BookmarkTag.RestoreAnimatorState);
 
     B6:
         if ((w8 & (1UL << 0)) != 0) goto B8;
 
-    B7:
+    B14:
         UnresolvedCall();
 
     B8:
@@ -144,6 +166,9 @@ class BookmarkTag
 
     B9:
         return;
+
+    B15:
+        UnresolvedCall();
     }
 
     public BookmarkTag.BookmarkStatus get_CurrentStatus()

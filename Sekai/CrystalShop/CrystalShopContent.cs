@@ -1796,13 +1796,15 @@ class CrystalShopContent
 
     private void OnSelectCellTabList(CrystalShopContent.TabCellData data)
     {
-        // Async MoveNext: 2336 bytes, 137 blocks, 58 conditional branches.
+        // Async MoveNext: 2012 bytes, 131 blocks, 55 conditional branches.
         // Async call: Sekai.CrystalShop.CrystalShopContent.CheckReadHistory x1
+        // Async call: Sekai.CrystalShop.CrystalShopContent.Execute x2
+        // Async call: Sekai.CrystalShop.CrystalShopContent.ForceLoad x1
         // Async call: Sekai.CrystalShop.CrystalShopContent.IsProductUpdate x1
         // Async call: Sekai.CrystalShop.CrystalShopContent.SaveReadHistory x1
         // Async call: Sekai.CrystalShop.CrystalShopContent.SelectedViews x1
         // Async call: Sekai.CrystalShop.CrystalShopContent.UpdateTabReadHistory x1
-        // Generated implementations: 2, 2348 bytes total.
+        // Generated implementations: 2, 2024 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

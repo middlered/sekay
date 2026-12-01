@@ -5,17 +5,22 @@ class ScreenLayerMusicScoreMakerSearchModel
 {
     public ScreenLayerMusicScoreMakerSearchModel()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B11:
         CallConstructor<System.Object>(/* … */);
         UnityEngine.Resources.Load<object>(/* … */);
         UnresolvedCall();
+        if (x20 == 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
         if (x0 == 0) goto B8;
-        MusicScoreMaker.OutGame.Search.MusicScoreMakerSearchConfig.GetCategoryInfoArray(/* … */);
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B8;
         return Result();
@@ -26,10 +31,15 @@ class ScreenLayerMusicScoreMakerSearchModel
 
     public MusicScoreMakerSearchConfig.CategoryInfo[] GetCategoryInfoArray()
     {
-        if (x0 == 0) goto B7;
-        TailCall(Sekai.MusicScoreMaker.OutGame.Search.MusicScoreMakerSearchConfig.GetCategoryInfoArray);
+        if (x19 == 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
 
-    B7:
+    B3:
+        if (x0 == 0) goto B12;
+        TailCall(System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray);
+
+    B12:
         UnresolvedCall();
     }
 

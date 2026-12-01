@@ -19,7 +19,7 @@ class CharacterMissionDetailDialog
 
     public void SetTransition()
     {
-        // Generated implementations: 8, 1936 bytes total.
+        // Generated implementations: 8, 1948 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         UnresolvedCall();

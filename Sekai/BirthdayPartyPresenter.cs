@@ -785,6 +785,8 @@ class BirthdayPartyPresenter
     B2:
         if (x0 == 0) goto B26;
         _ = Mysekai.FixtureController.GlobalPosition;
+        if (x8 == 0) goto B26;
+        // cmp w8, #0x1f
         BirthdayPartyPresenter.GetFixtureAngle(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;

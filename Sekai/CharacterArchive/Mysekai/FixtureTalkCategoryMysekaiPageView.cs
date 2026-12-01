@@ -26,7 +26,7 @@ class FixtureTalkCategoryMysekaiPageView
 
     public void HideCells()
     {
-        // Generated implementations: 1, 92 bytes total.
+        // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -105,7 +105,7 @@ class FixtureTalkCategoryMysekaiPageView
 
     B9:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B21;
+        if (w0 == 0) goto B38;
 
     B10:
         if (x8 == 0) goto B32;
@@ -141,8 +141,8 @@ class FixtureTalkCategoryMysekaiPageView
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B10;
 
-    B21:
-        if (x22 == 0) goto B36;
+    B38:
+        if (x23 == 0) goto B36;
         // cmp w8, #1
         if (ArmCondition.LT) goto B31;
 
@@ -151,21 +151,18 @@ class FixtureTalkCategoryMysekaiPageView
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B36;
         UnresolvedCall();
-        // cmp x23, x8
+        // cmp x24, x8
         if (ArmCondition.HS) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x25 == 0) goto B36;
-        if (x0 == 0) goto B36;
-        UIPartsItemThumbnail.RegisterCallbackOnClickThumbnail(/* … */);
-        if (x0 == 0) goto B36;
-        Mysekai.UIPartsFixtureThumbnail.RegisterOnLongPress(/* … */);
+        if (x21 == 0) goto B36;
+        CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageCell.RegisterCallbackFixtureThumbnailButton(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x25 == 0) goto B36;
-        Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
-        // cmp x23, x8
+        if (x21 == 0) goto B36;
+        CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageCell.RegisterCallbackFixtureListButton(/* … */);
+        // cmp x24, x8
         if (ArmCondition.LT) goto B24;
 
     B31:

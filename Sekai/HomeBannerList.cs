@@ -174,7 +174,7 @@ class HomeBannerList
 
     public void OnClickCell(UserHomeBanner data)
     {
-        // Async MoveNext: 4444 bytes, 295 blocks, 98 conditional branches.
+        // Async MoveNext: 4448 bytes, 295 blocks, 98 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -202,7 +202,7 @@ class HomeBannerList
         // Async call: System.Action..ctor x3
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 5, 4940 bytes total.
+        // Generated implementations: 5, 4944 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

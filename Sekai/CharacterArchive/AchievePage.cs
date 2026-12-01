@@ -118,17 +118,21 @@ class AchievePage
 
     public IEnumerator Refresh(List<CharacterArchiveAchieveCell.ViewData> viewData, int index, Action<int, int> pageAction)
     {
-        // Generated implementations: 6, 936 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 932 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterArchive.AchievePage.<Refresh>d__23>(/* … */);
+        if (x23 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public void RegisterButtonActions(Action<int, int> pagePlusButtonAction, Action<int, int> pageExMissionButtonAction)

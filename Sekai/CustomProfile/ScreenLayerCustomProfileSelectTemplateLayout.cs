@@ -26,23 +26,12 @@ class ScreenLayerCustomProfileSelectTemplateLayout
         if (x0 == 0) goto B12;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B12;
-        if (w8 == 0) goto B19;
-        if ((w8 & (1UL << 0)) != 0) goto B18;
-
-    B17:
+        if (w9 != 0) goto B24;
         UnresolvedCall();
 
-    B18:
-        UnresolvedCall();
-        CallConstructor<UnityEngine.Texture2D>(/* … */);
-        CP.Base64Utility.Decode(/* … */);
-        UnityEngine.ImageConversion.LoadImage(/* … */);
+    B24:
+        CustomProfile.CustomProfileUtility.DecodeCardTexture(/* … */);
         return Result();
-
-    B19:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B17;
-        goto B18;
 
     B12:
         UnresolvedCall();

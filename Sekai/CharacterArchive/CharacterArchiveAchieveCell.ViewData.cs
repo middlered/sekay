@@ -6,7 +6,7 @@ class CharacterArchiveAchieveCell.ViewData
     public ViewData(int characterId, CharacterMissionType missionType)
     {
         // Generated implementations: 4, 164 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B41;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -24,9 +24,9 @@ class CharacterArchiveAchieveCell.ViewData
         UnresolvedCall();
         UnresolvedCall();
 
-    B41:
+    B42:
         UnresolvedCall();
-        CallConstructor<CharacterArchive.CharacterArchiveAchieveCell.ViewData.<>c__DisplayClass32_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B28;
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -177,7 +177,7 @@ class CharacterArchiveAchieveCell.ViewData
     private static CharacterMissionType GetDisplayCharacterMissionType(int characterId, CharacterMissionType baseMissionType)
     {
         // Generated implementations: 2, 108 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -189,9 +189,9 @@ class CharacterArchiveAchieveCell.ViewData
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
-        CallConstructor<CharacterArchive.CharacterArchiveAchieveCell.ViewData.<>c__DisplayClass33_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B13;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B13;

@@ -5,12 +5,12 @@ class GachaCategoryVoicePageController
 {
     public GachaCategoryVoicePageController(GachaCategoryVoicePageView view, UIPartsCommonButton playTypeSwitchButton, IReadOnlyList<MasterCharacterArchiveVoiceModel> voiceModels, int pageCharacterId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -95,10 +95,8 @@ class GachaCategoryVoicePageController
 
     private void OnClickPlayTypeButton()
     {
-        if (x8 == 0) goto B7;
-        // cmp w9, #0
         if (x0 == 0) goto B7;
-        Extensions.ApplicationLocalSettingsExtensions.SaveToStorage(/* … */);
+        CharacterArchive.State.GachaCategoryVoicePageModel.SwitchVoicePlayType(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -222,8 +220,8 @@ class GachaCategoryVoicePageController
 
     private void Sekai.CharacterArchive.Voice.IVoicePageController.OpenFilerDialog(Action onDecideFilter)
     {
-        // Generated implementations: 1, 104 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 108 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -231,10 +229,10 @@ class GachaCategoryVoicePageController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B21:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x19 == 0) goto B20;
+        if (x20 == 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -244,29 +242,16 @@ class GachaCategoryVoicePageController
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B20;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
-        if (x24 == 0) goto B20;
-        if ((w8 & (1UL << 0)) != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
-        if (x8 == 0) goto B20;
         if (x0 == 0) goto B20;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B20;
-        if (x24 == 0) goto B20;
-        if ((w8 & (1UL << 0)) != 0) goto B15;
-        UnresolvedCall();
-
-    B15:
-        if (x8 == 0) goto B20;
+        _ = CharacterArchive.State.GachaCategoryVoicePageModel.CurrentCharacterSortFilter;
         if (x0 == 0) goto B20;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B20;
+        _ = CharacterArchive.State.GachaCategoryVoicePageModel.CurrentCharacterSortFilter;
+        if (x0 == 0) goto B20;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B20;
-        CharacterArchive.CharacterArchiveVoiceGachaCategoryFilterDialog.Setup(/* … */);
-        return;
+        TailCall(Sekai.CharacterArchive.CharacterArchiveVoiceGachaCategoryFilterDialog.Setup);
 
     B20:
         UnresolvedCall();
@@ -303,11 +288,10 @@ class GachaCategoryVoicePageController
 
     private void Sekai.CharacterArchive.Voice.IVoicePageController.UpdatePageIndex(int pageIndex)
     {
-        if (x19 == 0) goto B2;
-        CharacterArchive.State.GachaCategoryVoicePageModel.GetViewDataList(/* … */);
-        TailCall(Unresolved);
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.CharacterArchive.State.GachaCategoryVoicePageModel.UpdatePage);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -396,31 +380,10 @@ class GachaCategoryVoicePageController
 
     public bool get_ExistsViewData()
     {
-        if (x19 == 0) goto B11;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
+        if (x0 == 0) goto B14;
+        TailCall(Sekai.CharacterArchive.State.GachaCategoryVoicePageModel.get_ExistsViewData);
 
-    B3:
-        if (x19 == 0) goto B11;
-        if (x9 == 0) goto B8;
-
-    B6:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
-        if (ArmCondition.NE) goto B6;
-
-    B8:
-        UnresolvedCall();
-        goto B10;
-
-    B9:
-
-    B10:
-        CallIndirect(x8);
-        // cmp w0, #0
-        return Result();
-
-    B11:
+    B14:
         UnresolvedCall();
     }
 

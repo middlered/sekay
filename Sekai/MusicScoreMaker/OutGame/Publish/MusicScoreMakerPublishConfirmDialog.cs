@@ -406,7 +406,7 @@ class MusicScoreMakerPublishConfirmDialog
 
     public static UniTask<MusicScorePublishRequestData> ShowAsync(MusicScoreMakerData musicScoreData, bool hasBaseMusicScore, MusicDifficulty recommendedDifficulty, CancellationToken ct)
     {
-        // Async MoveNext: 1748 bytes, 75 blocks, 26 conditional branches.
+        // Async MoveNext: 1752 bytes, 75 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Publish.MusicScoreMakerPublishConfirmDialog.Setup x1
         // Async call: Sekai.ScreenManager.Show2ButtonDialog<object> x1
@@ -415,7 +415,7 @@ class MusicScoreMakerPublishConfirmDialog
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 6, 1880 bytes total.
+        // Generated implementations: 6, 1884 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

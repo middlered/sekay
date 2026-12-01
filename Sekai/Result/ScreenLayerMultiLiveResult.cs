@@ -897,12 +897,11 @@ class ScreenLayerMultiLiveResult
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 2552 bytes, 193 blocks, 62 conditional branches.
+        // Async MoveNext: 2452 bytes, 187 blocks, 59 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
         // Async call: Sekai.CheerfulCarnival.MultiplayControllerBase<object>.DestroyObject x1
         // Async call: Sekai.CheerfulCarnival.MultiplayControllerBase<object>.get_InRoom x1
-        // Async call: Sekai.EventBreakTimeController.Initialize x1
         // Async call: Sekai.MultiLive.LiveMultiLiveController.get_Instance x2
         // Async call: Sekai.MultiLive.MatchingRoom.FinishedLive x1
         // Async call: Sekai.MultiLive.MultiLiveRoomBase.GetPrivateRoomNumber x1
@@ -911,10 +910,11 @@ class ScreenLayerMultiLiveResult
         // Async call: Sekai.Multiplay.MultiLiveUtility.UpdateMultiLivePlayStatus x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreReviewButton.SetActive x1
         // Async call: Sekai.MusicUtility.GetUserMusicResult x2
+        // Async call: Sekai.Result.ScreenLayerMultiLiveResult.<>n__0 x1
+        // Async call: Sekai.Result.ScreenLayerMultiLiveResult.SetupEventBreakTimeGauge x1
         // Async call: Sekai.Result.ScreenLayerMultiLiveResult.SetupMatchingController x1
-        // Async call: Sekai.Result.ScreenLayerMultiLiveResult.<ShowResultLoadingMessage>d__100..ctor x1
+        // Async call: Sekai.Result.ScreenLayerMultiLiveResult.ShowResultLoadingMessage x1
         // Async call: Sekai.ScreenLayer.ScreenBootDone x2
-        // Async call: Sekai.ScreenLayerLiveResultBase.OnBoot x1
         // Async call: Sekai.ScreenLayerLoading.SetMultiLiveResultText x1
         // Async call: System.Action..ctor x1
         // Async call: System.Random..ctor x1
@@ -924,7 +924,7 @@ class ScreenLayerMultiLiveResult
         // Async call: UnityEngine.MonoBehaviour.StartCoroutine x1
         // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 2564 bytes total.
+        // Generated implementations: 2, 2464 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B174;
         UnresolvedCall();
 

@@ -6,7 +6,7 @@ class GeneralTalkCategoryMysekaiPageCellData
     public GeneralTalkCategoryMysekaiPageCellData(CharacterArchiveMysekaiCharacterTalkData talkData, IReadOnlyDictionary<int, Character2DModel> character2DModels)
     {
         // Generated implementations: 1, 184 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -14,47 +14,35 @@ class GeneralTalkCategoryMysekaiPageCellData
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B21:
         UnresolvedCall();
-        CallConstructor<CharacterArchive.Mysekai.GeneralTalkCategoryMysekaiPageCellData.<>c__DisplayClass20_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B16;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B16;
         UnresolvedCall();
-        if (x8 == 0) goto B8;
-        if (x9 == 0) goto B8;
-        if (w9 == 0) goto B17;
-        goto B9;
-
-    B8:
-
-    B9:
+        _ = CharacterArchive.Mysekai.CharacterArchiveMysekaiCharacterTalkData.MainCharacterTalk;
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B14;
-        if (x9 == 0) goto B14;
-        if (w9 == 0) goto B17;
+        _ = CharacterArchive.Mysekai.CharacterArchiveMysekaiCharacterTalkData.MainCharacterTalk;
         if (x0 == 0) goto B14;
         _ = ApiData.MasterMysekaiCharacterTalk.AppearanceCharacterUnitIds;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B15;
+        if (x0 != 0) goto B23;
 
     B14:
         UnresolvedCall();
 
-    B15:
+    B23:
         UnresolvedCall();
         UnresolvedCall();
         TailCall(Unresolved);
 
     B16:
-        UnresolvedCall();
-
-    B17:
         UnresolvedCall();
     }
 

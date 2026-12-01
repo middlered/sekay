@@ -12,16 +12,13 @@ class SelectStandImageState
 
     private SelectContentInfo BuildData(int dataId, string assetBundleName, string fileName, string viewName)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<CustomProfile.GenerateImageData>(/* … */);
         CP.BinarySerializer.Serialize<__Il2CppFullySharedGenericType>(/* … */);
         CallConstructor<CustomProfile.SelectContentInfo>(/* … */);
         return Result();
@@ -29,7 +26,7 @@ class SelectStandImageState
 
     private IEnumerator LoadTextureCoroutine()
     {
-        // Generated implementations: 9, 1932 bytes total.
+        // Generated implementations: 9, 2100 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -202,7 +199,15 @@ class SelectStandImageState
 
     public void OnExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -213,14 +218,53 @@ class SelectStandImageState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x0 == 0) goto B38;
+    B52:
+        if (x0 == 0) goto B70;
         CustomProfile.CustomProfileSelectMemberSubWindow.set_ActiveEmpty(/* … */);
-        if (x0 == 0) goto B38;
+        if (x0 == 0) goto B70;
         UnityEngine.MonoBehaviour.StopAllCoroutines(/* … */);
-        if (x0 == 0) goto B38;
+        if (x8 == 0) goto B69;
+        _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
+        if (w0 == 0) goto B67;
+        if (x0 == 0) goto B70;
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
+        if (x0 == 0) goto B70;
+        System.Collections.Generic.Dictionary.ValueCollection<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B58:
+        System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B66;
+        if ((w9 & (1UL << 0)) != 0) goto B62;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B63;
+        goto B64;
+
+    B62:
+        if ((w9 & (1UL << 0)) != 0) goto B64;
+
+    B63:
+        UnresolvedCall();
+
+    B64:
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B71;
+        AssetManager.Dispose(/* … */);
+        goto B58;
+
+    B66:
+        System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B67:
+        if (x0 == 0) goto B70;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
-        if (x21 == 0) goto B38;
+        UnresolvedCall();
+
+    B69:
+        if (x0 == 0) goto B70;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
+        if (x21 == 0) goto B70;
         UnresolvedCall();
         if (w0 == 0) goto B9;
         // cmp w2, #1
@@ -231,7 +275,7 @@ class SelectStandImageState
     B9:
 
     B10:
-        if (x0 == 0) goto B38;
+        if (x0 == 0) goto B70;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B12:
@@ -265,7 +309,7 @@ class SelectStandImageState
     B23:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B37;
+        if (x0 == 0) goto B38;
         UnresolvedCall();
         goto B12;
 
@@ -273,12 +317,12 @@ class SelectStandImageState
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B26:
-        if (x0 == 0) goto B38;
+        if (x0 == 0) goto B70;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
-        if (x8 == 0) goto B38;
-        if (x0 == 0) goto B38;
+        if (x8 == 0) goto B70;
+        if (x0 == 0) goto B70;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
-        if (x23 == 0) goto B38;
+        if (x23 == 0) goto B70;
         UnresolvedCall();
         if (w0 == 0) goto B33;
         // cmp w2, #1
@@ -291,32 +335,59 @@ class SelectStandImageState
     B34:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B38;
+        if (x0 == 0) goto B70;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B38;
+        if (x0 == 0) goto B70;
         UnityEngine.GameObject.SetActive(/* … */);
         return;
 
-    B37:
-        UnresolvedCall();
-
     B38:
         UnresolvedCall();
+        goto B72;
+
+    B70:
+        UnresolvedCall();
+
+    B71:
+        UnresolvedCall();
+
+    B72:
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+
+    B76:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B80;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x21 == 0) goto B67;
+        goto B49;
+
+    B80:
+        UnresolvedCall();
+        goto B83;
         goto B47;
         goto B47;
         goto B47;
 
     B47:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B50;
+        if (ArmCondition.NE) goto B82;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B26;
+
+    B49:
         UnresolvedCall();
 
-    B50:
+    B82:
         UnresolvedCall();
+
+    B83:
         UnresolvedCall();
         UnresolvedCall();
     }

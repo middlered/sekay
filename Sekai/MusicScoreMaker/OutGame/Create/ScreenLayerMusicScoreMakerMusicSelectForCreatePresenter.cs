@@ -44,7 +44,7 @@ class ScreenLayerMusicScoreMakerMusicSelectForCreatePresenter
     private void OnClickMusicCell(MusicCellData cellData)
     {
         // Generated implementations: 2, 420 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -52,9 +52,9 @@ class ScreenLayerMusicScoreMakerMusicSelectForCreatePresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B13:
+    B14:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.OutGame.Create.ScreenLayerMusicScoreMakerMusicSelectForCreatePresenter.<>c__DisplayClass6_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B12;
         if (x0 == 0) goto B12;
         _ = MasterMusicAllModel.Id;
@@ -63,7 +63,7 @@ class ScreenLayerMusicScoreMakerMusicSelectForCreatePresenter
         // cmp w8, #1
         if (ArmCondition.NE) goto B11;
         UnresolvedCall();
-        CallConstructor<ScreenLayer.BootArgBase>(/* … */);
+        CallConstructor<MusicScoreMaker.OutGame.Create.ScreenLayerMusicScoreMakerDifficultySelectForCreate.BootArg>(/* … */);
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
@@ -83,12 +83,22 @@ class ScreenLayerMusicScoreMakerMusicSelectForCreatePresenter
 
     private void OnCloseFilterDialog()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B24;
-        if (w8 == 0) goto B25;
+        if ((w8 & (1UL << 0)) == 0) goto B36;
+        if (w8 == 0) goto B37;
 
-    B21:
+    B34:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B32;
+        if (w0 != 0) goto B6;
+        goto B44;
+
+    B36:
+        UnresolvedCall();
+        if (w8 != 0) goto B34;
+
+    B37:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B44;
 
     B6:
         if (x0 == 0) goto B27;
@@ -114,8 +124,17 @@ class ScreenLayerMusicScoreMakerMusicSelectForCreatePresenter
         if (x8 == 0) goto B27;
         if (x0 == 0) goto B27;
         _ = MusicShop.FilteredData.FilteredMusic;
-        if (x19 == 0) goto B27;
-        TailCall(Sekai.MusicScoreMaker.OutGame.Create.ScreenLayerMusicScoreMakerMusicSelectForCreateView.UpdateFilterButtonState);
+        if (x22 == 0) goto B27;
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+        if (w8 == 0) goto B25;
+
+    B21:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B44;
+
+    B42:
+        if (x0 == 0) goto B27;
+        TailCall(Sekai.UIPartsFilterButton.set_Filter);
 
     B24:
         UnresolvedCall();
@@ -124,9 +143,9 @@ class ScreenLayerMusicScoreMakerMusicSelectForCreatePresenter
     B25:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B6;
+        if (w0 != 0) goto B42;
 
-    B32:
+    B44:
         return;
 
     B27:

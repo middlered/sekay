@@ -2152,7 +2152,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute24_4(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 2576 bytes, 151 blocks, 59 conditional branches.
+        // Async MoveNext: 2580 bytes, 151 blocks, 59 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.CutSceneExecutor.PlayTutorialCutSceneAsync x1
@@ -2163,7 +2163,7 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.UserInformationModel.get_UserId x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
-        // Generated implementations: 5, 3072 bytes total.
+        // Generated implementations: 5, 3076 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

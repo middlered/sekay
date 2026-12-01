@@ -132,7 +132,7 @@ class LruAssetCacheHandle.InternalHandle<__Il2CppFullySharedGenericType>
         UnresolvedCall();
     }
 
-    Sekai_LruAssetCacheHandle_Result_TAsset__o Sekai_LruAssetCacheHandle_InternalHandle___Il2CppFullySharedGenericType___Cysharp_Threading_Tasks_IUniTaskSource_Sekai_LruAssetCacheHandle_TAsset__Result__GetResult (Sekai_LruAssetCacheHandle_InternalHandle_TAsset__o* __this, int16_t token, const MethodInfo_483D144* method) // Native signature
+    Sekai_LruAssetCacheHandle_Result_TAsset__o Sekai_LruAssetCacheHandle_InternalHandle___Il2CppFullySharedGenericType___Cysharp_Threading_Tasks_IUniTaskSource_Sekai_LruAssetCacheHandle_TAsset__Result__GetResult (Sekai_LruAssetCacheHandle_InternalHandle_TAsset__o* __this, int16_t token, const MethodInfo_483FD8C* method) // Native signature
     {
         UnresolvedCall();
         // cmp w8, w28, uxth

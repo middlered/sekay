@@ -85,12 +85,12 @@ class NotFixOpponentState
 
     public void OnExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B24:
+    B25:
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B21;
         if (x19 == 0) goto B21;
@@ -189,13 +189,19 @@ class NotFixOpponentState
 
     private void SafeDisconnect()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
-        _ = RankLive.Realtime.RankMatchRoomMatchingController.Exist;
-        if ((w0 & (1UL << 0)) == 0) goto B28;
+    B31:
+        if ((w8 & (1UL << 0)) == 0) goto B35;
+        if (w8 == 0) goto B36;
+
+    B33:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B37;
+
+    B34:
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B13;
         UnresolvedCall();
@@ -210,14 +216,24 @@ class NotFixOpponentState
 
     B9:
         UnresolvedCall();
-        goto B29;
+        goto B38;
 
-    B28:
+    B35:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B33;
+
+    B36:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B34;
+
+    B37:
         return;
 
     B11:
 
-    B29:
+    B38:
         TailJumpIndirect(x4);
 
     B13:

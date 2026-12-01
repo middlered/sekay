@@ -45,11 +45,7 @@ class CoverButtonTapEffect
     {
         UI.CoverButtonTapEffect.SetEffectGraphic(/* … */);
         CallIndirect(x9);
-        CallIndirect(x9);
-        DG.Tweening.ShortcutExtensions46.DOColor(/* … */);
-        UnresolvedCall();
-        DG.Tweening.ShortcutExtensions46.DOColor(/* … */);
-        TailCall(Unresolved);
+        TailCall(Sekai.UI.GraphicButtonTapEffect.FadeIn);
     }
 
     private void SetEffectGraphic()

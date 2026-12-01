@@ -178,9 +178,7 @@ class EditTextParameterViewController
         UnresolvedCall();
         CallConstructor<CustomProfile.TextCommand>(/* … */);
         if (x20 == 0) goto B24;
-        if (x0 == 0) goto B24;
-        CustomProfile.EditCommandController.Execute(/* … */);
-        CustomProfile.ScreenLayerCustomProfileCardEditor.UpdateUndoRedoStatus(/* … */);
+        CustomProfile.ScreenLayerCustomProfileCardEditor.ExecuteControlCommand(/* … */);
 
     B8:
         if (x8 == 0) goto B24;
@@ -215,7 +213,7 @@ class EditTextParameterViewController
     private void Sekai.CustomProfile.IEditParameterViewController.Setup(ScreenLayerCustomProfileCardEditor editor, CustomProfileEditParameterSubWindow parent)
     {
         // Generated implementations: 11, 1676 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B82;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -238,9 +236,9 @@ class EditTextParameterViewController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B82:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CustomProfile.EditTextParameterViewController.<>c__DisplayClass17_0>(/* … */);
         if (x20 == 0) goto B64;
         UnresolvedCall();
         UnresolvedCall();

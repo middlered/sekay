@@ -1597,7 +1597,7 @@ class ScreenLayerCustomProfileSelect
 
     public override void OnWillExit()
     {
-        // Async MoveNext: 1296 bytes, 100 blocks, 33 conditional branches.
+        // Async MoveNext: 1284 bytes, 100 blocks, 33 conditional branches.
         // Async call: Sekai.CustomProfile.ProfileSelectCell.ClearCache x1
         // Async call: Sekai.CustomProfile.ScreenLayerCustomProfileSelect.BuildProfileCardOrders x1
         // Async call: Sekai.CustomProfile.ScreenLayerCustomProfileSelect.ReorderCardIfNeedAsync x1
@@ -1605,7 +1605,7 @@ class ScreenLayerCustomProfileSelect
         // Async call: Sekai.UIPartsCheckBox.set_Check x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
         // Async call: UnityEngine.Events.UnityEventBase.RemoveAllListeners x9
-        // Generated implementations: 2, 1308 bytes total.
+        // Generated implementations: 2, 1296 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1619,12 +1619,12 @@ class ScreenLayerCustomProfileSelect
 
     private UniTask<bool> ReorderCardIfNeedAsync(int profileId, List<UserCustomProfileCardOrder> newOrders)
     {
-        // Async MoveNext: 1008 bytes, 58 blocks, 19 conditional branches.
+        // Async MoveNext: 1020 bytes, 58 blocks, 19 conditional branches.
         // Async call: Sekai.CustomProfile.CustomProfileUtility.ExistProfileOf x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.GetCardOrdersFrom x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.ReorderCardAPI x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x2
-        // Generated implementations: 2, 1100 bytes total.
+        // Generated implementations: 2, 1112 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

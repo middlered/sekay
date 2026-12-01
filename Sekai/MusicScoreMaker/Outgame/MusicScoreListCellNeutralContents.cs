@@ -10,10 +10,11 @@ class MusicScoreListCellNeutralContents
 
     public void UpdateBookmarkState(bool isBookmarked)
     {
-        if (x0 == 0) goto B2;
-        TailCall(Sekai.MusicScoreMaker.Outgame.MusicScoreInfoCellCommonView.UpdateBookmarkState);
+        if (x8 == 0) goto B5;
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.MusicScoreMaker.Outgame.Common.BookmarkTag.UpdateBookmarkState);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 

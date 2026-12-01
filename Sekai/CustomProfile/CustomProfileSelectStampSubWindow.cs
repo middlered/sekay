@@ -5,12 +5,20 @@ class CustomProfileSelectStampSubWindow
 {
     public CustomProfileSelectStampSubWindow()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<StampListDataService>(/* … */);
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B5:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         TailCall(Sekai.SubWindowDialog..ctor);
     }
@@ -117,6 +125,12 @@ class CustomProfileSelectStampSubWindow
         UnresolvedCall();
         if (x0 == 0) goto B14;
         CharacterFilterDialog.GetOtherChecked(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        if (x0 == 0) goto B14;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
         CustomProfile.CustomProfileSelectStampSubWindow.SortAllStamps(/* … */);
         if (x8 == 0) goto B14;
         // cmp w8, #0x1a
@@ -177,29 +191,34 @@ class CustomProfileSelectStampSubWindow
     private void OnTabSelectIndexChanged(int index)
     {
         CustomProfile.CustomProfileSelectStampSubWindow.SortAllStamps(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
-        if (x20 == 0) goto B4;
-        FixedSizeReuseScroller.set_NormalzeScrollPosition(/* … */);
         TailCall(Sekai.CustomProfile.CustomProfileSelectStampSubWindow.ButtonViewUpdate);
-
-    B4:
-        UnresolvedCall();
     }
 
-    private void OnToggleChange(int page, bool resetScroll)
+    private void OnToggleChange(int page)
     {
-        CustomProfile.CustomProfileSelectStampSubWindow.SortAllStamps(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
+        if (x22 == 0) goto B4;
+        FixedSizeReuseScroller.GetScrollPosition(/* … */);
         if (x21 == 0) goto B4;
-        FixedSizeReuseScroller.set_NormalzeScrollPosition(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        CustomProfile.CustomProfileSelectStampSubWindow.SortAllStamps(/* … */);
         CustomProfile.CustomProfileSelectStampSubWindow.ButtonViewUpdate(/* … */);
-        TailCall(Sekai.CustomProfile.CustomProfileSelectStampSubWindow.RefreshList);
+        CustomProfile.CustomProfileSelectStampSubWindow.RefreshList(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        if (x0 == 0) goto B4;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w0 == 0) goto B15;
+        if (x20 == 0) goto B4;
+        FixedSizeReuseScroller.SetScrollPosition(/* … */);
+
+    B15:
+        return;
 
     B4:
         UnresolvedCall();
@@ -336,7 +355,7 @@ class CustomProfileSelectStampSubWindow
 
     private void SetupSortData()
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 132 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -392,7 +411,7 @@ class CustomProfileSelectStampSubWindow
 
     private void SetupTabGroup()
     {
-        // Generated implementations: 1, 8 bytes total.
+        // Generated implementations: 1, 4 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -521,24 +540,39 @@ class CustomProfileSelectStampSubWindow
 
     private void ToggleSort()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B8;
         // cmp w8, #0
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        if (x0 == 0) goto B9;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
         TailCall(Sekai.CustomProfile.CustomProfileSelectStampSubWindow.RefreshList);
 
-    B2:
+    B8:
         return;
+
+    B9:
+        UnresolvedCall();
     }
 
     private void ToggleSortBy()
     {
         // cmp w8, #1
         // cmp w8, #0
-        if ((w9 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        if (x0 == 0) goto B9;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         if (w8 == 0) goto B5;
         // cmp w8, #1
         if (ArmCondition.NE) goto B6;

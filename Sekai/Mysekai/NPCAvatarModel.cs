@@ -490,6 +490,11 @@ class NPCAvatarModel
         return Result();
     }
 
+    public bool get_IsInFixtureTimeline()
+    {
+        return Result();
+    }
+
     public bool get_IsRestCompleted()
     {
         return Result();
@@ -578,6 +583,11 @@ class NPCAvatarModel
     }
 
     private void set_IsEnableTalk(bool value)
+    {
+        return;
+    }
+
+    public void set_IsInFixtureTimeline(bool value)
     {
         return;
     }

@@ -401,8 +401,8 @@ class UIPartsEventBreakTimeGauge
 
     private void UpdateBreakRatioText(EventBreakTimeViewData viewData)
     {
-        // Generated implementations: 2, 368 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 380 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -411,9 +411,9 @@ class UIPartsEventBreakTimeGauge
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UI.UIPartsEventBreakTimeGauge.<>c__DisplayClass32_0>(/* … */);
         if (x20 == 0) goto B9;
         UnresolvedCall();
         if (x0 == 0) goto B6;

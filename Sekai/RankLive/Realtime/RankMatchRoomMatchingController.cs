@@ -11,24 +11,20 @@ class RankMatchRoomMatchingController
     private void Awake()
     {
         RankLive.Realtime.RankMatchRoomMatchingController.CreateIConnections(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.RankMatchRoomMatchingController.<PingCoroutine>d__29>(/* … */);
-        if (x20 == 0) goto B8;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
-
-    B8:
-        UnresolvedCall();
     }
 
     private void CreateIConnections()
     {
         // Generated implementations: 3, 324 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -39,15 +35,13 @@ class RankMatchRoomMatchingController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<RankLive.Realtime.MatchingPlayerStatusHandler>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
@@ -203,19 +197,15 @@ class RankMatchRoomMatchingController
 
     private IEnumerator PingCoroutine()
     {
-        // Generated implementations: 6, 588 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        // Generated implementations: 6, 708 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.RankMatchRoomMatchingController.<PingCoroutine>d__29>(/* … */);
-        if (x20 == 0) goto B8;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B8:
-        UnresolvedCall();
     }
 
     public void TakeOver()
@@ -257,12 +247,12 @@ class RankMatchRoomMatchingController
         // cmp w11, w10
         if (ArmCondition.LO) goto B15;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B18;
 
     B15:
         return;
 
-    B16:
+    B18:
         TailCall(Sekai.RankLive.Realtime.MatchingMatchMaker.RegisterCoreCallbacks);
 
     B17:

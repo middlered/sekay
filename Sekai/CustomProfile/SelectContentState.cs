@@ -11,7 +11,7 @@ class SelectContentState
 
     private ProfileContentViewBase CreateContent(SelectContentInfo info)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B39;
+        if ((w8 & (1UL << 0)) != 0) goto B78;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -20,70 +20,12 @@ class SelectContentState
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-
-    B39:
-        // cmp w20, #5
-        if (ArmCondition.GT) goto B47;
-        // cmp w20, #2
-        if (ArmCondition.LE) goto B54;
-        // cmp w20, #3
-        if (ArmCondition.EQ) goto B68;
-        // cmp w20, #4
-        if (ArmCondition.EQ) goto B9;
-        // cmp w20, #5
-        if (ArmCondition.NE) goto B28;
-        CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B46;
         UnresolvedCall();
 
-    B46:
-        CustomProfile.CustomProfileUtility.InstantiateCardMemberContent(/* … */);
-
-    B28:
-        return Result();
-
-    B47:
-        // cmp w20, #8
-        if (ArmCondition.LE) goto B59;
-        // cmp w20, #9
-        if (ArmCondition.EQ) goto B71;
-        // cmp w20, #0xa
-        if (ArmCondition.EQ) goto B12;
-        // cmp w20, #0xb
-        if (ArmCondition.NE) goto B28;
-        CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B53;
-        UnresolvedCall();
-
-    B53:
-        CustomProfile.CustomProfileUtility.InstantiateStampContent(/* … */);
-        return Result();
-
-    B54:
-        // cmp w20, #1
-        if (ArmCondition.EQ) goto B4;
-        // cmp w20, #2
-        if (ArmCondition.NE) goto B28;
-        CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B58;
-        UnresolvedCall();
-
-    B58:
-        goto B75;
-
-    B59:
-        // cmp w20, #6
-        if (ArmCondition.EQ) goto B65;
-        // cmp w20, #8
-        if (ArmCondition.NE) goto B28;
-        CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B63;
-        UnresolvedCall();
-
-    B63:
-        goto B75;
-
-    B4:
+    B78:
+        // cmp w8, #0xd
+        if (ArmCondition.HI) goto B28;
+        TailJumpIndirect(x10);
         CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B6;
         UnresolvedCall();
@@ -93,9 +35,29 @@ class SelectContentState
         CustomProfile.CustomProfileUtility.InstantiateGeneralContent(/* … */);
         if (x0 == 0) goto B16;
         CallIndirect(x9);
-        return Result();
 
-    B65:
+    B28:
+        return Result();
+        CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B63;
+        UnresolvedCall();
+
+    B63:
+        goto B75;
+        CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B81;
+        UnresolvedCall();
+
+    B81:
+        CustomProfile.CustomProfileUtility.InstantiateCardMemberContent(/* … */);
+        return Result();
+        CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B84;
+        UnresolvedCall();
+
+    B84:
+        CustomProfile.CustomProfileUtility.InstantiateIconShapeContent(/* … */);
+        return Result();
         CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
         if (w9 != 0) goto B67;
         UnresolvedCall();
@@ -103,36 +65,55 @@ class SelectContentState
     B67:
         CustomProfile.CustomProfileUtility.InstantiateHonorContent(/* … */);
         return Result();
+        CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B86;
+        UnresolvedCall();
 
-    B68:
+    B86:
+        goto B97;
+        CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B89;
+        UnresolvedCall();
+
+    B89:
+        goto B97;
         CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B70;
         UnresolvedCall();
 
     B70:
         goto B75;
-
-    B71:
         CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
-        if (w9 != 0) goto B73;
+        if (w8 != 0) goto B93;
         UnresolvedCall();
 
-    B73:
-        CustomProfile.CustomProfileUtility.InstantiateShapeContent(/* … */);
-        return Result();
-
-    B9:
+    B93:
+        goto B97;
         CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B74;
+        if (w8 != 0) goto B96;
         UnresolvedCall();
 
-    B74:
+    B96:
+
+    B97:
 
     B75:
         CustomProfile.CustomProfileUtility.InstantiateImageContent(/* … */);
         return Result();
+        CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B100;
+        UnresolvedCall();
 
-    B12:
+    B100:
+        CustomProfile.CustomProfileUtility.InstantiateShapeContent(/* … */);
+        return Result();
+        CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
+        if (w9 != 0) goto B101;
+        UnresolvedCall();
+
+    B101:
+        CustomProfile.CustomProfileUtility.InstantiateStampContent(/* … */);
+        return Result();
         CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B76;
         UnresolvedCall();
@@ -147,7 +128,7 @@ class SelectContentState
 
     public void OnEnter()
     {
-        // Generated implementations: 2, 240 bytes total.
+        // Generated implementations: 2, 248 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

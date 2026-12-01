@@ -342,12 +342,13 @@ class ScreenLayerRankLiveMatching
 
     protected override void OnInitComponent()
     {
-        // Async MoveNext: 2080 bytes, 143 blocks, 45 conditional branches.
+        // Async MoveNext: 2008 bytes, 143 blocks, 45 conditional branches.
         // Async call: DG.Tweening.ShortcutExtensions46.DOFade x1
         // Async call: Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo x1
         // Async call: Sekai.MusicCollaborationUtility.DownloadCollaborationToggleAssetBundleAsync x1
         // Async call: Sekai.RankLive.CommonView.Refresh x2
         // Async call: Sekai.RankLive.CommonView.RefreshForNotJoined x1
+        // Async call: Sekai.RankLive.Matching.ScreenLayerRankLiveMatching.ScreenViewData..ctor x2
         // Async call: Sekai.RankMatchUtility.GetEventState x1
         // Async call: Sekai.RankMatchUtility.GetMasterRankMatchGrade x1
         // Async call: Sekai.RankMatchUtility.GetMyMasterRankMatchTier x1
@@ -364,10 +365,9 @@ class ScreenLayerRankLiveMatching
         // Async call: Sekai.ScreenManager.ShowNetworkIndicatorScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x6
         // Async call: System.Action..ctor x1
-        // Async call: System.Object..ctor x2
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
-        // Generated implementations: 3, 2260 bytes total.
+        // Generated implementations: 3, 2188 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -481,15 +481,15 @@ class ScreenLayerRankLiveMatching
 
     public UniTask PlayNotFixedOpponentNoticeView(NotFixReason notFixReason)
     {
-        // Async MoveNext: 1312 bytes, 81 blocks, 33 conditional branches.
+        // Async MoveNext: 1224 bytes, 74 blocks, 29 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
+        // Async call: Sekai.RankLive.Matching.ScreenLayerRankLiveMatching.StopNotFixedOpponentNoticeView x1
         // Async call: Sekai.RankMatchUtility.GetCorrespondWordingKey x1
         // Async call: Sekai.ScreenManager.ShowSubWindowDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.WordingManager.Get x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1324 bytes total.
+        // Generated implementations: 2, 1236 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -503,7 +503,7 @@ class ScreenLayerRankLiveMatching
 
     private void SafelyDisconnect(Action onDisconnected)
     {
-        // Generated implementations: 1, 100 bytes total.
+        // Generated implementations: 1, 92 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -517,8 +517,14 @@ class ScreenLayerRankLiveMatching
         CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B32;
         UnresolvedCall();
-        _ = RankLive.Realtime.RankMatchRoomMatchingController.Exist;
+        if ((w8 & (1UL << 0)) == 0) goto B38;
+        if (w8 == 0) goto B39;
+
+    B36:
+        UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B11;
+
+    B37:
         UnresolvedCall();
         CallConstructor<RankLive.Realtime.DisconnectRequest>(/* … */);
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
@@ -534,6 +540,16 @@ class ScreenLayerRankLiveMatching
     B10:
         UnresolvedCall();
         goto B15;
+
+    B38:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B36;
+
+    B39:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B37;
 
     B11:
         if (x8 == 0) goto B13;

@@ -1420,6 +1420,15 @@ class AssetBundleNames
         UnresolvedCall();
     }
 
+    public static string GetCustomProfileCharacterIconName(string bundleName)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        TailCall(System.String.Format);
+    }
+
     public static string GetCustomProfileCollectionAmulet()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -1484,6 +1493,24 @@ class AssetBundleNames
     }
 
     public static string GetCustomProfileFontName(string bundleName)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        TailCall(System.String.Format);
+    }
+
+    public static string GetCustomProfileMaterialName(string bundleName)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        TailCall(System.String.Format);
+    }
+
+    public static string GetCustomProfileUserInterfaceIconName(string bundleName)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();

@@ -86,9 +86,7 @@ class MusicScoreTagsView
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B32;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B32;
-        UnityEngine.GameObject.SetActive(/* … */);
+        MusicScoreMaker.OutGame.MusicScoreTagCell.Hide(/* … */);
         goto B4;
 
     B13:
@@ -119,13 +117,10 @@ class MusicScoreTagsView
 
     B25:
         if (x22 == 0) goto B31;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B31;
-        UnityEngine.GameObject.SetActive(/* … */);
+        MusicScoreMaker.OutGame.MusicScoreTagCell.Show(/* … */);
         // cmp x21, x8
         if (ArmCondition.HS) goto B33;
-        if (x0 == 0) goto B31;
-        UI.CustomTextMesh.SetText(/* … */);
+        MusicScoreMaker.OutGame.MusicScoreTagCell.Setup(/* … */);
         // cmp x21, x8
         if (ArmCondition.LT) goto B17;
 
