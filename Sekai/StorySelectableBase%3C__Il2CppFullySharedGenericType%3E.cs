@@ -8,12 +8,12 @@ class StorySelectableBase<__Il2CppFullySharedGenericType>
         TailCall(System.Object..ctor);
     }
 
-    System_Collections_Generic_List_T__o* Sekai_StorySelectableBase___Il2CppFullySharedGenericType___CreateStoryList (Sekai_StorySelectableBase_T__o* __this, const MethodInfo_4480CA0* method) // Native signature
+    System_Collections_Generic_List_T__o* Sekai_StorySelectableBase___Il2CppFullySharedGenericType___CreateStoryList (Sekai_StorySelectableBase_T__o* __this, const MethodInfo_4482634* method) // Native signature
     {
         return Result();
     }
 
-    System_Collections_Generic_List_T__o* Sekai_StorySelectableBase___Il2CppFullySharedGenericType___CreateStoryList (Sekai_StorySelectableBase_T__o* __this, int32_t episodeCategoryType, const MethodInfo_4480CA8* method) // Native signature
+    System_Collections_Generic_List_T__o* Sekai_StorySelectableBase___Il2CppFullySharedGenericType___CreateStoryList (Sekai_StorySelectableBase_T__o* __this, int32_t episodeCategoryType, const MethodInfo_448263C* method) // Native signature
     {
         return Result();
     }

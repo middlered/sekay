@@ -199,7 +199,7 @@ class CutinData
     public static CutinData CreateOutstandingCutinData(int index, MultiIngameCutin multiCutin, MultiLivePartyMember[] multiMembers)
     {
         // Generated implementations: 2, 128 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -209,9 +209,9 @@ class CutinData
         UnresolvedCall();
         UnresolvedCall();
 
-    B18:
+    B19:
         UnresolvedCall();
-        CallConstructor<CutinData.<>c__DisplayClass36_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();

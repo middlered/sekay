@@ -1826,7 +1826,7 @@ class AssetManager
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_AssetManager__LoadAssetBundle_object_ (Sekai_AssetManager_o* __this, System_String_o* bundleName, System_String_o* fileName, const MethodInfo_434B034* method) // Native signature
+    Il2CppObject* Sekai_AssetManager__LoadAssetBundle_object_ (Sekai_AssetManager_o* __this, System_String_o* bundleName, System_String_o* fileName, const MethodInfo_434C9C8* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -2186,7 +2186,7 @@ class AssetManager
         UnresolvedCall();
     }
 
-    System_Collections_IEnumerator_o* Sekai_AssetManager__LoadAssetBundleAsync_object_ (Sekai_AssetManager_o* __this, System_String_o* bundleName, System_String_o* fileName, System_Action_T__o* onFinish, const MethodInfo_434B37C* method) // Native signature
+    System_Collections_IEnumerator_o* Sekai_AssetManager__LoadAssetBundleAsync_object_ (Sekai_AssetManager_o* __this, System_String_o* bundleName, System_String_o* fileName, System_Action_T__o* onFinish, const MethodInfo_434CD10* method) // Native signature
     {
         if (x8 == 0) goto B5;
         if ((w8 & (1UL << 0)) != 0) goto B3;

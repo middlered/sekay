@@ -8,6 +8,24 @@ class GachaRateChoiceFixedMemberContent
         TailCall(Sekai.GachaRateChoiceMemberContent..ctor);
     }
 
+    protected override UniTask CreateNormalRarityContent(CardRarityType rarityType, List<MasterGachaDetail> gachaDetails, int weightSum)
+    {
+        // Async MoveNext: 1136 bytes, 61 blocks, 25 conditional branches.
+        // Async call: Sekai.GachaRateChoiceFixedMemberContent.GetGachaBehaviourType x1
+        // Async call: Sekai.GachaUtility.GetFixedRarityRate x1
+        // Generated implementations: 2, 1148 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     private List<CardRarityType> CreateRaritiesFrom(CardRarityType minRarity)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -200,6 +218,43 @@ class GachaRateChoiceFixedMemberContent
         TailCall(Sekai.GachaRateChoiceFixedMemberContent.CreateRaritiesFrom);
 
     B12:
+        UnresolvedCall();
+    }
+
+    private GachaBehaviourType GetGachaBehaviourType()
+    {
+        // Generated implementations: 1, 32 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B11;
+        if (w8 == 0) goto B6;
+        if (x20 != 0) goto B10;
+        goto B7;
+
+    B6:
+        UnresolvedCall();
+        if (x20 != 0) goto B10;
+
+    B7:
+        if (w9 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B10:
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w0, #0
+        return Result();
+
+    B11:
         UnresolvedCall();
     }
 

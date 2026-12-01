@@ -27,14 +27,47 @@ class GachaRateChoiceMemberContent
         return Result();
     }
 
-    private UniTask CreateNormalRarityContent(CardRarityType rarityType, List<MasterGachaDetail> gachaDetails, int weightSum)
+    protected UniTask CreateContent(CardRarityType rarityType, List<MasterGachaDetail> gachaDetails, int weightSum, float rate)
     {
-        // Async MoveNext: 1148 bytes, 64 blocks, 26 conditional branches.
+        // Async MoveNext: 1112 bytes, 63 blocks, 26 conditional branches.
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.GachaMemberRateTopCell.Setup x1
         // Async call: Sekai.GachaRateChoiceMemberContent.GetTargetTopCell x1
+        // Generated implementations: 2, 1124 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    protected virtual UniTask CreateNormalRarityContent(CardRarityType rarityType, List<MasterGachaDetail> gachaDetails, int weightSum)
+    {
+        // Async MoveNext: 1128 bytes, 60 blocks, 25 conditional branches.
         // Async call: Sekai.GachaUtility.TryGetRarityRateOf x1
-        // Generated implementations: 2, 1160 bytes total.
+        // Generated implementations: 2, 1140 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private UniTask CreateNotSelectedContent(CardRarityType rarityType, List<MasterGachaDetail> gachaDetails, int weightSum)
+    {
+        // Async MoveNext: 1128 bytes, 60 blocks, 25 conditional branches.
+        // Async call: Sekai.GachaUtility.TryGetRarityRateOf x1
+        // Generated implementations: 2, 1140 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -186,7 +219,7 @@ class GachaRateChoiceMemberContent
 
     private UniTask CreateRateChoiceNotSelectedContent(CardRarityType rarityType)
     {
-        // Async MoveNext: 2560 bytes, 171 blocks, 65 conditional branches.
+        // Async MoveNext: 3208 bytes, 202 blocks, 75 conditional branches.
         // Async call: CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType> x1
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.GachaMemberRateTopCell.HideLastCellLine x1
@@ -194,13 +227,17 @@ class GachaRateChoiceMemberContent
         // Async call: Sekai.GachaMemberRateTopCell.SetupRateChoiceGacha x1
         // Async call: Sekai.GachaRateChoiceMemberContent.CreateWordCell x1
         // Async call: Sekai.GachaRateChoiceMemberContent.GetTargetTopCell x3
-        // Async call: Sekai.GachaUtility.GetRarityTotalWeight x1
         // Async call: Sekai.GachaUtility.TryGetRarityRateOf x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindAll x1
+        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveRange x1
+        // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
+        // Async call: System.Linq.Enumerable.Sum<__Il2CppFullySharedGenericType> x2
+        // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
+        // Async call: System.Math.ThrowMinMaxException<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
         // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 2632 bytes total.
+        // Generated implementations: 5, 3340 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -714,7 +751,7 @@ class GachaRateChoiceMemberContent
 
     private UniTask SetupMemberContent()
     {
-        // Async MoveNext: 1824 bytes, 100 blocks, 36 conditional branches.
+        // Async MoveNext: 1720 bytes, 98 blocks, 35 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.GachaRateChoiceMemberContent.CreateWordCell x1
         // Async call: Sekai.GachaUtility.GetRarityTotalWeight x1
@@ -723,7 +760,7 @@ class GachaRateChoiceMemberContent
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
         // Async call: System.Object..ctor x1
         // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1896 bytes total.
+        // Generated implementations: 3, 1792 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
