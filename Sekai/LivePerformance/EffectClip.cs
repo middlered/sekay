@@ -5,12 +5,12 @@ class EffectClip
 {
     public EffectClip()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
-        CallConstructor<LivePerformance.EffectBehaviour>(/* … */);
+        CallConstructor<UnityEngine.Playables.PlayableBehaviour>(/* … */);
         UnresolvedCall();
         TailCall(UnityEngine.Playables.PlayableAsset..ctor);
     }

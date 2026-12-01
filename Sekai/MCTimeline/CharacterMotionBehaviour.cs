@@ -21,6 +21,41 @@ class CharacterMotionBehaviour
 
     public override void OnBehaviourPlay(Playable playable, FrameData info)
     {
+        if ((w8 & (1UL << 0)) == 0) goto B8;
+        if (w8 == 0) goto B9;
+
+    B6:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B10;
+
+    B7:
+        return;
+
+    B8:
+        UnresolvedCall();
+        if (w8 != 0) goto B6;
+
+    B9:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B7;
+
+    B10:
+        if (x8 == 0) goto B3;
+        if (x0 == 0) goto B3;
+        Core.Model.MotionController.IsEyeballControlFace(/* … */);
+        if (w0 == 0) goto B16;
+        if (x8 == 0) goto B3;
+        if (x0 == 0) goto B3;
+        Core.Model.MotionController.EnableEyeballControl(/* … */);
+        goto B19;
+
+    B16:
+        if (x8 == 0) goto B3;
+        if (x0 == 0) goto B3;
+        Core.Model.MotionController.DisableEyeballControl(/* … */);
+
+    B19:
         if (x0 == 0) goto B3;
         Core.VirtualLive.PerformerModel.ChangeMotion(/* … */);
         if (x0 == 0) goto B3;

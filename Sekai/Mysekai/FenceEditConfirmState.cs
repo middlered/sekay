@@ -180,12 +180,13 @@ class FenceEditConfirmState
 
     private UniTask DelayUpdateHUD()
     {
-        // Async MoveNext: 1956 bytes, 128 blocks, 45 conditional branches.
+        // Async MoveNext: 2060 bytes, 132 blocks, 46 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
+        // Async call: Sekai.Mysekai.ActionSelectorVisibility..ctor x1
         // Async call: Sekai.Mysekai.EventDispatcher.Publish x2
         // Async call: Sekai.Mysekai.FenceEditModel.GetSelectedFixtureCenterPosition x1
         // Async call: Sekai.Mysekai.UpdateEditActionSelectorEventData..ctor x2
@@ -194,7 +195,7 @@ class FenceEditConfirmState
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 3, 2064 bytes total.
+        // Generated implementations: 3, 2168 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -225,15 +226,20 @@ class FenceEditConfirmState
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         Mysekai.FenceEditConfirmState.ResetCore(/* … */);
         if (x0 == 0) goto B7;
         Mysekai.FenceEditState.ChangeSubState(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B9:
+    B12:
+        if (w8 != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -249,6 +255,7 @@ class FenceEditConfirmState
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         Mysekai.FenceEditConfirmState.Replace(/* … */);
@@ -256,10 +263,14 @@ class FenceEditConfirmState
         Mysekai.FenceEditState.UpdatePlacedFenceList(/* … */);
         if (x0 == 0) goto B10;
         Mysekai.FenceEditState.UpdateConnectFence(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B13:
+    B17:
+        if (w8 != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -523,6 +534,7 @@ class FenceEditConfirmState
     B18:
         if (x0 == 0) goto B77;
         Mysekai.FenceEditModel.GetSelectedFixtureCenterPosition(/* … */);
+        CallConstructor<Mysekai.ActionSelectorVisibility>(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -683,17 +695,22 @@ class FenceEditConfirmState
 
     public void OnDragStart(Ray ray)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-
-    B21:
-        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B22:
+    B25:
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
+        if (w8 != 0) goto B28;
+        UnresolvedCall();
+
+    B28:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -784,15 +801,20 @@ class FenceEditConfirmState
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         Mysekai.FenceEditConfirmState.ResetCore(/* … */);
         if (x0 == 0) goto B7;
         Mysekai.FenceEditState.ChangeSubState(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B9:
+    B12:
+        if (w8 != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -812,21 +834,26 @@ class FenceEditConfirmState
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x20 == 0) goto B29;
         // cmp w8, #2
         if (ArmCondition.EQ) goto B9;
-        if (w8 != 0) goto B17;
-        if ((w8 & (1UL << 0)) != 0) goto B31;
+        if (w8 != 0) goto B41;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
-    B31:
+    B35:
+        if (w8 != 0) goto B37;
+        UnresolvedCall();
+
+    B37:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B29;
-        goto B28;
+        TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
     B9:
         if (x8 == 0) goto B29;
@@ -845,9 +872,6 @@ class FenceEditConfirmState
         if (w0 == 0) goto B18;
         goto B23;
 
-    B17:
-        return;
-
     B18:
         if (x8 == 0) goto B29;
         // cmp w9, #1
@@ -862,13 +886,15 @@ class FenceEditConfirmState
     B25:
         if (x0 == 0) goto B29;
         Mysekai.FenceEditModel.GetSelectedFixtureCenterPosition(/* … */);
+        CallConstructor<Mysekai.ActionSelectorVisibility>(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B29;
+        Mysekai.EventDispatcher.Publish(/* … */);
 
-    B28:
-        TailCall(Sekai.Mysekai.EventDispatcher.Publish);
+    B41:
+        return;
 
     B29:
         UnresolvedCall();
@@ -883,18 +909,26 @@ class FenceEditConfirmState
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x20 == 0) goto B16;
         // cmp w8, #2
         if (ArmCondition.EQ) goto B8;
-        if (w8 != 0) goto B15;
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if (w8 != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B18:
+    B21:
+        if (w8 != 0) goto B23;
         UnresolvedCall();
-        goto B13;
+
+    B23:
+        UnresolvedCall();
+        CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B16;
+        TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
     B8:
         if (x8 == 0) goto B16;
@@ -905,15 +939,14 @@ class FenceEditConfirmState
         if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
         Mysekai.FenceEditModel.GetSelectedFixtureCenterPosition(/* … */);
+        CallConstructor<Mysekai.ActionSelectorVisibility>(/* … */);
         UnresolvedCall();
-
-    B13:
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
-        TailCall(Sekai.Mysekai.EventDispatcher.Publish);
+        Mysekai.EventDispatcher.Publish(/* … */);
 
-    B15:
+    B27:
         return;
 
     B16:
@@ -929,21 +962,26 @@ class FenceEditConfirmState
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x20 == 0) goto B29;
         // cmp w8, #2
         if (ArmCondition.EQ) goto B9;
-        if (w8 != 0) goto B17;
-        if ((w8 & (1UL << 0)) != 0) goto B31;
+        if (w8 != 0) goto B41;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
-    B31:
+    B35:
+        if (w8 != 0) goto B37;
+        UnresolvedCall();
+
+    B37:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B29;
-        goto B28;
+        TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
     B9:
         if (x8 == 0) goto B29;
@@ -962,9 +1000,6 @@ class FenceEditConfirmState
         if (w0 == 0) goto B18;
         goto B23;
 
-    B17:
-        return;
-
     B18:
         if (x8 == 0) goto B29;
         // cmp w9, #1
@@ -979,13 +1014,15 @@ class FenceEditConfirmState
     B25:
         if (x0 == 0) goto B29;
         Mysekai.FenceEditModel.GetSelectedFixtureCenterPosition(/* … */);
+        CallConstructor<Mysekai.ActionSelectorVisibility>(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B29;
+        Mysekai.EventDispatcher.Publish(/* … */);
 
-    B28:
-        TailCall(Sekai.Mysekai.EventDispatcher.Publish);
+    B41:
+        return;
 
     B29:
         UnresolvedCall();
@@ -1162,6 +1199,7 @@ class FenceEditConfirmState
     B74:
         if (x0 == 0) goto B83;
         Mysekai.FenceEditModel.GetSelectedFixtureCenterPosition(/* … */);
+        CallConstructor<Mysekai.ActionSelectorVisibility>(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1536,6 +1574,7 @@ class FenceEditConfirmState
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x8 == 0) goto B54;
@@ -1550,11 +1589,11 @@ class FenceEditConfirmState
 
     B9:
         UnresolvedCall();
-        goto B11;
+        goto B73;
 
     B10:
 
-    B11:
+    B73:
         CallIndirect(x8);
 
     B12:
@@ -1629,10 +1668,14 @@ class FenceEditConfirmState
         if (x0 == 0) goto B54;
         if (x8 == 0) goto B54;
         Mysekai.LayoutEditorStateBase.SetFocus(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B67;
+        if ((w8 & (1UL << 0)) != 0) goto B74;
         UnresolvedCall();
 
-    B67:
+    B74:
+        if (w8 != 0) goto B76;
+        UnresolvedCall();
+
+    B76:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;

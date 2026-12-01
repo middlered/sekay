@@ -10,10 +10,13 @@ class ScreenLayerMusicScoreMakerSearch
 
     private UniTask InitComponentAsync()
     {
-        // Async MoveNext: 3252 bytes, 207 blocks, 84 conditional branches.
+        // Async MoveNext: 2852 bytes, 201 blocks, 81 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Search.Presenter.ScreenLayerMusicScoreMakerSearchPresenter.ApplyCategoryAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Search.Presenter.ScreenLayerMusicScoreMakerSearchPresenter.ApplyCategoryWithMusicScoreAsync x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Search.Presenter.ScreenLayerMusicScoreMakerSearchPresenter.PlayInAnimationAsync x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Search.Presenter.ScreenLayerMusicScoreMakerSearchPresenter.ResumeAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Search.Presenter.ScreenLayerMusicScoreMakerSearchPresenter.SetupCategoryTab x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.ForceBackUIScreen x1
@@ -21,7 +24,7 @@ class ScreenLayerMusicScoreMakerSearch
         // Async call: Sekai.ScreenManager.get_Instance x3
         // Async call: System.String.IsNullOrEmpty x1
         // Async call: UnityEngine.MonoBehaviour.get_destroyCancellationToken x4
-        // Generated implementations: 2, 3264 bytes total.
+        // Generated implementations: 2, 2864 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -253,17 +256,17 @@ class ScreenLayerMusicScoreMakerSearch
 
     private UniTask SetupPresenterAsync()
     {
-        // Async MoveNext: 1360 bytes, 85 blocks, 37 conditional branches.
+        // Async MoveNext: 1312 bytes, 80 blocks, 34 conditional branches.
         // Async call: Sekai.MusicScoreMaker.OutGame.Search.Presenter.ScreenLayerMusicScoreMakerSearchPresenter.Dispose x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Search.Presenter.ScreenLayerMusicScoreMakerSearchPresenter.SetupAsync x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Search.ScreenLayerMusicScoreMakerSearch.get_IsForwardInsert x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Search.ScreenLayerMusicScoreMakerSearch.get_IsFromTop x1
         // Async call: Sekai.ScreenLayer.ScreenBootDone x1
-        // Async call: Sekai.ScreenManager.GetPrevUIScreenType x1
-        // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.CanvasGroup.set_alpha x2
         // Async call: UnityEngine.MonoBehaviour.get_destroyCancellationToken x1
-        // Generated implementations: 2, 1372 bytes total.
+        // Generated implementations: 2, 1324 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

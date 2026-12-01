@@ -405,6 +405,7 @@ class RoadEditSelectState
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x21 == 0) goto B37;
@@ -458,6 +459,11 @@ class RoadEditSelectState
         if (x0 == 0) goto B37;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo(/* … */);
         if (x20 == 0) goto B37;
+        if (w8 != 0) goto B41;
+        UnresolvedCall();
+
+    B41:
+        Mysekai.ActionSelectorVisibility.FromFixture(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -656,6 +662,7 @@ class RoadEditSelectState
         if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
         Mysekai.RoadEditModel.GetSelectedFixtureCenterPosition(/* … */);
+        CallConstructor<Mysekai.ActionSelectorVisibility>(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;

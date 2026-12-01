@@ -19,15 +19,18 @@ class ScreenLayerMusicScoreMakerCreated
 
     private UniTask InitializeAsync()
     {
-        // Async MoveNext: 3356 bytes, 210 blocks, 86 conditional branches.
+        // Async MoveNext: 2824 bytes, 202 blocks, 82 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x2
+        // Async call: Sekai.MusicScoreMaker.OutGame.Created.ScreenLayerMusicScoreMakerCreatedPresenter.ApplyCategoryAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Created.ScreenLayerMusicScoreMakerCreatedPresenter.ApplyCategoryWithMusicScoreAsync x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Created.ScreenLayerMusicScoreMakerCreatedPresenter.PlayInAnimationAsync x2
+        // Async call: Sekai.MusicScoreMaker.OutGame.Created.ScreenLayerMusicScoreMakerCreatedPresenter.ResumeAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Created.ScreenLayerMusicScoreMakerCreatedPresenter.SetupCategoryTab x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.String.IsNullOrEmpty x1
         // Async call: UnityEngine.MonoBehaviour.get_destroyCancellationToken x5
-        // Generated implementations: 2, 3368 bytes total.
+        // Generated implementations: 2, 2836 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -239,12 +242,13 @@ class ScreenLayerMusicScoreMakerCreated
 
     private UniTask SetupPresenterAsync()
     {
-        // Async MoveNext: 540 bytes, 33 blocks, 13 conditional branches.
+        // Async MoveNext: 556 bytes, 33 blocks, 13 conditional branches.
+        // Async call: Sekai.MusicScoreMaker.OutGame.Created.ScreenLayerMusicScoreMakerCreated.get_IsForwardInsert x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Created.ScreenLayerMusicScoreMakerCreatedPresenter..ctor x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Created.ScreenLayerMusicScoreMakerCreatedPresenter.Dispose x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Created.ScreenLayerMusicScoreMakerCreatedPresenter.Setup x1
         // Async call: Sekai.ScreenLayer.ScreenBootDone x1
-        // Generated implementations: 2, 552 bytes total.
+        // Generated implementations: 2, 568 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

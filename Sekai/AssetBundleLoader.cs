@@ -214,7 +214,7 @@ class AssetBundleLoader
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_AssetBundleLoader__GetAsyncLoadedResource_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* fileName, const MethodInfo_4561EDC* method) // Native signature
+    Il2CppObject* Sekai_AssetBundleLoader__GetAsyncLoadedResource_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* fileName, const MethodInfo_45729B0* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
@@ -242,7 +242,7 @@ class AssetBundleLoader
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_AssetBundleLoader__GetAsyncLoadedResource_object_ (Sekai_AssetBundleLoader_o* __this, const MethodInfo_4561CC0* method) // Native signature
+    Il2CppObject* Sekai_AssetBundleLoader__GetAsyncLoadedResource_object_ (Sekai_AssetBundleLoader_o* __this, const MethodInfo_4572794* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -663,7 +663,7 @@ class AssetBundleLoader
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_AssetBundleLoader__LoadAssetBundle_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* bundleName, System_String_o* fileName, const MethodInfo_4562180* method) // Native signature
+    Il2CppObject* Sekai_AssetBundleLoader__LoadAssetBundle_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* bundleName, System_String_o* fileName, const MethodInfo_4572C54* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -835,7 +835,7 @@ class AssetBundleLoader
         UnresolvedCall();
     }
 
-    Cysharp_Threading_Tasks_UniTask_T__o Sekai_AssetBundleLoader__LoadResourceAsync_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* name, System_Threading_CancellationToken_o ct, const MethodInfo_4562508* method) // Native signature
+    Cysharp_Threading_Tasks_UniTask_T__o Sekai_AssetBundleLoader__LoadResourceAsync_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* name, System_Threading_CancellationToken_o ct, const MethodInfo_4572FDC* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
@@ -855,7 +855,7 @@ class AssetBundleLoader
         return Result();
     }
 
-    int32_t Sekai_AssetBundleLoader__LoadResourceAsync_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* name, System_Action_T__o* onFinish, const MethodInfo_456260C* method) // Native signature
+    int32_t Sekai_AssetBundleLoader__LoadResourceAsync_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* name, System_Action_T__o* onFinish, const MethodInfo_45730E0* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -872,7 +872,7 @@ class AssetBundleLoader
         UnresolvedCall();
     }
 
-    int32_t Sekai_AssetBundleLoader__LoadResourceAsync_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* name, UnityEngine_MonoBehaviour_o* mb, System_Action_T__o* onFinish, const MethodInfo_45626B8* method) // Native signature
+    int32_t Sekai_AssetBundleLoader__LoadResourceAsync_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* name, UnityEngine_MonoBehaviour_o* mb, System_Action_T__o* onFinish, const MethodInfo_457318C* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();

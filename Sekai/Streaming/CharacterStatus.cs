@@ -5,7 +5,7 @@ class CharacterStatus
 {
     public CharacterStatus()
     {
-        TailCall(System.Object..ctor);
+        TailCall(Sekai.Streaming.ISerializableArrayElement..ctor);
     }
 
     public void AddTime(long ticks)
@@ -15,12 +15,12 @@ class CharacterStatus
 
     public object Clone()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Streaming.ISerializableArrayElement>(/* … */);
         if (x20 == 0) goto B5;
         if (x19 == 0) goto B5;
         return Result();

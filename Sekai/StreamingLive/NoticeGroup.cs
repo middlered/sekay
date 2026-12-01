@@ -361,8 +361,10 @@ class NoticeGroup
     B2:
         if (x0 == 0) goto B8;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        StreamingLive.OperationNoticeAnnouceData.Equals(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B7;
+        System.String.op_Equality(/* … */);
+        // cmp w0, #0
+        // ccmp w24, w23, #0, ne
+        if (ArmCondition.EQ) goto B7;
         if (x0 == 0) goto B8;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         if (x8 == 0) goto B7;
@@ -411,7 +413,11 @@ class NoticeGroup
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if (w0 == 0) goto B25;
         StreamingLive.NoticeGroupServerDataElement.GetMessage(/* … */);
-        StreamingLive.OperationNoticeAnnouceData.Clear(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B30;
+        UnresolvedCall();
+
+    B30:
+        UnresolvedCall();
         if (x22 == 0) goto B26;
         UnresolvedCall();
         System.String.op_Equality(/* … */);
@@ -1162,11 +1168,15 @@ class NoticeGroup
 
     public void SendAdmissionLimit(NoticeGroup.AdmissionType admissionType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B6:
-        StreamingLive.OperationNoticePayload.Clear(/* … */);
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
         _ = CP.Realtime.Group.PrimaryGroupId;
         CP.Realtime.Group.SendMessage<__Il2CppFullySharedGenericType>(/* … */);
         return;
@@ -1174,11 +1184,15 @@ class NoticeGroup
 
     public void SendAnnounceText(string message, int count, byte place, byte userType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B8:
-        StreamingLive.OperationNoticePayload.Clear(/* … */);
+    B10:
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        UnresolvedCall();
         UnresolvedCall();
         _ = CP.Realtime.Group.PrimaryGroupId;
         CP.Realtime.Group.SendMessage<__Il2CppFullySharedGenericType>(/* … */);
@@ -1187,11 +1201,15 @@ class NoticeGroup
 
     public void SendEmergency(NoticeGroup.EmergencyType type)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B6:
-        StreamingLive.OperationNoticePayload.Clear(/* … */);
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
         _ = CP.Realtime.Group.PrimaryGroupId;
         CP.Realtime.Group.SendMessage<__Il2CppFullySharedGenericType>(/* … */);
         return;
@@ -1221,11 +1239,15 @@ class NoticeGroup
 
     public void SendStageOpen(NoticeGroup.StageState state)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B6:
-        StreamingLive.OperationNoticePayload.Clear(/* … */);
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
         _ = CP.Realtime.Group.PrimaryGroupId;
         CP.Realtime.Group.SendMessage<__Il2CppFullySharedGenericType>(/* … */);
         return;
@@ -1299,20 +1321,22 @@ class NoticeGroup
 
     B2:
         // tst w8, w22
-        if (ArmCondition.EQ) goto B15;
+        if (ArmCondition.EQ) goto B22;
         // tst w8, w21
-        if (ArmCondition.EQ) goto B15;
+        if (ArmCondition.EQ) goto B22;
         if (x0 == 0) goto B11;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        StreamingLive.OperationNoticeAnnouceData.Equals(/* … */);
+        System.String.op_Equality(/* … */);
         if (w0 == 0) goto B8;
-
-    B15:
-        return;
+        // cmp w25, w24
+        if (ArmCondition.NE) goto B8;
+        goto B22;
 
     B8:
         if (x0 == 0) goto B11;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+
+    B22:
         return;
 
     B11:

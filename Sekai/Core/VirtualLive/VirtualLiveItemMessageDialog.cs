@@ -408,8 +408,8 @@ class VirtualLiveItemMessageDialog
 
     private void OnSendInputMessage(bool isAnonymous)
     {
-        // Generated implementations: 1, 32 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -421,9 +421,9 @@ class VirtualLiveItemMessageDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.VirtualLive.VirtualLiveItemMessageDialog.<>c__DisplayClass53_0>(/* … */);
         if (x21 == 0) goto B10;
         UnresolvedCall();
         if (x8 == 0) goto B10;
@@ -673,17 +673,17 @@ class VirtualLiveItemMessageDialog
 
     private void SendInputMessage(bool isAnonymous)
     {
-        // Generated implementations: 2, 168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 116 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B29:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.VirtualLive.VirtualLiveItemMessageDialog.<>c__DisplayClass54_0>(/* … */);
         if (x21 == 0) goto B27;
         UnresolvedCall();
         if (x8 == 0) goto B27;
@@ -815,8 +815,8 @@ class VirtualLiveItemMessageDialog
 
     public void Setup(VirtualLiveController controller)
     {
-        // Generated implementations: 8, 284 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B115;
+        // Generated implementations: 8, 300 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B150;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -858,9 +858,9 @@ class VirtualLiveItemMessageDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B115:
+    B150:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.VirtualLive.VirtualLiveItemMessageDialog.<>c__DisplayClass36_0>(/* … */);
         if (x22 == 0) goto B88;
         UnresolvedCall();
         UnresolvedCall();
@@ -956,7 +956,7 @@ class VirtualLiveItemMessageDialog
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B59;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.VirtualLive.VirtualLiveItemMessageDialog.<>c__DisplayClass36_1>(/* … */);
         if (x27 == 0) goto B81;
         if (x9 == 0) goto B40;
 

@@ -5,21 +5,21 @@ class FrictionLongNote
 {
     public FrictionLongNote()
     {
-        TailCall(Sekai.Live.LongNote..ctor);
+        TailCall(System.Object..ctor);
     }
 
     public FrictionLongNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, NoteType type, LiveBundleBuildData bundleBuildData, float speedRatio, NoteLineType lineType = (NoteLineType)0)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B13:
-        if (w8 != 0) goto B14;
+    B16:
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B14:
+    B17:
         LiveUtility.GetLaneOffset(/* … */);
-        CallConstructor<Live.LongNote>(/* … */);
+        CallConstructor<Live.NoteBase>(/* … */);
         return Result();
     }
 
@@ -44,15 +44,18 @@ class FrictionLongNote
     B67:
         CallIndirect(x9);
         // cmp w0, #5
-        if (ArmCondition.NE) goto B78;
+        if (ArmCondition.NE) goto B79;
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         CallIndirect(x9);
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
 
-    B78:
-        Live.NoteBase.CalcProgress(/* … */);
+    B79:
+        System.Single.Equals(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B81;
+
+    B81:
         if (x0 == 0) goto B70;
 
     B10:
@@ -194,16 +197,16 @@ class FrictionLongNote
         CallIndirect(x9);
         // cmp w0, #6
         if (ArmCondition.EQ) goto B12;
-        if (x8 == 0) goto B24;
-        _ = Live.LongNote.JudgedLaneStart;
+        if (x9 == 0) goto B28;
+        CallIndirect(x9);
         // fcmp s0, s8
         if (ArmCondition.GT) goto B12;
-        _ = Live.LongNote.JudgedLaneEnd;
+        CallIndirect(x9);
         // fcmp s0, s8
         if (ArmCondition.PL) goto B9;
         goto B12;
 
-    B24:
+    B28:
         CallIndirect(x9);
         // fcmp s0, s8
         if (ArmCondition.GT) goto B12;
@@ -231,69 +234,44 @@ class FrictionLongNote
     B2:
         CallIndirect(x9);
         // cmp w0, #6
-        if (ArmCondition.EQ) goto B46;
+        if (ArmCondition.EQ) goto B51;
         CallIndirect(x9);
         // cmp w0, #4
         if (ArmCondition.EQ) goto B5;
         CallIndirect(x9);
         // cmp w0, #2
-        if (ArmCondition.NE) goto B35;
+        if (ArmCondition.NE) goto B48;
 
     B5:
         CallIndirect(x9);
 
-    B35:
+    B48:
         _ = UnityEngine.Time.frameCount;
         Live.LongNote.ConnectionNoteJudgment(/* … */);
         if (x0 == 0) goto B27;
         CallIndirect(x9);
-        if (w0 == 0) goto B46;
+        if (w0 == 0) goto B51;
         if (x8 == 0) goto B27;
-        if (w8 == 0) goto B39;
-        if ((w8 & (1UL << 0)) == 0) goto B40;
+        if (w8 == 0) goto B50;
+        Live.LiveConfig.IsLongEndJudgeTime(/* … */);
+        if (w0 != 0) goto B21;
+        goto B51;
 
-    B37:
-        if (w8 == 0) goto B41;
-
-    B38:
-        // fcmp s9, s0
-        if (ArmCondition.PL) goto B42;
-        goto B46;
-
-    B39:
+    B50:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B37;
-
-    B40:
-        UnresolvedCall();
-        if (w8 != 0) goto B38;
-
-    B41:
-        UnresolvedCall();
-        // fcmp s9, s0
-        if (ArmCondition.MI) goto B46;
-
-    B42:
-        if (w9 == 0) goto B45;
-        // fcmp s0, s9
-        if (ArmCondition.PL) goto B21;
-        goto B46;
-
-    B45:
-        UnresolvedCall();
-        // fcmp s0, s9
-        if (ArmCondition.MI) goto B46;
+        Live.LiveConfig.IsLongEndJudgeTime(/* … */);
+        if (w0 == 0) goto B51;
 
     B21:
         if (x0 == 0) goto B27;
         CallIndirect(x9);
-        if (w0 == 0) goto B46;
+        if (w0 == 0) goto B51;
         if (x0 == 0) goto B27;
         CallIndirect(x9);
-        if (w0 == 0) goto B46;
+        if (w0 == 0) goto B51;
         CallIndirect(x9);
 
-    B46:
+    B51:
         // cmp w21, #6
         return Result();
 

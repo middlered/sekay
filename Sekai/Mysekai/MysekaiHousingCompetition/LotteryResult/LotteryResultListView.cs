@@ -8,12 +8,13 @@ class LotteryResultListView
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
-    public void ApplySubmitEnable(bool enable)
+    public void ApplySubmitEnable(bool enable, bool coverInteractable = true)
     {
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultView.ApplySubmitEnable);
+        if (x8 == 0) goto B8;
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.SubmissionInfoView.SetEnable);
 
-    B5:
+    B8:
         UnresolvedCall();
     }
 
@@ -102,10 +103,18 @@ class LotteryResultListView
 
     public void RefreshForceLotteryButton()
     {
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultView.RefreshForceLotteryButton);
+        if (x8 == 0) goto B13;
+        if (x9 == 0) goto B13;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B11;
+        if (x0 == 0) goto B13;
+        TailCall(Sekai.Mysekai.MysekaiHousingCompetition.ForceLotteryButton.SetEnabled);
 
-    B5:
+    B11:
+        if (x0 == 0) goto B13;
+        TailCall(Sekai.Mysekai.MysekaiHousingCompetition.ForceLotteryButton.SetDisabled);
+
+    B13:
         UnresolvedCall();
     }
 

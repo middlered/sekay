@@ -30,19 +30,9 @@ class ScreenLayerVirtualLiveLobbyHUD
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B12;
 
-    B15:
-        if (x19 == 0) goto B13;
-        if (x0 == 0) goto B17;
-        DG.Tweening.TweenExtensions.Kill(/* … */);
-
-    B17:
-        if (x0 == 0) goto B19;
-        DG.Tweening.TweenExtensions.Kill(/* … */);
-
-    B19:
-        _ = UnityEngine.Component.gameObject;
+    B4:
         if (x0 == 0) goto B13;
-        TailCall(UnityEngine.GameObject.SetActive);
+        TailCall(Sekai.Multiplay.VirtualLiveLobbyPlayerInfo.Close);
 
     B10:
         UnresolvedCall();
@@ -51,7 +41,7 @@ class ScreenLayerVirtualLiveLobbyHUD
     B11:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B15;
+        if (w0 != 0) goto B4;
 
     B12:
         return;
@@ -147,12 +137,7 @@ class ScreenLayerVirtualLiveLobbyHUD
         if (x0 == 0) goto B13;
         CallIndirect(x9);
         if (x21 == 0) goto B13;
-        UnresolvedCall();
-        if (x0 == 0) goto B13;
-        UnityEngine.GameObject.SetActive(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        Multiplay.VirtualLiveLobbyIconView.CreateIcon(/* … */);
+        Multiplay.VirtualLiveLobbyIconView.Setup(/* … */);
 
     B12:
         return Result();
@@ -164,7 +149,7 @@ class ScreenLayerVirtualLiveLobbyHUD
     public LobbyPlayerHUD SetupPlayerName(PlayerView player)
     {
         // Generated implementations: 2, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B34;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -174,9 +159,9 @@ class ScreenLayerVirtualLiveLobbyHUD
         UnresolvedCall();
         UnresolvedCall();
 
-    B34:
+    B38:
         UnresolvedCall();
-        CallConstructor<Multiplay.ScreenLayerVirtualLiveLobbyHUD.<>c__DisplayClass23_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B20;
         UnresolvedCall();
         if (x8 == 0) goto B20;
@@ -194,8 +179,24 @@ class ScreenLayerVirtualLiveLobbyHUD
 
     B9:
         if (x8 == 0) goto B20;
-        if (x0 == 0) goto B20;
-        _ = Avatar.AvatarInfoBase.NickName;
+        if (x23 == 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B42:
+        Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
+        if (w0 == 0) goto B46;
+        if (w8 != 0) goto B45;
+        UnresolvedCall();
+
+    B45:
+        WordingManager.Get(/* … */);
+        goto B47;
+
+    B46:
+
+    B47:
         if (x8 == 0) goto B20;
         if (x9 == 0) goto B20;
         if (x0 == 0) goto B20;
@@ -320,7 +321,7 @@ class ScreenLayerVirtualLiveLobbyHUD
     public VirtualLiveLobbyPlayerInfo ShowPlayerInfo(PlayerView player)
     {
         // Generated implementations: 1, 108 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B47;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -328,9 +329,9 @@ class ScreenLayerVirtualLiveLobbyHUD
         UnresolvedCall();
         UnresolvedCall();
 
-    B47:
+    B49:
         UnresolvedCall();
-        CallConstructor<Multiplay.ScreenLayerVirtualLiveLobbyHUD.<>c__DisplayClass24_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
@@ -396,7 +397,7 @@ class ScreenLayerVirtualLiveLobbyHUD
     B28:
         if (x22 == 0) goto B34;
 
-    B48:
+    B50:
         Multiplay.VirtualLiveLobbyPlayerInfo.Open(/* … */);
 
     B30:
@@ -412,7 +413,7 @@ class ScreenLayerVirtualLiveLobbyHUD
 
     B33:
         UnresolvedCall();
-        if (x22 != 0) goto B48;
+        if (x22 != 0) goto B50;
 
     B34:
         UnresolvedCall();

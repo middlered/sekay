@@ -327,6 +327,10 @@ class FixtureEditHeadUpDisplay
         if (x0 == 0) goto B16;
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 == 0) goto B16;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        if (x0 == 0) goto B16;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        if (x0 == 0) goto B16;
         UI.CustomButton.SetActive(/* … */);
         if (x0 == 0) goto B16;
         UnityEngine.Behaviour.set_enabled(/* … */);
@@ -386,6 +390,24 @@ class FixtureEditHeadUpDisplay
         TailCall(UnityEngine.Behaviour.set_enabled);
 
     B5:
+        UnresolvedCall();
+    }
+
+    private void SetEnableDeleteButton(bool enable)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(UnityEngine.Behaviour.set_enabled);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    private void SetEnableRotateButton(bool enable)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(UnityEngine.Behaviour.set_enabled);
+
+    B2:
         UnresolvedCall();
     }
 

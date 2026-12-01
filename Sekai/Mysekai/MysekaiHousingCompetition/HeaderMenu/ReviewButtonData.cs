@@ -3,7 +3,7 @@ namespace Sekai.Mysekai.MysekaiHousingCompetition.HeaderMenu;
 
 class ReviewButtonData
 {
-    public ReviewButtonData(bool isDisplayable, ReviewStatus reviewStatus, bool isInteractive)
+    public ReviewButtonData(bool isDisplayable, ReviewStatus reviewStatus, bool isInteractive, bool isRankRestricted = false, int requiredRank = 0)
     {
         CallConstructor<System.Object>(/* … */);
         return Result();
@@ -16,7 +16,7 @@ class ReviewButtonData
 
     public bool get_IsReviewed()
     {
-        // cmp w8, #2
+        // cmp w8, #3
         return Result();
     }
 

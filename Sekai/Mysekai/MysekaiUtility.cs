@@ -2982,10 +2982,10 @@ class MysekaiUtility
 
     public static UniTask JoinSelectMysekai(long userId, Action onMatchingSuccess, Action onMatchingFailed, MultiRoomMatchingOrganizer.Mode mode, MysekaiVisitType mysekaiVisitType, bool homeToMysekai = false, Action onMaintenanceCallback)
     {
-        // Async MoveNext: 6268 bytes, 371 blocks, 134 conditional branches.
+        // Async MoveNext: 6444 bytes, 390 blocks, 140 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.Realtime.MultiplayCore<object>.get_IsConnected x1
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x12
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x13
         // Async call: Sekai.ApiData.UserMysekaiResponse.GetLatestMysekaiHousingCompetitionBackNumber x1
         // Async call: Sekai.ApiData.UserMysekaiResponse.get_HasMysekaiHousingCompetitionBackNumberNewArrival x1
         // Async call: Sekai.ApiData.UserMysekaiResponse.get_HasMysekaiHousingCompetitionReviewed x1
@@ -2993,11 +2993,10 @@ class MysekaiUtility
         // Async call: Sekai.Mysekai.LoginHelper..ctor x1
         // Async call: Sekai.Mysekai.LoginHelper.Execute x2
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.Disconnect x1
-        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.IsVisiting x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.NewArrivalBackNumberNotificationData..ctor x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.ReviewedNotificationData..ctor x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.UnreadBanInfoNotificationData..ctor x1
-        // Async call: Sekai.Mysekai.MysekaiMultiplayController.IsVisiting x1
+        // Async call: Sekai.Mysekai.MysekaiMultiplayController.IsVisiting x2
         // Async call: Sekai.Mysekai.MysekaiTopicsManager.AddTopicIfNeeded x1
         // Async call: Sekai.Mysekai.MysekaiUtility.ConfirmExpireSiteHousingPresetExtendSlotProcessAsync x1
         // Async call: Sekai.Mysekai.MysekaiUtility.ExecuteGetModuleMaintenance x1
@@ -3007,11 +3006,11 @@ class MysekaiUtility
         // Async call: Sekai.Mysekai.Notification.NotificationStore.get_Instance x3
         // Async call: Sekai.MysekaiBootData..ctor x2
         // Async call: Sekai.UserDataManager.AddTemporaryCache x1
-        // Async call: Sekai.UserInformationModel.get_UserId x1
+        // Async call: Sekai.UserInformationModel.get_UserId x2
         // Async call: System.Action..ctor x6
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Component.get_gameObject x1
-        // Generated implementations: 10, 7668 bytes total.
+        // Generated implementations: 10, 7844 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

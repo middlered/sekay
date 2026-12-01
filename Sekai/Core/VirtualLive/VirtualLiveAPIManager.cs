@@ -336,7 +336,7 @@ class VirtualLiveAPIManager
         if (x21 == 0) goto B44;
         UnresolvedCall();
         if (x8 == 0) goto B44;
-        if (x8 == 0) goto B44;
+        if (x0 == 0) goto B44;
         Core.VirtualLive.VirtualLiveLogManager.GetCheerPointAction(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B44;
@@ -578,14 +578,8 @@ class VirtualLiveAPIManager
         if (x0 == 0) goto B75;
         Core.VirtualLive.CheerActionStack.Clear(/* … */);
         if (x8 == 0) goto B75;
-        if (x20 == 0) goto B75;
-        if ((w8 & (1UL << 0)) != 0) goto B59;
-        UnresolvedCall();
-
-    B59:
-        UnresolvedCall();
-        CallConstructor<Core.VirtualLive.VirtualLiveLogManager.Setting>(/* … */);
-        UnresolvedCall();
+        if (x0 == 0) goto B75;
+        Core.VirtualLive.VirtualLiveLogManager.Initialize(/* … */);
         if (x0 == 0) goto B75;
         UserVirtualLiveUpdateRequest.DeepCopy(/* … */);
         if (x8 == 0) goto B75;
@@ -1341,15 +1335,15 @@ class VirtualLiveAPIManager
 
     private void OnFinishLiveAPI(APICore<UserVirtualLiveUpdateRequest, UserVirtualLiveUpdateResponse> core, Action onFinished)
     {
-        // Async MoveNext: 2060 bytes, 140 blocks, 52 conditional branches.
+        // Async MoveNext: 1996 bytes, 138 blocks, 51 conditional branches.
         // Async call: CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType> x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
-        // Async call: Sekai.Core.VirtualLive.VirtualLiveLogManager.Setting..ctor x1
+        // Async call: Sekai.Core.VirtualLive.VirtualLiveLogManager.Initialize x1
         // Async call: Sekai.LiveTransitioner.Destroy x1
         // Async call: Sekai.Purchase.PurchaseManager.Refund x1
         // Async call: Sekai.VirtualLiveRewardData..ctor x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 2072 bytes total.
+        // Generated implementations: 2, 2008 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

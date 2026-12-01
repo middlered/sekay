@@ -592,22 +592,25 @@ class PurchaseManager
 
     public UniTask ReReflectProduct()
     {
-        // Async MoveNext: 3568 bytes, 202 blocks, 79 conditional branches.
+        // Async MoveNext: 4332 bytes, 251 blocks, 99 conditional branches.
         // Async call: CP.LogUtility.LogError x2
+        // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.CrystalShop.Data.ReReflectItemData..ctor x1
         // Async call: Sekai.Purchase.PurchaseManager.GetReReflectReceiptFromItemId x1
         // Async call: Sekai.Purchase.PurchaseManager.PurchaseReceipt x1
         // Async call: Sekai.Purchase.PurchaseManager.ReReflectProductFinish x2
+        // Async call: Sekai.Purchase.PurchaseManager.SyncDefferedReceipt x1
         // Async call: Sekai.Purchase.PurchaseManager.get_NotPurchaseReceipts x1
         // Async call: Sekai.Service.ServiceException..ctor x1
-        // Async call: System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose x1
-        // Async call: System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext x1
-        // Async call: System.Collections.Generic.Dictionary.ValueCollection<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Values x1
+        // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
+        // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
+        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: System.Enum.ToString x3
         // Async call: System.Int32.ToString x1
+        // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
         // Async call: System.String.Concat x3
-        // Generated implementations: 2, 3580 bytes total.
+        // Generated implementations: 2, 4344 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1293,226 +1296,35 @@ class PurchaseManager
         UnresolvedCall();
     }
 
-    private void SyncDefferedReceipt()
+    public UniTask SyncDefferedReceipt()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-
-    B2:
-        if (x8 != 0) goto B76;
-        goto B77;
-
-    B4:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-
-    B5:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x8 == 0) goto B77;
-
-    B76:
-        if (x0 != 0) goto B78;
-
-    B77:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B63;
-
-    B78:
-        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
-        if (w0 == 0) goto B57;
-
-    B79:
-        UnresolvedCall();
-        CallConstructor<UserDeferredSyncAPIRequest>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x27 == 0) goto B63;
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-        UnresolvedCall();
+        // Async MoveNext: 2144 bytes, 118 blocks, 42 conditional branches.
+        // Async call: CP.LogUtility.LogException x1
+        // Async call: CP.Purchase.ReceiptParser.GetGoogleTransactionId x1
+        // Async call: CP.Purchase.ReceiptParser.ParseGoogleReceipt x1
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
+        // Async call: Sekai.Purchase.PurchaseManager.IsGooglePendingReceipt x1
+        // Async call: Sekai.Purchase.PurchaseManager.get_NotPurchaseReceipts x3
+        // Async call: Sekai.Service.BillingDataService.SyncNotReflectedReceipt x1
+        // Async call: Sekai.UserDeferredBillingAPIRequest..ctor x1
+        // Async call: Sekai.UserDeferredSyncAPIRequest..ctor x1
+        // Async call: System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose x1
+        // Async call: System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext x1
+        // Async call: System.Collections.Generic.Dictionary.ValueCollection<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator x1
+        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Count x2
+        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Values x1
+        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: UnityEngine.JsonUtility.FromJson<__Il2CppFullySharedGenericType> x1
+        // Generated implementations: 2, 2156 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B90;
         UnresolvedCall();
 
-    B12:
-        if (x8 == 0) goto B81;
-        if (x0 != 0) goto B82;
-
-    B81:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B63;
-
-    B82:
-        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
-        // cmp w0, #1
-        if (ArmCondition.LT) goto B54;
-        if ((w8 & (1UL << 0)) != 0) goto B18;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B18:
-        if (x8 == 0) goto B84;
-        if (x0 != 0) goto B85;
-
-    B84:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B63;
-
-    B85:
-        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (x0 == 0) goto B63;
-        System.Collections.Generic.Dictionary.ValueCollection<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-
-    B23:
-        System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B52;
-        if ((w9 & (1UL << 0)) != 0) goto B86;
-        UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B28;
-        goto B29;
-
-    B86:
-        if ((w9 & (1UL << 0)) != 0) goto B29;
-
-    B28:
-        UnresolvedCall();
-
-    B29:
-        UnresolvedCall();
-        UnresolvedCall();
-        CP.Purchase.ReceiptParser.ParseGoogleReceipt(/* … */);
-        UnityEngine.JsonUtility.FromJson<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B31;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B31:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B39;
-        MasterDataManager.GetMasterConfigToInt(/* … */);
-        // cmn w0, #1
-        if (ArmCondition.EQ) goto B35;
-        // cmp w0, w24
-        if (ArmCondition.NE) goto B23;
-        goto B36;
-
-    B35:
-        // cmp w24, #4
-        if (ArmCondition.NE) goto B23;
-
-    B36:
-        UnresolvedCall();
-        CallConstructor<UserDeferredBillingAPIRequest>(/* … */);
-        if (x24 == 0) goto B40;
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x28 == 0) goto B41;
-        UnresolvedCall();
-        goto B23;
-
-    B39:
-        UnresolvedCall();
-        goto B66;
-
-    B40:
-        UnresolvedCall();
-        goto B66;
-
-    B41:
-        UnresolvedCall();
-        goto B66;
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
-        goto B47;
-
-    B47:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B71;
+    B90:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w0 == 0) goto B65;
         UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B51;
-        UnresolvedCall();
-
-    B51:
-        CP.LogUtility.LogException(/* … */);
-        goto B23;
-
-    B52:
-
-    B53:
-        System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 != 0) goto B64;
-
-    B54:
-        if (x0 == 0) goto B63;
-        Service.BillingDataService.SyncNotReflectedReceipt(/* … */);
-
-    B56:
-        return;
-
-    B57:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B63;
-        if (x8 == 0) goto B56;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B63;
-        if (x8 == 0) goto B63;
-        if (x8 != 0) goto B79;
-        goto B56;
-
-    B63:
-        UnresolvedCall();
-
-    B64:
-        UnresolvedCall();
-
-    B65:
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B66:
-        goto B69;
-        goto B71;
-
-    B69:
-        UnresolvedCall();
-        goto B72;
-        goto B71;
-        goto B71;
-
-    B71:
-
-    B72:
-        // cmp w22, #1
-        if (ArmCondition.NE) goto B75;
-        UnresolvedCall();
-        UnresolvedCall();
-        goto B53;
-
-    B75:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        return Result();
     }
 
     public bool get_CanMakePayments()

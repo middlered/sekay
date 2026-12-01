@@ -61,12 +61,12 @@ class MusicScoreMakerUtility
         UnresolvedCall();
         System.Enum.ToString(/* … */);
         UnresolvedCall();
-        if (x1 != 0) goto B9;
+        if (x1 != 0) goto B18;
 
-    B9:
+    B18:
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ApiData.UserCustomMusicScoreInfo>(/* … */);
         if (x1 != 0) goto B11;
 
     B11:
@@ -157,7 +157,8 @@ class MusicScoreMakerUtility
     B20:
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         if (x0 == 0) goto B22;
-        TailCall(Sekai.MusicScoreMaker.OutGame.MusicScoreMakerMusicScoreIdCopyCompleteSubWindowDialog.Setup);
+        if (x0 == 0) goto B22;
+        TailJumpIndirect(x3);
 
     B22:
         UnresolvedCall();

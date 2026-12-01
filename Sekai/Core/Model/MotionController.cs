@@ -59,6 +59,10 @@ class MotionController
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -212,16 +216,16 @@ class MotionController
         return;
     }
 
-    private void CleareMoveEye()
+    private void ClearMoveEye()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B2:
         // cmp w8, #1
         if (ArmCondition.NE) goto B12;
         if (x0 == 0) goto B13;
@@ -283,6 +287,57 @@ class MotionController
         UnresolvedCall();
     }
 
+    public void DisableEyeballControl()
+    {
+        if (w8 == 0) goto B2;
+        Core.Model.MotionController.GetCurrentEyePosition(/* … */);
+
+    B2:
+        return;
+    }
+
+    public void EnableEyeballControl()
+    {
+        if (w8 == 0) goto B2;
+        return;
+
+    B2:
+        Core.Model.MotionController.GetCurrentEyePosition(/* … */);
+        return;
+    }
+
+    private Vector2 GetCurrentEyePosition()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B11;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B11;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B11;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B11;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B11;
+        UnityEngine.SkinnedMeshRenderer.GetBlendShapeWeight(/* … */);
+        if (x0 == 0) goto B11;
+        UnityEngine.SkinnedMeshRenderer.GetBlendShapeWeight(/* … */);
+        if (x0 == 0) goto B11;
+        UnityEngine.SkinnedMeshRenderer.GetBlendShapeWeight(/* … */);
+        if (x0 == 0) goto B11;
+        UnityEngine.SkinnedMeshRenderer.GetBlendShapeWeight(/* … */);
+        return Result();
+
+    B11:
+        UnresolvedCall();
+    }
+
     public string GetCurrentMotionBundleName(MotionController.PLAYABLE_LAYER layer)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -321,6 +376,19 @@ class MotionController
 
     B5:
         UnresolvedCall();
+    }
+
+    public bool IsEyeballControlFace(string animationName)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B4;
+        TailCall(System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains);
+
+    B4:
+        return Result();
     }
 
     private void LateUpdate()
@@ -595,6 +663,11 @@ class MotionController
 
     B13:
         UnresolvedCall();
+    }
+
+    public void SetEyeballControlFaceList(List<string> list)
+    {
+        TailCall(Unresolved);
     }
 
     public void SetLayerMask(MotionController.PLAYABLE_LAYER layer, AvatarMask mask)
@@ -1217,15 +1290,15 @@ class MotionController
     {
         // Generated implementations: 1, 324 bytes total.
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B10;
         // cmp w8, #1
         if (ArmCondition.NE) goto B4;
         _ = UnityEngine.Time.deltaTime;
-        TailCall(Sekai.Core.Model.MotionController.<UpdateBlink>g__UpdateFacialControll|89_0);
+        TailCall(Sekai.Core.Model.MotionController.<UpdateBlink>g__UpdateFacialControll|95_0);
 
-    B8:
+    B10:
         _ = UnityEngine.Time.deltaTime;
-        Core.Model.MotionController.<UpdateBlink>g__UpdateFacialControll|89_0(/* … */);
+        Core.Model.MotionController.<UpdateBlink>g__UpdateFacialControll|95_0(/* … */);
         _ = UnityEngine.Time.deltaTime;
         // fcmp s0, s1
         if (ArmCondition.GE) goto B5;
@@ -1437,37 +1510,29 @@ class MotionController
 
     private void UpdateMoveEye()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B43;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B43:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B41;
+        if (ArmCondition.NE) goto B61;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B61;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
+        _ = UnityEngine.Time.deltaTime;
+        // fcmp s0, #0.0
+        if (ArmCondition.LS) goto B62;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B61;
+        Core.Model.MotionController.GetCurrentEyePosition(/* … */);
+        // fcmp s9, s8
+        // fcmp s9, #0.0
+        TailCall(Sekai.Core.Model.MotionController.WriteEyeBlendShape);
+
+    B3:
         if (x20 == 0) goto B42;
         // cmp w8, #1
         if (ArmCondition.EQ) goto B8;
-        if ((w8 & (1UL << 0)) == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B65;
 
-    B6:
-        if (x20 != 0) goto B47;
-        goto B42;
-
-    B8:
-        _ = UnityEngine.Time.deltaTime;
-        // fcmp s0, s1
-        if (ArmCondition.GE) goto B46;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
-        goto B12;
-
-    B46:
-        if ((w8 & (1UL << 0)) != 0) goto B6;
-
-    B12:
-        UnresolvedCall();
+    B57:
         if (x20 == 0) goto B42;
 
     B47:
@@ -1475,12 +1540,30 @@ class MotionController
         if (w8 == 0) goto B50;
 
     B48:
-        if ((w8 & (1UL << 0)) == 0) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B63;
 
-    B16:
-        // fcmp s1, s0
-        if (ArmCondition.MI) goto B21;
-        goto B21;
+    B58:
+        // fcmp s1, s2
+        if (ArmCondition.PL) goto B26;
+        // fcmp s8, #0.0
+        if (ArmCondition.GT) goto B66;
+
+    B60:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B67;
+
+    B61:
+        return;
+
+    B62:
+        return;
+
+    B8:
+        _ = UnityEngine.Time.deltaTime;
+        // fcmp s0, s1
+        if (ArmCondition.GE) goto B46;
+        if ((w8 & (1UL << 0)) != 0) goto B57;
+        goto B65;
 
     B49:
         UnresolvedCall();
@@ -1488,54 +1571,90 @@ class MotionController
 
     B50:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B58;
 
-    B20:
-
-    B21:
-        if (x0 == 0) goto B42;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B42;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B42;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B42;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B41;
+    B63:
         // fcmp s8, #0.0
-        if (ArmCondition.LE) goto B30;
-        if (x0 == 0) goto B42;
-        UnityEngine.SkinnedMeshRenderer.SetBlendShapeWeight(/* … */);
-        if (x0 == 0) goto B42;
-        goto B33;
+        if (ArmCondition.LE) goto B60;
+        goto B66;
 
-    B30:
-        if (x0 == 0) goto B42;
-        UnityEngine.SkinnedMeshRenderer.SetBlendShapeWeight(/* … */);
-        if (x0 == 0) goto B42;
+    B46:
+        if ((w8 & (1UL << 0)) != 0) goto B57;
 
-    B33:
-        UnityEngine.SkinnedMeshRenderer.SetBlendShapeWeight(/* … */);
-        // fcmp s1, #0.0
-        if (ArmCondition.LE) goto B37;
-        if (x0 == 0) goto B42;
-        UnityEngine.SkinnedMeshRenderer.SetBlendShapeWeight(/* … */);
-        if (x0 == 0) goto B42;
-        goto B40;
-
-    B37:
-        if (x0 == 0) goto B42;
-        UnityEngine.SkinnedMeshRenderer.SetBlendShapeWeight(/* … */);
-        if (x0 == 0) goto B42;
-
-    B40:
-        UnityEngine.SkinnedMeshRenderer.SetBlendShapeWeight(/* … */);
-
-    B41:
-        return;
+    B65:
+        UnresolvedCall();
+        if (x20 != 0) goto B47;
 
     B42:
+        UnresolvedCall();
+
+    B26:
+        // fcmp s8, #0.0
+        if (ArmCondition.LE) goto B60;
+
+    B66:
+        _ = UnityEngine.Time.deltaTime;
+        // fcmp s0, #0.0
+        // fcmp s0, s2
+        // fcmp s0, #0.0
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B61;
+
+    B67:
+        TailCall(Sekai.Core.Model.MotionController.WriteEyeBlendShape);
+    }
+
+    private void WriteEyeBlendShape(Vector2 eyeMove)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B20;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B20;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B20;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B20;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        // fcmp s9, #0.0
+        if (ArmCondition.LE) goto B13;
+        if (x0 == 0) goto B20;
+        UnityEngine.SkinnedMeshRenderer.SetBlendShapeWeight(/* … */);
+        if (x0 == 0) goto B20;
+        UnityEngine.SkinnedMeshRenderer.SetBlendShapeWeight(/* … */);
+        // fcmp s8, #0.0
+        if (ArmCondition.GT) goto B16;
+
+    B10:
+        if (x0 == 0) goto B20;
+        UnityEngine.SkinnedMeshRenderer.SetBlendShapeWeight(/* … */);
+        if (x0 == 0) goto B20;
+        goto B19;
+
+    B13:
+        if (x0 == 0) goto B20;
+        UnityEngine.SkinnedMeshRenderer.SetBlendShapeWeight(/* … */);
+        if (x0 == 0) goto B20;
+        UnityEngine.SkinnedMeshRenderer.SetBlendShapeWeight(/* … */);
+        // fcmp s8, #0.0
+        if (ArmCondition.LE) goto B10;
+
+    B16:
+        if (x0 == 0) goto B20;
+        UnityEngine.SkinnedMeshRenderer.SetBlendShapeWeight(/* … */);
+        if (x0 == 0) goto B20;
+
+    B19:
+        UnityEngine.SkinnedMeshRenderer.SetBlendShapeWeight(/* … */);
+        return;
+
+    B20:
         UnresolvedCall();
     }
 
@@ -1610,13 +1729,13 @@ class MotionController
     {
         // cmp w8, w1
         if (ArmCondition.EQ) goto B2;
-        if ((w1 & (1UL << 0)) == 0) goto B3;
+        if ((w1 & (1UL << 0)) == 0) goto B4;
 
     B2:
         return;
 
-    B3:
-        TailCall(Sekai.Core.Model.MotionController.CleareMoveEye);
+    B4:
+        TailCall(Sekai.Core.Model.MotionController.ClearMoveEye);
     }
 
     public void set_OnUpdateLipSync(Action value)

@@ -396,7 +396,7 @@ class MysekaiCharacterIK
 
     public UniTask<bool> SetIKTargetAsync(Transform target, CancellationToken ct)
     {
-        // Async MoveNext: 3012 bytes, 193 blocks, 86 conditional branches.
+        // Async MoveNext: 3020 bytes, 193 blocks, 86 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Timeout x1
@@ -407,7 +407,7 @@ class MysekaiCharacterIK
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x3
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 3, 3264 bytes total.
+        // Generated implementations: 3, 3272 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

@@ -184,16 +184,16 @@ class PerformerModel
 
     public void Move(Vector3 position, float duration, float startTime = 0)
     {
-        // Generated implementations: 1, 340 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 168 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.VirtualLive.PerformerModel.<>c__DisplayClass51_0>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
         if (x0 == 0) goto B5;
@@ -383,7 +383,7 @@ class PerformerModel
     public void PlayAlphaTween(float from, float to, float fadeTime, Action onFinished)
     {
         // Generated implementations: 2, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -391,9 +391,9 @@ class PerformerModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.VirtualLive.PerformerModel.<>c__DisplayClass49_0>(/* … */);
         if (x19 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
@@ -532,14 +532,14 @@ class PerformerModel
     public void SetLayerWeight(MotionController.PLAYABLE_LAYER layer, float weight, float duration = 0, float startTime = 0)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.VirtualLive.PerformerModel.<>c__DisplayClass40_0>(/* … */);
         if (x20 == 0) goto B15;
         UnresolvedCall();
         if (x8 == 0) goto B15;
@@ -690,6 +690,8 @@ class PerformerModel
         if (x8 == 0) goto B72;
         Core.VirtualLive.UniqueControlFaceData.GetAnimationNameEyeMoveFacialControllDict(/* … */);
         if (x23 == 0) goto B72;
+        UnresolvedCall();
+        if (x0 == 0) goto B72;
         UnresolvedCall();
         UnityEngine.Resources.Load<object>(/* … */);
         if (x0 == 0) goto B72;

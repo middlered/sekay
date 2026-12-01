@@ -148,7 +148,7 @@ class LiveMultiplayController
 
     public void ReturnToLobby(Action<MoveRoomResult> onFinish)
     {
-        // Generated implementations: 1, 108 bytes total.
+        // Generated implementations: 1, 124 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -189,8 +189,7 @@ class LiveMultiplayController
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B16;
         StreamingLive.LiveRoom.MoveLiveToLobby(/* … */);
-        if (x0 == 0) goto B16;
-        StreamingLive.NoticeGroup.StopSync(/* … */);
+        if (x8 == 0) goto B16;
         return;
 
     B16:
@@ -287,14 +286,14 @@ class LiveMultiplayController
         CallIndirect(x9);
         if (x0 == 0) goto B114;
         CP.Realtime.MultiplayCore<object>.GetGroup(/* … */);
-        if (x0 == 0) goto B130;
+        if (x0 == 0) goto B139;
         // cmp w11, w10
         if (ArmCondition.HS) goto B35;
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B25;
         goto B24;
 
-    B130:
+    B139:
         UnresolvedCall();
         CallConstructor<StreamingLive.NoticeGroup>(/* … */);
         UnresolvedCall();
@@ -331,7 +330,7 @@ class LiveMultiplayController
         if (ArmCondition.HS) goto B40;
 
     B34:
-        goto B131;
+        goto B140;
 
     B35:
         // cmp x9, x8
@@ -351,10 +350,10 @@ class LiveMultiplayController
     B40:
         // cmp x11, x10
 
-    B131:
+    B140:
         UnresolvedCall();
         CallConstructor<SuperVirtualLive.RoomLinkStamp>(/* … */);
-        if (x27 == 0) goto B114;
+        if (x26 == 0) goto B114;
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
@@ -393,7 +392,7 @@ class LiveMultiplayController
         if (ArmCondition.HS) goto B62;
 
     B58:
-        goto B132;
+        goto B141;
 
     B59:
         // cmp x10, x9
@@ -407,10 +406,10 @@ class LiveMultiplayController
     B62:
         // cmp x11, x10
 
-    B132:
+    B141:
         UnresolvedCall();
         CallConstructor<SuperVirtualLive.RoomLinkVirtualItem>(/* … */);
-        if (x27 == 0) goto B114;
+        if (x26 == 0) goto B114;
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B66;
         UnresolvedCall();
@@ -449,7 +448,7 @@ class LiveMultiplayController
         if (ArmCondition.HS) goto B84;
 
     B80:
-        goto B133;
+        goto B142;
 
     B81:
         // cmp x10, x9
@@ -463,10 +462,10 @@ class LiveMultiplayController
     B84:
         // cmp x11, x10
 
-    B133:
+    B142:
         UnresolvedCall();
         CallConstructor<SuperVirtualLive.RoomLinkMessage>(/* … */);
-        if (x27 == 0) goto B114;
+        if (x26 == 0) goto B114;
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B88;
         UnresolvedCall();
@@ -505,7 +504,7 @@ class LiveMultiplayController
         if (ArmCondition.HS) goto B106;
 
     B102:
-        goto B134;
+        goto B143;
 
     B103:
         // cmp x10, x9
@@ -519,18 +518,9 @@ class LiveMultiplayController
     B106:
         // cmp x11, x10
 
-    B134:
+    B143:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B136;
-        UnresolvedCall();
-
-    B136:
-        CallConstructor<SuperVirtualLive.RoomLinkItemMediator<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B138;
-        UnresolvedCall();
-
-    B138:
-        SuperVirtualLive.RoomLinkItemMediator<__Il2CppFullySharedGenericStructType>.RegisterReceiver(/* … */);
+        CallConstructor<StreamingLive.RoomLinkPenlightColor>(/* … */);
         if (x24 == 0) goto B114;
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B110;

@@ -5,20 +5,12 @@ class ColorfulPassItemData
 {
     public ColorfulPassItemData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B6:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        TailCall(System.Object..ctor);
+        TailCall(Sekai.CrystalShop.Data.ShopBaseItemData..ctor);
     }
 
     public override List<ShopBaseItemData.Setting> Create(UserShopItemResponse response)
     {
-        // Generated implementations: 2, 1016 bytes total.
+        // Generated implementations: 2, 996 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

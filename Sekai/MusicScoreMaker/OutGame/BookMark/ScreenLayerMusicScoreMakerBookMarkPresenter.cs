@@ -10,13 +10,12 @@ class ScreenLayerMusicScoreMakerBookMarkPresenter
 
     public UniTask ApplyCategoryWithMusicScoreAsync(string musicScoreId, CancellationToken ct)
     {
-        // Async MoveNext: 1912 bytes, 124 blocks, 49 conditional branches.
+        // Async MoveNext: 2044 bytes, 126 blocks, 50 conditional branches.
         // Async call: Sekai.MusicScoreMaker.OutGame.BookMark.ScreenLayerMusicScoreMakerBookMarkView.SetupCategoryTab x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryPresenterBase.OnEnterAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryPresenterBase.SetupForCustomInitialContentAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.MusicScoreInfoBootData..ctor x1
         // Async call: System.Object..ctor x2
-        // Generated implementations: 2, 1924 bytes total.
+        // Generated implementations: 2, 2056 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -128,11 +127,9 @@ class ScreenLayerMusicScoreMakerBookMarkPresenter
 
     public UniTask<bool> OnBackBeforeContentAsync()
     {
-        // Async MoveNext: 1008 bytes, 65 blocks, 25 conditional branches.
-        // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryPresenterBase.RequestBackAsync x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryPresenterBase.get_IsEnableBackContent x1
+        // Async MoveNext: 1200 bytes, 72 blocks, 29 conditional branches.
         // Async call: System.Threading.CancellationToken.get_None x1
-        // Generated implementations: 2, 1100 bytes total.
+        // Generated implementations: 2, 1292 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -188,11 +185,10 @@ class ScreenLayerMusicScoreMakerBookMarkPresenter
 
     public UniTask PauseAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1224 bytes, 81 blocks, 37 conditional branches.
+        // Async MoveNext: 1356 bytes, 83 blocks, 38 conditional branches.
         // Async call: Sekai.MusicScoreMaker.OutGame.BookMark.ScreenLayerMusicScoreMakerBookMarkPresenter.ClearBackUIScreenOverride x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryPresenterBase.OnExitAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.ScreenBackground.Dispose x1
-        // Generated implementations: 2, 1236 bytes total.
+        // Generated implementations: 2, 1368 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -223,12 +219,11 @@ class ScreenLayerMusicScoreMakerBookMarkPresenter
 
     public UniTask ResumeAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1196 bytes, 76 blocks, 31 conditional branches.
-        // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryPresenterBase.OnEnterAsync x1
+        // Async MoveNext: 1328 bytes, 78 blocks, 32 conditional branches.
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.ScreenBackground.Initialize x1
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1208 bytes total.
+        // Generated implementations: 2, 1340 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -273,11 +268,10 @@ class ScreenLayerMusicScoreMakerBookMarkPresenter
 
     public UniTask SetupCategoryAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1600 bytes, 110 blocks, 45 conditional branches.
+        // Async MoveNext: 1732 bytes, 112 blocks, 46 conditional branches.
         // Async call: Sekai.MusicScoreMaker.OutGame.BookMark.ScreenLayerMusicScoreMakerBookMarkView.SetupCategoryTab x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryPresenterBase.OnEnterAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryPresenterBase.SetupAsync x1
-        // Generated implementations: 2, 1612 bytes total.
+        // Generated implementations: 2, 1744 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

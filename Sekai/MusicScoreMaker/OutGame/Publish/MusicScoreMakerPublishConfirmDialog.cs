@@ -44,9 +44,10 @@ class MusicScoreMakerPublishConfirmDialog
 
     private void OnDerivativeAllowedChanged(int index)
     {
+        if (x8 == 0) goto B6;
         if (x0 == 0) goto B6;
         // cmp w1, #1
-        MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmModel.ApplyDerivativeAllowed(/* … */);
+        MusicScoreMaker.OutGame.MusicScorePublishRequestData.ApplyIsDerivativeAllowed(/* … */);
         if (x8 == 0) goto B6;
         if (x8 == 0) goto B6;
         if (x9 == 0) goto B6;
@@ -82,13 +83,14 @@ class MusicScoreMakerPublishConfirmDialog
     private void OnEndEditDescriptionSuccess(string description)
     {
         NGWordChecker.CheckNGWords(/* … */);
-        if (w0 == 0) goto B2;
+        if (w0 == 0) goto B12;
         NGWordChecker.ShowNGWordSubWindow(/* … */);
         goto B4;
 
-    B2:
+    B12:
+        if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
-        MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmModel.ApplyDescription(/* … */);
+        MusicScoreMaker.OutGame.MusicScorePublishRequestData.ApplyDescription(/* … */);
 
     B4:
         if (x8 == 0) goto B11;
@@ -120,13 +122,14 @@ class MusicScoreMakerPublishConfirmDialog
     private void OnEndEditTitleSuccess(string title)
     {
         NGWordChecker.CheckNGWords(/* … */);
-        if (w0 == 0) goto B2;
+        if (w0 == 0) goto B12;
         NGWordChecker.ShowNGWordSubWindow(/* … */);
         goto B4;
 
-    B2:
+    B12:
+        if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
-        MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmModel.ApplyTitle(/* … */);
+        MusicScoreMaker.OutGame.MusicScorePublishRequestData.ApplyTitle(/* … */);
 
     B4:
         if (x8 == 0) goto B11;
@@ -323,7 +326,7 @@ class MusicScoreMakerPublishConfirmDialog
 
     private void Setup(MusicScoreMakerData musicScoreData, bool hasBaseMusicScore, MusicDifficulty recommendedDifficulty, Action<MusicScorePublishRequestData> onRequestSubmitCallback)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -339,7 +342,7 @@ class MusicScoreMakerPublishConfirmDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B28:
         UnresolvedCall();
         CallConstructor<MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmModel>(/* … */);
         UnresolvedCall();

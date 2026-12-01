@@ -5,10 +5,10 @@ class ScreenLayerMusicScoreDetailModel
 {
     public ScreenLayerMusicScoreDetailModel(MusicScoreData musicScoreData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<MusicScoreMaker.OutGame.MusicScoreDetailViewData>(/* … */);
         UnresolvedCall();
@@ -86,10 +86,10 @@ class ScreenLayerMusicScoreDetailModel
         if (x8 == 0) goto B26;
         if (x9 == 0) goto B26;
         UnityEngine.Random.Range(/* … */);
-        if (x0 == 0) goto B26;
-        MusicScoreMaker.OutGame.MusicScoreData.GetDisplayAuthorName(/* … */);
-        if (x0 == 0) goto B26;
-        _ = MusicScoreMaker.OutGame.MusicScoreData.HasBaseMusicScore;
+        if (x8 == 0) goto B26;
+        Utility.UserDataUtility.GetDisplayUserName(/* … */);
+        if (x8 == 0) goto B26;
+        System.String.IsNullOrEmpty(/* … */);
         if (x8 == 0) goto B26;
         if (x25 == 0) goto B26;
         MusicScoreMaker.OutGame.MusicScoreDetailInfoViewData.Apply(/* … */);

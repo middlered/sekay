@@ -5,21 +5,12 @@ class FrictionHideLongNote
 {
     public FrictionHideLongNote()
     {
-        TailCall(Sekai.Live.LongNote..ctor);
+        TailCall(Sekai.Live.FrictionLongNote..ctor);
     }
 
     public FrictionHideLongNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, NoteType type, LiveBundleBuildData bundleBuildData, float speedRatio, NoteLineType lineType = (NoteLineType)0)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
-        if (w8 != 0) goto B12;
-        UnresolvedCall();
-
-    B12:
-        LiveUtility.GetLaneOffset(/* … */);
-        CallConstructor<Live.LongNote>(/* … */);
+        CallConstructor<Live.FrictionLongNote>(/* … */);
         return Result();
     }
 

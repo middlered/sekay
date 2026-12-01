@@ -1267,8 +1267,8 @@ class MySekaiTalkEngine
 
     public static void HideEmoticon(long characterUnitId, float time)
     {
-        // Generated implementations: 1, 212 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 220 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1276,9 +1276,9 @@ class MySekaiTalkEngine
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<>c__DisplayClass76_0>(/* … */);
         if (x20 == 0) goto B7;
         if (w8 != 0) goto B5;
         UnresolvedCall();
@@ -2236,7 +2236,7 @@ class MySekaiTalkEngine
     public static void PlayAnimation(long characterUnitId, string animationName, float delay, float animationSpeed, float animationBlendTime)
     {
         // Generated implementations: 1, 176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2244,9 +2244,9 @@ class MySekaiTalkEngine
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<>c__DisplayClass79_0>(/* … */);
         if (x21 == 0) goto B7;
         UnresolvedCall();
         // fcmp s10, #0.0
@@ -2758,7 +2758,7 @@ class MySekaiTalkEngine
     public static void ShowFixtureEffect(string effectName, float delay)
     {
         // Generated implementations: 1, 176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2766,9 +2766,9 @@ class MySekaiTalkEngine
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<>c__DisplayClass80_0>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
         if (w8 != 0) goto B5;

@@ -5,21 +5,16 @@ class SearchDetailViewData
 {
     public SearchDetailViewData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicFilterViewData>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
-        UnresolvedCall();
+        CallConstructor<MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicScoreTagFilterViewData>(/* … */);
         UnresolvedCall();
         TailCall(Sekai.MusicScoreMaker.OutGame.Common.Content.ContentViewDataBase..ctor);
     }

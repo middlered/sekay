@@ -104,9 +104,8 @@ class MysekaiMenuUIContent
 
     private void OnClickLeaveMysekai()
     {
-        // Generated implementations: 1, 92 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
+        // Generated implementations: 2, 312 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -114,38 +113,67 @@ class MysekaiMenuUIContent
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B18:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B15;
+        _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
+        if (x0 == 0) goto B15;
+        if (x9 == 0) goto B24;
+
+    B22:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B36;
+        if (ArmCondition.NE) goto B22;
+
+    B24:
         UnresolvedCall();
+        CallIndirect(x9);
+        if (x8 == 0) goto B15;
 
-    B4:
-        _ = ScreenManager.Instance;
-        if (w8 == 0) goto B8;
-        if (x23 == 0) goto B9;
+    B25:
+        if (w8 == 0) goto B29;
+        if (x20 == 0) goto B9;
 
-    B6:
-        if (x20 != 0) goto B12;
-        goto B15;
+    B27:
+        if (w8 == 0) goto B31;
 
-    B8:
+    B28:
+        if (x21 != 0) goto B35;
+        goto B32;
+
+    B29:
         UnresolvedCall();
-        if (x23 != 0) goto B6;
+        if (x20 != 0) goto B27;
 
     B9:
-        if (w9 != 0) goto B11;
+        if (w9 != 0) goto B30;
         UnresolvedCall();
 
-    B11:
+    B30:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
-        if (x20 == 0) goto B15;
+        if (w8 != 0) goto B28;
 
-    B12:
-        ScreenManager.Show2ButtonDialog<object>(/* … */);
-        if (x8 == 0) goto B15;
-        if (x0 == 0) goto B15;
-        TailCall(Sekai.Common2ButtonDialog.SetMessageBodyText);
+    B31:
+        UnresolvedCall();
+        if (x21 != 0) goto B35;
+
+    B32:
+        if (w9 != 0) goto B34;
+        UnresolvedCall();
+
+    B34:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+
+    B35:
+        TailCall(Sekai.Mysekai.MysekaiLeaveConfirmDialog.Show);
+
+    B36:
+        CallIndirect(x9);
+        if (x8 != 0) goto B25;
 
     B15:
         UnresolvedCall();

@@ -10,9 +10,9 @@ class NPCAvatarRandomWalkObjective
 
     public override UniTask ExecuteAsync()
     {
-        // Async MoveNext: 800 bytes, 38 blocks, 14 conditional branches.
+        // Async MoveNext: 804 bytes, 38 blocks, 14 conditional branches.
         // Async call: Sekai.Mysekai.NPCAvatarMoveExecutor.MoveAsync x1
-        // Generated implementations: 2, 812 bytes total.
+        // Generated implementations: 2, 816 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

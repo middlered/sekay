@@ -11,9 +11,9 @@ class MysekaiHousingCompetitionReviewService
         TailCall(Unresolved);
     }
 
-    public UniTask<ReviewRequestResultType> ExecuteAsync()
+    public UniTask<ReviewRequestResultType> ExecuteAsync(CancellationToken cancellationToken)
     {
-        // Async MoveNext: 1772 bytes, 91 blocks, 32 conditional branches.
+        // Async MoveNext: 1776 bytes, 91 blocks, 32 conditional branches.
         // Async call: CP.API.APIUtility.SetErrorHandlingMessageChangeHandler x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
@@ -27,17 +27,18 @@ class MysekaiHousingCompetitionReviewService
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1884 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1888 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

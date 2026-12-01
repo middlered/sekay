@@ -482,7 +482,7 @@ class NPCAvatarMoveExecutor
 
     public static UniTask<AvatarMoveStatus> MoveAsync(float goalDistance, NPCBehaviourReferences reference, CancellationToken ct, Vector3 lookAtTarget)
     {
-        // Async MoveNext: 5020 bytes, 415 blocks, 145 conditional branches.
+        // Async MoveNext: 5032 bytes, 415 blocks, 145 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.AvatarDataStore.FindNPC x1
@@ -497,6 +497,7 @@ class NPCAvatarMoveExecutor
         // Async call: Sekai.Mysekai.NPCAvatarMoveExecutor.IfMoveTargetFixtureActionPosition x1
         // Async call: Sekai.Mysekai.NPCAvatarMoveExecutor.IfMoveTargetPosition x1
         // Async call: Sekai.Mysekai.NPCAvatarMoveExecutor.NoUseNavmeshMoveAsync x1
+        // Async call: Sekai.Mysekai.NPCAvatarMoveExecutor.<>c__DisplayClass4_0..ctor x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.DoLookAtAsync x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetNavMesh x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetupMoveNavMesh x1
@@ -508,12 +509,11 @@ class NPCAvatarMoveExecutor
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType> x1
-        // Async call: System.Object..ctor x1
         // Async call: UnityEngine.GameObject.get_transform x5
         // Async call: UnityEngine.Transform.get_position x3
         // Async call: UnityEngine.Transform.get_rotation x1
         // Async call: UnityEngine.Transform.set_position x1
-        // Generated implementations: 4, 6220 bytes total.
+        // Generated implementations: 4, 6232 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -535,7 +535,7 @@ class NPCAvatarMoveExecutor
 
     public static UniTask<AvatarMoveStatus> NoUseNavmeshMoveAsync(NPCAvatarPresenter npc, Vector3 targetPosition, Quaternion targetRotation, float speed, CancellationToken ct)
     {
-        // Async MoveNext: 1636 bytes, 88 blocks, 29 conditional branches.
+        // Async MoveNext: 1632 bytes, 88 blocks, 29 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x2
         // Async call: Sekai.Mysekai.MoveUtility.NoUseNavmeshMoveLerpAsync x1
         // Async call: Sekai.Mysekai.MysekaiUtility.GetRotateTime x1
@@ -548,7 +548,7 @@ class NPCAvatarMoveExecutor
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetupMoveNonNavMesh x1
         // Async call: UnityEngine.Quaternion.Internal_MakePositive x1
         // Async call: UnityEngine.Quaternion.Internal_ToEulerRad x1
-        // Generated implementations: 2, 1728 bytes total.
+        // Generated implementations: 2, 1724 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

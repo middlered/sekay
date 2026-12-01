@@ -98,7 +98,7 @@ class SekaiManaResolver
 
     B33:
         System.String.Concat(/* … */);
-        if (x0 != 0) goto B45;
+        if (x0 != 0) goto B46;
         goto B44;
 
     B7:
@@ -121,7 +121,7 @@ class SekaiManaResolver
     B40:
         if (x0 == 0) goto B44;
 
-    B45:
+    B46:
         LivePerformance.ManaMeshInfoContainer.GetMeshInfo(/* … */);
         return Result();
 
@@ -184,12 +184,12 @@ class SekaiManaResolver
 
     B17:
         System.String.Concat(/* … */);
-        if (w9 != 0) goto B23;
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B23:
+    B29:
         UnityEngine.Debug.LogWarning(/* … */);
-        goto B27;
+        return Result();
 
     B8:
         UnresolvedCall();
@@ -203,16 +203,10 @@ class SekaiManaResolver
         if (x19 == 0) goto B15;
         _ = UnityEngine.Renderer.sharedMaterial;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B26;
-        UnresolvedCall();
-
-    B26:
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<LivePerformance.ManaMeshInfo>(/* … */);
+        if (x21 == 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
-
-    B27:
         return Result();
 
     B15:

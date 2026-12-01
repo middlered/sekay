@@ -1660,14 +1660,18 @@ class SekaiManaMixerBehaviour
     private IEnumerator seekPlaybackEnumerator()
     {
         // Generated implementations: 7, 696 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<LivePerformance.SekaiManaMixerBehaviour.<seekPlaybackEnumerator>d__45>(/* … */);
+        if (x20 == 0) goto B10;
         UnresolvedCall();
         return Result();
+
+    B10:
+        UnresolvedCall();
     }
 
 }

@@ -101,16 +101,14 @@ class NPCAvatarSubCharacterFixtureActionObjective
 
     public override UniTask ExecuteAsync()
     {
-        // Async MoveNext: 2820 bytes, 195 blocks, 66 conditional branches.
+        // Async MoveNext: 2748 bytes, 194 blocks, 65 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.TimeoutWithoutException x1
         // Async call: Sekai.Mysekai.AvatarDataStore.FindNPC x1
-        // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner x1
-        // Async call: Sekai.Mysekai.NPCAvatarAIModel.ResetAITalkData x1
-        // Async call: Sekai.Mysekai.NPCAvatarAIModel.UpdateObjective x1
+        // Async call: Sekai.Mysekai.NPCAvatarAIModel.ForceUpdateObjective x1
         // Async call: Sekai.Mysekai.NPCAvatarAITalkData.get_TargetFixture x1
         // Async call: Sekai.Mysekai.NPCAvatarModel.ForceUpdateObjective x2
         // Async call: Sekai.Mysekai.NPCAvatarMoveExecutor.MoveAsync x1
@@ -120,7 +118,7 @@ class NPCAvatarSubCharacterFixtureActionObjective
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 4, 3608 bytes total.
+        // Generated implementations: 4, 3536 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

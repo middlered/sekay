@@ -241,14 +241,15 @@ class RoadEditPlanningState
 
     private void ClearPlanningData()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B44;
         if (w8 == 0) goto B33;
 
     B32:
         if (x20 != 0) goto B6;
         goto B31;
 
-    B4:
+    B44:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -283,10 +284,14 @@ class RoadEditPlanningState
         if (x8 == 0) goto B31;
         if (x0 == 0) goto B31;
         Mysekai.RoadEditModel.ClearSelectedTile(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B43;
+        if ((w8 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
 
-    B43:
+    B46:
+        if (w8 != 0) goto B48;
+        UnresolvedCall();
+
+    B48:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -332,7 +337,7 @@ class RoadEditPlanningState
 
     private UniTask DelayUpdateHUD()
     {
-        // Async MoveNext: 1588 bytes, 102 blocks, 36 conditional branches.
+        // Async MoveNext: 1640 bytes, 105 blocks, 37 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
@@ -346,7 +351,7 @@ class RoadEditPlanningState
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 1600 bytes total.
+        // Generated implementations: 2, 1652 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -909,15 +914,20 @@ class RoadEditPlanningState
 
     public void OnDragStart(Ray ray)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
-
-    B32:
-        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
-    B33:
+    B35:
+        if ((w8 & (1UL << 0)) != 0) goto B36;
+        UnresolvedCall();
+
+    B36:
+        if (w8 != 0) goto B38;
+        UnresolvedCall();
+
+    B38:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1050,6 +1060,7 @@ class RoadEditPlanningState
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -1058,10 +1069,14 @@ class RoadEditPlanningState
         // cmp w8, #2
         if (ArmCondition.EQ) goto B11;
         if (w8 != 0) goto B10;
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B18:
+    B20:
+        if (w8 != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1100,6 +1115,7 @@ class RoadEditPlanningState
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -1108,10 +1124,14 @@ class RoadEditPlanningState
         // cmp w8, #2
         if (ArmCondition.EQ) goto B12;
         if (w8 != 0) goto B11;
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B19:
+    B21:
+        if (w8 != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1398,19 +1418,20 @@ class RoadEditPlanningState
         if (x0 == 0) goto B10;
         _ = Mysekai.RoadEditModel.PlanningDataList;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
-        return;
-
-    B6:
+        if ((w0 & (1UL << 0)) != 0) goto B18;
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
         Mysekai.RoadEditModel.GetSelectedFixtureCenterPosition(/* … */);
         Mysekai.RoadEditPlanningState.IsEnableDecideButton(/* … */);
+        CallConstructor<Mysekai.ActionSelectorVisibility>(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
-        TailCall(Sekai.Mysekai.EventDispatcher.Publish);
+        Mysekai.EventDispatcher.Publish(/* … */);
+
+    B18:
+        return;
 
     B10:
         UnresolvedCall();
@@ -1418,8 +1439,9 @@ class RoadEditPlanningState
 
     private void ShowTapNavigationDecideButton()
     {
-        // Generated implementations: 1, 424 bytes total.
+        // Generated implementations: 1, 484 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B26;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1463,10 +1485,14 @@ class RoadEditPlanningState
         if (x8 == 0) goto B25;
         if (x0 == 0) goto B25;
         Mysekai.RoadEditModel.CreateGridBound(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
-    B31:
+    B33:
+        if (w8 != 0) goto B35;
+        UnresolvedCall();
+
+    B35:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;

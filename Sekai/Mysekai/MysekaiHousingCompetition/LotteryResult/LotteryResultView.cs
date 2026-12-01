@@ -8,17 +8,12 @@ class LotteryResultView
         TailCall(Sekai.Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionViewBase..ctor);
     }
 
-    public void ApplySubmitEnable(bool enable)
+    public void ApplySubmitEnable(bool enable, bool coverInteractable = true)
     {
-        if (x20 == 0) goto B5;
-        if (x0 == 0) goto B5;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x0 == 0) goto B5;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B5;
-        TailCall(UnityEngine.GameObject.SetActive);
+        if (x0 == 0) goto B7;
+        TailCall(Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.SubmissionInfoView.SetEnable);
 
-    B5:
+    B7:
         UnresolvedCall();
     }
 
@@ -145,8 +140,9 @@ class LotteryResultView
     public override void Refresh()
     {
         Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultView.SetupBgImage(/* … */);
-        if (x0 == 0) goto B20;
-        Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultHeaderView.Refresh(/* … */);
+        if (x20 == 0) goto B20;
+        Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultHeaderView.RefreshTheme(/* … */);
+        Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultHeaderView.RefreshPeriod(/* … */);
         if (x20 == 0) goto B20;
         // cmp w8, #1
         if (ArmCondition.LT) goto B6;
@@ -308,8 +304,11 @@ class LotteryResultView
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
         if (x0 == 0) goto B11;
         Mysekai.MysekaiHousingCompetition.ForceLotteryButton.Setup(/* … */);
-        if (x0 == 0) goto B11;
-        Mysekai.MysekaiHousingCompetition.LotteryResult.SubmissionInfoView.Setup(/* … */);
+        if (x23 == 0) goto B11;
+        Mysekai.MysekaiHousingCompetition.LotteryResult.SubmissionInfoView.SetEnable(/* … */);
+        Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
+        Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
+        Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
         TailJumpIndirect(x2);
 
     B11:

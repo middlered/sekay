@@ -284,13 +284,13 @@ class NPCAvatarCommunicationWhileDoingWaitController
 
     private static void UpdateCharacterObjective(NPCAvatarAITalkData talkData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B22:
+    B33:
         if (x19 == 0) goto B16;
         if (x0 == 0) goto B16;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
@@ -301,25 +301,19 @@ class NPCAvatarCommunicationWhileDoingWaitController
         if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B24;
+        goto B35;
 
     B30:
-        if ((w9 & (1UL << 0)) != 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B35;
 
     B10:
         UnresolvedCall();
 
-    B24:
+    B35:
         UnresolvedCall();
         UnresolvedCall();
-        if (x19 == 0) goto B15;
-        Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B5;
-        if (x8 == 0) goto B15;
-        if ((w9 & (1UL << 0)) != 0) goto B5;
         if (x0 == 0) goto B15;
-        Mysekai.NPCAvatarAIModel.ForceUpdateObjective(/* … */);
+        Mysekai.NPCAvatarPresenter.ForceUpdateObjective(/* … */);
         goto B5;
 
     B13:
@@ -400,16 +394,14 @@ class NPCAvatarCommunicationWhileDoingWaitController
 
     public static UniTask WaitWhileCommunicationAsync(NPCBehaviourReferences references, CancellationToken objectiveCancellationToken)
     {
-        // Async MoveNext: 3804 bytes, 273 blocks, 103 conditional branches.
+        // Async MoveNext: 3724 bytes, 266 blocks, 99 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x2
         // Async call: Sekai.ClientConfig.Mysekai.get_CommunicationWhileDoingWaitTime x1
-        // Async call: Sekai.Mysekai.NPCAvatarAIModel.ForceUpdateObjective x1
-        // Async call: Sekai.Mysekai.NPCAvatarAIModel.UpdateCommunicationWhileDoingWaitType x2
         // Async call: Sekai.Mysekai.NPCAvatarCommunicationWhileDoingWaitController.HideTweet x2
         // Async call: Sekai.Mysekai.NPCAvatarCommunicationWhileDoingWaitController.ShowTweet x1
         // Async call: Sekai.Mysekai.NPCAvatarCommunicationWhileDoingWaitController.WaitAndRotateCharacter x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective x1
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.ForceUpdateObjective x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
@@ -418,7 +410,7 @@ class NPCAvatarCommunicationWhileDoingWaitController
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 3, 3864 bytes total.
+        // Generated implementations: 3, 3784 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

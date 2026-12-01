@@ -104,6 +104,7 @@ class CharacterModel
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         _ = UnityEngine.Component.transform;
@@ -128,10 +129,10 @@ class CharacterModel
 
     B10:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x1 != 0) goto B52;
+        if (x1 != 0) goto B61;
         _ = UnityEngine.Component.transform;
 
-    B52:
+    B61:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
@@ -142,6 +143,13 @@ class CharacterModel
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B50;
         UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        _ = UnityEngine.Component.gameObject;
+        UTJ.GameObjectExtensions.GameObjectUtil.FindChildByName(/* … */);
+        if (x0 == 0) goto B63;
+        _ = UnityEngine.Component.gameObject;
+
+    B63:
         UnresolvedCall();
         _ = UnityEngine.Component.gameObject;
         UTJ.GameObjectExtensions.GameObjectUtil.FindChildByName(/* … */);
@@ -243,6 +251,94 @@ class CharacterModel
         UnresolvedCall();
 
     B51:
+        UnresolvedCall();
+    }
+
+    private OriginalSpringParams[] GetInitSpringParams(GameObject ownerGameObject)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B29;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B29;
+
+    B6:
+        if (x19 == 0) goto B31;
+        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B10;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B11;
+        goto B29;
+
+    B10:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B29;
+
+    B11:
+        if (x19 == 0) goto B31;
+        if (x22 == 0) goto B29;
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B30;
+        if (x19 == 0) goto B24;
+        goto B17;
+
+    B16:
+        // cmp x24, x8
+        if (ArmCondition.GE) goto B30;
+
+    B17:
+        if (w8 == 0) goto B20;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B16;
+        goto B21;
+
+    B20:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B16;
+
+    B21:
+        if (x20 == 0) goto B31;
+        // cmp x24, x8
+        if (ArmCondition.HS) goto B32;
+        goto B16;
+
+    B24:
+
+    B25:
+        if (w8 != 0) goto B27;
+        UnresolvedCall();
+
+    B27:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B31;
+        // cmp x20, x8
+        if (ArmCondition.LT) goto B25;
+
+    B29:
+
+    B30:
+        return Result();
+
+    B31:
+        UnresolvedCall();
+
+    B32:
         UnresolvedCall();
     }
 
@@ -702,6 +798,7 @@ class CharacterModel
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnityEngine.Object.set_name(/* … */);
@@ -750,10 +847,10 @@ class CharacterModel
 
     B17:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x1 != 0) goto B105;
+        if (x1 != 0) goto B125;
         _ = UnityEngine.Component.transform;
 
-    B105:
+    B125:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
@@ -770,6 +867,13 @@ class CharacterModel
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B102;
         UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        _ = UnityEngine.Component.gameObject;
+        UTJ.GameObjectExtensions.GameObjectUtil.FindChildByName(/* … */);
+        if (x0 == 0) goto B127;
+        _ = UnityEngine.Component.gameObject;
+
+    B127:
         UnresolvedCall();
         _ = UnityEngine.Component.gameObject;
         UTJ.GameObjectExtensions.GameObjectUtil.FindChildByName(/* … */);
@@ -1853,53 +1957,14 @@ class CharacterModel
 
     public void SetupOriginalSpringParams(bool useSpringBoneController)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if (w1 == 0) goto B24;
+        Core.CharacterModel.GetInitSpringParams(/* … */);
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        Core.CharacterModel.GetInitSpringParams(/* … */);
+        TailCall(Unresolved);
 
-    B20:
-        if (w20 == 0) goto B17;
-        if (x0 == 0) goto B18;
-        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B18;
-        if (x21 == 0) goto B18;
-        UnresolvedCall();
-        UnresolvedCall();
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B17;
-        goto B9;
-
-    B8:
-        // cmp x23, x8
-        if (ArmCondition.GE) goto B17;
-
-    B9:
-        if (w8 == 0) goto B12;
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B8;
-        goto B13;
-
-    B12:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B8;
-
-    B13:
-        if (x20 == 0) goto B18;
-        if (x8 == 0) goto B18;
-        // cmp x23, x9
-        if (ArmCondition.HS) goto B19;
-        goto B8;
-
-    B17:
+    B24:
         return;
-
-    B18:
-        UnresolvedCall();
-
-    B19:
-        UnresolvedCall();
     }
 
     private void SetupRenderQueueAndStencil(CharacterModel.RendererBufferCacheTable bufferCacheTable, int formationId)
@@ -3888,6 +3953,11 @@ class CharacterModel
         return Result();
     }
 
+    public GameObject get_Neck()
+    {
+        return Result();
+    }
+
     public List<MeshRenderer> get_OptionalRenderers()
     {
         return Result();
@@ -3913,7 +3983,12 @@ class CharacterModel
         return Result();
     }
 
-    public OriginalSpringParams[] get_originalSpringParams()
+    public OriginalSpringParams[] get_originalHipSpringParams()
+    {
+        return Result();
+    }
+
+    public OriginalSpringParams[] get_originalNeckSpringParams()
     {
         return Result();
     }
@@ -4016,6 +4091,11 @@ class CharacterModel
         TailCall(UnityEngine.Shader.SetGlobalFloat);
     }
 
+    private void set_Neck(GameObject value)
+    {
+        TailCall(Unresolved);
+    }
+
     private void set_PositionNote(Transform value)
     {
         TailCall(Unresolved);
@@ -4031,7 +4111,12 @@ class CharacterModel
         return;
     }
 
-    private void set_originalSpringParams(OriginalSpringParams[] value)
+    private void set_originalHipSpringParams(OriginalSpringParams[] value)
+    {
+        TailCall(Unresolved);
+    }
+
+    private void set_originalNeckSpringParams(OriginalSpringParams[] value)
     {
         TailCall(Unresolved);
     }

@@ -440,16 +440,21 @@ class LayoutEditorStateBase
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         CallIndirect(x9);
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if (w0 == 0) goto B7;
         Mysekai.LayoutEditorStateBase.UnSelectFixture(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B11:
+    B14:
+        if (w8 != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;

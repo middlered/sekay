@@ -47,6 +47,8 @@ class SubmitEntryData
         if (x21 == 0) goto B6;
         UnresolvedCall();
         // cmp w8, #0
+        _ = Mysekai.MysekaiHousingCompetitionSubmitData.MysekaiHousingCompetitionId;
+        Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.GetReviewRestrictionInfo(/* … */);
         _ = Mysekai.MysekaiHousingCompetitionSubmitData.MysekaiOwnerUserId;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B6;
@@ -60,6 +62,21 @@ class SubmitEntryData
         return Result();
 
     B6:
+        UnresolvedCall();
+    }
+
+    public bool BeginReview()
+    {
+        // cmp w19, #2
+        if (ArmCondition.NE) goto B3;
+        if (x0 == 0) goto B4;
+        Mysekai.MysekaiHousingCompetition.HeaderMenu.ReviewButtonData.SetReviewStatus(/* … */);
+
+    B3:
+        // cmp w19, #2
+        return Result();
+
+    B4:
         UnresolvedCall();
     }
 
@@ -81,6 +98,35 @@ class SubmitEntryData
 
     B7:
         UnresolvedCall();
+    }
+
+    public void MarkAsReviewed()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.Mysekai.MysekaiHousingCompetition.HeaderMenu.ReviewButtonData.SetReviewStatus);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void RollbackReview()
+    {
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B3;
+        if (x0 == 0) goto B4;
+        TailCall(Sekai.Mysekai.MysekaiHousingCompetition.HeaderMenu.ReviewButtonData.SetReviewStatus);
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+    }
+
+    public bool get_CanSendReview()
+    {
+        // cmp w8, #2
+        return Result();
     }
 
     public bool get_ShouldReview()

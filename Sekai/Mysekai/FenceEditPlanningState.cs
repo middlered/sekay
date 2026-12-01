@@ -347,14 +347,15 @@ class FenceEditPlanningState
 
     private void ClearPlanningData()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B34;
         if (w8 == 0) goto B5;
 
     B2:
         if (x21 != 0) goto B6;
         goto B31;
 
-    B4:
+    B34:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -405,17 +406,21 @@ class FenceEditPlanningState
         UnresolvedCall();
         if (w0 == 0) goto B26;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B32;
+        if (ArmCondition.LT) goto B35;
         System.Array.Clear(/* … */);
-        goto B32;
+        goto B35;
 
     B26:
 
-    B32:
-        if ((w8 & (1UL << 0)) != 0) goto B33;
+    B35:
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B33:
+    B36:
+        if (w8 != 0) goto B38;
+        UnresolvedCall();
+
+    B38:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -458,7 +463,7 @@ class FenceEditPlanningState
 
     private UniTask DelayUpdateHUD()
     {
-        // Async MoveNext: 1608 bytes, 102 blocks, 36 conditional branches.
+        // Async MoveNext: 1660 bytes, 105 blocks, 37 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
@@ -472,7 +477,7 @@ class FenceEditPlanningState
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 1620 bytes total.
+        // Generated implementations: 2, 1672 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -877,15 +882,20 @@ class FenceEditPlanningState
 
     public void OnDragStart(Ray ray)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
-
-    B20:
-        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B21:
+    B23:
+        if ((w8 & (1UL << 0)) != 0) goto B24;
+        UnresolvedCall();
+
+    B24:
+        if (w8 != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1033,6 +1043,7 @@ class FenceEditPlanningState
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -1041,10 +1052,14 @@ class FenceEditPlanningState
         // cmp w8, #2
         if (ArmCondition.EQ) goto B12;
         if (w8 != 0) goto B11;
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B19:
+    B21:
+        if (w8 != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1085,6 +1100,7 @@ class FenceEditPlanningState
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -1093,10 +1109,14 @@ class FenceEditPlanningState
         // cmp w8, #2
         if (ArmCondition.EQ) goto B12;
         if (w8 != 0) goto B11;
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B19:
+    B21:
+        if (w8 != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1389,19 +1409,20 @@ class FenceEditPlanningState
         if (x8 == 0) goto B10;
         if (x8 == 0) goto B10;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
-        return;
-
-    B6:
+        if ((w0 & (1UL << 0)) != 0) goto B15;
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
         Mysekai.FenceEditModel.GetSelectedFixtureCenterPosition(/* … */);
         Mysekai.FenceEditPlanningState.IsEnableDecideButton(/* … */);
+        CallConstructor<Mysekai.ActionSelectorVisibility>(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
-        TailCall(Sekai.Mysekai.EventDispatcher.Publish);
+        Mysekai.EventDispatcher.Publish(/* … */);
+
+    B15:
+        return;
 
     B10:
         UnresolvedCall();
@@ -1409,8 +1430,9 @@ class FenceEditPlanningState
 
     private void ShowTapNavigationDecideButton()
     {
-        // Generated implementations: 1, 432 bytes total.
+        // Generated implementations: 1, 492 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1462,10 +1484,14 @@ class FenceEditPlanningState
 
     B29:
         Mysekai.FieldUtility.CreateGridBound(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B30:
+    B32:
+        if (w8 != 0) goto B34;
+        UnresolvedCall();
+
+    B34:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;

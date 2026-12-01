@@ -68,7 +68,11 @@ class LotteryResultModel
         FriendUtility.IsFriend(/* … */);
         Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultModel.IsSelf(/* … */);
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultCellData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         return Result();
 
     B4:

@@ -61,8 +61,8 @@ class AreaController
 
     public void AreaInCameraFocusShop(int shopId, Action onFinishFocus)
     {
-        // Generated implementations: 2, 184 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        // Generated implementations: 2, 384 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -70,9 +70,9 @@ class AreaController
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
-        CallConstructor<AreaController.<>c__DisplayClass175_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
@@ -204,13 +204,22 @@ class AreaController
 
     B22:
         TimeUtility.GetCurrentTimestamp(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B24:
+    B25:
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<AreaController.InstantiateCharacterMethod>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w0 == 0) goto B28;
+        // cmp w26, #3
+        if (ArmCondition.NE) goto B28;
+        goto B29;
+
+    B28:
+
+    B29:
         if (x23 == 0) goto B20;
         ActionSetController.Init(/* … */);
         if (x0 == 0) goto B20;
@@ -246,18 +255,14 @@ class AreaController
     public IEnumerator BootPostProcess()
     {
         // Generated implementations: 6, 556 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<AreaController.<BootPostProcess>d__140>(/* … */);
-        if (x20 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     public void BootSetupUserAreaList(UserAreaList areaList)
@@ -318,17 +323,16 @@ class AreaController
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
         UnresolvedCall();
         System.Enum.Equals(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B22:
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+    B25:
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B23:
+    B26:
         UnresolvedCall();
-        CallConstructor<AreaController.<ChangeAreaProcess>d__204>(/* … */);
-        if (x24 == 0) goto B17;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x22 == 0) goto B17;
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
@@ -340,19 +344,15 @@ class AreaController
 
     private IEnumerator ChangeAreaProcess(int areaId, Vector3 cameraPosition, bool changeBGM, AreaTimeType areaTimeType, bool isFirst = false, bool enableFadeIn = true)
     {
-        // Generated implementations: 7, 1916 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 7, 2076 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<AreaController.<ChangeAreaProcess>d__204>(/* … */);
-        if (x25 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     public int ChooseActionSetAreaRandom(bool existCurrentAreaStay)
@@ -693,7 +693,7 @@ class AreaController
         UnresolvedCall();
     }
 
-    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_AreaController__GetResourceCache___Il2CppFullySharedGenericType_ (System_Collections_Generic_Dictionary_int__T__o* map, int32_t id, const MethodInfo_4556864* method) // Native signature
+    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_AreaController__GetResourceCache___Il2CppFullySharedGenericType_ (System_Collections_Generic_Dictionary_int__T__o* map, int32_t id, const MethodInfo_4567338* method) // Native signature
     {
         if (x8 == 0) goto B13;
         if ((w9 & (1UL << 0)) != 0) goto B3;
@@ -740,7 +740,7 @@ class AreaController
         UnresolvedCall();
     }
 
-    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_AreaController__GetResourceCache___Il2CppFullySharedGenericType_ (System_Collections_Generic_Dictionary_string__T__o* map, System_String_o* id, const MethodInfo_4556A64* method) // Native signature
+    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_AreaController__GetResourceCache___Il2CppFullySharedGenericType_ (System_Collections_Generic_Dictionary_string__T__o* map, System_String_o* id, const MethodInfo_4567538* method) // Native signature
     {
         if (x8 == 0) goto B13;
         if ((w9 & (1UL << 0)) != 0) goto B3;
@@ -1831,13 +1831,12 @@ class AreaController
         if (x21 == 0) goto B40;
 
     B35:
-        if ((w8 & (1UL << 0)) != 0) goto B43;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
 
-    B43:
+    B45:
         UnresolvedCall();
-        CallConstructor<AreaController.<ChangeAreaProcess>d__204>(/* … */);
-        if (x20 == 0) goto B40;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x22 == 0) goto B40;
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
@@ -2958,16 +2957,16 @@ class AreaController
 
     public APICoreParam RefreshActionSet(Action<bool> onFinish, APICoreParam.AfterErrorDetectionType errorDetectionType, APICoreParam.AfterInterruptionType errorAfter)
     {
-        // Generated implementations: 1, 264 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        // Generated implementations: 1, 292 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<AreaController.<>c__DisplayClass150_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
@@ -2985,17 +2984,17 @@ class AreaController
 
     public void RefreshArea(Action callback, AreaTransitioner.TransitionType transitionType = (AreaTransitioner.TransitionType)0)
     {
-        // Generated implementations: 1, 64 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        // Generated implementations: 1, 120 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B24:
+    B27:
         UnresolvedCall();
-        CallConstructor<AreaController.<>c__DisplayClass193_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
@@ -3032,13 +3031,12 @@ class AreaController
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x8 == 0) goto B19;
         if (x0 == 0) goto B19;
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B25:
+    B28:
         UnresolvedCall();
-        CallConstructor<AreaController.<ChangeAreaProcess>d__204>(/* … */);
-        if (x21 == 0) goto B19;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x20 == 0) goto B19;
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
@@ -3622,7 +3620,7 @@ class AreaController
     private void TransitionWithLoadAsset(Vector3 uiLocalPosition, Action onFinished)
     {
         // Generated implementations: 1, 76 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3631,9 +3629,9 @@ class AreaController
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<AreaController.<>c__DisplayClass201_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B9;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;

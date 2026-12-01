@@ -104,11 +104,12 @@ class RoadEditConfirmState
 
     private UniTask DelayUpdateHUD()
     {
-        // Async MoveNext: 1880 bytes, 123 blocks, 42 conditional branches.
+        // Async MoveNext: 1984 bytes, 127 blocks, 43 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
+        // Async call: Sekai.Mysekai.ActionSelectorVisibility..ctor x1
         // Async call: Sekai.Mysekai.EventDispatcher.Publish x2
         // Async call: Sekai.Mysekai.RoadEditModel.GetSelectedFixtureCenterPosition x1
         // Async call: Sekai.Mysekai.RoadEditModel.IsSingleTarget x1
@@ -119,7 +120,7 @@ class RoadEditConfirmState
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 3, 1952 bytes total.
+        // Generated implementations: 3, 2056 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -150,15 +151,20 @@ class RoadEditConfirmState
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         Mysekai.RoadEditConfirmState.ResetCore(/* … */);
         if (x0 == 0) goto B7;
         Mysekai.RoadEditState.ChangeSubState(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B9:
+    B12:
+        if (w8 != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -174,6 +180,7 @@ class RoadEditConfirmState
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         Mysekai.RoadEditConfirmState.Replace(/* … */);
@@ -181,10 +188,14 @@ class RoadEditConfirmState
         Mysekai.RoadEditState.UpdatePlacedRoadList(/* … */);
         if (x0 == 0) goto B8;
         Mysekai.RoadEditState.UpdateConnectRoad(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B10:
+    B13:
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -402,6 +413,7 @@ class RoadEditConfirmState
         if (x8 == 0) goto B71;
         if (x0 == 0) goto B71;
         Mysekai.RoadEditModel.GetSelectedFixtureCenterPosition(/* … */);
+        CallConstructor<Mysekai.ActionSelectorVisibility>(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -546,16 +558,21 @@ class RoadEditConfirmState
 
     public void OnDragStart(Ray ray)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-
-    B24:
-        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
 
-    B25:
+    B28:
+        if ((w8 & (1UL << 0)) != 0) goto B29;
+        UnresolvedCall();
+
+    B29:
+        if (w8 != 0) goto B31;
+        UnresolvedCall();
+
+    B31:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -647,15 +664,20 @@ class RoadEditConfirmState
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         Mysekai.RoadEditConfirmState.ResetCore(/* … */);
         if (x0 == 0) goto B7;
         Mysekai.RoadEditState.ChangeSubState(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B9:
+    B12:
+        if (w8 != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -675,18 +697,26 @@ class RoadEditConfirmState
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x20 == 0) goto B16;
         // cmp w8, #2
         if (ArmCondition.EQ) goto B8;
-        if (w8 != 0) goto B15;
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if (w8 != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B18:
+    B21:
+        if (w8 != 0) goto B23;
         UnresolvedCall();
-        goto B13;
+
+    B23:
+        UnresolvedCall();
+        CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B16;
+        TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
     B8:
         if (x8 == 0) goto B16;
@@ -697,15 +727,14 @@ class RoadEditConfirmState
         if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
         Mysekai.RoadEditModel.GetSelectedFixtureCenterPosition(/* … */);
+        CallConstructor<Mysekai.ActionSelectorVisibility>(/* … */);
         UnresolvedCall();
-
-    B13:
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
-        TailCall(Sekai.Mysekai.EventDispatcher.Publish);
+        Mysekai.EventDispatcher.Publish(/* … */);
 
-    B15:
+    B27:
         return;
 
     B16:
@@ -721,18 +750,26 @@ class RoadEditConfirmState
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x20 == 0) goto B16;
         // cmp w8, #2
         if (ArmCondition.EQ) goto B8;
-        if (w8 != 0) goto B15;
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if (w8 != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B18:
+    B21:
+        if (w8 != 0) goto B23;
         UnresolvedCall();
-        goto B13;
+
+    B23:
+        UnresolvedCall();
+        CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B16;
+        TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
     B8:
         if (x8 == 0) goto B16;
@@ -743,15 +780,14 @@ class RoadEditConfirmState
         if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
         Mysekai.RoadEditModel.GetSelectedFixtureCenterPosition(/* … */);
+        CallConstructor<Mysekai.ActionSelectorVisibility>(/* … */);
         UnresolvedCall();
-
-    B13:
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
-        TailCall(Sekai.Mysekai.EventDispatcher.Publish);
+        Mysekai.EventDispatcher.Publish(/* … */);
 
-    B15:
+    B27:
         return;
 
     B16:
@@ -767,18 +803,26 @@ class RoadEditConfirmState
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x20 == 0) goto B16;
         // cmp w8, #2
         if (ArmCondition.EQ) goto B8;
-        if (w8 != 0) goto B15;
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if (w8 != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B18:
+    B21:
+        if (w8 != 0) goto B23;
         UnresolvedCall();
-        goto B13;
+
+    B23:
+        UnresolvedCall();
+        CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B16;
+        TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
     B8:
         if (x8 == 0) goto B16;
@@ -789,15 +833,14 @@ class RoadEditConfirmState
         if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
         Mysekai.RoadEditModel.GetSelectedFixtureCenterPosition(/* … */);
+        CallConstructor<Mysekai.ActionSelectorVisibility>(/* … */);
         UnresolvedCall();
-
-    B13:
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
-        TailCall(Sekai.Mysekai.EventDispatcher.Publish);
+        Mysekai.EventDispatcher.Publish(/* … */);
 
-    B15:
+    B27:
         return;
 
     B16:
@@ -948,6 +991,7 @@ class RoadEditConfirmState
         if (x8 == 0) goto B70;
         if (x0 == 0) goto B70;
         Mysekai.RoadEditModel.GetSelectedFixtureCenterPosition(/* … */);
+        CallConstructor<Mysekai.ActionSelectorVisibility>(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1330,6 +1374,7 @@ class RoadEditConfirmState
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x8 == 0) goto B56;
@@ -1344,11 +1389,11 @@ class RoadEditConfirmState
 
     B9:
         UnresolvedCall();
-        goto B11;
+        goto B75;
 
     B10:
 
-    B11:
+    B75:
         CallIndirect(x8);
 
     B12:
@@ -1425,10 +1470,14 @@ class RoadEditConfirmState
         if (x1 == 0) goto B56;
         if (x0 == 0) goto B56;
         Mysekai.HUD.MysekaiGridController.SetFocus(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B69;
+        if ((w8 & (1UL << 0)) != 0) goto B76;
         UnresolvedCall();
 
-    B69:
+    B76:
+        if (w8 != 0) goto B78;
+        UnresolvedCall();
+
+    B78:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;

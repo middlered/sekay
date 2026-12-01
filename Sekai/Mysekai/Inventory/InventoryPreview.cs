@@ -184,9 +184,11 @@ class InventoryPreview
 
     public UniTask OpenDisassembleDialog()
     {
-        // Async MoveNext: 1968 bytes, 109 blocks, 49 conditional branches.
+        // Async MoveNext: 1744 bytes, 105 blocks, 47 conditional branches.
         // Async call: CP.LogUtility.LogException x1
-        // Generated implementations: 2, 1980 bytes total.
+        // Async call: Sekai.Mysekai.Inventory.InventoryPreview.OpenFixtureDisassembleDialog x1
+        // Async call: Sekai.Mysekai.Inventory.InventoryPreview.OpenOtherDisassembleDialog x1
+        // Generated implementations: 2, 1756 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -224,7 +226,7 @@ class InventoryPreview
 
     private UniTask OpenOtherDisassembleDialog()
     {
-        // Async MoveNext: 1924 bytes, 100 blocks, 37 conditional branches.
+        // Async MoveNext: 1936 bytes, 100 blocks, 37 conditional branches.
         // Async call: Sekai.Mysekai.Inventory.InventoryPreview.GetResourceBoxDetail x1
         // Async call: Sekai.Mysekai.MysekaiInventoryUtility.GetViewData x1
         // Async call: Sekai.MysekaiInventoryScrapFixtureDialog.Setup x1
@@ -236,7 +238,7 @@ class InventoryPreview
         // Async call: Sekai.WordingManager.Get x6
         // Async call: System.Action..ctor x2
         // Async call: UnityEngine.UI.Selectable.set_interactable x1
-        // Generated implementations: 2, 1936 bytes total.
+        // Generated implementations: 2, 1948 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

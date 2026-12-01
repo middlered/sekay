@@ -44,20 +44,7 @@ class SubmissionInfoView
         UnresolvedCall();
     }
 
-    public void SetEnable(bool enable)
-    {
-        if (x0 == 0) goto B4;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x0 == 0) goto B4;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B4;
-        TailCall(UnityEngine.GameObject.SetActive);
-
-    B4:
-        UnresolvedCall();
-    }
-
-    public void Setup(Action onSubmitSelected, Action onShowSubmittedInfo, bool enableSubmitButton)
+    public void SetEnable(bool enable, bool coverInteractable = true)
     {
         if (x0 == 0) goto B4;
         UnityEngine.Behaviour.set_enabled(/* … */);
@@ -65,12 +52,19 @@ class SubmissionInfoView
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B4;
         UnityEngine.GameObject.SetActive(/* … */);
-        Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
-        Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
-        TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);
+        if (x0 == 0) goto B4;
+        TailCall(UnityEngine.UI.Selectable.set_interactable);
 
     B4:
         UnresolvedCall();
+    }
+
+    public void Setup(Action onSubmitSelected, Action onShowSubmittedInfo, bool enableSubmitButton)
+    {
+        Mysekai.MysekaiHousingCompetition.LotteryResult.SubmissionInfoView.SetEnable(/* … */);
+        Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
+        Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
+        TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);
     }
 
     private void ShowSubmittedInfo()

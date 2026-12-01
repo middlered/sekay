@@ -889,10 +889,12 @@ class NpcAvatarTalkObjective
 
     private UniTask<bool> TryPlayTweetAsync(NPCBehaviourReferences reference, int tweetId, CancellationToken objectiveCancellationToken)
     {
-        // Async MoveNext: 2656 bytes, 158 blocks, 57 conditional branches.
+        // Async MoveNext: 2788 bytes, 177 blocks, 63 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Sekai.Mysekai.AvatarDataStore.FindNPC x1
+        // Async call: Sekai.Mysekai.NPCAvatarAIModel.SetTweetId x1
+        // Async call: Sekai.Mysekai.NPCAvatarAIModel.SetTweetType x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.GetViewTransform x2
         // Async call: Sekai.Mysekai.NPCAvatarStateMachine.ChangeStatus x1
         // Async call: Sekai.Mysekai.NpcAvatarTalkObjective.TryRotateBeforeRotation x1
@@ -901,7 +903,7 @@ class NpcAvatarTalkObjective
         // Async call: UnityEngine.Quaternion.Internal_MakePositive x2
         // Async call: UnityEngine.Quaternion.Internal_ToEulerRad x2
         // Async call: UnityEngine.Transform.get_rotation x2
-        // Generated implementations: 4, 2860 bytes total.
+        // Generated implementations: 4, 2992 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

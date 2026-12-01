@@ -5,7 +5,7 @@ class StreamingLiveCheerMessageCanvas
 {
     public StreamingLiveCheerMessageCanvas()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -15,61 +15,76 @@ class StreamingLiveCheerMessageCanvas
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B17;
+        CallConstructor<Core.Streaming.StreamingLiveCheerMessageCanvas.MessageSizeData>(/* … */);
+        if (x20 == 0) goto B16;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Streaming.StreamingLiveCheerMessageCanvas.MessageSizeData>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Streaming.StreamingLiveCheerMessageCanvas.MessageSizeData>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Streaming.StreamingLiveCheerMessageCanvas.MessageSizeData>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Streaming.StreamingLiveCheerMessageCanvas.MessageSizeData>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B17;
+        CallConstructor<Core.Streaming.StreamingLiveCheerMessageCanvas.ColumnData>(/* … */);
+        if (x20 == 0) goto B16;
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         if (x0 == 0) goto B15;
-        if (w8 == 0) goto B16;
+
+    B5:
+        if (w8 == 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Streaming.StreamingLiveCheerMessageCanvas.ColumnData>(/* … */);
+        if (x21 == 0) goto B7;
         UnresolvedCall();
         if (x0 == 0) goto B15;
+
+    B7:
         // tst w8, #0xfffffffe
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B29;
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Streaming.StreamingLiveCheerMessageCanvas.ColumnData>(/* … */);
+        if (x21 == 0) goto B9;
         UnresolvedCall();
         if (x0 == 0) goto B15;
+
+    B9:
         // cmp w8, #2
-        if (ArmCondition.LS) goto B16;
+        if (ArmCondition.LS) goto B29;
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Streaming.StreamingLiveCheerMessageCanvas.ColumnData>(/* … */);
+        if (x21 == 0) goto B11;
         UnresolvedCall();
         if (x0 == 0) goto B15;
+
+    B11:
         // tst w8, #0xfffffffc
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B29;
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Streaming.StreamingLiveCheerMessageCanvas.ColumnData>(/* … */);
+        if (x21 == 0) goto B13;
         UnresolvedCall();
         if (x0 == 0) goto B15;
+
+    B13:
         // cmp w8, #4
-        if (ArmCondition.LS) goto B16;
+        if (ArmCondition.LS) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -78,14 +93,14 @@ class StreamingLiveCheerMessageCanvas
         CallConstructor<UnityEngine.MonoBehaviour>(/* … */);
         return Result();
 
+    B29:
+        UnresolvedCall();
+
     B15:
         UnresolvedCall();
         UnresolvedCall();
 
     B16:
-        UnresolvedCall();
-
-    B17:
         UnresolvedCall();
     }
 
@@ -178,15 +193,15 @@ class StreamingLiveCheerMessageCanvas
     private MasterVirtualLiveCheerMessage GetMasterFromQuantity(int quantity, CheerMessageResourceType resourceType)
     {
         // Generated implementations: 1, 180 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Streaming.StreamingLiveCheerMessageCanvas.<>c__DisplayClass35_0>(/* … */);
         if (x22 == 0) goto B4;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -205,7 +220,7 @@ class StreamingLiveCheerMessageCanvas
     public StreamingLiveMessageBalloon GetUsableBalloon(MasterVirtualLiveCheerMessage master, int quantity, bool isMine)
     {
         // Generated implementations: 3, 112 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -222,9 +237,9 @@ class StreamingLiveCheerMessageCanvas
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B37:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Streaming.StreamingLiveCheerMessageCanvas.<>c__DisplayClass31_0>(/* … */);
         if (x19 == 0) goto B26;
         if (w22 == 0) goto B7;
         if (x21 == 0) goto B26;
@@ -333,7 +348,8 @@ class StreamingLiveCheerMessageCanvas
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B14;
 
-    B13:
+    B161:
+        Core.Streaming.StreamingLiveMessageBalloon.ResumeTween(/* … */);
 
     B14:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
@@ -341,119 +357,89 @@ class StreamingLiveCheerMessageCanvas
         if ((w9 & (1UL << 0)) != 0) goto B151;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
-        goto B20;
+        goto B162;
 
     B151:
-        if ((w9 & (1UL << 0)) != 0) goto B20;
+        if ((w9 & (1UL << 0)) != 0) goto B162;
 
     B19:
         UnresolvedCall();
 
-    B20:
+    B162:
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B73;
+        if (x20 == 0) goto B75;
         if ((w8 & (1UL << 0)) == 0) goto B14;
-        if (x8 == 0) goto B75;
-        if (x8 == 0) goto B76;
+        if (x8 == 0) goto B77;
+        if (x8 == 0) goto B78;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B74;
+        if (x0 == 0) goto B76;
         _ = UnityEngine.GameObject.transform;
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B79;
         _ = UnityEngine.Transform.position;
-        if (x22 == 0) goto B78;
+        if (x21 == 0) goto B80;
         UnityEngine.Camera.WorldToViewportPoint(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B31;
-        if ((w8 & (1UL << 0)) != 0) goto B156;
-        UnresolvedCall();
-
-    B156:
-        if (x0 == 0) goto B158;
-        DG.Tweening.TweenExtensions.Play<object>(/* … */);
-
-    B158:
-        if (x0 == 0) goto B80;
-        UnityEngine.GameObject.SetActive(/* … */);
-        goto B13;
-
-    B31:
+        if ((w8 & (1UL << 0)) == 0) goto B161;
         _ = UnityEngine.Component.transform;
         _ = UnityEngine.Screen.width;
-        if (x8 == 0) goto B83;
-        if (x8 == 0) goto B87;
-        if (x0 == 0) goto B85;
+        if (x8 == 0) goto B84;
+        if (x8 == 0) goto B88;
+        if (x0 == 0) goto B87;
         _ = UnityEngine.Camera.pixelRect;
         _ = UnityEngine.Screen.height;
-        if (x8 == 0) goto B81;
         if (x8 == 0) goto B82;
-        if (x0 == 0) goto B86;
+        if (x8 == 0) goto B83;
+        if (x0 == 0) goto B85;
         _ = UnityEngine.Camera.pixelRect;
         UnresolvedCall();
-        if (x24 == 0) goto B79;
+        if (x23 == 0) goto B81;
         // cmp x9, x8
-        if (ArmCondition.NE) goto B79;
+        if (ArmCondition.NE) goto B81;
         UnityEngine.RectTransform.GetWorldCorners(/* … */);
-        if (x22 == 0) goto B84;
+        if (x21 == 0) goto B86;
         // cmp w8, #1
         if (ArmCondition.LT) goto B48;
 
     B42:
-        if (x8 == 0) goto B71;
-        if (x8 == 0) goto B70;
-        if (w8 != 0) goto B46;
+        if (x8 == 0) goto B73;
+        if (x8 == 0) goto B72;
+        if (w8 != 0) goto B168;
         UnresolvedCall();
 
-    B46:
+    B168:
         UnityEngine.RectTransformUtility.WorldToScreenPoint(/* … */);
-        // cmp x24, x8
-        if (ArmCondition.HS) goto B72;
-        // cmp x24, w8, sxtw
+        // cmp x23, x8
+        if (ArmCondition.HS) goto B74;
+        // cmp x23, w8, sxtw
         if (ArmCondition.LT) goto B42;
 
     B48:
-        if (w8 == 0) goto B88;
+        if (w8 == 0) goto B89;
         // fcmp s0, s9
-        if (ArmCondition.HI) goto B60;
+        if (ArmCondition.HI) goto B170;
         // fcmp s0, s8
-        if (ArmCondition.HI) goto B60;
+        if (ArmCondition.HI) goto B170;
         // cmp w8, #2
         if (ArmCondition.LS) goto B90;
         // fcmp s0, s9
-        if (ArmCondition.LT) goto B60;
+        if (ArmCondition.LT) goto B170;
         // fcmp s0, s8
-        if (ArmCondition.GE) goto B66;
+        if (ArmCondition.GE) goto B171;
 
-    B60:
-        if ((w8 & (1UL << 0)) != 0) goto B62;
-        UnresolvedCall();
+    B170:
+        Core.Streaming.StreamingLiveMessageBalloon.ResumeTween(/* … */);
+        goto B14;
 
-    B62:
-        if (x0 == 0) goto B64;
-        DG.Tweening.TweenExtensions.Play<object>(/* … */);
-
-    B64:
-        if (x0 == 0) goto B89;
-        UnityEngine.GameObject.SetActive(/* … */);
-        goto B13;
-
-    B66:
+    B171:
         Core.Streaming.StreamingLiveMessageBalloon.OnClick(/* … */);
         goto B14;
 
     B67:
 
-    B68:
+    B172:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B5;
+        if (x20 == 0) goto B5;
         goto B135;
-
-    B70:
-        UnresolvedCall();
-        goto B136;
-
-    B71:
-        UnresolvedCall();
-        goto B136;
 
     B72:
         UnresolvedCall();
@@ -530,51 +516,49 @@ class StreamingLiveCheerMessageCanvas
     B90:
         UnresolvedCall();
         goto B136;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
-        goto B129;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
+        goto B173;
 
-    B129:
-        // cmp w21, #1
-        if (ArmCondition.NE) goto B139;
+    B173:
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B174;
         UnresolvedCall();
         UnresolvedCall();
-        goto B68;
+        goto B172;
 
     B131:
 
@@ -598,30 +582,28 @@ class StreamingLiveCheerMessageCanvas
     B138:
         UnresolvedCall();
 
-    B139:
+    B174:
         UnresolvedCall();
-        // cmp w21, #1
-        if (ArmCondition.NE) goto B142;
+        goto B176;
+        goto B175;
+        goto B175;
+        goto B175;
+        goto B175;
+        goto B175;
 
-    B140:
+    B175:
+
+    B176:
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B178;
         UnresolvedCall();
         UnresolvedCall();
         goto B132;
 
-    B142:
+    B178:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        goto B147;
-        goto B147;
-        goto B147;
-        goto B147;
-        goto B147;
-
-    B147:
-        // cmp w21, #1
-        if (ArmCondition.EQ) goto B140;
-        goto B142;
     }
 
     public void ResumeAllBalloonTween()
@@ -669,69 +651,49 @@ class StreamingLiveCheerMessageCanvas
         if ((w9 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
-        goto B19;
+        goto B60;
 
     B57:
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B60;
 
     B18:
         UnresolvedCall();
 
-    B19:
+    B60:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B30;
-        if ((w8 & (1UL << 0)) == 0) goto B13;
-        if ((w8 & (1UL << 0)) != 0) goto B23;
-        UnresolvedCall();
-
-    B23:
-        if (x0 == 0) goto B25;
-        DG.Tweening.TweenExtensions.Play<object>(/* … */);
-
-    B25:
         if (x0 == 0) goto B31;
-        UnityEngine.GameObject.SetActive(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B13;
+        Core.Streaming.StreamingLiveMessageBalloon.ResumeTween(/* … */);
         goto B13;
 
     B27:
 
-    B28:
+    B62:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B5;
+        if (x19 == 0) goto B5;
         goto B44;
-
-    B30:
-        UnresolvedCall();
-        goto B45;
 
     B31:
         UnresolvedCall();
         goto B45;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
+        goto B63;
+        goto B63;
+        goto B63;
 
-    B36:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B41;
+    B63:
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B66;
         UnresolvedCall();
         UnresolvedCall();
-        goto B28;
+        goto B62;
 
     B38:
 
-    B39:
+    B64:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 != 0) goto B47;
+        if (x19 != 0) goto B65;
         return;
-
-    B41:
-
-    B42:
-        UnresolvedCall();
-        goto B53;
 
     B43:
         UnresolvedCall();
@@ -745,23 +707,28 @@ class StreamingLiveCheerMessageCanvas
     B46:
         UnresolvedCall();
 
-    B47:
+    B65:
         UnresolvedCall();
-        goto B42;
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
 
-    B53:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B55;
+    B66:
         UnresolvedCall();
-        UnresolvedCall();
-        goto B39;
+        goto B68;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
 
-    B55:
+    B67:
+
+    B68:
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B71;
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B64;
+
+    B71:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -789,18 +756,18 @@ class StreamingLiveCheerMessageCanvas
         if (x0 == 0) goto B53;
         MasterDataManager.GetMasterVirtualLiveCheerMessageFromType(/* … */);
         UnresolvedCall();
-        if (x22 == 0) goto B53;
+        if (x20 == 0) goto B53;
         // cmp w8, #1
         if (ArmCondition.LT) goto B34;
-        goto B7;
+        goto B72;
 
-    B6:
-        // cmp w23, w8
+    B71:
+        // cmp w21, w8
         if (ArmCondition.GE) goto B34;
 
-    B7:
+    B72:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x27 == 0) goto B53;
+        if (x23 == 0) goto B53;
         if (x0 == 0) goto B53;
         MasterDataManager.GetMasterVirtualLiveCheerMessageDisplayLimit(/* … */);
         if (x0 == 0) goto B53;
@@ -808,7 +775,7 @@ class StreamingLiveCheerMessageCanvas
         UnityEngine.Resources.Load<object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x23 == 0) goto B53;
+        if (x21 == 0) goto B53;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         // cmp w8, #1
         if (ArmCondition.LE) goto B65;
@@ -817,47 +784,30 @@ class StreamingLiveCheerMessageCanvas
         // cmp w8, #3
         if (ArmCondition.EQ) goto B67;
         // cmp w8, #4
-        if (ArmCondition.NE) goto B68;
+        if (ArmCondition.NE) goto B74;
         goto B67;
 
     B65:
         if (w8 == 0) goto B67;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B68;
+        if (ArmCondition.NE) goto B74;
 
     B67:
 
-    B68:
-        // cmp w28, #1
-        if (ArmCondition.LT) goto B6;
+    B74:
+        // cmp w24, #1
+        if (ArmCondition.LT) goto B71;
 
-    B20:
+    B75:
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         if (x0 == 0) goto B53;
-        if ((w8 & (1UL << 0)) != 0) goto B23;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B23:
-        if (x0 == 0) goto B53;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        UnresolvedCall();
-        Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy(/* … */);
-        if (x25 == 0) goto B53;
-        if (w8 == 0) goto B54;
-        UnresolvedCall();
-        if (w8 != 0) goto B28;
-        UnresolvedCall();
-
-    B28:
-        System.Threading.CancellationTokenSource.CreateLinkedTokenSource(/* … */);
-        UnresolvedCall();
+        Core.Streaming.StreamingLiveMessageBalloon.Initialize(/* … */);
         if (x0 == 0) goto B53;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B53;
         UnresolvedCall();
-        if (ArmCondition.NE) goto B20;
-        goto B6;
+        if (ArmCondition.NE) goto B75;
+        goto B71;
 
     B34:
         UnresolvedCall();
@@ -924,7 +874,7 @@ class StreamingLiveCheerMessageCanvas
     public void SpawnMessage(VirtualLiveCurrencyType currencyType, string userName, int quantity, string message)
     {
         // Generated implementations: 1, 440 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B85;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -939,9 +889,9 @@ class StreamingLiveCheerMessageCanvas
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B85:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Streaming.StreamingLiveCheerMessageCanvas.<>c__DisplayClass28_0>(/* … */);
         if (x20 == 0) goto B52;
         UnresolvedCall();
         UnresolvedCall();
@@ -1281,10 +1231,7 @@ class StreamingLiveCheerMessageCanvas
         CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x0 == 0) goto B65;
-        _ = System.Threading.CancellationTokenSource.Token;
-        Core.Streaming.StreamingLiveMessageBalloon.SetupAsOtherPlayerMessageAsync(/* … */);
-        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        Core.Streaming.StreamingLiveMessageBalloon.SetupAsOtherPlayerMessage(/* … */);
 
     B64:
         return;

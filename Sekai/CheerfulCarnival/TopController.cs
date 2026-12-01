@@ -207,7 +207,7 @@ class TopController
 
     public UniTask RefreshScheduleAsync(MasterEvent eventData, GetUserTeamPointResponce.Data[] data)
     {
-        // Async MoveNext: 1992 bytes, 137 blocks, 50 conditional branches.
+        // Async MoveNext: 2000 bytes, 137 blocks, 50 conditional branches.
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.CheerfulCarnival.ResultScheduleUnit.RefreshAggregate x1
         // Async call: Sekai.CheerfulCarnival.ResultScheduleUnit.RefreshForNotYetAnnounced x1
@@ -221,7 +221,7 @@ class TopController
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x3
-        // Generated implementations: 4, 2108 bytes total.
+        // Generated implementations: 4, 2116 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -337,12 +337,9 @@ class TopController
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B10;
         if (x20 == 0) goto B10;
-        // cmp w8, w9
         if (x19 == 0) goto B10;
-        if (x0 == 0) goto B10;
-        UnityEngine.UI.RawImage.set_texture(/* … */);
-        CheerfulCarnival.ResultScheduleUnit.SetResult(/* … */);
-        CheerfulCarnival.ResultScheduleUnit.ShowResult(/* … */);
+        // cmp w8, w9
+        CheerfulCarnival.ResultScheduleUnit.RefreshForAnnounced(/* … */);
 
     B9:
         return;

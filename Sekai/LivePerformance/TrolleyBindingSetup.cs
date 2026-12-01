@@ -64,11 +64,11 @@ class TrolleyBindingSetup
         _ = UnityEngine.Object.name;
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
-        goto B114;
+        goto B115;
 
     B10:
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B114;
+        if ((w0 & (1UL << 0)) != 0) goto B115;
 
     B11:
         if (x0 == 0) goto B66;
@@ -76,7 +76,7 @@ class TrolleyBindingSetup
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B14;
 
-    B114:
+    B115:
         LivePerformance.CinemachineDollyCartTrack.SetDollyCart(/* … */);
 
     B14:
@@ -205,7 +205,7 @@ class TrolleyBindingSetup
 
     B66:
         System.String.op_Equality(/* … */);
-        if (w0 != 0) goto B114;
+        if (w0 != 0) goto B115;
         goto B14;
 
     B68:

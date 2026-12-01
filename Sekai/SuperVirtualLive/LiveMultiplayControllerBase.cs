@@ -5,7 +5,7 @@ class LiveMultiplayControllerBase
 {
     public LiveMultiplayControllerBase()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.SuperVirtualLive.MultiplayControllerBase..ctor);
     }
 
     protected override void AfterRejoin()
@@ -28,11 +28,11 @@ class LiveMultiplayControllerBase
 
     protected override void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         SuperVirtualLive.MultiplayControllerBase.Awake(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -146,16 +146,7 @@ class LiveMultiplayControllerBase
 
     protected override void OnConnected()
     {
-        // cmp w8, #2
-        if (ArmCondition.NE) goto B7;
-        if (x0 == 0) goto B8;
-        TailJumpIndirect(x2);
-
-    B7:
-        return;
-
-    B8:
-        UnresolvedCall();
+        TailCall(Sekai.SuperVirtualLive.MultiplayControllerBase.OnConnected);
     }
 
     protected void OnDisable()
@@ -204,11 +195,7 @@ class LiveMultiplayControllerBase
 
     protected override void OnOffline()
     {
-        // cmp w8, #4
-        if (ArmCondition.EQ) goto B2;
-
-    B2:
-        return;
+        TailCall(Sekai.SuperVirtualLive.MultiplayControllerBase.OnOffline);
     }
 
     protected void OnReceiveRequestGroupConnect()
@@ -289,23 +276,7 @@ class LiveMultiplayControllerBase
 
     protected override void Update()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
-        if (x0 == 0) goto B7;
-        _ = CP.Realtime.MultiplayCore<object>.InRoom;
-        if (w0 == 0) goto B6;
-        _ = UnityEngine.Time.deltaTime;
-        // fcmp s0, #0.0
-        if (ArmCondition.HI) goto B6;
-        SuperVirtualLive.MultiplayControllerBase.SaveConnectData(/* … */);
-
-    B6:
-        return;
-
-    B7:
-        UnresolvedCall();
+        TailCall(Sekai.SuperVirtualLive.MultiplayControllerBase.Update);
     }
 
     public void UpdateAvatarMotionProperty(int motionId)

@@ -212,6 +212,7 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         // Async call: Sekai.AssetBundleManager.StartBundleListDownload x1
         // Async call: Sekai.AssetBundleManager.DownloadEventHandler..ctor x3
         // Async call: Sekai.CheerfulCarnival.PartyMatchingOrganizer..ctor x1
+        // Async call: Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalRoomSelect.<>c__DisplayClass27_0..ctor x1
         // Async call: Sekai.EventUtility.GetMasterEventInSession x1
         // Async call: Sekai.ScreenLayer.ScreenBootDone x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
@@ -223,7 +224,6 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         // Async call: Sekai.StorySelectableEventStory..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Generated implementations: 6, 2116 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
@@ -364,7 +364,7 @@ class ScreenLayerCheerfulCarnivalRoomSelect
     public void OnClickVeteranMatch()
     {
         // Generated implementations: 3, 1404 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B43;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -378,9 +378,9 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B43:
+    B44:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.ScreenLayerCheerfulCarnivalRoomSelect.<>c__DisplayClass47_0>(/* … */);
         if (x20 == 0) goto B38;
         UnresolvedCall();
         EventUtility.TryGetCheerfulCarnivalOwnTeamInSession(/* … */);

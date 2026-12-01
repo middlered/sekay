@@ -70,4 +70,28 @@ class ScenarioSnippetSpecialEffect.DollyZoomParams
         return Result();
     }
 
+    public bool ShouldClearBlur(float distortionStrength)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
+        // fcmp s0, s1
+        // cmp w10, #1
+        if (ArmCondition.EQ) goto B6;
+
+    B4:
+        return Result();
+
+    B5:
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B4;
+
+    B6:
+        // fcmp s0, s1
+        return Result();
+    }
+
 }

@@ -10,7 +10,7 @@ class NPCAvatarNoneTalkObjective
 
     public override UniTask ExecuteAsync()
     {
-        // Async MoveNext: 3116 bytes, 254 blocks, 89 conditional branches.
+        // Async MoveNext: 3120 bytes, 254 blocks, 89 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: Sekai.Mysekai.FixtureController.SetActionPointUsingState x1
         // Async call: Sekai.Mysekai.FixtureController.get_ActionPoints x2
@@ -26,7 +26,7 @@ class NPCAvatarNoneTalkObjective
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
         // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 4, 3300 bytes total.
+        // Generated implementations: 4, 3304 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

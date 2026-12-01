@@ -26,19 +26,9 @@ class LotteryResultHeaderView
 
     private void RefreshPeriod()
     {
-        if (x20 == 0) goto B13;
-        System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B3;
-        System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
-
-    B3:
         if (x0 == 0) goto B13;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B13;
-        TailCall(UnityEngine.GameObject.SetActive);
-
-    B6:
+        _ = Mysekai.MysekaiHousingCompetition.LotteryResult.HeaderViewData.ShouldShowPeriod;
+        if (w8 == 0) goto B17;
         if (x0 == 0) goto B13;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B13;
@@ -50,24 +40,30 @@ class LotteryResultHeaderView
         if (x0 == 0) goto B13;
         TailCall(Sekai.UI.CustomTextMesh.SetText);
 
+    B17:
+        if (x0 == 0) goto B13;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B13;
+        TailCall(UnityEngine.GameObject.SetActive);
+
     B13:
         UnresolvedCall();
     }
 
     private void RefreshTheme()
     {
+        if (x0 == 0) goto B10;
+        _ = Mysekai.MysekaiHousingCompetition.LotteryResult.HeaderViewData.ShouldShowTheme;
+        if (w0 == 0) goto B13;
         if (x8 == 0) goto B10;
-        System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B5;
+        if (x0 == 0) goto B10;
+        UI.CustomTextMesh.SetText(/* … */);
         if (x0 == 0) goto B10;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B10;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B5:
-        if (x8 == 0) goto B10;
-        if (x0 == 0) goto B10;
-        UI.CustomTextMesh.SetText(/* … */);
+    B13:
         if (x0 == 0) goto B10;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B10;

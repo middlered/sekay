@@ -938,7 +938,7 @@ class MultiLiveRoomBase
         UnresolvedCall();
     }
 
-    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_MultiLive_MultiLiveRoomBase__GetPlayerProperty___Il2CppFullySharedGenericType_ (Sekai_MultiLive_MultiLiveRoomBase_o* __this, CP_Realtime_Player_o* player, System_String_o* key, const MethodInfo_45CD840* method) // Native signature
+    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_MultiLive_MultiLiveRoomBase__GetPlayerProperty___Il2CppFullySharedGenericType_ (Sekai_MultiLive_MultiLiveRoomBase_o* __this, CP_Realtime_Player_o* player, System_String_o* key, const MethodInfo_45DE314* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -981,7 +981,7 @@ class MultiLiveRoomBase
         UnresolvedCall();
     }
 
-    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_MultiLive_MultiLiveRoomBase__GetPlayerProperty___Il2CppFullySharedGenericType_ (Sekai_MultiLive_MultiLiveRoomBase_o* __this, System_String_o* userId, System_String_o* key, const MethodInfo_45CD9D8* method) // Native signature
+    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_MultiLive_MultiLiveRoomBase__GetPlayerProperty___Il2CppFullySharedGenericType_ (Sekai_MultiLive_MultiLiveRoomBase_o* __this, System_String_o* userId, System_String_o* key, const MethodInfo_45DE4AC* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();

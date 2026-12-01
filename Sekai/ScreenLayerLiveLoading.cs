@@ -17,6 +17,38 @@ class ScreenLayerLiveLoading
         TailCall(Sekai.ScreenLayer..ctor);
     }
 
+    private UniTask<bool> DownloadCustomMusicScoreAsync(FreeLiveBootData freeLiveBootData, CancellationToken ct)
+    {
+        // Async MoveNext: 2252 bytes, 118 blocks, 42 conditional branches.
+        // Async call: CP.LogUtility.LogError x2
+        // Async call: CP.LogUtility.LogException x1
+        // Async call: Sekai.LiveMusicData.set_MusicScore x1
+        // Async call: Sekai.LiveUtility.ConvertToMusicScore x1
+        // Async call: Sekai.MusicScoreMaker.Common.MusicScoreDataDownloader..ctor x1
+        // Async call: Sekai.MusicScoreMaker.Common.MusicScoreDataDownloader.ExecuteAsync x1
+        // Async call: Sekai.ScreenLayerLiveLoading.ShowCustomMusicScoreRetryDialogAsync x2
+        // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x2
+        // Generated implementations: 2, 2344 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     private UniTask Finish()
     {
         // Async MoveNext: 1252 bytes, 79 blocks, 33 conditional branches.
@@ -36,6 +68,31 @@ class ScreenLayerLiveLoading
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+    }
+
+    private void FinishCustomMusicScoreDownloadCancel()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        _ = TutorialManager.IsTutorial;
+        if (w0 == 0) goto B5;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.SceneManager.RequestScene);
+
+    B5:
+        ScreenLayerLiveLoading.RevertLoadingViewChanges(/* … */);
+        ScreenLayerLiveLoadingBase.ReturnScreen(/* … */);
+        if (x8 == 0) goto B7;
+        TailJumpIndirect(x2);
+
+    B7:
+        return;
+
+    B8:
+        UnresolvedCall();
     }
 
     private void FinishDownloadError(AssetBundleManager.DownloadInfo info)
@@ -252,6 +309,7 @@ class ScreenLayerLiveLoading
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B41:
         ScreenLayerLiveLoadingBase.OnInitComponent(/* … */);
@@ -344,7 +402,7 @@ class ScreenLayerLiveLoading
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B37;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B38;
+        if (w0 != 0) goto B52;
 
     B36:
         return;
@@ -354,8 +412,10 @@ class ScreenLayerLiveLoading
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B36;
 
-    B38:
-        if (x19 == 0) goto B40;
+    B52:
+        if (x20 == 0) goto B40;
+        _ = UnityEngine.Canvas.renderMode;
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         UnityEngine.Canvas.set_renderMode(/* … */);
         return;
 
@@ -419,6 +479,60 @@ class ScreenLayerLiveLoading
         TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
     }
 
+    private void RevertLoadingViewChanges()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
+        if (x0 == 0) goto B19;
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B9;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B10;
+        goto B12;
+
+    B9:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B12;
+
+    B10:
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        if (x20 == 0) goto B19;
+        UnityEngine.Canvas.set_renderMode(/* … */);
+
+    B12:
+
+    B13:
+        if (x0 == 0) goto B19;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B19;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (w9 != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        DG.Tweening.DOTween.Kill(/* … */);
+        if (x0 == 0) goto B19;
+        UI.CustomImage.set_Alpha(/* … */);
+        return;
+
+    B19:
+        UnresolvedCall();
+    }
+
     public void SetupMode(ScreenLayerLiveLoading.Mode mode)
     {
         return;
@@ -437,6 +551,36 @@ class ScreenLayerLiveLoading
 
     B5:
         UnresolvedCall();
+    }
+
+    private UniTask<bool> ShowCustomMusicScoreRetryDialogAsync(CancellationToken ct)
+    {
+        // Async MoveNext: 1656 bytes, 63 blocks, 23 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTaskCompletionSource<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: Cysharp.Threading.Tasks.UniTaskCompletionSource<__Il2CppFullySharedGenericType>.get_Task x1
+        // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.AttachExternalCancellation<__Il2CppFullySharedGenericType> x1
+        // Async call: Sekai.ScreenManager.Show2ButtonDialog<object> x1
+        // Async call: Sekai.ScreenManager.get_Instance x1
+        // Async call: System.Action..ctor x2
+        // Async call: System.Object..ctor x1
+        // Async call: UnityEngine.Object.op_Inequality x1
+        // Generated implementations: 4, 1960 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
     }
 
     private void StartDownload()
@@ -478,9 +622,7 @@ class ScreenLayerLiveLoading
 
     private UniTaskVoid StartDownloadAsync(CancellationToken ct)
     {
-        // Async MoveNext: 4152 bytes, 224 blocks, 81 conditional branches.
-        // Async call: CP.LogUtility.LogError x2
-        // Async call: CP.LogUtility.LogException x1
+        // Async MoveNext: 3304 bytes, 179 blocks, 65 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Sekai.AssetBundleManager.StartBundleListDownload x2
@@ -490,16 +632,14 @@ class ScreenLayerLiveLoading
         // Async call: Sekai.BootAssetUtility.GetPreDownloadAssetBundleNameList x1
         // Async call: Sekai.BootAssetUtility.GetPrePreDownloadAssetBundleNameList x1
         // Async call: Sekai.CutInControlUtility.SetupCutInFlag x1
-        // Async call: Sekai.LiveMusicData.set_MusicScore x1
-        // Async call: Sekai.LiveUtility.ConvertToMusicScore x1
-        // Async call: Sekai.MusicScoreMaker.Common.MusicScoreDataDownloader..ctor x1
-        // Async call: Sekai.MusicScoreMaker.Common.MusicScoreDataDownloader.ExecuteAsync x1
+        // Async call: Sekai.ScreenLayerLiveLoading.DownloadCustomMusicScoreAsync x1
+        // Async call: Sekai.ScreenLayerLiveLoading.FinishCustomMusicScoreDownloadCancel x1
         // Async call: Sekai.ScreenLayerLiveLoading.StartMainDownload x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
         // Async call: System.String.IsNullOrEmpty x1
-        // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x3
-        // Generated implementations: 6, 4204 bytes total.
+        // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x2
+        // Generated implementations: 6, 3356 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

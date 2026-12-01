@@ -299,8 +299,8 @@ class WorldBloomRecommendedDeckOrganizationDialog
 
     protected override void OnClickOK()
     {
-        // Async MoveNext: 9420 bytes, 554 blocks, 183 conditional branches.
-        // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x8
+        // Async MoveNext: 10448 bytes, 623 blocks, 208 conditional branches.
+        // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x10
         // Async call: Sekai.DialogBase.Close x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
@@ -310,22 +310,22 @@ class WorldBloomRecommendedDeckOrganizationDialog
         // Async call: Sekai.WorldBloomRecommendedDeckOrganizationDialog.CreateLeaderRecommendData x1
         // Async call: Sekai.WorldBloomRecommendedDeckOrganizationDialog.CreateRecommendData x1
         // Async call: Sekai.WorldBloomRecommendedDeckOrganizationDialog.GetBestMembers x1
-        // Async call: Sekai.WorldBloomRecommendedDeckOrganizationDialog.GetBestMembersAsync x6
+        // Async call: Sekai.WorldBloomRecommendedDeckOrganizationDialog.GetBestMembersAsync x7
         // Async call: System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>..ctor x2
-        // Async call: System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add x4
+        // Async call: System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add x5
         // Async call: System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains x1
-        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x3
+        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x4
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange x5
-        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove x8
+        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove x9
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Sort x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x7
         // Async call: System.Comparison<__Il2CppFullySharedGenericType>..ctor x2
-        // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x9
+        // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x11
         // Async call: System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.ToHashSet<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x2
-        // Generated implementations: 14, 10904 bytes total.
+        // Generated implementations: 15, 12060 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

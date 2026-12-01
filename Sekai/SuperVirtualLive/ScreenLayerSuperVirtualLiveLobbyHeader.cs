@@ -419,8 +419,7 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
     B11:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B14;
-        if (x19 == 0) goto B14;
-        _ = CP.Realtime.Room.MyPlayer;
+        if (x0 == 0) goto B14;
         SuperVirtualLive.LobbyRoomBase.UpdateAvatar(/* … */);
         return;
 

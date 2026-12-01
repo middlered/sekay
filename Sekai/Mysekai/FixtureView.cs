@@ -1808,7 +1808,10 @@ class FixtureView
 
     public void PlaySe(string assetBundleName)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1816,33 +1819,52 @@ class FixtureView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+        _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
+        if (w0 == 0) goto B3;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B15;
+        if (w8 == 0) goto B22;
+        UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B4;
+
+    B3:
         return;
 
+    B22:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
     B4:
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B23;
         UnresolvedCall();
 
-    B6:
+    B23:
         System.IO.Path.GetFileName(/* … */);
-        if (x19 == 0) goto B15;
+        if (x20 == 0) goto B15;
         System.String.Contains(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B24;
         if (x0 == 0) goto B15;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B13;
+        if ((w0 & (1UL << 0)) != 0) goto B24;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;
         SoundManager.LoadSoundBundleRefCount(/* … */);
         if (x0 == 0) goto B15;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
 
-    B13:
+    B24:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x22 == 0) goto B15;
+        if (x8 == 0) goto B15;
+        _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B15;
-        TailCall(Sekai.SoundManager.PlaySEOneShot);
+        _ = UnityEngine.Transform.position;
+        if (x20 == 0) goto B15;
+        TailCall(Sekai.SoundManager.Play3DSE);
 
     B15:
         UnresolvedCall();

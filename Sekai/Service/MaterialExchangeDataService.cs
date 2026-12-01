@@ -5,7 +5,7 @@ class MaterialExchangeDataService
 {
     public MaterialExchangeDataService()
     {
-        TailCall(Sekai.Service.ServiceBase..ctor);
+        TailCall(System.Object..ctor);
     }
 
     private APIErrorHandleActionAssign ErrorHandledExchange(UnityWebRequestClient httpInfo, ClientErrorInfomation clientErrorInfo)
@@ -38,7 +38,7 @@ class MaterialExchangeDataService
 
     public UniTask Exchange(int id, int costGroupId, int count = 1, Action onFinish)
     {
-        // Async MoveNext: 1376 bytes, 68 blocks, 26 conditional branches.
+        // Async MoveNext: 1372 bytes, 68 blocks, 26 conditional branches.
         // Async call: CP.API.APIUtility.SetErrorHandlingMessageChangeHandler x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -48,7 +48,7 @@ class MaterialExchangeDataService
         // Async call: Sekai.PutUserMaterialExchangeAPI..ctor x1
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1408 bytes total.
+        // Generated implementations: 3, 1404 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

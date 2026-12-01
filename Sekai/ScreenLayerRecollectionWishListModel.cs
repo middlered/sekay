@@ -328,22 +328,28 @@ class ScreenLayerRecollectionWishListModel
     B4:
         if (x20 == 0) goto B25;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.GT) goto B29;
+        if (w8 == 0) goto B33;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B9;
-        if (w8 != 0) goto B13;
-        goto B10;
-
-    B9:
-
-    B10:
+        if (ArmCondition.EQ) goto B35;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B13;
         goto B12;
 
-    B11:
+    B29:
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B34;
+        // cmp w8, #4
+        if (ArmCondition.EQ) goto B36;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B13;
+        goto B37;
 
-    B12:
-        System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
-        return Result();
+    B33:
+        goto B37;
+
+    B34:
+        goto B37;
 
     B13:
         UnresolvedCall();
@@ -366,6 +372,17 @@ class ScreenLayerRecollectionWishListModel
 
     B20:
         CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B35:
+        goto B37;
+
+    B36:
+
+    B37:
+
+    B12:
+        System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
 
     B21:

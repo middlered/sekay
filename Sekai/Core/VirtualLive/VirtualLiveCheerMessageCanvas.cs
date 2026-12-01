@@ -77,8 +77,7 @@ class VirtualLiveCheerMessageCanvas
         UnityEngine.Resources.Load<object>(/* … */);
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         if (x0 == 0) goto B27;
-        if (x0 == 0) goto B27;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
+        Core.VirtualLive.VirtualLiveMessageBalloon.Initialize(/* … */);
 
     B29:
         return Result();
@@ -180,7 +179,8 @@ class VirtualLiveCheerMessageCanvas
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B14;
 
-    B13:
+    B165:
+        Core.VirtualLive.VirtualLiveMessageBalloon.ResumeTween(/* … */);
 
     B14:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
@@ -188,123 +188,89 @@ class VirtualLiveCheerMessageCanvas
         if ((w9 & (1UL << 0)) != 0) goto B153;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
-        goto B20;
+        goto B166;
 
     B153:
-        if ((w9 & (1UL << 0)) != 0) goto B20;
+        if ((w9 & (1UL << 0)) != 0) goto B166;
 
     B19:
         UnresolvedCall();
 
-    B20:
+    B166:
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B75;
+        if (x20 == 0) goto B77;
         if ((w8 & (1UL << 0)) == 0) goto B14;
-        if (x8 == 0) goto B77;
-        if (x8 == 0) goto B78;
+        if (x8 == 0) goto B79;
+        if (x8 == 0) goto B80;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B78;
         _ = UnityEngine.GameObject.transform;
-        if (x0 == 0) goto B79;
+        if (x0 == 0) goto B81;
         _ = UnityEngine.Transform.position;
-        if (x22 == 0) goto B80;
+        if (x21 == 0) goto B82;
         UnityEngine.Camera.WorldToViewportPoint(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B31;
-        if ((w8 & (1UL << 0)) != 0) goto B158;
-        UnresolvedCall();
-
-    B158:
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B14;
-        if (x0 == 0) goto B161;
-        DG.Tweening.TweenExtensions.Play<object>(/* … */);
-
-    B161:
-        if (x0 == 0) goto B90;
-        UnityEngine.GameObject.SetActive(/* … */);
-        goto B13;
-
-    B31:
+        if ((w8 & (1UL << 0)) == 0) goto B165;
         _ = UnityEngine.Component.transform;
         _ = UnityEngine.Screen.width;
-        if (x8 == 0) goto B85;
-        if (x8 == 0) goto B88;
-        if (x0 == 0) goto B86;
+        if (x8 == 0) goto B86;
+        if (x8 == 0) goto B90;
+        if (x0 == 0) goto B89;
         _ = UnityEngine.Camera.pixelRect;
         _ = UnityEngine.Screen.height;
-        if (x8 == 0) goto B82;
-        if (x8 == 0) goto B83;
+        if (x8 == 0) goto B84;
+        if (x8 == 0) goto B85;
         if (x0 == 0) goto B87;
         _ = UnityEngine.Camera.pixelRect;
         UnresolvedCall();
-        if (x24 == 0) goto B81;
+        if (x23 == 0) goto B83;
         // cmp x9, x8
-        if (ArmCondition.NE) goto B81;
+        if (ArmCondition.NE) goto B83;
         UnityEngine.RectTransform.GetWorldCorners(/* … */);
-        if (x22 == 0) goto B84;
+        if (x21 == 0) goto B88;
         // cmp w8, #1
         if (ArmCondition.LT) goto B48;
 
     B42:
-        if (x8 == 0) goto B73;
-        if (x8 == 0) goto B72;
-        if (w8 != 0) goto B46;
+        if (x8 == 0) goto B75;
+        if (x8 == 0) goto B74;
+        if (w8 != 0) goto B172;
         UnresolvedCall();
 
-    B46:
+    B172:
         UnityEngine.RectTransformUtility.WorldToScreenPoint(/* … */);
-        // cmp x24, x8
-        if (ArmCondition.HS) goto B74;
-        // cmp x24, w8, sxtw
+        // cmp x23, x8
+        if (ArmCondition.HS) goto B76;
+        // cmp x23, w8, sxtw
         if (ArmCondition.LT) goto B42;
 
     B48:
-        if (w8 == 0) goto B89;
+        if (w8 == 0) goto B91;
         // fcmp s0, s9
-        if (ArmCondition.HI) goto B54;
+        if (ArmCondition.HI) goto B174;
         // fcmp s0, s8
-        if (ArmCondition.HI) goto B54;
+        if (ArmCondition.HI) goto B174;
         // cmp w8, #2
         if (ArmCondition.LS) goto B92;
         // fcmp s0, s9
-        if (ArmCondition.LT) goto B54;
+        if (ArmCondition.LT) goto B174;
         // fcmp s0, s8
-        if (ArmCondition.GE) goto B68;
+        if (ArmCondition.GE) goto B175;
 
-    B54:
-        if ((w8 & (1UL << 0)) != 0) goto B163;
-        UnresolvedCall();
+    B174:
+        Core.VirtualLive.VirtualLiveMessageBalloon.ResumeTween(/* … */);
+        goto B14;
 
-    B163:
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B14;
-        if (x0 == 0) goto B66;
-        DG.Tweening.TweenExtensions.Play<object>(/* … */);
-
-    B66:
-        if (x0 == 0) goto B91;
-        UnityEngine.GameObject.SetActive(/* … */);
-        goto B13;
-
-    B68:
+    B175:
         Core.VirtualLive.VirtualLiveMessageBalloon.OnClickReportButton(/* … */);
         goto B14;
 
     B69:
 
-    B70:
+    B176:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B5;
+        if (x20 == 0) goto B5;
         goto B137;
-
-    B72:
-        UnresolvedCall();
-        goto B138;
-
-    B73:
-        UnresolvedCall();
-        goto B138;
 
     B74:
         UnresolvedCall();
@@ -381,51 +347,49 @@ class VirtualLiveCheerMessageCanvas
     B92:
         UnresolvedCall();
         goto B138;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
-        goto B131;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
+        goto B177;
 
-    B131:
-        // cmp w21, #1
-        if (ArmCondition.NE) goto B141;
+    B177:
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B178;
         UnresolvedCall();
         UnresolvedCall();
-        goto B70;
+        goto B176;
 
     B133:
 
@@ -449,30 +413,28 @@ class VirtualLiveCheerMessageCanvas
     B140:
         UnresolvedCall();
 
-    B141:
+    B178:
         UnresolvedCall();
-        // cmp w21, #1
-        if (ArmCondition.NE) goto B144;
+        goto B180;
+        goto B179;
+        goto B179;
+        goto B179;
+        goto B179;
+        goto B179;
 
-    B142:
+    B179:
+
+    B180:
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B182;
         UnresolvedCall();
         UnresolvedCall();
         goto B134;
 
-    B144:
+    B182:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        goto B149;
-        goto B149;
-        goto B149;
-        goto B149;
-        goto B149;
-
-    B149:
-        // cmp w21, #1
-        if (ArmCondition.EQ) goto B142;
-        goto B144;
     }
 
     public void ResumeAllBalloonTween()
@@ -520,70 +482,49 @@ class VirtualLiveCheerMessageCanvas
         if ((w9 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
-        goto B19;
+        goto B61;
 
     B57:
-        if ((w9 & (1UL << 0)) != 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B61;
 
     B18:
         UnresolvedCall();
 
-    B19:
+    B61:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B30;
-        if ((w8 & (1UL << 0)) == 0) goto B13;
-        if ((w8 & (1UL << 0)) != 0) goto B23;
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B13;
-
-    B23:
-        if (x0 == 0) goto B25;
-        DG.Tweening.TweenExtensions.Play<object>(/* … */);
-
-    B25:
         if (x0 == 0) goto B31;
-        UnityEngine.GameObject.SetActive(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B13;
+        Core.VirtualLive.VirtualLiveMessageBalloon.ResumeTween(/* … */);
         goto B13;
 
     B27:
 
-    B28:
+    B63:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B5;
+        if (x19 == 0) goto B5;
         goto B44;
-
-    B30:
-        UnresolvedCall();
-        goto B45;
 
     B31:
         UnresolvedCall();
         goto B45;
-        goto B36;
-        goto B36;
-        goto B36;
-        goto B36;
+        goto B64;
+        goto B64;
+        goto B64;
 
-    B36:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B41;
+    B64:
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B67;
         UnresolvedCall();
         UnresolvedCall();
-        goto B28;
+        goto B63;
 
     B38:
 
-    B39:
+    B65:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 != 0) goto B47;
+        if (x19 != 0) goto B66;
         return;
-
-    B41:
-
-    B42:
-        UnresolvedCall();
-        goto B53;
 
     B43:
         UnresolvedCall();
@@ -597,23 +538,28 @@ class VirtualLiveCheerMessageCanvas
     B46:
         UnresolvedCall();
 
-    B47:
+    B66:
         UnresolvedCall();
-        goto B42;
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
-        goto B53;
 
-    B53:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B55;
+    B67:
         UnresolvedCall();
-        UnresolvedCall();
-        goto B39;
+        goto B69;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
+        goto B68;
 
-    B55:
+    B68:
+
+    B69:
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B72;
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B65;
+
+    B72:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -671,8 +617,7 @@ class VirtualLiveCheerMessageCanvas
     B12:
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         if (x0 == 0) goto B44;
-        if (x0 == 0) goto B44;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
+        Core.VirtualLive.VirtualLiveMessageBalloon.Initialize(/* … */);
         if (x0 == 0) goto B44;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B44;
@@ -748,7 +693,7 @@ class VirtualLiveCheerMessageCanvas
 
     public void SpawnMessage(VirtualLiveCurrencyType currencyType, string userName, string userId, int quantity, string message, bool isMine)
     {
-        // Generated implementations: 2, 508 bytes total.
+        // Generated implementations: 2, 512 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -970,7 +915,7 @@ class VirtualLiveCheerMessageCanvas
 
     public void SpawnStreamingLiveOtherPlayerMessage(VirtualLiveCurrencyType currencyType, string userName, string userId, int quantity, string message, Vector3 throwPosition)
     {
-        // Generated implementations: 2, 588 bytes total.
+        // Generated implementations: 2, 592 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

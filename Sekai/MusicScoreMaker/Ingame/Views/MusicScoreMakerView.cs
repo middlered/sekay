@@ -265,7 +265,7 @@ class MusicScoreMakerView
 
     B20:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B28;
+        if (w0 != 0) goto B34;
 
     B21:
         if (w9 == 0) goto B30;
@@ -290,9 +290,11 @@ class MusicScoreMakerView
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B21;
 
-    B28:
-        if (x0 == 0) goto B33;
-        MusicScoreMaker.Ingame.Views.QuantizeSettingsView.Setup(/* … */);
+    B34:
+        if (x20 == 0) goto B33;
+        MusicScoreMaker.Ingame.Views.QuantizeSettingsView.InitializeQuantizeDivisionDropdown(/* … */);
+        MusicScoreMaker.Ingame.Views.QuantizeSettingsView.UpdateUI(/* … */);
+        MusicScoreMaker.Ingame.Views.QuantizeSettingsView.SetupEventDispatcher(/* … */);
         if (w9 != 0) goto B22;
 
     B30:
@@ -634,7 +636,7 @@ class MusicScoreMakerView
 
     public UniTask Setup(CancellationToken cancellationToken, int musicId = 0)
     {
-        // Async MoveNext: 2660 bytes, 135 blocks, 48 conditional branches.
+        // Async MoveNext: 2664 bytes, 135 blocks, 48 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x8
         // Async call: Sekai.ClientConfig.MusicScoreMaker.get_LongNoteLinePoolCount x1
         // Async call: Sekai.MusicScoreMaker.Ingame.Events.MusicScoreMakerEventDispatcher.Register<object> x7
@@ -655,7 +657,7 @@ class MusicScoreMakerView
         // Async call: UnityEngine.Events.UnityAction..ctor x1
         // Async call: UnityEngine.Events.UnityEvent.AddListener x1
         // Async call: UnityEngine.Object.op_Inequality x2
-        // Generated implementations: 2, 2672 bytes total.
+        // Generated implementations: 2, 2676 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -908,8 +910,12 @@ class MusicScoreMakerView
     public Dictionary<int, NotePreview> get_NoteDict()
     {
         if (x8 == 0) goto B3;
-        if (x0 == 0) goto B3;
-        TailCall(Sekai.MusicScoreMaker.Ingame.Views.NotesPreview.get_NoteDict);
+        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B7;
+        return Result();
+
+    B7:
+        return Result();
 
     B3:
         UnresolvedCall();

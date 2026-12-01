@@ -807,8 +807,8 @@ class ScreenLayerLiveResultBase
 
     protected void OnPushedOpenProfileButton(long userId)
     {
-        // Generated implementations: 4, 1204 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B44;
+        // Generated implementations: 4, 1208 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -821,9 +821,9 @@ class ScreenLayerLiveResultBase
         UnresolvedCall();
         UnresolvedCall();
 
-    B44:
+    B47:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerLiveResultBase.<>c__DisplayClass67_0>(/* … */);
         if (x19 == 0) goto B33;
         UnresolvedCall();
         if (w8 != 0) goto B5;

@@ -26,14 +26,14 @@ class MusicScoreMakerMusicScoreIdSearchDialog
 
     private UniTask ExecuteFind()
     {
-        // Async MoveNext: 1552 bytes, 91 blocks, 35 conditional branches.
+        // Async MoveNext: 1560 bytes, 91 blocks, 35 conditional branches.
         // Async call: CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.MusicScoreMaker.MusicScoreMakerMusicScoreIdSearchDialog.ShowNotFound x2
         // Async call: Sekai.MusicScoreMaker.OutGame.MusicScoreDataFactory.ConvertToMusicScoreData x1
         // Async call: Sekai.MusicScoreMaker.OutGame.MusicScoreDataFactory.CreateBookmarkedIdSet x1
         // Async call: Sekai.Service.CustomMusicScorePublishedSearchByIdService..ctor x1
         // Async call: Sekai.Service.CustomMusicScorePublishedSearchByIdService.ExecuteAsync x1
-        // Generated implementations: 2, 1564 bytes total.
+        // Generated implementations: 2, 1572 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

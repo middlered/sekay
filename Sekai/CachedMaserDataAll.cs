@@ -8251,6 +8251,10 @@ class CachedMaserDataAll
         UnresolvedCall();
 
     B2880:
+        if (x1 == 0) goto B4190;
+        UnresolvedCall();
+
+    B4190:
         if (x1 == 0) goto B2882;
         UnresolvedCall();
 

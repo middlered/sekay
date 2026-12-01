@@ -10,14 +10,14 @@ class LivePerformanceManager
 
     public UniTask ChangeStateAsync(CancellationToken cancellationToken)
     {
-        // Async MoveNext: 3876 bytes, 279 blocks, 140 conditional branches.
+        // Async MoveNext: 3884 bytes, 279 blocks, 140 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x2
         // Async call: Sekai.BaseVirtualLiveData.GetCharacterIds x2
         // Async call: Sekai.Core.VirtualLive.LivePerformanceManager.GetCurrentLiveElapsedTime x2
         // Async call: Sekai.Core.VirtualLive.StateExt.CalculateCurrentStateIndex x1
         // Async call: Sekai.Core.VirtualLive.StateExt.CalculateCurrentStateTime x1
-        // Generated implementations: 2, 3888 bytes total.
+        // Generated implementations: 2, 3896 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -376,7 +376,8 @@ class LivePerformanceManager
         SoundManager.StopBGM(/* … */);
         if (x0 == 0) goto B28;
         Core.VirtualLive.MusicVideoManager.Load(/* … */);
-        if (x8 == 0) goto B28;
+        if (x0 == 0) goto B28;
+        Core.VirtualLive.MasterOfCeremonyManager.Load(/* … */);
         if (x0 == 0) goto B28;
         CallIndirect(x9);
         if (x0 == 0) goto B28;
@@ -565,8 +566,8 @@ class LivePerformanceManager
 
     public void OnTriggerTimeEvent(IPersistentEvent timeEvent, float duration)
     {
-        // Generated implementations: 1, 424 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 436 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -580,9 +581,9 @@ class LivePerformanceManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B44:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.VirtualLive.LivePerformanceManager.<>c__DisplayClass57_0>(/* … */);
         if (x20 == 0) goto B39;
         UnresolvedCall();
         UnresolvedCall();
@@ -763,8 +764,8 @@ class LivePerformanceManager
 
     B28:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 != 0) goto B15;
-        goto B17;
+        if (w0 != 0) goto B32;
+        goto B34;
 
     B29:
         UnresolvedCall();
@@ -779,9 +780,9 @@ class LivePerformanceManager
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B17;
+        if (w0 == 0) goto B34;
 
-    B15:
+    B32:
         UnresolvedCall();
         CallConstructor<Core.VirtualLive.MasterOfCeremonyTimelineManager>(/* … */);
         UnresolvedCall();
@@ -789,7 +790,7 @@ class LivePerformanceManager
         if (x21 == 0) goto B19;
         Core.VirtualLive.MasterOfCeremonyTimelineManager.Setup(/* … */);
 
-    B17:
+    B34:
         UnresolvedCall();
         CallConstructor<Core.VirtualLive.MasterOfCeremonyManager>(/* … */);
         UnresolvedCall();

@@ -43,13 +43,13 @@ class MobAvatarPenlightController
 
     private UniTaskVoid ApplyPenlightTalkAggregationResultAsync(List<MobAvatarPenlightController.WeightPenlightColorData> colorMaps, float colorMapSum, int applyMobCount, float applyInterval, CancellationToken ct)
     {
-        // Async MoveNext: 1416 bytes, 94 blocks, 36 conditional branches.
+        // Async MoveNext: 1412 bytes, 94 blocks, 36 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.ClientConfig.StreamingLive.get_PenlightTalkStampViewRate x1
         // Async call: Sekai.Core.Streaming.MobAvatarPenlightController.ApplyPenlightTalkAggregationResultForMob x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Time.get_realtimeSinceStartup x2
-        // Generated implementations: 2, 1428 bytes total.
+        // Generated implementations: 2, 1424 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

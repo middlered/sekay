@@ -1974,10 +1974,11 @@ class CutScenePresenter
 
     private UniTask Skip()
     {
-        // Async MoveNext: 1016 bytes, 66 blocks, 27 conditional branches.
-        // Async call: Sekai.Mysekai.CutSceneView.Skip x1
+        // Async MoveNext: 1064 bytes, 69 blocks, 29 conditional branches.
         // Async call: Sekai.ScreenLayerMysekaiMysekaiCutScene.FadeIn x1
-        // Generated implementations: 2, 1028 bytes total.
+        // Async call: UnityEngine.Playables.PlayableDirector.get_duration x1
+        // Async call: UnityEngine.Playables.PlayableDirector.set_time x1
+        // Generated implementations: 2, 1076 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

@@ -3841,21 +3841,31 @@ class MultiLiveUtility
 
     B8:
         EventUtility.GetMasterEventInSession(/* … */);
-        if (x0 == 0) goto B12;
+        if (x0 == 0) goto B10;
         // cmp w8, #2
-        if (ArmCondition.NE) goto B12;
-        if (w8 != 0) goto B14;
-        goto B13;
+        if (ArmCondition.EQ) goto B24;
+        if (w8 == 0) goto B25;
 
-    B12:
-        if (w8 != 0) goto B14;
+    B22:
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B15;
+        goto B19;
 
-    B13:
+    B10:
+        if (w8 != 0) goto B22;
+        goto B25;
+
+    B24:
+        EventUtility.IsPlayableEvent(/* … */);
+        // cmp w0, #0
+        if (w8 != 0) goto B22;
+
+    B25:
         UnresolvedCall();
-
-    B14:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B19;
+
+    B15:
         ScreenManager.ClearScreenStack(/* … */);
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B19;
@@ -3944,21 +3954,15 @@ class MultiLiveUtility
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
-        UnresolvedCall();
 
     B2:
         MultiLiveLocalCacheData.LoadFromStorage(/* … */);
         if ((w20 & (1UL << 0)) == 0) goto B9;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B5:
-        _ = System.DateTime.Now;
-        if (w8 != 0) goto B7;
-        UnresolvedCall();
-
-    B7:
-        TimeUtility.DateTimeToTimestamp(/* … */);
+    B29:
+        TimeUtility.GetCurrentTimestamp(/* … */);
         if (x21 == 0) goto B12;
         goto B10;
 
@@ -3977,8 +3981,6 @@ class MultiLiveUtility
     B12:
         UnresolvedCall();
         goto B26;
-        goto B20;
-        goto B20;
         goto B20;
         goto B20;
         goto B20;

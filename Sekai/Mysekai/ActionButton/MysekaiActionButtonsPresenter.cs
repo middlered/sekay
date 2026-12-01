@@ -252,18 +252,28 @@ class MysekaiActionButtonsPresenter
 
     private List<PlayerActionButtonType> GetAddButton(PlayerActionButtonType actionButtonType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
+        // cmp w19, #0x13
+        if (ArmCondition.EQ) goto B9;
         // cmp w19, #7
         if (ArmCondition.NE) goto B5;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x19 == 0) goto B6;
         UnresolvedCall();
+        goto B11;
+
+    B9:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x19 == 0) goto B6;
+
+    B11:
         UnresolvedCall();
         return Result();
 
@@ -898,41 +908,30 @@ class MysekaiActionButtonsPresenter
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
 
     B2:
         _ = UnityEngine.Time.time;
         // fcmp s0, s1
-        if (ArmCondition.PL) goto B4;
+        if (ArmCondition.PL) goto B26;
         return;
 
-    B4:
+    B26:
         _ = UnityEngine.Time.time;
         Mysekai.ActionButton.MysekaiActionButtonsPresenter.SendPlayerStatusIconType(/* … */);
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
-        _ = ScreenManager.Instance;
-        if (w8 == 0) goto B12;
-        if (x22 == 0) goto B13;
+        Mysekai.ActionButton.MysekaiActionButtonsPresenter.GetLeaveMysekaiMessage(/* … */);
+        if (w8 == 0) goto B29;
+        if (x20 == 0) goto B13;
 
     B8:
-        if (w8 == 0) goto B16;
+        if (w8 == 0) goto B30;
 
-    B9:
-        if (x23 == 0) goto B17;
+    B28:
+        if (x21 != 0) goto B32;
+        goto B17;
 
-    B10:
-        if (x19 != 0) goto B20;
-        goto B22;
-
-    B12:
+    B29:
         UnresolvedCall();
-        if (x22 != 0) goto B8;
+        if (x20 != 0) goto B8;
 
     B13:
         if (w9 != 0) goto B15;
@@ -942,30 +941,23 @@ class MysekaiActionButtonsPresenter
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B28;
 
-    B16:
+    B30:
         UnresolvedCall();
-        if (x23 != 0) goto B10;
+        if (x21 != 0) goto B32;
 
     B17:
-        if (w9 != 0) goto B19;
+        if (w9 != 0) goto B31;
         UnresolvedCall();
 
-    B19:
+    B31:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
-        if (x19 == 0) goto B22;
 
-    B20:
-        ScreenManager.Show2ButtonDialog<object>(/* … */);
-        Mysekai.ActionButton.MysekaiActionButtonsPresenter.GetLeaveMysekaiMessage(/* … */);
-        if (x19 == 0) goto B22;
-        TailCall(Sekai.Common2ButtonDialog.SetMessageBodyText);
-
-    B22:
-        UnresolvedCall();
+    B32:
+        TailCall(Sekai.Mysekai.MysekaiLeaveConfirmDialog.Show);
     }
 
     private UniTask OnClickPlayerTalkAction(NPCAvatarPresenter npc)

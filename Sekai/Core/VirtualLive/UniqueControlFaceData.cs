@@ -5,7 +5,7 @@ class UniqueControlFaceData
 {
     public UniqueControlFaceData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -13,7 +13,10 @@ class UniqueControlFaceData
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -313,6 +316,11 @@ class UniqueControlFaceData
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+    }
+
+    public List<string> get_EyeballControlFaceList()
+    {
+        return Result();
     }
 
 }

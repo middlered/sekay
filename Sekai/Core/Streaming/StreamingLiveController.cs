@@ -1052,15 +1052,17 @@ class StreamingLiveController
 
     public void OnChangeLiveState(LiveState state)
     {
-        if (x0 == 0) goto B18;
-        Core.Streaming.ResourceAdapter.UpdateState(/* … */);
+        if (x8 == 0) goto B17;
+        if (x8 == 0) goto B17;
+        if (x0 == 0) goto B17;
+        Core.Streaming.StageSoundManager.StopBGM(/* … */);
         // cmp w19, #1
         if (ArmCondition.GT) goto B41;
         if (w19 == 0) goto B11;
         // cmp w19, #1
         if (ArmCondition.NE) goto B16;
-        if (x8 == 0) goto B17;
-        if (x0 == 0) goto B17;
+        if (x8 == 0) goto B18;
+        if (x0 == 0) goto B18;
         Core.Streaming.MobAvatarManager.ChangeState(/* … */);
         // cmp w8, #1
         if (ArmCondition.EQ) goto B45;
@@ -1071,16 +1073,16 @@ class StreamingLiveController
         if (ArmCondition.EQ) goto B46;
         // cmp w19, #3
         if (ArmCondition.NE) goto B16;
-        if (x8 == 0) goto B17;
-        if (x0 == 0) goto B17;
+        if (x8 == 0) goto B18;
+        if (x0 == 0) goto B18;
         Core.Streaming.MobAvatarManager.ChangeState(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B16;
         Core.Streaming.StreamingLiveController.EnterAfterEventByStateChange(/* … */);
         goto B16;
 
     B11:
-        if (x8 == 0) goto B17;
-        if (x0 == 0) goto B17;
+        if (x8 == 0) goto B18;
+        if (x0 == 0) goto B18;
         Core.Streaming.MobAvatarManager.ChangeState(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B16;
 
@@ -1852,15 +1854,18 @@ class StreamingLiveController
 
     private void OnReceivePenlightTalkEnd(OperationNoticePenlightTalkPayload data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
+        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
-        Core.Streaming.ResourceAdapter.StopPenlightTalk(/* … */);
+        Core.Streaming.MobAvatarPenlightController.StopPenlightTalk(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (w8 != 0) goto B5;
         UnresolvedCall();
@@ -1906,8 +1911,11 @@ class StreamingLiveController
         if (x20 == 0) goto B12;
         // cmp w8, #1
         if (ArmCondition.LT) goto B12;
+        if (x8 == 0) goto B17;
+        if (x8 == 0) goto B17;
+        if (x8 == 0) goto B17;
         if (x0 == 0) goto B17;
-        Core.Streaming.ResourceAdapter.SetPenlightTalkAggregationResultsImmediately(/* … */);
+        Core.Streaming.MobAvatarPenlightController.ApplyPenlightTalkAggregationResultsImmediately(/* … */);
 
     B12:
         if (x20 == 0) goto B15;
@@ -1942,7 +1950,7 @@ class StreamingLiveController
         _ = StreamingLive.LiveMultiplayController.Room;
         if (x0 == 0) goto B24;
         SuperVirtualLive.LiveRoomBase.IsRoomLinkUser(/* … */);
-        if (w0 == 0) goto B9;
+        if (w0 == 0) goto B36;
         if (x0 == 0) goto B7;
         StreamingLive.Live.PenlightTalk.RoomPenlightAggregator.Dispose(/* … */);
 
@@ -1952,14 +1960,20 @@ class StreamingLiveController
         if (x0 == 0) goto B24;
         StreamingLive.Live.PenlightTalk.RoomPenlightAggregator.Run(/* … */);
 
-    B9:
+    B36:
+        if (x8 == 0) goto B24;
+        if (x8 == 0) goto B24;
+        if (x8 == 0) goto B24;
         if (x0 == 0) goto B24;
-        Core.Streaming.ResourceAdapter.StartPenlightTalk(/* … */);
+        Core.Streaming.MobAvatarPenlightController.StartPenlightTalk(/* … */);
         if (x22 == 0) goto B14;
         // cmp w8, #1
         if (ArmCondition.LT) goto B14;
+        if (x8 == 0) goto B24;
+        if (x8 == 0) goto B24;
+        if (x8 == 0) goto B24;
         if (x0 == 0) goto B24;
-        Core.Streaming.ResourceAdapter.SetPenlightTalkAggregationResultsImmediately(/* … */);
+        Core.Streaming.MobAvatarPenlightController.ApplyPenlightTalkAggregationResultsImmediately(/* … */);
 
     B14:
         if (x22 == 0) goto B23;
@@ -2072,13 +2086,10 @@ class StreamingLiveController
 
     protected override void OnSystemPause(bool pause)
     {
-        if (w1 == 0) goto B13;
+        if (x8 == 0) goto B5;
+        if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
-        TailCall(Sekai.Core.Streaming.ResourceAdapter.OnPause);
-
-    B13:
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.Core.Streaming.ResourceAdapter.OnResume);
+        TailCall(Sekai.Core.Streaming.StageSoundManager.StopBGM);
 
     B5:
         UnresolvedCall();

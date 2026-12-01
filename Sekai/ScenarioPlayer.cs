@@ -7291,7 +7291,7 @@ class ScenarioPlayer
 
     private IEnumerator SnippetActionSpecialEffect(ScenarioSnippet snippet)
     {
-        // Generated implementations: 32, 8908 bytes total.
+        // Generated implementations: 32, 8788 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 

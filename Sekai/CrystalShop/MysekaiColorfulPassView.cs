@@ -27,12 +27,13 @@ class MysekaiColorfulPassView
 
     private void CreateData(UserShopItemResponse response, UserMysekaiColorfulPass userMysekaiColorfulPass)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<CrystalShop.Data.MysekaiColorfulPassItemData>(/* … */);
+        CallConstructor<CrystalShop.Data.ShopBaseItemData>(/* … */);
+        UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B4;
         CallIndirect(x9);

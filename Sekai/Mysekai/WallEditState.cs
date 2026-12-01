@@ -805,15 +805,20 @@ class WallEditState
 
     private void HideActionSelector(UpdateEditActionSelectorEventData.ContentListSetType setType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
-
-    B8:
-        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B9:
+    B12:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1425,9 +1430,10 @@ class WallEditState
 
     private UniTask PutFixture(FixtureSelectorEventData eventData, CancellationToken ct)
     {
-        // Async MoveNext: 2876 bytes, 185 blocks, 56 conditional branches.
+        // Async MoveNext: 2944 bytes, 189 blocks, 57 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
+        // Async call: Sekai.Mysekai.ActionSelectorVisibility.FromFixture x1
         // Async call: Sekai.Mysekai.EventDispatcher.Publish x2
         // Async call: Sekai.Mysekai.FieldCamera.get_LockAt x1
         // Async call: Sekai.Mysekai.FieldPosition..ctor x1
@@ -1468,7 +1474,7 @@ class WallEditState
         // Async call: Sekai.Mysekai.WallEditState.GetPlaceableTile x1
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.Transform.get_position x1
-        // Generated implementations: 2, 2888 bytes total.
+        // Generated implementations: 2, 2956 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1660,6 +1666,7 @@ class WallEditState
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x8 == 0) goto B4;
@@ -1693,6 +1700,11 @@ class WallEditState
         if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
         Mysekai.FixtureController.PlayPutSound(/* … */);
+        if (w8 != 0) goto B20;
+        UnresolvedCall();
+
+    B20:
+        Mysekai.ActionSelectorVisibility.FromFixture(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1905,12 +1917,13 @@ class WallEditState
 
     private void UpdateActionSelector()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         if (x8 == 0) goto B11;
         if (x0 == 0) goto B12;
         Mysekai.FixtureController.CanCleanUp(/* … */);
@@ -1922,11 +1935,17 @@ class WallEditState
     B16:
         Mysekai.SiteLayoutUtility.CanPutWall(/* … */);
         if (x8 == 0) goto B12;
+        if (w8 != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
+        CallConstructor<Mysekai.ActionSelectorVisibility>(/* … */);
+        if (x8 == 0) goto B12;
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
-        TailCall(Sekai.Mysekai.EventDispatcher.Publish);
+        Mysekai.EventDispatcher.Publish(/* … */);
 
     B11:
         return;

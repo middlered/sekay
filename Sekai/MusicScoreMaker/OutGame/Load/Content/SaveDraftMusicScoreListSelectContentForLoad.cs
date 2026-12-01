@@ -14,16 +14,15 @@ class SaveDraftMusicScoreListSelectContentForLoad
 
     private UniTask ExecuteLoadAsync()
     {
-        // Async MoveNext: 1764 bytes, 91 blocks, 34 conditional branches.
+        // Async MoveNext: 1624 bytes, 89 blocks, 33 conditional branches.
         // Async call: CP.LogUtility.LogError x2
+        // Async call: Sekai.MusicScoreMaker.OutGame.Created.Content.SaveDraftMusicScoreListSelectModel.GetSelectedMusicScoreDraft x1
         // Async call: Sekai.MusicScoreMaker.OutGame.MusicScoreDataFactory.CreateMusicScoreMakerDataAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.MusicScoreMakerUtility.RequestTransitionToInGame x1
-        // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: System.String.Concat x1
         // Async call: System.String.Format x1
         // Async call: System.Threading.CancellationToken.get_None x1
-        // Generated implementations: 2, 1776 bytes total.
+        // Generated implementations: 2, 1636 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -51,9 +50,10 @@ class SaveDraftMusicScoreListSelectContentForLoad
 
     protected override UniTask OnPostBootAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1628 bytes, 101 blocks, 43 conditional branches.
+        // Async MoveNext: 1516 bytes, 99 blocks, 42 conditional branches.
+        // Async call: Sekai.MusicScoreMaker.OutGame.Created.Content.SaveDraftMusicScoreListSelectModel.CreateDataAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Created.Content.SaveDraftMusicScoreListSelectView.Refresh x1
-        // Generated implementations: 2, 1640 bytes total.
+        // Generated implementations: 2, 1528 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -67,11 +67,12 @@ class SaveDraftMusicScoreListSelectContentForLoad
 
     protected override UniTask OnPostSetupAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1148 bytes, 63 blocks, 27 conditional branches.
+        // Async MoveNext: 1144 bytes, 62 blocks, 26 conditional branches.
+        // Async call: Sekai.MusicScoreMaker.OutGame.Created.Content.SaveDraftMusicScoreListSelectModel.Setup x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Created.Content.SaveDraftMusicScoreListSelectView.Setup x1
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1160 bytes total.
+        // Generated implementations: 2, 1156 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

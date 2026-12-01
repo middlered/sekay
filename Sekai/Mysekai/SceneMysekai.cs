@@ -1140,7 +1140,9 @@ class SceneMysekai
         Rendering.Mysekai.MysekaiRenderSettings.PostProcess.Reset(/* … */);
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B54;
-        Mysekai.MysekaiQualitySettings.SetQuality(/* … */);
+        if (x8 == 0) goto B54;
+        Mysekai.MysekaiQualitySettings.SetImageQuality(/* … */);
+        Mysekai.MysekaiQualitySettings.SetFpsQuality(/* … */);
         Mysekai.SceneMysekai.SetupVolume(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B54;

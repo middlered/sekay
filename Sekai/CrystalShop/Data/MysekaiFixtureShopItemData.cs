@@ -5,15 +5,7 @@ class MysekaiFixtureShopItemData
 {
     public MysekaiFixtureShopItemData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B6:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        TailCall(System.Object..ctor);
+        TailCall(Sekai.CrystalShop.Data.ShopBaseItemData..ctor);
     }
 
     public override List<ShopBaseItemData.Setting> Create(UserShopItemResponse response)
@@ -478,17 +470,17 @@ class MysekaiFixtureShopItemData
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x19 == 0) goto B17;
         if (ArmCondition.MI) goto B15;
-        if (x20 == 0) goto B24;
+        if (x20 == 0) goto B27;
         if (x8 == 0) goto B11;
-        goto B22;
+        goto B25;
 
     B7:
         // cmp w22, #0
         if (ArmCondition.LE) goto B15;
 
-    B22:
+    B25:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CrystalShop.Data.MysekaiFixtureShopItemData.<>c__DisplayClass3_0>(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x23 == 0) goto B17;
         UnresolvedCall();
@@ -502,9 +494,9 @@ class MysekaiFixtureShopItemData
 
     B11:
 
-    B23:
+    B26:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CrystalShop.Data.MysekaiFixtureShopItemData.<>c__DisplayClass3_0>(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x23 == 0) goto B17;
         UnresolvedCall();
@@ -513,14 +505,14 @@ class MysekaiFixtureShopItemData
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B17;
         // cmp w22, #0
-        if (ArmCondition.GT) goto B23;
+        if (ArmCondition.GT) goto B26;
 
     B15:
         return Result();
 
-    B24:
+    B27:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CrystalShop.Data.MysekaiFixtureShopItemData.<>c__DisplayClass3_0>(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x20 != 0) goto B18;
 
@@ -697,7 +689,7 @@ class MysekaiFixtureShopItemData
 
     private ShopBaseItemData.Setting GenerateSetting(UserShopItemData item, DateTime serverDateTime)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B77;
+        if ((w8 & (1UL << 0)) != 0) goto B95;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -712,9 +704,9 @@ class MysekaiFixtureShopItemData
         UnresolvedCall();
         UnresolvedCall();
 
-    B77:
+    B95:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x23 == 0) goto B33;
+        if (x25 == 0) goto B33;
         if (x0 == 0) goto B33;
         MasterDataManager.GetMasterBillingShopItem(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -724,33 +716,34 @@ class MysekaiFixtureShopItemData
         CallConstructor<CrystalShop.Data.ShopBaseItemData.Setting>(/* … */);
         CrystalShop.Data.ShopBaseItemData.CommonBillingSetting(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x25 == 0) goto B33;
+        if (x26 == 0) goto B33;
         if (x0 == 0) goto B33;
         MasterDataManager.GetMasterResourceBox(/* … */);
         if (x0 == 0) goto B76;
         if (x20 == 0) goto B76;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x8 == 0) goto B33;
+        if (x23 == 0) goto B33;
         UnresolvedCall();
-        if (x20 == 0) goto B33;
+        if (x19 == 0) goto B33;
         // cmp w8, #1
         if (ArmCondition.LT) goto B42;
 
-    B83:
+    B101:
         UnresolvedCall();
         CallConstructor<CrystalShop.Data.ShopBaseItemData.Setting.PackDetailSetting>(/* … */);
-        if (x22 == 0) goto B33;
+        if (x21 == 0) goto B33;
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
-        if (x24 == 0) goto B33;
+        if (x22 == 0) goto B33;
         UnresolvedCall();
         Utility.ResourceBoxUtility.GetResourceName(/* … */);
         UnresolvedCall();
+        if (x8 == 0) goto B33;
         if (x0 == 0) goto B33;
         UnresolvedCall();
-        // cmp w21, w8
-        if (ArmCondition.LT) goto B83;
+        // cmp w28, w8
+        if (ArmCondition.LT) goto B101;
 
     B42:
         if ((w8 & (1UL << 0)) != 0) goto B43;
@@ -759,38 +752,42 @@ class MysekaiFixtureShopItemData
     B43:
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.NE) goto B93;
+        if (ArmCondition.NE) goto B113;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x19 == 0) goto B33;
+        if (x22 == 0) goto B33;
         MasterDataManager.GetMasterResourceBox(/* … */);
-        if (x0 == 0) goto B93;
-        if (x28 == 0) goto B93;
+        if (x0 == 0) goto B113;
+        if (x27 == 0) goto B113;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B93;
+        if (ArmCondition.LT) goto B113;
 
-    B89:
+    B108:
         UnresolvedCall();
         CallConstructor<CrystalShop.Data.ShopBaseItemData.Setting.PackDetailSetting>(/* … */);
-        if (x22 == 0) goto B33;
+        if (x20 == 0) goto B33;
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
-        if (x23 == 0) goto B33;
+        if (x21 == 0) goto B33;
         UnresolvedCall();
         Utility.ResourceBoxUtility.GetResourceName(/* … */);
         UnresolvedCall();
+        if (x8 == 0) goto B33;
         if (x0 == 0) goto B33;
         UnresolvedCall();
-        // cmp w20, w8
-        if (ArmCondition.LT) goto B89;
+        // cmp w19, w8
+        if (ArmCondition.LT) goto B108;
 
-    B93:
+    B113:
         UnresolvedCall();
         CallConstructor<CrystalShop.Data.ShopBaseItemData.Setting.ExtensionSetting>(/* … */);
+        if (x21 == 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<CrystalShop.Data.ShopBaseItemData.Setting.BillingServerSetting>(/* … */);
+        if (x0 == 0) goto B33;
         UnresolvedCall();
+        if (x20 == 0) goto B33;
         if (x8 == 0) goto B33;
         goto B32;
 

@@ -5,7 +5,14 @@ class LivePlayerController
 {
     public LivePlayerController(SuperVirtualLiveBaseController controller)
     {
-        CallConstructor<SuperVirtualLive.PlayerControllerBase>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<UnityEngine.AI.NavMeshPath>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         TailCall(Unresolved);
     }
 
@@ -288,11 +295,11 @@ class LivePlayerController
     protected override StateBehaviour PadMoveState()
     {
         // Generated implementations: 1, 1304 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         SuperVirtualLive.PlayerControllerBase.PadMoveState(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -437,7 +444,11 @@ class LivePlayerController
         _ = UnityEngine.Component.transform;
         if (x20 == 0) goto B7;
         Core.VirtualLive.VirtualLiveCameraManager.SetTarget(/* … */);
-        TailCall(Sekai.SuperVirtualLive.PlayerView.UpdateCameraRootSettings);
+        ApplicationLocalSettings.LoadFromStorage(/* … */);
+        if (x0 == 0) goto B7;
+        _ = ApplicationLocalSettings.StreamingLiveCameraShake;
+        if (x19 == 0) goto B7;
+        return;
 
     B7:
         UnresolvedCall();
@@ -470,10 +481,16 @@ class LivePlayerController
 
     public void StartJumpTime(float maxHeight, float powerMin, float powerMax, float gravity, bool isInfinite)
     {
-        if (x0 == 0) goto B2;
-        TailCall(Sekai.SuperVirtualLive.PlayerView.StartJumpMode);
+        if (x8 == 0) goto B9;
+        if (x9 == 0) goto B9;
+        if (x20 == 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
 
-    B2:
+    B8:
+        return;
+
+    B9:
         UnresolvedCall();
     }
 

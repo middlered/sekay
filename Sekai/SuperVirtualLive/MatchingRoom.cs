@@ -196,7 +196,7 @@ class MatchingRoom
         if (x0 == 0) goto B138;
         if (x8 == 0) goto B39;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<SuperVirtualLive.MatchingRoom.<>c__DisplayClass32_0>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B151;
         if (x8 == 0) goto B152;

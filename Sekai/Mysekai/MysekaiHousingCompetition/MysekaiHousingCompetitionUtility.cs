@@ -208,6 +208,29 @@ class MysekaiHousingCompetitionUtility
         UnresolvedCall();
     }
 
+    public static ReviewRestrictionInfo GetReviewRestrictionInfo(int mysekaiHousingCompetitionId, bool isReviewed)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if ((w19 & (1UL << 0)) != 0) goto B8;
+        Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.TryGetReviewRank(/* … */);
+        if (x0 == 0) goto B8;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B9;
+        if (x8 == 0) goto B9;
+        if (x8 == 0) goto B9;
+        // cmp w8, w9
+        return Result();
+
+    B8:
+        return Result();
+
+    B9:
+        UnresolvedCall();
+    }
+
     public static int GetSearchIdLength()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -474,6 +497,37 @@ class MysekaiHousingCompetitionUtility
         if (x0 != 0) goto B3;
 
     B6:
+        UnresolvedCall();
+    }
+
+    private static MasterMysekaiHousingCompetitionReviewRank TryGetReviewRank(int mysekaiHousingCompetitionId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.GetMysekaiHousingCompetition(/* … */);
+        if (x0 == 0) goto B12;
+        if (w19 == 0) goto B11;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B13;
+        MasterDataManager.GetMysekaiHousingCompetitionReviewRankList(/* … */);
+        if (x0 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B11;
+
+    B8:
+        if (x0 == 0) goto B13;
+        // cmp w10, w19
+        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.NE) goto B8;
+
+    B11:
+
+    B12:
+        return Result();
+
+    B13:
         UnresolvedCall();
     }
 

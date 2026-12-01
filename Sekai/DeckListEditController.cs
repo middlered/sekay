@@ -767,6 +767,7 @@ class DeckListEditController
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -774,6 +775,8 @@ class DeckListEditController
         if (x20 == 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
+        if (x8 == 0) goto B43;
+        if (w8 == 0) goto B43;
         if (x8 == 0) goto B37;
         if (x9 == 0) goto B37;
         _ = EventUtility.DisplayableWorldBloomEvent;
@@ -815,6 +818,9 @@ class DeckListEditController
     B25:
         TailCall(Sekai.DeckUtility.ShowConfirmRemoveSupportDeckMemberDialog);
 
+    B43:
+        return;
+
     B26:
         TailCall(Sekai.DeckListEditController.SetRecommendedCardToCurrentDeck);
 
@@ -828,10 +834,7 @@ class DeckListEditController
         DeckListEditController.SetRecommendedCardToCurrentDeck(/* … */);
         DeckListEditController.ResetSupportDeckData(/* … */);
         DeckListEditController.UpdateSupportDeckView(/* … */);
-        if (x0 == 0) goto B37;
-        DeckListView.DeckListData.UpdateData(/* … */);
-        if (x0 == 0) goto B37;
-        TailCall(Sekai.DeckListView.SetDeck);
+        TailCall(Sekai.DeckListEditController.UpdateView);
 
     B34:
         UnresolvedCall();

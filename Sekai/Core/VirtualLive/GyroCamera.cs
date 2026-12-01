@@ -14,30 +14,34 @@ class GyroCamera
 
     public GyroCamera()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B17:
+    B19:
         UnresolvedCall();
         CallConstructor<Core.VirtualLive.GyroCamera.LockOnParam>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.VirtualLiveGyroController>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
     B13:
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B15:
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+    B22:
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B16:
+    B23:
         UnresolvedCall();
         CallConstructor<Core.ValueController>(/* … */);
         UnresolvedCall();
@@ -46,8 +50,7 @@ class GyroCamera
 
     private Quaternion CalcCameraRotation()
     {
-        if (x0 == 0) goto B2;
-        Core.VirtualLive.VirtualLiveGyroController.GetRotation(/* … */);
+        if (x8 == 0) goto B2;
         UnityEngine.Quaternion.Internal_ToEulerRad(/* … */);
         UnityEngine.Quaternion.Internal_MakePositive(/* … */);
         TailCall(UnityEngine.Quaternion.Internal_FromEulerRad);
@@ -153,8 +156,7 @@ class GyroCamera
         if (x21 == 0) goto B54;
         Core.ValueController.Start(/* … */);
         if (x8 == 0) goto B54;
-        if (x0 == 0) goto B54;
-        Core.VirtualLive.VirtualLiveGyroController.GetRotation(/* … */);
+        if (x8 == 0) goto B54;
         UnityEngine.Quaternion.Internal_ToEulerRad(/* … */);
         UnityEngine.Quaternion.Internal_MakePositive(/* … */);
         if (x8 == 0) goto B54;
@@ -242,7 +244,7 @@ class GyroCamera
 
     B2:
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B15;
 
     B13:
         if ((w8 & (1UL << 0)) != 0) goto B14;
@@ -260,9 +262,8 @@ class GyroCamera
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B13;
 
-    B11:
-        if (x0 == 0) goto B10;
-        Core.VirtualLive.VirtualLiveGyroController.GetRotation(/* … */);
+    B15:
+        if (x8 == 0) goto B10;
         UnityEngine.Quaternion.Internal_ToEulerRad(/* … */);
         UnityEngine.Quaternion.Internal_MakePositive(/* … */);
         return Result();
@@ -413,8 +414,8 @@ class GyroCamera
 
     public void OnExit()
     {
-        if (x0 == 0) goto B7;
-        TailCall(Sekai.Core.VirtualLive.VirtualLiveGyroController.OnExit);
+        if (x8 == 0) goto B7;
+        TailCall(Sekai.Core.XR.SekaiXRManager.Unload);
 
     B7:
         UnresolvedCall();
@@ -450,13 +451,12 @@ class GyroCamera
         UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
 
     B11:
-        if ((w8 & (1UL << 0)) != 0) goto B46;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
 
-    B46:
+    B49:
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.GyroCamera.<RecenterCoroutine>d__55>(/* … */);
-        if (x21 == 0) goto B35;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B35;
@@ -477,15 +477,14 @@ class GyroCamera
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B35;
         _ = UnityEngine.Transform.position;
-        if ((w8 & (1UL << 0)) != 0) goto B44;
+        if ((w8 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
 
-    B44:
+    B51:
         UnityEngine.Quaternion.LookRotation(/* … */);
         UnityEngine.Quaternion.Internal_ToEulerRad(/* … */);
         UnityEngine.Quaternion.Internal_MakePositive(/* … */);
-        if (x0 == 0) goto B35;
-        Core.VirtualLive.VirtualLiveGyroController.GetRotation(/* … */);
+        if (x8 == 0) goto B35;
         UnityEngine.Quaternion.Internal_ToEulerRad(/* … */);
         UnityEngine.Quaternion.Internal_MakePositive(/* … */);
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
@@ -570,9 +569,9 @@ class GyroCamera
         // cmp w9, #1
         if (ArmCondition.NE) goto B32;
 
-    B45:
-        if (x0 == 0) goto B44;
-        TailCall(Sekai.Core.VirtualLive.LockOnModule.RequestClearTarget);
+    B47:
+        if (x8 == 0) goto B44;
+        return;
 
     B17:
         UnresolvedCall();
@@ -609,7 +608,7 @@ class GyroCamera
     B42:
         UnresolvedCall();
         // cmp w9, #1
-        if (ArmCondition.EQ) goto B45;
+        if (ArmCondition.EQ) goto B47;
 
     B32:
         if (w9 != 0) goto B34;
@@ -649,12 +648,14 @@ class GyroCamera
 
     public void OnSwitch()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B13:
-        if (x0 == 0) goto B12;
-        Core.VirtualLive.VirtualLiveGyroController.OnSwitch(/* … */);
+    B18:
+        if (x20 == 0) goto B12;
+        Core.XR.SekaiXRManager.Load(/* … */);
+        Core.XR.SekaiXRManager.GetLocalRotation(/* … */);
+        UnityEngine.Quaternion.Inverse(/* … */);
         if (x8 == 0) goto B12;
         UnresolvedCall();
         if (w8 != 0) goto B6;
@@ -669,9 +670,8 @@ class GyroCamera
         Core.VirtualLive.GyroCamera.Recenter(/* … */);
         if (x0 == 0) goto B12;
         _ = UnityEngine.Component.transform;
+        if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
-        Core.VirtualLive.VirtualLiveGyroController.GetRotation(/* … */);
-        if (x20 == 0) goto B12;
         TailCall(UnityEngine.Transform.set_localRotation);
 
     B12:
@@ -686,13 +686,12 @@ class GyroCamera
         UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
 
     B3:
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B18:
+    B20:
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.GyroCamera.<RecenterCoroutine>d__55>(/* … */);
-        if (x21 == 0) goto B14;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B14;
@@ -722,31 +721,25 @@ class GyroCamera
     private IEnumerator RecenterCoroutine()
     {
         // Generated implementations: 6, 324 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B7:
+    B10:
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.GyroCamera.<RecenterCoroutine>d__55>(/* … */);
-        if (x20 == 0) goto B9;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B9:
-        UnresolvedCall();
     }
 
     public void ResetCamera()
     {
-        if (x0 == 0) goto B5;
-        Core.VirtualLive.LockOnModule.IsLockOnMode(/* … */);
-        if (w0 == 0) goto B17;
-        if (x0 == 0) goto B5;
+        if (x8 == 0) goto B5;
+        if (w9 == 0) goto B21;
         Core.VirtualLive.LockOnModule.ForceLockOnCenter(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B17;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
         return;
 
-    B17:
+    B21:
         TailCall(Sekai.Core.VirtualLive.GyroCamera.Recenter);
 
     B5:
@@ -990,11 +983,25 @@ class GyroCamera
         // cmn w24, #2
         _ = UnityEngine.Transform.position;
         Core.VirtualLive.GyroCamera.StartLockOn(/* … */);
-        if (x0 == 0) goto B34;
-        Core.VirtualLive.LockOnModule.ClearTarget(/* … */);
+        if (x22 == 0) goto B45;
+        if (w8 == 0) goto B45;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
+        UnresolvedCall();
 
-    B34:
-        TailCall(Unresolved);
+    B40:
+        if (x8 == 0) goto B42;
+        CallIndirect(x9);
+
+    B42:
+        UnresolvedCall();
+        if (x8 == 0) goto B44;
+        CallIndirect(x9);
+
+    B44:
+
+    B45:
+        UnresolvedCall();
+        return;
 
     B15:
         UnresolvedCall();
@@ -1036,7 +1043,7 @@ class GyroCamera
         Core.VirtualLive.LockOnModule.GetTargetPosition(/* … */);
         if (w0 == 0) goto B13;
         // cmn w24, #2
-        Core.VirtualLive.GyroCamera.StartLockOn(/* … */);
+        TailCall(Sekai.Core.VirtualLive.GyroCamera.StartLockOn);
 
     B13:
         return;
@@ -1066,7 +1073,7 @@ class GyroCamera
 
     public void UpdateCamera()
     {
-        // Generated implementations: 1, 1212 bytes total.
+        // Generated implementations: 1, 1220 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

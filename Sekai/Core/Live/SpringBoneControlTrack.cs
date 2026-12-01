@@ -89,19 +89,19 @@ class SpringBoneControlTrack
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B4:
+    B20:
         UnityEngine.Playables.ScriptPlayable<object>.Create(/* … */);
-        if (x20 == 0) goto B19;
+        if (x22 == 0) goto B19;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         Core.Live.CharacterTrackAsset<__Il2CppFullySharedGenericType>.GetCharacterModel(/* … */);
         if (w8 == 0) goto B11;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B21;
 
     B7:
         if (w8 != 0) goto B9;
@@ -118,11 +118,17 @@ class SpringBoneControlTrack
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B7;
 
-    B12:
-        if (x20 == 0) goto B19;
-        if (x0 == 0) goto B19;
+    B21:
+        if (x22 == 0) goto B19;
+        if (x0 == 0) goto B24;
+        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B25;
+
+    B14:
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B16;
+
+    B15:
         UnresolvedCall();
 
     B16:
@@ -133,6 +139,13 @@ class SpringBoneControlTrack
     B18:
         UnityEngine.Playables.ScriptPlayable<object>.op_Implicit(/* … */);
         return Result();
+
+    B24:
+        if (x0 != 0) goto B14;
+
+    B25:
+        if (w8 != 0) goto B16;
+        goto B15;
 
     B19:
         UnresolvedCall();

@@ -444,6 +444,7 @@ class FenceEditSelectState
         if (x8 == 0) goto B56;
         if (x0 == 0) goto B56;
         Mysekai.FenceEditModel.GetSelectedFixtureCenterPosition(/* … */);
+        CallConstructor<Mysekai.ActionSelectorVisibility>(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -682,6 +683,7 @@ class FenceEditSelectState
         if (x8 == 0) goto B30;
         // cmp w0, #1
         Mysekai.FenceEditModel.GetSelectedFixtureCenterPosition(/* … */);
+        CallConstructor<Mysekai.ActionSelectorVisibility>(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;

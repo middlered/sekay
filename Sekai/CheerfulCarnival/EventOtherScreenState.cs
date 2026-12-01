@@ -85,7 +85,7 @@ class EventOtherScreenState
         if (x0 == 0) goto B46;
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (x0 == 0) goto B46;
-        TailCall(Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalRoomSelect.SetPhoneOpenAnimation);
+        return;
 
     B52:
         if (w8 != 0) goto B29;

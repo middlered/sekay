@@ -66,15 +66,11 @@ class EventMainState
         if (x20 == 0) goto B7;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<CheerfulCarnival.EventInterimResultAnnounceState>(/* … */);
         if (x20 == 0) goto B7;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<CheerfulCarnival.EventFinalResultAnnounceState>(/* … */);
         if (x20 == 0) goto B7;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         return;

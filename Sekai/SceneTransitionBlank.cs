@@ -158,6 +158,11 @@ class SceneTransitionBlank
         return Result();
     }
 
+    private void ForceLoadAggregatablesPluginIfNeeded()
+    {
+        return;
+    }
+
     protected override void Start()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;

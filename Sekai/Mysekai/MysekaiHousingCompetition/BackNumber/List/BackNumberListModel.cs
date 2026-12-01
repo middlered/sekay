@@ -45,7 +45,7 @@ class BackNumberListModel
     public EntryRequestData CreateEntryRequestData(SubmitId submitId)
     {
         // Generated implementations: 1, 100 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -59,9 +59,9 @@ class BackNumberListModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiHousingCompetition.BackNumber.List.BackNumberListModel.<>c__DisplayClass9_0>(/* … */);
         if (x22 == 0) goto B21;
         UnresolvedCall();
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -419,12 +419,12 @@ class BackNumberListModel
 
     public UniTask RefreshAsync()
     {
-        // Async MoveNext: 928 bytes, 44 blocks, 15 conditional branches.
+        // Async MoveNext: 936 bytes, 44 blocks, 15 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.BackNumber.List.BackNumberListModel.CreatePageDataDictionary x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.BackNumber.List.BackNumberListModel.RefreshViewData x1
         // Async call: Sekai.Mysekai.Service.MysekaiHousingCompetition.BackNumberListService..ctor x1
         // Async call: Sekai.Mysekai.Service.MysekaiHousingCompetition.BackNumberListService.ExecuteAsync x1
-        // Generated implementations: 2, 940 bytes total.
+        // Generated implementations: 2, 948 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

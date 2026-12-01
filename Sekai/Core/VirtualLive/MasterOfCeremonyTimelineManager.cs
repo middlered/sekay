@@ -263,9 +263,8 @@ class MasterOfCeremonyTimelineManager
         if (ArmCondition.NE) goto B69;
         if (w1 == 0) goto B66;
         if (x9 == 0) goto B69;
-        if (x9 == 0) goto B69;
         if (x0 == 0) goto B69;
-        Core.VirtualLive.FarAvatarGroup.ChangePenlightRandomColor(/* … */);
+        Core.VirtualLive.AvatarManager.ChangeOtherPenlightRandomColor(/* … */);
 
     B51:
         if (x8 == 0) goto B69;
@@ -277,9 +276,8 @@ class MasterOfCeremonyTimelineManager
         if (ArmCondition.NE) goto B69;
         if (w1 == 0) goto B62;
         if (x9 == 0) goto B69;
-        if (x9 == 0) goto B69;
         if (x0 == 0) goto B69;
-        Core.VirtualLive.FarAvatarGroup.ChangePenlightRandomColor(/* … */);
+        Core.VirtualLive.AvatarManager.ChangeOtherPenlightRandomColor(/* … */);
 
     B59:
         Core.VirtualLive.MasterOfCeremonyTimelineManager.SetOffset(/* … */);

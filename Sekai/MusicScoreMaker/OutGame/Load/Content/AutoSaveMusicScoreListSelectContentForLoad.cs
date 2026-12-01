@@ -21,7 +21,7 @@ class AutoSaveMusicScoreListSelectContentForLoad
         _ = System.Threading.CancellationToken.None;
         if (x19 == 0) goto B7;
 
-    B3:
+    B20:
         MusicScoreMaker.OutGame.Created.Content.AutoSaveMusicScoreListSelectModel.GetLoadResultBySelected(/* … */);
         if (x0 == 0) goto B8;
         TailCall(Sekai.MusicScoreMaker.OutGame.MusicScoreMakerUtility.RequestTransitionToInGame);
@@ -36,7 +36,7 @@ class AutoSaveMusicScoreListSelectContentForLoad
     B6:
         UnresolvedCall();
         _ = System.Threading.CancellationToken.None;
-        if (x19 != 0) goto B3;
+        if (x19 != 0) goto B20;
 
     B7:
         UnresolvedCall();
@@ -104,14 +104,14 @@ class AutoSaveMusicScoreListSelectContentForLoad
 
     protected override UniTask OnPostBootAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1776 bytes, 107 blocks, 45 conditional branches.
+        // Async MoveNext: 1780 bytes, 107 blocks, 45 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Created.Content.AutoSaveMusicScoreListSelectView.Refresh x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Load.Content.AutoSaveMusicScoreListSelectContentForLoad.ExecuteWithLoadingAsync x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 3, 1980 bytes total.
+        // Generated implementations: 3, 1820 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -126,11 +126,11 @@ class AutoSaveMusicScoreListSelectContentForLoad
 
     protected override UniTask OnPostSetupAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1100 bytes, 59 blocks, 25 conditional branches.
+        // Async MoveNext: 1104 bytes, 59 blocks, 25 conditional branches.
         // Async call: Sekai.MusicScoreMaker.OutGame.Created.Content.AutoSaveMusicScoreListSelectView.Setup x1
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1112 bytes total.
+        // Generated implementations: 2, 1116 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -161,28 +161,8 @@ class AutoSaveMusicScoreListSelectContentForLoad
 
     private void OnSelectedSlotCell(int slotNumber)
     {
-        if (x21 == 0) goto B12;
-        if (x8 == 0) goto B12;
-        if (x22 == 0) goto B12;
-        // cmp w9, #1
-        if (ArmCondition.LT) goto B10;
-        goto B6;
-
-    B5:
-        // cmp x23, w9, sxtw
-        if (ArmCondition.GE) goto B8;
-
-    B6:
-        if (x0 == 0) goto B5;
-        // cmp w8, w20
-        MusicScoreMaker.Outgame.AutoSaveMusicScoreSlotCellData.ApplySelected(/* … */);
-        goto B5;
-
-    B8:
-        if (x8 == 0) goto B12;
-
-    B10:
-        // cmp w20, #0
+        if (x0 == 0) goto B12;
+        MusicScoreMaker.OutGame.Created.Content.AutoSaveMusicScoreListSelectModel.ApplySelectedSlot(/* … */);
         if (x0 == 0) goto B12;
         TailCall(Sekai.MusicScoreMaker.OutGame.Created.Content.AutoSaveMusicScoreListSelectView.RefreshSlotSelected);
 

@@ -19,8 +19,8 @@ class PublishedMusicScoreListView
 
     public void CancelPrepareSyncPlayback()
     {
-        if (x8 == 0) goto B2;
-        TailCall(Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose);
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfo.CancelPrepareSyncPlayback);
 
     B2:
         UnresolvedCall();
@@ -28,8 +28,9 @@ class PublishedMusicScoreListView
 
     public UniTask CloseMusicScoreInfo()
     {
-        // Async MoveNext: 1068 bytes, 62 blocks, 26 conditional branches.
-        // Generated implementations: 2, 1080 bytes total.
+        // Async MoveNext: 956 bytes, 60 blocks, 25 conditional branches.
+        // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfo.CloseMusicScoreInfo x1
+        // Generated implementations: 2, 968 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -326,26 +327,19 @@ class PublishedMusicScoreListView
 
     public IngameBGMPlayer TakeIngameBGMPlayer()
     {
-        if (x19 == 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        return Result();
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfo.TakeIngameBGMPlayer);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     public MusicScoreData get_AppliedMusicScoreData()
     {
-        if (x8 == 0) goto B4;
-        if (x8 == 0) goto B4;
-        if (x0 == 0) goto B5;
-        return Result();
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfo.get_AppliedMusicScoreData);
 
-    B4:
-        return Result();
-
-    B5:
+    B3:
         return Result();
     }
 

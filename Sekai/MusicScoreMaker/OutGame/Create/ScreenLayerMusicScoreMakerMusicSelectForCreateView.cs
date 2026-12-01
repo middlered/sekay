@@ -143,11 +143,7 @@ class ScreenLayerMusicScoreMakerMusicSelectForCreateView
         if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
         CallIndirect(x9);
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-        UnresolvedCall();
-
-    B12:
-        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
+        _ = MusicScoreMaker.OutGame.Create.ScreenLayerMusicScoreMakerMusicSelectForCreateModel.IsMusicEmpty;
         if (x20 == 0) goto B14;
         TailCall(Sekai.UI.CustomTextMesh.SetActive);
 
@@ -172,27 +168,25 @@ class ScreenLayerMusicScoreMakerMusicSelectForCreateView
         UnresolvedCall();
         if (x0 == 0) goto B21;
         UnresolvedCall();
-        if (x8 == 0) goto B21;
-        if (x8 == 0) goto B21;
+        _ = MusicScoreMaker.OutGame.Create.ScreenLayerMusicScoreMakerMusicSelectForCreateModel.FilteredData;
         if (x0 == 0) goto B21;
+        if (x25 == 0) goto B21;
         FreeWordFilterContent.SetText(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x24 == 0) goto B21;
         UnresolvedCall();
-        if (x8 == 0) goto B21;
+        _ = MusicScoreMaker.OutGame.Create.ScreenLayerMusicScoreMakerMusicSelectForCreateModel.FilteredData;
         if (x0 == 0) goto B21;
         _ = MusicShop.FilteredData.FilteredMusic;
         if (x24 == 0) goto B21;
         UIPartsFilterButton.Setup(/* … */);
-        if (x8 == 0) goto B21;
-        if (x8 == 0) goto B21;
-        if (x0 == 0) goto B21;
+        _ = MusicScoreMaker.OutGame.Create.ScreenLayerMusicScoreMakerMusicSelectForCreateModel.SortType;
+        if (x23 == 0) goto B21;
         MusicScoreMaker.OutGame.Common.MusicSelectSortDropdown.Setup(/* … */);
-        if (x8 == 0) goto B21;
-        if (x8 == 0) goto B21;
-        if (x0 == 0) goto B21;
+        _ = MusicScoreMaker.OutGame.Create.ScreenLayerMusicScoreMakerMusicSelectForCreateModel.SortOrder;
+        if (x22 == 0) goto B21;
         UIPartsSortOrder.Setup(/* … */);
         TailCall(Sekai.MusicScoreMaker.OutGame.Create.ScreenLayerMusicScoreMakerMusicSelectForCreateView.RefreshList);
 

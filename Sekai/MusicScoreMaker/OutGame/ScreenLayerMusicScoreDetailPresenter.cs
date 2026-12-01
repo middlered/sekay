@@ -14,10 +14,10 @@ class ScreenLayerMusicScoreDetailPresenter
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         UnresolvedCall();
         CallConstructor<MusicScoreMaker.OutGame.MusicScoreDetailViewData>(/* … */);
         UnresolvedCall();
@@ -38,21 +38,22 @@ class ScreenLayerMusicScoreDetailPresenter
 
     public void Dispose()
     {
-        if (x19 == 0) goto B4;
-        if (x0 == 0) goto B4;
-        MusicScoreMaker.OutGame.MusicScoreDetailInfoView.Dispose(/* … */);
-        if (x0 == 0) goto B4;
-        TailCall(Sekai.MusicScoreMaker.OutGame.MusicScorePreviewInfoView.Dispose);
+        if (x0 == 0) goto B6;
+        TailCall(Sekai.MusicScoreMaker.OutGame.ScreenLayerMusicScoreDetailView.Dispose);
 
-    B4:
+    B6:
         UnresolvedCall();
     }
 
     public void InitializeInAnimation()
     {
         if (x8 == 0) goto B3;
-        if (x0 == 0) goto B3;
-        TailCall(Sekai.MusicScoreMaker.OutGame.MusicScoreDetailInfoView.InitializeInAnimation);
+        if (x19 == 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        TailCall(Sekai.Extensions.AnimatorExtensions.InitializeState);
 
     B3:
         UnresolvedCall();
@@ -71,8 +72,10 @@ class ScreenLayerMusicScoreDetailPresenter
         if (x8 == 0) goto B11;
         if (x8 == 0) goto B11;
         if (x8 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        if (x9 == 0) goto B11;
         if (x0 == 0) goto B11;
-        TailCall(Sekai.MusicScoreMaker.OutGame.MusicScorePreviewInfoView.SyncWithMusicPlayback);
+        TailCall(Sekai.MusicScoreMaker.Ingame.Controllers.StandaloneMusicScorePreviewController.SyncWithMusicPlayback);
 
     B10:
         return;

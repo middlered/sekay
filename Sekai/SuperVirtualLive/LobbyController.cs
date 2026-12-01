@@ -100,7 +100,7 @@ class LobbyController
 
     private void GoToLive()
     {
-        // Generated implementations: 1, 64 bytes total.
+        // Generated implementations: 1, 68 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -169,19 +169,18 @@ class LobbyController
 
     public override UniTask StartLobby()
     {
-        // Async MoveNext: 1840 bytes, 113 blocks, 45 conditional branches.
+        // Async MoveNext: 1940 bytes, 115 blocks, 46 conditional branches.
         // Async call: Sekai.ScreenManager.FadeIn x1
         // Async call: Sekai.ScreenManager.get_Instance x1
+        // Async call: Sekai.SuperVirtualLive.LiveMultiplayController.get_Exsits x1
         // Async call: Sekai.SuperVirtualLive.LobbyController.CreateUIScreen x1
         // Async call: Sekai.SuperVirtualLive.LobbyControllerBase.Initialize x1
         // Async call: Sekai.SuperVirtualLive.LobbyControllerBase.PreSetupMultiplayController x1
         // Async call: Sekai.SuperVirtualLive.LobbyMultiplayController.CreateInstance x1
-        // Async call: Sekai.SuperVirtualLive.LobbyMultiplayController.Setup x1
         // Async call: Sekai.SuperVirtualLive.MatchingController.Destroy x1
-        // Async call: Sekai.SuperVirtualLive.MatchingController.get_Exsits x1
         // Async call: Sekai.TutorialUtility.ShowTutorialSlideByType x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1852 bytes total.
+        // Generated implementations: 2, 1952 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

@@ -76,9 +76,10 @@ class LotteryResultCell
 
     private void InvokeOnProfileButtonClicked()
     {
-        if (x9 == 0) goto B3;
-        if (x8 == 0) goto B3;
-        CallIndirect(x9);
+        if (x0 == 0) goto B3;
+        _ = Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultCellData.OwnerUserId;
+        if (x19 == 0) goto B3;
+        CallIndirect(x8);
         return;
 
     B3:
@@ -316,13 +317,13 @@ class LotteryResultCell
 
     private UniTask SetupThumbnailAsync()
     {
-        // Async MoveNext: 996 bytes, 54 blocks, 19 conditional branches.
+        // Async MoveNext: 1004 bytes, 54 blocks, 19 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultCell.LoadThumbnailAsync x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultCell.UnloadThumbnail x1
         // Async call: UnityEngine.Behaviour.set_enabled x2
         // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.UI.RawImage.set_texture x1
-        // Generated implementations: 2, 1008 bytes total.
+        // Generated implementations: 2, 1016 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

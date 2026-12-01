@@ -5,6 +5,13 @@ class ScreenLayerMysekaiHousingCompetitionPresenter
 {
     public ScreenLayerMysekaiHousingCompetitionPresenter()
     {
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+
+    B3:
+        UnresolvedCall();
+        CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
+        UnresolvedCall();
         TailCall(System.Object..ctor);
     }
 
@@ -22,6 +29,50 @@ class ScreenLayerMysekaiHousingCompetitionPresenter
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+    }
+
+    private bool CanSubmitEntry()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if ((w8 & (1UL << 31)) != 0) goto B10;
+        if (x9 == 0) goto B16;
+        // cmp w8, w10
+        if (ArmCondition.GE) goto B10;
+        Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.IsWithinSubmissionPeriod(/* … */);
+        if (w0 != 0) goto B11;
+
+    B9:
+        return Result();
+
+    B10:
+        Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.IsWithinSubmissionPeriod(/* … */);
+        if (w0 == 0) goto B9;
+
+    B11:
+        Mysekai.MysekaiGateUtility.IsVisitingCharacterFromGate(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B13;
+        return Result();
+
+    B13:
+        if (w8 == 0) goto B15;
+        Mysekai.MysekaiMultiplayController.IsVisiting(/* … */);
+        return Result();
+
+    B15:
+        UnresolvedCall();
+        Mysekai.MysekaiMultiplayController.IsVisiting(/* … */);
+        return Result();
+
+    B16:
+        UnresolvedCall();
     }
 
     private UniTask<CaptureResult> CaptureProcessAsync(MysekaiSiteType siteType, CancellationToken ct)
@@ -60,12 +111,21 @@ class ScreenLayerMysekaiHousingCompetitionPresenter
 
     public void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B12:
+        if (x0 == 0) goto B6;
+        _ = System.Threading.CancellationTokenSource.IsCancellationRequested;
+        if ((w0 & (1UL << 0)) != 0) goto B16;
+        if (x0 == 0) goto B6;
+        System.Threading.CancellationTokenSource.Cancel(/* … */);
+
+    B16:
+        if (x0 == 0) goto B6;
+        System.Threading.CancellationTokenSource.Dispose(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -155,6 +215,30 @@ class ScreenLayerMysekaiHousingCompetitionPresenter
         return Result();
     }
 
+    private UniTask ExecutePendingReviewBeforeNextEntryAsync()
+    {
+        // Async MoveNext: 1644 bytes, 102 blocks, 39 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitEntryData.BeginReview x1
+        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitEntryData.RollbackReview x2
+        // Async call: Sekai.Mysekai.MysekaiMultiplayController.get_SubmitEntryData x1
+        // Async call: Sekai.MysekaiHousingCompetitionVisitedBehaviour..ctor x1
+        // Async call: Sekai.MysekaiHousingCompetitionVisitedBehaviour.ExecuteReview x1
+        // Async call: System.Action..ctor x1
+        // Async call: System.Object..ctor x1
+        // Async call: System.Threading.CancellationTokenSource.get_Token x1
+        // Generated implementations: 3, 1684 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     private UniTask ExecuteSearchSubmitAsync(string submitId)
     {
         // Async MoveNext: 2228 bytes, 123 blocks, 50 conditional branches.
@@ -203,7 +287,7 @@ class ScreenLayerMysekaiHousingCompetitionPresenter
 
     private void HandleOutOfTerm(bool isSearchSubmit = false, bool isSubmitCover = false)
     {
-        // Generated implementations: 2, 352 bytes total.
+        // Generated implementations: 2, 328 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -673,16 +757,30 @@ class ScreenLayerMysekaiHousingCompetitionPresenter
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         Mysekai.MysekaiGateUtility.IsVisitingCharacterFromGate(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B25;
         if (w8 != 0) goto B22;
         UnresolvedCall();
 
     B22:
         WordingManager.Get(/* … */);
         TailCall(Sekai.DialogUtility.ShowCommonSubWindowDialog);
+
+    B25:
+        if (w8 == 0) goto B28;
+        Mysekai.MysekaiMultiplayController.IsVisiting(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B13;
+
+    B27:
+        return;
+
+    B28:
+        UnresolvedCall();
+        Mysekai.MysekaiMultiplayController.IsVisiting(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B27;
 
     B13:
         if (x20 == 0) goto B12;
@@ -796,10 +894,10 @@ class ScreenLayerMysekaiHousingCompetitionPresenter
 
     private UniTask RefreshForceLotteryButtonAsync()
     {
-        // Async MoveNext: 1152 bytes, 74 blocks, 32 conditional branches.
+        // Async MoveNext: 1144 bytes, 73 blocks, 31 conditional branches.
+        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultListView.RefreshForceLotteryButton x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultModel.RefreshForceLotteryButton x1
-        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultView.RefreshForceLotteryButton x1
-        // Generated implementations: 2, 1164 bytes total.
+        // Generated implementations: 2, 1156 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -831,8 +929,9 @@ class ScreenLayerMysekaiHousingCompetitionPresenter
 
     private UniTask RefreshLotteryResultViewAsync()
     {
-        // Async MoveNext: 1756 bytes, 104 blocks, 45 conditional branches.
-        // Generated implementations: 2, 1768 bytes total.
+        // Async MoveNext: 1740 bytes, 103 blocks, 44 conditional branches.
+        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultListView.Refresh x1
+        // Generated implementations: 2, 1752 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -846,33 +945,28 @@ class ScreenLayerMysekaiHousingCompetitionPresenter
 
     private void RefreshSubmitButtonInteractable()
     {
-        if (x20 == 0) goto B8;
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+        Mysekai.MysekaiHousingCompetition.ScreenLayerMysekaiHousingCompetitionPresenter.CanSubmitEntry(/* … */);
+        if (w8 == 0) goto B25;
+
+    B22:
+        Mysekai.MysekaiMultiplayController.IsVisiting(/* … */);
+        if (x20 != 0) goto B4;
+        goto B8;
+
+    B24:
         UnresolvedCall();
+        Mysekai.MysekaiHousingCompetition.ScreenLayerMysekaiHousingCompetitionPresenter.CanSubmitEntry(/* … */);
+        if (w8 != 0) goto B22;
 
-    B12:
-        if ((w8 & (1UL << 31)) != 0) goto B17;
-        if (x9 == 0) goto B8;
-        // cmp w8, w10
-        if (ArmCondition.GE) goto B17;
-        Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.IsWithinSubmissionPeriod(/* … */);
-        if (w0 != 0) goto B18;
-
-    B16:
-        goto B4;
-
-    B17:
-        Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.IsWithinSubmissionPeriod(/* … */);
-        if (w0 == 0) goto B16;
-
-    B18:
-        Mysekai.MysekaiGateUtility.IsVisitingCharacterFromGate(/* … */);
+    B25:
+        UnresolvedCall();
+        Mysekai.MysekaiMultiplayController.IsVisiting(/* … */);
+        if (x20 == 0) goto B8;
 
     B4:
         if (x8 == 0) goto B8;
-        if (x8 == 0) goto B8;
-        if (x0 == 0) goto B8;
-        TailCall(Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultView.ApplySubmitEnable);
+        TailCall(Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultListView.ApplySubmitEnable);
 
     B8:
         UnresolvedCall();
@@ -880,10 +974,13 @@ class ScreenLayerMysekaiHousingCompetitionPresenter
 
     public void RefreshView()
     {
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.Mysekai.MysekaiHousingCompetition.ScreenLayerMysekaiHousingCompetitionView.Refresh);
+        if (x19 == 0) goto B9;
+        if (x0 == 0) goto B9;
+        Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultListView.RefreshTabGroup(/* … */);
+        if (x0 == 0) goto B9;
+        TailCall(Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultListView.Refresh);
 
-    B5:
+    B9:
         UnresolvedCall();
     }
 
@@ -906,19 +1003,18 @@ class ScreenLayerMysekaiHousingCompetitionPresenter
 
     public UniTask SetupAsync(ScreenLayerMysekaiHousingCompetitionView view)
     {
-        // Async MoveNext: 2276 bytes, 114 blocks, 40 conditional branches.
+        // Async MoveNext: 2128 bytes, 98 blocks, 34 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.EventDispatcher.Register x1
-        // Async call: Sekai.Mysekai.MysekaiGateUtility.IsVisitingCharacterFromGate x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultModel.get_IsForcedLotteryCooldown x1
-        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.IsWithinSubmissionPeriod x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.ScreenLayerMysekaiHousingCompetitionModel..ctor x1
+        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.ScreenLayerMysekaiHousingCompetitionPresenter.CanSubmitEntry x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.ScreenLayerMysekaiHousingCompetitionPresenter.RefreshSubmitButtonInteractable x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.ScreenLayerMysekaiHousingCompetitionView.Setup x1
         // Async call: System.Action..ctor x4
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x5
-        // Generated implementations: 2, 2288 bytes total.
+        // Generated implementations: 2, 2140 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1018,7 +1114,7 @@ class ScreenLayerMysekaiHousingCompetitionPresenter
 
     private UniTask TryEntrySubmissionAsync(MysekaiHousingCompetitionSubmitData submitData)
     {
-        // Async MoveNext: 1344 bytes, 72 blocks, 27 conditional branches.
+        // Async MoveNext: 2044 bytes, 112 blocks, 44 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.DialogUtility.ShowCommonSubWindowDialog x2
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.ScreenLayerMysekaiHousingCompetitionModel.TryEntrySubmissionAsync x1
@@ -1026,7 +1122,7 @@ class ScreenLayerMysekaiHousingCompetitionPresenter
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.ScreenLayerMysekaiHousingCompetitionPresenter.HandleOutOfTerm x1
         // Async call: Sekai.WordingManager.Get x2
         // Async call: System.String.Format x1
-        // Generated implementations: 2, 1356 bytes total.
+        // Generated implementations: 2, 2056 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

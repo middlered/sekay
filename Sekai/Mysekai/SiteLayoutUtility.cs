@@ -1506,7 +1506,7 @@ class SiteLayoutUtility
         Mysekai.MysekaiUtility.GetMysekaiRank(/* … */);
         if (w8 == 0) goto B83;
 
-    B7:
+    B95:
         Mysekai.SiteLayoutUtility.GetUnavailableZone(/* … */);
         // cmp w23, #1
         if (ArmCondition.LT) goto B79;
@@ -1544,10 +1544,10 @@ class SiteLayoutUtility
         if (ArmCondition.LT) goto B24;
 
     B21:
-        if (w8 != 0) goto B90;
+        if (w8 != 0) goto B96;
         UnresolvedCall();
 
-    B90:
+    B96:
         Mysekai.SiteLayoutUtility.CanPutOnBaseFixture(/* … */);
         if (w0 == 0) goto B80;
 
@@ -1682,11 +1682,11 @@ class SiteLayoutUtility
     B82:
         UnresolvedCall();
         Mysekai.MysekaiUtility.GetMysekaiRank(/* … */);
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B95;
 
     B83:
         UnresolvedCall();
-        goto B7;
+        goto B95;
 
     B84:
         UnresolvedCall();
@@ -1702,7 +1702,7 @@ class SiteLayoutUtility
         UnresolvedCall();
     }
 
-    private static bool CanPutOnBaseFixture(MysekaiLayoutType layoutType, FixtureController fixture, GridPosition target, SiteLayoutEditor editor, ref FixtureController otherBaseFixture)
+    private static bool CanPutOnBaseFixture(MysekaiLayoutType layoutType, FixtureController fixture, GridPosition target, SiteLayoutEditor editor)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -1726,53 +1726,40 @@ class SiteLayoutUtility
         if (x19 == 0) goto B27;
         if (x8 == 0) goto B27;
         Mysekai.MysekaiSiteModel.GetTileData(/* … */);
-        if (w8 == 0) goto B29;
-        if ((w24 & (1UL << 0)) != 0) goto B13;
-        goto B21;
+        if (w8 == 0) goto B32;
+        if ((w23 & (1UL << 0)) != 0) goto B13;
+        goto B35;
 
-    B29:
+    B32:
         UnresolvedCall();
-        if ((w24 & (1UL << 0)) == 0) goto B21;
+        if ((w23 & (1UL << 0)) == 0) goto B35;
 
     B13:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B33;
         UnresolvedCall();
 
-    B15:
+    B33:
         _ = Mysekai.TileData.UId;
-        if (x24 == 0) goto B27;
+        if (x23 == 0) goto B27;
         Mysekai.FixtureManager.GetFixture(/* … */);
-        if (x0 == 0) goto B21;
-        if (w8 == 0) goto B25;
+        if (x0 != 0) goto B38;
 
-    B18:
-        Mysekai.SiteLayoutUtility.ValidateBaseFixtureConsistency(/* … */);
-        if (w8 == 0) goto B26;
+    B35:
+        if (w8 != 0) goto B37;
+        UnresolvedCall();
 
-    B19:
+    B37:
+
+    B38:
+        if (w8 != 0) goto B40;
+        UnresolvedCall();
+
+    B40:
         Mysekai.SiteLayoutUtility.ValidateStackingAndSpace(/* … */);
 
     B20:
         return Result();
-
-    B21:
-        if (w8 == 0) goto B24;
-        if (w8 != 0) goto B18;
-        goto B25;
-
-    B24:
-        UnresolvedCall();
-        if (w8 != 0) goto B18;
-
-    B25:
-        UnresolvedCall();
-        Mysekai.SiteLayoutUtility.ValidateBaseFixtureConsistency(/* … */);
-        if (w8 != 0) goto B19;
-
-    B26:
-        UnresolvedCall();
-        goto B19;
 
     B27:
         UnresolvedCall();
@@ -2159,25 +2146,27 @@ class SiteLayoutUtility
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B28;
+        if (x20 == 0) goto B40;
         _ = Mysekai.FixtureController.FixtureId;
         if (w9 == 0) goto B37;
         Mysekai.MysekaiFixtureUtility.IsPutBase(/* … */);
         if (w0 != 0) goto B7;
-        goto B8;
+        goto B40;
 
     B37:
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.IsPutBase(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B40;
 
     B7:
         _ = Mysekai.FixtureController.StackEnableData;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B9;
 
-    B8:
-        goto B27;
+    B40:
+
+    B27:
+        return Result();
 
     B9:
         if (x20 == 0) goto B28;
@@ -2221,15 +2210,13 @@ class SiteLayoutUtility
         goto B12;
 
     B24:
-        goto B26;
+        goto B41;
 
     B39:
 
-    B26:
+    B41:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-
-    B27:
-        return Result();
+        goto B27;
 
     B28:
         UnresolvedCall();
@@ -3100,11 +3087,11 @@ class SiteLayoutUtility
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
-        Mysekai.SiteLayoutUtility.<GetStackedFixtures>g__AddStackedFixture|61_0(/* … */);
+    B5:
+        Mysekai.SiteLayoutUtility.<GetStackedFixtures>g__AddStackedFixture|62_0(/* … */);
         return Result();
     }
 
@@ -3617,6 +3604,182 @@ class SiteLayoutUtility
         TailCall(Sekai.UserDataManager.GetUserMysekaiSiteHousingLayouts);
 
     B13:
+        UnresolvedCall();
+    }
+
+    public static bool HasStackedFixtureCrossingMultipleBaseFixtures(FixtureController baseFixture, MysekaiLayoutType layoutType, MysekaiSiteModel model)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x22 == 0) goto B49;
+        if (x19 == 0) goto B49;
+        _ = Mysekai.FixtureController.FixtureId;
+        if (w9 == 0) goto B7;
+        Mysekai.MysekaiFixtureUtility.IsPutBase(/* … */);
+        if (w0 != 0) goto B8;
+        goto B49;
+
+    B7:
+        UnresolvedCall();
+        Mysekai.MysekaiFixtureUtility.IsPutBase(/* … */);
+        if (w0 == 0) goto B49;
+
+    B8:
+        Mysekai.FixtureController.GetStackFixtureUidList(/* … */);
+        if (x0 != 0) goto B10;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
+
+    B10:
+        _ = Mysekai.FixtureController.BoundingBox;
+        _ = Mysekai.FixtureController.CurrentGridSize;
+        if (x21 == 0) goto B51;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B12:
+        System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B25;
+        if ((w9 & (1UL << 0)) != 0) goto B16;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B17;
+        goto B18;
+
+    B16:
+        if ((w9 & (1UL << 0)) != 0) goto B18;
+
+    B17:
+        UnresolvedCall();
+
+    B18:
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B50;
+        Mysekai.FixtureManager.GetFixture(/* … */);
+        CP.GameObjectUtility.IsNull<object>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B12;
+        if (w8 != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        Mysekai.SiteLayoutUtility.IsStackedFixtureOutsideOfBase(/* … */);
+        if (w0 == 0) goto B12;
+        System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B24:
+        goto B49;
+
+    B25:
+        System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B26:
+        if (w8 == 0) goto B29;
+        // cmp w22, #1
+        if (ArmCondition.GE) goto B30;
+        goto B48;
+
+    B29:
+        UnresolvedCall();
+        // cmp w22, #1
+        if (ArmCondition.LT) goto B48;
+
+    B30:
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B48;
+        goto B33;
+
+    B32:
+        // cmp w27, w8
+        if (ArmCondition.EQ) goto B49;
+
+    B33:
+        goto B36;
+
+    B34:
+        _ = Mysekai.TileData.UId;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
+        if (w0 == 0) goto B24;
+
+    B35:
+        if (ArmCondition.EQ) goto B32;
+
+    B36:
+        if (w8 != 0) goto B38;
+        UnresolvedCall();
+
+    B38:
+        CallConstructor<Mysekai.GridPosition>(/* … */);
+        Mysekai.MysekaiSiteModel.GetTileData(/* … */);
+        if (w8 == 0) goto B41;
+        _ = Mysekai.TileData.IsNull;
+        if ((w0 & (1UL << 0)) != 0) goto B35;
+        goto B42;
+
+    B41:
+        UnresolvedCall();
+        _ = Mysekai.TileData.IsNull;
+        if ((w0 & (1UL << 0)) != 0) goto B35;
+
+    B42:
+        if (w8 == 0) goto B45;
+        _ = Mysekai.TileData.IsExists;
+        if (w0 == 0) goto B35;
+        goto B46;
+
+    B45:
+        UnresolvedCall();
+        _ = Mysekai.TileData.IsExists;
+        if (w0 == 0) goto B35;
+
+    B46:
+        if (w8 != 0) goto B34;
+        UnresolvedCall();
+        goto B34;
+
+    B48:
+
+    B49:
+        return Result();
+
+    B50:
+        UnresolvedCall();
+
+    B51:
+        UnresolvedCall();
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+
+    B58:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B61;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x24 == 0) goto B26;
+        UnresolvedCall();
+
+    B61:
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
     }
 
@@ -4671,6 +4834,47 @@ class SiteLayoutUtility
         UnresolvedCall();
     }
 
+    private static bool IsStackedFixtureOutsideOfBase(FixtureController stackedFixture, GridPosition baseMin, Vector3Int baseSize)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x22 == 0) goto B13;
+        _ = Mysekai.FixtureController.BoundingBox;
+        _ = Mysekai.FixtureController.CurrentGridSize;
+        if (w8 == 0) goto B6;
+        // cmp w8, w9, sxtb
+        if (ArmCondition.GE) goto B7;
+        goto B8;
+
+    B6:
+        UnresolvedCall();
+        // cmp w8, w9, sxtb
+        if (ArmCondition.LT) goto B8;
+
+    B7:
+        // cmp w9, w8
+        if (ArmCondition.LE) goto B9;
+
+    B8:
+        goto B12;
+
+    B9:
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        // cmp w8, w19, asr #24
+        // ccmp w21, w20, #0, ge
+
+    B12:
+        return Result();
+
+    B13:
+        UnresolvedCall();
+    }
+
     public static MysekaiLayoutStatus IsValidPutStatus(SiteLayoutEditor editor, MysekaiSiteModel model, FixtureController fixture)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -5443,30 +5647,6 @@ class SiteLayoutUtility
     B4:
         Mysekai.SiteLayoutUtility.GetGridData(/* … */);
         TailCall(Sekai.Mysekai.SiteLayoutUtility.UpdateConnectRoad);
-    }
-
-    private static bool ValidateBaseFixtureConsistency(FixtureController baseFixture, ref FixtureController otherBaseFixture)
-    {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
-        if (x0 == 0) goto B7;
-        _ = Mysekai.FixtureController.UId;
-        if (x19 == 0) goto B8;
-        _ = Mysekai.FixtureController.UId;
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
-        TailCall(Sekai.Mysekai.MysekaiUniqueID.op_Equality);
-
-    B7:
-        UnresolvedCall();
-        return Result();
-
-    B8:
-        UnresolvedCall();
     }
 
     private static bool ValidateBasicPlacementConditions(FixtureController fixture, GridPosition target, MysekaiLayoutType layoutType, SiteLayoutEditor editor)

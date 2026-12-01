@@ -12,15 +12,19 @@ class DrawState
 
     private IEnumerator FinishProcess()
     {
-        // Generated implementations: 7, 1300 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 7, 1224 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<LotteryGame.DrawState.<FinishProcess>d__11>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public void OnEnter()
@@ -93,14 +97,18 @@ class DrawState
     private IEnumerator RevertPositionProcess()
     {
         // Generated implementations: 6, 488 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<LotteryGame.DrawState.<RevertPositionProcess>d__10>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private void UpdateControlEvent(ControlObject.ControlType type, PointerEventData eventData)
@@ -148,7 +156,7 @@ class DrawState
         UnresolvedCall();
 
     B20:
-        goto B51;
+        goto B63;
 
     B21:
         if (x21 == 0) goto B58;
@@ -193,9 +201,10 @@ class DrawState
 
     B50:
 
-    B51:
+    B63:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<LotteryGame.DrawState.<FinishProcess>d__11>(/* … */);
+        if (x21 == 0) goto B58;
         UnresolvedCall();
         if (x20 == 0) goto B58;
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
@@ -206,12 +215,13 @@ class DrawState
         UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
 
     B41:
-        if ((w8 & (1UL << 0)) != 0) goto B43;
+        if ((w8 & (1UL << 0)) != 0) goto B65;
         UnresolvedCall();
 
-    B43:
+    B65:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<LotteryGame.DrawState.<RevertPositionProcess>d__10>(/* … */);
+        if (x21 == 0) goto B58;
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B58;

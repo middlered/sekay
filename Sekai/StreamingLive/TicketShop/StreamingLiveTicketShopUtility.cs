@@ -6,7 +6,7 @@ class StreamingLiveTicketShopUtility
     private static bool AlreadyGetFirstPurchaseBonus(MasterVirtualShopItem item)
     {
         // Generated implementations: 3, 200 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -22,9 +22,9 @@ class StreamingLiveTicketShopUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B30:
+    B31:
         UnresolvedCall();
-        CallConstructor<StreamingLive.TicketShop.StreamingLiveTicketShopUtility.<>c__DisplayClass3_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B21;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -94,8 +94,8 @@ class StreamingLiveTicketShopUtility
 
     public static ExchangeButtonView.ViewModel CreateExchangeButtonViewModel(LiveTicketExchangeService liveTicketExchangeService, MasterVirtualShopItem shopItem, MasterDataReference master)
     {
-        // Generated implementations: 2, 132 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B40;
+        // Generated implementations: 2, 124 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -113,9 +113,9 @@ class StreamingLiveTicketShopUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B40:
+    B41:
         UnresolvedCall();
-        CallConstructor<StreamingLive.TicketShop.StreamingLiveTicketShopUtility.<>c__DisplayClass0_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
@@ -883,12 +883,12 @@ class StreamingLiveTicketShopUtility
 
     private static UniTask GoToTitleScene()
     {
-        // Async MoveNext: 1216 bytes, 77 blocks, 31 conditional branches.
+        // Async MoveNext: 1212 bytes, 77 blocks, 31 conditional branches.
         // Async call: Sekai.StreamingLive.LobbyMultiplayController.get_Instance x1
         // Async call: Sekai.SuperVirtualLive.LobbyControllerBase.TitleExit x1
         // Async call: Sekai.SuperVirtualLive.MultiplayControllerBase.ExitRoom x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1228 bytes total.
+        // Generated implementations: 2, 1224 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -902,7 +902,7 @@ class StreamingLiveTicketShopUtility
     private static bool IsHavingAndNotDuplication(ResourceType resourceType, int resourceId)
     {
         // Generated implementations: 5, 364 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -921,9 +921,9 @@ class StreamingLiveTicketShopUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
+    B26:
         UnresolvedCall();
-        CallConstructor<StreamingLive.TicketShop.StreamingLiveTicketShopUtility.<>c__DisplayClass9_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B17;
         // cmp w20, #0x12
         if (ArmCondition.LE) goto B22;
@@ -993,7 +993,7 @@ class StreamingLiveTicketShopUtility
     private static bool IsSoldOut(MasterVirtualShopItem shopItem)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1003,9 +1003,9 @@ class StreamingLiveTicketShopUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B15:
+    B16:
         UnresolvedCall();
-        CallConstructor<StreamingLive.TicketShop.StreamingLiveTicketShopUtility.<>c__DisplayClass1_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1092,8 +1092,8 @@ class StreamingLiveTicketShopUtility
 
     private static void ShowConfirmDuplicationDialog(LiveTicketExchangeService service, MasterVirtualShopItem item, StreamingLiveTicketExchangeConfirmDialog.ViewData[] duplicationResources)
     {
-        // Generated implementations: 1, 16 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        // Generated implementations: 1, 60 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1103,9 +1103,9 @@ class StreamingLiveTicketShopUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<StreamingLive.TicketShop.StreamingLiveTicketShopUtility.<>c__DisplayClass10_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
@@ -1127,8 +1127,8 @@ class StreamingLiveTicketShopUtility
 
     private static void ShowExchangeConfirmDialog(LiveTicketExchangeService service, MasterDataReference dataReference, MasterVirtualShopItem item, StreamingLiveTicketExchangeConfirmDialog.ViewData[] viewDatas)
     {
-        // Generated implementations: 1, 544 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+        // Generated implementations: 1, 580 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1140,9 +1140,9 @@ class StreamingLiveTicketShopUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B30:
+    B31:
         UnresolvedCall();
-        CallConstructor<StreamingLive.TicketShop.StreamingLiveTicketShopUtility.<>c__DisplayClass4_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
@@ -1215,7 +1215,7 @@ class StreamingLiveTicketShopUtility
 
     private static void ShowPurchaseErrorDialog()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 144 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1262,8 +1262,8 @@ class StreamingLiveTicketShopUtility
 
     private static void ShowWillTicketOverflowConfirmDialog(LiveTicketExchangeService service, MasterVirtualShopItem item)
     {
-        // Generated implementations: 1, 84 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        // Generated implementations: 1, 104 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1274,9 +1274,9 @@ class StreamingLiveTicketShopUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
-        CallConstructor<StreamingLive.TicketShop.StreamingLiveTicketShopUtility.<>c__DisplayClass5_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
@@ -1298,7 +1298,7 @@ class StreamingLiveTicketShopUtility
     private static bool TryGetOverflowTicket(MasterVirtualShopItem virtualShopItem, MasterDataReference dataReference, out MasterStreamingLiveTicket ticketMaster)
     {
         // Generated implementations: 3, 128 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B126;
+        if ((w8 & (1UL << 0)) != 0) goto B128;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1326,9 +1326,9 @@ class StreamingLiveTicketShopUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B126:
+    B128:
         UnresolvedCall();
-        CallConstructor<StreamingLive.TicketShop.StreamingLiveTicketShopUtility.<>c__DisplayClass18_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B90;
         UnresolvedCall();
         UnresolvedCall();
@@ -1399,7 +1399,7 @@ class StreamingLiveTicketShopUtility
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B52;
         UnresolvedCall();
-        CallConstructor<StreamingLive.TicketShop.StreamingLiveTicketShopUtility.<>c__DisplayClass18_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B83;
         if (x9 == 0) goto B34;
 

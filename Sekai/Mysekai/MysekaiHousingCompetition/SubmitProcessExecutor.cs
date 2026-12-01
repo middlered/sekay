@@ -41,16 +41,17 @@ class SubmitProcessExecutor
 
     public UniTask<SubmitProcessResultType> ExecuteAsync(Func<MysekaiSiteType, CancellationToken, UniTask<CaptureResult>> onCaptureProcess, CancellationToken ct)
     {
-        // Async MoveNext: 3368 bytes, 169 blocks, 60 conditional branches.
+        // Async MoveNext: 3276 bytes, 168 blocks, 60 conditional branches.
+        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.HasSubmitted x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitProcessExecutor.ExecuteConfirmResubmitAsync x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitProcessExecutor.ExecuteConfirmSubmitAsync x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitProcessExecutor.ExecuteSiteSelectionAsync x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitProcessExecutor.ExecuteSubmitAsync x1
-        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitRequestData.get_IsValid x1
+        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitProcessExecutor.ShowSubmitCompletedAsync x1
         // Async call: Sekai.Mysekai.Site.SiteActionExecutor.IsNeedSiteExpansionAction x1
-        // Async call: Sekai.UserMysekaiHousingCompetitionDataModel..ctor x1
-        // Async call: Sekai.UserMysekaiHousingCompetitionDataModel.get_IsValid x1
-        // Generated implementations: 2, 3460 bytes total.
+        // Async call: System.String.IsNullOrEmpty x1
+        // Async call: UnityEngine.Object.op_Inequality x1
+        // Generated implementations: 2, 3368 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -77,9 +78,9 @@ class SubmitProcessExecutor
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.ConfirmResubmitViewData.CreateAsync x1
-        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitProcessExecutor.<>c__DisplayClass6_0..ctor x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetitionConfirmResubmitDialog.Show x1
         // Async call: System.Action..ctor x2
+        // Async call: System.Object..ctor x1
         // Generated implementations: 4, 1556 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -106,11 +107,11 @@ class SubmitProcessExecutor
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.ConfirmSubmitViewDataModel..ctor x1
-        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitProcessExecutor.<>c__DisplayClass5_0..ctor x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetitionSubmitConfirmDialog.Show x1
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 4, 1388 bytes total.
+        // Async call: System.Object..ctor x1
+        // Generated implementations: 4, 1504 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -137,8 +138,8 @@ class SubmitProcessExecutor
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionSiteSelectionForSubmissionDialog.Show x1
-        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitProcessExecutor.<>c__DisplayClass4_0..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
         // Generated implementations: 3, 1248 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();

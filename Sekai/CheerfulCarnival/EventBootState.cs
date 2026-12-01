@@ -5,8 +5,7 @@ class EventBootState
 {
     public EventBootState(ScreenLayerCheerfulCarnivalTop owner)
     {
-        CallConstructor<System.Object>(/* … */);
-        TailCall(Unresolved);
+        TailCall(Sekai.CheerfulCarnival.EventTopBase..ctor);
     }
 
     private UniTask<bool> OnDownloadAssetBundleAsync(List<string> downloadTargets)
@@ -48,6 +47,7 @@ class EventBootState
 
     public override void OnEnter()
     {
+        CheerfulCarnival.EventTopBase.OnEnter(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -62,12 +62,12 @@ class EventBootState
 
     public override void OnExit()
     {
-        return;
+        TailCall(Sekai.CheerfulCarnival.EventTopBase.OnExit);
     }
 
     private UniTask OnProcessAsync()
     {
-        // Async MoveNext: 9260 bytes, 701 blocks, 246 conditional branches.
+        // Async MoveNext: 9188 bytes, 689 blocks, 237 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
@@ -75,15 +75,20 @@ class EventBootState
         // Async call: Sekai.AssetBundleNames.GetEventScreenBundleName x1
         // Async call: Sekai.CheerfulCarnival.EventBootState.OnDownloadAssetBundleAsync x1
         // Async call: Sekai.CheerfulCarnival.MasterCheerfulCarnivalResultReward.get_TermType x1
-        // Async call: Sekai.CheerfulCarnival.ResultScheduleUnit.HideResult x1
         // Async call: Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalTop.BackScreen x4
         // Async call: Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalTop.ChangeStateTo x3
         // Async call: Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalTop.GetTeamTex x1
         // Async call: Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalTop.PlayOpeningScenario x1
         // Async call: Sekai.CheerfulCarnival.TeamResultController.get_NewestResultRewardData x2
+        // Async call: Sekai.CheerfulCarnival.TeamResultController.set_ResultRewardDatas x1
+        // Async call: Sekai.CheerfulCarnival.TopController.DisableResultSchedule x1
         // Async call: Sekai.CheerfulCarnival.TopController.EnableResultSchedule x1
+        // Async call: Sekai.CheerfulCarnival.TopController.HideResult x1
         // Async call: Sekai.CheerfulCarnival.TopController.RefreshAsync x1
         // Async call: Sekai.CheerfulCarnival.TopController.RefreshScheduleAsync x1
+        // Async call: Sekai.CheerfulCarnival.TopController.SetActiveStoryButton x1
+        // Async call: Sekai.CheerfulCarnival.TopController.SetEnabledGroupAreaButton x1
+        // Async call: Sekai.CheerfulCarnival.TopController.SetLiveButtonEnable x1
         // Async call: Sekai.EventUtility.ConvertEventSoundBundleName x1
         // Async call: Sekai.EventUtility.ConvertEventSoundName x1
         // Async call: Sekai.EventUtility.GetCheerfulEventRequireAssetBundleNamesFrom x1
@@ -108,7 +113,6 @@ class EventBootState
         // Async call: Sekai.TimeUtility.GetCurrentTimestamp x4
         // Async call: Sekai.TimeUtility.IsPassedCurrentTime x1
         // Async call: Sekai.TimeUtility.IsWithinTime x3
-        // Async call: Sekai.UI.CustomButton.SetActive x1
         // Async call: Sekai.UserDataManager.GetUserEventEpisodeStatus x1
         // Async call: Sekai.UserEventEpisodeStatus.get_Status x1
         // Async call: Sekai.UserEventRankingResponse.get_RankingStatus x1
@@ -124,10 +128,9 @@ class EventBootState
         // Async call: System.String.Format x2
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
-        // Async call: UnityEngine.Behaviour.set_enabled x2
         // Async call: UnityEngine.Component.get_gameObject x5
-        // Async call: UnityEngine.GameObject.SetActive x6
-        // Generated implementations: 6, 10072 bytes total.
+        // Async call: UnityEngine.GameObject.SetActive x5
+        // Generated implementations: 6, 10000 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

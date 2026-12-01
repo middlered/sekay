@@ -1073,7 +1073,7 @@ class MobAvatarManager
 
     public void Setup(string streamingDataId, StreamingLiveData data, bool isAfterEvent)
     {
-        // Generated implementations: 4, 88 bytes total.
+        // Generated implementations: 4, 84 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1106,13 +1106,13 @@ class MobAvatarManager
         UnresolvedCall();
         if (w0 == 0) goto B6;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B47;
+        if (ArmCondition.LT) goto B53;
         System.Array.Clear(/* … */);
-        goto B47;
+        goto B53;
 
     B6:
 
-    B47:
+    B53:
         UnresolvedCall();
         CallConstructor<Core.Streaming.MobAvatarPenlightController>(/* … */);
         UnresolvedCall();

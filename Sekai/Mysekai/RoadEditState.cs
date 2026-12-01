@@ -1102,15 +1102,20 @@ class RoadEditState
 
     private void HideActionSelector(UpdateEditActionSelectorEventData.ContentListSetType setType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
-
-    B8:
-        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B9:
+    B12:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;

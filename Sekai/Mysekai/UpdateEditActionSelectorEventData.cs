@@ -3,46 +3,43 @@ namespace Sekai.Mysekai;
 
 class UpdateEditActionSelectorEventData
 {
-    public UpdateEditActionSelectorEventData(FixtureController target, bool isEnableDecideButton, bool isEnableCancelButton, UpdateEditActionSelectorEventData.ContentListSetType contentListSetType)
+    public UpdateEditActionSelectorEventData(FixtureController target, ActionSelectorVisibility visibility, bool isUpdatePosition, UpdateEditActionSelectorEventData.ContentListSetType contentListSetType)
     {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
         CallConstructor<Mysekai.MysekaiEventDataBase>(/* … */);
-        if (x20 == 0) goto B4;
+        if (x20 == 0) goto B8;
         _ = Mysekai.FixtureController.ViewObject;
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B8;
         _ = UnityEngine.GameObject.transform;
         UnresolvedCall();
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B8;
         _ = UnityEngine.Transform.position;
-        Mysekai.FixtureController.CanCleanUp(/* … */);
-        Mysekai.FixtureController.CanRotation(/* … */);
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
         Mysekai.UpdateEditActionSelectorEventData.CreateFixtureOffset(/* … */);
         return Result();
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
-    public UpdateEditActionSelectorEventData(FixtureController target, bool isShowSelector, bool isShowDeleteButton, bool isShowRotation, bool isEnableDecideButton, bool isEnableCancelButton, bool isUpdatePosition, UpdateEditActionSelectorEventData.ContentListSetType contentListSetType)
+    public UpdateEditActionSelectorEventData(Vector3 position, ActionSelectorVisibility visibility, UpdateEditActionSelectorEventData.ContentListSetType contentListSetType)
     {
-        CallConstructor<Mysekai.MysekaiEventDataBase>(/* … */);
-        if (x22 == 0) goto B4;
-        _ = Mysekai.FixtureController.ViewObject;
-        if (x0 == 0) goto B4;
-        _ = UnityEngine.GameObject.transform;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
-        if (x0 == 0) goto B4;
-        _ = UnityEngine.Transform.position;
-        Mysekai.UpdateEditActionSelectorEventData.CreateFixtureOffset(/* … */);
-        return Result();
+
+    B2:
+        CallConstructor<Mysekai.MysekaiEventDataBase>(/* … */);
+        UnresolvedCall();
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
 
     B4:
-        UnresolvedCall();
-    }
-
-    public UpdateEditActionSelectorEventData(Vector3 position, bool isShowSelector, bool isShowDeleteButton, bool isShowRotation, bool isEnableDecideButton, bool isEnableCancelButton, UpdateEditActionSelectorEventData.ContentListSetType contentListSetType)
-    {
-        CallConstructor<Mysekai.MysekaiEventDataBase>(/* … */);
-        UnresolvedCall();
         return Result();
     }
 
@@ -78,6 +75,16 @@ class UpdateEditActionSelectorEventData
     }
 
     public bool get_IsEnableDecideButton()
+    {
+        return Result();
+    }
+
+    public bool get_IsEnableDeleteButton()
+    {
+        return Result();
+    }
+
+    public bool get_IsEnableRotation()
     {
         return Result();
     }

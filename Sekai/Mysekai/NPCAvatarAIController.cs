@@ -99,7 +99,7 @@ class NPCAvatarAIController
         // cmp w8, #0xc
         if (ArmCondition.LE) goto B53;
         // cmp w8, #0xd
-        if (ArmCondition.EQ) goto B37;
+        if (ArmCondition.EQ) goto B66;
         // cmp w8, #0xe
         if (ArmCondition.EQ) goto B29;
         // cmp w8, #0x14
@@ -138,9 +138,10 @@ class NPCAvatarAIController
         CallConstructor<Mysekai.NPCAvatarSubCharacterFixtureActionObjective>(/* … */);
         goto B65;
 
-    B37:
+    B66:
         UnresolvedCall();
-        goto B63;
+        CallConstructor<Mysekai.NPCAvatarRandomWalkObjective>(/* … */);
+        goto B65;
 
     B10:
         UnresolvedCall();
@@ -231,7 +232,8 @@ class NPCAvatarAIController
         // cmp w10, #1
         if (ArmCondition.NE) goto B9;
         UnresolvedCall();
-        goto B12;
+        CallConstructor<Mysekai.NPCAvatarPhotoShotObjective>(/* … */);
+        return Result();
 
     B52:
         Mysekai.NPCAvatarModel.ForceUpdateObjective(/* … */);
@@ -241,17 +243,18 @@ class NPCAvatarAIController
 
     B9:
         // cmp w9, #8
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B58;
         // cmp w9, #0xd
         if (ArmCondition.NE) goto B14;
-        UnresolvedCall();
-        goto B12;
-
-    B11:
         UnresolvedCall();
 
     B12:
         CallConstructor<Mysekai.NPCObjectiveBase>(/* … */);
+        return Result();
+
+    B58:
+        UnresolvedCall();
+        CallConstructor<Mysekai.NPCAvatarNoneTalkObjective>(/* … */);
         return Result();
 
     B14:
@@ -597,9 +600,9 @@ class NPCAvatarAIController
 
     private UniTask RestAsync(NPCBehaviourReferences reference)
     {
-        // Async MoveNext: 1036 bytes, 61 blocks, 25 conditional branches.
-        // Async call: Sekai.Mysekai.NPCObjectiveBase..ctor x1
-        // Generated implementations: 2, 1048 bytes total.
+        // Async MoveNext: 1040 bytes, 64 blocks, 26 conditional branches.
+        // Async call: Sekai.Mysekai.NpcAvatarRestObjective..ctor x1
+        // Generated implementations: 2, 1052 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -628,7 +631,7 @@ class NPCAvatarAIController
         Mysekai.NPCAvatarModel.ForceUpdateNoneTalkObjective(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCObjectiveBase>(/* … */);
+        CallConstructor<Mysekai.NPCAvatarNoneTalkObjective>(/* … */);
         return Result();
 
     B7:

@@ -133,6 +133,35 @@ class FloorEditState
         UnresolvedCall();
     }
 
+    private ActionSelectorVisibility CalculateActionSelectorVisibility(FixtureController fixture, bool isEnableDecide, bool isEnableCancel)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x21 == 0) goto B11;
+        Mysekai.FixtureController.CanCleanUp(/* … */);
+        Mysekai.FixtureController.CanRotation(/* … */);
+        if ((w22 & (1UL << 0)) != 0) goto B6;
+        if ((w23 & (1UL << 0)) != 0) goto B6;
+        goto B10;
+
+    B6:
+        if (x8 == 0) goto B11;
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        Mysekai.SiteLayoutUtility.HasStackedFixtureCrossingMultipleBaseFixtures(/* … */);
+
+    B10:
+        CallConstructor<Mysekai.ActionSelectorVisibility>(/* … */);
+        return Result();
+
+    B11:
+        UnresolvedCall();
+    }
+
     private bool CanMoveFixture(Ray ray)
     {
         // Generated implementations: 1, 36 bytes total.
@@ -1038,15 +1067,20 @@ class FloorEditState
 
     private void HideActionSelector(UpdateEditActionSelectorEventData.ContentListSetType setType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
-
-    B8:
-        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B9:
+    B12:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1662,22 +1696,35 @@ class FloorEditState
 
     private void OnPushRotationButton()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
+    B32:
+        if (x9 == 0) goto B24;
+        if (x8 == 0) goto B25;
+        if (w8 == 0) goto B37;
+        Mysekai.SiteLayoutUtility.HasStackedFixtureCrossingMultipleBaseFixtures(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B2;
+        goto B24;
+
+    B37:
+        UnresolvedCall();
+        Mysekai.SiteLayoutUtility.HasStackedFixtureCrossingMultipleBaseFixtures(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B24;
+
     B2:
-        if (x8 == 0) goto B24;
+        if (x8 == 0) goto B25;
         if (x20 == 0) goto B25;
         Mysekai.FixtureController.RotationSquareToRight(/* … */);
         _ = Mysekai.FixtureController.LocatedSiteType;
         _ = Mysekai.FixtureController.LayoutData;
         if (x0 == 0) goto B25;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
-    B7:
+    B39:
         Mysekai.MysekaiFixtureUtility.AdjustStackPosition(/* … */);
         if (x8 == 0) goto B25;
         if (x0 == 0) goto B25;
@@ -1923,9 +1970,10 @@ class FloorEditState
 
     private UniTask PutFixture(FixtureSelectorEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 4288 bytes, 320 blocks, 107 conditional branches.
+        // Async MoveNext: 4356 bytes, 324 blocks, 108 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
+        // Async call: Sekai.Mysekai.ActionSelectorVisibility.FromFixture x1
         // Async call: Sekai.Mysekai.EventDispatcher.Publish x3
         // Async call: Sekai.Mysekai.FieldCamera.get_LockAt x1
         // Async call: Sekai.Mysekai.FixtureController.ForceSetRotate x1
@@ -1971,7 +2019,7 @@ class FloorEditState
         // Async call: Sekai.Mysekai.UpdateEditActionSelectorEventData..ctor x1
         // Async call: UnityEngine.Component.get_transform x3
         // Async call: UnityEngine.Transform.get_position x3
-        // Generated implementations: 2, 4300 bytes total.
+        // Generated implementations: 2, 4368 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1987,7 +2035,25 @@ class FloorEditState
 
     public override void RemoveFixture()
     {
-        if (x8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        if (x9 == 0) goto B13;
+        if (x8 == 0) goto B6;
+        if (w8 == 0) goto B14;
+        Mysekai.SiteLayoutUtility.HasStackedFixtureCrossingMultipleBaseFixtures(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B15;
+
+    B13:
+        return;
+
+    B14:
+        UnresolvedCall();
+        Mysekai.SiteLayoutUtility.HasStackedFixtureCrossingMultipleBaseFixtures(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B13;
+
+    B15:
         if (x8 == 0) goto B6;
         if (x0 == 0) goto B6;
         Mysekai.TutorialGuideController.RemoveGuideFixture(/* … */);
@@ -1996,9 +2062,6 @@ class FloorEditState
         Mysekai.LayoutEditorStateBase.UnSelectFixture(/* … */);
         Mysekai.FloorEditState.HideActionSelector(/* … */);
         TailCall(Sekai.Mysekai.LayoutEditorStateBase.RegisterLayoutCheckCallback);
-
-    B5:
-        return;
 
     B6:
         UnresolvedCall();
@@ -2725,7 +2788,7 @@ class FloorEditState
     B2:
         if (x8 == 0) goto B4;
         // cmp x8, x20
-        if (ArmCondition.EQ) goto B35;
+        if (ArmCondition.EQ) goto B47;
 
     B4:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -2786,6 +2849,7 @@ class FloorEditState
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B36;
         Mysekai.EventDispatcher.Publish(/* … */);
+        Mysekai.FloorEditState.CalculateActionSelectorVisibility(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -2814,7 +2878,7 @@ class FloorEditState
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
 
-    B35:
+    B47:
         return;
 
     B36:
@@ -3053,8 +3117,9 @@ class FloorEditState
 
     private UniTask SwitchHouse(FixtureController currentHouse, FixtureSelectorEventData eventData)
     {
-        // Async MoveNext: 2864 bytes, 183 blocks, 52 conditional branches.
+        // Async MoveNext: 2932 bytes, 187 blocks, 53 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
+        // Async call: Sekai.Mysekai.ActionSelectorVisibility.FromFixture x1
         // Async call: Sekai.Mysekai.EventDispatcher.Publish x4
         // Async call: Sekai.Mysekai.FixtureController.GetGridPosition x4
         // Async call: Sekai.Mysekai.FixtureController.get_ColorId x3
@@ -3077,7 +3142,7 @@ class FloorEditState
         // Async call: Sekai.Mysekai.SiteLayoutUtility.CanPutFloor x1
         // Async call: Sekai.Mysekai.UpdateEditActionSelectorEventData..ctor x1
         // Async call: Sekai.Mysekai.UpdateFixtureEventData..ctor x2
-        // Generated implementations: 2, 2876 bytes total.
+        // Generated implementations: 2, 2944 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -3125,15 +3190,9 @@ class FloorEditState
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B14;
-        if (x0 == 0) goto B26;
-        Mysekai.FixtureController.CanCleanUp(/* … */);
-        if (x8 == 0) goto B26;
-        if (x0 == 0) goto B26;
-        Mysekai.FixtureController.CanRotation(/* … */);
-        if (x2 == 0) goto B26;
-        if (x8 == 0) goto B26;
-        if (w9 == 0) goto B30;
+        if (x8 == 0) goto B36;
+        if (x21 == 0) goto B26;
+        if (w8 == 0) goto B37;
         Mysekai.SiteLayoutUtility.CanPutFloor(/* … */);
         if (w0 == 0) goto B16;
 
@@ -3144,10 +3203,10 @@ class FloorEditState
         Mysekai.TutorialGuideController.CanFinishTutorialGuide(/* … */);
         goto B17;
 
-    B14:
+    B36:
         return;
 
-    B30:
+    B37:
         UnresolvedCall();
         Mysekai.SiteLayoutUtility.CanPutFloor(/* … */);
         if (w0 != 0) goto B10;
@@ -3160,12 +3219,14 @@ class FloorEditState
         Mysekai.TutorialGuideController.IsTutorialGuid(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
         if (x8 == 0) goto B26;
-        goto B24;
+        goto B38;
 
     B22:
         if (x8 == 0) goto B26;
 
-    B24:
+    B38:
+        Mysekai.FloorEditState.CalculateActionSelectorVisibility(/* … */);
+        if (x8 == 0) goto B26;
         UnresolvedCall();
         CallConstructor<Mysekai.UpdateEditActionSelectorEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
