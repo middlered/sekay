@@ -5,23 +5,15 @@ class CostumeColorPage
 {
     public CostumeColorPage()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B4:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.CharacterArchive.CharacterArchivePageBase..ctor);
     }
 
     private void Awake()
@@ -65,12 +57,12 @@ class CostumeColorPage
 
     public void Refresh(List<CharacterArchiveCostumeColorCell.ViewData> viewData, int index, Action<int, int> pageAction)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B26:
         CharacterArchive.CharacterArchivePageBase.set_Index(/* … */);
         UnresolvedCall();
         if (x19 == 0) goto B23;
@@ -201,35 +193,32 @@ class CostumeColorPage
         if (x8 == 0) goto B13;
         // cmp w22, w9
         if (ArmCondition.HS) goto B22;
-        if (x8 == 0) goto B13;
         if (x0 == 0) goto B13;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B13;
-        UnityEngine.GameObject.SetActive(/* … */);
+        CharacterArchive.CharacterArchiveCostumeColorCell.SetActiveThumbnail(/* … */);
         if (x20 != 0) goto B4;
 
     B13:
         UnresolvedCall();
 
     B14:
-        if (w8 == 0) goto B17;
-        if (x21 != 0) goto B21;
+        if (w8 == 0) goto B25;
+        if (x1 != 0) goto B27;
         goto B18;
 
-    B17:
+    B25:
         UnresolvedCall();
-        if (x21 != 0) goto B21;
+        if (x1 != 0) goto B27;
 
     B18:
-        if (w9 != 0) goto B20;
+        if (w9 != 0) goto B26;
         UnresolvedCall();
 
-    B20:
+    B26:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B21:
+    B27:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);

@@ -601,6 +601,17 @@ class AssetManager
         UnresolvedCall();
     }
 
+    private AssetBundleLoader CreateLoader(string bundleName)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<AssetBundleLoader>(/* … */);
+        return Result();
+    }
+
     public void DeleteCacheGameObject(string key)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -1783,29 +1794,33 @@ class AssetManager
         UnresolvedCall();
 
     B17:
-        if (w21 == 0) goto B25;
+        if (w21 == 0) goto B58;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B32;
         AssetBundleManager.ExistsDependencies(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B25;
+        if ((w0 & (1UL << 0)) == 0) goto B58;
         AssetManager.CheckCircularReferenceAssetBundleDependencies(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B34;
         AssetBundleManager.GetDependencies(/* … */);
         if (x0 == 0) goto B35;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B25;
+        if (ArmCondition.LT) goto B58;
 
     B24:
         AssetManager.LoadAssetBundle(/* … */);
         // cmp x22, x8
         if (ArmCondition.LT) goto B24;
 
+    B58:
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+        UnresolvedCall();
+
     B25:
         UnresolvedCall();
         CallConstructor<AssetBundleLoader>(/* … */);
         if (x21 == 0) goto B31;
-        AssetBundleLoader.LoadAssetBundle(/* … */);
+        CallIndirect(x9);
         // cmp w8, #2
         if (ArmCondition.NE) goto B29;
         if (x0 == 0) goto B33;
@@ -1876,7 +1891,7 @@ class AssetManager
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_AssetManager__LoadAssetBundle_object_ (Sekai_AssetManager_o* __this, System_String_o* bundleName, System_String_o* fileName, const MethodInfo_4648E98* method) // Native signature
+    Il2CppObject* Sekai_AssetManager__LoadAssetBundle_object_ (Sekai_AssetManager_o* __this, System_String_o* bundleName, System_String_o* fileName, const MethodInfo_465347C* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -1904,25 +1919,25 @@ class AssetManager
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B23;
         AssetBundleManager.ExistsDependencies(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B16;
+        if ((w0 & (1UL << 0)) == 0) goto B56;
         AssetManager.CheckCircularReferenceAssetBundleDependencies(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B25;
         AssetBundleManager.GetDependencies(/* … */);
         if (x0 == 0) goto B26;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B16;
+        if (ArmCondition.LT) goto B56;
 
-    B15:
+    B55:
         AssetManager.LoadAssetBundle(/* … */);
-        // cmp x25, x8
-        if (ArmCondition.LT) goto B15;
+        // cmp x24, x8
+        if (ArmCondition.LT) goto B55;
 
-    B16:
+    B56:
+        AssetManager.CreateLoader(/* … */);
+        if (x0 == 0) goto B24;
         UnresolvedCall();
-        CallConstructor<AssetBundleLoader>(/* … */);
-        if (x23 == 0) goto B24;
-        AssetBundleLoader.LoadAssetBundle<object>(/* … */);
+        CallIndirect(x8);
         // cmp w8, #2
         if (ArmCondition.NE) goto B51;
         if (x0 == 0) goto B27;
@@ -2111,7 +2126,7 @@ class AssetManager
 
     public AssetBundleLoader LoadAssetBundleAsync(string bundleName, Action<AssetBundleLoader> onFinish, uint readBufferSize = 65536)
     {
-        // Generated implementations: 7, 1320 bytes total.
+        // Generated implementations: 7, 1316 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -2149,19 +2164,23 @@ class AssetManager
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B23;
         AssetBundleManager.ExistsDependencies(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B18;
+        if ((w0 & (1UL << 0)) == 0) goto B46;
         AssetManager.CheckCircularReferenceAssetBundleDependencies(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B25;
         AssetBundleManager.GetDependencies(/* … */);
         if (x0 == 0) goto B26;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B18;
+        if (ArmCondition.LT) goto B46;
 
     B17:
         AssetManager.LoadAssetBundle(/* … */);
         // cmp x24, x8
         if (ArmCondition.LT) goto B17;
+
+    B46:
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        UnresolvedCall();
 
     B18:
         UnresolvedCall();
@@ -2170,7 +2189,7 @@ class AssetManager
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x24 == 0) goto B24;
-        AssetBundleLoader.LoadAssetBundleAsync(/* … */);
+        CallIndirect(x9);
 
     B20:
         return Result();
@@ -2236,17 +2255,17 @@ class AssetManager
         UnresolvedCall();
     }
 
-    System_Collections_IEnumerator_o* Sekai_AssetManager__LoadAssetBundleAsync_object_ (Sekai_AssetManager_o* __this, System_String_o* bundleName, System_String_o* fileName, System_Action_T__o* onFinish, const MethodInfo_46491E0* method) // Native signature
+    System_Collections_IEnumerator_o* Sekai_AssetManager__LoadAssetBundleAsync_object_ (Sekai_AssetManager_o* __this, System_String_o* bundleName, System_String_o* fileName, System_Action_T__o* onFinish, const MethodInfo_46537E0* method) // Native signature
     {
         if (x8 == 0) goto B5;
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
 
     B2:
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<AssetManager.<LoadAssetBundleAsync>d__43<object>>(/* … */);
+        CallConstructor<AssetManager.<LoadAssetBundleAsync>d__44<object>>(/* … */);
         if (x24 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
@@ -2257,7 +2276,7 @@ class AssetManager
     B5:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B2;
-        goto B8;
+        goto B9;
 
     B7:
         UnresolvedCall();

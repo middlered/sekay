@@ -71,17 +71,17 @@ class OneWordCategoryVoicePageController
 
     private void DownloadVoiceAssetBundle(VoicePageOneWordCellViewData viewData)
     {
-        // Generated implementations: 1, 32 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageController.<>c__DisplayClass27_0>(/* … */);
         if (x20 == 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
@@ -140,10 +140,8 @@ class OneWordCategoryVoicePageController
 
     private void OnClickOneWordPlayTypeButton()
     {
-        if (x8 == 0) goto B7;
-        // cmp w9, #0
         if (x0 == 0) goto B7;
-        Extensions.ApplicationLocalSettingsExtensions.SaveToStorage(/* … */);
+        CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageModel.SwitchVoicePlayType(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -393,8 +391,8 @@ class OneWordCategoryVoicePageController
 
     private void Sekai.CharacterArchive.Voice.IVoicePageController.OpenFilerDialog(Action onDecideFilter)
     {
-        // Generated implementations: 1, 76 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 80 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -402,10 +400,10 @@ class OneWordCategoryVoicePageController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x19 == 0) goto B14;
+        CallConstructor<CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageController.<>c__DisplayClass22_0>(/* … */);
+        if (x20 == 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -415,20 +413,13 @@ class OneWordCategoryVoicePageController
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B14;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
-        if (x20 == 0) goto B14;
-        if ((w8 & (1UL << 0)) != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
-        if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B14;
+        _ = CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageModel.CurrentCharacterFilterData;
+        if (x0 == 0) goto B14;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B14;
-        CharacterArchive.CharacterArchiveVoiceOneWordCategoryFilterDialog.Setup(/* … */);
-        return;
+        TailCall(Sekai.CharacterArchive.CharacterArchiveVoiceOneWordCategoryFilterDialog.Setup);
 
     B14:
         UnresolvedCall();
@@ -471,38 +462,35 @@ class OneWordCategoryVoicePageController
 
     private IEnumerator Sekai.CharacterArchive.Voice.IVoicePageController.UpdateCells(CharacterArchivePageBase page, int pageIndex)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageController.<Sekai-CharacterArchive-Voice-IVoicePageController-UpdateCells>d__18>(/* … */);
+        if (x22 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private void Sekai.CharacterArchive.Voice.IVoicePageController.UpdatePageIndex(int pageIndex)
     {
-        if (x19 == 0) goto B2;
-        CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageModel.GetViewDataList(/* … */);
-        TailCall(Unresolved);
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageModel.UpdatePage);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
     private UnitType Sekai.CharacterArchive.Voice.IVoicePageController.get_CurrentFilterUnitType()
     {
-        if (x19 == 0) goto B7;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
-
-    B3:
-        if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B7;
+        _ = CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageModel.CurrentCharacterFilterData;
+        if (x0 == 0) goto B7;
         return Result();
 
     B7:
@@ -589,31 +577,10 @@ class OneWordCategoryVoicePageController
 
     public bool get_ExistsViewData()
     {
-        if (x19 == 0) goto B11;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
+        if (x0 == 0) goto B14;
+        TailCall(Sekai.CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageModel.get_ExistsViewData);
 
-    B3:
-        if (x19 == 0) goto B11;
-        if (x9 == 0) goto B8;
-
-    B6:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
-        if (ArmCondition.NE) goto B6;
-
-    B8:
-        UnresolvedCall();
-        goto B10;
-
-    B9:
-
-    B10:
-        CallIndirect(x8);
-        // cmp w0, #0
-        return Result();
-
-    B11:
+    B14:
         UnresolvedCall();
     }
 

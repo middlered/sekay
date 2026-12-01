@@ -30,7 +30,7 @@ class UIPartsHonorSettingBackground
 
     private IEnumerator LoadAsync()
     {
-        // Generated implementations: 7, 1688 bytes total.
+        // Generated implementations: 7, 1696 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

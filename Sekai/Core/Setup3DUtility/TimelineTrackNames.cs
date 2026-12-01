@@ -96,6 +96,24 @@ class TimelineTrackNames
         UnresolvedCall();
     }
 
+    public static string GetCharacterWindVolumeTrackName(int trackCharacterIndex, bool isInsert)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        System.Int32.ToString(/* … */);
+        if ((w19 & (1UL << 0)) == 0) goto B4;
+        System.String.Concat(/* … */);
+        return Result();
+
+    B4:
+        System.String.Concat(/* … */);
+        return Result();
+    }
+
     public static string GetCharaterOverrideTrackName(int characterIndex, bool isInsert)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -208,6 +226,19 @@ class TimelineTrackNames
     B4:
 
     B5:
+        UnresolvedCall();
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        return Result();
+    }
+
+    public static string GetMusicItemScaleOverrideTrackName(int characterNumber, int musicItemIndex)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
         UnresolvedCall();
         UnresolvedCall();
         System.String.Format(/* … */);

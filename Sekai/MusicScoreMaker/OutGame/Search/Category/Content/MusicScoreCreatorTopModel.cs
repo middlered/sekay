@@ -89,7 +89,7 @@ class MusicScoreCreatorTopModel
         UnresolvedCall();
 
     B5:
-        if (x22 != 0) goto B12;
+        if (x22 != 0) goto B13;
         if (w9 != 0) goto B8;
         UnresolvedCall();
 
@@ -98,7 +98,7 @@ class MusicScoreCreatorTopModel
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B12:
+    B13:
         System.Linq.Enumerable.Sum<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<MusicScoreMaker.OutGame.Search.Category.Content.MusicScoreCreatorInfoData>(/* … */);

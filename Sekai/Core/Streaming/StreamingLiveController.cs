@@ -393,8 +393,9 @@ class StreamingLiveController
     B108:
         if ((w8 & (1UL << 0)) != 0) goto B77;
         if (x8 == 0) goto B85;
-        if (x0 == 0) goto B85;
-        Core.Streaming.MobAvatarManager.RefreshMobAvatar(/* … */);
+        if (x20 == 0) goto B85;
+        Core.Streaming.MobAvatarManager.ClearMobAvatar(/* … */);
+        Core.Streaming.MobAvatarManager.SetupMobAvatar(/* … */);
         if (x0 == 0) goto B85;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
@@ -1044,8 +1045,9 @@ class StreamingLiveController
 
     B27:
         if (x8 == 0) goto B46;
-        if (x0 == 0) goto B46;
-        Core.Streaming.MobAvatarManager.RefreshMobAvatar(/* … */);
+        if (x20 == 0) goto B46;
+        Core.Streaming.MobAvatarManager.ClearMobAvatar(/* … */);
+        Core.Streaming.MobAvatarManager.SetupMobAvatar(/* … */);
         if (x8 == 0) goto B46;
         // cmp w12, w11
         if (ArmCondition.LO) goto B46;
@@ -2349,15 +2351,19 @@ class StreamingLiveController
         Core.Streaming.StreamingLiveController.UpdateAvatarCameraSettings(/* … */);
         _ = ApplicationLocalSettings.VirtualLiveQuality;
         // cmp w8, w0
-        if (ArmCondition.EQ) goto B22;
+        if (ArmCondition.NE) goto B3;
+        if (x8 != 0) goto B5;
+        goto B12;
+
+    B3:
         if (x0 == 0) goto B12;
         Core.VirtualLive.VirtualLiveCameraManager.OnUpdateRenderQualityStreaming(/* … */);
         if (x8 == 0) goto B12;
-        if (x0 == 0) goto B12;
-        Core.Streaming.MobAvatarManager.UpdateQualitySettings(/* … */);
+        if (x9 == 0) goto B12;
+        // cmp w21, #2
+        if (ArmCondition.HI) goto B5;
 
-    B22:
-        if (x8 == 0) goto B12;
+    B5:
         if (x0 == 0) goto B12;
         Core.Streaming.MobAvatarManager.UpdateViewPattern(/* … */);
         _ = ApplicationLocalSettings.StreamingLiveEnableSe;
@@ -2445,16 +2451,33 @@ class StreamingLiveController
         // cmp w8, #1
         if (ArmCondition.NE) goto B74;
         if (x8 == 0) goto B48;
-        if (x8 == 0) goto B48;
-        if (x0 == 0) goto B74;
-        // cmp w11, w10
-        if (ArmCondition.LO) goto B74;
-        // cmp x9, x8
-        if (ArmCondition.NE) goto B74;
-        Streaming.SubscribeReplayPlayer.set_Pause(/* … */);
+        if (w8 == 0) goto B95;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B96;
+        goto B74;
+
+    B95:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B74;
+
+    B96:
+        if (x20 == 0) goto B48;
+        if (x8 == 0) goto B98;
+        // cmp w12, w11
+        if (ArmCondition.HS) goto B107;
+
+    B98:
+        if (w8 == 0) goto B108;
+
+    B99:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B109;
 
     B74:
         if (x8 == 0) goto B83;
+
+    B75:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B48;
         CallIndirect(x9);
@@ -2492,12 +2515,13 @@ class StreamingLiveController
         Core.Streaming.StageManager.Release(/* … */);
 
     B54:
-        if (x0 == 0) goto B57;
+        if (x0 == 0) goto B100;
         Core.Streaming.CharacterManager.Release(/* … */);
 
-    B57:
+    B100:
+        if (x8 == 0) goto B59;
         if (x0 == 0) goto B59;
-        Core.Streaming.MobAvatarManager.Release(/* … */);
+        Core.Streaming.MobAvatarPenlightController.Dispose(/* … */);
 
     B59:
         if (x0 == 0) goto B15;
@@ -2514,22 +2538,9 @@ class StreamingLiveController
         StreamingLive.Live.PenlightTalk.RoomPenlightAggregator.Dispose(/* … */);
 
     B65:
-        if (w9 == 0) goto B69;
+        if (w9 == 0) goto B104;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B30;
-
-    B67:
-        if (w9 == 0) goto B71;
-
-    B68:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B42;
-        goto B45;
-
-    B69:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B67;
+        if (w0 == 0) goto B105;
 
     B30:
         if (x8 == 0) goto B48;
@@ -2549,10 +2560,23 @@ class StreamingLiveController
         if (x8 == 0) goto B48;
         if (x0 == 0) goto B48;
         StreamingLive.NoticeGroup.Exit(/* … */);
-        if (w9 != 0) goto B68;
+        if (w9 != 0) goto B106;
 
     B71:
         UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B45;
+        goto B42;
+
+    B104:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B30;
+
+    B105:
+        if (w9 == 0) goto B71;
+
+    B106:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B45;
 
@@ -2570,6 +2594,21 @@ class StreamingLiveController
     B86:
         Core.Rendering.RenderConfig.ApplyURP(/* … */);
         TailCall(Sekai.UsageHistoryData.SaveToStorage);
+
+    B107:
+        // cmp x10, x9
+        if (w8 != 0) goto B99;
+
+    B108:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B74;
+
+    B109:
+        if (x20 == 0) goto B48;
+        Streaming.SubscribeReplayPlayer.set_Pause(/* … */);
+        if (x8 != 0) goto B75;
+        goto B83;
 
     B48:
         UnresolvedCall();
@@ -3835,15 +3874,16 @@ class StreamingLiveController
     private void UpdateQuality(VLQuality quality)
     {
         // cmp w8, w1
-        if (ArmCondition.NE) goto B12;
-        return;
-
-    B12:
+        if (ArmCondition.EQ) goto B1;
         if (x0 == 0) goto B6;
         Core.VirtualLive.VirtualLiveCameraManager.OnUpdateRenderQualityStreaming(/* … */);
         if (x8 == 0) goto B6;
-        if (x0 == 0) goto B6;
-        TailCall(Sekai.Core.Streaming.MobAvatarManager.UpdateQualitySettings);
+        if (x8 == 0) goto B6;
+        // cmp w19, #2
+        if (ArmCondition.HI) goto B1;
+
+    B1:
+        return;
 
     B6:
         UnresolvedCall();

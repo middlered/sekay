@@ -295,8 +295,8 @@ class ScreenLayerAddStoryFavorite
 
     private StoryFavoriteSelectListView.ViewData[] GetFilteredEvents()
     {
-        // Generated implementations: 10, 2160 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 10, 2432 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B216;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -322,9 +322,9 @@ class ScreenLayerAddStoryFavorite
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B216:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<StoryFavorite.ScreenLayerAddStoryFavorite.<>c__DisplayClass30_0>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -402,7 +402,7 @@ class ScreenLayerAddStoryFavorite
         // cmp w0, #7
         if (ArmCondition.EQ) goto B129;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<StoryFavorite.ScreenLayerAddStoryFavorite.<>c__DisplayClass30_1>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B79;
         _ = UIPartsUnitSelectorCell.UnitType;
@@ -630,7 +630,7 @@ class ScreenLayerAddStoryFavorite
     private bool HasComment(string storyType, int storyId)
     {
         // Generated implementations: 2, 104 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -638,9 +638,9 @@ class ScreenLayerAddStoryFavorite
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<StoryFavorite.ScreenLayerAddStoryFavorite.<>c__DisplayClass39_0>(/* … */);
         if (x22 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -829,8 +829,8 @@ class ScreenLayerAddStoryFavorite
 
     private void OnClickSetCommentButton()
     {
-        // Generated implementations: 3, 428 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 644 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -841,9 +841,9 @@ class ScreenLayerAddStoryFavorite
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<StoryFavorite.ScreenLayerAddStoryFavorite.<>c__DisplayClass45_0>(/* … */);
         if (x21 == 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
@@ -990,7 +990,7 @@ class ScreenLayerAddStoryFavorite
     private void RegisterCommentCache(UserStoryComment addComment)
     {
         // Generated implementations: 2, 192 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1005,9 +1005,9 @@ class ScreenLayerAddStoryFavorite
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<StoryFavorite.ScreenLayerAddStoryFavorite.<>c__DisplayClass49_0>(/* … */);
         if (x22 == 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
@@ -1051,7 +1051,7 @@ class ScreenLayerAddStoryFavorite
 
     private void SetFilteredStoryItemList()
     {
-        // Generated implementations: 1, 144 bytes total.
+        // Generated implementations: 1, 140 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1132,15 +1132,14 @@ class ScreenLayerAddStoryFavorite
         // Async call: Sekai.NGWordChecker.ShowNGWordSubWindow x1
         // Async call: Sekai.StoryFavorite.ScreenLayerAddStoryFavorite.CreateStoryListData x1
         // Async call: Sekai.StoryFavorite.ScreenLayerAddStoryFavorite.RegisterCommentCache x1
-        // Async call: Sekai.StoryFavorite.ScreenLayerAddStoryFavorite.<>c__DisplayClass47_0..ctor x1
         // Async call: Sekai.StoryFavoriteCommentSettingDialog.GetCommentData x1
         // Async call: System.Action..ctor x1
         // Async call: System.Enum.ToString x2
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>..ctor x2
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>.get_Value x2
-        // Async call: System.Object..ctor x1
+        // Async call: System.Object..ctor x2
         // Async call: System.String.IsNullOrEmpty x1
-        // Generated implementations: 4, 2372 bytes total.
+        // Generated implementations: 4, 2376 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

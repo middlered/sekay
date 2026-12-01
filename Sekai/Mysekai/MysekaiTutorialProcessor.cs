@@ -1201,7 +1201,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute10_2(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 12024 bytes, 804 blocks, 305 conditional branches.
+        // Async MoveNext: 12028 bytes, 804 blocks, 305 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
@@ -1242,7 +1242,7 @@ class MysekaiTutorialProcessor
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Quaternion.Internal_FromEulerRad x1
         // Async call: UnityEngine.Transform.get_forward x1
-        // Generated implementations: 7, 12584 bytes total.
+        // Generated implementations: 7, 12588 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

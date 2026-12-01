@@ -105,19 +105,18 @@ class MysekaiMaterialWarmupDrawer
 
     public UniTask ExecuteWarmup(Camera cam, CancellationToken ct)
     {
-        // Async MoveNext: 2444 bytes, 136 blocks, 52 conditional branches.
+        // Async MoveNext: 2472 bytes, 136 blocks, 52 conditional branches.
         // Async call: CP.LogUtility.LogError x3
         // Async call: CP.SingletonMonoBehaviour<object>.get_ExistsInstance x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
-        // Async call: Sekai.AssetBundleLoader.LoadResources<object> x1
         // Async call: Sekai.AssetBundleUtility.LoadOrDownload_Old x1
         // Async call: Sekai.AssetManager.Dispose x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.OperationCanceledException..ctor x1
         // Async call: UnityEngine.Object.op_Equality x2
-        // Generated implementations: 3, 2464 bytes total.
+        // Generated implementations: 3, 2492 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -138,7 +137,8 @@ class MysekaiMaterialWarmupDrawer
 
     B2:
         if (x20 == 0) goto B6;
-        AssetBundleLoader.LoadResources<object>(/* … */);
+        UnresolvedCall();
+        CallIndirect(x8);
         UnresolvedCall();
         if (x8 == 0) goto B5;
         // cmp x8, #0

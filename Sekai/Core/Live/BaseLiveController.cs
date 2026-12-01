@@ -324,6 +324,16 @@ class BaseLiveController
         return;
     }
 
+    protected override void OnDisable()
+    {
+        TailCall(Sekai.Core.BaseController.OnDisable);
+    }
+
+    protected override void OnEnable()
+    {
+        TailCall(Sekai.Core.BaseController.OnEnable);
+    }
+
     protected override void OnExit()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;

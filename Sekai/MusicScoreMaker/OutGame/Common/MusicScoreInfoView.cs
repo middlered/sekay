@@ -41,14 +41,15 @@ class MusicScoreInfoView
 
     public UniTask ChangeInDetailModeAsync(CancellationToken ct)
     {
-        // Async MoveNext: 2644 bytes, 157 blocks, 66 conditional branches.
+        // Async MoveNext: 2368 bytes, 152 blocks, 63 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfoView.RefreshExcludingPreview x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.MusicScorePreviewInfoView.Refresh x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfoView.PlayChangeInAnimationAsync x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfoView.PlayChangeOutAnimationAsync x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfoView.Refresh x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x3
-        // Generated implementations: 2, 2656 bytes total.
+        // Generated implementations: 2, 2380 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

@@ -5,53 +5,53 @@ class NoteGroupUtility
 {
     private static void AddConnectionNoteVariations(List<NoteVariation> variations)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B9:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         TailCall(Unresolved);
 
     B4:
@@ -60,38 +60,38 @@ class NoteGroupUtility
 
     private static void AddCriticalLongEndNoteVariations(List<NoteVariation> variations)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B7:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         TailCall(Unresolved);
 
     B4:
@@ -100,29 +100,29 @@ class NoteGroupUtility
 
     private static void AddGuideNoteVariations(List<NoteVariation> variations)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B7:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         TailCall(Unresolved);
 
     B4:
@@ -131,59 +131,59 @@ class NoteGroupUtility
 
     private static void AddLongEndNoteVariations(List<NoteVariation> variations)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B7:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         TailCall(Unresolved);
 
     B4:
@@ -192,83 +192,83 @@ class NoteGroupUtility
 
     private static void AddLongStartNoteVariations(List<NoteVariation> variations)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B7:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         TailCall(Unresolved);
 
     B4:
@@ -277,59 +277,59 @@ class NoteGroupUtility
 
     private static void AddSingleNoteVariations(List<NoteVariation> variations)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B7:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.NoteVariation>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         TailCall(Unresolved);
 
     B4:

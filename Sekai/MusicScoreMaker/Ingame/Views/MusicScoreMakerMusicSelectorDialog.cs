@@ -78,7 +78,7 @@ class MusicScoreMakerMusicSelectorDialog
     public int GetSelectedVocalId()
     {
         // Generated implementations: 1, 116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -89,9 +89,9 @@ class MusicScoreMakerMusicSelectorDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Views.MusicScoreMakerMusicSelectorDialog.<>c__DisplayClass15_0>(/* … */);
         if (x8 == 0) goto B18;
         if ((w1 & (1UL << 31)) != 0) goto B14;
         if (x0 == 0) goto B18;
@@ -233,7 +233,7 @@ class MusicScoreMakerMusicSelectorDialog
     public void Setup(int modelMusicId, string modelDifficulty, int modelVocalId)
     {
         // Generated implementations: 6, 780 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -257,9 +257,9 @@ class MusicScoreMakerMusicSelectorDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B33:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Views.MusicScoreMakerMusicSelectorDialog.<>c__DisplayClass9_0>(/* … */);
         if (x20 == 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();

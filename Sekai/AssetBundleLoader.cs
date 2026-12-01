@@ -63,7 +63,7 @@ class AssetBundleLoader
         UnresolvedCall();
     }
 
-    private void AddResourceCache(string name, Object cache)
+    protected void AddResourceCache(string name, Object cache)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -85,7 +85,7 @@ class AssetBundleLoader
         UnresolvedCall();
     }
 
-    public bool ExistsAsset(string assetName)
+    public virtual bool ExistsAsset(string assetName)
     {
         if (x8 == 0) goto B7;
         if (x0 == 0) goto B8;
@@ -98,7 +98,7 @@ class AssetBundleLoader
         UnresolvedCall();
     }
 
-    public T FindAssetByPattern<T>(AssetBundleLoader loader, Regex pattern)
+    public virtual T FindAssetByPattern<T>(AssetBundleLoader loader, Regex pattern)
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
@@ -163,6 +163,66 @@ class AssetBundleLoader
         UnresolvedCall();
     }
 
+    public virtual string[] GetAllAssetNames()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x9 == 0) goto B8;
+        if (w8 == 0) goto B9;
+
+    B4:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B10;
+
+    B5:
+        if (x8 == 0) goto B19;
+        if (x0 == 0) goto B19;
+        TailCall(UnityEngine.AssetBundle.GetAllAssetNames);
+
+    B8:
+        if (w8 != 0) goto B4;
+
+    B9:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+
+    B10:
+        if (x8 == 0) goto B15;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
+
+    B12:
+        if (w8 == 0) goto B17;
+
+    B13:
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+
+    B14:
+        return Result();
+
+    B15:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+
+    B16:
+        UnresolvedCall();
+        if (w8 != 0) goto B13;
+
+    B17:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+
+    B18:
+        UnresolvedCall();
+        return Result();
+
+    B19:
+        UnresolvedCall();
+    }
+
     public T[] GetAsyncLoadedArrayResource<T>(string fileName)
     {
         if (x8 != 0) goto B7;
@@ -214,7 +274,7 @@ class AssetBundleLoader
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_AssetBundleLoader__GetAsyncLoadedResource_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* fileName, const MethodInfo_4647DA8* method) // Native signature
+    Il2CppObject* Sekai_AssetBundleLoader__GetAsyncLoadedResource_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* fileName, const MethodInfo_46523B4* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
@@ -242,7 +302,7 @@ class AssetBundleLoader
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_AssetBundleLoader__GetAsyncLoadedResource_object_ (Sekai_AssetBundleLoader_o* __this, const MethodInfo_4647B8C* method) // Native signature
+    Il2CppObject* Sekai_AssetBundleLoader__GetAsyncLoadedResource_object_ (Sekai_AssetBundleLoader_o* __this, const MethodInfo_4652198* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -387,7 +447,7 @@ class AssetBundleLoader
         UnresolvedCall();
     }
 
-    public string GetFullAssetName(string abbreviatedAssetName)
+    public virtual string GetFullAssetName(string abbreviatedAssetName)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -563,7 +623,7 @@ class AssetBundleLoader
         UnresolvedCall();
     }
 
-    private Object GetResourceCache(string name)
+    protected Object GetResourceCache(string name)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -645,7 +705,7 @@ class AssetBundleLoader
         UnresolvedCall();
     }
 
-    public void LoadAssetBundle(string bundleName)
+    public virtual void LoadAssetBundle(string bundleName)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -663,7 +723,7 @@ class AssetBundleLoader
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_AssetBundleLoader__LoadAssetBundle_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* bundleName, System_String_o* fileName, const MethodInfo_464804C* method) // Native signature
+    Il2CppObject* Sekai_AssetBundleLoader__LoadAssetBundle_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* bundleName, System_String_o* fileName, const MethodInfo_4652658* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -688,7 +748,7 @@ class AssetBundleLoader
         UnresolvedCall();
     }
 
-    public void LoadAssetBundleAsync(string bundleName, MonoBehaviour mb, Action<AssetBundleLoader> onFinish, uint readBufferSize = 65536)
+    public virtual void LoadAssetBundleAsync(string bundleName, MonoBehaviour mb, Action<AssetBundleLoader> onFinish, uint readBufferSize = 65536)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -834,7 +894,7 @@ class AssetBundleLoader
         UnresolvedCall();
     }
 
-    Cysharp_Threading_Tasks_UniTask_T__o Sekai_AssetBundleLoader__LoadResourceAsync_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* name, System_Threading_CancellationToken_o ct, const MethodInfo_46483D4* method) // Native signature
+    Cysharp_Threading_Tasks_UniTask_T__o Sekai_AssetBundleLoader__LoadResourceAsync_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* name, System_Threading_CancellationToken_o ct, const MethodInfo_46529E0* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
@@ -854,7 +914,7 @@ class AssetBundleLoader
         return Result();
     }
 
-    int32_t Sekai_AssetBundleLoader__LoadResourceAsync_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* name, System_Action_T__o* onFinish, const MethodInfo_46484D8* method) // Native signature
+    int32_t Sekai_AssetBundleLoader__LoadResourceAsync_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* name, System_Action_T__o* onFinish, const MethodInfo_4652AE4* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -871,7 +931,7 @@ class AssetBundleLoader
         UnresolvedCall();
     }
 
-    int32_t Sekai_AssetBundleLoader__LoadResourceAsync_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* name, UnityEngine_MonoBehaviour_o* mb, System_Action_T__o* onFinish, const MethodInfo_4648584* method) // Native signature
+    int32_t Sekai_AssetBundleLoader__LoadResourceAsync_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* name, UnityEngine_MonoBehaviour_o* mb, System_Action_T__o* onFinish, const MethodInfo_4652B90* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -924,7 +984,8 @@ class AssetBundleLoader
         goto B24;
 
     B22:
-        AssetBundleLoader.LoadResourceAsyncCore<object>(/* … */);
+        UnresolvedCall();
+        CallIndirect(x8);
         if (x21 == 0) goto B25;
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
 
@@ -938,17 +999,17 @@ class AssetBundleLoader
         UnresolvedCall();
     }
 
-    public IEnumerator LoadResourceAsyncCore<T>(AssetBundleLoader.LoadSnippet snippet, string name, Action<T> onFinish)
+    public virtual IEnumerator LoadResourceAsyncCore<T>(AssetBundleLoader.LoadSnippet snippet, string name, Action<T> onFinish)
     {
         if (x8 == 0) goto B5;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
 
     B2:
         UnresolvedCall();
 
-    B3:
+    B8:
         UnresolvedCall();
-        CallConstructor<AssetBundleLoader.<LoadResourceAsyncCore>d__46<object>>(/* … */);
+        CallConstructor<AssetBundleLoader.<LoadResourceAsyncCore>d__49<object>>(/* … */);
         if (x24 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
@@ -959,7 +1020,7 @@ class AssetBundleLoader
     B5:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B2;
-        goto B3;
+        goto B8;
 
     B7:
         UnresolvedCall();
@@ -1163,7 +1224,7 @@ class AssetBundleLoader
         UnresolvedCall();
     }
 
-    public T[] LoadResources<T>()
+    public virtual T[] LoadResources<T>()
     {
         if (x8 == 0) goto B5;
         // cmp w8, #2
@@ -1367,11 +1428,11 @@ class AssetBundleLoader
 
     public AssetBundleElement get_AssetBundleElement()
     {
-        if (x8 == 0) goto B5;
+        if (x8 == 0) goto B6;
         return Result();
 
-    B5:
-        UnresolvedCall();
+    B6:
+        return Result();
     }
 
     public AssetLoader.LoadState get_AssetBundleLoadState()
@@ -1392,6 +1453,26 @@ class AssetBundleLoader
     public string get_BundleName()
     {
         return Result();
+    }
+
+    public virtual bool get_HasAssetData()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x9 == 0) goto B5;
+        if (w8 == 0) goto B6;
+
+    B4:
+        TailCall(UnityEngine.Object.op_Inequality);
+
+    B5:
+        if (w8 != 0) goto B4;
+
+    B6:
+        UnresolvedCall();
+        TailCall(UnityEngine.Object.op_Inequality);
     }
 
     public override AssetLoader.LoadState get_ResourceLoadState()

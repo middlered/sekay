@@ -17,6 +17,142 @@ class CustomTextMesh
         TailCall(TMPro.TextMeshProUGUI..ctor);
     }
 
+    private void ApplyAssetBundleFontSettings()
+    {
+        UI.CustomTextMesh.ApplyFontAsset(/* … */);
+        TailCall(Sekai.UI.CustomTextMesh.ApplyMaterialPreset);
+    }
+
+    private void ApplyFontAsset()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B4;
+        return;
+
+    B4:
+        UnityEngine.Resources.Load<object>(/* … */);
+        if (w8 == 0) goto B16;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B17;
+
+    B6:
+        UnresolvedCall();
+        if (x0 == 0) goto B20;
+        if (x21 == 0) goto B9;
+        UnresolvedCall();
+        if (x0 == 0) goto B19;
+
+    B9:
+        if (w8 == 0) goto B18;
+        UnresolvedCall();
+        _ = TMPro.TMP_Text.transform;
+        CP.GameObjectUtility.GetHierarchyPath(/* … */);
+        if (x0 == 0) goto B12;
+        UnresolvedCall();
+        if (x0 == 0) goto B19;
+
+    B12:
+        // tst w8, #0xfffffffe
+        if (ArmCondition.EQ) goto B18;
+        UnresolvedCall();
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        TailCall(CP.LogUtility.LogError);
+
+    B16:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B6;
+
+    B17:
+        TailCall(TMPro.TMP_Text.set_font);
+
+    B18:
+        UnresolvedCall();
+
+    B19:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B20:
+        UnresolvedCall();
+    }
+
+    private void ApplyMaterialPreset()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B4;
+        return;
+
+    B4:
+        UnityEngine.Resources.Load<object>(/* … */);
+        if (w8 == 0) goto B16;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B17;
+
+    B6:
+        UnresolvedCall();
+        if (x0 == 0) goto B20;
+        if (x21 == 0) goto B9;
+        UnresolvedCall();
+        if (x0 == 0) goto B19;
+
+    B9:
+        if (w8 == 0) goto B18;
+        UnresolvedCall();
+        _ = TMPro.TMP_Text.transform;
+        CP.GameObjectUtility.GetHierarchyPath(/* … */);
+        if (x0 == 0) goto B12;
+        UnresolvedCall();
+        if (x0 == 0) goto B19;
+
+    B12:
+        // tst w8, #0xfffffffe
+        if (ArmCondition.EQ) goto B18;
+        UnresolvedCall();
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        TailCall(CP.LogUtility.LogError);
+
+    B16:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B6;
+
+    B17:
+        TailJumpIndirect(x3);
+
+    B18:
+        UnresolvedCall();
+
+    B19:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B20:
+        UnresolvedCall();
+    }
+
     private float CalculateScaleX(float textWidth, float rectWidth)
     {
         // fcmp s2, s1
@@ -353,13 +489,15 @@ class CustomTextMesh
 
     B4:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B7;
+        if (ArmCondition.NE) goto B9;
         _ = TMPro.TMP_Text.rectTransform;
         if (x0 == 0) goto B8;
         _ = UnityEngine.RectTransform.rect;
 
-    B7:
-        TailCall(Sekai.UI.CustomTextMesh.UpdateWordingText);
+    B9:
+        UI.CustomTextMesh.UpdateWordingText(/* … */);
+        UI.CustomTextMesh.ApplyFontAsset(/* … */);
+        TailCall(Sekai.UI.CustomTextMesh.ApplyMaterialPreset);
 
     B8:
         UnresolvedCall();

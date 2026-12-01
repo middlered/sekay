@@ -8,7 +8,7 @@ class FriendInviteHostMissionContent
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
-    public bool IsReceivedGachaTicket(List<UserFriendInvitationCampaign> userFriendInvitationCampaigns)
+    private bool IsReceivedFirstMissionRewardInPreviousCampaign(MasterFriendInvitationCampaignMission firstMission, bool isAchievedFirstMission)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -20,118 +20,65 @@ class FriendInviteHostMissionContent
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B36;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-        goto B5;
+        if (x21 == 0) goto B4;
+        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 == 0) goto B14;
 
     B4:
-        UnityEngine.Debug.LogError(/* … */);
-
-    B5:
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B26;
-        if ((w9 & (1UL << 0)) != 0) goto B50;
+        if (x8 == 0) goto B23;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B23;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        System.String.Concat(/* … */);
+        if (x8 == 0) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
 
-    B50:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+    B8:
+        if (w8 == 0) goto B22;
 
-    B10:
+    B9:
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
     B11:
+        if (w8 != 0) goto B13;
         UnresolvedCall();
-        UnresolvedCall();
-        if (x20 == 0) goto B28;
-        _ = UserFriendInvitationCampaign.InvitationType;
-        if (w0 == 0) goto B19;
-        // cmp w0, #1
-        if (ArmCondition.NE) goto B24;
-        if (x8 == 0) goto B34;
-        if (w9 == 0) goto B33;
-        if (x8 == 0) goto B32;
-        // cmp w8, #3
-        if (ArmCondition.LT) goto B5;
-        goto B26;
 
-    B19:
-        if (x8 == 0) goto B29;
-        if (w9 == 0) goto B31;
-        if (x8 == 0) goto B30;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B5;
-        goto B26;
-
-    B24:
-        _ = UserFriendInvitationCampaign.InvitationType;
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-        goto B4;
-
-    B26:
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-
-    B27:
+    B13:
+        CP.LogUtility.LogError(/* … */);
         return Result();
 
-    B28:
-        UnresolvedCall();
-        goto B35;
+    B14:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B23;
+        if (x9 == 0) goto B23;
+        if (w10 == 0) goto B24;
+        if (x9 == 0) goto B23;
+        if (x0 == 0) goto B23;
+        UserDataManager.GetUserFriendInvitationCampaignMissionRewardCount(/* … */);
+        // cmp w19, #0
+        // cmp w8, #0
+        return Result();
 
-    B29:
+    B20:
         UnresolvedCall();
-        goto B35;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
 
-    B30:
+    B21:
         UnresolvedCall();
-        goto B35;
+        if (w8 != 0) goto B9;
 
-    B31:
+    B22:
         UnresolvedCall();
-        goto B35;
+        goto B9;
 
-    B32:
-        UnresolvedCall();
-        goto B35;
-
-    B33:
-        UnresolvedCall();
-        goto B35;
-
-    B34:
-        UnresolvedCall();
-
-    B35:
-
-    B36:
-        UnresolvedCall();
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-        goto B51;
-
-    B51:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B54;
-        UnresolvedCall();
-        UnresolvedCall();
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B27;
+    B23:
         UnresolvedCall();
 
-    B54:
-        UnresolvedCall();
-        UnresolvedCall();
+    B24:
         UnresolvedCall();
     }
 
@@ -169,32 +116,68 @@ class FriendInviteHostMissionContent
         UnresolvedCall();
     }
 
+    private void SetClosedInviteCode()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B5;
+        UI.CustomTextMesh.SetWordingText(/* … */);
+        if (x0 == 0) goto B5;
+        TailCall(UnityEngine.Behaviour.set_enabled);
+
+    B5:
+        UnresolvedCall();
+    }
+
     public void Setup(MasterFriendInvitationCampaign master)
     {
         if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B13:
         UnresolvedCall();
-        if (x8 == 0) goto B9;
+        if (x8 == 0) goto B23;
+        if (w8 != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        TimeUtility.IsWithinCurrentTime(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
         UserDataManager.GetUserFriendInvitationCampaign(/* … */);
-        if (x0 == 0) goto B8;
+        if (w21 == 0) goto B24;
         if (x0 == 0) goto B10;
+        if (x8 == 0) goto B21;
         CallIndirect(x9);
 
-    B8:
+    B21:
+        if (x0 == 0) goto B10;
+        goto B29;
+
+    B23:
+        return;
+
+    B24:
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
+        if (x0 == 0) goto B10;
+        UI.CustomTextMesh.SetWordingText(/* … */);
+        if (x0 == 0) goto B10;
+
+    B29:
+        UnityEngine.Behaviour.set_enabled(/* … */);
         FriendInviteHostMissionContent.UpdateMissionView(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);
-
-    B9:
-        return;
 
     B10:
         UnresolvedCall();
@@ -215,20 +198,8 @@ class FriendInviteHostMissionContent
 
     private void UpdateMissionView()
     {
-        // Generated implementations: 5, 324 bytes total.
+        // Generated implementations: 2, 64 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -248,7 +219,7 @@ class FriendInviteHostMissionContent
         if (x0 == 0) goto B65;
         MasterDataManager.GetMasterFriendInvitationCampaignMissionListInSession(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B67;
+        if (w0 == 0) goto B91;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -257,16 +228,14 @@ class FriendInviteHostMissionContent
         if (x19 == 0) goto B65;
         TailJumpIndirect(x3);
 
-    B67:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (w8 == 0) goto B11;
-        if (x22 != 0) goto B15;
+    B91:
+        if (w8 == 0) goto B93;
+        if (x21 != 0) goto B15;
         goto B12;
 
-    B11:
+    B93:
         UnresolvedCall();
-        if (x22 != 0) goto B15;
+        if (x21 != 0) goto B15;
 
     B12:
         if (w9 != 0) goto B14;
@@ -283,57 +252,28 @@ class FriendInviteHostMissionContent
         if (x8 == 0) goto B65;
         if (x0 == 0) goto B65;
         UserDataManager.GetUserFriendInvitationCampaign(/* … */);
-        if (x0 == 0) goto B19;
+        if (x0 == 0) goto B94;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
 
-    B19:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 != 0) goto B25;
-        goto B65;
+    B94:
+        if (x22 == 0) goto B96;
+
+    B95:
+        // cmp w25, w8
+        goto B97;
 
     B21:
         if (x8 == 0) goto B65;
         if (w9 == 0) goto B66;
         if (x8 == 0) goto B65;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B65;
+        if (x22 != 0) goto B95;
 
-    B25:
-        MasterDataManager.GetMasterFriendInvitationCampaigns(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B78;
-        if (x1 != 0) goto B81;
-        goto B79;
+    B96:
 
-    B78:
-        UnresolvedCall();
-        if (x1 != 0) goto B81;
-
-    B79:
-        if (w9 != 0) goto B80;
-        UnresolvedCall();
-
-    B80:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B81:
-        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x21 == 0) goto B65;
-        UnresolvedCall();
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B65;
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        FriendInviteHostMissionContent.IsReceivedGachaTicket(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B44;
+    B97:
+        FriendInviteHostMissionContent.IsReceivedFirstMissionRewardInPreviousCampaign(/* … */);
+        // cmp w0, #0
         if (x0 == 0) goto B65;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B65;
@@ -342,51 +282,26 @@ class FriendInviteHostMissionContent
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B65;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x27 == 0) goto B65;
-        if (x8 == 0) goto B65;
+        if (x26 == 0) goto B65;
         if (x0 == 0) goto B65;
         _ = UnityEngine.GameObject.gameObject;
         if (x0 == 0) goto B65;
-        // cmp w26, w21
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B43;
+        // cmp w22, #0
+        if (w8 != 0) goto B53;
         UnresolvedCall();
-
-    B43:
-        goto B53;
-
-    B44:
-        if (x0 == 0) goto B65;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B65;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B65;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B65;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x27 == 0) goto B65;
-        if (x8 == 0) goto B65;
-        if (x0 == 0) goto B65;
-        _ = UnityEngine.GameObject.gameObject;
-        if (x0 == 0) goto B65;
-        // cmp w26, w21
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B52;
-        UnresolvedCall();
-
-    B52:
 
     B53:
         WordingManager.Get(/* … */);
         if (x21 == 0) goto B65;
         CallIndirect(x9);
         if (w8 == 0) goto B57;
-        if (x21 != 0) goto B61;
+        if (x21 != 0) goto B102;
         goto B58;
 
     B57:
         UnresolvedCall();
-        if (x21 != 0) goto B61;
+        if (x21 != 0) goto B102;
 
     B58:
         if (w9 != 0) goto B60;
@@ -397,14 +312,20 @@ class FriendInviteHostMissionContent
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B61:
+    B102:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x9 == 0) goto B105;
+        // cmp w25, w9
+        if (x8 != 0) goto B62;
+        goto B65;
+
+    B105:
         if (x8 == 0) goto B65;
-        if (x9 == 0) goto B65;
+
+    B62:
         if (x0 == 0) goto B65;
         _ = UnityEngine.GameObject.gameObject;
         if (x0 == 0) goto B65;
-        // cmp w26, w20
         UnityEngine.GameObject.SetActive(/* … */);
         System.Int32.ToString(/* … */);
         if (x19 == 0) goto B65;

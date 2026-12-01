@@ -143,15 +143,10 @@ class SearchResultMusicScoreListSelectHeaderView
         MasterDataManager.GetMasterMusicAll(/* … */);
         if (x0 == 0) goto B39;
         if (x8 == 0) goto B39;
-        if (x22 == 0) goto B39;
         if (x0 == 0) goto B39;
-        UI.CustomTextMesh.SetText(/* … */);
+        MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.FilteredMusicElementCell.Setup(/* … */);
         if (x0 == 0) goto B39;
-        TMPro.TextMeshProUGUI.CalculateLayoutInputHorizontal(/* … */);
-        if (x0 == 0) goto B39;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B39;
-        UnityEngine.GameObject.SetActive(/* … */);
+        MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.FilteredMusicElementCell.Show(/* … */);
         // cmn w8, #1
         if (ArmCondition.EQ) goto B23;
 
@@ -173,9 +168,7 @@ class SearchResultMusicScoreListSelectHeaderView
 
     B20:
         if (x0 == 0) goto B39;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B39;
-        UnityEngine.GameObject.SetActive(/* … */);
+        MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.FilteredMusicElementCell.Hide(/* … */);
         // cmn w8, #1
         if (ArmCondition.NE) goto B13;
 
@@ -195,22 +188,17 @@ class SearchResultMusicScoreListSelectHeaderView
     B29:
         MusicScoreMaker.OutGame.Search.Category.Content.SearchResultMusicScoreListSelectHeaderView.GetSearchCategoryText(/* … */);
         if (x21 == 0) goto B39;
+        MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.FilteredMusicElementCell.Setup(/* … */);
         if (x0 == 0) goto B39;
-        UI.CustomTextMesh.SetText(/* … */);
-        if (x0 == 0) goto B39;
-        TMPro.TextMeshProUGUI.CalculateLayoutInputHorizontal(/* … */);
-        if (x0 == 0) goto B39;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B39;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (w9 == 0) goto B37;
+        MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.FilteredMusicElementCell.Show(/* … */);
+        if (w8 == 0) goto B46;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B38;
 
     B36:
         TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);
 
-    B37:
+    B46:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B36;

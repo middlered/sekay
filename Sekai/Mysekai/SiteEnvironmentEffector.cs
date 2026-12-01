@@ -10,7 +10,7 @@ class SiteEnvironmentEffector
 
     private UniTask DestroyOnTime()
     {
-        // Async MoveNext: 1428 bytes, 92 blocks, 36 conditional branches.
+        // Async MoveNext: 1432 bytes, 92 blocks, 36 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Mysekai.SiteEnvironmentEffector.IsActiveParticle x1
@@ -18,7 +18,7 @@ class SiteEnvironmentEffector
         // Async call: UnityEngine.Object.Destroy x1
         // Async call: UnityEngine.Object.op_Equality x2
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 2, 1440 bytes total.
+        // Generated implementations: 2, 1444 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

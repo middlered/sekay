@@ -127,8 +127,12 @@ class ScreenLayerMusicScoreDetail
     {
         if (x8 == 0) goto B8;
         if (x8 == 0) goto B8;
-        if (x0 == 0) goto B8;
-        MusicScoreMaker.OutGame.MusicScoreDetailInfoView.InitializeInAnimation(/* … */);
+        if (x20 == 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
+        UnresolvedCall();
+
+    B24:
+        Extensions.AnimatorExtensions.InitializeState(/* … */);
         if (x8 == 0) goto B8;
         if (x19 == 0) goto B8;
         if (x0 == 0) goto B8;

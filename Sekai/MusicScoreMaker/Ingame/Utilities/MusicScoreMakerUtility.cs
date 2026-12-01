@@ -1204,7 +1204,7 @@ class MusicScoreMakerUtility
 
     public static ValueTuple<float, float> CalcSkipNoteLane(NoteBase noteBase)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B42;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1215,9 +1215,9 @@ class MusicScoreMakerUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B42:
+    B43:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.<>c__DisplayClass53_0>(/* … */);
         if (x21 == 0) goto B39;
         UnresolvedCall();
         if (x8 == 0) goto B39;
@@ -4123,7 +4123,7 @@ class MusicScoreMakerUtility
     private static ValueTuple<MusicScoreNoteBase, int> GetAdjacentUnselectedNoteWithSkipCount(long actualMoveDelta, MusicScoreNoteBase musicScoreNoteBase, HashSet<int> selectedNoteIds, Dictionary<int, MusicScoreNoteBase> noteIdCache)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4135,9 +4135,9 @@ class MusicScoreMakerUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B26:
+    B27:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.<>c__DisplayClass68_0>(/* … */);
         if (x23 == 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();

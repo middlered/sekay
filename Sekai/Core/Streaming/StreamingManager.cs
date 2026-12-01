@@ -126,14 +126,18 @@ class StreamingManager
     private IEnumerator MonitorSubscribeManagerInitialized()
     {
         // Generated implementations: 6, 364 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Streaming.StreamingManager.<MonitorSubscribeManagerInitialized>d__22>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private IMusicManipulator PlayMusic(Nullable<int> musicId, float startTime)
@@ -192,9 +196,92 @@ class StreamingManager
 
     public void SetMuteAcceptors(bool isMute)
     {
+        if ((w8 & (1UL << 0)) == 0) goto B9;
+        if (w8 == 0) goto B10;
+
+    B7:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B11;
+        goto B18;
+
+    B9:
+        UnresolvedCall();
+        if (w8 != 0) goto B7;
+
+    B10:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B18;
+
+    B11:
+        if (w8 == 0) goto B14;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B15;
+        goto B18;
+
+    B14:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B18;
+
+    B15:
+        if (w8 != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B20;
+
+    B18:
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+
+    B20:
+        if (w8 == 0) goto B26;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B27;
+
+    B22:
+        if (w8 == 0) goto B29;
+
+    B23:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B30;
+
+    B24:
+        if (w8 == 0) goto B32;
+
+    B25:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B33;
+
+    B3:
+        return;
+
+    B26:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B22;
+
+    B27:
         if (x8 == 0) goto B4;
+        if (w8 != 0) goto B23;
+
+    B29:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B24;
+
+    B30:
         if (x0 == 0) goto B4;
         Streaming.ReceiveStatusAccepter.SetMute(/* … */);
+        if (w8 != 0) goto B25;
+
+    B32:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B3;
+
+    B33:
         if (x8 == 0) goto B4;
         return;
 
@@ -205,7 +292,7 @@ class StreamingManager
     public void Setup(IResourceAdapter resourceAdapter, StreamingLiveController controller, string archiveAssetBundleName = "", int archiveChapterIndex = -1, float archiveStartSeconds = 0)
     {
         // Generated implementations: 19, 3632 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B78;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -256,9 +343,9 @@ class StreamingManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B78:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Streaming.StreamingManager.<>c__DisplayClass21_0>(/* … */);
         if (x20 == 0) goto B77;
         UnresolvedCall();
         UnresolvedCall();
@@ -485,12 +572,13 @@ class StreamingManager
         if (x8 == 0) goto B77;
         if (x0 == 0) goto B77;
         Streaming.ReceiveSoundAccepter.SetVolume(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B76;
+        if ((w8 & (1UL << 0)) != 0) goto B79;
         UnresolvedCall();
 
-    B76:
+    B79:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Streaming.StreamingManager.<MonitorSubscribeManagerInitialized>d__22>(/* … */);
+        if (x20 == 0) goto B77;
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
         return;
@@ -583,6 +671,14 @@ class StreamingManager
         CallIndirect(x9);
 
     B3:
+        return;
+    }
+
+    private void WarnAcceptorUnavailableOnce()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+
+    B2:
         return;
     }
 

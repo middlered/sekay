@@ -117,7 +117,7 @@ class CardSelectGachaCandidateListFilterDialog
         // cmp w26, w8
         if (ArmCondition.GE) goto B18;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CardSelectGachaCandidateListFilterDialog.<>c__DisplayClass15_0>(/* … */);
         if (x22 == 0) goto B19;
         UnresolvedCall();
         if (x8 == 0) goto B19;

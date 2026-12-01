@@ -627,10 +627,10 @@ class MatchingScreenReady
         goto B160;
 
     B155:
-        if (w8 != 0) goto B157;
+        if (w8 != 0) goto B214;
         UnresolvedCall();
 
-    B157:
+    B214:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Multiplay.MultiLiveUtility.StartCountDown(/* … */);
@@ -1167,10 +1167,10 @@ class MatchingScreenReady
     B11:
         CheerfulCarnival.MatchingScreenReady.CloseReadyScreenUI(/* … */);
         CheerfulCarnival.MatchingScreenReady.PlayMatchingStartAnimation(/* … */);
-        if (w8 != 0) goto B49;
+        if (w8 != 0) goto B50;
         UnresolvedCall();
 
-    B49:
+    B50:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Multiplay.MultiLiveUtility.StartCountDown(/* … */);

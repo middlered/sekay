@@ -5,14 +5,17 @@ class ConsecutiveScenarioPlayer
 {
     public ConsecutiveScenarioPlayer()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<Service.StoryDataService>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -141,7 +144,7 @@ class ConsecutiveScenarioPlayer
 
     public UniTask Play(StoryType storyType, IMasterStoryEpisode startEpisode, bool isPlayVoice, bool isConsecutive, bool isForceOpenEpisode, Action<int, StoryType> StorySkipCallBack, int bookmarkSeaquenceId = 0)
     {
-        // Async MoveNext: 12472 bytes, 832 blocks, 315 conditional branches.
+        // Async MoveNext: 12588 bytes, 839 blocks, 318 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x6
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x2
@@ -182,12 +185,13 @@ class ConsecutiveScenarioPlayer
         // Async call: Sekai.UserDataManager.GetUnreadTopics x1
         // Async call: System.Action..ctor x5
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Array.Clear x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x6
         // Async call: System.Object..ctor x4
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 17, 14036 bytes total.
+        // Generated implementations: 17, 14160 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -240,15 +244,16 @@ class ConsecutiveScenarioPlayer
     private void ShowFriendInvitationCampaignMissionReward()
     {
         // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+    B6:
+        if (x0 == 0) goto B8;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (w8 != 0) goto B4;
@@ -256,6 +261,9 @@ class ConsecutiveScenarioPlayer
 
     B4:
         TailCall(Sekai.UIUtility.ShowRewardDialog);
+
+    B8:
+        UnresolvedCall();
     }
 
     private void ShowReadAllEpisodeRewardsDialog()

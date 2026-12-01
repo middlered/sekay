@@ -209,7 +209,7 @@ class StreamingLivePerformanceController
         TailCall(Sekai.Core.Streaming.StreamingLivePerformanceController.BindTimeline);
     }
 
-    bool Sekai_Core_Streaming_StreamingLivePerformanceController__BindShortTimeline_object_ (Sekai_Core_Streaming_StreamingLivePerformanceController_o* __this, Il2CppObject* model, System_String_o* key, const MethodInfo_46E0320* method) // Native signature
+    bool Sekai_Core_Streaming_StreamingLivePerformanceController__BindShortTimeline_object_ (Sekai_Core_Streaming_StreamingLivePerformanceController_o* __this, Il2CppObject* model, System_String_o* key, const MethodInfo_46EA95C* method) // Native signature
     {
         if (x8 == 0) goto B8;
         TailCall(Sekai.Core.Streaming.StreamingLivePerformanceController.BindTimeline<object>);
@@ -424,7 +424,7 @@ class StreamingLivePerformanceController
         UnresolvedCall();
     }
 
-    bool Sekai_Core_Streaming_StreamingLivePerformanceController__BindTimeline_object_ (Sekai_Core_Streaming_StreamingLivePerformanceController_o* __this, Il2CppObject* model, System_String_o* key, UnityEngine_Playables_PlayableDirector_o* playable, const MethodInfo_46E15DC* method) // Native signature
+    bool Sekai_Core_Streaming_StreamingLivePerformanceController__BindTimeline_object_ (Sekai_Core_Streaming_StreamingLivePerformanceController_o* __this, Il2CppObject* model, System_String_o* key, UnityEngine_Playables_PlayableDirector_o* playable, const MethodInfo_46EBC18* method) // Native signature
     {
         if ((w8 & (1UL << 0)) == 0) goto B5;
         if (w8 == 0) goto B6;

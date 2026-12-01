@@ -375,7 +375,8 @@ class ScreenLayerMysekaiInfo
         AssetManager.Dispose(/* … */);
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B6;
-        UnresolvedCall();
+        if (x8 == 0) goto B6;
+        if (x9 == 0) goto B6;
         ApplicationLocalSettings.SaveToStorage(/* … */);
         Extensions.TransformExtensions.DestroyAllChildren(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;

@@ -10,18 +10,20 @@ class MyRoomToMyRoomActionState
 
     private UniTask AutoMoveEntrance(ChangeSiteEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 2836 bytes, 204 blocks, 75 conditional branches.
+        // Async MoveNext: 3340 bytes, 233 blocks, 86 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
+        // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.FieldCamera.ChangeState x1
+        // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.get_Room x1
+        // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteId x1
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.ChangeState x1
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.ChangeStateAutoMove x1
         // Async call: Sekai.Mysekai.PlayerStateActionData.SetInterceptFlag x2
         // Async call: Sekai.Mysekai.PlayerStateActionData.SetLookAtTarget x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetCurrentSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
-        // Async call: Sekai.SoundManager.PlaySEOneShot x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
@@ -31,11 +33,11 @@ class MyRoomToMyRoomActionState
         // Async call: UnityEngine.Transform.get_forward x1
         // Async call: UnityEngine.Transform.get_position x1
         // Async call: UnityEngine.Transform.set_rotation x1
-        // Generated implementations: 3, 2892 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 3, 3396 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -124,19 +126,18 @@ class MyRoomToMyRoomActionState
 
     public UniTask OnSiteMovePreAction(ChangeSiteEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 4024 bytes, 264 blocks, 109 conditional branches.
+        // Async MoveNext: 3492 bytes, 225 blocks, 94 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
-        // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
-        // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.get_Room x2
+        // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.get_Room x1
         // Async call: Sekai.Mysekai.MyRoomToMyRoomActionState.ShowFadeOutAnimation x1
-        // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteId x2
+        // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteId x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x2
         // Async call: Sekai.Scripts.Mysekai.Site.DoorTransitionerManager.Init x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 4036 bytes total.
+        // Generated implementations: 2, 3504 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

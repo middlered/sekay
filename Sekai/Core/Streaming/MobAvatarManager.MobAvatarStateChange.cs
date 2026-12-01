@@ -101,14 +101,12 @@ class MobAvatarManager.MobAvatarStateChange
         if (x1 == 0) goto B18;
         Core.Streaming.MobAvatar.SetHideBackState(/* … */);
         // cmp w8, #1
-        if (ArmCondition.NE) goto B16;
-        goto B34;
+        if (ArmCondition.NE) goto B34;
+        TailCall(Sekai.Core.Streaming.MobAvatar.ChangeState);
 
     B33:
         if (x1 == 0) goto B18;
         return;
-
-    B16:
 
     B34:
         TailCall(Sekai.Core.Streaming.MobAvatar.ChangeState);

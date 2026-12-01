@@ -307,12 +307,11 @@ class ScenarioUtility
 
     public static UniTask<bool> GetDownloadInfo(string scenarioId, string scenarioBundleName, string voiceBundleName, bool existsVoice, Action<long> onFinishedDownloadInfo)
     {
-        // Async MoveNext: 3500 bytes, 198 blocks, 67 conditional branches.
+        // Async MoveNext: 3508 bytes, 198 blocks, 67 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
         // Async call: CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType> x2
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
-        // Async call: Sekai.AssetBundleLoader.ExistsAsset x1
         // Async call: Sekai.AssetBundleManager.InitBundleListDownloadInfo x3
         // Async call: Sekai.AssetBundleManager.StartBundleListDownload x1
         // Async call: Sekai.AssetBundleManager.get_TotalDownloadFileSize x1
@@ -329,7 +328,7 @@ class ScenarioUtility
         // Async call: System.Object..ctor x2
         // Async call: System.String.IsNullOrEmpty x1
         // Async call: UnityEngine.WaitUntil..ctor x1
-        // Generated implementations: 9, 4396 bytes total.
+        // Generated implementations: 9, 4404 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -839,7 +838,7 @@ class ScenarioUtility
         if (x0 == 0) goto B8;
         AssetManager.LoadAssetBundle(/* … */);
         if (x0 == 0) goto B8;
-        AssetBundleLoader.ExistsAsset(/* … */);
+        CallIndirect(x9);
         if (w0 == 0) goto B7;
         UnresolvedCall();
         CallIndirect(x8);

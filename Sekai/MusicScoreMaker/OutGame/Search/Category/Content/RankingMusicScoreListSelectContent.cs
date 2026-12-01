@@ -20,14 +20,14 @@ class RankingMusicScoreListSelectContent
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfo.ApplyMusicScoreData x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfo.FadeInAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfo.FadeOutAsync x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.RankingMusicScoreListSelectContent.<>c__DisplayClass8_0..ctor x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.RankingMusicScoreListSelectModel.GetSelectedMusicScoreData x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.RankingMusicScoreListSelectModel.IsCachedFilter x1
         // Async call: Sekai.MusicScoreMaker.Outgame.MusicScoreListView<object, object, object, object>.PlayCellStaggerFadeInAsync x1
         // Async call: Sekai.UI.GenericTabList<object, object>.Refresh x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 4140 bytes total.
+        // Async call: System.Object..ctor x1
+        // Generated implementations: 3, 4304 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -48,14 +48,14 @@ class RankingMusicScoreListSelectContent
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfo.ApplyMusicScoreData x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfo.FadeInAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfo.FadeOutAsync x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.RankingMusicScoreListSelectContent.<>c__DisplayClass10_0..ctor x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.RankingMusicScoreListSelectModel.GetSelectedMusicScoreData x1
         // Async call: Sekai.MusicScoreMaker.Outgame.MusicScoreListView<object, object, object, object>.PlayCellStaggerFadeInAsync x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 4196 bytes total.
+        // Generated implementations: 3, 4360 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -71,7 +71,7 @@ class RankingMusicScoreListSelectContent
     private void ApplySortOrder(SortOrderBy sortOrder)
     {
         if (x0 == 0) goto B3;
-        MusicScoreMaker.OutGame.Search.Category.Content.RankingMusicScoreListSelectModel.ApplySortOrder(/* … */);
+        MusicScoreMaker.OutGame.Search.Category.Content.RankingMusicScoreListSelectModel.ApplySortOrderToCellDataArray(/* … */);
         if (x0 == 0) goto B3;
         CallIndirect(x9);
         TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
@@ -142,10 +142,15 @@ class RankingMusicScoreListSelectContent
 
     private void OnBookMarkButtonClicked(string id, bool isBookmarked)
     {
-        if (x0 == 0) goto B7;
-        TailCall(Sekai.MusicScoreMaker.OutGame.Search.Category.Content.RankingMusicScoreListSelectView.UpdateCellBookmarkState);
+        if (x19 == 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
 
-    B7:
+    B3:
+        if (x0 == 0) goto B12;
+        TailCall(Sekai.MusicScoreMaker.Outgame.MusicScoreListView<object, object, object, object>.UpdateCellBookmarkState);
+
+    B12:
         UnresolvedCall();
     }
 
@@ -203,8 +208,13 @@ class RankingMusicScoreListSelectContent
 
     private void OnFiltered(MusicScoreFilterData filterData)
     {
+        if (x20 == 0) goto B7;
+        UnresolvedCall();
         if (x0 == 0) goto B7;
-        MusicScoreMaker.OutGame.Search.Category.Content.RankingMusicScoreListSelectModel.ApplyFilter(/* … */);
+        MusicScoreMaker.OutGame.MusicScoreFilterData.IsDefault(/* … */);
+        if (x21 == 0) goto B7;
+        MusicScoreMaker.OutGame.Search.Category.Content.RankingMusicScoreListSelectModel.ApplyMusicScoreCellDataArray(/* … */);
+        MusicScoreMaker.OutGame.Search.Category.Content.RankingMusicScoreListSelectModel.ApplySelectedMusicScore(/* … */);
         if (x0 == 0) goto B7;
         CallIndirect(x9);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
@@ -235,10 +245,15 @@ class RankingMusicScoreListSelectContent
 
     private void OnMusicScoreReviewed(string id)
     {
-        if (x0 == 0) goto B7;
-        TailCall(Sekai.MusicScoreMaker.OutGame.Search.Category.Content.RankingMusicScoreListSelectView.RefreshVisibleCells);
+        if (x19 == 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
 
-    B7:
+    B3:
+        if (x0 == 0) goto B12;
+        TailCall(Sekai.MusicScoreMaker.Outgame.MusicScoreListView<object, object, object, object>.RefreshVisibleCells);
+
+    B12:
         UnresolvedCall();
     }
 
@@ -258,7 +273,7 @@ class RankingMusicScoreListSelectContent
 
     protected override UniTask OnPostBootAsync(CancellationToken ct)
     {
-        // Async MoveNext: 4800 bytes, 268 blocks, 105 conditional branches.
+        // Async MoveNext: 4796 bytes, 268 blocks, 105 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -274,7 +289,7 @@ class RankingMusicScoreListSelectContent
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x3
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 4812 bytes total.
+        // Generated implementations: 2, 4808 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -289,10 +304,9 @@ class RankingMusicScoreListSelectContent
 
     protected override UniTask OnPostExitAsync(CancellationToken ct)
     {
-        // Async MoveNext: 972 bytes, 60 blocks, 25 conditional branches.
+        // Async MoveNext: 1064 bytes, 67 blocks, 28 conditional branches.
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfo.Dispose x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.RankingMusicScoreListSelectContent.<>n__1 x1
-        // Generated implementations: 2, 984 bytes total.
+        // Generated implementations: 2, 1076 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -327,12 +341,11 @@ class RankingMusicScoreListSelectContent
 
     protected override UniTask OnPreBootAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1864 bytes, 116 blocks, 47 conditional branches.
+        // Async MoveNext: 1956 bytes, 123 blocks, 50 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.Content.ContentViewBase<object>.InitializeLoading x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfo.FadeOutAsync x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.RankingMusicScoreListSelectContent.<>n__0 x1
-        // Generated implementations: 2, 1876 bytes total.
+        // Generated implementations: 2, 1968 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

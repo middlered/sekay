@@ -164,17 +164,17 @@ class SearchDetailContent
 
     protected override UniTask OnPostSetupAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1936 bytes, 82 blocks, 31 conditional branches.
+        // Async MoveNext: 1940 bytes, 82 blocks, 31 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.DifficultyBackgroundChangeEvent..ctor x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.PreviewBackgroundVisibilityChangeEvent..ctor x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicFilterModel.Clear x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicFilterModel.Setup x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicScoreTagFilterViewData.Clear x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchDetailView.Setup x1
         // Async call: Sekai.OutGameEventDispatcher.Publish<__Il2CppFullySharedGenericType> x2
         // Async call: System.Action..ctor x6
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x5
-        // Generated implementations: 2, 1948 bytes total.
+        // Generated implementations: 2, 1952 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

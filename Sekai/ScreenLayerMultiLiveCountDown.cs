@@ -8,13 +8,13 @@ class ScreenLayerMultiLiveCountDown
         TailCall(Sekai.ScreenLayer..ctor);
     }
 
-    private IEnumerator ExecuteFallbackCountDown(float limitSec)
+    private IEnumerator ExecuteFallbackCountDown()
     {
-        // Generated implementations: 6, 392 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 340 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -127,6 +127,32 @@ class ScreenLayerMultiLiveCountDown
 
     public void OnUpdateCountDownTimer(int sec)
     {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        return;
+
+    B3:
+        // cmp w1, #1
+        if (ArmCondition.LT) goto B0;
+        if ((w8 & (1UL << 0)) == 0) goto B0;
+        _ = UnityEngine.Time.realtimeSinceStartup;
+        if ((w8 & (1UL << 0)) == 0) goto B7;
+        // fcmp s1, s0
+        goto B10;
+
+    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
+        UnresolvedCall();
+
+    B10:
+
+    B0:
         TailCall(Sekai.ScreenLayerMultiLiveCountDown.SetTimeDisplay);
     }
 
@@ -246,17 +272,30 @@ class ScreenLayerMultiLiveCountDown
         TailCall(DG.Tweening.TweenSettingsExtensions.SetEase<object>);
     }
 
-    public void StartCountdown(int initializeSec, Action onFinished)
+    public void StartCountdown(int initializeSec, Action onFinished, bool enableFallback = false)
     {
         UnresolvedCall();
         ScreenLayerMultiLiveCountDown.SetTimeDisplay(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         CP.MathUtility.ClampMin(/* … */);
         DG.Tweening.ShortcutExtensions46.DOFillAmount(/* … */);
-        TailCall(DG.Tweening.TweenSettingsExtensions.SetEase<object>);
+        DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
+        if (x1 == 0) goto B6;
+        UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
+        UnresolvedCall();
+
+    B6:
+        if (w20 == 0) goto B9;
+        _ = ClientConfig.MultiLive.EnabledCountDownFallbackTimer;
+        if (w0 == 0) goto B9;
+        _ = ClientConfig.MultiLive.CountDownFallbackTimerMarginSec;
+        // fcmp s0, #0.0
+
+    B9:
+        return;
     }
 
     private void StopFallbackCountDown()

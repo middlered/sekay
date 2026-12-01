@@ -873,7 +873,7 @@ class CheerfulCarnivalLiveController
 
     private IEnumerator WatchLiveStartTimeout()
     {
-        // Generated implementations: 6, 436 bytes total.
+        // Generated implementations: 6, 480 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

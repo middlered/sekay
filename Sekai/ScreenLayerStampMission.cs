@@ -190,7 +190,7 @@ class ScreenLayerStampMission
 
     B2:
         AssetBundleNames.GetStampMissionCardCell(/* … */);
-        if (x20 != 0) goto B6;
+        if (x20 != 0) goto B32;
         goto B23;
 
     B4:
@@ -206,8 +206,8 @@ class ScreenLayerStampMission
         AssetBundleNames.GetStampMissionCardCell(/* … */);
         if (x20 == 0) goto B23;
 
-    B6:
-        AssetBundleLoader.GetFullAssetName(/* … */);
+    B32:
+        CallIndirect(x9);
         UnresolvedCall();
         CallIndirect(x8);
         if (x0 == 0) goto B23;
@@ -1092,7 +1092,7 @@ class ScreenLayerStampMission
 
     B2:
         if (x20 == 0) goto B11;
-        AssetBundleLoader.GetFullAssetName(/* … */);
+        CallIndirect(x9);
         UnresolvedCall();
         CallIndirect(x8);
         if (w8 != 0) goto B5;
@@ -1559,7 +1559,7 @@ class ScreenLayerStampMission
     B9:
         AssetBundleNames.GetStampMissionStartAnimation(/* … */);
         if (x20 == 0) goto B17;
-        AssetBundleLoader.GetFullAssetName(/* … */);
+        CallIndirect(x9);
         UnresolvedCall();
         CallIndirect(x8);
         if (x0 == 0) goto B17;

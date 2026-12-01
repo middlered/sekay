@@ -38,10 +38,9 @@ class ScreenLayerLotteryGame
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 3772 bytes, 274 blocks, 95 conditional branches.
+        // Async MoveNext: 3780 bytes, 274 blocks, 95 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x6
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
-        // Async call: Sekai.AssetBundleLoader.GetFullAssetName x1
         // Async call: Sekai.AssetManager.Dispose x1
         // Async call: Sekai.AssetManager.LoadAssetBundle<object> x3
         // Async call: Sekai.AssetManager.LoadAssetBundleAsync x1
@@ -66,7 +65,7 @@ class ScreenLayerLotteryGame
         // Async call: UnityEngine.Object.Instantiate<object> x1
         // Async call: UnityEngine.Object.op_Inequality x4
         // Async call: UnityEngine.UI.Image.set_sprite x3
-        // Generated implementations: 4, 3808 bytes total.
+        // Generated implementations: 4, 3816 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

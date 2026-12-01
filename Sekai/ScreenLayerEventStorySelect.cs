@@ -102,10 +102,14 @@ class ScreenLayerEventStorySelect
     B10:
         if (x20 == 0) goto B18;
         UI.ListView.SetContentPosition(/* … */);
-        WorldBloomChapterUtility.IsFinalChapterEvent(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B24;
         if (x0 == 0) goto B18;
         SideStoryListView.CreateStoryList(/* … */);
+
+    B24:
+        WorldBloomChapterUtility.IsFinalChapterEvent(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B17;
         if (x0 == 0) goto B18;
         TailCall(Sekai.ChapterStoryListView.CreateStoryList);
 
@@ -153,6 +157,12 @@ class ScreenLayerEventStorySelect
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        return Result();
+    }
+
+    private int GetDisplayableStoryTypeCount()
+    {
+        // cmp w8, #0
         return Result();
     }
 
@@ -876,7 +886,7 @@ class ScreenLayerEventStorySelect
 
     B13:
         // cmp x10, x9
-        goto B38;
+        goto B140;
 
     B14:
         // cmp x11, x9
@@ -884,7 +894,7 @@ class ScreenLayerEventStorySelect
         if (ArmCondition.HS) goto B13;
 
     B15:
-        goto B38;
+        goto B140;
 
     B16:
         UnresolvedCall();
@@ -951,7 +961,7 @@ class ScreenLayerEventStorySelect
 
     B37:
 
-    B38:
+    B140:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -998,23 +1008,23 @@ class ScreenLayerEventStorySelect
         EventUtility.ConvertEventSoundBundleName(/* … */);
         if (x8 == 0) goto B123;
         EventUtility.ConvertEventSoundName(/* … */);
-        if (x22 == 0) goto B123;
+        if (x21 == 0) goto B123;
         OutGameController.PlayMenuBGM(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B123;
-        if (w8 != 0) goto B59;
+        if (w8 != 0) goto B142;
         UnresolvedCall();
 
-    B59:
+    B142:
         AssetBundleNames.GetEventLogoBundleName(/* … */);
-        if (x22 == 0) goto B123;
+        if (x21 == 0) goto B123;
         AssetManager.LoadAssetBundle(/* … */);
         if (x0 == 0) goto B123;
         UnresolvedCall();
         CallIndirect(x8);
-        if (x22 == 0) goto B123;
+        if (x21 == 0) goto B123;
         UnityEngine.UI.RawImage.set_texture(/* … */);
-        if (x22 == 0) goto B123;
+        if (x21 == 0) goto B123;
         if ((w8 & (1UL << 0)) != 0) goto B132;
         UnresolvedCall();
 
@@ -1031,7 +1041,7 @@ class ScreenLayerEventStorySelect
         if (x8 == 0) goto B123;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         ScreenLayerEventStorySelect.SetupVirtualLiveBanner(/* … */);
-        goto B133;
+        goto B145;
 
     B71:
         if (x0 == 0) goto B123;
@@ -1041,11 +1051,11 @@ class ScreenLayerEventStorySelect
         if (x0 == 0) goto B123;
         UnityEngine.GameObject.SetActive(/* … */);
 
-    B133:
+    B145:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<MusicVideoWatchedDataFromMemorial>(/* … */);
-        if (x23 == 0) goto B123;
+        if (x22 == 0) goto B123;
         UserDataManager.SetMusicVideoWatchedDataFromMemorial(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B123;
@@ -1075,28 +1085,44 @@ class ScreenLayerEventStorySelect
     B86:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B88;
+        if ((w8 & (1UL << 0)) != 0) goto B146;
         UnresolvedCall();
 
-    B88:
+    B146:
         UnresolvedCall();
-        // cmp x21, #0
+        // cmp x20, #0
         // cmp w8, #1
         if (ArmCondition.NE) goto B90;
-        // cmp w28, w24
-        goto B136;
+        // cmp w27, w23
+        goto B148;
 
     B90:
 
-    B136:
+    B148:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B123;
+        if (x20 == 0) goto B123;
         AllReadRewardInfoView.Setup(/* … */);
         ScreenLayerStorySelectBase.OnInitComponent(/* … */);
         if (x8 == 0) goto B123;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B122;
+        if (ArmCondition.NE) goto B154;
+        StoryViewUtility.HasSideStory(/* … */);
+        if (x0 == 0) goto B123;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B123;
+        UnityEngine.GameObject.SetActive(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B123;
+        UnresolvedCall();
+        if (x0 == 0) goto B123;
+        UI.UIPartsTabGroup.Setup(/* … */);
+        if (x20 == 0) goto B123;
+        _ = UnityEngine.RectTransform.offsetMax;
+        // cmp w8, #0
+        UnityEngine.RectTransform.set_offsetMax(/* … */);
+        ScreenLayerEventStorySelect.SetViewType(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x0 == 0) goto B123;
@@ -1140,7 +1166,7 @@ class ScreenLayerEventStorySelect
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
         if (x20 == 0) goto B123;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
-        goto B114;
+        goto B154;
 
     B110:
         ScreenLayerEventStorySelect.LoadScreen(/* … */);
@@ -1153,29 +1179,7 @@ class ScreenLayerEventStorySelect
         if (x0 == 0) goto B123;
         UnityEngine.GameObject.SetActive(/* … */);
 
-    B114:
-        if (x0 == 0) goto B123;
-        _ = UnityEngine.Component.gameObject;
-        WorldBloomChapterUtility.IsFinalChapterEvent(/* … */);
-        if (x20 == 0) goto B123;
-        UnityEngine.GameObject.SetActive(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B123;
-        UnresolvedCall();
-        if (x0 == 0) goto B123;
-        UI.UIPartsTabGroup.Setup(/* … */);
-        if (x20 == 0) goto B123;
-        _ = UnityEngine.RectTransform.offsetMax;
-        if (x0 == 0) goto B123;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B123;
-        _ = UnityEngine.GameObject.activeSelf;
-        // cmp w0, #0
-        UnityEngine.RectTransform.set_offsetMax(/* … */);
-        ScreenLayerEventStorySelect.SetViewType(/* … */);
-
-    B122:
+    B154:
         return;
 
     B123:

@@ -592,8 +592,7 @@ class MatchingState
         CallConstructor<FSM.StateMachine<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
+        CallConstructor<RankLive.Matching.SearchOpponentState>(/* … */);
         if (x21 == 0) goto B108;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
@@ -602,13 +601,11 @@ class MatchingState
         if (x21 == 0) goto B108;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
+        CallConstructor<RankLive.Matching.NotFixOpponentState>(/* … */);
         if (x21 == 0) goto B108;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
+        CallConstructor<RankLive.Matching.FixOpponentState>(/* … */);
         if (x21 == 0) goto B108;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();

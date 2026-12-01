@@ -966,12 +966,11 @@ class ScreenLayerEventTop
 
     private UniTask SetupScreenAsync(CancellationToken ct)
     {
-        // Async MoveNext: 3568 bytes, 252 blocks, 83 conditional branches.
+        // Async MoveNext: 3576 bytes, 252 blocks, 83 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate x1
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
-        // Async call: Sekai.AssetBundleLoader.ExistsAsset x1
         // Async call: Sekai.AssetBundleNames.GetEventLogoBundleName x1
         // Async call: Sekai.AssetBundleNames.GetEventScreenBundleName x1
         // Async call: Sekai.AssetManager.LoadAssetBundle x2
@@ -1006,7 +1005,7 @@ class ScreenLayerEventTop
         // Async call: UnityEngine.Transform.set_localScale x1
         // Async call: UnityEngine.UI.Graphic.get_rectTransform x1
         // Async call: UnityEngine.UI.RawImage.set_texture x1
-        // Generated implementations: 3, 3612 bytes total.
+        // Generated implementations: 3, 3620 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

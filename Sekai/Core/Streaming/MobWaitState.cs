@@ -53,7 +53,7 @@ class MobWaitState
 
     B2:
         if (x19 == 0) goto B61;
-        if ((w8 & (1UL << 0)) == 0) goto B91;
+        if ((w8 & (1UL << 0)) == 0) goto B97;
         if ((w8 & (1UL << 0)) != 0) goto B88;
         UnresolvedCall();
 
@@ -62,7 +62,7 @@ class MobWaitState
         if (x9 == 0) goto B92;
         goto B93;
 
-    B91:
+    B97:
         TailCall(Sekai.Core.Streaming.MobAvatar.ChangeState);
 
     B92:

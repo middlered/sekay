@@ -4285,7 +4285,8 @@ class MysekaiFixtureUtility
         UnresolvedCall();
         CallConstructor<System.Text.RegularExpressions.Regex>(/* … */);
         if (x21 == 0) goto B20;
-        AssetBundleLoader.FindAssetByPattern<object>(/* … */);
+        UnresolvedCall();
+        CallIndirect(x8);
         if (w8 == 0) goto B13;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B14;
@@ -4355,7 +4356,8 @@ class MysekaiFixtureUtility
         UnresolvedCall();
         CallConstructor<System.Text.RegularExpressions.Regex>(/* … */);
         if (x20 == 0) goto B31;
-        AssetBundleLoader.FindAssetByPattern<object>(/* … */);
+        UnresolvedCall();
+        CallIndirect(x8);
         if (w8 == 0) goto B13;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B14;

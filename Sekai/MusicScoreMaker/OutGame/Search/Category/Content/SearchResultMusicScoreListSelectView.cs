@@ -231,15 +231,15 @@ class SearchResultMusicScoreListSelectView
 
     public UniTask SetupAsync(Action<int> onSelectMusicScore, Action<int> onSelectRankingFilter, Action<SortOrderBy> onChangeSortOrder, Action onClickFilterButton, Action onClickSearchCondition)
     {
-        // Async MoveNext: 1284 bytes, 90 blocks, 35 conditional branches.
+        // Async MoveNext: 1272 bytes, 88 blocks, 34 conditional branches.
+        // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchResultMusicScoreListSelectView.SetupFilterButtonIcon x1
         // Async call: Sekai.MusicScoreMaker.Outgame.MusicScoreListView<object, object, object, object>.Setup x1
         // Async call: Sekai.UI.UIPartsTabGroup.SetupReuseOrCreate x1
         // Async call: Sekai.UIPartsFilterButton.SetCallback x1
-        // Async call: Sekai.UIPartsFilterButton.set_Filter x1
         // Async call: Sekai.UIPartsSortOrder.Setup x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1296 bytes total.
+        // Generated implementations: 2, 1284 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

@@ -23,13 +23,13 @@ class StoryFavoriteContentView
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B10:
+    B11:
         _ = ScreenManager.Instance;
         UnresolvedCall();
-        CallConstructor<StoryFavorite.ScreenLayerAddStoryFavorite.BootData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B9;
         if (x21 == 0) goto B9;
         UnresolvedCall();

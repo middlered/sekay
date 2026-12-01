@@ -64,14 +64,24 @@ class SekaiRenderLoop
         if (x8 == 0) goto B11;
         // cmp w9, #0xb
         if (ArmCondition.LS) goto B12;
-        if (x20 == 0) goto B11;
+        if (x9 == 0) goto B11;
+        if (w9 == 0) goto B20;
+        if (x0 == 0) goto B11;
         UnityEngine.Rendering.CommandBuffer.Blit(/* … */);
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B19;
+
+    B9:
         UnresolvedCall();
 
-    B10:
+    B19:
         UnityEngine.Rendering.ScriptableRenderContext.ExecuteCommandBuffer(/* … */);
         return;
+
+    B20:
+        if (x0 == 0) goto B11;
+        UnityEngine.Rendering.CommandBuffer.Blit(/* … */);
+        if (w8 != 0) goto B19;
+        goto B9;
 
     B11:
         UnresolvedCall();

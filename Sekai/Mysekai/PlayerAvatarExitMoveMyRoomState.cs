@@ -17,14 +17,13 @@ class PlayerAvatarExitMoveMyRoomState
 
     private UniTask DisableAvatar()
     {
-        // Async MoveNext: 1188 bytes, 81 blocks, 33 conditional branches.
+        // Async MoveNext: 1176 bytes, 80 blocks, 33 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.Mysekai.GameStateManager.get_CurrentType x1
-        // Async call: Sekai.Mysekai.PlayerAvatarExitMoveMyRoomState.PlayDoorSe x1
         // Async call: Sekai.Mysekai.PlayerAvatarView.SetVisible x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 1200 bytes total.
+        // Generated implementations: 2, 1188 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -75,111 +74,6 @@ class PlayerAvatarExitMoveMyRoomState
         return;
 
     B9:
-        UnresolvedCall();
-    }
-
-    private void PlayDoorSe(float delay)
-    {
-        // Generated implementations: 1, 112 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
-        _ = Mysekai.Site.SiteManager.Instance;
-        if (x0 == 0) goto B21;
-        Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
-        if (x0 == 0) goto B22;
-        if (x9 == 0) goto B41;
-
-    B6:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
-        if (ArmCondition.NE) goto B6;
-
-    B41:
-        UnresolvedCall();
-        goto B42;
-
-    B9:
-
-    B42:
-        CallIndirect(x9);
-        if (x0 == 0) goto B23;
-        _ = Mysekai.MysekaiSiteModel.SiteCategory;
-        // cmp w0, #1
-        if (ArmCondition.NE) goto B20;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B15;
-        if (x20 != 0) goto B19;
-        goto B16;
-
-    B15:
-        UnresolvedCall();
-        if (x20 != 0) goto B19;
-
-    B16:
-        if (w9 != 0) goto B18;
-        UnresolvedCall();
-
-    B18:
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        UnresolvedCall();
-
-    B19:
-        CP.SystemUtility.DelayCall(/* … */);
-
-    B20:
-        return;
-
-    B21:
-        UnresolvedCall();
-        goto B38;
-
-    B22:
-        UnresolvedCall();
-        goto B38;
-
-    B23:
-        UnresolvedCall();
-        goto B38;
-        goto B32;
-        goto B32;
-        goto B32;
-        goto B32;
-        goto B32;
-        goto B32;
-        goto B32;
-        goto B32;
-
-    B32:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B39;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w0 == 0) goto B37;
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B36;
-        UnresolvedCall();
-
-    B36:
-        TailCall(CP.LogUtility.LogException);
-
-    B37:
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B38:
-        UnresolvedCall();
-
-    B39:
-        UnresolvedCall();
         UnresolvedCall();
     }
 

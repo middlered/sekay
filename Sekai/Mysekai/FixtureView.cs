@@ -3495,20 +3495,24 @@ class FixtureView
 
     private void UnloadSe()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B26:
+        _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
+        if (w0 == 0) goto B31;
         if (x0 == 0) goto B15;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B4:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B12;
+        if ((w0 & (1UL << 0)) == 0) goto B30;
         if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
@@ -3525,13 +3529,15 @@ class FixtureView
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B14;
-        SoundManager.LoadSoundBundleRefCount(/* … */);
+        SoundManager.UnloadSoundBundleRefCount(/* … */);
         goto B4;
 
-    B12:
+    B30:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B13:
+    B31:
+        if (x0 == 0) goto B15;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Clear(/* … */);
         return;
 
     B14:
@@ -3539,21 +3545,21 @@ class FixtureView
 
     B15:
         UnresolvedCall();
-        goto B19;
-        goto B19;
-        goto B19;
-        goto B19;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
 
-    B19:
+    B33:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B22;
+        if (ArmCondition.NE) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B13;
+        if (x20 == 0) goto B31;
         UnresolvedCall();
 
-    B22:
+    B36:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

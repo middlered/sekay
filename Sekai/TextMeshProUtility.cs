@@ -91,7 +91,7 @@ class TextMeshProUtility
         UnityEngine.Resources.Load<object>(/* … */);
         if (x19 == 0) goto B58;
         if (w8 != 0) goto B6;
-        AssetBundleLoader.LoadAssetBundle(/* … */);
+        CallIndirect(x9);
 
     B6:
         UnresolvedCall();

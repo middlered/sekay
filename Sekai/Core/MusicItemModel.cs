@@ -5,7 +5,8 @@ class MusicItemModel
 {
     public MusicItemModel()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -15,13 +16,14 @@ class MusicItemModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B13:
+    B27:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnityEngine.Shader.PropertyToID(/* … */);
         UnityEngine.Shader.PropertyToID(/* … */);
         UnityEngine.Shader.PropertyToID(/* … */);
+        UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B23;
         if (w8 == 0) goto B24;
@@ -86,6 +88,40 @@ class MusicItemModel
         UnresolvedCall();
     }
 
+    public void ApplyScaleOverride(float scale)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if (x0 == 0) goto B11;
+        _ = UnityEngine.Transform.localScale;
+
+    B9:
+        if (x0 == 0) goto B11;
+        TailCall(UnityEngine.Transform.set_localScale);
+
+    B11:
+        UnresolvedCall();
+    }
+
     private bool IsAllowedNonDefaultShader(string shaderName)
     {
         if (x8 == 0) goto B5;
@@ -123,6 +159,37 @@ class MusicItemModel
     B0:
         Core.MusicItemModel.UpdateMaterial(/* … */);
         TailCall(Sekai.Core.MusicItemModel.UpdateReflection);
+    }
+
+    public void RestoreScaleOverride()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
+        if (w8 == 0) goto B6;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B7;
+        goto B9;
+
+    B6:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B9;
+
+    B7:
+        if (x0 == 0) goto B11;
+        UnityEngine.Transform.set_localScale(/* … */);
+
+    B9:
+
+    B10:
+        return;
+
+    B11:
+        UnresolvedCall();
     }
 
     public void SetOpacity(float opacity)
@@ -201,37 +268,25 @@ class MusicItemModel
 
     public void SetScaleAdjust(float height)
     {
-        // Generated implementations: 1, 96 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B21;
-        UnresolvedCall();
+        // Generated implementations: 1, 56 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B21:
+    B25:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B18;
         UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
-        if (x20 != 0) goto B9;
-        if (w9 != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B9:
         ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
         if (w8 == 0) goto B12;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B22;
+        if (w0 != 0) goto B27;
         goto B17;
 
     B12:
@@ -239,7 +294,7 @@ class MusicItemModel
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B17;
 
-    B22:
+    B27:
         if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 

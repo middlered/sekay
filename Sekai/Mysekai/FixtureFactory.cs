@@ -847,7 +847,7 @@ class FixtureFactory
 
     B35:
         Mysekai.MysekaiFixtureUtility.IsFence(/* … */);
-        if (w0 != 0) goto B77;
+        if (w0 != 0) goto B82;
 
     B75:
         if (w9 == 0) goto B80;
@@ -865,9 +865,10 @@ class FixtureFactory
         Mysekai.MysekaiFixtureUtility.IsFence(/* … */);
         if (w0 == 0) goto B75;
 
-    B77:
+    B82:
         MysekaiFixtureId.op_Explicit(/* … */);
-        AssetBundleLoader.LoadResources<object>(/* … */);
+        UnresolvedCall();
+        CallIndirect(x8);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B45;
         UnityEngine.Object.op_Equality(/* … */);

@@ -140,10 +140,10 @@ class MobAvatarManager
         goto B21;
 
     B16:
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B23:
+    B24:
         Core.Streaming.MobAvatarManager.MobAvatarStateChange.GetMobAvatarStateChange(/* … */);
         if (x0 == 0) goto B22;
         if (x0 == 0) goto B22;
@@ -168,10 +168,6 @@ class MobAvatarManager
     B2:
         if (x0 == 0) goto B38;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-        goto B4;
-
-    B55:
-        UnityEngine.Object.Destroy(/* … */);
 
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
@@ -179,27 +175,20 @@ class MobAvatarManager
         if ((w9 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
-        goto B56;
+        goto B75;
 
     B51:
-        if ((w9 & (1UL << 0)) != 0) goto B56;
+        if ((w9 & (1UL << 0)) != 0) goto B75;
 
     B9:
         UnresolvedCall();
 
-    B56:
+    B75:
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B35;
-        if ((w8 & (1UL << 0)) != 0) goto B59;
-        UnresolvedCall();
-
-    B59:
         if (x0 == 0) goto B35;
-        _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B55;
-        UnresolvedCall();
-        goto B55;
+        Core.Streaming.MobAvatar.Destroy(/* … */);
+        goto B4;
 
     B12:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
@@ -207,10 +196,6 @@ class MobAvatarManager
     B13:
         if (x0 == 0) goto B38;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-        goto B15;
-
-    B63:
-        UnityEngine.Object.Destroy(/* … */);
 
     B15:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
@@ -218,27 +203,20 @@ class MobAvatarManager
         if ((w9 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
-        goto B64;
+        goto B78;
 
     B52:
-        if ((w9 & (1UL << 0)) != 0) goto B64;
+        if ((w9 & (1UL << 0)) != 0) goto B78;
 
     B20:
         UnresolvedCall();
 
-    B64:
+    B78:
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B36;
-        if ((w8 & (1UL << 0)) != 0) goto B67;
-        UnresolvedCall();
-
-    B67:
         if (x0 == 0) goto B36;
-        _ = UnityEngine.Component.gameObject;
-        if (w8 != 0) goto B63;
-        UnresolvedCall();
-        goto B63;
+        Core.Streaming.MobAvatar.Destroy(/* … */);
+        goto B15;
 
     B23:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
@@ -259,13 +237,13 @@ class MobAvatarManager
         UnresolvedCall();
         if (w0 == 0) goto B33;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B70;
+        if (ArmCondition.LT) goto B80;
         System.Array.Clear(/* … */);
-        goto B70;
+        goto B80;
 
     B33:
 
-    B70:
+    B80:
         return;
 
     B35:
@@ -291,7 +269,7 @@ class MobAvatarManager
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B24;
-        UnresolvedCall();
+        goto B48;
 
     B45:
         UnresolvedCall();
@@ -303,7 +281,9 @@ class MobAvatarManager
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B13;
+        if (x20 == 0) goto B13;
+
+    B48:
         UnresolvedCall();
 
     B49:
@@ -367,8 +347,8 @@ class MobAvatarManager
 
     public MobAvatar GetRandomNonStampMobAvatar()
     {
-        // Generated implementations: 2, 148 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        // Generated implementations: 2, 164 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -380,9 +360,9 @@ class MobAvatarManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
-        CallConstructor<Core.Streaming.MobAvatarManager.<>c__DisplayClass81_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B13;
         UnresolvedCall();
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -436,9 +416,7 @@ class MobAvatarManager
         if (x0 == 0) goto B9;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x21 == 0) goto B9;
-        if (w8 == 0) goto B12;
-
-    B12:
+        Core.Streaming.MobAvatar.SetHideBackState(/* … */);
         Core.Streaming.MobAvatar.ChangeState(/* … */);
         if (x0 == 0) goto B9;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt(/* … */);
@@ -549,8 +527,8 @@ class MobAvatarManager
 
     private void OnSpawnMobAvatarStamp(IMobAvatarStampEventData eventData)
     {
-        // Generated implementations: 4, 1156 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B38;
+        // Generated implementations: 4, 1168 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -560,9 +538,9 @@ class MobAvatarManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B38:
+    B40:
         UnresolvedCall();
-        CallConstructor<Core.Streaming.MobAvatarManager.<>c__DisplayClass70_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
@@ -619,7 +597,7 @@ class MobAvatarManager
 
     B35:
         if (x22 == 0) goto B27;
-        UnresolvedCall();
+        Core.Streaming.MobAvatar.SetStampSpawnCallback(/* … */);
         // cmp w25, w8
         if (ArmCondition.LT) goto B32;
         goto B26;
@@ -763,12 +741,13 @@ class MobAvatarManager
         if (x0 == 0) goto B80;
         _ = UnityEngine.Transform.position;
         UnresolvedCall();
+        // fcmp s2, s3
         if (x0 == 0) goto B80;
         goto B44;
 
     B41:
 
-    B101:
+    B110:
         Core.Streaming.MobAvatar.OnUpdate(/* … */);
 
     B43:
@@ -805,9 +784,9 @@ class MobAvatarManager
         if (ArmCondition.GE) goto B60;
         // fcmp s2, s3
         if (ArmCondition.LS) goto B41;
-        // fcmp s0, s13
+        // fcmp s0, s15
         // fcmp s0, #0.0
-        goto B101;
+        goto B110;
 
     B60:
         // fcmp s4, s3
@@ -818,7 +797,7 @@ class MobAvatarManager
         if (ArmCondition.EQ) goto B65;
         if (w8 != 0) goto B66;
         UnresolvedCall();
-        // fcmp s0, s15
+        // fcmp s0, s1
         goto B67;
 
     B65:
@@ -827,23 +806,44 @@ class MobAvatarManager
     B66:
 
     B67:
-        goto B101;
+        goto B110;
 
     B97:
-        if (x0 == 0) goto B80;
-        goto B70;
-
-    B104:
-        Core.Streaming.MobAvatarManager.MobAvatarStateChange.SetMobAvatarStateChange(/* … */);
         if (x0 == 0) goto B80;
 
     B70:
         // cmp w20, w8
         if (ArmCondition.GE) goto B100;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 != 0) goto B104;
+        if (w8 == 0) goto B120;
+        if ((w8 & (1UL << 0)) == 0) goto B121;
+
+    B117:
+        if (w8 == 0) goto B122;
+
+    B118:
+        if (x0 != 0) goto B123;
+        goto B80;
+
+    B120:
         UnresolvedCall();
-        goto B104;
+        if ((w8 & (1UL << 0)) != 0) goto B117;
+
+    B121:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B118;
+
+    B122:
+        UnresolvedCall();
+        if (x0 == 0) goto B80;
+
+    B123:
+        UnresolvedCall();
+        if (x0 != 0) goto B70;
+
+    B80:
+        UnresolvedCall();
 
     B100:
         UnresolvedCall();
@@ -857,9 +857,6 @@ class MobAvatarManager
 
     B85:
         return;
-
-    B80:
-        UnresolvedCall();
     }
 
     public void RefreshMobAvatar(bool isAfterEvent)
@@ -927,10 +924,10 @@ class MobAvatarManager
         goto B21;
 
     B16:
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B23:
+    B24:
         Core.Streaming.MobAvatarManager.MobAvatarStateChange.GetMobAvatarStateChange(/* … */);
         if (x0 == 0) goto B22;
         if (x0 == 0) goto B22;
@@ -1077,7 +1074,7 @@ class MobAvatarManager
 
     public void Setup(string streamingDataId, StreamingLiveData data, bool isAfterEvent)
     {
-        // Generated implementations: 4, 84 bytes total.
+        // Generated implementations: 4, 88 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1110,13 +1107,13 @@ class MobAvatarManager
         UnresolvedCall();
         if (w0 == 0) goto B6;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B53;
+        if (ArmCondition.LT) goto B55;
         System.Array.Clear(/* … */);
-        goto B53;
+        goto B55;
 
     B6:
 
-    B53:
+    B55:
         UnresolvedCall();
         CallConstructor<Core.Streaming.MobAvatarPenlightController>(/* … */);
         UnresolvedCall();
@@ -1230,7 +1227,7 @@ class MobAvatarManager
     private void SetupMobAvatar(string streamingDataId, StreamingLiveData data, bool isAfterEvent)
     {
         // Generated implementations: 1, 428 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B74;
+        if ((w8 & (1UL << 0)) != 0) goto B77;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1253,9 +1250,9 @@ class MobAvatarManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B74:
+    B77:
         UnresolvedCall();
-        CallConstructor<Core.Streaming.MobAvatarManager.<>c__DisplayClass54_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Stack<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -1414,8 +1411,8 @@ class MobAvatarManager
 
     private void SetupRegionAvatarGroupList()
     {
-        // Generated implementations: 3, 128 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B51;
+        // Generated implementations: 3, 124 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1438,9 +1435,9 @@ class MobAvatarManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B51:
+    B52:
         UnresolvedCall();
-        CallConstructor<Core.Streaming.MobAvatarManager.<>c__DisplayClass56_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B40;
         UnresolvedCall();
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -1609,7 +1606,7 @@ class MobAvatarManager
     private void SpawnMobAvatarStamp(MobAvatar avatar, string stampName, int balloonId)
     {
         // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1618,9 +1615,9 @@ class MobAvatarManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B27:
+    B28:
         UnresolvedCall();
-        CallConstructor<Core.Streaming.MobAvatarManager.<>c__DisplayClass71_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B24;
         UnresolvedCall();
         if (x8 == 0) goto B24;
@@ -1674,7 +1671,7 @@ class MobAvatarManager
     public void SpawnPenlightTalkStamp(MobAvatar avatar, int colorID)
     {
         // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1683,9 +1680,9 @@ class MobAvatarManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B27:
+    B28:
         UnresolvedCall();
-        CallConstructor<Core.Streaming.MobAvatarManager.<>c__DisplayClass72_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B24;
         UnresolvedCall();
         if (x8 == 0) goto B24;
@@ -1775,41 +1772,7 @@ class MobAvatarManager
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
         if (x21 == 0) goto B17;
         if (x20 == 0) goto B23;
-        if ((w8 & (1UL << 0)) != 0) goto B26;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B26:
-        // cmp w22, #4
-        if (ArmCondition.HI) goto B32;
-        goto B33;
-
-    B17:
-        if (w8 != 0) goto B37;
-        UnresolvedCall();
-
-    B37:
-        Core.Streaming.MobAvatarManager.MobAvatarStateChange.GetMobAvatarStateChange(/* … */);
-        if (x0 == 0) goto B23;
-        if (x20 == 0) goto B23;
-        if ((w8 & (1UL << 0)) != 0) goto B30;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B30:
-        // cmp w22, #4
-        if (ArmCondition.HI) goto B35;
-        goto B36;
-
-    B32:
-
-    B33:
+        Core.Streaming.MobMotion.GetMotion(/* … */);
         UnresolvedCall();
         _ = Timeline.Streaming.MobAvatarMotionBehaviour.EventData.duration;
         if ((w8 & (1UL << 0)) != 0) goto B14;
@@ -1819,18 +1782,25 @@ class MobAvatarManager
     B14:
         if (x0 == 0) goto B23;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
+        if (x0 != 0) goto B22;
+        goto B23;
+
+    B17:
+        if (w8 != 0) goto B41;
+        UnresolvedCall();
+
+    B41:
+        Core.Streaming.MobAvatarManager.MobAvatarStateChange.GetMobAvatarStateChange(/* … */);
+        if (x0 == 0) goto B23;
+        if (x20 == 0) goto B23;
+        Core.Streaming.MobMotion.GetMotion(/* … */);
+        UnresolvedCall();
+        _ = Timeline.Streaming.MobAvatarMotionBehaviour.EventData.duration;
         if (x0 == 0) goto B23;
 
     B22:
         UnresolvedCall();
         return;
-
-    B35:
-
-    B36:
-        UnresolvedCall();
-        _ = Timeline.Streaming.MobAvatarMotionBehaviour.EventData.duration;
-        if (x0 != 0) goto B22;
 
     B23:
         UnresolvedCall();
@@ -1886,10 +1856,10 @@ class MobAvatarManager
         goto B21;
 
     B16:
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B23:
+    B24:
         Core.Streaming.MobAvatarManager.MobAvatarStateChange.GetMobAvatarStateChange(/* … */);
         if (x0 == 0) goto B22;
         if (x0 == 0) goto B22;
@@ -1952,10 +1922,10 @@ class MobAvatarManager
         goto B21;
 
     B16:
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B23:
+    B24:
         Core.Streaming.MobAvatarManager.MobAvatarStateChange.GetMobAvatarStateChange(/* … */);
         if (x0 == 0) goto B22;
         if (x0 == 0) goto B22;
@@ -2018,10 +1988,10 @@ class MobAvatarManager
         goto B21;
 
     B16:
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B23:
+    B24:
         Core.Streaming.MobAvatarManager.MobAvatarStateChange.GetMobAvatarStateChange(/* … */);
         if (x0 == 0) goto B22;
         if (x0 == 0) goto B22;

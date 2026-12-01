@@ -85,7 +85,7 @@ class UIPartsHonorImage
 
     private IEnumerator LoadAsync(string honorAssetBundleName, string honorRankAssetBundleName, string honorType, HonorSlot slotType, bool emitEffect)
     {
-        // Generated implementations: 6, 3860 bytes total.
+        // Generated implementations: 6, 3876 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -516,7 +516,7 @@ class UIPartsHonorImage
         if (x0 == 0) goto B74;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x22 == 0) goto B74;
-        AssetBundleLoader.ExistsAsset(/* … */);
+        CallIndirect(x9);
         if (w0 == 0) goto B52;
         UnresolvedCall();
         CallIndirect(x8);

@@ -14,15 +14,8 @@ class LobbyMultiplayController
         if (x0 == 0) goto B4;
         if (x8 == 0) goto B4;
         SuperVirtualLive.RoomBase.GetScheduleId(/* … */);
-        if (x20 == 0) goto B4;
-        if ((w8 & (1UL << 0)) != 0) goto B18;
-        UnresolvedCall();
-
-    B18:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B4;
-        MasterDataManager.GetMasterVirtualLiveSchedule(/* … */);
-        TailCall(Unresolved);
+        if (x19 == 0) goto B4;
+        TailCall(Sekai.StreamingLive.NoticeGroup.SetupLiveId);
 
     B4:
         UnresolvedCall();

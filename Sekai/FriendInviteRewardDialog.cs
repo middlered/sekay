@@ -8,7 +8,7 @@ class FriendInviteRewardDialog
         TailCall(Sekai.Common2ButtonDialog..ctor);
     }
 
-    private UIPartsThumbnailWithBalloon CreateThumbnail(UserResource resource)
+    private UIPartsThumbnailWithBalloon CreateThumbnail(UserResource resource, bool canEnlarge)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -27,16 +27,20 @@ class FriendInviteRewardDialog
         if ((w0 & (1UL << 0)) == 0) goto B7;
         if (x20 == 0) goto B18;
         UI.UIPartsThumbnailWithBalloon.Setup(/* … */);
-        goto B10;
+        if (w21 == 0) goto B25;
+        goto B24;
 
     B7:
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
         if (x20 == 0) goto B18;
         UI.UIPartsThumbnailWithBalloon.Setup(/* … */);
+        if (w21 == 0) goto B25;
 
-    B10:
+    B24:
         UI.UIPartsThumbnailWithBalloon.SetSizeDelta(/* … */);
+
+    B25:
         return Result();
 
     B11:
@@ -157,20 +161,142 @@ class FriendInviteRewardDialog
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x8 == 0) goto B8;
-        ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B8;
+        // cmp w23, #7
+        if (ArmCondition.LT) goto B21;
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        System.String.Concat(/* … */);
+        if (x8 == 0) goto B69;
+        if ((w8 & (1UL << 0)) == 0) goto B70;
+
+    B15:
+        if (w8 == 0) goto B71;
+
+    B16:
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+
+    B17:
+        UnresolvedCall();
+
+    B18:
+        if (w8 != 0) goto B20;
+        UnresolvedCall();
+
+    B20:
+        CP.LogUtility.LogError(/* … */);
+        goto B22;
+
+    B21:
+        // cmp w23, #1
+        if (ArmCondition.LT) goto B68;
+
+    B22:
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B8;
+        if (w9 == 0) goto B73;
         FriendInviteRewardDialog.CreateThumbnail(/* … */);
         if (x0 == 0) goto B8;
-        if (x20 == 0) goto B8;
+        if (x22 == 0) goto B8;
         if (x0 == 0) goto B8;
         UIPartsThumbnail.SetQuantity(/* … */);
         if (x0 == 0) goto B8;
         UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        // cmp w23, #2
+        if (ArmCondition.LT) goto B68;
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B8;
+        // tst w9, #0xfffffffe
+        if (ArmCondition.EQ) goto B73;
+        FriendInviteRewardDialog.CreateThumbnail(/* … */);
+        if (x0 == 0) goto B8;
+        if (x22 == 0) goto B8;
+        if (x0 == 0) goto B8;
+        UIPartsThumbnail.SetQuantity(/* … */);
+        if (x0 == 0) goto B8;
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        // cmp w23, #2
+        if (ArmCondition.EQ) goto B68;
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B8;
+        // cmp w9, #3
+        if (ArmCondition.LO) goto B73;
+        FriendInviteRewardDialog.CreateThumbnail(/* … */);
+        if (x0 == 0) goto B8;
+        if (x22 == 0) goto B8;
+        if (x0 == 0) goto B8;
+        UIPartsThumbnail.SetQuantity(/* … */);
+        if (x0 == 0) goto B8;
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        // cmp w23, #3
+        if (ArmCondition.EQ) goto B68;
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B8;
+        // tst w9, #0xfffffffc
+        if (ArmCondition.EQ) goto B73;
+        FriendInviteRewardDialog.CreateThumbnail(/* … */);
+        if (x0 == 0) goto B8;
+        if (x22 == 0) goto B8;
+        if (x0 == 0) goto B8;
+        UIPartsThumbnail.SetQuantity(/* … */);
+        if (x0 == 0) goto B8;
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        // cmp w23, #4
+        if (ArmCondition.EQ) goto B68;
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B8;
+        // cmp w9, #5
+        if (ArmCondition.LO) goto B73;
+        FriendInviteRewardDialog.CreateThumbnail(/* … */);
+        if (x0 == 0) goto B8;
+        if (x22 == 0) goto B8;
+        if (x0 == 0) goto B8;
+        UIPartsThumbnail.SetQuantity(/* … */);
+        if (x0 == 0) goto B8;
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+        // cmp w23, #5
+        if (ArmCondition.EQ) goto B68;
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B8;
+        // cmp w9, #6
+        if (ArmCondition.LO) goto B73;
+        FriendInviteRewardDialog.CreateThumbnail(/* … */);
+        if (x0 == 0) goto B8;
+        if (x21 == 0) goto B8;
+        if (x0 == 0) goto B8;
+        UIPartsThumbnail.SetQuantity(/* … */);
+        if (x0 == 0) goto B8;
+        UIPartsThumbnail.set_VisibleInnerText(/* … */);
+
+    B68:
         return;
 
+    B69:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+
+    B70:
+        UnresolvedCall();
+        if (w8 != 0) goto B16;
+
+    B71:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B17;
+        goto B18;
+
     B8:
+        UnresolvedCall();
+
+    B73:
         UnresolvedCall();
     }
 

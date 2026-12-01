@@ -5299,7 +5299,7 @@ class ScenarioPlayer
 
     B13:
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B17;
+        if ((w0 & (1UL << 0)) == 0) goto B139;
         if (w8 != 0) goto B16;
         UnresolvedCall();
 
@@ -5307,9 +5307,9 @@ class ScenarioPlayer
         UnityEngine.Object.Destroy(/* … */);
         UnresolvedCall();
 
-    B17:
+    B139:
         UnresolvedCall();
-        AssetBundleLoader.ExistsAsset(/* … */);
+        CallIndirect(x9);
         if ((w0 & (1UL << 0)) == 0) goto B38;
         UnresolvedCall();
         CallIndirect(x8);

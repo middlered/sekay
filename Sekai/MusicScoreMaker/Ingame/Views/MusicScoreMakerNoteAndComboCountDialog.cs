@@ -330,12 +330,23 @@ class MusicScoreMakerNoteAndComboCountDialog
         // cmp w8, #1
         if (ArmCondition.NE) goto B26;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (w8 != 0) goto B46;
+        if (w8 == 0) goto B54;
+        if ((w8 & (1UL << 0)) == 0) goto B55;
+
+    B49:
+        if (w8 == 0) goto B56;
+
+    B50:
+        System.Math.Round(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
 
-    B46:
-        MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.RoundToDisplayedPercent(/* … */);
-        MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.RoundToDisplayedPercent(/* … */);
+    B52:
+        if (w8 != 0) goto B53;
+        UnresolvedCall();
+
+    B53:
+        System.Math.Round(/* … */);
         // fcmp s9, s0
         if (w9 != 0) goto B24;
         UnresolvedCall();
@@ -377,6 +388,18 @@ class MusicScoreMakerNoteAndComboCountDialog
 
     B38:
         return;
+
+    B54:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B49;
+
+    B55:
+        UnresolvedCall();
+        if (w8 != 0) goto B50;
+
+    B56:
+        UnresolvedCall();
+        goto B50;
 
     B42:
         UnresolvedCall();

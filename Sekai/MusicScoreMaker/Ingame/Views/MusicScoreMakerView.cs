@@ -168,24 +168,26 @@ class MusicScoreMakerView
         if (x0 == 0) goto B35;
         MusicScoreMaker.Ingame.Views.MusicPlayTimeView.Dispose(/* … */);
         if (x0 == 0) goto B35;
-        MusicScoreMaker.Ingame.Views.ClipboardButtonView.DisposeEventDispatcher(/* … */);
+        MusicScoreMaker.Ingame.Views.ClipboardButtonView.Dispose(/* … */);
         if (w9 == 0) goto B30;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B31;
-        goto B40;
+        goto B46;
 
     B30:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B40;
+        if (w0 == 0) goto B46;
 
     B31:
         if (x0 == 0) goto B35;
         MusicScoreMaker.Ingame.Views.MusicScoreMakerBackground2DView.Dispose(/* … */);
 
-    B40:
-        if (x0 == 0) goto B35;
-        TailCall(Sekai.MusicScoreMaker.Ingame.Views.MusicScoreSelectArea.Dispose);
+    B46:
+        if (x19 == 0) goto B35;
+        MusicScoreMaker.Ingame.Views.MusicScoreSelectArea.DisposeEventDispatcher(/* … */);
+        UnresolvedCall();
+        TailCall(Unresolved);
 
     B35:
         UnresolvedCall();
@@ -244,7 +246,12 @@ class MusicScoreMakerView
 
     B12:
         if (x20 == 0) goto B33;
-        MusicScoreMaker.Ingame.Views.NoteChangeButtonView.Initialize(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B33;
+        UnityEngine.GameObject.SetActive(/* … */);
+        MusicScoreMaker.Ingame.Views.NoteChangeButtonView.PreGenerateAllButtons(/* … */);
+        MusicScoreMaker.Ingame.Views.NoteChangeButtonView.SetupEventDispatcher(/* … */);
 
     B16:
         if (x0 == 0) goto B33;
@@ -258,7 +265,7 @@ class MusicScoreMakerView
 
     B20:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B36;
+        if (w0 != 0) goto B44;
 
     B21:
         if (w9 == 0) goto B30;
@@ -266,7 +273,7 @@ class MusicScoreMakerView
     B22:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B3;
-        goto B31;
+        goto B46;
 
     B24:
         UnresolvedCall();
@@ -283,9 +290,11 @@ class MusicScoreMakerView
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B21;
 
-    B36:
-        if (x0 == 0) goto B33;
-        MusicScoreMaker.Ingame.Views.QuantizeSettingsView.Setup(/* … */);
+    B44:
+        if (x20 == 0) goto B33;
+        MusicScoreMaker.Ingame.Views.QuantizeSettingsView.InitializeQuantizeDivisionDropdown(/* … */);
+        MusicScoreMaker.Ingame.Views.QuantizeSettingsView.UpdateUI(/* … */);
+        MusicScoreMaker.Ingame.Views.QuantizeSettingsView.SetupEventDispatcher(/* … */);
         if (w9 != 0) goto B22;
 
     B30:
@@ -293,9 +302,12 @@ class MusicScoreMakerView
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B3;
 
-    B31:
-        if (x0 == 0) goto B33;
-        MusicScoreMaker.Ingame.Views.ZoomScaleInputView.Setup(/* … */);
+    B46:
+        if (x19 == 0) goto B33;
+        MusicScoreMaker.Ingame.Views.ZoomScaleInputView.InitializeInputField(/* … */);
+        MusicScoreMaker.Ingame.Views.ZoomScaleInputView.SetupEventDispatcher(/* … */);
+        MusicScoreMaker.Ingame.Views.ZoomScaleInputView.UpdateScaleDisplay(/* … */);
+        MusicScoreMaker.Ingame.Views.ZoomScaleInputView.UpdateZoomButtonsState(/* … */);
         return;
 
     B33:
@@ -468,10 +480,11 @@ class MusicScoreMakerView
 
     public void SetSelectAreaRect(PointerEventData pointerEventData)
     {
-        if (x0 == 0) goto B5;
+        if (x19 == 0) goto B8;
+        UnresolvedCall();
         TailCall(Sekai.MusicScoreMaker.Ingame.Views.MusicScoreSelectArea.SetSelectAreaRect);
 
-    B5:
+    B8:
         UnresolvedCall();
     }
 
@@ -626,17 +639,19 @@ class MusicScoreMakerView
 
     public UniTask Setup(CancellationToken cancellationToken, int musicId = 0)
     {
-        // Async MoveNext: 2456 bytes, 130 blocks, 45 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
+        // Async MoveNext: 2528 bytes, 133 blocks, 47 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x8
         // Async call: Sekai.ClientConfig.MusicScoreMaker.get_LongNoteLinePoolCount x1
         // Async call: Sekai.MusicScoreMaker.Ingame.Events.MusicScoreMakerEventDispatcher.Register<object> x7
+        // Async call: Sekai.MusicScoreMaker.Ingame.Events.MusicScoreMakerEventDispatcher.get_CanRedo x1
+        // Async call: Sekai.MusicScoreMaker.Ingame.Events.MusicScoreMakerEventDispatcher.get_CanUndo x1
         // Async call: Sekai.MusicScoreMaker.Ingame.Views.ClipboardButtonView.Setup x1
         // Async call: Sekai.MusicScoreMaker.Ingame.Views.InvalidPlacementMessageView.Setup x1
         // Async call: Sekai.MusicScoreMaker.Ingame.Views.MusicPlayTimeView.Setup x1
         // Async call: Sekai.MusicScoreMaker.Ingame.Views.MusicScoreMakerBackground2DView.SetupAsync x1
+        // Async call: Sekai.MusicScoreMaker.Ingame.Views.MusicScoreMakerView.InitializeToolWindowViews x1
         // Async call: Sekai.MusicScoreMaker.Ingame.Views.MusicScoreMakerView.SetScoreDisplayScale x1
-        // Async call: Sekai.MusicScoreMaker.Ingame.Views.MusicScoreMakerView.SetToolWindowChildScale x1
-        // Async call: Sekai.MusicScoreMaker.Ingame.Views.MusicScoreMakerView.SetupToolWindow x1
+        // Async call: Sekai.MusicScoreMaker.Ingame.Views.MusicScoreMakerView.SetToolWindowChildScale x2
         // Async call: Sekai.MusicScoreMaker.Ingame.Views.MusicScoreMakerView.UpdateScrollLimitButtonsState x1
         // Async call: Sekai.MusicScoreMaker.Ingame.Views.MusicScoreMakerView.UpdateUndoRedoButtonsState x1
         // Async call: Sekai.MusicScoreMaker.Ingame.Views.MusicScorePreview.Setup x1
@@ -646,7 +661,7 @@ class MusicScoreMakerView
         // Async call: UnityEngine.Events.UnityAction..ctor x1
         // Async call: UnityEngine.Events.UnityEvent.AddListener x1
         // Async call: UnityEngine.Object.op_Inequality x2
-        // Generated implementations: 2, 2468 bytes total.
+        // Generated implementations: 2, 2540 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -676,15 +691,15 @@ class MusicScoreMakerView
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B9;
         _ = UnityEngine.GameObject.activeSelf;
-        if (w0 != 0) goto B8;
+        if (w0 != 0) goto B10;
         // cmp w21, w8
         if (ArmCondition.LT) goto B3;
 
     B7:
         return Result();
 
-    B8:
-        MusicScoreMaker.Ingame.Views.SubWindowSlideAnimationController.ExecuteBackKeyProcess(/* … */);
+    B10:
+        CallIndirect(x9);
         return Result();
 
     B9:
@@ -879,10 +894,11 @@ class MusicScoreMakerView
 
     public RectTransform get_EventsViewRectTransform()
     {
-        if (x0 == 0) goto B6;
-        TailCall(Sekai.MusicScoreMaker.Ingame.Views.MusicScorePreview.get_EventsViewRectTransform);
+        if (x8 == 0) goto B10;
+        if (x8 == 0) goto B10;
+        return Result();
 
-    B6:
+    B10:
         UnresolvedCall();
     }
 
@@ -899,8 +915,12 @@ class MusicScoreMakerView
     public Dictionary<int, NotePreview> get_NoteDict()
     {
         if (x8 == 0) goto B3;
-        if (x0 == 0) goto B3;
-        TailCall(Sekai.MusicScoreMaker.Ingame.Views.NotesPreview.get_NoteDict);
+        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B13;
+        return Result();
+
+    B13:
+        return Result();
 
     B3:
         UnresolvedCall();
@@ -908,10 +928,11 @@ class MusicScoreMakerView
 
     public RectTransform get_NotesViewRectTransform()
     {
-        if (x0 == 0) goto B6;
-        TailCall(Sekai.MusicScoreMaker.Ingame.Views.MusicScorePreview.get_NotesViewRectTransform);
+        if (x8 == 0) goto B10;
+        if (x8 == 0) goto B10;
+        return Result();
 
-    B6:
+    B10:
         UnresolvedCall();
     }
 

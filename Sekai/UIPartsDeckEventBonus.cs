@@ -137,28 +137,28 @@ class UIPartsDeckEventBonus
         UnresolvedCall();
     }
 
-    private Color GetUnitColor(UnitType unitType)
+    private static UnitType GetLogoUnitType(MasterEvent masterEvent)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B6;
+        if (x19 == 0) goto B9;
+        _ = MasterEvent.BonusUnitType;
+        if (w0 == 0) goto B8;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B9;
+        MasterDataManager.GetMasterEventDeckBonusList(/* … */);
+        if (x0 == 0) goto B9;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B9;
+        _ = MasterEventDeckBonus.Unit;
 
-    B3:
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+    B8:
         return Result();
 
-    B4:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B5:
-        UnresolvedCall();
-        if (x0 != 0) goto B3;
-
-    B6:
+    B9:
         UnresolvedCall();
     }
 
@@ -194,18 +194,19 @@ class UIPartsDeckEventBonus
     {
         if (x0 == 0) goto B6;
         MasterEvent.IsWorldBloomEvent(/* … */);
-        if (w0 == 0) goto B5;
+        if (w0 == 0) goto B11;
         if (x0 == 0) goto B6;
         UnresolvedCall();
         if (x0 == 0) goto B6;
         UnresolvedCall();
         if (x0 == 0) goto B6;
         UnresolvedCall();
-        if (x0 == 0) goto B6;
+        if (x8 == 0) goto B6;
         TailCall(Unresolved);
 
-    B5:
-        TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);
+    B11:
+        if (x8 == 0) goto B6;
+        TailCall(Unresolved);
 
     B6:
         UnresolvedCall();
@@ -216,9 +217,7 @@ class UIPartsDeckEventBonus
         if (x1 == 0) goto B16;
         UnresolvedCall();
         if (x0 == 0) goto B16;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B16;
-        UnityEngine.GameObject.SetActive(/* … */);
+        UI.UIPartsCommonEventBonusTargetGroup.SetActive(/* … */);
         if (x0 == 0) goto B16;
         UI.UIPartsWorldBloomTypeBonusTargetGroup.SetActive(/* … */);
         if (x0 == 0) goto B16;
@@ -256,20 +255,7 @@ class UIPartsDeckEventBonus
 
     private void SetupCommonEvent(MasterEvent masterEvent, DeckView.DeckData deckData)
     {
-        // Generated implementations: 2, 272 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -279,136 +265,45 @@ class UIPartsDeckEventBonus
     B2:
         UIPartsDeckEventBonus.GetBonusRates(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (x22 == 0) goto B56;
+        if (x22 == 0) goto B62;
         UI.UIPartsCommonEventBonusValue.Setup(/* … */);
-        if (x0 == 0) goto B56;
+        if (x0 == 0) goto B62;
         UI.UIPartsCommonEventBonusValue.Show(/* … */);
-        if (x8 == 0) goto B56;
-        if (x21 == 0) goto B56;
+        if (x8 == 0) goto B62;
+        if (x21 == 0) goto B62;
         DeckView.DeckData.GetConvertedUserDeck(/* … */);
         if (w8 != 0) goto B8;
         UnresolvedCall();
 
     B8:
         DeckUtility.GetMasterCardsFromUserDeck(/* … */);
-        if (x21 == 0) goto B56;
+        if (x21 == 0) goto B62;
         UIPartsDeckEventBonus.UpdateBonusRateText(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x20 == 0) goto B56;
-        if (x0 == 0) goto B56;
-        MasterDataManager.GetMasterEventDeckBonusList(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B13;
+        EventUtility.GetEventBonusTargets(/* … */);
+        if (w8 != 0) goto B74;
         UnresolvedCall();
 
-    B13:
-        if (x22 != 0) goto B17;
-        if (w9 != 0) goto B16;
+    B74:
+        UIPartsDeckEventBonus.GetLogoUnitType(/* … */);
+        if (x23 == 0) goto B62;
+        UI.UIPartsCommonEventBonusTargetGroup.Setup(/* … */);
+        if (x0 == 0) goto B62;
+        UI.UIPartsCommonEventBonusTargetGroup.SetActive(/* … */);
+        _ = UnityEngine.Component.transform;
+        if (w9 == 0) goto B78;
+        if (x0 != 0) goto B79;
+        goto B80;
+
+    B78:
         UnresolvedCall();
+        if (x19 == 0) goto B80;
 
-    B16:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
+    B79:
+        // cmp x8, x1
+        if (ArmCondition.NE) goto B82;
 
-    B17:
-        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.Distinct<__Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B56;
-        UIPartsAttributeIcon.Setup(/* … */);
-        if (x0 == 0) goto B20;
-        DG.Tweening.TweenExtensions.Kill(/* … */);
-
-    B20:
-        _ = MasterEvent.BonusUnitType;
-        if (w0 == 0) goto B33;
-        if (x8 == 0) goto B56;
-
-    B23:
-        // cmp w20, w9
-        if (ArmCondition.GE) goto B27;
-        if (x0 == 0) goto B56;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (x8 != 0) goto B23;
-        goto B56;
-
-    B27:
-        if (x0 == 0) goto B56;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B56;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x21 == 0) goto B56;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B56;
-        _ = MasterEventDeckBonus.Unit;
-        if (x20 == 0) goto B56;
-        UIPartsLogoThumbnail.Setup(/* … */);
-        goto B58;
-
-    B33:
-        if (x0 == 0) goto B56;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B56;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B56;
-        // cmp w9, #1
-        if (ArmCondition.LT) goto B44;
-        if (x0 == 0) goto B56;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (x8 == 0) goto B56;
-
-    B40:
-        // cmp w9, w10
-        if (ArmCondition.GE) goto B44;
-        if (x0 == 0) goto B56;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (x8 != 0) goto B40;
-        goto B56;
-
-    B44:
-        if (x21 == 0) goto B56;
-        // cmp w8, #6
-        if (ArmCondition.LT) goto B58;
-        if (w8 != 0) goto B48;
-        UnresolvedCall();
-
-    B48:
-        DG.Tweening.DOTween.Sequence(/* … */);
-        UnresolvedCall();
-        if (x8 == 0) goto B56;
-
-    B50:
-        // cmp x24, w8, sxtw
-        if (ArmCondition.GE) goto B57;
-        // cmp w20, w8
-        DG.Tweening.TweenSettingsExtensions.AppendInterval(/* … */);
-        if (x8 == 0) goto B56;
-        // cmp x21, x9
-        if (ArmCondition.HS) goto B62;
-        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
-        DG.Tweening.TweenSettingsExtensions.Append(/* … */);
-        if (x8 == 0) goto B56;
-        // cmp w23, w9
-        if (ArmCondition.HS) goto B62;
-        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
-        DG.Tweening.TweenSettingsExtensions.Append(/* … */);
-        if (x8 != 0) goto B50;
-
-    B56:
-        UnresolvedCall();
-
-    B57:
-        DG.Tweening.TweenSettingsExtensions.SetLoops<object>(/* … */);
-        DG.Tweening.TweenExtensions.Play<object>(/* … */);
-
-    B58:
-        if (x0 == 0) goto B56;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B56;
-        UnityEngine.GameObject.SetActive(/* … */);
+    B80:
+        UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(/* … */);
         // cmp x9, x8
         if (ArmCondition.NE) goto B63;
         return;
@@ -417,6 +312,9 @@ class UIPartsDeckEventBonus
         UnresolvedCall();
 
     B63:
+        UnresolvedCall();
+
+    B82:
         UnresolvedCall();
     }
 

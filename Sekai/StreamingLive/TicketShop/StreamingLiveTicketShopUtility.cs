@@ -883,12 +883,12 @@ class StreamingLiveTicketShopUtility
 
     private static UniTask GoToTitleScene()
     {
-        // Async MoveNext: 1216 bytes, 77 blocks, 31 conditional branches.
+        // Async MoveNext: 1212 bytes, 77 blocks, 31 conditional branches.
         // Async call: Sekai.StreamingLive.LobbyMultiplayController.get_Instance x1
         // Async call: Sekai.SuperVirtualLive.LobbyControllerBase.TitleExit x1
         // Async call: Sekai.SuperVirtualLive.MultiplayControllerBase.ExitRoom x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1228 bytes total.
+        // Generated implementations: 2, 1224 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

@@ -53,10 +53,10 @@ class LobbyLiveStatusView
 
     B2:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         StreamingLive.Utility.StreamingLiveUtility.IsActiveLobbyEntranceView(/* … */);
         StreamingLive.LobbyLiveStatusView.UpdateContent(/* … */);
         TailCall(Sekai.StreamingLive.LobbyLiveStatusView.Setup);
@@ -69,10 +69,10 @@ class LobbyLiveStatusView
 
     B2:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         StreamingLive.Utility.StreamingLiveUtility.IsActiveLobbyEntranceView(/* … */);
         StreamingLive.LobbyLiveStatusView.UpdateContent(/* … */);
         TailCall(Sekai.StreamingLive.LobbyLiveStatusView.Setup);
@@ -86,18 +86,15 @@ class LobbyLiveStatusView
 
     B13:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B17;
+        if (ArmCondition.NE) goto B20;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
         // cmp w8, w0
         if (ArmCondition.NE) goto B5;
         goto B6;
 
-    B17:
-        if (w8 != 0) goto B19;
-        UnresolvedCall();
-
-    B19:
+    B20:
+        if (w8 == 0) goto B22;
         StreamingLive.Utility.StreamingLiveUtility.IsActiveLobbyEntranceView(/* … */);
         // cmp w8, w0
         if (ArmCondition.EQ) goto B6;
@@ -107,6 +104,13 @@ class LobbyLiveStatusView
 
     B6:
         return;
+
+    B22:
+        UnresolvedCall();
+        StreamingLive.Utility.StreamingLiveUtility.IsActiveLobbyEntranceView(/* … */);
+        // cmp w8, w0
+        if (ArmCondition.NE) goto B5;
+        goto B6;
 
     B12:
         UnresolvedCall();

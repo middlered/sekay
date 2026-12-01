@@ -34,14 +34,7 @@ class HomeToMyRoomActionState
         if (x0 == 0) goto B36;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B36;
-        if ((w8 & (1UL << 0)) != 0) goto B43;
-        UnresolvedCall();
-
-    B43:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        Mysekai.SiteEnvironmentManager.CrossFade(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         return;
 
@@ -63,7 +56,7 @@ class HomeToMyRoomActionState
         UnresolvedCall();
 
     B18:
-        goto B44;
+        goto B47;
 
     B19:
         if (x8 == 0) goto B32;
@@ -84,7 +77,7 @@ class HomeToMyRoomActionState
 
     B26:
 
-    B44:
+    B47:
         TailCall(CP.LogUtility.LogError);
 
     B28:

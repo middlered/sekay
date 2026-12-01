@@ -632,10 +632,10 @@ class StoryViewUtility
         if (x21 != 0) goto B40;
 
     B37:
-        if (w9 != 0) goto B39;
+        if (w9 != 0) goto B77;
         UnresolvedCall();
 
-    B39:
+    B77:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -668,10 +668,10 @@ class StoryViewUtility
         if (x20 != 0) goto B5;
 
     B70:
-        if (w9 != 0) goto B14;
+        if (w9 != 0) goto B78;
         UnresolvedCall();
 
-    B14:
+    B78:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -1290,8 +1290,14 @@ class StoryViewUtility
 
     public static List<SideStoryCell.ViewData> GetSideStoryList(int eventId)
     {
-        // Generated implementations: 4, 344 bytes total.
+        // Generated implementations: 6, 404 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1312,6 +1318,44 @@ class StoryViewUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B31;
         MasterDataManager.GetEventCardListByEventId(/* … */);
+        if (w8 == 0) goto B35;
+        if (x20 != 0) goto B39;
+        goto B36;
+
+    B35:
+        UnresolvedCall();
+        if (x20 != 0) goto B39;
+
+    B36:
+        if (w9 != 0) goto B38;
+        UnresolvedCall();
+
+    B38:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B39:
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B42;
+        if (x20 != 0) goto B46;
+        goto B43;
+
+    B42:
+        UnresolvedCall();
+        if (x20 != 0) goto B46;
+
+    B43:
+        if (w9 != 0) goto B45;
+        UnresolvedCall();
+
+    B45:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B46:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B6;
         if (x20 != 0) goto B10;
         goto B7;
@@ -1960,6 +2004,21 @@ class StoryViewUtility
         TailCall(System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>);
 
     B49:
+        UnresolvedCall();
+    }
+
+    public static bool HasSideStory(int eventId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        StoryViewUtility.GetSideStoryList(/* … */);
+        if (x0 == 0) goto B4;
+        // cmp w8, #0
+        return Result();
+
+    B4:
         UnresolvedCall();
     }
 

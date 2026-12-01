@@ -17,8 +17,8 @@ class StampCardCompleteMissionIcon
         AssetBundleNames.GetStampMissionSheetRewardIcon(/* … */);
         if (x20 == 0) goto B8;
 
-    B3:
-        AssetBundleLoader.GetFullAssetName(/* … */);
+    B13:
+        CallIndirect(x9);
         UnresolvedCall();
         CallIndirect(x8);
         if (w8 == 0) goto B9;
@@ -38,7 +38,7 @@ class StampCardCompleteMissionIcon
     B7:
         UnresolvedCall();
         AssetBundleNames.GetStampMissionSheetRewardIcon(/* … */);
-        if (x20 != 0) goto B3;
+        if (x20 != 0) goto B13;
 
     B8:
         UnresolvedCall();

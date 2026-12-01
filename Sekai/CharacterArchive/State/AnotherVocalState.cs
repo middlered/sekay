@@ -5,12 +5,12 @@ class AnotherVocalState
 {
     public AnotherVocalState(ScreenLayerCharacterArchive owner, CharacterArchivePageBase targetPage, Action<bool> setActiveInfoButton)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B16:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -23,10 +23,10 @@ class AnotherVocalState
 
     B5:
         // cmp x9, x8
-        goto B15;
+        goto B17;
 
     B6:
-        goto B15;
+        goto B17;
 
     B7:
         // cmp x10, x8
@@ -35,7 +35,7 @@ class AnotherVocalState
 
     B8:
 
-    B15:
+    B17:
         UnresolvedCall();
         CallConstructor<CharacterArchive.SortFilterDisplayStatus>(/* … */);
         CharacterArchive.State.BaseCharacterArchivePageState.LoadLocalData(/* … */);
@@ -433,11 +433,11 @@ class AnotherVocalState
 
     private void OnSelectedItem(int pageIndex, int dataIndex)
     {
-        // Async MoveNext: 404 bytes, 24 blocks, 8 conditional branches.
+        // Async MoveNext: 388 bytes, 24 blocks, 8 conditional branches.
         // Async call: Sekai.CharacterArchive.State.AnotherVocalState.ShowAnotherVocalArchiveLockSubWindowDialog x1
         // Async call: Sekai.CharacterArchive.State.AnotherVocalState.ShowAnotherVocalArchiveWindowDialog x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
-        // Generated implementations: 2, 416 bytes total.
+        // Generated implementations: 2, 400 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -469,7 +469,7 @@ class AnotherVocalState
 
     public override void OpenFilerDialog(Action<SortFilterDisplayStatus> onUpdateSortFilter)
     {
-        // Generated implementations: 1, 192 bytes total.
+        // Generated implementations: 1, 188 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -506,14 +506,14 @@ class AnotherVocalState
 
     private void RefreshAllPage()
     {
-        // Generated implementations: 1, 416 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        // Generated implementations: 1, 412 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B23:
+    B24:
         CharacterArchive.State.BaseCharacterArchivePageState.LoadLocalData(/* … */);
         CharacterArchive.State.AnotherVocalState.CreateShowViewData(/* … */);
         UnresolvedCall();

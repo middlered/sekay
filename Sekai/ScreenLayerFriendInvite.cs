@@ -8,124 +8,75 @@ class ScreenLayerFriendInvite
         TailCall(Sekai.ScreenLayer..ctor);
     }
 
-    private void Initialize()
+    private UniTaskVoid BootAsync()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        // Async MoveNext: 1856 bytes, 114 blocks, 40 conditional branches.
+        // Async call: CP.GameObjectUtility.IsNull<object> x1
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
+        // Async call: Sekai.AssetBundleManager.CheckNeedsDownload x1
+        // Async call: Sekai.AssetBundleNames.GetFriendInvitationCampaignPath x1
+        // Async call: Sekai.AssetBundleUtility.LoadOrDownloadAsync x1
+        // Async call: Sekai.MasterDataManager.GetMasterFriendInvitationCampaignInSession x1
+        // Async call: Sekai.ScreenLayer.ScreenBootDone x1
+        // Async call: Sekai.ScreenLayerFriendInvite.ShowBackHomeDialog x3
+        // Async call: Sekai.ScreenManager.DisableTapScreen x1
+        // Async call: Sekai.ScreenManager.ShowNetworkIndicatorScreen x1
+        // Async call: Sekai.ScreenManager.get_Instance x2
+        // Async call: UnityEngine.Application.get_internetReachability x1
+        // Generated implementations: 2, 1868 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
 
     B2:
-        _ = UnityEngine.Application.internetReachability;
-        if (w0 == 0) goto B8;
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        return Result();
+    }
 
-    B3:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B24;
-        MasterDataManager.GetMasterFriendInvitationCampaignInSession(/* … */);
-        UnresolvedCall();
-        CP.GameObjectUtility.IsNull<object>(/* … */);
-        if (w0 == 0) goto B10;
-        goto B9;
-
-    B6:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B7:
-        UnresolvedCall();
-        _ = UnityEngine.Application.internetReachability;
-        if (w0 != 0) goto B3;
-
-    B8:
-
-    B9:
-        TailCall(Sekai.ScreenLayerFriendInvite.ShowBackHomeDialog);
-
-    B10:
-        if (w8 != 0) goto B12;
+    protected override void OnBoot(ScreenLayer.BootArgBase bootData)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
-    B12:
-        AssetBundleNames.GetFriendInvitationCampaignPath(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B24;
-        UnresolvedCall();
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B24;
-        AssetBundleManager.InitBundleListDownloadInfo(/* … */);
-        // cmp w0, #1
-        if (ArmCondition.LT) goto B21;
-        if (w8 != 0) goto B17;
-        UnresolvedCall();
-
-    B17:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B24;
-        ScreenManager.ShowNetworkIndicatorScreen(/* … */);
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B24;
-        ScreenManager.DisableTapScreen(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        UnresolvedCall();
-        CallConstructor<AssetBundleManager.DownloadEventHandler>(/* … */);
-        UnresolvedCall();
-        CallConstructor<AssetBundleManager.DownloadEventHandler>(/* … */);
-        if (x23 == 0) goto B24;
-        TailCall(Sekai.AssetBundleManager.StartBundleListDownload);
-
-    B21:
-        if ((w8 & (1UL << 0)) != 0) goto B26;
-        UnresolvedCall();
-
-    B26:
+    B2:
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        Cysharp.Threading.Tasks.UniTaskVoid.Forget(/* … */);
         return;
-
-    B24:
-        UnresolvedCall();
     }
 
     private void OnClickInformationButton()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
-
-    B2:
-        _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
-        goto B8;
-
-    B4:
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B5:
         UnresolvedCall();
+
+    B11:
+        if (x0 == 0) goto B19;
+        _ = MasterFriendInvitationCampaign.HasInformation;
+        if (w0 == 0) goto B19;
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B8;
+        ScreenManager.Show1ButtonDialog<object>(/* … */);
+        _ = NewsUtility.ValidateData;
+        if (x8 == 0) goto B8;
+        if (x20 == 0) goto B8;
+        TailCall(Sekai.NewsDialog.Setup);
 
-    B6:
+    B19:
+        if (w8 != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B8;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B8;
         return;
@@ -134,85 +85,14 @@ class ScreenLayerFriendInvite
         UnresolvedCall();
     }
 
-    private void OnDownloadError(AssetBundleManager.DownloadInfo info)
-    {
-        // Generated implementations: 1, 168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
-        TailCall(Sekai.UIUtility.ShowDownloadErrorDialog);
-    }
-
-    private void OnDownloadFinished(AssetBundleManager.DownloadInfo info)
-    {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
-
-    B2:
-        _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
-        goto B13;
-
-    B4:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B5:
-        UnresolvedCall();
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B13;
-
-    B6:
-        ScreenManager.ReleaseNetworkIndicatorScreen(/* … */);
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B13;
-        ScreenManager.EnableTapScreen(/* … */);
-        if (x20 == 0) goto B13;
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B12;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
-        return;
-
-    B12:
-        TailCall(Sekai.ScreenLayerFriendInvite.ShowBackHomeDialog);
-
-    B13:
-        UnresolvedCall();
-    }
-
     protected override void OnExitScene()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
+        TailCall(Sekai.ScreenLayerFriendInvite.ReleaseContent);
+    }
 
-    B2:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B4;
-        AssetManager.Dispose(/* … */);
-        TailCall(Unresolved);
-
-    B4:
-        UnresolvedCall();
+    protected override void OnExited()
+    {
+        TailCall(Sekai.ScreenLayerFriendInvite.ReleaseContent);
     }
 
     protected override void OnInitComponent()
@@ -224,9 +104,9 @@ class ScreenLayerFriendInvite
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B6;
 
-    B3:
+    B7:
         ScreenManager.ShowBackground(/* … */);
-        TailCall(Sekai.ScreenLayerFriendInvite.Initialize);
+        TailCall(Sekai.ScreenLayerFriendInvite.SetupContent);
 
     B4:
         UnresolvedCall();
@@ -235,43 +115,155 @@ class ScreenLayerFriendInvite
     B5:
         UnresolvedCall();
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B3;
+        if (x0 != 0) goto B7;
 
     B6:
         UnresolvedCall();
     }
 
-    private UniTask SetupContent()
+    private void ReleaseContent()
     {
-        // Async MoveNext: 1884 bytes, 114 blocks, 40 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
-        // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
-        // Async call: Sekai.AssetBundleLoader.GetFullAssetName x1
-        // Async call: Sekai.AssetBundleNames.GetFriendInvitationCampaignContent x1
-        // Async call: Sekai.AssetBundleNames.GetFriendInvitationCampaignPath x1
-        // Async call: Sekai.AssetManager.LoadAssetBundleAsync x1
-        // Async call: Sekai.EndAtNode.UpdateView x1
-        // Async call: Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener x1
-        // Async call: Sekai.FriendInviteMissionSheet.Setup x1
-        // Async call: System.Action..ctor x1
-        // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: UnityEngine.Component.get_gameObject x2
-        // Async call: UnityEngine.Component.get_transform x1
-        // Async call: UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType> x1
-        // Async call: UnityEngine.GameObject.SetActive x2
-        // Async call: UnityEngine.Object.Instantiate<object> x1
-        // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 4, 1920 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B6;
+        goto B10;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B10;
+
+    B6:
+        if (x0 == 0) goto B12;
+        _ = UnityEngine.Component.gameObject;
+        if (w9 != 0) goto B9;
         UnresolvedCall();
 
-    B3:
+    B9:
+        UnityEngine.Object.Destroy(/* … */);
+        UnresolvedCall();
+
+    B10:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B12;
+        AssetManager.Dispose(/* … */);
+        TailCall(Unresolved);
+
+    B12:
+        UnresolvedCall();
+    }
+
+    private void SetupContent()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        return Result();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B5:
+        CP.GameObjectUtility.IsNull<object>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B32;
+        if (x0 == 0) goto B37;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B37;
+        UnityEngine.GameObject.SetActive(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
+        if (x0 == 0) goto B37;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B37;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x8 == 0) goto B37;
+        if (x0 == 0) goto B37;
+        EndAtNode.UpdateView(/* … */);
+        if (x20 == 0) goto B32;
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        AssetBundleNames.GetFriendInvitationCampaignContent(/* … */);
+        CallIndirect(x9);
+        UnresolvedCall();
+        CallIndirect(x8);
+        if (w8 == 0) goto B26;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B27;
+
+    B17:
+        if (x8 == 0) goto B37;
+        System.String.Concat(/* … */);
+        if (x8 == 0) goto B33;
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+
+    B20:
+        if (w8 == 0) goto B35;
+
+    B21:
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+
+    B22:
+        UnresolvedCall();
+
+    B23:
+        if (w8 != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
+        TailCall(CP.LogUtility.LogError);
+
+    B26:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B17;
+
+    B27:
+        _ = UnityEngine.Component.transform;
+        if (w8 != 0) goto B29;
+        UnresolvedCall();
+
+    B29:
+        UnityEngine.Object.Instantiate<object>(/* … */);
+        if (x0 == 0) goto B37;
+        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B37;
+        FriendInviteMissionSheet.Setup(/* … */);
+
+    B32:
+        return;
+
+    B33:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+
+    B34:
+        UnresolvedCall();
+        if (w8 != 0) goto B21;
+
+    B35:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B22;
+        goto B23;
+
+    B37:
+        UnresolvedCall();
     }
 
     private void ShowBackHomeDialog(string title, string body, string okLabel)

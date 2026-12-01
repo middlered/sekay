@@ -18,11 +18,11 @@ class OneWordCategoryVoicePageModel
         MasterDataManager.GetMasterGameCharacter(/* … */);
         if (x0 == 0) goto B5;
         // cmp w8, #1
-        goto B6;
+        goto B16;
 
     B5:
 
-    B6:
+    B16:
         CharacterArchive.Voice.OneWord.OneWordCategoryAllCharacterSortFilterData.LoadFromStorage(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B15;
@@ -31,7 +31,7 @@ class OneWordCategoryVoicePageModel
         if ((w0 & (1UL << 0)) != 0) goto B12;
         if (x8 == 0) goto B15;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterArchive.Voice.OneWord.OneWordCategorySortFilterData>(/* … */);
         if (x21 == 0) goto B15;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
 
@@ -100,7 +100,7 @@ class OneWordCategoryVoicePageModel
 
     B15:
         UnresolvedCall();
-        goto B34;
+        goto B35;
 
     B16:
         UnresolvedCall();
@@ -140,7 +140,7 @@ class OneWordCategoryVoicePageModel
 
     B28:
 
-    B34:
+    B35:
         CallIndirect(x8);
         UnresolvedCall();
         CallConstructor<MasterSystemLive2DModel>(/* … */);
@@ -192,9 +192,7 @@ class OneWordCategoryVoicePageModel
         if (x0 == 0) goto B6;
         _ = MasterCharacterArchiveVoiceModel.AssetName;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<CharacterArchive.Voice.VoiceAssetInfo>(/* … */);
         _ = MasterCharacterArchiveVoiceModel.DisplayPhrase;
         UnresolvedCall();
         CallConstructor<CharacterArchive.Voice.OneWord.VoicePageOneWordCellViewData>(/* … */);
@@ -309,8 +307,8 @@ class OneWordCategoryVoicePageModel
 
     private IReadOnlyList<VoicePageOneWordCellViewData> CreateOneWordCategoryViewDataList(IReadOnlyList<MasterCharacterArchiveVoiceModel> voiceModels, IDictionary<int, MasterSystemLive2D> allSystemLive2Ds)
     {
-        // Generated implementations: 2, 72 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        // Generated implementations: 2, 68 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -321,9 +319,9 @@ class OneWordCategoryVoicePageModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageModel.<>c__DisplayClass52_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
@@ -353,14 +351,7 @@ class OneWordCategoryVoicePageModel
 
     private SortFilterDisplayStatus CreateSortFilterDisplayStatus(List<string> candidates)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B29;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B29:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
+        CallConstructor<CharacterArchive.SortFilterDisplayStatus>(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -368,8 +359,9 @@ class OneWordCategoryVoicePageModel
         if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B16;
-        // cmp w8, #0
+        if (x0 == 0) goto B16;
+        _ = CharacterArchive.Voice.OneWord.OneWordCategorySortFilterData.IsEnabledFilter;
+        CharacterArchive.SortFilterDisplayStatus.SetEnabledFiler(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
@@ -378,7 +370,7 @@ class OneWordCategoryVoicePageModel
         if (x0 == 0) goto B16;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B16;
-        UnresolvedCall();
+        CharacterArchive.SortFilterDisplayStatus.SetSortTypeCandidates(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
@@ -388,6 +380,7 @@ class OneWordCategoryVoicePageModel
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B16;
         // cmp w8, #0
+        CharacterArchive.SortFilterDisplayStatus.SetSortOrder(/* … */);
         return Result();
 
     B16:
@@ -1022,8 +1015,9 @@ class OneWordCategoryVoicePageModel
         if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B11;
-        // cmp w8, #0
+        if (x0 == 0) goto B11;
+        _ = CharacterArchive.Voice.OneWord.OneWordCategorySortFilterData.IsEnabledFilter;
+        CharacterArchive.SortFilterDisplayStatus.SetEnabledFiler(/* … */);
         CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageModel.CreateSortFilteredViewDataList(/* … */);
         UnresolvedCall();
         CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageModel.GetPageCount(/* … */);
@@ -1061,8 +1055,9 @@ class OneWordCategoryVoicePageModel
         if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B16;
-        // cmp w22, #0
+        if (x0 == 0) goto B16;
+        CharacterArchive.Voice.OneWord.OneWordCategorySortFilterData.SetSortOrder(/* … */);
+        CharacterArchive.SortFilterDisplayStatus.SetSortOrder(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
@@ -1106,6 +1101,7 @@ class OneWordCategoryVoicePageModel
         if (x0 == 0) goto B30;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B30;
+        CharacterArchive.SortFilterDisplayStatus.SetSortTypeDropdownIndex(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 

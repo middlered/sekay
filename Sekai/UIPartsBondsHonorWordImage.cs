@@ -87,7 +87,7 @@ class UIPartsBondsHonorWordImage
 
     private IEnumerator LoadHonorBackgroundAsync(HonorSlot honorSlot)
     {
-        // Generated implementations: 7, 1676 bytes total.
+        // Generated implementations: 7, 1684 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

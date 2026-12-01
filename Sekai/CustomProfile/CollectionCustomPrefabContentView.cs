@@ -10,12 +10,11 @@ class CollectionCustomPrefabContentView
 
     public void RefreshAsync(GenerateCollectionData collectionData, MasterResource masterResource, Action<GameObject> onLoadedObject)
     {
-        // Async MoveNext: 2792 bytes, 199 blocks, 68 conditional branches.
+        // Async MoveNext: 2800 bytes, 199 blocks, 68 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x3
-        // Async call: Sekai.AssetBundleLoader.GetFullAssetName x1
         // Async call: Sekai.AssetBundleLoader.LoadResourceAsync<object> x1
         // Async call: Sekai.AssetManager.LoadAssetBundleAsync x1
         // Async call: Sekai.CustomProfile.MasterResource.get_ResourceLoadType x2
@@ -25,7 +24,7 @@ class CollectionCustomPrefabContentView
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x4
         // Async call: UnityEngine.GameObject.get_gameObject x2
-        // Generated implementations: 4, 3204 bytes total.
+        // Generated implementations: 4, 3212 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

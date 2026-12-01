@@ -815,10 +815,10 @@ class MusicScoreMakerUtility
 
     public static MusicScoreData[] SyncBookmarkStatus(MusicScoreData[] dataArray)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B13:
+    B16:
         MusicScoreMaker.OutGame.MusicScoreDataFactory.CreateBookmarkedIdSet(/* … */);
         if (x19 == 0) goto B12;
         // cmp w8, #1

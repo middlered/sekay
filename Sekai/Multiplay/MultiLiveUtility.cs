@@ -3599,7 +3599,7 @@ class MultiLiveUtility
         UnresolvedCall();
     }
 
-    public static ScreenLayerMultiLiveCountDown StartCountDown(int sec, Action OnFinished)
+    public static ScreenLayerMultiLiveCountDown StartCountDown(int sec, Action OnFinished, bool enableFallback = false)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -3616,10 +3616,10 @@ class MultiLiveUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B32;
         _ = CP.Realtime.MultiplayCore<object>.InRoom;
-        if ((w0 & (1UL << 0)) == 0) goto B29;
+        if ((w0 & (1UL << 0)) == 0) goto B75;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B33;
-        if (x22 == 0) goto B9;
+        if (x23 == 0) goto B9;
         // cmp w11, w10
         if (ArmCondition.LO) goto B8;
         // cmp x9, x8
@@ -3659,27 +3659,27 @@ class MultiLiveUtility
 
     B22:
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B27;
-        if ((w24 & (1UL << 0)) != 0) goto B63;
+        if ((w0 & (1UL << 0)) == 0) goto B29;
+        if ((w25 & (1UL << 0)) != 0) goto B72;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         MultiLive.MultiLiveRoomBase.StartCountDownTimer(/* … */);
 
-    B63:
-        if (x21 == 0) goto B37;
+    B72:
+        if (x22 == 0) goto B37;
         ScreenLayerMultiLiveCountDown.StartCountdown(/* … */);
-        if ((w24 & (1UL << 0)) != 0) goto B27;
+        if ((w25 & (1UL << 0)) != 0) goto B29;
         MultiLive.MultiLiveRoomBase.ConsumeMissedCountDownEnd(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B27;
+        if ((w0 & (1UL << 0)) == 0) goto B29;
         ScreenLayerMultiLiveCountDown.OnUpdateCountDownTimer(/* … */);
-
-    B27:
-        return Result();
+        goto B29;
 
     B28:
         _ = MultiLive.MultiLiveRoomBase.IsCustomRoom;
         if ((w0 & (1UL << 0)) == 0) goto B30;
+
+    B75:
 
     B29:
         return Result();
@@ -3741,12 +3741,12 @@ class MultiLiveUtility
         if (w0 == 0) goto B58;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B57;
+        if (w8 != 0) goto B76;
         UnresolvedCall();
 
-    B57:
+    B76:
         CP.LogUtility.LogException(/* … */);
-        return Result();
+        goto B29;
 
     B58:
         UnresolvedCall();

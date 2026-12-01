@@ -141,8 +141,13 @@ class ContentListSelector
         CallConstructor<Mysekai.ContentList.ContentListSelector.<>c__DisplayClass22_0<object>>(/* … */);
         if (x20 == 0) goto B8;
 
-    B3:
-        System.Linq.Enumerable.OfType<__Il2CppFullySharedGenericType>(/* … */);
+    B9:
+        if (x8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        if (x22 == 0) goto B13;
+        System.Linq.Enumerable.OfTypeIterator<__Il2CppFullySharedGenericType>(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -160,9 +165,14 @@ class ContentListSelector
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Mysekai.ContentList.ContentListSelector.<>c__DisplayClass22_0<object>>(/* … */);
-        if (x20 != 0) goto B3;
+        if (x20 != 0) goto B9;
 
     B8:
+        UnresolvedCall();
+
+    B13:
+        UnresolvedCall();
+        System.Linq.Error.ArgumentNull(/* … */);
         UnresolvedCall();
     }
 

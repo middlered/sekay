@@ -1040,6 +1040,7 @@ class CardListFilterDialog
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -1059,29 +1060,43 @@ class CardListFilterDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B38;
         MasterDataManager.GetMasterEventDeckBonuses(/* … */);
-        if (w8 != 0) goto B40;
+        if (w8 != 0) goto B46;
         UnresolvedCall();
 
-    B40:
-        if (x1 != 0) goto B43;
-        if (w9 != 0) goto B42;
+    B46:
+        if (x21 != 0) goto B48;
+        if (w9 != 0) goto B47;
         UnresolvedCall();
 
-    B42:
+    B47:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B43:
+    B48:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Distinct<__Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B38;
-        if (x21 == 0) goto B38;
-        if (x8 == 0) goto B25;
-        if ((w8 & (1UL << 0)) == 0) goto B26;
+        System.Linq.Enumerable.Take<__Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B38;
+        // cmp x8, #1
+        if (ArmCondition.NE) goto B51;
+        // cmp w9, #0
+        goto B52;
 
-    B16:
+    B51:
+
+    B52:
+        if (x10 == 0) goto B38;
+        if (x21 == 0) goto B38;
+        if ((w9 & (1UL << 0)) == 0) goto B56;
+        if (x8 != 0) goto B15;
+
+    B55:
+        UnresolvedCall();
+
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B26;
         if (w8 == 0) goto B27;
 
     B17:
@@ -1103,9 +1118,10 @@ class CardListFilterDialog
         if (x21 != 0) goto B32;
         goto B38;
 
-    B25:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+    B56:
+        if (x8 == 0) goto B60;
+        if (x8 != 0) goto B15;
+        goto B55;
 
     B26:
         UnresolvedCall();
@@ -1143,10 +1159,12 @@ class CardListFilterDialog
         if (x0 == 0) goto B38;
         UnresolvedCall();
         if (x8 == 0) goto B38;
-        CardListFilterDialog.UpdateList(/* … */);
-        return;
+        TailCall(Sekai.CardListFilterDialog.UpdateList);
 
     B38:
+        UnresolvedCall();
+
+    B60:
         UnresolvedCall();
     }
 

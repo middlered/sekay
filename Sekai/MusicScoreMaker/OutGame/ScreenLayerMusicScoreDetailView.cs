@@ -10,8 +10,10 @@ class ScreenLayerMusicScoreDetailView
 
     public void Dispose()
     {
+        if (x20 == 0) goto B3;
         if (x0 == 0) goto B3;
-        MusicScoreMaker.OutGame.MusicScoreDetailInfoView.Dispose(/* … */);
+        MusicScoreMaker.OutGame.MusicScoreTagsView.Dispose(/* … */);
+        UnresolvedCall();
         if (x19 == 0) goto B3;
         Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
         if (x0 == 0) goto B3;
@@ -26,18 +28,21 @@ class ScreenLayerMusicScoreDetailView
 
     public void InitializeInAnimation()
     {
-        if (x0 == 0) goto B10;
-        TailCall(Sekai.MusicScoreMaker.OutGame.MusicScoreDetailInfoView.InitializeInAnimation);
+        if (x19 == 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
 
-    B10:
+    B14:
+        TailCall(Sekai.Extensions.AnimatorExtensions.InitializeState);
+
+    B15:
         UnresolvedCall();
     }
 
     public UniTask PlayInAnimationAsync(CancellationToken ct)
     {
-        // Async MoveNext: 960 bytes, 60 blocks, 25 conditional branches.
-        // Async call: Sekai.MusicScoreMaker.OutGame.MusicScoreDetailInfoView.PlayInAnimationAsync x1
-        // Generated implementations: 2, 972 bytes total.
+        // Async MoveNext: 1096 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1108 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -65,8 +70,11 @@ class ScreenLayerMusicScoreDetailView
     {
         UnresolvedCall();
         if (x8 == 0) goto B5;
-        if (x0 == 0) goto B5;
-        MusicScoreMaker.OutGame.MusicScoreDetailInfoView.Setup(/* … */);
+        if (x22 == 0) goto B5;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x9 == 0) goto B5;
+        if (x9 == 0) goto B5;
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         TailCall(Sekai.MusicScoreMaker.OutGame.MusicScorePreviewInfoView.Setup);

@@ -106,7 +106,7 @@ class OutGameEventDispatcher
         UnresolvedCall();
     }
 
-    void Sekai_OutGameEventDispatcher__Clear___Il2CppFullySharedGenericType_ (Sekai_OutGameEventDispatcher_o* __this, const MethodInfo_46C1078* method) // Native signature
+    void Sekai_OutGameEventDispatcher__Clear___Il2CppFullySharedGenericType_ (Sekai_OutGameEventDispatcher_o* __this, const MethodInfo_46CB6B4* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();

@@ -48,8 +48,12 @@ class ScreenLayerMusicScoreDetailPresenter
     public void InitializeInAnimation()
     {
         if (x8 == 0) goto B3;
-        if (x0 == 0) goto B3;
-        TailCall(Sekai.MusicScoreMaker.OutGame.MusicScoreDetailInfoView.InitializeInAnimation);
+        if (x19 == 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        TailCall(Sekai.Extensions.AnimatorExtensions.InitializeState);
 
     B3:
         UnresolvedCall();

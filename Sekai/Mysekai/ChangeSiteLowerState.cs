@@ -60,9 +60,8 @@ class ChangeSiteLowerState
 
     private UniTask FloorEnterAsync(CancellationToken ct)
     {
-        // Async MoveNext: 8008 bytes, 517 blocks, 209 conditional branches.
+        // Async MoveNext: 7920 bytes, 512 blocks, 208 conditional branches.
         // Async call: CP.GameObjectUtility.IsNull<object> x1
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x2
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCancel x1
         // Async call: Sekai.Mysekai.NPCAvatarModel.get_CurrentSiteType x1
@@ -79,10 +78,9 @@ class ChangeSiteLowerState
         // Async call: Sekai.Mysekai.RoomController.OpenDoorAsync x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x2
-        // Async call: Sekai.SoundManager.PlaySE x1
         // Async call: UnityEngine.Transform.get_forward x1
         // Async call: UnityEngine.Transform.get_position x1
-        // Generated implementations: 2, 8020 bytes total.
+        // Generated implementations: 2, 7932 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -97,12 +95,10 @@ class ChangeSiteLowerState
 
     private UniTask FloorExitAsync(CancellationToken ct)
     {
-        // Async MoveNext: 2436 bytes, 171 blocks, 63 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async MoveNext: 2276 bytes, 158 blocks, 59 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x2
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCancel x1
         // Async call: Sekai.Mysekai.MysekaiUtility.GetRotateTime x1
-        // Async call: Sekai.Mysekai.NPCAvatarModel.get_CurrentSiteType x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.DoLookAtAsync x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.PlayAnimation x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetEnableTransformView x1
@@ -111,10 +107,9 @@ class ChangeSiteLowerState
         // Async call: Sekai.Mysekai.RoomController.CloseDoorAsync x1
         // Async call: Sekai.Mysekai.RoomController.OpenDoorAsync x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
-        // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x2
-        // Async call: Sekai.SoundManager.PlaySE x1
+        // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: UnityEngine.Transform.get_forward x1
-        // Generated implementations: 2, 2448 bytes total.
+        // Generated implementations: 2, 2288 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

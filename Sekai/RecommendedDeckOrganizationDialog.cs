@@ -10,14 +10,19 @@ class RecommendedDeckOrganizationDialog
 
     protected override void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         DialogBase.Awake(/* … */);
-        RecommendedDeckOrganizationDialog.Initialize(/* … */);
+        _ = EventUtility.ExistsDisplayableEvent;
+        if (w0 == 0) goto B10;
+        if (x0 == 0) goto B5;
+        UI.CustomIndexToggleGroup.EnableToggle(/* … */);
+
+    B10:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B5;
@@ -120,50 +125,12 @@ class RecommendedDeckOrganizationDialog
 
     private void Initialize()
     {
-        // Generated implementations: 1, 24 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
         _ = EventUtility.ExistsDisplayableEvent;
-        if (w0 == 0) goto B14;
+        if (w0 == 0) goto B22;
         if (x0 == 0) goto B15;
-        UI.CustomIndexToggleGroup.EnableToggle(/* … */);
-        EventUtility.GetDisplayableMasterEvent(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x20 == 0) goto B15;
-        if (x0 == 0) goto B15;
-        MasterDataManager.GetMasterEventDeckBonusList(/* … */);
-        UnresolvedCall();
-        if (w8 == 0) goto B17;
-        if (x1 != 0) goto B19;
-        goto B10;
+        TailCall(Sekai.UI.CustomIndexToggleGroup.EnableToggle);
 
-    B17:
-        UnresolvedCall();
-        if (x1 != 0) goto B19;
-
-    B10:
-        if (w9 != 0) goto B18;
-        UnresolvedCall();
-
-    B18:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B19:
-        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.Distinct<__Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.First<__Il2CppFullySharedGenericType>(/* … */);
-
-    B14:
+    B22:
         return;
 
     B15:

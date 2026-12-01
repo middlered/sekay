@@ -95,7 +95,7 @@ class ScreenLayerScenario
 
     private IEnumerator CollectBackgroundMovieBundleNames(ScenarioSceneData scenario, List<string> movieBundleNames)
     {
-        // Generated implementations: 9, 2868 bytes total.
+        // Generated implementations: 9, 2876 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -221,7 +221,7 @@ class ScreenLayerScenario
 
     private IEnumerator LoadScenarioSceneDataAsync()
     {
-        // Generated implementations: 10, 8352 bytes total.
+        // Generated implementations: 10, 8360 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

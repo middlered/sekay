@@ -11,7 +11,7 @@ class TopState
 
     public void OnEnter()
     {
-        // Generated implementations: 3, 1028 bytes total.
+        // Generated implementations: 3, 1248 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -151,11 +151,9 @@ class TopState
         if (x0 == 0) goto B48;
         ScreenLayerHeader.SetScreenSubName(/* … */);
         if (x8 == 0) goto B48;
-        if (x0 == 0) goto B48;
-        _ = RankLive.Matching.ScreenLayerRankLiveMatching.ScreenViewData.IsValidSeason;
-        if (w0 == 0) goto B17;
         if (x8 == 0) goto B48;
-        if (x8 == 0) goto B48;
+        if (x0 == 0) goto B17;
+        if (x8 == 0) goto B17;
         RankMatchUtility.GetEventState(/* … */);
         // cmp w0, #1
         if (ArmCondition.NE) goto B17;
@@ -193,7 +191,7 @@ class TopState
         UnresolvedCall();
         if (x26 == 0) goto B48;
         UnresolvedCall();
-        if (x22 == 0) goto B48;
+        if (x20 == 0) goto B48;
         if (x0 == 0) goto B33;
         UnresolvedCall();
         if (x0 == 0) goto B50;
@@ -230,8 +228,9 @@ class TopState
         if (ArmCondition.EQ) goto B49;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x20 == 0) goto B48;
-        RankLive.Matching.TopView.SetNextPeriodText(/* … */);
+        if (x23 == 0) goto B48;
+        if (x0 == 0) goto B48;
+        UI.CustomTextMesh.SetText(/* … */);
 
     B47:
         return Result();

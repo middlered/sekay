@@ -121,7 +121,7 @@ class MobAvatar
 
     public void ChangeDirection(Vector3 target)
     {
-        TailCall(Sekai.Core.Streaming.MobAvatar.ChangeState);
+        return;
     }
 
     private void ChangeMaterial()
@@ -352,7 +352,7 @@ class MobAvatar
         TailJumpIndirect(x3);
     }
 
-    public void ChangeState(MobStateType nextStateType, bool forceChange = false)
+    public void ChangeState(MobStateType nextStateType)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -372,11 +372,8 @@ class MobAvatar
         if (w0 == 0) goto B33;
         if (x0 == 0) goto B25;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if ((w21 & (1UL << 0)) != 0) goto B7;
         // cmp x8, x9
         if (ArmCondition.EQ) goto B9;
-
-    B7:
         if (x0 == 0) goto B25;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         Core.Streaming.MobAvatar.ChangeState(/* … */);

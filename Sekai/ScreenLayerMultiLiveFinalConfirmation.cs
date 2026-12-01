@@ -3052,7 +3052,7 @@ class ScreenLayerMultiLiveFinalConfirmation
 
     B3:
         if (x0 == 0) goto B8;
-        TailCall(Sekai.ScreenLayerMultiLiveCountDown.SetTimeDisplay);
+        TailCall(Sekai.ScreenLayerMultiLiveCountDown.OnUpdateCountDownTimer);
 
     B5:
         UnresolvedCall();

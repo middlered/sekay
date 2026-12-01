@@ -816,17 +816,21 @@ class Live2DModel
         System.String.Concat(/* … */);
         if (x25 == 0) goto B40;
         if (x0 == 0) goto B40;
-        AssetBundleLoader.ExistsAsset(/* … */);
-        if (w0 == 0) goto B10;
+        CallIndirect(x9);
+        if (w0 == 0) goto B46;
         if (x24 == 0) goto B40;
         UnresolvedCall();
         CallIndirect(x8);
         if (x25 == 0) goto B40;
         UnresolvedCall();
         CallIndirect(x8);
+        if (w8 != 0) goto B11;
+        goto B14;
 
-    B10:
+    B46:
         if (w8 == 0) goto B14;
+
+    B11:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B15;
 

@@ -176,7 +176,7 @@ class EventUtility
     public static ValueTuple<bool, MasterReleaseCondition> CheckEventRelatedMusicInformationReleased(int eventId, int musicId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -185,9 +185,9 @@ class EventUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B15:
+    B16:
         UnresolvedCall();
-        CallConstructor<EventUtility.<>c__DisplayClass95_0>(/* … */);
+        CallConstructor<EventUtility.<>c__DisplayClass97_0>(/* … */);
         if (x21 == 0) goto B12;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
@@ -1695,7 +1695,7 @@ class EventUtility
     public static List<int> GetEventBonusCardIds(int eventId, List<MasterCard> masterCards, int memberCountLimit, int deckId)
     {
         // Generated implementations: 8, 1212 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B78;
+        if ((w8 & (1UL << 0)) != 0) goto B79;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1723,9 +1723,9 @@ class EventUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B78:
+    B79:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<EventUtility.<>c__DisplayClass115_0>(/* … */);
         if (x21 == 0) goto B46;
         UnresolvedCall();
         DeckCardOrderLocalSettings.LoadFromStorage(/* … */);
@@ -1850,6 +1850,269 @@ class EventUtility
         TailCall(System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>);
 
     B46:
+        UnresolvedCall();
+    }
+
+    public static EventUtility.EventBonusTargets GetEventBonusTargets(MasterEvent masterEvent)
+    {
+        // Generated implementations: 2, 612 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x22 == 0) goto B69;
+        if (x0 == 0) goto B69;
+        MasterDataManager.GetMasterEventDeckBonusList(/* … */);
+        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 == 0) goto B16;
+        if (x8 == 0) goto B42;
+        if ((w8 & (1UL << 0)) == 0) goto B43;
+
+    B7:
+        if (w8 == 0) goto B44;
+
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+
+    B9:
+        UnresolvedCall();
+
+    B10:
+        if (x8 == 0) goto B46;
+        if ((w8 & (1UL << 0)) == 0) goto B47;
+
+    B12:
+        if (w8 == 0) goto B48;
+
+    B13:
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+
+    B14:
+        UnresolvedCall();
+
+    B15:
+        goto B63;
+
+    B16:
+        if (x22 == 0) goto B69;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B18:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B38;
+        if ((w9 & (1UL << 0)) != 0) goto B22;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B23;
+        goto B24;
+
+    B22:
+        if ((w9 & (1UL << 0)) != 0) goto B24;
+
+    B23:
+        UnresolvedCall();
+
+    B24:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x22 == 0) goto B64;
+        if (w8 == 0) goto B31;
+        // cmp w8, #6
+        if (ArmCondition.EQ) goto B31;
+        if (x21 == 0) goto B66;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B31;
+        if (x19 == 0) goto B70;
+        UnresolvedCall();
+
+    B31:
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B18;
+        _ = MasterEventDeckBonus.CharacterId;
+        if (x20 == 0) goto B65;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B37;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        _ = MasterEventDeckBonus.CharacterId;
+        if (x23 == 0) goto B68;
+        MasterDataManager.GetMasterGameCharacter(/* … */);
+        if (x0 == 0) goto B67;
+        _ = MasterEventDeckBonus.Unit;
+        // cmp w23, w0
+        if (ArmCondition.NE) goto B18;
+
+    B37:
+        _ = MasterEventDeckBonus.CharacterId;
+        _ = MasterEventDeckBonus.Unit;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        goto B18;
+
+    B38:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B39:
+        if (w8 == 0) goto B50;
+        if (x21 != 0) goto B54;
+        goto B51;
+
+    B42:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+
+    B43:
+        UnresolvedCall();
+        if (w8 != 0) goto B8;
+
+    B44:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B9;
+        goto B10;
+
+    B46:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+
+    B47:
+        UnresolvedCall();
+        if (w8 != 0) goto B13;
+
+    B48:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        goto B15;
+
+    B50:
+        UnresolvedCall();
+        if (x21 != 0) goto B54;
+
+    B51:
+        if (w9 != 0) goto B53;
+        UnresolvedCall();
+
+    B53:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B54:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B57;
+        if (x20 != 0) goto B61;
+        goto B58;
+
+    B57:
+        UnresolvedCall();
+        if (x20 != 0) goto B61;
+
+    B58:
+        if (w9 != 0) goto B60;
+        UnresolvedCall();
+
+    B60:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B61:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (x19 == 0) goto B69;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
+
+    B63:
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+
+    B64:
+        UnresolvedCall();
+        goto B71;
+
+    B65:
+        UnresolvedCall();
+        goto B71;
+
+    B66:
+        UnresolvedCall();
+        goto B71;
+
+    B67:
+        UnresolvedCall();
+        goto B71;
+
+    B68:
+        UnresolvedCall();
+        goto B71;
+
+    B69:
+        UnresolvedCall();
+
+    B70:
+        UnresolvedCall();
+
+    B71:
+        goto B88;
+        goto B88;
+        goto B88;
+        goto B88;
+        goto B88;
+        goto B88;
+        goto B88;
+        goto B88;
+        goto B88;
+        goto B88;
+        goto B88;
+        goto B88;
+        goto B88;
+        goto B88;
+        goto B88;
+        goto B88;
+        goto B88;
+
+    B88:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B91;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x21 == 0) goto B39;
+        UnresolvedCall();
+
+    B91:
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
     }
 
@@ -3174,16 +3437,16 @@ class EventUtility
     public static float GetMasterRankEventBonus(UserCard userCard, MasterCard masterCard)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<EventUtility.<>c__DisplayClass91_0>(/* … */);
+        CallConstructor<EventUtility.<>c__DisplayClass93_0>(/* … */);
         if (x20 == 0) goto B9;
         UnresolvedCall();
         if (x8 == 0) goto B8;
@@ -3641,7 +3904,7 @@ class EventUtility
     public static Nullable<int> GetOwnCheerfulCarnivalTeamId(MasterEvent masterEvent)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3650,9 +3913,9 @@ class EventUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<EventUtility.<>c__DisplayClass37_0>(/* … */);
         if (x20 == 0) goto B10;
         UnresolvedCall();
         if (x8 == 0) goto B9;
@@ -3886,7 +4149,7 @@ class EventUtility
 
     public static Texture2D GetTeamFlagTexture(int eventId, int teamId, out AssetLoader assetLoader)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3896,9 +4159,9 @@ class EventUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B18:
+    B19:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<EventUtility.<>c__DisplayClass15_0>(/* … */);
         if (x22 == 0) goto B12;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
@@ -3957,16 +4220,16 @@ class EventUtility
     public static string GetTeamFlagTextureName(int eventId, int teamId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<EventUtility.<>c__DisplayClass17_0>(/* … */);
         if (x20 == 0) goto B7;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B7;
@@ -4427,7 +4690,7 @@ class EventUtility
     public static bool IsAvailableTeamChange(MasterEvent masterEvent)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B35;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4438,9 +4701,9 @@ class EventUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B35:
+    B36:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<EventUtility.<>c__DisplayClass44_0>(/* … */);
         if (x20 == 0) goto B27;
         UnresolvedCall();
         EventUtility.TryGetCheerfulCarnivalSummaryFrom(/* … */);
@@ -4552,7 +4815,7 @@ class EventUtility
     public static bool IsParticipatedCheerfulCarnival(MasterEvent eventData)
     {
         // Generated implementations: 2, 96 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4563,9 +4826,9 @@ class EventUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B20:
+    B21:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<EventUtility.<>c__DisplayClass36_0>(/* … */);
         if (x19 == 0) goto B15;
         UnresolvedCall();
         if (x8 == 0) goto B14;
@@ -4757,15 +5020,15 @@ class EventUtility
     private static void OnDownloadError(AssetBundleManager.DownloadInfo downloadInfo, Object holdObject)
     {
         // Generated implementations: 1, 140 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<EventUtility.<>c__DisplayClass108_0>(/* … */);
         if (x21 == 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -4843,16 +5106,16 @@ class EventUtility
     public static void PlayCheerfulCarnivalTutorialStory(Action onStart, Action onFinished)
     {
         // Generated implementations: 1, 164 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<EventUtility.<>c__DisplayClass84_0>(/* … */);
+        CallConstructor<EventUtility.<>c__DisplayClass85_0>(/* … */);
         if (x21 == 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -4871,7 +5134,7 @@ class EventUtility
     public static void PlayCheerfulCarnivalTutorialStoryIfUnread(Object lockScreen, Action onFinishStory, Action onFinishedTransition, bool playOnFinishededAreaBgm, BehaviourType behaviourType)
     {
         // Generated implementations: 3, 1176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4879,9 +5142,9 @@ class EventUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
+    B26:
         UnresolvedCall();
-        CallConstructor<EventUtility.<>c__DisplayClass83_0>(/* … */);
+        CallConstructor<EventUtility.<>c__DisplayClass84_0>(/* … */);
         if (x19 == 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
@@ -5008,13 +5271,13 @@ class EventUtility
         // Async call: Sekai.EventUtility.GetCheerfulCarnivalMinimumRequiredBundleNamesFrom x1
         // Async call: Sekai.EventUtility.IsCheerfulCarnival x1
         // Async call: Sekai.EventUtility.IsPlayableEvent x1
-        // Async call: Sekai.EventUtility.<>c__DisplayClass12_0..ctor x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
         // Generated implementations: 4, 1784 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
@@ -5110,7 +5373,7 @@ class EventUtility
     public static void ShowNotEnoughClearUserDialog(Action onOk)
     {
         // Generated implementations: 1, 12 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5120,9 +5383,9 @@ class EventUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<EventUtility.<>c__DisplayClass80_0>(/* … */);
+        CallConstructor<EventUtility.<>c__DisplayClass81_0>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
         if (w8 != 0) goto B9;
@@ -5143,7 +5406,7 @@ class EventUtility
     public static void ShowNotPlayableEventDialog(Action onOk)
     {
         // Generated implementations: 1, 12 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5153,9 +5416,9 @@ class EventUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<EventUtility.<>c__DisplayClass74_0>(/* … */);
+        CallConstructor<EventUtility.<>c__DisplayClass75_0>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
         if (w8 != 0) goto B9;
@@ -5176,7 +5439,7 @@ class EventUtility
     public static void ShowRetryLiveDialog(Action onOk, Action onCancel)
     {
         // Generated implementations: 2, 24 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5188,9 +5451,9 @@ class EventUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<EventUtility.<>c__DisplayClass73_0>(/* … */);
+        CallConstructor<EventUtility.<>c__DisplayClass74_0>(/* … */);
         if (x21 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
@@ -5214,7 +5477,7 @@ class EventUtility
     public static void ShowStartCheerfulCarnivalAnnounceDialog(Action onOk)
     {
         // Generated implementations: 1, 12 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5224,9 +5487,9 @@ class EventUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<EventUtility.<>c__DisplayClass75_0>(/* … */);
+        CallConstructor<EventUtility.<>c__DisplayClass76_0>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
         if (w8 != 0) goto B9;
@@ -5254,11 +5517,11 @@ class EventUtility
         // Async call: Sekai.AssetBundleManager.CheckNeedsDownload x1
         // Async call: Sekai.AssetManager.DownloadAssetBundle x1
         // Async call: Sekai.EventUtility.GetTutorialSlideBundleName x1
-        // Async call: Sekai.EventUtility.<>c__DisplayClass59_0..ctor x1
         // Async call: Sekai.MasterDataManager.GetMasterRuleSlideByType x1
         // Async call: Sekai.TutorialUtility.ShowTutorialSlide x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
         // Async call: System.String.Concat x1
         // Generated implementations: 4, 1648 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
@@ -5279,7 +5542,7 @@ class EventUtility
     public static void ShowWarningCheatUserDialog(Action onOk)
     {
         // Generated implementations: 1, 12 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5289,9 +5552,9 @@ class EventUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<EventUtility.<>c__DisplayClass76_0>(/* … */);
+        CallConstructor<EventUtility.<>c__DisplayClass77_0>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
         if (w8 != 0) goto B9;
@@ -5312,7 +5575,7 @@ class EventUtility
     public static void ShowWarningNuisanceUserDialog(Action onOk)
     {
         // Generated implementations: 1, 12 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5322,9 +5585,9 @@ class EventUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<EventUtility.<>c__DisplayClass79_0>(/* … */);
+        CallConstructor<EventUtility.<>c__DisplayClass80_0>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
         if (w8 != 0) goto B9;
@@ -5345,7 +5608,7 @@ class EventUtility
     public static void ShowWarningOtherCheatUserDialog(Action onOk)
     {
         // Generated implementations: 1, 12 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5355,9 +5618,9 @@ class EventUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<EventUtility.<>c__DisplayClass81_0>(/* … */);
+        CallConstructor<EventUtility.<>c__DisplayClass82_0>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
         if (w8 != 0) goto B9;
@@ -5378,7 +5641,7 @@ class EventUtility
     public static void ShowWarningRankMatchCheatUserDialog(Action onOk)
     {
         // Generated implementations: 1, 12 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5388,9 +5651,9 @@ class EventUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<EventUtility.<>c__DisplayClass77_0>(/* … */);
+        CallConstructor<EventUtility.<>c__DisplayClass78_0>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
         if (w8 != 0) goto B9;
@@ -5411,7 +5674,7 @@ class EventUtility
     public static void ShowWarningRankMatchDialog(RankLiveLocalCache.ReportType reportType, Action onOk)
     {
         // Generated implementations: 1, 12 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5420,9 +5683,9 @@ class EventUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<EventUtility.<>c__DisplayClass78_0>(/* … */);
+        CallConstructor<EventUtility.<>c__DisplayClass79_0>(/* … */);
         if (x21 == 0) goto B7;
         UnresolvedCall();
         if (w8 != 0) goto B9;
@@ -5656,7 +5919,7 @@ class EventUtility
     public static bool TryGetCheerfulCarnivalOpponentTeamsInSession(out List<MasterCheerfulCarnivalTeam> opponentTeams)
     {
         // Generated implementations: 2, 96 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5669,9 +5932,9 @@ class EventUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B18:
+    B19:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<EventUtility.<>c__DisplayClass40_0>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -5742,7 +6005,7 @@ class EventUtility
     public static bool TryGetCheerfulCarnivalOwnTeamInSession(out MasterCheerfulCarnivalTeam team)
     {
         // Generated implementations: 2, 96 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5752,9 +6015,9 @@ class EventUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B17:
+    B18:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<EventUtility.<>c__DisplayClass38_0>(/* … */);
         UnresolvedCall();
         EventUtility.GetMasterEventInSession(/* … */);
         if (x20 == 0) goto B13;

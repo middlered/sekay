@@ -10,8 +10,8 @@ class MyRoomToHomeActionState
 
     private UniTask AutoMoveEntrance(ChangeSiteEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 4056 bytes, 283 blocks, 106 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
+        // Async MoveNext: 3980 bytes, 280 blocks, 105 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -26,7 +26,6 @@ class MyRoomToHomeActionState
         // Async call: Sekai.Mysekai.Site.SiteManager.GetCurrentSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: Sekai.Scripts.Mysekai.Site.DoorTransitionerManager.Init x1
-        // Async call: Sekai.SoundManager.PlaySEOneShot x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
@@ -36,7 +35,7 @@ class MyRoomToHomeActionState
         // Async call: UnityEngine.Transform.get_forward x1
         // Async call: UnityEngine.Transform.get_position x1
         // Async call: UnityEngine.Transform.set_rotation x1
-        // Generated implementations: 3, 4112 bytes total.
+        // Generated implementations: 3, 4036 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -75,14 +74,7 @@ class MyRoomToHomeActionState
         if (x0 == 0) goto B36;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B36;
-        if ((w8 & (1UL << 0)) != 0) goto B43;
-        UnresolvedCall();
-
-    B43:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        Mysekai.SiteEnvironmentManager.CrossFade(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         return;
 
@@ -104,7 +96,7 @@ class MyRoomToHomeActionState
         UnresolvedCall();
 
     B18:
-        goto B44;
+        goto B47;
 
     B19:
         if (x8 == 0) goto B32;
@@ -125,7 +117,7 @@ class MyRoomToHomeActionState
 
     B26:
 
-    B44:
+    B47:
         TailCall(CP.LogUtility.LogError);
 
     B28:

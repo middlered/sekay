@@ -474,7 +474,7 @@ class AssetBundleUtility
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_AssetBundleUtility__LoadAsset_object_ (System_String_o* bundleName, System_String_o* resourceName, bool disposeAssetBundle, const MethodInfo_4648A4C* method) // Native signature
+    Il2CppObject* Sekai_AssetBundleUtility__LoadAsset_object_ (System_String_o* bundleName, System_String_o* resourceName, bool disposeAssetBundle, const MethodInfo_4653074* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -500,7 +500,7 @@ class AssetBundleUtility
         UnresolvedCall();
     }
 
-    System_Object_array* Sekai_AssetBundleUtility__LoadAsset_object_ (System_String_o* bundleName, System_String_array* resourceNames, const MethodInfo_46488D0* method) // Native signature
+    System_Object_array* Sekai_AssetBundleUtility__LoadAsset_object_ (System_String_o* bundleName, System_String_array* resourceNames, const MethodInfo_4652EF8* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -625,31 +625,14 @@ class AssetBundleUtility
         if (x0 == 0) goto B15;
         AssetManager.LoadAssetBundle(/* … */);
         if (x0 == 0) goto B15;
-        if (x8 == 0) goto B19;
-        // cmp w8, #2
-        if (ArmCondition.NE) goto B12;
-
-    B7:
-        if (x8 == 0) goto B15;
-        if (x0 == 0) goto B15;
-        UnityEngine.AssetBundle.LoadAllAssets<object>(/* … */);
-        if (w20 != 0) goto B20;
-
-    B18:
-        return Result();
-
-    B19:
         UnresolvedCall();
-        // cmp w8, #2
-        if (ArmCondition.EQ) goto B7;
-
-    B12:
-        if (w20 == 0) goto B18;
-
-    B20:
+        CallIndirect(x8);
+        if (w20 == 0) goto B24;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;
         AssetManager.DisposeImmediate(/* … */);
+
+    B24:
         return Result();
 
     B15:
@@ -692,7 +675,7 @@ class AssetBundleUtility
         if (x0 == 0) goto B8;
         AssetManager.LoadAssetBundle(/* … */);
         if (x0 == 0) goto B8;
-        AssetBundleLoader.ExistsAsset(/* … */);
+        CallIndirect(x9);
         UnresolvedCall();
         // cmp w24, #0
         CallIndirect(x8);

@@ -154,11 +154,10 @@ class TopController
 
     private UniTask RefreshAsyncInternal(MasterEvent eventData, string rankingText)
     {
-        // Async MoveNext: 3408 bytes, 226 blocks, 70 conditional branches.
+        // Async MoveNext: 3416 bytes, 226 blocks, 70 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
-        // Async call: Sekai.AssetBundleLoader.ExistsAsset x1
         // Async call: Sekai.AssetBundleNames.GetEventLogoBundleName x1
         // Async call: Sekai.AssetBundleNames.GetEventScreenBundleName x1
         // Async call: Sekai.AssetManager.LoadAssetBundle x2
@@ -191,7 +190,7 @@ class TopController
         // Async call: UnityEngine.Transform.set_localScale x1
         // Async call: UnityEngine.UI.Graphic.get_rectTransform x1
         // Async call: UnityEngine.UI.RawImage.set_texture x2
-        // Generated implementations: 4, 3620 bytes total.
+        // Generated implementations: 4, 3628 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

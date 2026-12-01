@@ -1297,17 +1297,38 @@ class StreamingLiveUtility
 
     public static NoticeGroup.StageState GetStageState()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B32;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B41;
+        if ((w8 & (1UL << 0)) == 0) goto B42;
 
-    B32:
-        _ = StreamingLive.LobbyMultiplayController.Exsits;
+    B38:
+        _ = StreamingLive.LobbyMultiplayController.Instance;
+        if (w9 == 0) goto B43;
+
+    B39:
+        UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B18;
+        goto B44;
+
+    B41:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B38;
+
+    B42:
+        UnresolvedCall();
+        _ = StreamingLive.LobbyMultiplayController.Instance;
+        if (w9 != 0) goto B39;
+
+    B43:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B18;
+
+    B44:
         _ = StreamingLive.LobbyMultiplayController.Instance;
         if (w8 == 0) goto B13;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B14;
-        goto B18;
+        if ((w0 & (1UL << 0)) != 0) goto B18;
+        goto B14;
 
     B13:
         UnresolvedCall();
@@ -1649,14 +1670,35 @@ class StreamingLiveUtility
 
     public static bool IsActiveLobbyEntranceView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B73;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B84;
+        if ((w8 & (1UL << 0)) == 0) goto B85;
 
-    B73:
-        _ = StreamingLive.LobbyMultiplayController.Exsits;
+    B81:
+        _ = StreamingLive.LobbyMultiplayController.Instance;
+        if (w9 == 0) goto B86;
+
+    B82:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B87;
+        goto B25;
+
+    B84:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B81;
+
+    B85:
+        UnresolvedCall();
+        _ = StreamingLive.LobbyMultiplayController.Instance;
+        if (w9 != 0) goto B82;
+
+    B86:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B25;
+
+    B87:
         _ = StreamingLive.LobbyMultiplayController.Instance;
         if (w8 == 0) goto B13;
         UnityEngine.Object.op_Equality(/* … */);
@@ -1675,8 +1717,15 @@ class StreamingLiveUtility
         if ((w0 & (1UL << 0)) != 0) goto B77;
         if (x8 == 0) goto B28;
         if (x8 == 0) goto B25;
-        _ = StreamingLive.LobbyMultiplayController.Room;
-        if (x0 == 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B90;
+        UnresolvedCall();
+
+    B90:
+        if (x8 == 0) goto B28;
+        // cmp w12, w11
+        if (ArmCondition.LO) goto B28;
+        // cmp x10, x9
+        if (ArmCondition.NE) goto B28;
         // cmn w8, #5
         if (ArmCondition.HS) goto B77;
 

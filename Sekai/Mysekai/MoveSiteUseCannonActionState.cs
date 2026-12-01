@@ -41,14 +41,7 @@ class MoveSiteUseCannonActionState
         if (x8 == 0) goto B40;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B40;
-        if ((w8 & (1UL << 0)) != 0) goto B49;
-        UnresolvedCall();
-
-    B49:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        Mysekai.SiteEnvironmentManager.CrossFade(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         return;
 
@@ -70,7 +63,7 @@ class MoveSiteUseCannonActionState
         UnresolvedCall();
 
     B22:
-        goto B50;
+        goto B53;
 
     B23:
         if (x8 == 0) goto B36;
@@ -91,7 +84,7 @@ class MoveSiteUseCannonActionState
 
     B30:
 
-    B50:
+    B53:
         TailCall(CP.LogUtility.LogError);
 
     B32:

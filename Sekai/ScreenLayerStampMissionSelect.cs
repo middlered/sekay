@@ -358,10 +358,9 @@ class ScreenLayerStampMissionSelect
 
     protected override void OnInitComponent()
     {
-        // Async MoveNext: 2784 bytes, 166 blocks, 55 conditional branches.
+        // Async MoveNext: 2792 bytes, 166 blocks, 55 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
-        // Async call: Sekai.AssetBundleLoader.GetFullAssetName x1
         // Async call: Sekai.AssetBundleNames.GetStampMissionAssetName x1
         // Async call: Sekai.AssetBundleNames.GetStampMissionSelectCardCell x1
         // Async call: Sekai.AssetManager.LoadAssetBundleAsync x1
@@ -384,7 +383,7 @@ class ScreenLayerStampMissionSelect
         // Async call: UnityEngine.Events.UnityEventBase.RemoveAllListeners x2
         // Async call: UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 6, 3032 bytes total.
+        // Generated implementations: 6, 3040 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

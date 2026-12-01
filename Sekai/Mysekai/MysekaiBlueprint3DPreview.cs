@@ -31,6 +31,17 @@ class MysekaiBlueprint3DPreview
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -75,6 +86,14 @@ class MysekaiBlueprint3DPreview
         // tst w8, #0xfffffffc
         if (ArmCondition.EQ) goto B9;
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x19 == 0) goto B10;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         TailCall(Unresolved);
 
     B9:
@@ -257,7 +276,7 @@ class MysekaiBlueprint3DPreview
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.ToUniTask x1
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupAsync x1
-        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.<WaitEndOfFrame>d__78..ctor x1
+        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.<WaitEndOfFrame>d__79..ctor x1
         // Async call: Sekai.Mysekai.Object3DPreview.CreateTextureAsync x1
         // Generated implementations: 2, 1888 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -661,7 +680,8 @@ class MysekaiBlueprint3DPreview
         UnresolvedCall();
         CallConstructor<System.Text.RegularExpressions.Regex>(/* … */);
         if (x21 == 0) goto B21;
-        AssetBundleLoader.FindAssetByPattern<object>(/* … */);
+        UnresolvedCall();
+        CallIndirect(x8);
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B9;
@@ -1095,7 +1115,7 @@ class MysekaiBlueprint3DPreview
         UnresolvedCall();
     }
 
-    private void SetCurrentColorOnSpaceWindowPreview(AssetBundleLoader loader, GameObject dummy)
+    private void SetCurrentColorOnWindowPreview(AssetBundleLoader loader, GameObject dummy)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -1110,28 +1130,29 @@ class MysekaiBlueprint3DPreview
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B35;
         System.String.Replace(/* … */);
         System.String.Concat(/* … */);
-        if (x22 == 0) goto B27;
+        if (x22 == 0) goto B35;
         UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B35;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B26;
+        if (ArmCondition.LT) goto B34;
         goto B8;
 
-    B29:
+    B7:
         // cmp w10, w8
-        if (ArmCondition.GE) goto B26;
+        if (ArmCondition.GE) goto B34;
 
     B8:
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B35;
         _ = UnityEngine.Renderer.sharedMaterials;
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B35;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B29;
+        if (ArmCondition.LT) goto B7;
         goto B14;
 
     B12:
@@ -1139,45 +1160,69 @@ class MysekaiBlueprint3DPreview
 
     B13:
         // cmp w28, w8
-        if (ArmCondition.GE) goto B29;
+        if (ArmCondition.GE) goto B7;
 
     B14:
-        if (x24 == 0) goto B27;
+        if (x24 == 0) goto B35;
         _ = UnityEngine.Object.name;
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B35;
         System.String.Contains(/* … */);
-        if (w0 == 0) goto B21;
+        if (w0 == 0) goto B25;
         UnresolvedCall();
         System.String.Format(/* … */);
         UnresolvedCall();
         CallConstructor<System.Text.RegularExpressions.Regex>(/* … */);
-        if (x19 == 0) goto B27;
-        AssetBundleLoader.FindAssetByPattern<object>(/* … */);
-        if (w8 != 0) goto B20;
+        if (x19 == 0) goto B35;
         UnresolvedCall();
-
-    B20:
-        UnityEngine.Material.SetTexture(/* … */);
+        CallIndirect(x8);
+        if (w8 == 0) goto B21;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B22;
+        goto B25;
 
     B21:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B25;
+
+    B22:
+        if (w8 != 0) goto B24;
+        UnresolvedCall();
+
+    B24:
+        UnityEngine.Material.SetTexture(/* … */);
+
+    B25:
         _ = UnityEngine.Object.name;
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B35;
         System.String.Contains(/* … */);
         if (w0 == 0) goto B13;
         UnresolvedCall();
         System.String.Format(/* … */);
         UnresolvedCall();
         CallConstructor<System.Text.RegularExpressions.Regex>(/* … */);
-        if (x19 == 0) goto B27;
-        AssetBundleLoader.FindAssetByPattern<object>(/* … */);
+        if (x19 == 0) goto B35;
+        UnresolvedCall();
+        CallIndirect(x8);
+        if (w8 == 0) goto B31;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B13;
+        goto B32;
+
+    B31:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B13;
+
+    B32:
         if (w8 != 0) goto B12;
         UnresolvedCall();
         goto B12;
 
-    B26:
+    B34:
         return;
 
-    B27:
+    B35:
         UnresolvedCall();
     }
 
@@ -1263,15 +1308,16 @@ class MysekaiBlueprint3DPreview
 
     private UniTask SetFixtureAsync(CancellationToken token, MasterMysekaiFixture master)
     {
-        // Async MoveNext: 1172 bytes, 70 blocks, 23 conditional branches.
+        // Async MoveNext: 1160 bytes, 74 blocks, 25 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.DisposeFixtureController x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupFixturePreviewAsync x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupFloorAppearancePreview x1
-        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupSpaceWindowPreview x2
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupWallAppearancePreview x1
+        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupWindowPreview x1
         // Async call: Sekai.Mysekai.MysekaiFixtureUtility.IsFloorAppearance x1
         // Async call: Sekai.Mysekai.MysekaiFixtureUtility.IsWallAppearance x1
-        // Async call: System.String.op_Equality x2
+        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue x1
+        // Async call: System.String.IsNullOrEmpty x1
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1469,7 +1515,7 @@ class MysekaiBlueprint3DPreview
         // Async call: Sekai.Mysekai.FixtureFactory.CreateCanvasFixtureAsync x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.CalcPreviewScale x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.DisposeFixtureController x1
-        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.<>c__DisplayClass48_0..ctor x1
+        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.<>c__DisplayClass49_0..ctor x1
         // Async call: Sekai.Mysekai.Object3DPreview.Release x1
         // Async call: Sekai.Mysekai.Object3DPreview.Setup x1
         // Async call: Sekai.UIPartsLoadingCircle.set_Enable x1
@@ -1777,7 +1823,7 @@ class MysekaiBlueprint3DPreview
         // Async MoveNext: 1168 bytes, 56 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupGroundPreview x1
-        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.<>c__DisplayClass55_0..ctor x1
+        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.<>c__DisplayClass56_0..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Generated implementations: 4, 1376 bytes total.
@@ -1926,7 +1972,26 @@ class MysekaiBlueprint3DPreview
         UnresolvedCall();
     }
 
-    private void SetupSpaceWindowPreview(string previewModelName)
+    private void SetupWallAppearancePreview()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B5:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x22 == 0) goto B4;
+        TailCall(Sekai.AssetManager.LoadAssetBundleAsync);
+
+    B4:
+        UnresolvedCall();
+    }
+
+    private void SetupWindowPreview(string previewModelName)
     {
         // Generated implementations: 2, 132 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -1969,25 +2034,6 @@ class MysekaiBlueprint3DPreview
         TailCall(Sekai.AssetManager.LoadAssetBundleAsync);
 
     B9:
-        UnresolvedCall();
-    }
-
-    private void SetupWallAppearancePreview()
-    {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B5:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        UnresolvedCall();
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B4;
-        TailCall(Sekai.AssetManager.LoadAssetBundleAsync);
-
-    B4:
         UnresolvedCall();
     }
 
@@ -2036,12 +2082,12 @@ class MysekaiBlueprint3DPreview
     private IEnumerator WaitEndOfFrame()
     {
         // Generated implementations: 6, 288 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiBlueprint3DPreview.<WaitEndOfFrame>d__78>(/* … */);
+        CallConstructor<Mysekai.MysekaiBlueprint3DPreview.<WaitEndOfFrame>d__79>(/* … */);
         return Result();
     }
 

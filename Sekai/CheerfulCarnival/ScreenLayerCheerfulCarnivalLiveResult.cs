@@ -104,7 +104,7 @@ class ScreenLayerCheerfulCarnivalLiveResult
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 4376 bytes, 313 blocks, 108 conditional branches.
+        // Async MoveNext: 4760 bytes, 355 blocks, 124 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
@@ -115,8 +115,8 @@ class ScreenLayerCheerfulCarnivalLiveResult
         // Async call: Sekai.CheerfulCarnival.MatchingRoom.ResultReady x1
         // Async call: Sekai.CheerfulCarnival.MultiplayConst.get_LivePhaseTransitionTimeoutSec x1
         // Async call: Sekai.CheerfulCarnival.MultiplayControllerBase<object>.DestroyObject x1
-        // Async call: Sekai.CheerfulCarnival.MultiplayControllerBase<object>.get_InRoom x1
-        // Async call: Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveResult.OnCatchErrorDisconnected x1
+        // Async call: Sekai.CheerfulCarnival.MultiplayControllerBase<object>.get_InRoom x2
+        // Async call: Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveResult.OnCatchErrorDisconnected x2
         // Async call: Sekai.EventBreakTimeController.Initialize x1
         // Async call: Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener x2
         // Async call: Sekai.MultiLive.MultiLiveRoomBase.get_MyPlayerIsPurePrivateRoomMember x1
@@ -139,9 +139,10 @@ class ScreenLayerCheerfulCarnivalLiveResult
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Count x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x2
+        // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.Time.get_realtimeSinceStartup x1
-        // Generated implementations: 3, 4676 bytes total.
+        // Generated implementations: 3, 5152 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -156,34 +157,35 @@ class ScreenLayerCheerfulCarnivalLiveResult
 
     private void OnCatchErrorDisconnected()
     {
-        // Generated implementations: 1, 4 bytes total.
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        // Generated implementations: 1, 204 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B2:
+    B12:
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        return;
+
+    B14:
+        if (w8 == 0) goto B5;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B6;
-        goto B8;
-
-    B4:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
+        goto B15;
 
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B15;
 
     B6:
         if (x0 == 0) goto B9;
         CheerfulCarnival.MultiplayControllerBase<object>.Destroy(/* … */);
 
-    B8:
+    B15:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         TailCall(Sekai.Multiplay.MultiLiveUtility.ShowErrorDisconnectedDialog);
@@ -328,10 +330,20 @@ class ScreenLayerCheerfulCarnivalLiveResult
     {
         ScreenLayerLiveResultBase.OnFinishStartAnimation(/* … */);
         // cmp w8, #1
-        if (ArmCondition.NE) goto B2;
-        TailCall(Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveResult.TransitionToHome);
+        if (ArmCondition.NE) goto B8;
+        Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
 
-    B2:
+    B7:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+
+    B8:
         return;
     }
 
@@ -1266,6 +1278,26 @@ class ScreenLayerCheerfulCarnivalLiveResult
 
     B40:
         UnresolvedCall();
+    }
+
+    private UniTask TransitionToHomeAfterUILayerIdle(CancellationToken cancellationToken)
+    {
+        // Async MoveNext: 1036 bytes, 51 blocks, 19 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
+        // Async call: Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveResult.TransitionToHome x1
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Generated implementations: 3, 1172 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
     }
 
     private void UpdateStampPosition(ScreenLayerStamp.StampSetMode mode)

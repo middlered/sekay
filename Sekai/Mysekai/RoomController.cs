@@ -92,7 +92,7 @@ class RoomController
 
     public void ChangeWallAppearance(int wallId, int colorId)
     {
-        // Generated implementations: 1, 944 bytes total.
+        // Generated implementations: 1, 972 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -137,16 +137,14 @@ class RoomController
 
     public UniTask CloseDoorAsync()
     {
-        // Async MoveNext: 1184 bytes, 68 blocks, 23 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async MoveNext: 1104 bytes, 64 blocks, 22 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x2
-        // Async call: Sekai.SoundManager.PlaySEOneShot x1
         // Async call: UnityEngine.Animator.GetCurrentAnimatorStateInfo x1
         // Async call: UnityEngine.Animator.Play x1
         // Async call: UnityEngine.AnimatorStateInfo.get_length x2
         // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 2, 1196 bytes total.
+        // Generated implementations: 2, 1116 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -225,6 +223,31 @@ class RoomController
     B6:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
+    }
+
+    private static DoorSeView GetDoorSeView(Animator doorAnimator)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if (x19 == 0) goto B9;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B9;
+        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+
+    B8:
+        return Result();
+
+    B9:
+        UnresolvedCall();
     }
 
     public Wall GetWall(MysekaiLayoutType targetType)
@@ -309,9 +332,9 @@ class RoomController
         UnresolvedCall();
     }
 
-    public UniTask OpenDoorAsync(CancellationToken ct)
+    public UniTask OpenDoorAsync(CancellationToken ct, bool isPlaySe = true)
     {
-        // Async MoveNext: 1148 bytes, 70 blocks, 24 conditional branches.
+        // Async MoveNext: 1224 bytes, 79 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x2
         // Async call: Sekai.Mysekai.RoomController.ShowDoor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
@@ -319,12 +342,13 @@ class RoomController
         // Async call: UnityEngine.Animator.Play x1
         // Async call: UnityEngine.AnimatorStateInfo.get_length x2
         // Async call: UnityEngine.Object.op_Equality x1
+        // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 2, 1160 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        // Generated implementations: 2, 1236 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -384,7 +408,7 @@ class RoomController
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.Object.Destroy x1
-        // Generated implementations: 7, 3560 bytes total.
+        // Generated implementations: 7, 3740 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

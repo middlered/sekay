@@ -194,8 +194,19 @@ class MusicScoreDetailInfoView
         System.Int32.ToString(/* … */);
         if (x20 == 0) goto B62;
         UI.CustomTextMesh.SetText(/* … */);
-        if (x0 == 0) goto B62;
-        _ = MusicScoreMaker.OutGame.MusicScoreDetailInfoViewData.ReviewCountForDisplay;
+        if (x21 == 0) goto B62;
+        if ((w8 & (1UL << 0)) != 0) goto B71;
+        UnresolvedCall();
+
+    B71:
+        if (x9 == 0) goto B76;
+        if (w8 != 0) goto B74;
+
+    B73:
+        UnresolvedCall();
+
+    B74:
+        System.Math.Min(/* … */);
         System.Int32.ToString(/* … */);
         if (x20 == 0) goto B62;
         UI.CustomTextMesh.SetText(/* … */);
@@ -249,6 +260,10 @@ class MusicScoreDetailInfoView
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
         return;
 
+    B76:
+        if (w8 != 0) goto B74;
+        goto B73;
+
     B58:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B10;
@@ -271,14 +286,29 @@ class MusicScoreDetailInfoView
 
     public void RefreshReviewCount()
     {
-        if (x0 == 0) goto B5;
-        _ = MusicScoreMaker.OutGame.MusicScoreDetailInfoViewData.ReviewCountForDisplay;
+        if (x20 == 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        if (x9 == 0) goto B21;
+        if (w8 != 0) goto B19;
+
+    B5:
+        UnresolvedCall();
+
+    B19:
+        System.Math.Min(/* … */);
         System.Int32.ToString(/* … */);
-        if (x19 == 0) goto B5;
+        if (x19 == 0) goto B23;
         UI.CustomTextMesh.SetText(/* … */);
         return;
 
-    B5:
+    B21:
+        if (w8 != 0) goto B19;
+        goto B5;
+
+    B23:
         UnresolvedCall();
     }
 

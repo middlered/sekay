@@ -401,7 +401,7 @@ class NewArrivalMusicScoreListSelectContent
         _ = MusicScoreMaker.OutGame.Common.MusicScoreInfo.AppliedMusicScoreData;
         if (x0 == 0) goto B5;
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.OutGame.Search.Category.Content.MusicScoreCreatorTopBootData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         TailCall(Sekai.MusicScoreMaker.OutGame.Common.Content.ContentPresenterBase<__Il2CppFullySharedGenericType, object, object, object>.PushContentWithTapGuard);
 
     B5:
