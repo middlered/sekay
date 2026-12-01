@@ -68,24 +68,27 @@ class LiveGroupBase
     B53:
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B64;
         _ = CP.Realtime.MultiplayCore<object>.InRoom;
         if ((w0 & (1UL << 0)) == 0) goto B11;
-        if (x8 == 0) goto B22;
-        if (x0 == 0) goto B23;
+        if (x8 == 0) goto B21;
+        if (x0 == 0) goto B22;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
         CallIndirect(x9);
-        if (x0 == 0) goto B24;
-        if (x8 == 0) goto B25;
-        SuperVirtualLive.RoomBase.GetScheduleId(/* … */);
+        if (x8 == 0) goto B23;
+        if (x9 == 0) goto B24;
+        if (x9 != 0) goto B63;
+        if (x9 == 0) goto B26;
+
+    B63:
         UnresolvedCall();
         CallConstructor<GetUserVirtualLiveChannelAPI>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B26;
+        if (x22 == 0) goto B25;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
     B57:
@@ -100,6 +103,10 @@ class LiveGroupBase
         if (x8 == 0) goto B57;
         CallIndirect(x9);
         goto B57;
+
+    B64:
+        UnresolvedCall();
+        goto B49;
 
     B21:
         UnresolvedCall();

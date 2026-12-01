@@ -27,12 +27,13 @@ class ScenarioMenu
         UnityEngine.Animator.Play(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScenarioMenu.<WaitAnimation>d__29>(/* … */);
+        if (x21 == 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
@@ -160,12 +161,13 @@ class ScenarioMenu
         UnityEngine.Animator.Play(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScenarioMenu.<WaitAnimation>d__29>(/* … */);
+        if (x21 == 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
@@ -351,15 +353,19 @@ class ScenarioMenu
     private IEnumerator WaitAnimation(Action onEndAnimation)
     {
         // Generated implementations: 7, 556 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScenarioMenu.<WaitAnimation>d__29>(/* … */);
+        if (x21 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B8:
+        UnresolvedCall();
     }
 
     public ScenarioMenu.ViewData get_Data()

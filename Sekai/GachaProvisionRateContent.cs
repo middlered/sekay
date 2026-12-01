@@ -30,16 +30,17 @@ class GachaProvisionRateContent
 
     public override UniTask Setup(MasterGacha master)
     {
-        // Async MoveNext: 2832 bytes, 214 blocks, 85 conditional branches.
+        // Async MoveNext: 2700 bytes, 212 blocks, 84 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.GachaCharacterSelectContent.Setup x1
         // Async call: Sekai.GachaCharacterSelectMemberContent.Setup x1
+        // Async call: Sekai.GachaMemberContent.Setup x1
         // Async call: Sekai.GachaProvisionRateContent.GetSelectedGameCharacterId x1
         // Async call: UnityEngine.CanvasGroup.set_alpha x2
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.Object.op_Inequality x6
-        // Generated implementations: 2, 2844 bytes total.
+        // Generated implementations: 2, 2712 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

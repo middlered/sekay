@@ -5,7 +5,7 @@ class AreaExpUnitInformationSetter
 {
     public AreaExpUnitInformationSetter()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.UnitInformationSetter..ctor);
     }
 
     public override void SetupCurrentStatus(UnitType unitType, UnitLogoLoader.Size logoSize = (UnitLogoLoader.Size)0)
@@ -22,7 +22,7 @@ class AreaExpUnitInformationSetter
 
     B2:
         if (x0 == 0) goto B21;
-        UnitLogoLoader.LoadForRuntime(/* … */);
+        UnitLogoLoader.Load(/* … */);
         if (w20 == 0) goto B20;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         System.Enum.ToString(/* … */);
@@ -102,7 +102,7 @@ class AreaExpUnitInformationSetter
 
     B2:
         if (x0 == 0) goto B29;
-        UnitLogoLoader.LoadForRuntime(/* … */);
+        UnitLogoLoader.Load(/* … */);
         if (w22 == 0) goto B28;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         System.Enum.ToString(/* … */);

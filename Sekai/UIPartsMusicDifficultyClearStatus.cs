@@ -103,6 +103,11 @@ class UIPartsMusicDifficultyClearStatus
         UnresolvedCall();
     }
 
+    public void Setup(MusicDifficulty musicDifficulty, MusicClearStatus clearStatus)
+    {
+        TailCall(Sekai.UIPartsMusicDifficultyClearStatus.SetClearStatusImage);
+    }
+
     public void Show()
     {
         if (x0 == 0) goto B3;

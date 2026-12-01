@@ -86,13 +86,14 @@ class NPCAvatarAIController
         // cmp w8, #5
         if (ArmCondition.LE) goto B50;
         // cmp w8, #6
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B62;
         // cmp w8, #7
         if (ArmCondition.EQ) goto B10;
         // cmp w8, #8
         if (ArmCondition.NE) goto B15;
         UnresolvedCall();
-        goto B59;
+        CallConstructor<Mysekai.NPCAvatarSubSomeCharacterCommunicationObjective>(/* … */);
+        goto B65;
 
     B45:
         // cmp w8, #0xc
@@ -100,7 +101,7 @@ class NPCAvatarAIController
         // cmp w8, #0xd
         if (ArmCondition.EQ) goto B37;
         // cmp w8, #0xe
-        if (ArmCondition.EQ) goto B57;
+        if (ArmCondition.EQ) goto B29;
         // cmp w8, #0x14
         if (ArmCondition.NE) goto B15;
         UnresolvedCall();
@@ -109,35 +110,37 @@ class NPCAvatarAIController
 
     B49:
         UnresolvedCall();
-        goto B59;
+        goto B63;
 
     B50:
         // cmp w8, #4
-        if (ArmCondition.EQ) goto B29;
+        if (ArmCondition.EQ) goto B64;
         // cmp w8, #5
         if (ArmCondition.NE) goto B15;
         UnresolvedCall();
-        goto B59;
+        goto B63;
 
     B53:
         // cmp w8, #9
-        if (ArmCondition.EQ) goto B56;
+        if (ArmCondition.EQ) goto B61;
         // cmp w8, #0xc
         if (ArmCondition.NE) goto B15;
         UnresolvedCall();
-        goto B59;
+        goto B63;
 
-    B56:
+    B61:
         UnresolvedCall();
-        goto B59;
+        CallConstructor<Mysekai.NPCAvatarSubSomeCharacterFixtureActionCommunicationWhileDoingWait>(/* … */);
+        goto B65;
 
-    B8:
+    B62:
         UnresolvedCall();
-        goto B59;
+        CallConstructor<Mysekai.NPCAvatarSubCharacterFixtureActionObjective>(/* … */);
+        goto B65;
 
     B37:
         UnresolvedCall();
-        goto B59;
+        goto B63;
 
     B10:
         UnresolvedCall();
@@ -149,11 +152,14 @@ class NPCAvatarAIController
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        goto B59;
+        goto B63;
 
-    B57:
+    B29:
         UnresolvedCall();
-        goto B59;
+
+    B63:
+        CallConstructor<Mysekai.NPCObjectiveBase>(/* … */);
+        goto B65;
 
     B15:
         System.Enum.ToString(/* … */);
@@ -179,11 +185,11 @@ class NPCAvatarAIController
         if (x0 == 0) goto B36;
         Mysekai.NPCAvatarModel.ForceUpdateObjective(/* … */);
 
-    B29:
+    B64:
         UnresolvedCall();
+        CallConstructor<Mysekai.NpcAvatarTalkObjective>(/* … */);
 
-    B59:
-        CallConstructor<Mysekai.NPCObjectiveBase>(/* … */);
+    B65:
         return Result();
 
     B32:
@@ -221,16 +227,17 @@ class NPCAvatarAIController
         if (x19 == 0) goto B40;
         if (x0 == 0) goto B40;
         if (x8 == 0) goto B40;
-        if (x9 == 0) goto B46;
+        if (x9 == 0) goto B52;
         // cmp w10, #1
         if (ArmCondition.NE) goto B9;
         UnresolvedCall();
         goto B12;
 
-    B46:
+    B52:
         Mysekai.NPCAvatarModel.ForceUpdateObjective(/* … */);
         UnresolvedCall();
-        goto B12;
+        CallConstructor<Mysekai.NpcAvatarTalkObjective>(/* … */);
+        return Result();
 
     B9:
         // cmp w9, #8
@@ -238,8 +245,7 @@ class NPCAvatarAIController
         // cmp w9, #0xd
         if (ArmCondition.NE) goto B14;
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCAvatarAfterEditLayoutHighPriorityTalkReactionObjective>(/* … */);
-        return Result();
+        goto B12;
 
     B11:
         UnresolvedCall();
@@ -276,8 +282,7 @@ class NPCAvatarAIController
         Mysekai.NPCAvatarAIController.IsAfterEditLayoutReaction(/* … */);
         if (w0 == 0) goto B26;
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCAvatarAfterEditLayoutReactionObjective>(/* … */);
-        return Result();
+        goto B12;
 
     B26:
         if (x8 == 0) goto B40;
@@ -291,7 +296,8 @@ class NPCAvatarAIController
         Mysekai.NPCAvatarAIController.IsAlreadySetSubSomeCharacterWhileDoingWait(/* … */);
         if (w0 == 0) goto B33;
         UnresolvedCall();
-        goto B12;
+        CallConstructor<Mysekai.NPCAvatarSubSomeCharacterFixtureActionCommunicationWhileDoingWait>(/* … */);
+        return Result();
 
     B33:
         if (x8 == 0) goto B40;
@@ -300,7 +306,8 @@ class NPCAvatarAIController
         // cmp w8, #6
         if (ArmCondition.NE) goto B38;
         UnresolvedCall();
-        goto B12;
+        CallConstructor<Mysekai.NPCAvatarSubCharacterFixtureActionObjective>(/* … */);
+        return Result();
 
     B38:
         TailCall(Sekai.Mysekai.NPCAvatarAIController.SelectObjective);
@@ -571,10 +578,10 @@ class NPCAvatarAIController
         // Async MoveNext: 4540 bytes, 318 blocks, 129 conditional branches.
         // Async call: Sekai.Mysekai.NPCAvatarAIController.IsHighPriorityTalkObjective x2
         // Async call: Sekai.Mysekai.NPCAvatarAIModel.ForceUpdateTutorialRandomWalkObjective x1
-        // Async call: Sekai.Mysekai.NPCAvatarAfterEditLayoutHighPriorityTalkReactionObjective..ctor x2
         // Async call: Sekai.Mysekai.NPCAvatarCutSceneObjective..ctor x1
         // Async call: Sekai.Mysekai.NPCAvatarTutorialWaitingObjective..ctor x3
         // Async call: Sekai.Mysekai.NPCObjectiveBase..ctor x2
+        // Async call: Sekai.Mysekai.NpcAvatarTalkObjective..ctor x2
         // Generated implementations: 2, 4552 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
@@ -619,7 +626,7 @@ class NPCAvatarAIController
         if (x19 == 0) goto B15;
         if (x0 == 0) goto B15;
         Mysekai.NPCAvatarModel.ForceUpdateNoneTalkObjective(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B17;
+        if ((w0 & (1UL << 0)) == 0) goto B18;
         UnresolvedCall();
         CallConstructor<Mysekai.NPCObjectiveBase>(/* … */);
         return Result();
@@ -632,16 +639,16 @@ class NPCAvatarAIController
         if (x19 == 0) goto B15;
         if (x0 == 0) goto B15;
         Mysekai.NPCAvatarModel.ForceUpdateAlreadyReadTalkFixtureTalk(/* … */);
-        goto B17;
+        goto B18;
 
     B11:
         if (x19 == 0) goto B15;
         if (x0 == 0) goto B15;
         Mysekai.NPCAvatarModel.ForceUpdateFixtureCommonTalkObjective(/* … */);
 
-    B17:
+    B18:
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCObjectiveBase>(/* … */);
+        CallConstructor<Mysekai.NpcAvatarTalkObjective>(/* … */);
         return Result();
 
     B15:
@@ -678,7 +685,7 @@ class NPCAvatarAIController
         if (x19 == 0) goto B21;
         if (x0 == 0) goto B21;
         Mysekai.NPCAvatarModel.ForceUpdateGeneralTalkObjective(/* … */);
-        goto B22;
+        goto B23;
 
     B11:
         UnresolvedCall();
@@ -700,9 +707,9 @@ class NPCAvatarAIController
         if (x0 == 0) goto B21;
         Mysekai.NPCAvatarModel.ForceUpdateYetReadTalkFixtureTalk(/* … */);
 
-    B22:
+    B23:
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCObjectiveBase>(/* … */);
+        CallConstructor<Mysekai.NpcAvatarTalkObjective>(/* … */);
         return Result();
 
     B20:

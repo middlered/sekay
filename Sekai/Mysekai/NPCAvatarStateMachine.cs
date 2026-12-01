@@ -298,16 +298,10 @@ class NPCAvatarStateMachine
         UnresolvedCall();
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<Mysekai.NPCAvatarWalkState>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<Mysekai.NPCAvatarWalkState>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);

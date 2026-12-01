@@ -30,11 +30,27 @@ class SubscribeSSEReceiver
     public void AcceptReceiveData(SubscribeSSEConnection connection, byte[] data, int length, string id)
     {
         // cmp x8, x1
-        if (ArmCondition.EQ) goto B2;
-        return;
+        if (ArmCondition.NE) goto B5;
+        Streaming.SubscribeSSEReceiver.AcceptReceiveData(/* … */);
+        UnresolvedCall();
+        if (x19 != 0) goto B8;
 
-    B2:
-        TailCall(Sekai.Streaming.SubscribeSSEReceiver.AcceptReceiveData);
+    B5:
+        return;
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B9;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x19 == 0) goto B5;
+
+    B8:
+        UnresolvedCall();
+
+    B9:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
     }
 
     public void AcceptReceiveData(byte[] data, int length, string id)
@@ -114,7 +130,7 @@ class SubscribeSSEReceiver
 
     private UniTask BeginWebRequestAsync()
     {
-        // Async MoveNext: 1552 bytes, 90 blocks, 34 conditional branches.
+        // Async MoveNext: 1596 bytes, 93 blocks, 34 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.SwitchToMainThread x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -122,7 +138,8 @@ class SubscribeSSEReceiver
         // Async call: Sekai.Streaming.SubscribeSSEConnection.EndConnect x1
         // Async call: Sekai.Streaming.SubscribeSSEReceiver.GetTargetAddress x1
         // Async call: Sekai.Streaming.SubscribeSSEReceiver.set_ReconnectFlag x1
-        // Generated implementations: 2, 1564 bytes total.
+        // Async call: UnityEngine.Time.get_realtimeSinceStartup x1
+        // Generated implementations: 2, 1608 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -161,7 +178,7 @@ class SubscribeSSEReceiver
         _ = UnityEngine.Application.internetReachability;
         // cmp w0, #0
         if (w0 == 0) goto B8;
-        goto B11;
+        goto B24;
 
     B5:
         UnresolvedCall();
@@ -176,51 +193,79 @@ class SubscribeSSEReceiver
         UnresolvedCall();
         _ = UnityEngine.Application.internetReachability;
         // cmp w0, #0
-        if (w0 != 0) goto B11;
+        if (w0 != 0) goto B24;
 
     B8:
         // cmp w8, w21
-        if (ArmCondition.EQ) goto B11;
-        if (x0 == 0) goto B11;
+        if (ArmCondition.EQ) goto B24;
+        if (x0 == 0) goto B24;
         Streaming.SubscribeSSEConnection.EndConnect(/* … */);
         UnresolvedCall();
 
-    B11:
+    B24:
         _ = UnityEngine.Time.time;
         // fcmp s1, s0
-        if (ArmCondition.LE) goto B13;
+        if (ArmCondition.GT) goto B12;
+        _ = Streaming.SubscribeSSEReceiver.ReconnectFlag;
+        if ((w0 & (1UL << 0)) == 0) goto B28;
+        UnresolvedCall();
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B35;
+        goto B37;
+
+    B28:
+        UnresolvedCall();
+        if ((w20 & (1UL << 0)) != 0) goto B31;
+        if (w8 != 0) goto B29;
+        UnresolvedCall();
+
+    B29:
+        _ = Streaming.RealTimeLiveTimeManager.Ticks;
+        if (w8 == 0) goto B33;
+        TimeUtil.TicksToSec(/* … */);
+        // fcmp s0, s1
+        if (ArmCondition.GE) goto B34;
+
+    B31:
+        UnresolvedCall();
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B35;
+        goto B37;
+
+    B33:
+        UnresolvedCall();
+        TimeUtil.TicksToSec(/* … */);
+        // fcmp s0, s1
+        if (ArmCondition.LT) goto B31;
+
+    B34:
+        Streaming.SubscribeSSEReceiver.set_ReconnectFlag(/* … */);
+        UnresolvedCall();
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B37;
+
+    B35:
+        _ = UnityEngine.Time.realtimeSinceStartup;
+        // fcmp s0, s1
+        if (ArmCondition.LT) goto B37;
+        UnresolvedCall();
+
+    B37:
+        if (w21 == 0) goto B12;
+        TailCall(Sekai.Streaming.SubscribeSSEReceiver.TryReconnect);
 
     B12:
         return;
-
-    B13:
-        _ = Streaming.SubscribeSSEReceiver.ReconnectFlag;
-        if ((w0 & (1UL << 0)) != 0) goto B21;
-        if (w8 != 0) goto B22;
-        UnresolvedCall();
-
-    B22:
-        _ = Streaming.RealTimeLiveTimeManager.Ticks;
-        if (w8 != 0) goto B17;
-        UnresolvedCall();
-
-    B17:
-        TimeUtil.TicksToSec(/* … */);
-        // fcmp s0, s1
-        if (ArmCondition.LT) goto B12;
-        Streaming.SubscribeSSEReceiver.set_ReconnectFlag(/* … */);
-
-    B21:
-        TailCall(Sekai.Streaming.SubscribeSSEReceiver.TryReconnect);
     }
 
     public void ConnectionDied(SubscribeSSEConnection connection, string address)
     {
         // cmp x8, x1
-        if (ArmCondition.EQ) goto B2;
+        if (ArmCondition.EQ) goto B7;
         return;
 
-    B2:
+    B7:
+        UnresolvedCall();
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
@@ -412,11 +457,14 @@ class SubscribeSSEReceiver
     public void OnFailedToConnect(SubscribeSSEConnection connection)
     {
         // cmp x8, x1
-        // ccmp x8, #0, #4, eq
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.EQ) goto B8;
+
+    B7:
         return;
 
-    B5:
+    B8:
+        UnresolvedCall();
+        if (x0 == 0) goto B7;
         Streaming.SubscribeSSEConnection.EndConnect(/* … */);
         TailCall(Unresolved);
     }

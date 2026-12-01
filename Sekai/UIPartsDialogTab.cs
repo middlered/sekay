@@ -64,10 +64,30 @@ class UIPartsDialogTab
 
     public void HideLine()
     {
-        if (x0 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
+        if (w8 == 0) goto B11;
+
+    B8:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B12;
+
+    B3:
+        if (x0 == 0) goto B13;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B5:
+    B10:
+        UnresolvedCall();
+        if (w8 != 0) goto B8;
+
+    B11:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B3;
+
+    B12:
+        return;
+
+    B13:
         UnresolvedCall();
     }
 
@@ -120,10 +140,30 @@ class UIPartsDialogTab
 
     public void ShowLine()
     {
-        if (x0 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
+        if (w8 == 0) goto B11;
+
+    B8:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B12;
+
+    B3:
+        if (x0 == 0) goto B13;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B5:
+    B10:
+        UnresolvedCall();
+        if (w8 != 0) goto B8;
+
+    B11:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B3;
+
+    B12:
+        return;
+
+    B13:
         UnresolvedCall();
     }
 

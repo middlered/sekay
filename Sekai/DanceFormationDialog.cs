@@ -5,7 +5,7 @@ class DanceFormationDialog
 {
     public DanceFormationDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.Common2ButtonDialog..ctor);
     }
 
     private MasterGameCharacter GetCharacter(int cardId)
@@ -176,8 +176,7 @@ class DanceFormationDialog
 
     protected override void OnClickOK()
     {
-        CP.SystemUtility.SafeCallback(/* … */);
-        TailJumpIndirect(x2);
+        TailCall(Sekai.Common2ButtonDialog.OnClickOK);
     }
 
     public void Setup(int musicId, DeckView.DeckData deckData, int[] formation)

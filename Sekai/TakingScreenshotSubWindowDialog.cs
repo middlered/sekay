@@ -5,7 +5,7 @@ class TakingScreenshotSubWindowDialog
 {
     public TakingScreenshotSubWindowDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.SubWindowDialog..ctor);
     }
 
     private void OnCancel()

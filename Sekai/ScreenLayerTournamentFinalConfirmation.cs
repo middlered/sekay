@@ -1382,7 +1382,6 @@ class ScreenLayerTournamentFinalConfirmation
         if (x0 == 0) goto B55;
         if (x8 == 0) goto B55;
         if (x8 == 0) goto B55;
-        if (x8 == 0) goto B55;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B55;

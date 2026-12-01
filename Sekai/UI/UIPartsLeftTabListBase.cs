@@ -10,8 +10,36 @@ class UIPartsLeftTabListBase
 
     private void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
+        if (w8 == 0) goto B10;
+
+    B7:
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B11;
+
+    B8:
+        return;
+
+    B9:
         UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B7;
+
+    B10:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B8;
+
+    B11:
+        if (w8 == 0) goto B14;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B8;
+        goto B2;
+
+    B14:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B8;
 
     B2:
         if (x0 == 0) goto B4;
@@ -150,6 +178,38 @@ class UIPartsLeftTabListBase
         UnresolvedCall();
     }
 
+    private void OnDestroy()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B5;
+        UnresolvedCall();
+        CallConstructor<UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B9;
+        UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.RemoveListener(/* … */);
+
+    B5:
+        if (x0 == 0) goto B8;
+        System.Threading.CancellationTokenSource.Cancel(/* … */);
+        if (x0 == 0) goto B8;
+        TailCall(System.Threading.CancellationTokenSource.Dispose);
+
+    B8:
+        return;
+
+    B9:
+        UnresolvedCall();
+    }
+
+    private void OnScrollValueChanged(Vector2 _)
+    {
+        TailCall(Sekai.UI.UIPartsLeftTabListBase.SetScrollableIcon);
+    }
+
     private void OnSelect(UIPartsLeftTabListCellBase.ViewData viewData)
     {
         // Generated implementations: 1, 24 bytes total.
@@ -235,26 +295,52 @@ class UIPartsLeftTabListBase
         UnresolvedCall();
     }
 
-    private void SetScrollRect()
+    public void SetScrollRect()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x0 == 0) goto B9;
-        _ = UI.CustomScrollRect.Scrollable;
-        if (x0 == 0) goto B9;
-        UI.CustomImage.SetActive(/* … */);
-        if (x0 == 0) goto B9;
-        UI.CustomImage.SetActive(/* … */);
-        if (w20 == 0) goto B8;
+    B12:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B9;
-        TailCall(Unresolved);
+        if (x22 == 0) goto B9;
+        UnresolvedCall();
+        if (x8 == 0) goto B9;
+        UnresolvedCall();
+        CallConstructor<UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B9;
+        UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.RemoveListener(/* … */);
+        if (x8 == 0) goto B9;
+        UnresolvedCall();
+        CallConstructor<UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B9;
+        UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.AddListener(/* … */);
+        if (x0 == 0) goto B20;
+        System.Threading.CancellationTokenSource.Cancel(/* … */);
+        if (x0 == 0) goto B20;
+        System.Threading.CancellationTokenSource.Dispose(/* … */);
 
-    B8:
+    B20:
+        UnresolvedCall();
+        CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B9;
+        _ = System.Threading.CancellationTokenSource.Token;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        Cysharp.Threading.Tasks.UniTaskVoid.Forget(/* … */);
         return;
 
     B9:
@@ -279,10 +365,27 @@ class UIPartsLeftTabListBase
 
     private void SetScroller()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        if (w8 == 0) goto B15;
+
+    B12:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B2;
+
+    B13:
+        return;
+
+    B14:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B12;
+
+    B15:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B13;
 
     B2:
         if (x8 == 0) goto B9;
@@ -338,6 +441,44 @@ class UIPartsLeftTabListBase
         return;
 
     B11:
+        UnresolvedCall();
+    }
+
+    private UniTaskVoid UpdateScrollIconAfterLayout(CancellationToken cancellationToken)
+    {
+        // Async MoveNext: 964 bytes, 57 blocks, 22 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
+        // Async call: Sekai.UI.UIPartsLeftTabListBase.UpdateScrollableState x1
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: UnityEngine.Component.get_gameObject x1
+        // Async call: UnityEngine.GameObject.get_activeInHierarchy x1
+        // Generated implementations: 3, 1012 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        return Result();
+    }
+
+    private void UpdateScrollableState()
+    {
+        if (x0 == 0) goto B6;
+        _ = UI.CustomScrollRect.Scrollable;
+        if (x0 == 0) goto B6;
+        UI.CustomImage.SetActive(/* … */);
+        if (x0 == 0) goto B6;
+        UI.CustomImage.SetActive(/* … */);
+        if (w20 == 0) goto B5;
+        TailCall(Sekai.UI.UIPartsLeftTabListBase.SetScrollableIcon);
+
+    B5:
+        return;
+
+    B6:
         UnresolvedCall();
     }
 

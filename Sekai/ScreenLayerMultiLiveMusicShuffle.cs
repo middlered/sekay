@@ -5,7 +5,7 @@ class ScreenLayerMultiLiveMusicShuffle
 {
     public ScreenLayerMultiLiveMusicShuffle()
     {
-        TailCall(Sekai.ScreenLayer..ctor);
+        TailCall(Sekai.ScreenLayerMultiLiveBase..ctor);
     }
 
     private void CreateMusicListViewData(string targetUserId = "")
@@ -250,6 +250,19 @@ class ScreenLayerMultiLiveMusicShuffle
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
         TailCall(Unresolved);
+    }
+
+    private IEnumerator ExecuteGetOtherPlayerCustomScore()
+    {
+        // Generated implementations: 9, 1564 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        return Result();
     }
 
     private bool FinishedLoadJacket()
@@ -692,21 +705,19 @@ class ScreenLayerMultiLiveMusicShuffle
 
     protected override void OnExitStart()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if ((w8 & (1UL << 0)) == 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B2:
+    B25:
+        ScreenLayerMultiLiveBase.OnExitStart(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B6;
         if (w8 == 0) goto B7;
 
     B3:
         _ = ScreenManager.Instance;
         if (x0 != 0) goto B8;
         goto B22;
-
-    B5:
-        UnresolvedCall();
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B2;
 
     B6:
         UnresolvedCall();
@@ -927,6 +938,7 @@ class ScreenLayerMultiLiveMusicShuffle
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B20;
         UnityEngine.GameObject.SetActive(/* … */);
+        ScreenLayerMultiLiveBase.OnInitComponent(/* … */);
         if (x8 == 0) goto B20;
         if (x8 == 0) goto B20;
         if (x0 == 0) goto B20;
@@ -1054,13 +1066,13 @@ class ScreenLayerMultiLiveMusicShuffle
 
     B6:
         if (x0 == 0) goto B10;
-        if ((w8 & (1UL << 0)) == 0) goto B9;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
 
     B8:
         return;
 
-    B9:
-        TailCall(Sekai.ScreenLayerMultiLiveCountDown.SetTimeDisplay);
+    B12:
+        TailCall(Sekai.ScreenLayerMultiLiveCountDown.OnUpdateCountDownTimer);
 
     B10:
         UnresolvedCall();
@@ -1375,7 +1387,7 @@ class ScreenLayerMultiLiveMusicShuffle
 
     private IEnumerator Shuffle()
     {
-        // Generated implementations: 6, 2868 bytes total.
+        // Generated implementations: 6, 3012 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 

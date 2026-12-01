@@ -8,6 +8,68 @@ class MusicSelectCellBase.ViewData
         TailCall(System.Object..ctor);
     }
 
+    public MusicClearStatus GetClearStatus(MusicDifficulty difficulty)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B4;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        // cmp w8, #0
+        // ccmp x0, #0, #4, ne
+        if (ArmCondition.NE) goto B7;
+
+    B4:
+        if (x0 == 0) goto B6;
+        MusicViewDataBase.GetClearStatus(/* … */);
+
+    B6:
+        return Result();
+
+    B7:
+        ApiData.UserCustomMusicScorePublishedResponse.GetClearStatus(/* … */);
+        return Result();
+    }
+
+    public int GetPlayLevel(MusicDifficulty difficulty)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B4;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        // cmp w0, #0
+        // ccmp x8, #0, #4, ne
+        if (ArmCondition.NE) goto B7;
+
+    B4:
+        if (x0 == 0) goto B6;
+        MusicViewDataBase.GetPlayLevel(/* … */);
+
+    B6:
+        return Result();
+
+    B7:
+        return Result();
+    }
+
+    public bool HasSelectedCustomScore(MusicDifficulty difficulty)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B5;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w0 == 0) goto B5;
+        // cmp x8, #0
+
+    B5:
+        return Result();
+    }
+
     public bool IsPreliminaryTournamentMusic()
     {
         // cmp w8, #1

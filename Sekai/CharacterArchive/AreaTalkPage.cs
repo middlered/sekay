@@ -5,15 +5,23 @@ class AreaTalkPage
 {
     public AreaTalkPage()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        TailCall(Sekai.CharacterArchive.CharacterArchivePageBase..ctor);
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B8:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     private void Awake()
@@ -75,7 +83,7 @@ class AreaTalkPage
 
     public IEnumerator Refresh(List<CharacterArchiveAreaTalkCell.ViewData> viewData, int index, Action<int, int> pageAction)
     {
-        // Generated implementations: 6, 920 bytes total.
+        // Generated implementations: 6, 916 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

@@ -9,6 +9,11 @@ class EventBase
         return Result();
     }
 
+    public void ResetEvent()
+    {
+        return;
+    }
+
     public virtual void Update(MusicScoreInfo currentFrameInfo, Action<EventBase> resultCallback)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;

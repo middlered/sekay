@@ -14,6 +14,10 @@ class RenderLightingInterface
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnityEngine.Resources.Load<object>(/* … */);
@@ -23,6 +27,30 @@ class RenderLightingInterface
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B6;
         _ = UnityEngine.Transform.position;
+        if (w9 == 0) goto B11;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B12;
+
+    B10:
+        return Result();
+
+    B11:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B10;
+
+    B12:
+        UnresolvedCall();
+        CallConstructor<UnityEngine.GameObject>(/* … */);
+        if (x21 == 0) goto B6;
+        _ = UnityEngine.GameObject.transform;
+        _ = UnityEngine.Component.transform;
+        if (x22 == 0) goto B6;
+        UnityEngine.Transform.SetParent(/* … */);
+        UnityEngine.GameObject.AddComponent<object>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B6;
+        Core.Streaming.ChromaticAberrationController.SetUp(/* … */);
         return Result();
 
     B6:
@@ -31,39 +59,55 @@ class RenderLightingInterface
 
     public void Reset()
     {
+        if ((w8 & (1UL << 0)) != 0) goto B35;
+        UnresolvedCall();
+
+    B35:
         if (x8 == 0) goto B18;
         if (x8 == 0) goto B18;
-        if (x0 == 0) goto B18;
-        Core.Rendering.RenderCharacterRimLight.Reset(/* … */);
+        if (x8 == 0) goto B18;
         if (x8 == 0) goto B18;
 
-    B22:
-        // cmp w21, w9
-        if (ArmCondition.GE) goto B29;
+    B40:
+        // cmp w22, w9
+        if (ArmCondition.GE) goto B41;
         if (x20 == 0) goto B18;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B18;
         UnityEngine.Transform.set_position(/* … */);
-        if (x8 != 0) goto B22;
+        if (x8 != 0) goto B40;
         goto B18;
 
-    B29:
-        if (x8 == 0) goto B18;
+    B41:
+        if (x9 == 0) goto B18;
 
-    B30:
-        // cmp w20, w9
+    B42:
+        // cmp w8, w10
         if (ArmCondition.GE) goto B15;
-        if (x0 == 0) goto B18;
-        Core.Rendering.RenderCharacterAmbientLight.Reset(/* … */);
-        if (x8 != 0) goto B30;
+        if (x9 == 0) goto B18;
+        if (x9 != 0) goto B42;
 
     B18:
         UnresolvedCall();
 
     B15:
         if (x8 == 0) goto B18;
-        if (x19 == 0) goto B18;
+        if (x20 == 0) goto B18;
         UnresolvedCall();
+        if (w9 == 0) goto B50;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B51;
+
+    B48:
+        if (x0 == 0) goto B18;
+        TailCall(Sekai.Core.Streaming.ChromaticAberrationController.Reset);
+
+    B50:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B48;
+
+    B51:
         return;
     }
 
@@ -74,32 +118,36 @@ class RenderLightingInterface
         if (x8 == 0) goto B18;
         // fcmp s8, s0
         // fcmp s8, #0.0
-        if (x0 == 0) goto B18;
-        Core.Rendering.RenderCharacterRimLight.ResetRate(/* … */);
+        if (x8 == 0) goto B18;
         if (x8 == 0) goto B18;
 
     B5:
         // cmp w20, w9
-        if (ArmCondition.GE) goto B9;
+        if (ArmCondition.GE) goto B38;
         if (x0 == 0) goto B18;
         Core.Rendering.RenderStagePointLight.ResetRate(/* … */);
         if (x8 != 0) goto B5;
-        goto B18;
-
-    B9:
-        if (x8 == 0) goto B18;
-
-    B30:
-        // cmp w20, w9
-        if (ArmCondition.GE) goto B16;
-        if (x0 == 0) goto B18;
-        Core.Rendering.RenderCharacterAmbientLight.ResetRate(/* … */);
-        if (x8 != 0) goto B30;
 
     B18:
         UnresolvedCall();
 
-    B16:
+    B38:
+        if (x9 == 0) goto B18;
+        // cmp w10, #1
+        if (ArmCondition.LT) goto B9;
+        goto B42;
+
+    B41:
+        // cmp w10, w8
+        if (ArmCondition.EQ) goto B9;
+
+    B42:
+        if (x11 == 0) goto B18;
+        // fcmp s8, #0.0
+        if (ArmCondition.HI) goto B41;
+        goto B41;
+
+    B9:
         if (x8 == 0) goto B18;
         return;
     }
@@ -119,29 +167,27 @@ class RenderLightingInterface
     {
         if (x9 == 0) goto B17;
         if (x9 == 0) goto B17;
-        if (x0 == 0) goto B17;
-        Core.Rendering.RenderCharacterRimLight.SetSwitchPreParameter(/* … */);
+        if (x8 == 0) goto B17;
         if (x8 == 0) goto B17;
 
-    B28:
-        // cmp w21, w9
-        if (ArmCondition.GE) goto B29;
+    B35:
+        // cmp w22, w9
+        if (ArmCondition.GE) goto B36;
         if (x20 == 0) goto B17;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B17;
         _ = UnityEngine.Transform.position;
-        if (x8 != 0) goto B28;
+        if (x8 != 0) goto B35;
         goto B17;
 
-    B29:
-        if (x8 == 0) goto B17;
+    B36:
+        if (x10 == 0) goto B17;
 
-    B30:
-        // cmp w20, w9
+    B37:
+        // cmp w8, w11
         if (ArmCondition.GE) goto B15;
-        if (x0 == 0) goto B17;
-        Core.Rendering.RenderCharacterAmbientLight.SetSwitchPreParameter(/* … */);
-        if (x8 != 0) goto B30;
+        if (x10 == 0) goto B17;
+        if (x10 != 0) goto B37;
 
     B17:
         UnresolvedCall();
@@ -191,6 +237,11 @@ class RenderLightingInterface
         return Result();
     }
 
+    public ChromaticAberrationController get_ChromaticAberrationController()
+    {
+        return Result();
+    }
+
     public RenderColorLUT get_ColorLUT()
     {
         return Result();
@@ -222,6 +273,11 @@ class RenderLightingInterface
     }
 
     public void set_CharacterRimLight(RenderCharacterRimLight value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_ChromaticAberrationController(ChromaticAberrationController value)
     {
         TailCall(Unresolved);
     }

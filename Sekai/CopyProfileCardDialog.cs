@@ -5,7 +5,7 @@ class CopyProfileCardDialog
 {
     public CopyProfileCardDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.Common2ButtonDialog..ctor);
     }
 
     protected override void OnFinishCloseAnimationCallback()

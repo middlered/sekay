@@ -639,18 +639,39 @@ class MysekaiFixtureUtility
     B10:
         if (w8 == 0) goto B13;
         Mysekai.MysekaiMultiplayController.IsVisiting(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B23;
-
-    B17:
-        return Result();
+        if ((w0 & (1UL << 0)) == 0) goto B25;
+        goto B17;
 
     B13:
         UnresolvedCall();
         Mysekai.MysekaiMultiplayController.IsVisiting(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B17;
 
-    B23:
-        TailCall(Sekai.Mysekai.MysekaiGateUtility.IsValidInvitation);
+    B25:
+        if ((w8 & (1UL << 0)) == 0) goto B28;
+        if ((w8 & (1UL << 0)) == 0) goto B29;
+
+    B27:
+        if ((w8 & (1UL << 0)) == 0) goto B30;
+
+    B17:
+        return Result();
+
+    B28:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B27;
+
+    B29:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+
+    B30:
+        if (w8 == 0) goto B32;
+        TailCall(Sekai.Mysekai.MysekaiUtility.HasMysekaiColorfulPass);
+
+    B32:
+        UnresolvedCall();
+        TailCall(Sekai.Mysekai.MysekaiUtility.HasMysekaiColorfulPass);
     }
 
     private static bool CanShowHouseEntryButton()
@@ -790,7 +811,7 @@ class MysekaiFixtureUtility
     private static bool CanShowTalkActionButton(MysekaiUniqueID uniqueID)
     {
         // Generated implementations: 1, 164 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -798,9 +819,9 @@ class MysekaiFixtureUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiFixtureUtility.<>c__DisplayClass89_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B9;
         UnresolvedCall();
         if (w8 == 0) goto B6;
@@ -1062,7 +1083,7 @@ class MysekaiFixtureUtility
     private static bool CheckTargetSite(MysekaiUniqueID uniqueId)
     {
         // Generated implementations: 1, 164 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1070,9 +1091,9 @@ class MysekaiFixtureUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiFixtureUtility.<>c__DisplayClass87_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B13;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1111,7 +1132,7 @@ class MysekaiFixtureUtility
     private static bool ContainsCharacter(MasterMysekaiFixture masterMysekaiFixture, MysekaiFixtureFilteredData fixtureFilteredData)
     {
         // Generated implementations: 2, 132 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1126,9 +1147,9 @@ class MysekaiFixtureUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B22:
+    B23:
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiFixtureUtility.<>c__DisplayClass67_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B21;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
@@ -1192,16 +1213,16 @@ class MysekaiFixtureUtility
     public static bool ContainsTag(MasterMysekaiFixture masterMysekaiFixture, int[] tagIds)
     {
         // Generated implementations: 1, 124 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiFixtureUtility.<>c__DisplayClass69_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B10;
         UnresolvedCall();
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -1442,7 +1463,7 @@ class MysekaiFixtureUtility
     public static FixtureReactionData GetFixtureReactionData(int fixtureId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B63;
+        if ((w8 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1457,9 +1478,9 @@ class MysekaiFixtureUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B63:
+    B67:
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiFixtureUtility.<>c__DisplayClass112_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B59;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B37;
@@ -1609,7 +1630,7 @@ class MysekaiFixtureUtility
 
     public static UniTask<FixtureReactionData> GetFixtureReactionDataAsync(int fixtureId, CancellationToken token)
     {
-        // Async MoveNext: 1872 bytes, 96 blocks, 32 conditional branches.
+        // Async MoveNext: 1868 bytes, 96 blocks, 32 conditional branches.
         // Async call: CP.LogUtility.LogError x3
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
@@ -1620,7 +1641,7 @@ class MysekaiFixtureUtility
         // Async call: System.Object..ctor x1
         // Async call: System.String.Format x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 3, 2000 bytes total.
+        // Generated implementations: 3, 1996 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -2184,16 +2205,16 @@ class MysekaiFixtureUtility
     public static MasterMysekaiCustomFixture GetSampleCustomFixture(int fixtureId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B16:
+    B17:
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiFixtureUtility.<>c__DisplayClass10_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B5;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B6;
@@ -2388,16 +2409,16 @@ class MysekaiFixtureUtility
     public static bool HasFixtureBonus(int fixtureId)
     {
         // Generated implementations: 1, 376 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiFixtureUtility.<>c__DisplayClass119_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B8;
         MasterDataManager.GetMysekaiFixtureGameCharacterGroupPerformanceBonuses(/* … */);
@@ -3948,16 +3969,16 @@ class MysekaiFixtureUtility
     public static bool IsYoungPlant(int fixtureId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiFixtureUtility.<>c__DisplayClass20_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B9;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;

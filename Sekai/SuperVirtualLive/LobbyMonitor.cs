@@ -16,18 +16,18 @@ class LobbyMonitor
 
     private void LoopPlay(float soundLength)
     {
-        // Async MoveNext: 1356 bytes, 86 blocks, 30 conditional branches.
+        // Async MoveNext: 1344 bytes, 84 blocks, 29 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Sekai.Movie.MovieManager.Play x1
         // Async call: Sekai.Movie.MovieManager.SetSeekPosition x1
         // Async call: Sekai.Movie.MovieManager.Stop x1
         // Async call: Sekai.SoundDefine.GetLobbyScreenMusicCueName x1
         // Async call: Sekai.SoundManager.PlayVirtualLive3DBGM x1
-        // Async call: Sekai.SuperVirtualLive.LobbyMonitor.<LoopWait>d__13..ctor x1
+        // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.MonoBehaviour.StartCoroutine x1
         // Async call: UnityEngine.Transform.get_position x1
-        // Generated implementations: 2, 1368 bytes total.
+        // Generated implementations: 2, 1356 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -41,19 +41,15 @@ class LobbyMonitor
 
     private IEnumerator LoopWait(float soundLength, float startTime = 0)
     {
-        // Generated implementations: 6, 360 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 6, 500 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<SuperVirtualLive.LobbyMonitor.<LoopWait>d__13>(/* … */);
-        if (x20 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     public void OnApplicationPause(bool pause)
@@ -100,7 +96,7 @@ class LobbyMonitor
 
     public void Setup(LobbyMonitorData monitorData, LobbyCamera camera)
     {
-        // Async MoveNext: 5824 bytes, 369 blocks, 126 conditional branches.
+        // Async MoveNext: 5904 bytes, 371 blocks, 127 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x12
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -118,13 +114,12 @@ class LobbyMonitor
         // Async call: Sekai.SoundManager.GetCueLength x1
         // Async call: Sekai.SoundManager.LoadSoundBundle x1
         // Async call: Sekai.SoundManager.PlayVirtualLive3DBGM x1
-        // Async call: Sekai.SuperVirtualLive.LobbyMonitor.LoopWait x1
-        // Async call: Sekai.SuperVirtualLive.LobbyMonitor.<>c__DisplayClass12_0..ctor x1
         // Async call: Sekai.TimeUtility.GetCurrentTimestamp x2
         // Async call: Sekai.TimeUtility.TimestampToSec x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Int32.ToString x2
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>.get_Value x1
+        // Async call: System.Object..ctor x2
         // Async call: System.String.Format x1
         // Async call: System.String.IsNullOrEmpty x1
         // Async call: UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType> x1
@@ -142,7 +137,7 @@ class LobbyMonitor
         // Async call: UnityEngine.Resources.Load<object> x1
         // Async call: UnityEngine.Shader.Find x1
         // Async call: UnityEngine.Transform.get_position x1
-        // Generated implementations: 3, 5864 bytes total.
+        // Generated implementations: 3, 5944 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

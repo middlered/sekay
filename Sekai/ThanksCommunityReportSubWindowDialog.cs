@@ -5,7 +5,7 @@ class ThanksCommunityReportSubWindowDialog
 {
     public ThanksCommunityReportSubWindowDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.SubWindowDialog..ctor);
     }
 
     public void SetUp()

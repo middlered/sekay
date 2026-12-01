@@ -11,19 +11,30 @@ class GestureManager
     private bool CheackClearLockOnCharacter()
     {
         // fcmp s0, #0.0
-        if (ArmCondition.GT) goto B18;
+        if (ArmCondition.GT) goto B24;
         if (x8 == 0) goto B13;
-        if (x0 == 0) goto B13;
-        _ = Core.VirtualLive.LockOnModule.IsLockOnDisableFlag;
-        if ((w0 & (1UL << 0)) == 0) goto B1;
+        if (x20 == 0) goto B13;
+        if (w8 == 0) goto B25;
 
-    B18:
+    B24:
         return Result();
 
-    B1:
-        if (x8 == 0) goto B13;
-        if (x0 == 0) goto B13;
-        TailCall(Sekai.Core.VirtualLive.LockOnModule.ClearTarget);
+    B25:
+        if (w8 == 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+        UnresolvedCall();
+
+    B28:
+        if (x8 == 0) goto B30;
+        CallIndirect(x9);
+
+    B30:
+        UnresolvedCall();
+        if (x8 == 0) goto B32;
+        CallIndirect(x9);
+
+    B32:
+        return Result();
 
     B13:
         UnresolvedCall();
@@ -41,27 +52,25 @@ class GestureManager
 
     B2:
         // fcmp s0, #0.0
-        if (ArmCondition.GT) goto B128;
+        if (ArmCondition.GT) goto B153;
         if (x8 == 0) goto B117;
-        if (x0 == 0) goto B117;
-        _ = Core.VirtualLive.LockOnModule.IsLockOnDisableFlag;
-        if ((w0 & (1UL << 0)) != 0) goto B128;
-        if (x8 == 0) goto B117;
-        if (x8 == 0) goto B117;
-        if (x0 == 0) goto B7;
-        // cmp w11, w10
-        if (ArmCondition.LO) goto B128;
-        // cmp x9, x8
-        if (ArmCondition.NE) goto B128;
-        _ = Core.VirtualLive.GyroCamera.IsEnableEyeGuidance;
-        if ((w0 & (1UL << 0)) == 0) goto B18;
+        if (x9 == 0) goto B117;
+        if (w9 == 0) goto B8;
 
-    B128:
+    B153:
 
     B7:
         return Result();
 
-    B18:
+    B8:
+        if (x8 == 0) goto B117;
+        if (x0 == 0) goto B7;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B153;
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B153;
+        _ = Core.VirtualLive.GyroCamera.IsEnableEyeGuidance;
+        if ((w0 & (1UL << 0)) != 0) goto B153;
         if (x8 == 0) goto B117;
         if (x8 == 0) goto B117;
         _ = UnityEngine.Screen.width;
@@ -109,19 +118,22 @@ class GestureManager
         if (x0 == 0) goto B117;
         CallIndirect(x9);
         if (x0 == 0) goto B117;
-        if (x9 == 0) goto B133;
+        if (x9 == 0) goto B155;
 
     B43:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B138;
+        if (ArmCondition.EQ) goto B156;
         if (ArmCondition.NE) goto B43;
 
-    B133:
+    B155:
         UnresolvedCall();
+        goto B157;
+
+    B156:
+
+    B157:
         CallIndirect(x9);
         if (w9 != 0) goto B135;
-
-    B134:
         UnresolvedCall();
 
     B135:
@@ -140,11 +152,6 @@ class GestureManager
     B137:
         UnresolvedCall();
         goto B140;
-
-    B138:
-        CallIndirect(x9);
-        if (w9 != 0) goto B135;
-        goto B134;
 
     B57:
 
@@ -263,7 +270,7 @@ class GestureManager
         UnresolvedCall();
         if (x8 == 0) goto B117;
         if (x0 == 0) goto B117;
-        goto B150;
+        goto B158;
 
     B109:
 
@@ -278,7 +285,7 @@ class GestureManager
         if (x8 == 0) goto B117;
         if (x0 == 0) goto B117;
 
-    B150:
+    B158:
         Core.VirtualLive.LockOnModule.SetTarget(/* … */);
         goto B7;
 
@@ -771,7 +778,7 @@ class GestureManager
     public void Setup(VirtualLiveController controller, VirtualLiveJoystick joystick)
     {
         // Generated implementations: 4, 176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -790,9 +797,10 @@ class GestureManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B24:
+    B28:
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.VirtualLiveCameraRotater>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -1064,8 +1072,9 @@ class GestureManager
 
     B2:
         if (x8 == 0) goto B5;
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.Core.VirtualLive.LockOnModule.get_IsLockOnDisableFlag);
+        if (x8 == 0) goto B5;
+        // cmp w8, #0
+        return Result();
 
     B5:
         UnresolvedCall();

@@ -3,7 +3,7 @@ namespace Sekai.Result;
 
 class UIPartsMusicInfo.ViewData
 {
-    public ViewData(int musicId, ScoreRank rank, MusicDifficulty difficulty)
+    public ViewData(int musicId, ScoreRank rank, MusicDifficulty difficulty, bool usedCustomMusicScore = false, Nullable<int> overridePlayLevel)
     {
         CallConstructor<System.Object>(/* … */);
         return Result();
@@ -19,7 +19,17 @@ class UIPartsMusicInfo.ViewData
         return Result();
     }
 
+    public Nullable<int> get_OverridePlayLevel()
+    {
+        return Result();
+    }
+
     public ScoreRank get_ScoreRank()
+    {
+        return Result();
+    }
+
+    public bool get_UsedCustomMusicScore()
     {
         return Result();
     }

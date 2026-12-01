@@ -51,7 +51,7 @@ class JoinMysekaiTutorialActionState
 
     public UniTask OnJoinMysekaiActionCore(CancellationToken token)
     {
-        // Async MoveNext: 2696 bytes, 169 blocks, 66 conditional branches.
+        // Async MoveNext: 2700 bytes, 169 blocks, 66 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.LiveTransitioner.SafeFinish x1
@@ -66,7 +66,7 @@ class JoinMysekaiTutorialActionState
         // Async call: UnityEngine.Transform.get_forward x1
         // Async call: UnityEngine.Transform.get_position x1
         // Async call: UnityEngine.Transform.set_rotation x1
-        // Generated implementations: 2, 2708 bytes total.
+        // Generated implementations: 2, 2712 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -122,13 +122,13 @@ class JoinMysekaiTutorialActionState
 
     private UniTask StartMysekaiTransition(CancellationToken token)
     {
-        // Async MoveNext: 1064 bytes, 59 blocks, 25 conditional branches.
+        // Async MoveNext: 1068 bytes, 59 blocks, 25 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.LiveTransitioner.SafeFinish x1
         // Async call: Sekai.Mysekai.MysekaiTransitioner.SafeFinish x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 1076 bytes total.
+        // Generated implementations: 2, 1080 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

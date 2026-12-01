@@ -5,13 +5,16 @@ class MobAvatarPenlightController
 {
     public MobAvatarPenlightController(MobAvatarManager mobAvatarManager)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -40,13 +43,13 @@ class MobAvatarPenlightController
 
     private UniTaskVoid ApplyPenlightTalkAggregationResultAsync(List<MobAvatarPenlightController.WeightPenlightColorData> colorMaps, float colorMapSum, int applyMobCount, float applyInterval, CancellationToken ct)
     {
-        // Async MoveNext: 1412 bytes, 94 blocks, 36 conditional branches.
+        // Async MoveNext: 1416 bytes, 94 blocks, 36 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.ClientConfig.StreamingLive.get_PenlightTalkStampViewRate x1
         // Async call: Sekai.Core.Streaming.MobAvatarPenlightController.ApplyPenlightTalkAggregationResultForMob x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Time.get_realtimeSinceStartup x2
-        // Generated implementations: 2, 1424 bytes total.
+        // Generated implementations: 2, 1428 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -327,6 +330,31 @@ class MobAvatarPenlightController
         TailCall(Unresolved);
 
     B6:
+        UnresolvedCall();
+    }
+
+    public void ChangeLivePenlightColorById(int colorID)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B8;
+        MasterDataManager.GetMasterPenlightColor(/* … */);
+        if (x0 == 0) goto B7;
+        _ = MasterPenlightColor.Color;
+        if (x20 == 0) goto B8;
+        if (w8 == 0) goto B9;
+        TailCall(Sekai.Core.Streaming.MobAvatarPenlightController.ChangeLivePenlightColorByMap);
+
+    B7:
+        return;
+
+    B8:
+        UnresolvedCall();
+
+    B9:
         UnresolvedCall();
     }
 

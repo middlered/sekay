@@ -807,7 +807,6 @@ class ScreenLayerChallengeLiveFinalConfirm
         if (x0 == 0) goto B44;
         if (x8 == 0) goto B44;
         if (x8 == 0) goto B44;
-        if (x8 == 0) goto B44;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B44;

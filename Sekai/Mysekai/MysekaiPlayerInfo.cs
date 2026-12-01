@@ -127,7 +127,6 @@ class MysekaiPlayerInfo
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
 
     B2:
         if (w8 != 0) goto B4;
@@ -136,15 +135,11 @@ class MysekaiPlayerInfo
     B4:
         _ = ScreenManager.Instance;
         System.Int64.Parse(/* … */);
-        if (w8 == 0) goto B22;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if (w8 == 0) goto B29;
+        if ((w8 & (1UL << 0)) == 0) goto B30;
 
-    B21:
-        UnresolvedCall();
-
-    B6:
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
+    B27:
+        if (w8 == 0) goto B31;
 
     B8:
         UnresolvedCall();
@@ -159,7 +154,7 @@ class MysekaiPlayerInfo
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (w8 == 0) goto B17;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B18;
+        if (w0 == 0) goto B32;
 
     B13:
         UnresolvedCall();
@@ -170,17 +165,24 @@ class MysekaiPlayerInfo
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Unresolved);
 
-    B22:
+    B29:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B21;
-        goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
+
+    B30:
+        UnresolvedCall();
+        if (w8 != 0) goto B8;
+
+    B31:
+        UnresolvedCall();
+        goto B8;
 
     B17:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B13;
 
-    B18:
+    B32:
         return;
 
     B19:

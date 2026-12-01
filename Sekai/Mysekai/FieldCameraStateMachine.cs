@@ -44,7 +44,7 @@ class FieldCameraStateMachine
 
     private void SetUp(FieldCamera camera)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -68,7 +68,7 @@ class FieldCameraStateMachine
         UnresolvedCall();
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -94,10 +94,7 @@ class FieldCameraStateMachine
         CallConstructor<Mysekai.LockAtPlayerCameraState>(/* … */);
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        _ = ClientConfig.Mysekai.FieldCameraConfigAddDistanceRatio;
-        _ = ClientConfig.Mysekai.FieldCameraConfigMoveLookAtRatio;
+        CallConstructor<Mysekai.SiteMoveActionCameraState>(/* … */);
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.HouseEntryCameraState>(/* … */);

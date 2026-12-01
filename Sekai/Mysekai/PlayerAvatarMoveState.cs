@@ -42,11 +42,8 @@ class PlayerAvatarMoveState
 
     B15:
         if (x19 == 0) goto B18;
-        if (x20 == 0) goto B18;
-        if (x0 == 0) goto B18;
-        Avatar.AvatarBase.set_AnimationSpeed(/* … */);
-        if (x0 == 0) goto B18;
-        TailCall(Sekai.Avatar.AvatarBase.ChangeMotion);
+        if (x8 == 0) goto B18;
+        TailCall(Sekai.Mysekai.PlayerAvatarView.PlayAnimation);
 
     B18:
         UnresolvedCall();
@@ -95,14 +92,9 @@ class PlayerAvatarMoveState
         // fcmp s0, s1
         // fcmp s0, s2
         if (x8 == 0) goto B49;
-        if (x9 == 0) goto B49;
-        // cmp w10, #1
-        if (ArmCondition.NE) goto B22;
         if (x0 == 0) goto B49;
-        Avatar.AvatarBase.set_AnimationSpeed(/* … */);
+        Mysekai.PlayerAvatarView.UpdateAnimationSpeed(/* … */);
         if (x8 == 0) goto B49;
-
-    B22:
         if (x0 == 0) goto B49;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B49;

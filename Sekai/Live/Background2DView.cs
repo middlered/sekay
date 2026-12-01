@@ -10,21 +10,40 @@ class Background2DView
 
     public override void MusicStart(float time)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B13;
+        if ((w0 & (1UL << 0)) != 0) goto B31;
+        if (x8 == 0) goto B17;
+        if (x8 == 0) goto B17;
+        if (x8 == 0) goto B17;
+        // cmp x20, #1
+        if (ArmCondition.LT) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        Cysharp.Threading.Tasks.UniTaskVoid.Forget(/* … */);
+        if (x0 != 0) goto B5;
+        goto B17;
+
+    B3:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
         Movie.MovieManager.Play(/* … */);
         if (x0 == 0) goto B17;
+
+    B5:
         _ = UnityEngine.Renderer.material;
         if (x0 == 0) goto B17;
         UnityEngine.Material.HasProperty(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B31;
         if (x8 == 0) goto B17;
         if (x8 == 0) goto B17;
         // cmp w8, #4
@@ -32,16 +51,18 @@ class Background2DView
         if (x0 == 0) goto B17;
         _ = UnityEngine.Renderer.material;
         if (x0 == 0) goto B17;
-        TailCall(UnityEngine.Material.SetFloat);
-
-    B13:
-        return;
+        goto B30;
 
     B14:
         if (x0 == 0) goto B17;
         _ = UnityEngine.Renderer.material;
         if (x0 == 0) goto B17;
-        TailCall(UnityEngine.Material.SetFloat);
+
+    B30:
+        UnityEngine.Material.SetFloat(/* … */);
+
+    B31:
+        return;
 
     B17:
         UnresolvedCall();
@@ -133,6 +154,25 @@ class Background2DView
 
     B6:
         UnresolvedCall();
+    }
+
+    private UniTaskVoid SeekAndPlayMovieAsync(long startMusicTimeMs)
+    {
+        // Async MoveNext: 1144 bytes, 75 blocks, 27 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
+        // Async call: Sekai.Movie.MovieManager.GetFrameInfo x1
+        // Async call: Sekai.Movie.MovieManager.Play x2
+        // Async call: Sekai.Movie.MovieManager.SetSeekPosition x1
+        // Async call: Sekai.Movie.MovieManager.Stop x1
+        // Generated implementations: 2, 1156 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        return Result();
     }
 
     public override void Setup(BaseLiveController baseController)

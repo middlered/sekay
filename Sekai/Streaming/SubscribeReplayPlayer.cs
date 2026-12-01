@@ -605,6 +605,91 @@ class SubscribeReplayPlayer
         UnresolvedCall();
     }
 
+    public bool SeekToSeconds(float seconds)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        // fcmp s8, #0.0
+        if (ArmCondition.MI) goto B22;
+        if ((w8 & (1UL << 0)) == 0) goto B22;
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        TimeUtil.SecToTicks(/* … */);
+        if (x20 == 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        _ = System.DateTime.Now;
+        _ = System.DateTime.Ticks;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
+
+    B13:
+        Streaming.SubscribeReplayPlayer.RealTimeLiveReplayTimer.UpdateOffsetTicks(/* … */);
+        if (x21 == 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        goto B21;
+
+    B18:
+        if (w8 != 0) goto B20;
+        UnresolvedCall();
+
+    B20:
+        _ = System.DateTime.Now;
+        _ = System.DateTime.Ticks;
+
+    B21:
+        Streaming.SubscribeReplayPlayer.UpdateCurrentIndex(/* … */);
+
+    B22:
+        return Result();
+
+    B23:
+        UnresolvedCall();
+        goto B32;
+
+    B24:
+        UnresolvedCall();
+        goto B32;
+        goto B28;
+        goto B28;
+        goto B28;
+
+    B28:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B33;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w0 == 0) goto B31;
+        UnresolvedCall();
+        goto B22;
+
+    B31:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B32:
+        UnresolvedCall();
+
+    B33:
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
     private void SetTimer(ArchiveHeader header)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;

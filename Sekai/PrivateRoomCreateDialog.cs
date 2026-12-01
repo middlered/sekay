@@ -158,10 +158,10 @@ class PrivateRoomCreateDialog
 
     public void OnClickCopy()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B9:
+    B15:
         RoomIDCopyCompleteSubWindowDialog.Create(/* … */);
         if (x0 == 0) goto B4;
         CallIndirect(x9);
@@ -173,8 +173,7 @@ class PrivateRoomCreateDialog
         if (x0 == 0) goto B4;
         CallIndirect(x9);
         if (x20 == 0) goto B4;
-        if (x0 == 0) goto B4;
-        TailCall(Sekai.UI.CustomTextMesh.SetText);
+        TailCall(Sekai.RoomIDCopyCompleteSubWindowDialog.Setup);
 
     B4:
         UnresolvedCall();

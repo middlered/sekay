@@ -353,11 +353,11 @@ class VisitTopIconButton
 
     private void SetupLocked()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         Mysekai.VisitTopIconButton.GetLockedInfo(/* … */);
         Extensions.GraphicExtensions.ShowDisable<object>(/* … */);
         // cmp w8, #1

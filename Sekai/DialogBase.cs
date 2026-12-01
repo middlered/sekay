@@ -465,7 +465,7 @@ class DialogBase
         if ((w0 & (1UL << 0)) != 0) goto B10;
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B8;
+        if (w0 != 0) goto B13;
         goto B10;
 
     B6:
@@ -473,9 +473,10 @@ class DialogBase
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B10;
 
-    B8:
+    B13:
+        if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
-        DialogHeader.set_TitleKey(/* … */);
+        UI.CustomText.SetWordingText(/* … */);
 
     B10:
         DialogBase.SetupDialogSize(/* … */);

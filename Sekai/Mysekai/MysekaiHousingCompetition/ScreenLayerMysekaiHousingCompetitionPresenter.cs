@@ -562,7 +562,6 @@ class ScreenLayerMysekaiHousingCompetitionPresenter
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -599,11 +598,11 @@ class ScreenLayerMysekaiHousingCompetitionPresenter
         if (x9 == 0) goto B28;
         // cmp w8, w10
         if (ArmCondition.GE) goto B36;
-        goto B37;
+        goto B40;
 
     B36:
 
-    B37:
+    B40:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<ScreenLayerOtherProfileBase.BootArgs>(/* … */);

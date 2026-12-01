@@ -10,7 +10,7 @@ class VocalCardExchangeConfirmDialog
 
     private UniTask ExecuteExchange()
     {
-        // Async MoveNext: 1528 bytes, 101 blocks, 38 conditional branches.
+        // Async MoveNext: 1524 bytes, 101 blocks, 38 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
@@ -19,7 +19,7 @@ class VocalCardExchangeConfirmDialog
         // Async call: Sekai.Service.MaterialExchangeDataService.Exchange x1
         // Async call: Sekai.VocalCardExchangeConfirmDialog.OnExchangeSucceed x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
-        // Generated implementations: 2, 1540 bytes total.
+        // Generated implementations: 2, 1536 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -49,9 +49,8 @@ class VocalCardExchangeConfirmDialog
 
     protected override void OnClickOK()
     {
-        // Async MoveNext: 808 bytes, 48 blocks, 19 conditional branches.
-        // Async call: Sekai.VocalCardExchangeConfirmDialog.ExecuteExchange x1
-        // Generated implementations: 2, 820 bytes total.
+        // Async MoveNext: 920 bytes, 50 blocks, 20 conditional branches.
+        // Generated implementations: 2, 932 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -190,7 +189,7 @@ class VocalCardExchangeConfirmDialog
         if (x0 == 0) goto B94;
         UIPartsThumbnail.Stretch(/* … */);
         // cmp w24, #2
-        if (ArmCondition.LT) goto B95;
+        if (ArmCondition.LT) goto B101;
         if (x8 == 0) goto B94;
         if (w8 != 0) goto B23;
         UnresolvedCall();
@@ -224,7 +223,7 @@ class VocalCardExchangeConfirmDialog
         // cmp x23, x8
         if (ArmCondition.GE) goto B62;
         UnresolvedCall();
-        CallConstructor<VocalCardExchangeConfirmDialog.<>c__DisplayClass17_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x8 == 0) goto B94;
         // cmp x23, x9
         if (ArmCondition.HS) goto B82;
@@ -261,9 +260,9 @@ class VocalCardExchangeConfirmDialog
     B94:
         UnresolvedCall();
 
-    B95:
+    B101:
         UnresolvedCall();
-        CallConstructor<VocalCardExchangeConfirmDialog.<>c__DisplayClass17_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x8 == 0) goto B94;
         if (x0 == 0) goto B94;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -286,7 +285,7 @@ class VocalCardExchangeConfirmDialog
 
     B61:
         // cmp w8, #1
-        if (ArmCondition.GE) goto B99;
+        if (ArmCondition.GE) goto B102;
 
     B62:
         if (x0 == 0) goto B94;
@@ -334,9 +333,9 @@ class VocalCardExchangeConfirmDialog
     B79:
         return;
 
-    B99:
+    B102:
         UnresolvedCall();
-        CallConstructor<VocalCardExchangeConfirmDialog.<>c__DisplayClass17_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x8 == 0) goto B94;
         if (w8 != 0) goto B94;
 
@@ -346,8 +345,8 @@ class VocalCardExchangeConfirmDialog
 
     private void SetupSinglePriceIcons(string iconName)
     {
-        // Generated implementations: 4, 184 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        // Generated implementations: 4, 264 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -357,9 +356,9 @@ class VocalCardExchangeConfirmDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B13:
+    B14:
         UnresolvedCall();
-        CallConstructor<VocalCardExchangeConfirmDialog.<>c__DisplayClass18_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();

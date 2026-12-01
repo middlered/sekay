@@ -5,7 +5,7 @@ class MovieMaterialPlayer
 {
     public MovieMaterialPlayer()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -15,12 +15,12 @@ class MovieMaterialPlayer
         UnresolvedCall();
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
-        CallConstructor<Core.Streaming.MovieMaterialPlayer.MovieMaterialContainer>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<Core.Streaming.MovieMaterialPlayer.MovieMaterialContainer>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnityEngine.Shader.PropertyToID(/* … */);
         UnityEngine.Shader.PropertyToID(/* … */);

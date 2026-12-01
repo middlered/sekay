@@ -478,7 +478,9 @@ class ScreenLayerLiveLoading
 
     private UniTaskVoid StartDownloadAsync(CancellationToken ct)
     {
-        // Async MoveNext: 2656 bytes, 144 blocks, 51 conditional branches.
+        // Async MoveNext: 4152 bytes, 224 blocks, 81 conditional branches.
+        // Async call: CP.LogUtility.LogError x2
+        // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Sekai.AssetBundleManager.StartBundleListDownload x2
@@ -488,11 +490,16 @@ class ScreenLayerLiveLoading
         // Async call: Sekai.BootAssetUtility.GetPreDownloadAssetBundleNameList x1
         // Async call: Sekai.BootAssetUtility.GetPrePreDownloadAssetBundleNameList x1
         // Async call: Sekai.CutInControlUtility.SetupCutInFlag x1
+        // Async call: Sekai.LiveMusicData.set_MusicScore x1
+        // Async call: Sekai.LiveUtility.ConvertToMusicScore x1
+        // Async call: Sekai.MusicScoreMaker.Common.MusicScoreDataDownloader..ctor x1
+        // Async call: Sekai.MusicScoreMaker.Common.MusicScoreDataDownloader.ExecuteAsync x1
         // Async call: Sekai.ScreenLayerLiveLoading.StartMainDownload x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
-        // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x2
-        // Generated implementations: 6, 2708 bytes total.
+        // Async call: System.String.IsNullOrEmpty x1
+        // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x3
+        // Generated implementations: 6, 4204 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

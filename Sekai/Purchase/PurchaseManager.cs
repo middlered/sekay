@@ -14,7 +14,7 @@ class PurchaseManager
 
     public UniTask<Purchaser.BuyProductResult> BuyProduct(ShopBaseItemData.Setting setting)
     {
-        // Async MoveNext: 3524 bytes, 204 blocks, 77 conditional branches.
+        // Async MoveNext: 3528 bytes, 204 blocks, 77 conditional branches.
         // Async call: AdjustManager.TrackPurchase x1
         // Async call: CP.LogUtility.WriteLog x6
         // Async call: CP.Purchase.Purchaser.BuyProduct x1
@@ -28,7 +28,7 @@ class PurchaseManager
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove x1
         // Async call: System.Int32.ToString x1
         // Async call: System.String.Concat x4
-        // Generated implementations: 2, 3616 bytes total.
+        // Generated implementations: 2, 3620 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -108,12 +108,12 @@ class PurchaseManager
     private IEnumerator DelayInitialize()
     {
         // Generated implementations: 6, 236 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Purchase.PurchaseManager.<DelayInitialize>d__36>(/* … */);
         return Result();
     }
 
@@ -222,7 +222,7 @@ class PurchaseManager
 
     public UniTask Initialize()
     {
-        // Async MoveNext: 2028 bytes, 119 blocks, 49 conditional branches.
+        // Async MoveNext: 2032 bytes, 119 blocks, 49 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.Purchase.Purchaser..ctor x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
@@ -230,7 +230,7 @@ class PurchaseManager
         // Async call: Sekai.Purchase.PurchaseManager.InitializeIos x1
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 2632 bytes total.
+        // Generated implementations: 3, 2636 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -335,12 +335,12 @@ class PurchaseManager
 
     protected override void OnInitialize()
     {
-        // Async MoveNext: 460 bytes, 17 blocks, 5 conditional branches.
+        // Async MoveNext: 408 bytes, 15 blocks, 4 conditional branches.
+        // Async call: Sekai.Purchase.PurchaseManager.DelayInitialize x1
         // Async call: Sekai.Service.ServiceBase..ctor x1
         // Async call: Sekai.Service.UserDataService..ctor x1
-        // Async call: System.Object..ctor x1
         // Async call: UnityEngine.MonoBehaviour.StartCoroutine x1
-        // Generated implementations: 2, 472 bytes total.
+        // Generated implementations: 2, 420 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -592,21 +592,22 @@ class PurchaseManager
 
     public UniTask ReReflectProduct()
     {
-        // Async MoveNext: 3768 bytes, 208 blocks, 83 conditional branches.
+        // Async MoveNext: 3568 bytes, 202 blocks, 79 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: Sekai.CrystalShop.Data.ReReflectItemData..ctor x1
+        // Async call: Sekai.Purchase.PurchaseManager.GetReReflectReceiptFromItemId x1
         // Async call: Sekai.Purchase.PurchaseManager.PurchaseReceipt x1
         // Async call: Sekai.Purchase.PurchaseManager.ReReflectProductFinish x2
+        // Async call: Sekai.Purchase.PurchaseManager.get_NotPurchaseReceipts x1
         // Async call: Sekai.Service.ServiceException..ctor x1
         // Async call: System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.Dictionary.ValueCollection<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Values x1
         // Async call: System.Enum.ToString x3
         // Async call: System.Int32.ToString x1
         // Async call: System.String.Concat x3
-        // Generated implementations: 2, 3780 bytes total.
+        // Generated implementations: 2, 3580 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -620,20 +621,20 @@ class PurchaseManager
 
     private UniTask ReReflectProductFinish(string receipt, ShopBaseItemData.Setting setting)
     {
-        // Async MoveNext: 2436 bytes, 149 blocks, 53 conditional branches.
+        // Async MoveNext: 2280 bytes, 142 blocks, 48 conditional branches.
         // Async call: AdjustManager.TrackPurchase x1
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.Purchase.Purchaser.FinishPurchase x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
-        // Async call: Sekai.ApplicationLocalSettings.LoadFromStorage x2
-        // Async call: Sekai.ApplicationLocalSettings.SaveToStorage x2
         // Async call: Sekai.MasterDataManager.GetMasterBillingProduct x1
         // Async call: Sekai.MasterDataManager.GetMasterBillingShopItem x1
+        // Async call: Sekai.Purchase.PurchaseManager.SetEnableColorfulPassExpiredCheck x1
+        // Async call: Sekai.Purchase.PurchaseManager.SetEnableMysekaiColorfulPassExpiredCheck x1
+        // Async call: Sekai.Purchase.PurchaseManager.get_NotPurchaseReceipts x1
         // Async call: Sekai.Service.BillingDataService.AfterBilling x1
         // Async call: Sekai.Service.UserDataService.LoadColorfulPass x1
-        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove x1
-        // Generated implementations: 2, 2448 bytes total.
+        // Generated implementations: 2, 2292 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -649,7 +650,7 @@ class PurchaseManager
 
     public UniTask Refund()
     {
-        // Async MoveNext: 1508 bytes, 78 blocks, 27 conditional branches.
+        // Async MoveNext: 1512 bytes, 78 blocks, 27 conditional branches.
         // Async call: Sekai.Common1ButtonDialog.SetMessageBodyText x1
         // Async call: Sekai.Purchase.PurchaseManager.PenaltyDialog x1
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
@@ -657,7 +658,7 @@ class PurchaseManager
         // Async call: Sekai.Service.BillingDataService.Refund x1
         // Async call: Sekai.WordingManager.Get x2
         // Async call: System.String.Format x2
-        // Generated implementations: 2, 1520 bytes total.
+        // Generated implementations: 2, 1524 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

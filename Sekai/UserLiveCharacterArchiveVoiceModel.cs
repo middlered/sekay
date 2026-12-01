@@ -208,14 +208,11 @@ class UserLiveCharacterArchiveVoiceModel
     public bool IsAlreadyRead(MasterCharacterArchiveVoiceModel characterArchiveVoice)
     {
         if (x1 == 0) goto B7;
-        if (x8 == 0) goto B8;
+        _ = MasterCharacterArchiveVoiceModel.GroupId;
         TailCall(Sekai.UserLiveCharacterArchiveVoiceModel.IsAlreadyRead);
 
     B7:
         return Result();
-
-    B8:
-        UnresolvedCall();
     }
 
     public bool IsAlreadyRead(int archiveVoiceGroupId)
@@ -268,7 +265,7 @@ class UserLiveCharacterArchiveVoiceModel
     B2:
         if (x20 == 0) goto B34;
         if (w8 == 0) goto B12;
-        if (x8 == 0) goto B34;
+        _ = MasterInGameCutInCharactersModel.Id;
         if (x21 == 0) goto B34;
         if (x9 == 0) goto B10;
 
@@ -280,7 +277,7 @@ class UserLiveCharacterArchiveVoiceModel
     B10:
         UnresolvedCall();
         CallIndirect(x8);
-        if (w0 != 0) goto B21;
+        if (w0 != 0) goto B38;
 
     B11:
         return Result();
@@ -299,10 +296,10 @@ class UserLiveCharacterArchiveVoiceModel
         UnresolvedCall();
 
     B17:
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B37;
         UnresolvedCall();
 
-    B19:
+    B37:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -310,9 +307,9 @@ class UserLiveCharacterArchiveVoiceModel
         CallIndirect(x8);
         if (w0 == 0) goto B11;
 
-    B21:
-        if (x8 == 0) goto B34;
-        if (x20 == 0) goto B34;
+    B38:
+        _ = MasterInGameCutInCharactersModel.Id;
+        if (x21 == 0) goto B34;
         if (x9 == 0) goto B27;
 
     B25:

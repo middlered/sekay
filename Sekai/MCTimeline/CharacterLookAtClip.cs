@@ -5,15 +5,15 @@ class CharacterLookAtClip
 {
     public CharacterLookAtClip()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        TailCall(Sekai.MCTimeline.MCTimelineBaseClip..ctor);
+        TailCall(UnityEngine.Playables.PlayableAsset..ctor);
     }
 
     public override Playable CreatePlayable(PlayableGraph graph, GameObject owner)

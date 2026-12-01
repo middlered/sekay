@@ -10,7 +10,7 @@ class OfflineEventListDialog
 
     protected override void Awake()
     {
-        // Generated implementations: 2, 396 bytes total.
+        // Generated implementations: 2, 392 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

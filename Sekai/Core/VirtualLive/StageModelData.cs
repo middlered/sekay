@@ -53,11 +53,11 @@ class StageModelData
         // cmp w8, #1
         if (ArmCondition.NE) goto B18;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        goto B19;
+        goto B36;
 
     B18:
 
-    B19:
+    B36:
         CallConstructor<Core.StageInfo>(/* … */);
 
     B34:

@@ -9,22 +9,20 @@ class ScaleButtonTapEffect
         UnresolvedCall();
         UnityEngine.AnimationCurve.Linear(/* … */);
         UnresolvedCall();
-        TailCall(Sekai.UI.ButtonViewInteractionBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public override void OnButtonViewDisabled()
     {
-        UI.ButtonViewInteractionBase.OnButtonViewDisabled(/* … */);
-        if (x0 == 0) goto B5;
+        if (x0 == 0) goto B8;
         TailCall(DG.Tweening.TweenExtensions.Kill);
 
-    B5:
+    B8:
         return;
     }
 
     public override void OnButtonViewEnabled()
     {
-        UI.ButtonViewInteractionBase.OnButtonViewEnabled(/* … */);
         if (x0 == 0) goto B2;
         _ = UnityEngine.Transform.localScale;
         return;
@@ -35,13 +33,11 @@ class ScaleButtonTapEffect
 
     public override void OnPressed()
     {
-        UI.ButtonViewInteractionBase.OnPressed(/* … */);
         TailCall(Sekai.UI.ScaleButtonTapEffect.Play);
     }
 
     public override void OnReleased()
     {
-        UI.ButtonViewInteractionBase.OnReleased(/* … */);
         TailCall(Sekai.UI.ScaleButtonTapEffect.Reset);
     }
 

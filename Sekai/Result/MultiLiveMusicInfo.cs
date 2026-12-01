@@ -5,12 +5,12 @@ class MultiLiveMusicInfo
 {
     public MultiLiveMusicInfo()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.Result.ResultScreenBase..ctor);
     }
 
     public void PlayEndAnimation()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 12 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -61,7 +61,7 @@ class MultiLiveMusicInfo
     B2:
         if (x19 == 0) goto B5;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Result.UIPartsMusicInfo.ViewData>(/* … */);
         if (x0 == 0) goto B5;
         Result.UIPartsMusicInfo.Setup(/* … */);
         TailCall(Sekai.Result.MultiLiveMusicInfo.SetupScoreGauge);

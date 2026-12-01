@@ -5,7 +5,7 @@ class HomeBootData
 {
     public HomeBootData(MasterSpecialStoryEpisode needMasterSpecialStoryEpisode)
     {
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<BootDataBase>(/* … */);
         TailCall(Unresolved);
     }
 

@@ -58,7 +58,7 @@ class SelectOmikujiRarityDialog
         if (x23 == 0) goto B8;
 
     B5:
-        if (x22 != 0) goto B95;
+        if (x22 != 0) goto B111;
         goto B53;
 
     B7:
@@ -75,7 +75,7 @@ class SelectOmikujiRarityDialog
         UnresolvedCall();
         if (x22 == 0) goto B53;
 
-    B95:
+    B111:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Sort(/* … */);
         if (x0 == 0) goto B53;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -88,15 +88,15 @@ class SelectOmikujiRarityDialog
         if ((w9 & (1UL << 0)) != 0) goto B97;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
-        goto B98;
+        goto B113;
 
     B97:
-        if ((w9 & (1UL << 0)) != 0) goto B98;
+        if ((w9 & (1UL << 0)) != 0) goto B113;
 
     B19:
         UnresolvedCall();
 
-    B98:
+    B113:
         UnresolvedCall();
         UnresolvedCall();
         if (w8 != 0) goto B22;
@@ -111,18 +111,24 @@ class SelectOmikujiRarityDialog
         if (x8 == 0) goto B47;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x23 == 0) goto B34;
+        if (x24 == 0) goto B34;
 
     B26:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B45;
-        // cmp w24, w8
-        if (ArmCondition.GE) goto B103;
+        // cmp w25, w8
+        if (ArmCondition.GE) goto B121;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B52;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B55;
-        LotteryGame.LotteryGameUtility.GetMasterOmikujOf(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B119;
+        UnresolvedCall();
+
+    B119:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B129;
+        MasterDataManager.GetMasterOmikuji(/* … */);
         UnresolvedCall();
         goto B26;
 
@@ -132,18 +138,18 @@ class SelectOmikujiRarityDialog
         // cmp w8, #1
         if (ArmCondition.GE) goto B51;
 
-    B103:
-        if (x22 == 0) goto B48;
-        if (x0 == 0) goto B49;
+    B121:
+        if (x23 == 0) goto B49;
+        if (x0 == 0) goto B48;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x24 == 0) goto B50;
+        if (x25 == 0) goto B50;
         UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.AddListener(/* … */);
-        if (w8 != 0) goto B105;
+        if (w8 != 0) goto B123;
         UnresolvedCall();
 
-    B105:
+    B123:
         UnitUtility.GetName(/* … */);
         LotteryGame.SelectOmikujiUnitGroup.Refresh(/* … */);
         goto B14;
@@ -181,7 +187,7 @@ class SelectOmikujiRarityDialog
 
     B51:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 != 0) goto B106;
+        if (x0 != 0) goto B124;
 
     B52:
         UnresolvedCall();
@@ -190,9 +196,9 @@ class SelectOmikujiRarityDialog
     B53:
         UnresolvedCall();
 
-    B106:
+    B124:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 != 0) goto B107;
+        if (x8 != 0) goto B125;
 
     B55:
         UnresolvedCall();
@@ -201,8 +207,16 @@ class SelectOmikujiRarityDialog
     B56:
         UnresolvedCall();
 
-    B107:
-        LotteryGame.LotteryGameUtility.GetMasterOmikujOf(/* … */);
+    B125:
+        if ((w8 & (1UL << 0)) != 0) goto B127;
+        UnresolvedCall();
+
+    B127:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B129;
+        MasterDataManager.GetMasterOmikuji(/* … */);
+
+    B129:
         UnresolvedCall();
 
     B62:

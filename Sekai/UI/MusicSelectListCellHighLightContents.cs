@@ -122,7 +122,7 @@ class MusicSelectListCellHighLightContents
         MusicViewDataBase.GetMasterReleaseCondition(/* … */);
         if (x0 == 0) goto B10;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B18;
+        if (ArmCondition.NE) goto B20;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B14;
         MasterDataManager.GetMasterReleaseCondition(/* … */);
@@ -135,7 +135,10 @@ class MusicSelectListCellHighLightContents
         if (x0 == 0) goto B14;
         TailCall(Sekai.UI.UIPartsCommonBalloon.Hide);
 
-    B18:
+    B20:
+        if (x8 == 0) goto B14;
+        if (x8 == 0) goto B14;
+        _ = MusicViewDataBase.MusicId;
         UnresolvedCall();
         CallConstructor<UI.UIPartsReleaseConditionsBalloon.ViewData>(/* … */);
 

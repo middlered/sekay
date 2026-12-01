@@ -218,6 +218,134 @@ class TransformExtensions
         UnresolvedCall();
     }
 
+    public static void HideAllChildren(Transform parent)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B40;
+        UnityEngine.Transform.GetEnumerator(/* … */);
+
+    B4:
+        if (x19 == 0) goto B35;
+        if (x9 == 0) goto B9;
+
+    B7:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.NE) goto B7;
+
+    B9:
+        UnresolvedCall();
+        goto B11;
+
+    B10:
+
+    B11:
+        CallIndirect(x8);
+        if ((w0 & (1UL << 0)) == 0) goto B24;
+        if (x19 == 0) goto B36;
+        if (x9 == 0) goto B17;
+
+    B15:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.NE) goto B15;
+
+    B17:
+        UnresolvedCall();
+        goto B19;
+
+    B18:
+
+    B19:
+        CallIndirect(x8);
+        if (x0 == 0) goto B38;
+        // cmp w10, w9
+        if (ArmCondition.LO) goto B34;
+        // cmp x8, x1
+        if (ArmCondition.NE) goto B34;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B37;
+        UnityEngine.GameObject.SetActive(/* … */);
+        goto B4;
+
+    B24:
+        UnresolvedCall();
+        if (x0 == 0) goto B32;
+
+    B25:
+        if (x9 == 0) goto B29;
+
+    B27:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B30;
+        if (ArmCondition.NE) goto B27;
+
+    B29:
+        UnresolvedCall();
+        goto B31;
+
+    B30:
+
+    B31:
+        CallIndirect(x9);
+
+    B32:
+        if (x19 != 0) goto B41;
+        return;
+
+    B34:
+        UnresolvedCall();
+        goto B39;
+
+    B35:
+        UnresolvedCall();
+        goto B39;
+
+    B36:
+        UnresolvedCall();
+        goto B39;
+
+    B37:
+        UnresolvedCall();
+        goto B39;
+
+    B38:
+        UnresolvedCall();
+
+    B39:
+
+    B40:
+        UnresolvedCall();
+
+    B41:
+        UnresolvedCall();
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+
+    B47:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B50;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 != 0) goto B25;
+        goto B32;
+
+    B50:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
     public static bool IsRectInner(RectTransform self, RectTransform target)
     {
         Extensions.TransformExtensions.GetWorldRect(/* … */);

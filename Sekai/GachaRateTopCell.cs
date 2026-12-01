@@ -106,8 +106,9 @@ class GachaRateTopCell
     B29:
         if (x0 == 0) goto B33;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B33;
         if (x0 == 0) goto B33;
-        GachaRateCell.SetLineActive(/* … */);
+        UnityEngine.GameObject.SetActive(/* … */);
         return;
 
     B33:

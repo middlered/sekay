@@ -31,10 +31,9 @@ class ScreenLayerMysekaiBlockList
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B8;
+        if (x19 == 0) goto B14;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -48,7 +47,7 @@ class ScreenLayerMysekaiBlockList
         if (x0 == 0) goto B9;
         TailCall(Sekai.ScreenManager.PushUIScreen);
 
-    B8:
+    B14:
         return;
 
     B9:

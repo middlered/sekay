@@ -44,7 +44,7 @@ class ScenarioModelView
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_Live2D_ScenarioModelView__AttachEffect_object_ (Sekai_Live2D_ScenarioModelView_o* __this, int32_t effectType, const MethodInfo_43D5EA0* method) // Native signature
+    Il2CppObject* Sekai_Live2D_ScenarioModelView__AttachEffect_object_ (Sekai_Live2D_ScenarioModelView_o* __this, int32_t effectType, const MethodInfo_45EE6AC* method) // Native signature
     {
         if (x8 != 0) goto B40;
         UnresolvedCall();

@@ -297,6 +297,15 @@ class MasterMusicModel
         UnresolvedCall();
     }
 
+    public bool get_IsAvailableForMusicScoreMaker()
+    {
+        if (x8 == 0) goto B2;
+        return Result();
+
+    B2:
+        UnresolvedCall();
+    }
+
     public bool get_IsFullLength()
     {
         if (x8 == 0) goto B5;

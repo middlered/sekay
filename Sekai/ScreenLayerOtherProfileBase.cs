@@ -5,11 +5,6 @@ class ScreenLayerOtherProfileBase
 {
     protected ScreenLayerOtherProfileBase()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
-        UnresolvedCall();
         TailCall(Sekai.ScreenLayer..ctor);
     }
 
@@ -45,17 +40,14 @@ class ScreenLayerOtherProfileBase
 
     private bool CanFriendRequest()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
         if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;
         _ = AnotherUserConfig.FriendRequestStatus;
         if (w0 == 0) goto B7;
         // cmp w0, #1
         if (ArmCondition.NE) goto B8;
-        TailCall(System.String.op_Equality);
+        // cmp w8, #3
+        return Result();
 
     B7:
         return Result();
@@ -199,9 +191,8 @@ class ScreenLayerOtherProfileBase
 
     private void ExecuteBlockAPI()
     {
-        // Generated implementations: 2, 104 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
+        // Generated implementations: 2, 112 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -216,15 +207,15 @@ class ScreenLayerOtherProfileBase
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B46:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerOtherProfileBase.<>c__DisplayClass33_0>(/* … */);
         if (x19 == 0) goto B33;
         UnresolvedCall();
         if (x8 == 0) goto B33;
         if (x8 == 0) goto B33;
-        System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B15;
+        // cmp w8, #8
+        if (ArmCondition.NE) goto B15;
         Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner(/* … */);
         if (w0 == 0) goto B15;
         UnresolvedCall();
@@ -304,7 +295,7 @@ class ScreenLayerOtherProfileBase
 
     private UniTask ExecuteMysekaiCommunityReportAsync(long userId, CommunityReportUtility.CommunityReportType[] communityReportTypeList)
     {
-        // Async MoveNext: 2492 bytes, 121 blocks, 44 conditional branches.
+        // Async MoveNext: 2500 bytes, 121 blocks, 44 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.CommunityReportUtility.ExecuteMysekaiHousingCompetitionReportAsync x1
         // Async call: Sekai.CommunityReportUtility.ExecuteMysekaiHousingReportAsync x1
@@ -313,7 +304,7 @@ class ScreenLayerOtherProfileBase
         // Async call: Sekai.Mysekai.CommunityReport.MysekaiHousingCompetitionCommunityReportDialog.ShowAsync x1
         // Async call: Sekai.ScreenLayerOtherProfileBase.EnabledCommunityReportButton x2
         // Async call: System.Action..ctor x2
-        // Generated implementations: 2, 2504 bytes total.
+        // Generated implementations: 2, 2512 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -472,41 +463,37 @@ class ScreenLayerOtherProfileBase
 
     private bool IsEnabledMysekaiButton()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B5;
+    B25:
+        // cmp w8, #9
+        // ccmp w8, #0, #4, ls
+        if (ArmCondition.EQ) goto B6;
 
-    B4:
+    B26:
         return Result();
 
-    B5:
-        System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B12;
+    B6:
         if (x8 == 0) goto B21;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B12;
+        if (ArmCondition.NE) goto B27;
         _ = Mysekai.MysekaiTutorialUtility.RequireTutorial;
-        if ((w0 & (1UL << 0)) != 0) goto B12;
+        if ((w0 & (1UL << 0)) != 0) goto B27;
         if (x8 == 0) goto B21;
         if (x8 == 0) goto B21;
         Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B13;
+        if ((w0 & (1UL << 0)) == 0) goto B28;
 
-    B12:
+    B27:
         return Result();
 
-    B13:
-        System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B20;
+    B28:
+        // cmp w8, #8
+        if (ArmCondition.NE) goto B29;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Exsits;
-        if (w0 == 0) goto B4;
+        if (w0 == 0) goto B26;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B21;
         _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
@@ -516,9 +503,9 @@ class ScreenLayerOtherProfileBase
         if (x8 == 0) goto B21;
         System.Int64.ToString(/* … */);
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B12;
+        if ((w0 & (1UL << 0)) != 0) goto B27;
 
-    B20:
+    B29:
         return Result();
 
     B21:
@@ -560,7 +547,6 @@ class ScreenLayerOtherProfileBase
 
     B11:
         if (x8 == 0) goto B20;
-        UnresolvedCall();
         ScreenLayerOtherProfileBase.GetProfileAPI(/* … */);
         if (x0 != 0) goto B19;
         goto B29;
@@ -627,8 +613,8 @@ class ScreenLayerOtherProfileBase
 
     private void OnChangeBlockListEvent(BlockListButton.BlockStatus currentStatus)
     {
-        // Generated implementations: 1, 52 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 56 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -636,9 +622,9 @@ class ScreenLayerOtherProfileBase
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerOtherProfileBase.<>c__DisplayClass32_0>(/* … */);
         if (x19 == 0) goto B11;
         UnresolvedCall();
         if (x8 == 0) goto B11;
@@ -665,8 +651,8 @@ class ScreenLayerOtherProfileBase
 
     private void OnClickBlockListButton(BlockListButton.BlockStatus status)
     {
-        // Generated implementations: 4, 72 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 80 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -684,9 +670,9 @@ class ScreenLayerOtherProfileBase
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B26:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerOtherProfileBase.<>c__DisplayClass31_0>(/* … */);
         if (x21 == 0) goto B25;
         UnresolvedCall();
         if (w19 == 0) goto B14;
@@ -763,25 +749,9 @@ class ScreenLayerOtherProfileBase
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B19;
         UnresolvedCall();
-        if (x21 == 0) goto B20;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
-        if (x21 == 0) goto B20;
-        if (x9 == 0) goto B11;
-
-    B9:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B17;
-        if (ArmCondition.NE) goto B9;
-
-    B11:
-        UnresolvedCall();
-        CallIndirect(x8);
+        if (x0 == 0) goto B20;
+        _ = ScreenLayerOtherProfileBase.BootArgs.HasMysekaiReportCategoryData;
         if (w0 == 0) goto B20;
-
-    B12:
         UnresolvedCall();
 
     B20:
@@ -796,11 +766,6 @@ class ScreenLayerOtherProfileBase
         if (x20 == 0) goto B19;
         UnresolvedCall();
         return;
-
-    B17:
-        CallIndirect(x8);
-        if (w0 != 0) goto B12;
-        goto B20;
 
     B19:
         UnresolvedCall();
@@ -854,13 +819,9 @@ class ScreenLayerOtherProfileBase
         Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
         ScreenLayerOtherProfileBase.ShowUpdateBlockListResultDialog(/* … */);
         CP.GameObjectUtility.IsNull<object>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B6;
+        if ((w0 & (1UL << 0)) != 0) goto B8;
         if (x0 == 0) goto B30;
         BlockListButton.UpdateStatus(/* … */);
-
-    B6:
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
 
     B8:
         if (x8 == 0) goto B30;
@@ -869,7 +830,7 @@ class ScreenLayerOtherProfileBase
         if (w0 == 0) goto B13;
         // cmp w0, #1
         if (ArmCondition.NE) goto B14;
-        System.String.op_Equality(/* … */);
+        // cmp w8, #3
         goto B15;
 
     B13:
@@ -934,17 +895,12 @@ class ScreenLayerOtherProfileBase
         UI.CustomTextMesh.SetText(/* … */);
         if (x8 == 0) goto B29;
         if (x9 == 0) goto B29;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
-        UnresolvedCall();
-        if (x8 == 0) goto B29;
-
-    B9:
         if (x0 == 0) goto B29;
         _ = AnotherUserConfig.FriendRequestStatus;
         if (w0 == 0) goto B13;
         // cmp w0, #1
         if (ArmCondition.NE) goto B14;
-        System.String.op_Equality(/* … */);
+        // cmp w8, #3
         goto B15;
 
     B13:
@@ -994,13 +950,12 @@ class ScreenLayerOtherProfileBase
 
     private void OnPushedFriendButton()
     {
-        // Async MoveNext: 1076 bytes, 72 blocks, 28 conditional branches.
-        // Async call: Sekai.FriendButtonForEachStatus.Refresh x1
-        // Async call: Sekai.FriendButtonForEachStatus.set_Enable x1
+        // Async MoveNext: 1028 bytes, 69 blocks, 26 conditional branches.
         // Async call: Sekai.FriendUtility.ExecuteForApprovalStatus x1
-        // Async call: Sekai.FriendUtility.GetApprovalStatusTypeOf x2
+        // Async call: Sekai.FriendUtility.GetApprovalStatusTypeOf x1
+        // Async call: Sekai.ScreenLayerOtherProfileBase.UpdateFriendButtonStatus x1
         // Async call: UnityEngine.Behaviour.set_enabled x2
-        // Generated implementations: 2, 1088 bytes total.
+        // Generated implementations: 2, 1040 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1066,7 +1021,7 @@ class ScreenLayerOtherProfileBase
 
     private void SetupGotoMysekaiButton()
     {
-        // Generated implementations: 3, 852 bytes total.
+        // Generated implementations: 3, 812 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

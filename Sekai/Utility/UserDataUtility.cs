@@ -73,6 +73,26 @@ class UserDataUtility
         UnresolvedCall();
     }
 
+    public static string GetDisplayUserName(long userId, string userName)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
+        if (w0 == 0) goto B5;
+        if (w8 == 0) goto B6;
+        TailCall(Sekai.WordingManager.Get);
+
+    B5:
+        return Result();
+
+    B6:
+        UnresolvedCall();
+        TailCall(Sekai.WordingManager.Get);
+    }
+
     public static UserGacha GetGacha(int gachaId, int gachaBehaviorId)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -501,6 +521,78 @@ class UserDataUtility
     B153:
         UnresolvedCall();
         UnresolvedCall();
+    }
+
+    public static string GetResolvedDisplayUserName(long userId, string userName)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B5;
+        if (x8 == 0) goto B5;
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        goto B6;
+
+    B5:
+
+    B6:
+        if ((w9 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B10;
+        goto B11;
+
+    B9:
+        if ((w9 & (1UL << 0)) != 0) goto B11;
+
+    B10:
+        UnresolvedCall();
+
+    B11:
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        UnresolvedCall();
+        // cmp x21, x20
+        if (ArmCondition.NE) goto B19;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B18;
+        _ = UserInformationModel.UserName;
+
+    B18:
+        // cmp x0, #0
+
+    B19:
+        if ((w8 & (1UL << 0)) == 0) goto B22;
+        Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
+        if (w0 != 0) goto B23;
+
+    B21:
+        return Result();
+
+    B22:
+        UnresolvedCall();
+        UnresolvedCall();
+        Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
+        if (w0 == 0) goto B21;
+
+    B23:
+        if (w8 != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
+        WordingManager.Get(/* … */);
+        return Result();
     }
 
     public static bool IsOwnBlockedUser(long userId)

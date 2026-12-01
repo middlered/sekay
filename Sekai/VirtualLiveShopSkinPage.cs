@@ -591,39 +591,39 @@ class VirtualLiveShopSkinPage
         if (x0 == 0) goto B143;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B202;
+        if (ArmCondition.EQ) goto B245;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B200;
+        if (ArmCondition.EQ) goto B243;
         // cmp w8, #3
         if (ArmCondition.NE) goto B42;
         UnresolvedCall();
         CallConstructor<VirtualLiveShopCell.CoordinateViewData>(/* … */);
         if (x0 == 0) goto B147;
         UnresolvedCall();
-        if ((w26 & (1UL << 0)) != 0) goto B42;
+        if ((w25 & (1UL << 0)) != 0) goto B42;
         if (x8 == 0) goto B149;
         if (w9 == 0) goto B152;
         if (x8 != 0) goto B41;
         goto B150;
 
-    B200:
+    B243:
         UnresolvedCall();
         CallConstructor<VirtualLiveShopCell.CostumeViewData>(/* … */);
         if (x0 == 0) goto B145;
         UnresolvedCall();
-        if ((w26 & (1UL << 0)) != 0) goto B42;
+        if ((w25 & (1UL << 0)) != 0) goto B42;
         if (x8 == 0) goto B151;
         // tst w9, #0xfffffffe
         if (ArmCondition.EQ) goto B148;
         if (x8 != 0) goto B41;
         goto B154;
 
-    B202:
+    B245:
         UnresolvedCall();
         CallConstructor<VirtualLiveShopCell.AccessoryViewData>(/* … */);
         if (x0 == 0) goto B146;
         UnresolvedCall();
-        if ((w26 & (1UL << 0)) != 0) goto B42;
+        if ((w25 & (1UL << 0)) != 0) goto B42;
         if (x8 == 0) goto B153;
         // cmp w9, #2
         if (ArmCondition.LS) goto B155;

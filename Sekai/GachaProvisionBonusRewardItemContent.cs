@@ -126,9 +126,7 @@ class GachaProvisionBonusRewardItemContent
         CallIndirect(x9);
         ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
         if (x19 == 0) goto B40;
-        UnresolvedCall();
-        GachaItemBonusRewardRateContent.CreateCells(/* … */);
-        GachaItemBonusRewardRateContent.CreateWordCell(/* … */);
+        GachaItemBonusRewardRateContent.Setup(/* … */);
         if (w8 != 0) goto B39;
         UnresolvedCall();
 

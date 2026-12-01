@@ -65,11 +65,8 @@ class PlayerAvatarLockOnState
 
     B5:
         if (x19 == 0) goto B8;
-        if (x20 == 0) goto B8;
-        if (x0 == 0) goto B8;
-        Avatar.AvatarBase.set_AnimationSpeed(/* … */);
-        if (x0 == 0) goto B8;
-        TailCall(Sekai.Avatar.AvatarBase.ChangeMotion);
+        if (x8 == 0) goto B8;
+        TailCall(Sekai.Mysekai.PlayerAvatarView.PlayAnimation);
 
     B8:
         UnresolvedCall();

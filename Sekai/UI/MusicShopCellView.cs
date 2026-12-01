@@ -6,18 +6,18 @@ class MusicShopCellView
     public MusicShopCellView()
     {
         if ((w8 & (1UL << 0)) == 0) goto B3;
-        if (w8 == 0) goto B6;
+        if (w8 == 0) goto B8;
 
-    B5:
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+    B7:
+        TailCall(Sekai.UI.ButtonViewInteractionCellView..ctor);
 
     B3:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B7;
 
-    B6:
+    B8:
         UnresolvedCall();
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.UI.ButtonViewInteractionCellView..ctor);
     }
 
     private void Awake()
@@ -89,11 +89,11 @@ class MusicShopCellView
         if (x0 == 0) goto B6;
         UIPartsMusicDifficultyPlayLevel.Setup(/* … */);
         if (x0 == 0) goto B6;
-        TailCall(Sekai.UIPartsMusicDifficulty.Show);
+        TailJumpIndirect(x2);
 
     B4:
         if (x0 == 0) goto B6;
-        TailCall(Sekai.UIPartsMusicDifficulty.Hide);
+        TailJumpIndirect(x2);
 
     B6:
         UnresolvedCall();
@@ -221,11 +221,13 @@ class MusicShopCellView
         if (x0 == 0) goto B35;
         UIPartsMusicDifficultyPlayLevel.Setup(/* … */);
         if (x0 == 0) goto B35;
-        TailCall(Sekai.UIPartsMusicDifficulty.Show);
+        goto B40;
 
     B33:
         if (x0 == 0) goto B35;
-        TailCall(Sekai.UIPartsMusicDifficulty.Hide);
+
+    B40:
+        TailJumpIndirect(x2);
 
     B35:
         UnresolvedCall();

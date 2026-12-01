@@ -106,17 +106,18 @@ class ScreenLayerEventRanking
 
     protected override void OnInitComponent()
     {
-        // Async MoveNext: 2036 bytes, 114 blocks, 43 conditional branches.
+        // Async MoveNext: 1928 bytes, 112 blocks, 42 conditional branches.
         // Async call: Sekai.EventRanking.Data.EventRankingRewardData..ctor x1
         // Async call: Sekai.EventRanking.EventRankingContent.Initialize x1
         // Async call: Sekai.EventRanking.EventRankingContent.Refresh x1
         // Async call: Sekai.EventUtility.GetMasterEventStandbyScreenDisplayInSession x1
         // Async call: Sekai.EventUtility.GetUserEventPoint x1
+        // Async call: Sekai.ScreenLayerEventRanking.GetRewardCondition x1
         // Async call: Sekai.Service.EventRankingDataService..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 2048 bytes total.
+        // Generated implementations: 2, 1940 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

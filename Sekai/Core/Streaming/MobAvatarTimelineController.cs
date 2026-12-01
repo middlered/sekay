@@ -35,6 +35,15 @@ class MobAvatarTimelineController
         return;
     }
 
+    public void OnStartColorById(int colorID)
+    {
+        if (x8 == 0) goto B2;
+        CallIndirect(x9);
+
+    B2:
+        return;
+    }
+
     public void OnStartMotion(float time, float fade, MobAvatarMotionBehaviour.EventData eventData)
     {
         if (x8 == 0) goto B5;

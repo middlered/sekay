@@ -128,9 +128,7 @@ class Common2ButtonDialog
 
     public virtual void Initialize(string messageBodyKey, string okButtonLabelKey, string cancelButtonLabelKey, Action onClickOK, Action onClickCancel, DialogSize dialogSize = (DialogSize)3, bool allowCloseExternal = true)
     {
-        DialogBase.SetupDialogSize(/* … */);
-        DialogBase.SetActiveBackground(/* … */);
-        DialogBase.SetCloseExternal(/* … */);
+        DialogBase.Initialize(/* … */);
         TailCall(Sekai.Common2ButtonDialog.Initialize);
     }
 
@@ -154,6 +152,7 @@ class Common2ButtonDialog
 
     protected override void OnCloseExternal()
     {
+        DialogBase.OnCloseExternal(/* … */);
         TailJumpIndirect(x2);
     }
 

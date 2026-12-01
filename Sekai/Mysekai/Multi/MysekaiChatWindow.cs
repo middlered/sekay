@@ -523,7 +523,6 @@ class MysekaiChatWindow
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
 
     B21:
         UnresolvedCall();
@@ -538,15 +537,11 @@ class MysekaiChatWindow
     B5:
         _ = ScreenManager.Instance;
         System.Int64.Parse(/* … */);
-        if (w8 == 0) goto B24;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if (w8 == 0) goto B29;
+        if ((w8 & (1UL << 0)) == 0) goto B30;
 
-    B23:
-        UnresolvedCall();
-
-    B7:
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
+    B28:
+        if (w8 == 0) goto B31;
 
     B9:
         UnresolvedCall();
@@ -572,10 +567,17 @@ class MysekaiChatWindow
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Unresolved);
 
-    B24:
+    B29:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B23;
-        goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+
+    B30:
+        UnresolvedCall();
+        if (w8 != 0) goto B9;
+
+    B31:
+        UnresolvedCall();
+        goto B9;
 
     B18:
         UnresolvedCall();

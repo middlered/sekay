@@ -3,7 +3,18 @@ namespace Sekai.Live;
 
 class LongHoldCombo
 {
-    public LongHoldCombo(MusicScoreInfo info, NoteType type, LiveBundleBuildData liveBundleBuildData, float speedRatio, float laneOffset)
+    public LongHoldCombo()
+    {
+        TailCall(System.Object..ctor);
+    }
+
+    public LongHoldCombo(MusicScoreInfo info, NoteType type, float speedRatio, float laneOffset)
+    {
+        CallConstructor<Live.NoteBase>(/* … */);
+        return Result();
+    }
+
+    public LongHoldCombo(MusicScoreInfo info, NoteType type, int id, float speedRatio, float laneOffset)
     {
         CallConstructor<Live.NoteBase>(/* … */);
         return Result();
@@ -188,12 +199,12 @@ class LongHoldCombo
         CallIndirect(x8);
         // cmp w0, #2
         if (ArmCondition.LE) goto B12;
-        goto B19;
+        goto B21;
 
     B11:
         CallIndirect(x8);
         // cmp w0, #2
-        if (ArmCondition.GT) goto B19;
+        if (ArmCondition.GT) goto B21;
 
     B12:
         if (x8 == 0) goto B24;
@@ -209,15 +220,18 @@ class LongHoldCombo
         UnresolvedCall();
         CallIndirect(x8);
         // cmp w0, #3
-        if (ArmCondition.NE) goto B21;
-
-    B19:
-        goto B22;
+        if (ArmCondition.NE) goto B26;
+        goto B21;
 
     B20:
         CallIndirect(x8);
         // cmp w0, #3
-        if (ArmCondition.EQ) goto B19;
+        if (ArmCondition.EQ) goto B21;
+
+    B26:
+        if (x8 == 0) goto B24;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
 
     B21:
 
@@ -227,6 +241,9 @@ class LongHoldCombo
 
     B23:
         return;
+
+    B19:
+        goto B22;
 
     B24:
         UnresolvedCall();

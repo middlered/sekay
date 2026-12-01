@@ -194,7 +194,7 @@ class NormalCameraState
     public void OnEnter()
     {
         // Generated implementations: 1, 52 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -202,9 +202,9 @@ class NormalCameraState
         UnresolvedCall();
         UnresolvedCall();
 
-    B29:
+    B36:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.NormalCameraState.<>c__DisplayClass13_0>(/* … */);
         if (x20 == 0) goto B28;
         UnresolvedCall();
         if (x9 == 0) goto B28;

@@ -290,6 +290,7 @@ class MusicSelectGridCell
 
     B14:
         if (x8 == 0) goto B60;
+        if (x9 == 0) goto B60;
         if (x0 == 0) goto B60;
         UIPartsGroupMusicDifficultyClearStatus.Setup(/* … */);
         if (x8 == 0) goto B60;
@@ -524,7 +525,7 @@ class MusicSelectGridCell
         MusicViewDataBase.GetMasterReleaseCondition(/* … */);
         if (x0 == 0) goto B10;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B18;
+        if (ArmCondition.NE) goto B20;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B14;
         MasterDataManager.GetMasterReleaseCondition(/* … */);
@@ -537,7 +538,11 @@ class MusicSelectGridCell
         if (x0 == 0) goto B14;
         TailCall(Sekai.UI.UIPartsCommonBalloon.Hide);
 
-    B18:
+    B20:
+        if (x8 == 0) goto B14;
+        if (x8 == 0) goto B14;
+        if (x8 == 0) goto B14;
+        _ = MasterMusicAllModel.Id;
         UnresolvedCall();
         CallConstructor<UI.UIPartsReleaseConditionsBalloon.ViewData>(/* … */);
 
@@ -554,6 +559,10 @@ class MusicSelectGridCell
         if (x8 == 0) goto B5;
         if (x8 == 0) goto B5;
         UI.MusicSelectGridCell.UpdatePlayLv(/* … */);
+        if (x8 == 0) goto B6;
+        if (x9 == 0) goto B6;
+        if (x0 == 0) goto B6;
+        UIPartsGroupMusicDifficultyClearStatus.Setup(/* … */);
         if (x8 == 0) goto B6;
         if (x0 == 0) goto B6;
         MusicViewDataBase.IsReleased(/* … */);
@@ -575,22 +584,39 @@ class MusicSelectGridCell
 
     B2:
         if (x8 == 0) goto B15;
-        if (x0 == 0) goto B24;
+        if (x0 == 0) goto B63;
         if (w20 == 0) goto B25;
         if (x8 == 0) goto B31;
         MusicViewDataBase.ExistsDifficulty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B11;
-        if (x8 == 0) goto B43;
-        if (x8 == 0) goto B43;
-        if (x0 == 0) goto B43;
+        if ((w0 & (1UL << 0)) != 0) goto B52;
+        if (x22 == 0) goto B65;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
+        UnresolvedCall();
+
+    B49:
+        if (x0 == 0) goto B7;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B7;
+        if (x8 != 0) goto B52;
+
+    B7:
+        if (x8 == 0) goto B65;
+        if (x8 == 0) goto B65;
+        if (x0 == 0) goto B65;
         MasterMusicAllModel.GetDefaultDifficulty(/* … */);
 
-    B11:
-        if (x8 == 0) goto B43;
-        if (x0 == 0) goto B43;
-        MusicViewDataBase.GetPlayLevel(/* … */);
-        if (x0 == 0) goto B43;
-        TailCall(Sekai.UIPartsMusicDifficultyPlayLevel.Setup);
+    B52:
+        if (x22 == 0) goto B65;
+        if ((w8 & (1UL << 0)) != 0) goto B55;
+        UnresolvedCall();
+
+    B55:
+        if (x0 == 0) goto B61;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w0 == 0) goto B61;
+        if (x8 == 0) goto B61;
+        if (x0 != 0) goto B62;
+        goto B65;
 
     B15:
         if (x8 == 0) goto B27;
@@ -611,15 +637,12 @@ class MusicSelectGridCell
 
     B22:
 
-    B23:
+    B59:
         TailCall(CP.LogUtility.LogError);
 
-    B24:
-        return;
-
     B25:
-        if (x0 == 0) goto B43;
-        TailCall(Sekai.UIPartsMusicDifficulty.Hide);
+        if (x0 == 0) goto B65;
+        TailJumpIndirect(x2);
 
     B27:
         UnresolvedCall();
@@ -633,6 +656,17 @@ class MusicSelectGridCell
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B19;
         goto B20;
+
+    B61:
+        if (x0 == 0) goto B64;
+        MusicViewDataBase.GetPlayLevel(/* … */);
+        if (x0 == 0) goto B65;
+
+    B62:
+        UIPartsMusicDifficultyPlayLevel.Setup(/* … */);
+
+    B63:
+        return;
 
     B31:
         if (x8 == 0) goto B39;
@@ -652,7 +686,13 @@ class MusicSelectGridCell
         UnresolvedCall();
 
     B38:
-        goto B23;
+        goto B59;
+
+    B64:
+        if (x0 != 0) goto B62;
+
+    B65:
+        UnresolvedCall();
 
     B39:
         UnresolvedCall();
@@ -666,9 +706,6 @@ class MusicSelectGridCell
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B35;
         goto B36;
-
-    B43:
-        UnresolvedCall();
     }
 
     public void UpdateTournamentBadgeActive()

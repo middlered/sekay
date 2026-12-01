@@ -368,18 +368,18 @@ class NPCAvatarPresenter
 
     public UniTask DOLocalRotateAsync(Vector3 endValue, CancellationToken ct, RotateMode mode = (RotateMode)0, float time = 0)
     {
-        // Async MoveNext: 2208 bytes, 132 blocks, 53 conditional branches.
+        // Async MoveNext: 1852 bytes, 121 blocks, 47 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.MysekaiUtility.GetRotateTime x1
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.ChangeAnimation x2
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.GetRotateMotionFromTargetRotation x1
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.ResetMagicaBoneCloth x1
         // Async call: Sekai.Mysekai.NPCAvatarView.DOLocalRotateAsync x1
-        // Async call: Sekai.Mysekai.NPCAvatarView.ResetMagicaBoneCloth x1
         // Async call: UnityEngine.Component.get_transform x1
-        // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.Quaternion.Internal_MakePositive x1
         // Async call: UnityEngine.Quaternion.Internal_ToEulerRad x1
         // Async call: UnityEngine.Transform.get_rotation x1
-        // Generated implementations: 2, 2220 bytes total.
+        // Generated implementations: 2, 1864 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -603,12 +603,12 @@ class NPCAvatarPresenter
 
     public UniTask DoLookAtAsync(Vector3 towards, float duration, CancellationToken token, Ease ease = (Ease)12, Nullable<Vector3> up)
     {
-        // Async MoveNext: 2136 bytes, 122 blocks, 51 conditional branches.
+        // Async MoveNext: 1776 bytes, 112 blocks, 45 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.ChangeAnimation x2
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.GetRotateMotionFromTargetPosition x1
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.ResetMagicaBoneCloth x1
         // Async call: Sekai.Mysekai.NPCAvatarView.DoLookAtAsync x1
-        // Async call: Sekai.Mysekai.NPCAvatarView.ResetMagicaBoneCloth x1
-        // Async call: UnityEngine.Object.op_Equality x1
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -623,12 +623,12 @@ class NPCAvatarPresenter
 
     public UniTask DoLookAtAsync(Vector3 towards, float duration, Ease ease = (Ease)1, Nullable<Vector3> up)
     {
-        // Async MoveNext: 2024 bytes, 118 blocks, 49 conditional branches.
+        // Async MoveNext: 1664 bytes, 107 blocks, 43 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.ChangeAnimation x2
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.GetRotateMotionFromTargetPosition x1
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.ResetMagicaBoneCloth x1
         // Async call: Sekai.Mysekai.NPCAvatarView.DoLookAtAsync x1
-        // Async call: Sekai.Mysekai.NPCAvatarView.ResetMagicaBoneCloth x1
-        // Async call: UnityEngine.Object.op_Equality x1
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -642,11 +642,10 @@ class NPCAvatarPresenter
 
     public UniTask DoLookAtNoMotionAsync(Vector3 towards, float duration, Ease ease = (Ease)1, Nullable<Vector3> up)
     {
-        // Async MoveNext: 1076 bytes, 70 blocks, 30 conditional branches.
+        // Async MoveNext: 992 bytes, 63 blocks, 26 conditional branches.
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.ResetMagicaBoneCloth x1
         // Async call: Sekai.Mysekai.NPCAvatarView.DoLookAtAsync x1
-        // Async call: Sekai.Mysekai.NPCAvatarView.ResetMagicaBoneCloth x1
-        // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1088 bytes total.
+        // Generated implementations: 2, 1004 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -921,11 +920,10 @@ class NPCAvatarPresenter
 
     public UniTask ForceCancelFixtureAction()
     {
-        // Async MoveNext: 1480 bytes, 98 blocks, 44 conditional branches.
-        // Async call: Sekai.Mysekai.NPCAvatarFixtureActionState.ForceCancel x1
-        // Async call: Sekai.Mysekai.NPCAvatarFixtureActionState.WaitTimelineFinished x1
-        // Async call: Sekai.Mysekai.NPCAvatarStateMachine.get_CurrentState x2
-        // Generated implementations: 2, 1492 bytes total.
+        // Async MoveNext: 1584 bytes, 98 blocks, 43 conditional branches.
+        // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_CurrentState x2
+        // Generated implementations: 2, 1596 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1066,43 +1064,43 @@ class NPCAvatarPresenter
         if (x0 == 0) goto B110;
         ApiData.MasterMysekaiCharacterTalk.GetMysekaiGameCharacterUnitGroup(/* … */);
         if (x0 == 0) goto B140;
-        if (w8 == 0) goto B144;
-        if (x1 != 0) goto B146;
+        if (w8 == 0) goto B167;
+        if (x21 != 0) goto B169;
         goto B11;
 
-    B144:
+    B167:
         UnresolvedCall();
-        if (x1 != 0) goto B146;
+        if (x21 != 0) goto B169;
 
     B11:
-        if (w9 != 0) goto B145;
+        if (w9 != 0) goto B168;
         UnresolvedCall();
 
-    B145:
+    B168:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B146:
+    B169:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B148;
-        if (x1 != 0) goto B151;
-        goto B149;
+        if (w8 == 0) goto B171;
+        if (x21 != 0) goto B174;
+        goto B172;
 
-    B148:
+    B171:
         UnresolvedCall();
-        if (x1 != 0) goto B151;
+        if (x21 != 0) goto B174;
 
-    B149:
-        if (w9 != 0) goto B150;
+    B172:
+        if (w9 != 0) goto B173;
         UnresolvedCall();
 
-    B150:
+    B173:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B151:
+    B174:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1121,7 +1119,7 @@ class NPCAvatarPresenter
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B71;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.NPCAvatarPresenter.<>c__DisplayClass244_0>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B153;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B34;
@@ -1136,9 +1134,9 @@ class NPCAvatarPresenter
     B35:
         UnresolvedCall();
         UnresolvedCall();
-        if (x23 == 0) goto B76;
+        if (x23 == 0) goto B77;
         UnresolvedCall();
-        if (x20 == 0) goto B77;
+        if (x20 == 0) goto B78;
         if (x8 == 0) goto B72;
         if (x8 == 0) goto B72;
         if (x8 == 0) goto B72;
@@ -1153,11 +1151,13 @@ class NPCAvatarPresenter
         if (w8 == 0) goto B70;
         if (x8 == 0) goto B74;
         if (x8 == 0) goto B74;
-        if (x0 == 0) goto B74;
-        _ = Mysekai.NPCAvatarAITalkData.TargetFixture;
-        if (x0 == 0) goto B78;
+        if (x24 == 0) goto B74;
+        if (x0 == 0) goto B75;
+        _ = Mysekai.FixtureController.IsDisposed;
+        if ((w0 & (1UL << 0)) != 0) goto B75;
+        if (x0 == 0) goto B75;
         _ = Mysekai.FixtureController.ActionPoints;
-        if (x0 == 0) goto B82;
+        if (x0 == 0) goto B81;
         if (x9 == 0) goto B156;
 
     B54:
@@ -1173,15 +1173,15 @@ class NPCAvatarPresenter
 
     B157:
         CallIndirect(x9);
-        if (x0 == 0) goto B81;
         if (x0 == 0) goto B80;
-        _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B79;
+        _ = UnityEngine.GameObject.transform;
+        if (x0 == 0) goto B82;
         _ = UnityEngine.Transform.position;
         UnityEngine.AI.NavMesh.SamplePosition(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B70;
         _ = UnityEngine.AI.NavMeshHit.position;
-        if (x23 == 0) goto B75;
+        if (x23 == 0) goto B76;
         if ((w8 & (1UL << 0)) != 0) goto B65;
         UnresolvedCall();
 
@@ -1192,7 +1192,7 @@ class NPCAvatarPresenter
     B67:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B29;
-        if (x0 == 0) goto B75;
+        if (x0 == 0) goto B76;
         Mysekai.NPCAvatarView.ForceSetPosition(/* … */);
         goto B29;
 
@@ -1291,8 +1291,10 @@ class NPCAvatarPresenter
         if (w8 == 0) goto B126;
         if (x8 == 0) goto B140;
         if (x8 == 0) goto B140;
+        if (x19 == 0) goto B140;
         if (x0 == 0) goto B140;
-        _ = Mysekai.NPCAvatarAITalkData.TargetFixture;
+        _ = Mysekai.FixtureController.IsDisposed;
+        if ((w0 & (1UL << 0)) != 0) goto B140;
         if (x0 == 0) goto B140;
         _ = Mysekai.FixtureController.ActionPoints;
         if (x0 == 0) goto B140;
@@ -1326,21 +1328,21 @@ class NPCAvatarPresenter
         UnityEngine.AI.NavMesh.SamplePosition(/* … */);
         if (w0 == 0) goto B127;
         _ = UnityEngine.AI.NavMeshHit.position;
-        if ((w8 & (1UL << 0)) == 0) goto B164;
-        if (w9 == 0) goto B165;
+        if ((w8 & (1UL << 0)) == 0) goto B184;
+        if (w8 == 0) goto B185;
 
-    B163:
+    B183:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B138;
 
     B135:
         goto B127;
 
-    B164:
+    B184:
         UnresolvedCall();
-        if (w9 != 0) goto B163;
+        if (w8 != 0) goto B183;
 
-    B165:
+    B185:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B135;
@@ -2621,11 +2623,12 @@ class NPCAvatarPresenter
 
     public UniTask HideEmoticonAsync(bool isSendMultiplay = true)
     {
-        // Async MoveNext: 1360 bytes, 85 blocks, 36 conditional branches.
+        // Async MoveNext: 1248 bytes, 83 blocks, 35 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.get_Exsits x1
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.get_Room x2
-        // Generated implementations: 2, 1372 bytes total.
+        // Async call: Sekai.Mysekai.NPCAvatarEmoticonPresenter.HideEmoticon x1
+        // Generated implementations: 2, 1260 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -2752,25 +2755,30 @@ class NPCAvatarPresenter
     B2:
         if (x8 == 0) goto B33;
         if (x8 == 0) goto B33;
+        if (x20 == 0) goto B46;
         if (x0 == 0) goto B10;
-        _ = Mysekai.NPCAvatarAITalkData.TargetFixture;
-        if (x0 == 0) goto B10;
+        _ = Mysekai.FixtureController.IsDisposed;
+        if ((w0 & (1UL << 0)) != 0) goto B46;
+        if (x20 == 0) goto B46;
         Mysekai.FixtureController.GetSettableLayoutType(/* … */);
         // cmp w8, #4
         if (ArmCondition.NE) goto B11;
-        goto B10;
+
+    B46:
+
+    B10:
+        return Result();
 
     B11:
         _ = Mysekai.FixtureController.SystemFixtureType;
-        if ((w9 & (1UL << 0)) != 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B15;
-        goto B16;
+        goto B14;
+
+    B48:
 
     B14:
         if ((w9 & (1UL << 0)) != 0) goto B16;
-
-    B15:
         UnresolvedCall();
 
     B16:
@@ -2794,24 +2802,23 @@ class NPCAvatarPresenter
         Mysekai.GridPosition.op_Addition(/* … */);
         // cmp w24, w25, sxtb
         if (ArmCondition.GE) goto B22;
-        if (w8 != 0) goto B27;
-        goto B26;
+        goto B51;
 
     B22:
-        if (w8 != 0) goto B41;
+        if (w8 != 0) goto B50;
         UnresolvedCall();
 
-    B41:
+    B50:
         // cmp w9, w8, sxtb
-        if (w8 != 0) goto B27;
 
-    B26:
+    B51:
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
     B27:
         // cmp w8, w21, asr #24
         if (ArmCondition.GE) goto B29;
-        goto B42;
+        goto B52;
 
     B29:
         if (w8 != 0) goto B31;
@@ -2820,10 +2827,8 @@ class NPCAvatarPresenter
     B31:
         // cmp w8, w20, asr #24
 
-    B42:
-
-    B10:
-        return Result();
+    B52:
+        goto B10;
 
     B33:
         UnresolvedCall();
@@ -3399,12 +3404,23 @@ class NPCAvatarPresenter
     B2:
         if (x8 == 0) goto B17;
         if (x9 == 0) goto B17;
-        if (x0 == 0) goto B21;
+        if (x20 == 0) goto B22;
         // cmp w9, #7
         if (ArmCondition.NE) goto B13;
-        _ = Mysekai.NPCAvatarAITalkData.TargetFixture;
+        if (x0 == 0) goto B25;
+        _ = Mysekai.FixtureController.IsDisposed;
+        if ((w0 & (1UL << 0)) == 0) goto B27;
+
+    B25:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B11;
+        goto B17;
+
+    B27:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
+
+    B11:
         Mysekai.FixtureManager.GetGateFixture(/* … */);
         // cmp x20, x0
         if (ArmCondition.EQ) goto B22;
@@ -3415,8 +3431,6 @@ class NPCAvatarPresenter
         if (x8 == 0) goto B17;
         // cmp w8, #3
         // ccmp w8, #0x10, #4, ne
-
-    B21:
         return Result();
 
     B22:
@@ -3557,24 +3571,24 @@ class NPCAvatarPresenter
 
     private UniTask MoveNextPosition(MovePositionData nextPosition, CancellationToken moveStackCancellationToken, CancellationToken ct)
     {
-        // Async MoveNext: 1656 bytes, 122 blocks, 49 conditional branches.
+        // Async MoveNext: 1408 bytes, 97 blocks, 34 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Mysekai.NPCAvatarAIModel.SetRecalcucatePathAndMove x1
         // Async call: Sekai.Mysekai.NPCAvatarAutoMoveState.UpdatePosition x1
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.ChangeState x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetDestinationIfMoving x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetupMoveNavMesh x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.UpdateIKState x1
-        // Async call: Sekai.Mysekai.NPCAvatarStateMachine.ChangeStatus x1
-        // Async call: Sekai.Mysekai.NPCAvatarStateMachine.get_CurrentState x1
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_CurrentState x1
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_CurrentStateType x1
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_NavMeshAgent x3
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x2
         // Async call: UnityEngine.AI.NavMeshAgent.get_isOnNavMesh x1
         // Async call: UnityEngine.AI.NavMeshAgent.get_remainingDistance x1
         // Async call: UnityEngine.AI.NavMeshAgent.set_autoBraking x1
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Async call: UnityEngine.Object.op_Inequality x3
         // Async call: UnityEngine.Transform.get_position x1
-        // Generated implementations: 2, 1668 bytes total.
+        // Generated implementations: 2, 1420 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -3590,23 +3604,23 @@ class NPCAvatarPresenter
 
     public UniTask<NPCAvatarMoveResult> MoveToTargetAsync(CancellationToken destroyCancellationToken)
     {
-        // Async MoveNext: 2444 bytes, 184 blocks, 74 conditional branches.
+        // Async MoveNext: 2236 bytes, 161 blocks, 60 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCancel x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.ChangeState x2
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.IsDisposed x2
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.MoveNextPosition x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetupMoveNavMesh x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.TryGeneratePath x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.UpdateIKState x2
-        // Async call: Sekai.Mysekai.NPCAvatarStateMachine.ChangeStatus x2
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_NavMeshAgent x2
         // Async call: Sekai.Mysekai.NPCAvatarView.HasNextCorner x1
         // Async call: Sekai.Mysekai.NPCAvatarView.StepNextPosition x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x3
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.AI.NavMeshAgent.get_destination x1
         // Async call: UnityEngine.AI.NavMeshAgent.get_isOnNavMesh x1
-        // Async call: UnityEngine.Object.op_Inequality x2
-        // Generated implementations: 2, 2536 bytes total.
+        // Generated implementations: 2, 2328 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -3766,7 +3780,7 @@ class NPCAvatarPresenter
     private void OnReceiveTweetUI(MysekaiEventDataBase obj)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3774,9 +3788,9 @@ class NPCAvatarPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B24:
+    B25:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.NPCAvatarPresenter.<>c__DisplayClass98_0>(/* … */);
         if (x20 == 0) goto B23;
         if (x22 == 0) goto B8;
         // cmp w11, w9
@@ -5081,16 +5095,16 @@ class NPCAvatarPresenter
 
     public UniTask ShowEmoticonAsync(string label, Camera targetCamera, bool isPlaySE = true, CancellationToken ct, bool isSendMultiplay = true, bool useRootTransform = false)
     {
-        // Async MoveNext: 1832 bytes, 127 blocks, 50 conditional branches.
+        // Async MoveNext: 1836 bytes, 127 blocks, 50 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.get_Exsits x1
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.get_Room x2
+        // Async call: Sekai.Mysekai.NPCAvatarEmoticonPresenter..ctor x1
         // Async call: Sekai.Mysekai.NPCAvatarEmoticonPresenter.ShowEmoticonAsync x1
-        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.op_Equality x1
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x3
-        // Generated implementations: 2, 1844 bytes total.
+        // Generated implementations: 2, 1848 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -5201,7 +5215,7 @@ class NPCAvatarPresenter
     private void TeleportToNearestMovablePosition()
     {
         // Generated implementations: 1, 140 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B49;
+        if ((w8 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5217,9 +5231,9 @@ class NPCAvatarPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B49:
+    B55:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.NPCAvatarPresenter.<>c__DisplayClass177_0>(/* … */);
         _ = Mysekai.Site.SiteManager.Instance;
         if (x8 == 0) goto B48;
         if (x8 == 0) goto B48;
@@ -6535,7 +6549,7 @@ class NPCAvatarPresenter
 
     private NPCAvatarUpdateActionType TrySomeCharacterCommunication()
     {
-        // Generated implementations: 2, 372 bytes total.
+        // Generated implementations: 2, 264 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B33;
         if ((w8 & (1UL << 0)) == 0) goto B34;
 
@@ -6563,14 +6577,14 @@ class NPCAvatarPresenter
     B6:
         Mysekai.NPCAvatarPresenter.CanExecuteSomeCharacterCommunicationMain(/* … */);
         if (w0 == 0) goto B36;
-        if (w8 == 0) goto B37;
+        if (w8 == 0) goto B47;
         Mysekai.NPCAvatarSomeCharacterCommunicationExecutor.HasNearCharacter(/* … */);
         if (w0 != 0) goto B11;
 
     B36:
         return Result();
 
-    B37:
+    B47:
         UnresolvedCall();
         Mysekai.NPCAvatarSomeCharacterCommunicationExecutor.HasNearCharacter(/* … */);
         if (w0 == 0) goto B36;
@@ -6594,10 +6608,10 @@ class NPCAvatarPresenter
         if (w0 == 0) goto B36;
         if (x0 == 0) goto B20;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
-        if (w9 != 0) goto B40;
+        if (w9 != 0) goto B48;
         UnresolvedCall();
 
-    B40:
+    B48:
         Mysekai.NPCAvatarSomeCharacterCommunicationExecutor.IsAnyCharacterExecuting(/* … */);
         if (w0 == 0) goto B24;
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);

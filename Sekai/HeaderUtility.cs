@@ -137,6 +137,49 @@ class HeaderUtility
         UnresolvedCall();
     }
 
+    public static void HidePlayerInfo(bool isAnim = true)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B6;
+        goto B12;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B12;
+
+    B6:
+        ScreenManager.GetLayerComponent<object>(/* … */);
+        if (w8 == 0) goto B9;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B10;
+
+    B8:
+        return;
+
+    B9:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B8;
+
+    B10:
+        if (x20 == 0) goto B12;
+        TailCall(Sekai.ScreenLayerHeader.HidePlayerInfo);
+
+    B12:
+        UnresolvedCall();
+    }
+
     public static void SetDisplayHeader(ScreenLayerData data)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -157,7 +200,7 @@ class HeaderUtility
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (w8 == 0) goto B10;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B66;
+        if ((w0 & (1UL << 0)) == 0) goto B99;
 
     B9:
         return;
@@ -167,9 +210,22 @@ class HeaderUtility
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
 
-    B66:
+    B99:
         // cmp w8, #2
-        if (ArmCondition.GT) goto B69;
+        if (ArmCondition.LE) goto B67;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B19;
+        // cmp w8, #4
+        if (ArmCondition.EQ) goto B106;
+        // cmp w8, #6
+        if (ArmCondition.NE) goto B72;
+        if (x20 == 0) goto B65;
+        ScreenLayerHeader.ShowScreenImmediate(/* … */);
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B71;
+        goto B72;
+
+    B67:
         // cmp w8, #1
         if (ArmCondition.EQ) goto B21;
         // cmp w8, #2
@@ -180,13 +236,16 @@ class HeaderUtility
         if (ArmCondition.NE) goto B71;
         goto B72;
 
-    B69:
-        // cmp w8, #3
-        if (ArmCondition.EQ) goto B79;
-        // cmp w8, #4
-        if (ArmCondition.NE) goto B72;
+    B19:
         if (x20 == 0) goto B65;
-        goto B80;
+        goto B108;
+
+    B106:
+        if (x20 == 0) goto B65;
+
+    B108:
+        ScreenLayerHeader.HideScreen(/* … */);
+        goto B72;
 
     B21:
         if (x20 == 0) goto B65;
@@ -200,8 +259,6 @@ class HeaderUtility
     B72:
         // cmp w8, #2
         if (ArmCondition.LE) goto B81;
-
-    B73:
         // cmp w8, #3
         if (ArmCondition.EQ) goto B32;
         // cmp w8, #4
@@ -213,14 +270,6 @@ class HeaderUtility
         // cmp w8, #2
         if (ArmCondition.LE) goto B84;
         goto B87;
-
-    B79:
-        if (x20 == 0) goto B65;
-
-    B80:
-        ScreenLayerHeader.HideScreen(/* … */);
-        // cmp w8, #2
-        if (ArmCondition.GT) goto B73;
 
     B81:
         // cmp w8, #1

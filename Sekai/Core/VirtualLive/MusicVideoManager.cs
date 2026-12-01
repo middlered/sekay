@@ -980,6 +980,7 @@ class MusicVideoManager
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x0 == 0) goto B247;
@@ -994,12 +995,18 @@ class MusicVideoManager
 
     B268:
         UnresolvedCall();
-        goto B269;
+        goto B327;
 
     B9:
 
-    B269:
+    B327:
         CallIndirect(x9);
+        if (w8 != 0) goto B329;
+        UnresolvedCall();
+
+    B329:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B272;
         if (x25 == 0) goto B247;
         _ = UnityEngine.GameObject.gameObject;
         if (x0 == 0) goto B247;
@@ -1092,16 +1099,16 @@ class MusicVideoManager
     B282:
         UnresolvedCall();
         CallIndirect(x9);
-        if (x23 != 0) goto B284;
+        if (x23 != 0) goto B336;
         goto B247;
 
     B283:
         CallIndirect(x9);
         if (x23 == 0) goto B247;
 
-    B284:
+    B336:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        if (x21 == 0) goto B247;
+        if (x8 == 0) goto B247;
         if (w8 != 0) goto B58;
         UnresolvedCall();
 
@@ -1439,7 +1446,7 @@ class MusicVideoManager
 
     B196:
         if (x21 != 0) goto B241;
-        // cmp w23, #0xd
+        // cmp w23, #0xe
         if (ArmCondition.EQ) goto B145;
         if (w23 == 0) goto B145;
         goto B310;
@@ -1483,8 +1490,8 @@ class MusicVideoManager
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 != 0) goto B265;
 
-    B221:
-        // cmp w23, #0x13
+    B338:
+        // cmp w23, #0x14
         if (ArmCondition.EQ) goto B223;
         if (w23 != 0) goto B237;
 
@@ -1584,7 +1591,7 @@ class MusicVideoManager
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B221;
+        if (x21 == 0) goto B338;
 
     B265:
         UnresolvedCall();
@@ -1966,7 +1973,7 @@ class MusicVideoManager
 
     public void MCBindObjects(List<PlayableDirector> playableDirectors, StageObject stageObject)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B193;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1992,7 +1999,13 @@ class MusicVideoManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B193:
+        if (w8 != 0) goto B195;
+        UnresolvedCall();
+
+    B195:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B10;
         if (x0 == 0) goto B160;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         if (x0 == 0) goto B160;
@@ -2190,15 +2203,15 @@ class MusicVideoManager
 
     B91:
         _ = UnityEngine.Playables.PlayableBinding.sourceObject;
-        if (x0 == 0) goto B93;
+        if (x0 == 0) goto B199;
         // cmp w11, w10
-        if (ArmCondition.HS) goto B95;
+        if (ArmCondition.HS) goto B200;
 
-    B93:
+    B199:
         if (w8 != 0) goto B97;
         goto B96;
 
-    B95:
+    B200:
         // cmp x9, x8
         if (w8 != 0) goto B97;
 
@@ -2233,7 +2246,7 @@ class MusicVideoManager
 
     B108:
         if (x21 != 0) goto B165;
-        // cmp w23, #9
+        // cmp w23, #0xa
         if (ArmCondition.EQ) goto B41;
         if (w23 == 0) goto B41;
         goto B143;
@@ -2294,9 +2307,12 @@ class MusicVideoManager
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 != 0) goto B180;
 
-    B144:
-        // cmp w8, #0x10
-        if (ArmCondition.NE) goto B159;
+    B202:
+        // cmp w23, #0x11
+        if (ArmCondition.EQ) goto B145;
+        if (w23 != 0) goto B159;
+
+    B145:
         if (x0 == 0) goto B160;
         CallIndirect(x9);
         if (x0 == 0) goto B160;
@@ -2377,7 +2393,7 @@ class MusicVideoManager
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B144;
+        if (x21 == 0) goto B202;
 
     B180:
         UnresolvedCall();

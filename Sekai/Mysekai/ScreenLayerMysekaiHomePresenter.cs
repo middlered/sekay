@@ -21,13 +21,13 @@ class ScreenLayerMysekaiHomePresenter
         CallConstructor<Mysekai.ScreenLayerMysekaiHomeModel>(/* … */);
         UnresolvedCall();
         Mysekai.ScreenLayerMysekaiHomePresenter.SetupView(/* … */);
-        if (x21 == 0) goto B18;
+        if (x21 == 0) goto B21;
         UnresolvedCall();
         Mysekai.ScreenLayerMysekaiHomePresenter.SetupPresenter(/* … */);
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B21;
         Mysekai.ActionButton.MysekaiActionButtonsPresenter.ShowDashButton(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B21;
         Mysekai.GameStateManager.HasContext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B9;
         return Result();
@@ -38,25 +38,22 @@ class ScreenLayerMysekaiHomePresenter
 
     B11:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B21;
+        _ = ScreenManager.OnExecuteMysekaiBackKeyProcess;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         System.Delegate.Combine(/* … */);
-        if (x0 == 0) goto B16;
+        if (x0 == 0) goto B20;
         // cmp x9, x1
         if (ArmCondition.NE) goto B15;
-        // cmp x9, x1
-        if (ArmCondition.EQ) goto B17;
 
-    B15:
+    B20:
+        TailCall(Sekai.ScreenManager.set_OnExecuteMysekaiBackKeyProcess);
+
+    B21:
         UnresolvedCall();
 
-    B16:
-
-    B17:
-        TailCall(Unresolved);
-
-    B18:
+    B15:
         UnresolvedCall();
     }
 
@@ -101,27 +98,24 @@ class ScreenLayerMysekaiHomePresenter
     B7:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B15;
+        _ = ScreenManager.OnExecuteMysekaiBackKeyProcess;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         System.Delegate.Remove(/* … */);
-        if (x0 == 0) goto B12;
+        if (x0 == 0) goto B17;
         // cmp x9, x1
         if (ArmCondition.NE) goto B11;
-        // cmp x9, x1
-        if (ArmCondition.EQ) goto B13;
 
-    B11:
-        UnresolvedCall();
-
-    B12:
-
-    B13:
-        UnresolvedCall();
+    B17:
+        ScreenManager.set_OnExecuteMysekaiBackKeyProcess(/* … */);
 
     B14:
         TailCall(Unresolved);
 
     B15:
+        UnresolvedCall();
+
+    B11:
         UnresolvedCall();
     }
 
@@ -278,18 +272,17 @@ class ScreenLayerMysekaiHomePresenter
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B9;
 
-    B3:
+    B12:
+        _ = ScreenManager.OnExecuteMysekaiBackKeyProcess;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         System.Delegate.Combine(/* … */);
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B13;
         // cmp x9, x1
         if (ArmCondition.NE) goto B6;
-        // cmp x9, x1
-        if (ArmCondition.EQ) goto B11;
 
-    B6:
-        UnresolvedCall();
+    B13:
+        TailCall(Sekai.ScreenManager.set_OnExecuteMysekaiBackKeyProcess);
 
     B7:
         UnresolvedCall();
@@ -300,15 +293,13 @@ class ScreenLayerMysekaiHomePresenter
     B8:
         UnresolvedCall();
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B3;
+        if (x0 != 0) goto B12;
 
     B9:
         UnresolvedCall();
 
-    B10:
-
-    B11:
-        TailCall(Unresolved);
+    B6:
+        UnresolvedCall();
     }
 
     public void RemoveUnusedShowActionButtonStack()

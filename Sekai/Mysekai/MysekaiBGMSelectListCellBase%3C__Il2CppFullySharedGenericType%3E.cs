@@ -10,29 +10,12 @@ class MysekaiBGMSelectListCellBase<__Il2CppFullySharedGenericType>
 
     public void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B13:
+    B14:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
-        LruAssetCacheHandle<__Il2CppFullySharedGenericType>.IsValid(/* … */);
-        if (w0 == 0) goto B9;
-        if (x19 == 0) goto B10;
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
-        TailCall(Sekai.LruAssetCacheHandle.InternalHandle<__Il2CppFullySharedGenericType>.Dispose);
-
-    B9:
-        return;
-
-    B10:
-        UnresolvedCall();
+        TailCall(Sekai.LruAssetCacheHandle<__Il2CppFullySharedGenericType>.Dispose);
     }
 
     private UniTask LoadJacket(MysekaiMusicTrackType musicTrackType, string assetBundleName, string fileName)
@@ -70,12 +53,22 @@ class MysekaiBGMSelectListCellBase<__Il2CppFullySharedGenericType>
 
     private void OnDestroy()
     {
-        TailCall(Sekai.Mysekai.MysekaiBGMSelectListCellBase<__Il2CppFullySharedGenericType>.Dispose);
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+
+    B3:
+        UnresolvedCall();
+        TailCall(Sekai.LruAssetCacheHandle<__Il2CppFullySharedGenericType>.Dispose);
     }
 
     private void OnDisable()
     {
-        TailCall(Sekai.Mysekai.MysekaiBGMSelectListCellBase<__Il2CppFullySharedGenericType>.Dispose);
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+
+    B3:
+        UnresolvedCall();
+        TailCall(Sekai.LruAssetCacheHandle<__Il2CppFullySharedGenericType>.Dispose);
     }
 
     public virtual void Setup(T cellData)

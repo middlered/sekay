@@ -314,7 +314,7 @@ class MysekaiState
     private int ConvertCategoryTabTypeToIndex(MysekaiState.CategoryTabType tabType)
     {
         // Generated implementations: 2, 448 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -327,9 +327,9 @@ class MysekaiState
         UnresolvedCall();
         UnresolvedCall();
 
-    B24:
+    B26:
         UnresolvedCall();
-        CallConstructor<CharacterArchive.Mysekai.MysekaiState.<>c__DisplayClass35_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B23;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -398,39 +398,31 @@ class MysekaiState
 
     private Dictionary<MysekaiState.CategoryTabType, IMysekaiPagePresenter> CreatePagePresenters(CharacterArchiveMysekaiPageContainer pageContainer, int pageCharacterId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B13:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B7;
+        if (x20 == 0) goto B7;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B9:
+    B14:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<CharacterArchive.Mysekai.GeneralTalkCategoryMysekaiPageModel>(/* … */);
         UnresolvedCall();
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-        UnresolvedCall();
-
-    B12:
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageModel>(/* … */);
-        UnresolvedCall();
+        CallConstructor<CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPagePresenter>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         return Result();
 
@@ -440,7 +432,7 @@ class MysekaiState
 
     private UniTask CreateTalkData(int pageCharacterId, CharacterArchiveMysekaiCharacterTalkDataCache talkDataCache)
     {
-        // Async MoveNext: 1180 bytes, 54 blocks, 19 conditional branches.
+        // Async MoveNext: 1176 bytes, 54 blocks, 19 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.CharacterArchive.Mysekai.MysekaiState.CreateTalkDataAsync x1
         // Async call: Sekai.MasterDataManager.GetAllMasterMysekaiCharacterTalk x1
@@ -494,7 +486,7 @@ class MysekaiState
 
     private UniTask<IReadOnlyList<CharacterArchiveMysekaiCharacterTalkData>> CreateTalkDataAsync(int pageCharacterId, IReadOnlyList<IGrouping<int, MasterMysekaiCharacterTalk>> groupingCharacterTalks, CharacterArchiveMysekaiCharacterTalkDataCache talkDataCache)
     {
-        // Async MoveNext: 2988 bytes, 152 blocks, 56 conditional branches.
+        // Async MoveNext: 3104 bytes, 155 blocks, 58 conditional branches.
         // Async call: CP.LogUtility.WriteLog x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
@@ -503,8 +495,9 @@ class MysekaiState
         // Async call: Sekai.ApiData.MasterMysekaiCharacterTalk.get_AppearanceCharacterUnitIds x1
         // Async call: Sekai.Character2DModel..ctor x1
         // Async call: Sekai.CharacterArchive.Mysekai.CharacterArchiveMysekaiCharacterTalkData..ctor x1
+        // Async call: Sekai.CharacterArchive.Mysekai.CharacterArchiveMysekaiCharacterTalkDataCache.SaveToStorage x1
+        // Async call: Sekai.CharacterArchive.Mysekai.CharacterArchiveMysekaiCharacterTalkDataCache.SetTalkData x1
         // Async call: Sekai.CharacterArchive.Mysekai.MysekaiState.GetMasterMysekaiCharacterTalks x1
-        // Async call: Sekai.CharacterArchive.Mysekai.MysekaiState.SaveTalkData x1
         // Async call: Sekai.CharacterUtility.ConvertGameCharacterUnitToCharacter2D x1
         // Async call: Sekai.MasterDataManager.GetMasterCharacterArchiveMysekaiCharacterTalkGroups x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -512,10 +505,11 @@ class MysekaiState
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x4
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
+        // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.ToDictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 4, 3112 bytes total.
+        // Generated implementations: 4, 3228 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1037,15 +1031,14 @@ class MysekaiState
 
     private UniTask InitializeTalkDataList(int pageCharacterId)
     {
-        // Async MoveNext: 1192 bytes, 78 blocks, 30 conditional branches.
+        // Async MoveNext: 1320 bytes, 80 blocks, 31 conditional branches.
         // Async call: Sekai.CharacterArchive.Mysekai.CharacterArchiveMysekaiCharacterTalkDataCache.ExistsTalkData x1
         // Async call: Sekai.CharacterArchive.Mysekai.CharacterArchiveMysekaiCharacterTalkDataCache.IsSameDataVersion x1
         // Async call: Sekai.CharacterArchive.Mysekai.CharacterArchiveMysekaiCharacterTalkDataCache.LoadFromStorage x1
         // Async call: Sekai.CharacterArchive.Mysekai.CharacterArchiveMysekaiCharacterTalkDataCache.UpdateMasterDataVersion x1
-        // Async call: Sekai.CharacterArchive.Mysekai.MysekaiState.CreateTalkData x1
         // Async call: Sekai.CharacterArchive.Mysekai.MysekaiState.GetLocalTalkData x1
         // Async call: Sekai.EnvironmentConfig.get_VersionData x2
-        // Generated implementations: 2, 1204 bytes total.
+        // Generated implementations: 2, 1332 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1378,16 +1371,16 @@ class MysekaiState
 
     public override void OpenFilerDialog(Action<SortFilterDisplayStatus> onUpdateSortFilter)
     {
-        // Generated implementations: 1, 124 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        // Generated implementations: 1, 120 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B21:
+    B22:
         UnresolvedCall();
-        CallConstructor<CharacterArchive.Mysekai.MysekaiState.<>c__DisplayClass28_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
@@ -1582,26 +1575,11 @@ class MysekaiState
 
     B2:
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 == 0) goto B13;
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
+        if (x19 == 0) goto B4;
+        CharacterArchive.Mysekai.CharacterArchiveMysekaiCharacterTalkDataCache.SetTalkData(/* … */);
+        TailCall(Sekai.CharacterArchive.Mysekai.CharacterArchiveMysekaiCharacterTalkDataCache.SaveToStorage);
 
-    B8:
-        if (x0 == 0) goto B13;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B11;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B11:
-        if (w8 != 0) goto B12;
-        UnresolvedCall();
-
-    B12:
-        PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
-        return;
-
-    B13:
+    B4:
         UnresolvedCall();
     }
 
@@ -1938,7 +1916,7 @@ class MysekaiState
 
     private UniTask WaitCreationTalkData()
     {
-        // Async MoveNext: 1904 bytes, 116 blocks, 44 conditional branches.
+        // Async MoveNext: 2032 bytes, 125 blocks, 49 conditional branches.
         // Async call: CP.LogUtility.WriteLog x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.CharacterArchive.CharacterArchiveTabController.DisableClickTabs x1
@@ -1947,14 +1925,13 @@ class MysekaiState
         // Async call: Sekai.CharacterArchive.CharacterArchiveUnitTabController.EnableClickTabs x1
         // Async call: Sekai.CharacterArchive.Mysekai.MysekaiState.CreateTalkData x1
         // Async call: Sekai.CharacterArchive.Mysekai.MysekaiState.RefreshPage x1
-        // Async call: Sekai.CharacterArchive.Mysekai.MysekaiState.get_currentPagePresenter x1
         // Async call: Sekai.CharacterArchive.PageController.RefreshPage x1
         // Async call: Sekai.CharacterArchive.ScreenLayerCharacterArchive.ChangeEnableToggle x2
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 4, 2312 bytes total.
+        // Generated implementations: 4, 2440 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

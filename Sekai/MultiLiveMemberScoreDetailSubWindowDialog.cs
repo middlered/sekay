@@ -11,7 +11,7 @@ class MultiLiveMemberScoreDetailSubWindowDialog
     public void Setup(MultiLivePartyInfo partyInfo, List<UserMultiLiveClearScoreResponse> scores)
     {
         // Generated implementations: 1, 20 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B112;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -24,9 +24,9 @@ class MultiLiveMemberScoreDetailSubWindowDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B112:
         if (x8 == 0) goto B50;
-        if (x27 == 0) goto B51;
+        if (x26 == 0) goto B51;
         if (x9 == 0) goto B52;
         // cmp w8, w9
         if (ArmCondition.NE) goto B27;
@@ -73,13 +73,13 @@ class MultiLiveMemberScoreDetailSubWindowDialog
 
     B22:
         if (x8 == 0) goto B49;
-        // cmp w24, w9
+        // cmp w10, w9
         if (ArmCondition.HS) goto B46;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B48;
         _ = UserMultiLiveClearScoreResponse.ClearType;
-        if (x25 == 0) goto B47;
+        if (x9 == 0) goto B47;
         // cmp w0, #1
         MultiLiveMemberScoreDetailDialogPlayerCell.Setup(/* … */);
         goto B100;

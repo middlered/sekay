@@ -5,7 +5,7 @@ class NPCAvatarUtility
 {
     public static UniTask<NPCAvatarPresenter> CreateCharacterRandomPosition(int characterId, CancellationToken ct, int maxDistance = 3)
     {
-        // Async MoveNext: 2324 bytes, 154 blocks, 58 conditional branches.
+        // Async MoveNext: 2320 bytes, 154 blocks, 58 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
@@ -21,7 +21,7 @@ class NPCAvatarUtility
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 2556 bytes total.
+        // Generated implementations: 4, 2548 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

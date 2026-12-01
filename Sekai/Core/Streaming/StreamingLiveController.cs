@@ -1354,10 +1354,10 @@ class StreamingLiveController
         SuperVirtualLive.PlayerManager.DestroyAllPlayers(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (w8 != 0) goto B26;
+        if (w8 != 0) goto B32;
         UnresolvedCall();
 
-    B26:
+    B32:
         UIUtility.PlayLiveTransition(/* … */);
         if (x8 == 0) goto B30;
         if (x0 == 0) goto B30;
@@ -1418,10 +1418,10 @@ class StreamingLiveController
     B14:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B16:
+    B30:
         UIUtility.PlayLiveTransition(/* … */);
         if (x8 == 0) goto B29;
         if (x0 == 0) goto B29;
@@ -2167,10 +2167,10 @@ class StreamingLiveController
     B39:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (w8 != 0) goto B41;
+        if (w8 != 0) goto B56;
         UnresolvedCall();
 
-    B41:
+    B56:
         TailCall(Sekai.UIUtility.PlayLiveTransition);
 
     B28:
@@ -2310,15 +2310,17 @@ class StreamingLiveController
 
     protected override void PreExit()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B73;
         if (w8 == 0) goto B5;
 
     B2:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B61;
-        goto B13;
+        goto B74;
 
-    B4:
+    B73:
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2328,27 +2330,49 @@ class StreamingLiveController
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B74;
 
     B61:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B13;
+        if (ArmCondition.NE) goto B74;
         if (x8 == 0) goto B48;
         if (x8 == 0) goto B48;
-        if (x0 == 0) goto B13;
+        if (x0 == 0) goto B74;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B13;
+        if (ArmCondition.LO) goto B74;
         // cmp x9, x8
-        if (ArmCondition.NE) goto B13;
+        if (ArmCondition.NE) goto B74;
         Streaming.SubscribeReplayPlayer.set_Pause(/* … */);
 
-    B13:
-        if (w8 == 0) goto B50;
+    B74:
+        if (x8 == 0) goto B83;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B48;
+        CallIndirect(x9);
+        if (x21 == 0) goto B48;
+        AssetManager.RemoveProtectedAssetBundle(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B48;
+        AssetManager.RemoveProtectedAssetBundle(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B48;
+        CallIndirect(x9);
+        if (x21 == 0) goto B48;
+        AssetManager.DisposeImmediate(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B48;
+        CallIndirect(x9);
+        if (x21 == 0) goto B48;
+        AssetManager.DisposeImmediate(/* … */);
+        UnresolvedCall();
+
+    B83:
+        if (w9 == 0) goto B85;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B51;
         goto B15;
 
-    B50:
+    B85:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B15;
@@ -2435,10 +2459,10 @@ class StreamingLiveController
 
     B45:
         Core.Live.LiveAssetBundleUtility.Release(/* … */);
-        if (w8 != 0) goto B47;
+        if (w8 != 0) goto B86;
         UnresolvedCall();
 
-    B47:
+    B86:
         Core.Rendering.RenderConfig.ApplyURP(/* … */);
         TailCall(Sekai.UsageHistoryData.SaveToStorage);
 
@@ -2677,7 +2701,17 @@ class StreamingLiveController
 
     protected override void Setup()
     {
+        // Generated implementations: 2, 372 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2768,6 +2802,27 @@ class StreamingLiveController
         UnresolvedCall();
         if (x0 == 0) goto B85;
         Core.Streaming.ResourceManager.Setup(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w8 != 0) goto B114;
+        UnresolvedCall();
+
+    B114:
+        AssetBundleNames.GetShaderGroupName(/* … */);
+        if (x21 == 0) goto B85;
+        AssetManager.LoadAssetBundle(/* … */);
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        AssetBundleNames.GetShaderGroupName(/* … */);
+        if (x22 == 0) goto B85;
+        AssetManager.LoadAssetBundle(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B85;
+        CallIndirect(x9);
+        if (x22 == 0) goto B85;
+        AssetManager.AddProtectedAssetBundle(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B85;
+        AssetManager.AddProtectedAssetBundle(/* … */);
         UnresolvedCall();
         CallConstructor<Core.Streaming.ResourceAdapter>(/* … */);
         UnresolvedCall();
@@ -2845,10 +2900,37 @@ class StreamingLiveController
         // tst w8, #0xfffffffe
         if (ArmCondition.EQ) goto B86;
         UnresolvedCall();
-        if (w8 != 0) goto B48;
+        if (w8 != 0) goto B121;
         UnresolvedCall();
 
-    B48:
+    B121:
+        UnresolvedCall();
+        if (w8 == 0) goto B125;
+        if (x22 == 0) goto B126;
+
+    B123:
+        if (x21 != 0) goto B129;
+        goto B85;
+
+    B125:
+        UnresolvedCall();
+        if (x22 != 0) goto B123;
+
+    B126:
+        if (w9 != 0) goto B128;
+        UnresolvedCall();
+
+    B128:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (x21 == 0) goto B85;
+
+    B129:
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x21 == 0) goto B85;
         UnresolvedCall();
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B85;
@@ -2877,10 +2959,10 @@ class StreamingLiveController
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         // cmp w8, #1
         if (ArmCondition.NE) goto B69;
-        if (w9 != 0) goto B105;
+        if (w8 != 0) goto B132;
         UnresolvedCall();
 
-    B105:
+    B132:
         WordingManager.Get(/* … */);
         if (w8 != 0) goto B63;
         UnresolvedCall();
@@ -2959,8 +3041,9 @@ class StreamingLiveController
 
     private UniTask SetupAsync()
     {
-        // Async MoveNext: 2608 bytes, 155 blocks, 53 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async MoveNext: 2712 bytes, 161 blocks, 55 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
+        // Async call: CP.SystemUtility.GCCollect x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Core.Streaming.StreamingLiveController.OnReceiveEmergency x1
         // Async call: Sekai.Core.Streaming.StreamingLiveController.SetupPlayer x1
@@ -2969,6 +3052,7 @@ class StreamingLiveController
         // Async call: Sekai.Core.Streaming.StreamingManager.Setup x1
         // Async call: Sekai.LiveTransitioner.Finish x1
         // Async call: Sekai.LoginStatusKeeper.Run x1
+        // Async call: Sekai.MasterDataManager.DeleteMasterResourceBoxExceptStreamingLive x1
         // Async call: Sekai.ScreenLayerVirtualLiveFrontView.OpenErrorDialog x1
         // Async call: Sekai.Streaming.SubscribeManager.GetAccepter<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.StreamingLive.LiveMultiplayController.get_InNoiceGroup x1
@@ -2979,7 +3063,7 @@ class StreamingLiveController
         // Async call: UnityEngine.Object.op_Inequality x3
         // Async call: UnityEngine.SystemInfo.get_deviceModel x1
         // Async call: UnityEngine.SystemInfo.get_operatingSystem x1
-        // Generated implementations: 4, 3380 bytes total.
+        // Generated implementations: 4, 3484 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -3024,7 +3108,7 @@ class StreamingLiveController
 
     private UniTask<bool> SetupPlayer()
     {
-        // Async MoveNext: 9224 bytes, 525 blocks, 164 conditional branches.
+        // Async MoveNext: 9328 bytes, 535 blocks, 167 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x3
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
@@ -3054,7 +3138,7 @@ class StreamingLiveController
         // Async call: Sekai.SuperVirtualLive.LobbyMultiplayController.get_Instance x1
         // Async call: Sekai.SuperVirtualLive.MultiplayControllerBase.CheckConnectionStatus x1
         // Async call: Sekai.SuperVirtualLive.PlayerManager.CreateOfflinePlayer x2
-        // Async call: Sekai.SuperVirtualLive.PlayerManager.Destroy x1
+        // Async call: Sekai.SuperVirtualLive.PlayerManager.Destroy x2
         // Async call: Sekai.SuperVirtualLive.PlayerManager.InitializeLive x3
         // Async call: Sekai.SuperVirtualLive.PlayerManager.SetupLivePlayerController x2
         // Async call: Sekai.SuperVirtualLive.RoomBase.GetScheduleId x1
@@ -3070,11 +3154,11 @@ class StreamingLiveController
         // Async call: UnityEngine.Component.get_transform x6
         // Async call: UnityEngine.MonoBehaviour.StartCoroutine x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Async call: UnityEngine.Object.op_Inequality x1
+        // Async call: UnityEngine.Object.op_Inequality x2
         // Async call: UnityEngine.Resources.Load<object> x3
         // Async call: UnityEngine.Transform.get_position x3
         // Async call: UnityEngine.Transform.set_position x3
-        // Generated implementations: 6, 9836 bytes total.
+        // Generated implementations: 6, 9940 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -3388,16 +3472,38 @@ class StreamingLiveController
 
     private void TransitionScene(MenuScreenType outgameBootScreen, SceneManager.Scene nextScene)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B13;
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B22;
+        if (w8 == 0) goto B23;
 
-    B13:
-        if (w8 != 0) goto B15;
-        UnresolvedCall();
-
-    B15:
+    B20:
         Live.ScreenConfig.ResetResolution(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B24;
+        goto B10;
+
+    B22:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B20;
+
+    B23:
+        UnresolvedCall();
+        Live.ScreenConfig.ResetResolution(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B10;
+
+    B24:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B28;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B10;
+        MasterDataManager.LoadCachedMasterData(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B10;
+        MasterDataManager.ResetResourceBoxDeletedForStreamingLive(/* … */);
+
+    B28:
         if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 

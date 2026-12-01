@@ -124,7 +124,7 @@ class TutorialUnitSelectSekaiInfo
 
     B2:
         if (x0 == 0) goto B11;
-        UnitLogoLoader.LoadForRuntime(/* … */);
+        UnitLogoLoader.Load(/* … */);
         if (x8 == 0) goto B11;
         if (w8 != 0) goto B6;
         UnresolvedCall();
@@ -132,13 +132,8 @@ class TutorialUnitSelectSekaiInfo
     B6:
         if (x20 == 0) goto B11;
         CallIndirect(x9);
-        if (x20 == 0) goto B11;
-        if ((w8 & (1UL << 0)) != 0) goto B16;
-        UnresolvedCall();
-
-    B16:
         if (x0 == 0) goto B11;
-        CallIndirect(x9);
+        UITextTypingPlayer.Clear(/* … */);
         if (x0 == 0) goto B11;
         if (x8 == 0) goto B11;
         TailCall(Sekai.UITextTypingPlayer.Play);
@@ -542,28 +537,23 @@ class TutorialUnitSelectSekaiInfo
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B23;
-        UnitLogoLoader.LoadForRuntime(/* … */);
-        if (x8 == 0) goto B24;
+        if (x0 == 0) goto B22;
+        UnitLogoLoader.Load(/* … */);
+        if (x8 == 0) goto B23;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
     B6:
-        if (x20 == 0) goto B25;
+        if (x20 == 0) goto B24;
         CallIndirect(x9);
-        if (x8 == 0) goto B26;
-        if (w8 != 0) goto B70;
+        if (x8 == 0) goto B25;
+        if (w8 != 0) goto B77;
         UnresolvedCall();
 
-    B70:
+    B77:
         UIUtility.BlinkImage(/* … */);
-        if (x20 == 0) goto B22;
-        if ((w8 & (1UL << 0)) != 0) goto B73;
-        UnresolvedCall();
-
-    B73:
-        if (x0 == 0) goto B22;
-        CallIndirect(x9);
+        if (x0 == 0) goto B26;
+        UITextTypingPlayer.Clear(/* … */);
         if (x20 == 0) goto B27;
         if (x8 == 0) goto B28;
         if (x0 == 0) goto B29;

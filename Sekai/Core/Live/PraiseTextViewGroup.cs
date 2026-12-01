@@ -207,8 +207,9 @@ class PraiseTextViewGroup
         ColorUtility.GetMultiLivePlayerColor(/* … */);
         if (x0 == 0) goto B29;
         Core.Live.SkillTextViewThumbnail.Initialize(/* … */);
+        if (x8 == 0) goto B29;
         if (x0 == 0) goto B29;
-        Core.Live.SkillTextViewThumbnail.SetFrameColor(/* … */);
+        UnityEngine.SpriteRenderer.set_color(/* … */);
         goto B5;
 
     B26:
@@ -292,7 +293,7 @@ class PraiseTextViewGroup
         if (x19 == 0) goto B13;
         // cmp w8, #1
         if (ArmCondition.LT) goto B14;
-        goto B7;
+        goto B15;
 
     B5:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
@@ -301,7 +302,7 @@ class PraiseTextViewGroup
         // cmp x24, x8
         if (ArmCondition.GE) goto B14;
 
-    B7:
+    B15:
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
         _ = UnityEngine.Component.transform;

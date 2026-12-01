@@ -399,7 +399,7 @@ class SceneMysekai
     B4:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B6;
-        return;
+        TailCall(Sekai.ScreenManager.RemoveSceneBackKeyHandler);
 
     B6:
         UnresolvedCall();
@@ -701,7 +701,7 @@ class SceneMysekai
 
     private UniTask SetupAsync(CancellationToken ct)
     {
-        // Async MoveNext: 9612 bytes, 609 blocks, 238 conditional branches.
+        // Async MoveNext: 9616 bytes, 609 blocks, 238 conditional branches.
         // Async call: CP.LogUtility.WriteLog x10
         // Async call: CP.SingletonMonoBehaviour<object>.SetupInstance x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x14
@@ -745,6 +745,7 @@ class SceneMysekai
         // Async call: Sekai.OutGameBackgroundPlayer..ctor x1
         // Async call: Sekai.ScreenManager.AddScreen x3
         // Async call: Sekai.ScreenManager.get_Instance x5
+        // Async call: Sekai.ScreenManager.set_EnableMysekaiBackKeyProcess x1
         // Async call: Sekai.SoundUtility.SetupGlobalSeSettings x1
         // Async call: Sekai.TimeUtility.GetCurrentTimestamp x1
         // Async call: Sekai.UserDataManager.UpdateCurrentJoinSceneTimeStamp x1
@@ -755,7 +756,7 @@ class SceneMysekai
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject..ctor x1
         // Async call: UnityEngine.Object.set_name x1
-        // Generated implementations: 4, 9948 bytes total.
+        // Generated implementations: 4, 9952 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -770,7 +771,7 @@ class SceneMysekai
 
     private UniTask SetupForTutorialAsync(CancellationToken ct)
     {
-        // Async MoveNext: 5996 bytes, 379 blocks, 147 conditional branches.
+        // Async MoveNext: 6000 bytes, 379 blocks, 147 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.SetupInstance x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x14
         // Async call: CP.SystemUtility.GCCollect x1
@@ -807,6 +808,7 @@ class SceneMysekai
         // Async call: Sekai.ScreenManager.AddScreen x4
         // Async call: Sekai.ScreenManager.FadeOut x1
         // Async call: Sekai.ScreenManager.get_Instance x7
+        // Async call: Sekai.ScreenManager.set_EnableMysekaiBackKeyProcess x1
         // Async call: Sekai.SoundUtility.SetupGlobalSeSettings x1
         // Async call: Sekai.TimeUtility.GetCurrentTimestamp x1
         // Async call: Sekai.UserDataManager.UpdateCurrentJoinSceneTimeStamp x1
@@ -815,7 +817,7 @@ class SceneMysekai
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject..ctor x1
         // Async call: UnityEngine.Object.set_name x1
-        // Generated implementations: 3, 6136 bytes total.
+        // Generated implementations: 3, 6140 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1121,6 +1123,7 @@ class SceneMysekai
     B20:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B54;
+        ScreenManager.set_EnableMysekaiBackKeyProcess(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B54;
         SoundManager.AddUnloadIgnoreSoundBundle(/* … */);

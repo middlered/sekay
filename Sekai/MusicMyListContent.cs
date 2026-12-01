@@ -58,10 +58,10 @@ class MusicMyListContent
         if (x0 == 0) goto B9;
         MasterDataManager.GetMasterMusicAllMap(/* … */);
         _ = BaseMusicSelectContent._allMusicViewDataBases;
-        if (w9 != 0) goto B22;
+        if (w9 != 0) goto B24;
         UnresolvedCall();
 
-    B22:
+    B24:
         MusicUtility.CreateMyListCellDataList(/* … */);
         UnresolvedCall();
         _ = BaseMusicSelectContent._allMusicViewDataBases;
@@ -198,10 +198,10 @@ class MusicMyListContent
         UnresolvedCall();
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B35;
         UnresolvedCall();
 
-    B14:
+    B35:
         MusicUtility.CreateMyListCellDataList(/* … */);
         MusicUtility.SortMusicItemDataList(/* … */);
         UnresolvedCall();

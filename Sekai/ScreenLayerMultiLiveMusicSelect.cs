@@ -16,6 +16,181 @@ class ScreenLayerMultiLiveMusicSelect
         TailCall(Sekai.ScreenLayerMusicSelectBase..ctor);
     }
 
+    private void AutoSelectFirstCustomMusicScores(MusicSettingDataList settingDataList)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B57;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B4:
+        System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B50;
+        if ((w9 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B9;
+        goto B10;
+
+    B8:
+        if ((w9 & (1UL << 0)) != 0) goto B10;
+
+    B9:
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.KeyValuePair<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Deconstruct(/* … */);
+        if (x27 == 0) goto B53;
+        if (x0 == 0) goto B54;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B13:
+        System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B28;
+        if ((w9 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B18;
+        goto B19;
+
+    B17:
+        if ((w9 & (1UL << 0)) != 0) goto B19;
+
+    B18:
+        UnresolvedCall();
+
+    B19:
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.KeyValuePair<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Deconstruct(/* … */);
+        if (x22 == 0) goto B13;
+        if (w8 == 0) goto B13;
+        if (x0 == 0) goto B31;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B13;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B33;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        if (x19 == 0) goto B34;
+        MusicSettingDataList.GetOrCreateSettingData(/* … */);
+        if (x22 == 0) goto B32;
+        if (x0 == 0) goto B35;
+        MusicSettingData.SetCustomMusicScoreId(/* … */);
+        goto B13;
+
+    B28:
+
+    B29:
+        System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x20 == 0) goto B4;
+        goto B55;
+
+    B31:
+        UnresolvedCall();
+        goto B56;
+
+    B32:
+        UnresolvedCall();
+        goto B56;
+
+    B33:
+        UnresolvedCall();
+        goto B56;
+
+    B34:
+        UnresolvedCall();
+        goto B56;
+
+    B35:
+        UnresolvedCall();
+        goto B56;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
+        goto B48;
+
+    B48:
+        // cmp w21, #1
+        if (ArmCondition.NE) goto B59;
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B29;
+
+    B50:
+
+    B51:
+        System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x19 != 0) goto B58;
+        return;
+
+    B53:
+        UnresolvedCall();
+        goto B56;
+
+    B54:
+        UnresolvedCall();
+        goto B56;
+
+    B55:
+        UnresolvedCall();
+
+    B56:
+
+    B57:
+        UnresolvedCall();
+
+    B58:
+        UnresolvedCall();
+
+    B59:
+        UnresolvedCall();
+        goto B68;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+        goto B67;
+
+    B67:
+
+    B68:
+        // cmp w21, #1
+        if (ArmCondition.NE) goto B71;
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B51;
+
+    B71:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
     private bool CheckMatchingStatus()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
@@ -51,6 +226,16 @@ class ScreenLayerMultiLiveMusicSelect
         return Result();
 
     B12:
+        UnresolvedCall();
+    }
+
+    protected override void CreateData()
+    {
+        ScreenLayerMusicSelectBase.CreateData(/* … */);
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.MusicSelect.SetMusicCustomScoreDataDic);
+
+    B2:
         UnresolvedCall();
     }
 
@@ -128,9 +313,50 @@ class ScreenLayerMultiLiveMusicSelect
         UnresolvedCall();
     }
 
+    protected override bool GetIsCustomRoom()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B5;
+        if (x0 == 0) goto B8;
+        _ = MultiLive.MultiLiveRoomBase.IsCustomRoom;
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+
+    B5:
+        if ((w9 & (1UL << 0)) != 0) goto B9;
+
+    B6:
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B10;
+        goto B11;
+
+    B8:
+        if ((w9 & (1UL << 0)) == 0) goto B6;
+
+    B9:
+        if ((w9 & (1UL << 0)) != 0) goto B11;
+
+    B10:
+        UnresolvedCall();
+
+    B11:
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     protected override LiveType GetLiveType()
     {
         TailCall(Sekai.Multiplay.MultiLiveUtility.GetLiveType);
+    }
+
+    protected override Dictionary<int, MusicSelectMusicCustomScoreData> GetMusicCustomScoreDataDic()
+    {
+        return Result();
     }
 
     protected override MusicPlayType GetMusicPlayType()
@@ -270,7 +496,7 @@ class ScreenLayerMultiLiveMusicSelect
 
     private void InitMusicSelectInformationByPartyMembers()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -278,7 +504,7 @@ class ScreenLayerMultiLiveMusicSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B29:
         if (x8 == 0) goto B17;
         if (x0 == 0) goto B17;
         MultiLive.MultiLiveRoomBase.GetPartyMembers(/* … */);
@@ -336,30 +562,66 @@ class ScreenLayerMultiLiveMusicSelect
         UnresolvedCall();
     }
 
+    private void InitializeCustomRoomMusicScoreSelection()
+    {
+        MusicSettingDataList.LoadFromStorage(/* … */);
+        ScreenLayerMultiLiveMusicSelect.RestoreSelectedCustomMusicScores(/* … */);
+        ScreenLayerMultiLiveMusicSelect.AutoSelectFirstCustomMusicScores(/* … */);
+        TailCall(Sekai.MusicSettingDataList.SaveToStorage);
+    }
+
     protected override void LoadSortFilterConfig()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         CallConstructor<MultiLiveMusicSelectSortFilterConfig>(/* … */);
         UnresolvedCall();
         CallConstructor<MusicSelectSortFilterData>(/* … */);
-        TailCall(Unresolved);
+        UnresolvedCall();
+        if (x8 == 0) goto B8;
+        if (x0 == 0) goto B8;
+        _ = MultiLive.MultiLiveRoomBase.IsCustomRoom;
+        if (x19 == 0) goto B8;
+        TailCall(Sekai.MusicSelectSortFilterData.SetEnableExistCustomMusicScore);
+
+    B8:
+        UnresolvedCall();
     }
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
         ScreenLayerMultiLiveMusicSelect.SetupMatchingController(/* … */);
         ScreenLayerMultiLiveMusicSelect.CheckMatchingStatus(/* … */);
-        if (w0 == 0) goto B2;
+        if (w0 == 0) goto B11;
         ScreenLayerMultiLiveMusicSelect.InitMusicSelectInformationByPartyMembers(/* … */);
+        MusicScoreMaker.OutGame.MusicScoreMakerUtility.CreateMusicCustomScoreDataDic(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B12;
+        if (x0 == 0) goto B12;
+        _ = MultiLive.MultiLiveRoomBase.IsCustomRoom;
+        if (w0 == 0) goto B10;
+        MusicSettingDataList.LoadFromStorage(/* … */);
+        ScreenLayerMultiLiveMusicSelect.RestoreSelectedCustomMusicScores(/* … */);
+        ScreenLayerMultiLiveMusicSelect.AutoSelectFirstCustomMusicScores(/* … */);
+        MusicSettingDataList.SaveToStorage(/* … */);
+
+    B10:
         TailCall(Sekai.ScreenLayerMusicSelectBase.OnBoot);
 
-    B2:
+    B11:
         return;
+
+    B12:
+        UnresolvedCall();
     }
 
     public override void OnClickDecide()
@@ -638,7 +900,7 @@ class ScreenLayerMultiLiveMusicSelect
     B2:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B6;
-        goto B8;
+        goto B10;
 
     B4:
         UnresolvedCall();
@@ -647,13 +909,13 @@ class ScreenLayerMultiLiveMusicSelect
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B10;
 
     B6:
         if (x0 == 0) goto B9;
         MultiDifficultySelectDialog.SetDifficulty(/* … */);
 
-    B8:
+    B10:
         TailCall(Sekai.ScreenLayerMusicSelectBase.UpdateDifficulty);
 
     B9:
@@ -740,6 +1002,214 @@ class ScreenLayerMultiLiveMusicSelect
         TailCall(Sekai.ScreenManager.RemoveScreen);
 
     B16:
+        UnresolvedCall();
+    }
+
+    private void RestoreSelectedCustomMusicScores(MusicSettingDataList settingDataList)
+    {
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B67;
+        if (x0 == 0) goto B67;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B5:
+        System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B59;
+        if ((w9 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B10;
+        goto B11;
+
+    B9:
+        if ((w9 & (1UL << 0)) != 0) goto B11;
+
+    B10:
+        UnresolvedCall();
+
+    B11:
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.KeyValuePair<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Deconstruct(/* … */);
+        if (x20 == 0) goto B62;
+        if (x8 == 0) goto B5;
+        if (x0 == 0) goto B63;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B5;
+        System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B64;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+        goto B18;
+
+    B17:
+        MusicSettingData.SetCustomMusicScoreId(/* … */);
+
+    B18:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B33;
+        UnresolvedCall();
+        CallConstructor<ScreenLayerMultiLiveMusicSelect.<>c__DisplayClass53_0>(/* … */);
+        if ((w9 & (1UL << 0)) != 0) goto B22;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B23;
+        goto B24;
+
+    B22:
+        if ((w9 & (1UL << 0)) != 0) goto B24;
+
+    B23:
+        UnresolvedCall();
+
+    B24:
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.KeyValuePair<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Deconstruct(/* … */);
+        if (x21 == 0) goto B37;
+        UnresolvedCall();
+        if (x8 == 0) goto B38;
+        if (x0 == 0) goto B36;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B18;
+        UnresolvedCall();
+        CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x23 == 0) goto B39;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
+        if (x2 == 0) goto B17;
+        if (x8 == 0) goto B40;
+        if (x0 == 0) goto B41;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        goto B18;
+
+    B33:
+
+    B34:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x20 == 0) goto B5;
+        goto B65;
+
+    B36:
+        UnresolvedCall();
+        goto B66;
+
+    B37:
+        UnresolvedCall();
+        goto B66;
+
+    B38:
+        UnresolvedCall();
+        goto B66;
+
+    B39:
+        UnresolvedCall();
+        goto B66;
+
+    B40:
+        UnresolvedCall();
+        goto B66;
+
+    B41:
+        UnresolvedCall();
+        goto B66;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+
+    B57:
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B69;
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B34;
+
+    B59:
+
+    B60:
+        System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x19 != 0) goto B68;
+        return;
+
+    B62:
+        UnresolvedCall();
+        goto B66;
+
+    B63:
+        UnresolvedCall();
+        goto B66;
+
+    B64:
+        UnresolvedCall();
+        goto B66;
+
+    B65:
+        UnresolvedCall();
+
+    B66:
+
+    B67:
+        UnresolvedCall();
+
+    B68:
+        UnresolvedCall();
+
+    B69:
+        UnresolvedCall();
+        goto B81;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+        goto B80;
+
+    B80:
+
+    B81:
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B84;
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B60;
+
+    B84:
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
     }
 
@@ -867,17 +1337,16 @@ class ScreenLayerMultiLiveMusicSelect
 
     protected override void SetupCellPhoneView(MusicViewDataBase cellData)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
         if (w8 == 0) goto B5;
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B37;
 
-    B3:
-        return;
-
-    B4:
+    B20:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -888,20 +1357,48 @@ class ScreenLayerMultiLiveMusicSelect
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B3;
+        if ((w0 & (1UL << 0)) != 0) goto B37;
 
     B6:
-        if (x20 == 0) goto B14;
+        if (x20 == 0) goto B25;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
         MasterDataManager.GetMasterMusicAll(/* … */);
         UnresolvedCall();
         CallConstructor<MasterMusicAllModel>(/* … */);
-        if (w8 != 0) goto B10;
+        if (x0 == 0) goto B16;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (x8 == 0) goto B27;
+        // cmp w24, #6
+        if (ArmCondition.EQ) goto B28;
+        goto B32;
+
+    B25:
+        if (x0 == 0) goto B16;
+        TailCall(Sekai.ScreenLayerMultiLiveCellPhone.SetupEmpty);
+
+    B27:
+        // cmp w24, #6
+        if (ArmCondition.NE) goto B32;
+
+    B28:
+        if (x23 == 0) goto B16;
+        _ = MasterMusicAllModel.ExistsAppend;
+        if (w0 == 0) goto B31;
+        goto B32;
+
+    B31:
+        ScreenLayerMusicSelectBase.HasSelectableCustomMusicScore(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B34;
+
+    B32:
+        if (w8 != 0) goto B33;
         UnresolvedCall();
 
-    B10:
+    B33:
         MusicUtility.GetMultiLiveAvailableDifficulty(/* … */);
+
+    B34:
         if (x0 == 0) goto B16;
         _ = MasterMusicVocalModel.Id;
         if (x0 == 0) goto B16;
@@ -909,11 +1406,10 @@ class ScreenLayerMultiLiveMusicSelect
         UnresolvedCall();
         CallConstructor<ScreenLayerMultiLiveCellPhone.MusicSelectData>(/* … */);
         if (x0 == 0) goto B16;
-        TailCall(Sekai.ScreenLayerMultiLiveCellPhone.SetMusicData);
+        ScreenLayerMultiLiveCellPhone.SetMusicData(/* … */);
 
-    B14:
-        if (x0 == 0) goto B16;
-        TailCall(Sekai.ScreenLayerMultiLiveCellPhone.SetupEmpty);
+    B37:
+        return;
 
     B16:
         UnresolvedCall();
@@ -1318,7 +1814,7 @@ class ScreenLayerMultiLiveMusicSelect
         _ = MultiLive.MultiLiveRoomBase.IsCustomRoom;
         if (w0 == 0) goto B15;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerMultiLiveMusicSelect.<>c__DisplayClass21_0>(/* … */);
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
         _ = MultiLive.MultiLiveRoomBase.MusicDifficultyTypes;

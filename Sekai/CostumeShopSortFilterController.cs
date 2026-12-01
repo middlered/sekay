@@ -10,7 +10,7 @@ class CostumeShopSortFilterController
 
     public List<CostumeShopCell.ViewData> FilterCostumes(List<CostumeShopCell.ViewData> targetCostumes, ScreenLayerCostumeShop.FilterType filterType)
     {
-        // Generated implementations: 3, 100 bytes total.
+        // Generated implementations: 3, 164 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         UnresolvedCall();
@@ -134,7 +134,7 @@ class CostumeShopSortFilterController
 
     private List<CostumeShopCell.ViewData> SortCostumeById(List<CostumeShopCell.ViewData> maps, SortOrderBy sortOrder)
     {
-        // Generated implementations: 4, 128 bytes total.
+        // Generated implementations: 4, 312 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -279,7 +279,7 @@ class CostumeShopSortFilterController
 
     private List<CostumeShopCell.ViewData> SortCostumeByObtainedAt(List<CostumeShopCell.ViewData> maps, SortOrderBy sortOrder)
     {
-        // Generated implementations: 6, 184 bytes total.
+        // Generated implementations: 6, 360 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -467,7 +467,7 @@ class CostumeShopSortFilterController
 
     private List<CostumeShopCell.ViewData> SortCostumeByRarity(List<CostumeShopCell.ViewData> maps, SortOrderBy sortOrder)
     {
-        // Generated implementations: 6, 200 bytes total.
+        // Generated implementations: 6, 384 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

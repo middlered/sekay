@@ -9,42 +9,54 @@ class ScenarioUtility
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B23;
+        if (x19 == 0) goto B31;
         if (w20 == 0) goto B7;
+
+    B30:
+
+    B5:
         // cmp w21, #0
         return Result();
 
-    B23:
+    B31:
         return Result();
 
     B7:
-        if (x0 == 0) goto B24;
+        if (x0 == 0) goto B32;
         // cmp w11, w10
         if (ArmCondition.HS) goto B11;
 
-    B24:
+    B32:
         StoryUtility.IsLimitedTimeReleaseEpisode(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B12;
-
-    B25:
-        goto B28;
+        if ((w0 & (1UL << 0)) != 0) goto B30;
+        goto B12;
 
     B11:
         // cmp x9, x8
         StoryUtility.IsLimitedTimeReleaseEpisode(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B25;
+        if ((w0 & (1UL << 0)) != 0) goto B30;
 
     B12:
         if (x20 == 0) goto B21;
-        ReleaseConditionUtility.IsClear(/* … */);
-        if (w0 == 0) goto B28;
-        ReleaseConditionUtility.IsClear(/* … */);
-        // cmp w21, #0
-        return Result();
+        if ((w8 & (1UL << 0)) != 0) goto B36;
+        UnresolvedCall();
 
-    B28:
-        // cmp w21, #0
-        return Result();
+    B36:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B21;
+        UserDataManager.GetReleaseCondition(/* … */);
+        // cmp x0, #0
+        if (w20 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
+        UnresolvedCall();
+
+    B40:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B21;
+        UserDataManager.GetReleaseCondition(/* … */);
+        // cmp x0, #0
+        // ccmp x19, #0, #4, ne
+        goto B5;
 
     B21:
         UnresolvedCall();

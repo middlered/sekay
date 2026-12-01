@@ -237,7 +237,7 @@ class ScenarioModel
 
     B19:
         CallIndirect(x9);
-        goto B31;
+        goto B33;
 
     B20:
         if (x0 == 0) goto B30;
@@ -245,9 +245,21 @@ class ScenarioModel
     B22:
         CP.PlayableAnimator.ChangeAnimation(/* … */);
 
-    B31:
-        if (x0 == 0) goto B30;
-        TailCall(Sekai.Live2D.Live2DEyeBlinkController.Sleep);
+    B33:
+        if (x8 == 0) goto B30;
+        if (w9 == 0) goto B38;
+        // cmp w9, #1
+        if (ArmCondition.EQ) goto B37;
+
+    B36:
+
+    B37:
+        return;
+
+    B38:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B36;
+        goto B37;
 
     B30:
         UnresolvedCall();
@@ -411,15 +423,15 @@ class ScenarioModel
         if (x0 == 0) goto B21;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt(/* … */);
         Live2D.ScenarioModel.ChangeMotionCore(/* … */);
+
+    B6:
         return;
 
     B7:
         if (w8 == 0) goto B10;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B11;
-
-    B6:
-        return;
+        if (w0 == 0) goto B6;
+        goto B11;
 
     B10:
         UnresolvedCall();
@@ -438,8 +450,12 @@ class ScenarioModel
         if (x20 == 0) goto B21;
         _ = UnityEngine.Motion.isLooping;
         if ((w0 & (1UL << 0)) != 0) goto B6;
-        if (x0 == 0) goto B21;
-        TailCall(Sekai.Live2D.Live2DEyeBlinkController.WakeUp);
+        if (x8 == 0) goto B21;
+        // cmp w9, #3
+        if (ArmCondition.NE) goto B32;
+
+    B32:
+        return;
 
     B21:
         UnresolvedCall();

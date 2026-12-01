@@ -323,14 +323,14 @@ class CutinManager
         if (x9 == 0) goto B25;
         if (x0 == 0) goto B26;
 
-    B33:
+    B37:
         Core.Live.SoloSkillTextViewGroup.Setup(/* … */);
 
     B24:
         return;
 
     B25:
-        if (x0 != 0) goto B33;
+        if (x0 != 0) goto B37;
 
     B26:
         UnresolvedCall();

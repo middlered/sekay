@@ -44,7 +44,7 @@ class StageNode
 
     public override void OnLoad(RuntimeMusicVideoData runtimeMvData, MusicVideoData mvData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B233;
+        if ((w8 & (1UL << 0)) != 0) goto B312;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -76,52 +76,44 @@ class StageNode
         UnresolvedCall();
         UnresolvedCall();
 
-    B233:
+    B312:
         if (x24 == 0) goto B172;
-        Core.StageFactory.LoadBaseStage(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if ((w12 & (1UL << 0)) == 0) goto B5;
         Core.StageFactory.CreateOverrideTextureDict(/* … */);
-        Core.StageFactory.OverrideStageTextures(/* … */);
-        goto B6;
+        goto B315;
 
     B5:
 
-    B6:
-        CallIndirect(x9);
-        if (x0 == 0) goto B173;
-        _ = UnityEngine.Object.name;
-        if (x21 == 0) goto B174;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        Live.StageNode.BindControlGroup(/* … */);
+    B315:
+        if (x8 == 0) goto B173;
+        UnresolvedCall();
+        if (x8 == 0) goto B174;
+        UnresolvedCall();
         if (x8 == 0) goto B175;
-        UnresolvedCall();
-        if (x8 == 0) goto B176;
-        UnresolvedCall();
-        if (x8 == 0) goto B177;
         if (x0 == 0) goto B267;
         // cmp w9, #1
-        if (ArmCondition.LT) goto B263;
+        if (ArmCondition.LT) goto B316;
 
     B259:
-        if (x11 == 0) goto B197;
+        if (x11 == 0) goto B366;
         if (x11 == 0) goto B201;
         // cmp w10, w12
         if (ArmCondition.HS) goto B168;
         // cmp w9, w10
         if (ArmCondition.NE) goto B259;
 
-    B263:
+    B316:
         if (x8 == 0) goto B27;
         if (x9 == 0) goto B32;
 
     B264:
         // cmp x27, x9
-        if (ArmCondition.GE) goto B269;
+        if (ArmCondition.GE) goto B320;
         // cmp x27, x9
-        if (ArmCondition.GE) goto B269;
+        if (ArmCondition.GE) goto B320;
         UnresolvedCall();
         CallConstructor<Core.CharacterAdjuster.CharacterAdjustData>(/* … */);
-        if (x21 == 0) goto B266;
+        if (x28 == 0) goto B266;
         UnresolvedCall();
         if (x0 == 0) goto B171;
 
@@ -140,42 +132,83 @@ class StageNode
         if (ArmCondition.GE) goto B196;
         if (x8 == 0) goto B27;
         // cmp w8, #0
-        if (ArmCondition.LE) goto B269;
+        if (ArmCondition.LE) goto B320;
         UnresolvedCall();
         goto B308;
 
     B32:
         // cmp w9, #1
-        if (ArmCondition.LT) goto B269;
+        if (ArmCondition.LT) goto B320;
         // cmp w9, #1
         if (ArmCondition.GE) goto B204;
 
-    B269:
+    B320:
+        if ((w8 & (1UL << 0)) != 0) goto B322;
+        UnresolvedCall();
+
+    B322:
+        if (x0 == 0) goto B176;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B334;
+        if ((w8 & (1UL << 0)) != 0) goto B326;
+        UnresolvedCall();
+        if (x0 == 0) goto B197;
+
+    B326:
+        Live.Model.MusicVideoModel.GetVLAddonSettings(/* … */);
+        if (x0 == 0) goto B328;
+        if ((w8 & (1UL << 0)) != 0) goto B335;
+
+    B328:
+        Core.StageFactory.LoadBaseStage(/* … */);
+        if (x8 == 0) goto B330;
+        Core.StageFactory.OverrideStageTextures(/* … */);
+
+    B330:
+        CallIndirect(x9);
+        if (x0 == 0) goto B183;
+        _ = UnityEngine.Object.name;
+        if (x22 == 0) goto B184;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        Live.StageNode.BindControlGroup(/* … */);
         Core.CharacterAdjuster.AdjustGameObjects(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B271;
+        if ((w8 & (1UL << 0)) == 0) goto B338;
         _ = UnityEngine.GameObject.transform;
+        goto B337;
+
+    B334:
+        if ((w8 & (1UL << 0)) == 0) goto B328;
+
+    B335:
+        if ((w8 & (1UL << 0)) == 0) goto B340;
+
+    B337:
         Core.StageFactory.LoadLensFlareManager(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B272;
-        goto B55;
+        goto B344;
 
-    B271:
-        if ((w8 & (1UL << 0)) == 0) goto B55;
+    B338:
+        if ((w8 & (1UL << 0)) != 0) goto B272;
+        goto B344;
+
+    B340:
+        if ((w8 & (1UL << 0)) == 0) goto B344;
 
     B272:
         if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
 
     B40:
-        if (x9 == 0) goto B183;
-        if (x10 == 0) goto B184;
-        if (x10 == 0) goto B185;
+        if (x9 == 0) goto B185;
+        if (x10 == 0) goto B186;
+        if (x10 == 0) goto B187;
         if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         if (x9 == 0) goto B198;
 
     B41:
-        if (x8 == 0) goto B186;
-        if (x0 == 0) goto B187;
+        if (x8 == 0) goto B188;
+        if (x0 == 0) goto B189;
         _ = UnityEngine.Component.transform;
         Core.StageFactory.LoadHeightFog(/* … */);
         UnresolvedCall();
@@ -184,7 +217,7 @@ class StageNode
 
     B47:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B55;
+        if (w0 == 0) goto B344;
         if (x0 == 0) goto B199;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B51;
@@ -192,26 +225,26 @@ class StageNode
 
     B51:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B55;
+        if (w0 == 0) goto B344;
         CallIndirect(x9);
         if (x0 == 0) goto B202;
         _ = UnityEngine.Object.name;
-        if (x21 == 0) goto B203;
+        if (x22 == 0) goto B203;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
 
-    B55:
+    B344:
+        _ = Rendering.PlanarReflectionPass.Instance;
+        if (x0 == 0) goto B177;
         _ = Rendering.PlanarReflectionPass.Instance;
         if (x0 == 0) goto B178;
-        _ = Rendering.PlanarReflectionPass.Instance;
-        if (x0 == 0) goto B179;
         Rendering.PlanarReflectionPass.SetShaderEnableKeyword(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B60;
         _ = Rendering.PlanarReflectionPass.Instance;
-        if (x0 == 0) goto B188;
+        if (x0 == 0) goto B190;
 
     B60:
         _ = Rendering.EffectDistortionManager.Instance;
-        if (x0 == 0) goto B180;
+        if (x0 == 0) goto B179;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -220,7 +253,7 @@ class StageNode
 
     B63:
         Core.StageFactory.LoadStageDecorations(/* … */);
-        if (x8 == 0) goto B189;
+        if (x8 == 0) goto B191;
 
     B65:
         UnresolvedCall();
@@ -228,7 +261,7 @@ class StageNode
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B77;
         Core.StageFactory.LoadStageDecorations(/* … */);
-        if (x0 == 0) goto B190;
+        if (x0 == 0) goto B192;
         if ((w8 & (1UL << 0)) == 0) goto B77;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
@@ -256,7 +289,7 @@ class StageNode
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B77:
-        if (x0 == 0) goto B181;
+        if (x0 == 0) goto B180;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
         // cmp w8, #1
         if (ArmCondition.LT) goto B290;
@@ -267,16 +300,16 @@ class StageNode
         CallIndirect(x9);
         if (x26 == 0) goto B166;
         _ = UnityEngine.Object.name;
-        if (x21 == 0) goto B165;
+        if (x22 == 0) goto B165;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B240;
-        if (x21 != 0) goto B89;
+        if (w8 == 0) goto B349;
+        if (x28 != 0) goto B89;
         goto B86;
 
-    B240:
+    B349:
         UnresolvedCall();
-        if (x21 != 0) goto B89;
+        if (x28 != 0) goto B89;
 
     B86:
         if (w9 != 0) goto B88;
@@ -300,9 +333,9 @@ class StageNode
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B159;
         _ = UnityEngine.Object.name;
-        if (x21 == 0) goto B161;
+        if (x22 == 0) goto B161;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        // cmp w23, w8
+        // cmp w24, w8
         if (ArmCondition.LT) goto B92;
 
     B96:
@@ -317,7 +350,7 @@ class StageNode
         CallIndirect(x9);
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
-        if (x21 == 0) goto B162;
+        if (x22 == 0) goto B162;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         // cmp w8, w9
         if (ArmCondition.LT) goto B287;
@@ -329,13 +362,20 @@ class StageNode
 
     B290:
         if ((w8 & (1UL << 0)) == 0) goto B124;
+        if (x0 == 0) goto B356;
         UnityEngine.GameObject.GetComponentInChildren<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B106;
+        goto B105;
+
+    B356:
+        if (w8 != 0) goto B106;
+
+    B105:
         UnresolvedCall();
 
     B106:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B293;
+        if (w0 == 0) goto B358;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B108:
@@ -367,7 +407,7 @@ class StageNode
     B118:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B293:
+    B358:
         if (w8 != 0) goto B121;
         UnresolvedCall();
 
@@ -379,11 +419,19 @@ class StageNode
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
 
     B124:
-        if (w8 != 0) goto B126;
+        if (w8 != 0) goto B360;
         UnresolvedCall();
 
-    B126:
+    B360:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B363;
+        if (w8 != 0) goto B362;
+        UnresolvedCall();
+
+    B362:
         CP.GameObjectUtility.ChangeLayer(/* … */);
+
+    B363:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B128;
 
@@ -441,7 +489,7 @@ class StageNode
         UnresolvedCall();
 
     B299:
-        if (x0 == 0) goto B191;
+        if (x0 == 0) goto B364;
         Live.Model.MusicVideoModel.RegisterCutInStageModel(/* … */);
         goto B157;
 
@@ -450,7 +498,7 @@ class StageNode
         UnresolvedCall();
 
     B148:
-        if (x0 == 0) goto B192;
+        if (x0 == 0) goto B365;
         Live.Model.MusicVideoModel.RegisterMainStageModel(/* … */);
 
     B157:
@@ -546,10 +594,6 @@ class StageNode
         UnresolvedCall();
         goto B308;
 
-    B181:
-        UnresolvedCall();
-        goto B308;
-
     B182:
         UnresolvedCall();
 
@@ -593,8 +637,20 @@ class StageNode
         UnresolvedCall();
         goto B308;
 
+    B364:
+        UnresolvedCall();
+        goto B308;
+
+    B365:
+        UnresolvedCall();
+        goto B308;
+
     B196:
         if (x8 != 0) goto B200;
+
+    B366:
+        UnresolvedCall();
+        goto B308;
 
     B197:
         UnresolvedCall();
@@ -645,31 +701,33 @@ class StageNode
 
     B212:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B304;
+        if (ArmCondition.NE) goto B368;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B293;
+        if (x22 == 0) goto B358;
         UnresolvedCall();
         goto B308;
 
-    B304:
+    B368:
         UnresolvedCall();
-        UnresolvedCall();
+        goto B372;
         goto B218;
 
     B218:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B305;
+        if (ArmCondition.NE) goto B371;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B77;
+        if (x22 == 0) goto B77;
         UnresolvedCall();
         goto B308;
 
-    B305:
+    B371:
         UnresolvedCall();
+
+    B372:
         UnresolvedCall();
         goto B306;
         goto B306;
@@ -680,7 +738,7 @@ class StageNode
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B295;
+        if (x22 == 0) goto B295;
         UnresolvedCall();
 
     B308:
@@ -697,7 +755,7 @@ class StageNode
 
     public override void OnLoad(RuntimeMusicVideoData runtimeMvData, MusicVideoData mvData, MusicVideoData parentMvData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -705,7 +763,7 @@ class StageNode
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B30:
         if (x19 == 0) goto B24;
         if ((w8 & (1UL << 0)) == 0) goto B19;
         if (w8 == 0) goto B14;

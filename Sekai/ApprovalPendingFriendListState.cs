@@ -17,17 +17,17 @@ class ApprovalPendingFriendListState
 
     private void OnCommunityReport(int dataIndex)
     {
-        // Generated implementations: 2, 616 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 520 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ApprovalPendingFriendListState.<>c__DisplayClass12_0>(/* … */);
         if (x19 == 0) goto B12;
         UnresolvedCall();
         if (x0 == 0) goto B12;
@@ -54,9 +54,10 @@ class ApprovalPendingFriendListState
 
     private void OnDecideRejectAsync(int dataIndex)
     {
-        // Async MoveNext: 1368 bytes, 81 blocks, 27 conditional branches.
+        // Async MoveNext: 1368 bytes, 81 blocks, 26 conditional branches.
         // Async call: Sekai.ApprovalPendingFriendList.Refresh x1
         // Async call: Sekai.ApprovalPendingFriendList.SetEnableAllItems x2
+        // Async call: Sekai.ApprovalPendingFriendList.ViewData.get_UserId x1
         // Async call: Sekai.FriendUtility.RejectRequestAsync x1
         // Async call: Sekai.FriendUtility.TryFriendAPIErrorProcessAsync<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.ScreenLayerFriend.RefreshTabBadge x1
@@ -76,10 +77,11 @@ class ApprovalPendingFriendListState
 
     private void OnOpenProfileAsync(int dataIndex)
     {
-        // Async MoveNext: 484 bytes, 31 blocks, 13 conditional branches.
+        // Async MoveNext: 456 bytes, 29 blocks, 10 conditional branches.
+        // Async call: Sekai.ApprovalPendingFriendList.ViewData.get_UserId x2
         // Async call: Sekai.ScreenLayerFriend.OpenProfileOf x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x2
-        // Generated implementations: 2, 496 bytes total.
+        // Generated implementations: 2, 468 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -93,7 +95,7 @@ class ApprovalPendingFriendListState
 
     private void OnOpenSearchId()
     {
-        // Generated implementations: 1, 116 bytes total.
+        // Generated implementations: 1, 52 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -106,15 +108,16 @@ class ApprovalPendingFriendListState
 
     private void OnSelectApprovalAsync(int dataIndex)
     {
-        // Async MoveNext: 1344 bytes, 81 blocks, 27 conditional branches.
+        // Async MoveNext: 1352 bytes, 79 blocks, 25 conditional branches.
         // Async call: Sekai.ApprovalPendingFriendList.Refresh x1
         // Async call: Sekai.ApprovalPendingFriendList.SetEnableAllItems x2
+        // Async call: Sekai.ApprovalPendingFriendList.ViewData.get_UserId x2
         // Async call: Sekai.FriendUtility.ApprovalRequestAsync x1
         // Async call: Sekai.FriendUtility.TryFriendAPIErrorProcessAsync<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.ScreenLayerFriend.RefreshTabBadge x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x2
-        // Generated implementations: 2, 1356 bytes total.
+        // Generated implementations: 2, 1364 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -128,16 +131,16 @@ class ApprovalPendingFriendListState
 
     private void OnSelectReject(int dataIndex)
     {
-        // Generated implementations: 2, 224 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 72 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ApprovalPendingFriendListState.<>c__DisplayClass7_0>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();

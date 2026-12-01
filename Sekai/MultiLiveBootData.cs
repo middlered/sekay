@@ -44,7 +44,32 @@ class MultiLiveBootData
         UnresolvedCall();
     }
 
+    public string get_CustomMusicScoreAuthorName()
+    {
+        return Result();
+    }
+
+    public string get_CustomMusicScoreId()
+    {
+        return Result();
+    }
+
+    public string get_CustomMusicScorePath()
+    {
+        return Result();
+    }
+
+    public string get_CustomMusicScoreTitle()
+    {
+        return Result();
+    }
+
     public bool get_IsHiddenPlayerInfo()
+    {
+        return Result();
+    }
+
+    public bool get_IsOfficialMusicScore()
     {
         return Result();
     }
@@ -69,7 +94,32 @@ class MultiLiveBootData
         return Result();
     }
 
+    public void set_CustomMusicScoreAuthorName(string value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_CustomMusicScoreId(string value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_CustomMusicScorePath(string value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_CustomMusicScoreTitle(string value)
+    {
+        TailCall(Unresolved);
+    }
+
     public void set_IsHiddenPlayerInfo(bool value)
+    {
+        return;
+    }
+
+    public void set_IsOfficialMusicScore(bool value)
     {
         return;
     }

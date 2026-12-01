@@ -56,27 +56,27 @@ class ScreenLayerVirtualLiveSetting
         if (x0 == 0) goto B23;
         // cmp w8, #1
         if (ArmCondition.NE) goto B8;
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B6:
+    B27:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B23;
         ScreenManager.ShowBackground(/* … */);
 
     B8:
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B10:
+    B29:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B23;
         ScreenManager.IsActiveScreen(/* … */);
         if (w0 == 0) goto B21;
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B31;
         UnresolvedCall();
 
-    B14:
+    B31:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B23;
         ScreenManager.GetLayerComponent<object>(/* … */);

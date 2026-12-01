@@ -234,7 +234,7 @@ class ScreenLayerMysekaiMultiplayUI
     public void OnClickPlayerDetail()
     {
         // Generated implementations: 1, 100 bytes total.
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B34;
         if (w8 == 0) goto B5;
 
     B2:
@@ -243,8 +243,7 @@ class ScreenLayerMysekaiMultiplayUI
         if (x0 != 0) goto B6;
         goto B29;
 
-    B4:
-        UnresolvedCall();
+    B34:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -276,11 +275,11 @@ class ScreenLayerMysekaiMultiplayUI
 
     B31:
         UnresolvedCall();
-        goto B32;
+        goto B36;
 
     B12:
 
-    B32:
+    B36:
         CallIndirect(x9);
         System.Int64.Parse(/* … */);
         ScreenLayerMysekaiMultiplayUI.GetMysekaiReportCategoryData(/* … */);
@@ -296,7 +295,7 @@ class ScreenLayerMysekaiMultiplayUI
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (w8 == 0) goto B22;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B23;
+        if (w0 == 0) goto B37;
 
     B18:
         UnresolvedCall();
@@ -304,7 +303,7 @@ class ScreenLayerMysekaiMultiplayUI
         if (x20 == 0) goto B29;
         UnresolvedCall();
         if (w8 == 0) goto B24;
-        if (x19 != 0) goto B28;
+        if (x19 != 0) goto B38;
         goto B25;
 
     B22:
@@ -312,12 +311,12 @@ class ScreenLayerMysekaiMultiplayUI
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B18;
 
-    B23:
+    B37:
         return;
 
     B24:
         UnresolvedCall();
-        if (x19 != 0) goto B28;
+        if (x19 != 0) goto B38;
 
     B25:
         if (w9 != 0) goto B27;
@@ -328,7 +327,7 @@ class ScreenLayerMysekaiMultiplayUI
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B28:
+    B38:
         TailCall(Unresolved);
 
     B29:

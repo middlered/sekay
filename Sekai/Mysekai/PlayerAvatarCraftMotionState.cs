@@ -21,7 +21,7 @@ class PlayerAvatarCraftMotionState
         if (w8 == 0) goto B5;
 
     B2:
-        if (x21 != 0) goto B11;
+        if (x21 != 0) goto B16;
         goto B10;
 
     B4:
@@ -32,14 +32,12 @@ class PlayerAvatarCraftMotionState
         UnresolvedCall();
         if (x21 == 0) goto B10;
 
-    B11:
-        if (x21 == 0) goto B10;
+    B16:
+        if (x8 == 0) goto B10;
+        Mysekai.PlayerAvatarView.PlayAnimation(/* … */);
+        if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
-        Avatar.AvatarBase.set_AnimationSpeed(/* … */);
-        if (x0 == 0) goto B10;
-        Avatar.AvatarBase.ChangeMotion(/* … */);
-        if (x0 == 0) goto B10;
-        TailCall(Sekai.Mysekai.PlayerAvatarPresenter.ClearAvatarItem);
+        TailCall(Sekai.Mysekai.PlayerAvatarView.ClearAvatarItem);
 
     B10:
         UnresolvedCall();
@@ -83,9 +81,8 @@ class PlayerAvatarCraftMotionState
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         if (x8 == 0) goto B26;
-        if (x8 == 0) goto B26;
         if (x0 == 0) goto B26;
-        Avatar.AvatarBase.SetVisible(/* … */);
+        Mysekai.PlayerAvatarView.SetVisible(/* … */);
         if (x8 == 0) goto B26;
         if (w9 == 0) goto B33;
         UnityEngine.Object.op_Equality(/* … */);

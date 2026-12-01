@@ -792,7 +792,7 @@ class AreaMobEmitter
     public void Setup(List<PanoramaAreaWalkPathData> pathList, Transform dynamicObjParent, Transform viewObjParent, Transform backyardParent, AreaClock areaClock, AreaDataController areaDataController)
     {
         // Generated implementations: 1, 32 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B130;
+        if ((w8 & (1UL << 0)) != 0) goto B154;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -820,9 +820,9 @@ class AreaMobEmitter
         UnresolvedCall();
         UnresolvedCall();
 
-    B130:
+    B154:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AreaMobEmitter.<>c__DisplayClass17_0>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -840,19 +840,19 @@ class AreaMobEmitter
         if ((w9 & (1UL << 0)) != 0) goto B132;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
-        goto B133;
+        goto B155;
 
     B132:
-        if ((w9 & (1UL << 0)) != 0) goto B133;
+        if ((w9 & (1UL << 0)) != 0) goto B155;
 
     B9:
         UnresolvedCall();
 
-    B133:
+    B155:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AreaMobEmitter.EmitElement>(/* … */);
         if (x25 == 0) goto B65;
         UnityEngine.Random.Range(/* … */);
         if (x19 == 0) goto B66;

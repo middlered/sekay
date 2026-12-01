@@ -19,25 +19,25 @@ class ResultUtility
         // cmp w8, #1
         if (ArmCondition.EQ) goto B11;
         if (x8 == 0) goto B15;
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B16:
+    B20:
         MusicUtility.GetScoreRankStr(/* … */);
-        if (w9 == 0) goto B19;
+        if (w9 == 0) goto B23;
 
-    B17:
+    B21:
         TailCall(Sekai.MusicUtility.ScoreRankStrToEnum);
 
     B11:
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B18:
+    B22:
         MusicUtility.GetTechnicalScoreRankStr(/* … */);
-        if (w9 != 0) goto B17;
+        if (w9 != 0) goto B21;
 
-    B19:
+    B23:
         UnresolvedCall();
         TailCall(Sekai.MusicUtility.ScoreRankStrToEnum);
 
@@ -67,7 +67,7 @@ class ResultUtility
         // Async call: System.Action..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x2
-        // Generated implementations: 5, 2108 bytes total.
+        // Generated implementations: 5, 2104 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -395,7 +395,7 @@ class ResultUtility
     public static List<int> GetUnreadPlayedCutInVoiceGroupIds(IReadOnlyList<MasterInGameCutInCharactersModel> playedInGameCutIns, UserLiveCharacterArchiveVoiceModel userArchiveVoice)
     {
         // Generated implementations: 5, 612 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B107;
+        if ((w8 & (1UL << 0)) != 0) goto B126;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -430,9 +430,9 @@ class ResultUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B107:
+    B126:
         UnresolvedCall();
-        CallConstructor<ResultUtility.<>c__DisplayClass10_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         System.Enum.ToString(/* … */);
@@ -759,7 +759,7 @@ class ResultUtility
     private static List<int> GetUnreadPlayedPairCutInVoiceGroupIds(IReadOnlyDictionary<int, List<int>> archiveVoices, UserLiveCharacterArchiveVoiceModel userArchiveVoice, MasterInGameCutInCharactersModel cutIn)
     {
         // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -773,9 +773,9 @@ class ResultUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B32:
+    B33:
         UnresolvedCall();
-        CallConstructor<ResultUtility.<>c__DisplayClass12_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B31;
         UnresolvedCall();
         if (x21 == 0) goto B31;
@@ -927,7 +927,7 @@ class ResultUtility
     public static void ShowCharacterRankUpRewardDialog(int characterId, int currentRank, int afterRank, Action OnFinishedCharacterRankUpReward)
     {
         // Generated implementations: 2, 96 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B142;
+        if ((w8 & (1UL << 0)) != 0) goto B176;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -952,9 +952,9 @@ class ResultUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B142:
+    B176:
         UnresolvedCall();
-        CallConstructor<ResultUtility.<>c__DisplayClass18_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B100;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B100;
@@ -1707,16 +1707,16 @@ class ResultUtility
     public static DialogBase ShowRankUpDialog(int beforeRank, int afterRank, int beforeBoost, int afterBoost, Action onFinish)
     {
         // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
-        CallConstructor<ResultUtility.<>c__DisplayClass21_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B8;
         UnresolvedCall();
         if (w8 != 0) goto B5;

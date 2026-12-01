@@ -609,7 +609,7 @@ class Live2DManager
     B2:
         if (x0 == 0) goto B12;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B14;
         if (x0 == 0) goto B12;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B8;
@@ -621,9 +621,10 @@ class Live2DManager
         if (x0 == 0) goto B12;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);
 
-    B13:
+    B14:
         UnresolvedCall();
-        CallConstructor<Live2D.Live2DModelLoader>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         if (x0 == 0) goto B12;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         return Result();

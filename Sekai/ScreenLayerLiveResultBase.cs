@@ -332,7 +332,7 @@ class ScreenLayerLiveResultBase
 
     protected virtual APIErrorHandleActionAssign LiveResultAlreadyEndErrorHandler()
     {
-        // Generated implementations: 2, 316 bytes total.
+        // Generated implementations: 2, 320 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -548,8 +548,6 @@ class ScreenLayerLiveResultBase
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
         ScreenLayerLiveResultBase.GetBootLiveMusicData(/* … */);
         if (x0 == 0) goto B16;
-        if (x0 == 0) goto B16;
-        _ = MasterMusicDifficulty.MusicDifficulty;
         if (x8 == 0) goto B16;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         if (x20 == 0) goto B16;
@@ -809,9 +807,8 @@ class ScreenLayerLiveResultBase
 
     protected void OnPushedOpenProfileButton(long userId)
     {
-        // Generated implementations: 4, 1208 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B34;
-        UnresolvedCall();
+        // Generated implementations: 4, 1204 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -824,9 +821,9 @@ class ScreenLayerLiveResultBase
         UnresolvedCall();
         UnresolvedCall();
 
-    B34:
+    B44:
         UnresolvedCall();
-        CallConstructor<ScreenLayerLiveResultBase.<>c__DisplayClass67_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B33;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -1372,10 +1369,9 @@ class ScreenLayerLiveResultBase
 
     public UniTask ShowMusicAchievementsDialog()
     {
-        // Async MoveNext: 1604 bytes, 97 blocks, 36 conditional branches.
+        // Async MoveNext: 1572 bytes, 93 blocks, 35 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
-        // Async call: Sekai.MasterMusicDifficulty.get_MusicDifficulty x1
         // Async call: Sekai.MusicAchievementsDialog.SetUp x1
         // Async call: Sekai.ScreenLayerLiveResultBase.GetBootLiveMusicData x1
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
@@ -1386,7 +1382,7 @@ class ScreenLayerLiveResultBase
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1812 bytes total.
+        // Generated implementations: 3, 1780 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1400,9 +1396,8 @@ class ScreenLayerLiveResultBase
 
     public UniTask ShowNewMusicAchievementsDialog()
     {
-        // Async MoveNext: 1400 bytes, 87 blocks, 33 conditional branches.
+        // Async MoveNext: 1368 bytes, 83 blocks, 32 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
-        // Async call: Sekai.MasterMusicDifficulty.get_MusicDifficulty x1
         // Async call: Sekai.ResultUtility.CheckNewUserAchievements x1
         // Async call: Sekai.ScreenLayerLiveResultBase.GetBootLiveMusicData x1
         // Async call: Sekai.ScreenLayerLiveResultBase.GetDiffMusicAchievements x1
@@ -1411,7 +1406,7 @@ class ScreenLayerLiveResultBase
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray x1
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 2, 1412 bytes total.
+        // Generated implementations: 2, 1380 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

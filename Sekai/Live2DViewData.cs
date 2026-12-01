@@ -63,17 +63,22 @@ class Live2DViewData
     B2:
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B9;
-        if (x8 == 0) goto B9;
+        _ = MasterLoginBonusLive2DModel.CharacterId;
+        _ = MasterLoginBonusLive2DModel.Id;
+        _ = MasterLoginBonusLive2DModel.Weight;
+        _ = MasterLoginBonusLive2DModel.AssetBundleName;
         UnresolvedCall();
-        if (x8 == 0) goto B9;
+        _ = MasterLoginBonusLive2DModel.ClosedAt;
+        _ = MasterLoginBonusLive2DModel.Expression;
         UnresolvedCall();
-        if (x8 == 0) goto B9;
+        _ = MasterLoginBonusLive2DModel.Motion;
         UnresolvedCall();
-        if (x8 == 0) goto B9;
+        _ = MasterLoginBonusLive2DModel.PublishedAt;
+        _ = MasterLoginBonusLive2DModel.Serif;
         UnresolvedCall();
         System.Enum.ToString(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B9;
+        _ = MasterLoginBonusLive2DModel.VoiceCueName;
         UnresolvedCall();
         return Result();
 
@@ -104,17 +109,22 @@ class Live2DViewData
     B2:
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B9;
-        if (x8 == 0) goto B9;
+        _ = MasterSystemLive2DModel.CharacterId;
+        _ = MasterSystemLive2DModel.Id;
+        _ = MasterSystemLive2DModel.Weight;
+        _ = MasterSystemLive2DModel.AssetBundleName;
         UnresolvedCall();
-        if (x8 == 0) goto B9;
+        _ = MasterSystemLive2DModel.ClosedAt;
+        _ = MasterSystemLive2DModel.Expression;
         UnresolvedCall();
-        if (x8 == 0) goto B9;
+        _ = MasterSystemLive2DModel.Motion;
         UnresolvedCall();
-        if (x8 == 0) goto B9;
+        _ = MasterSystemLive2DModel.PublishedAt;
+        _ = MasterSystemLive2DModel.Serif;
         UnresolvedCall();
         System.Enum.ToString(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B9;
+        _ = MasterSystemLive2DModel.VoiceCueName;
         UnresolvedCall();
         return Result();
 

@@ -40,10 +40,10 @@ class CostumeShopCell
         if (x0 == 0) goto B18;
         if (x9 == 0) goto B18;
         // cmp w8, w9
-        if (ArmCondition.NE) goto B19;
+        if (ArmCondition.NE) goto B20;
         return Result();
 
-    B19:
+    B20:
         CostumeShopCell.ViewData.IsAlreadyMade(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
         return Result();

@@ -5,7 +5,7 @@ class CharacterFilterDialog
 {
     public CharacterFilterDialog()
     {
-        TailCall(Sekai.Common2ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     public int[] GetCheckedIds()

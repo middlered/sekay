@@ -353,13 +353,13 @@ class NPCAvatarCommunicationWhileDoingWaitController
 
     private static UniTask<bool> WaitAndRotateCharacter(NPCAvatarModel model, CancellationToken cancellationToken)
     {
-        // Async MoveNext: 2704 bytes, 184 blocks, 64 conditional branches.
+        // Async MoveNext: 2720 bytes, 188 blocks, 68 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.FixtureController.get_ActionPoints x1
+        // Async call: Sekai.Mysekai.FixtureController.get_IsDisposed x2
         // Async call: Sekai.Mysekai.FixtureController.get_LocatedSiteType x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SitePosition x1
-        // Async call: Sekai.Mysekai.NPCAvatarAITalkData.get_TargetFixture x2
         // Async call: Sekai.Mysekai.NPCAvatarCommunicationWhileDoingWaitController.IsWhileDoingWaitTalkType x1
         // Async call: Sekai.Mysekai.NPCAvatarCommunicationWhileDoingWaitController.RotateCenterAsync x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.UpdateIKState x1
@@ -378,7 +378,7 @@ class NPCAvatarCommunicationWhileDoingWaitController
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.GameObject.get_transform x1
         // Async call: UnityEngine.Transform.get_position x1
-        // Generated implementations: 3, 2832 bytes total.
+        // Generated implementations: 3, 2848 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

@@ -54,9 +54,15 @@ class OneWordCategoryVoicePageController
         if (x0 == 0) goto B6;
         System.String.Replace(/* … */);
         UnresolvedCall();
-        CallConstructor<CharacterArchive.Voice.CharacterArchiveVoicePlayDialogVoiceConfiguration>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        CallConstructor<CharacterArchive.Voice.CharacterArchiveVoicePlayDialogViewData>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B6;
+        UnresolvedCall();
+        UnresolvedCall();
         return Result();
 
     B6:

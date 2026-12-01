@@ -205,6 +205,33 @@ class DialogUtility
         UnresolvedCall();
     }
 
+    public static void ShowCommon2ButtonDialog(string messageBodyKey, string okButtonLabelKey = "WORD_OK", string cancelButtonLabelKey = "WORD_CANCEL", Action onClickOk, Action onClickCancel)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B6;
+
+    B3:
+        ScreenManager.Show2ButtonDialog<object>(/* … */);
+        return;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B3;
+
+    B6:
+        UnresolvedCall();
+    }
+
     public static void ShowCommonSubWindowDialog(string messageBody, Action onClose)
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
@@ -297,6 +324,31 @@ class DialogUtility
         UnresolvedCall();
 
     B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public static UniTask ShowGetResourceScrollDialogAsync(UserResource[] userResources, string mainText, CancellationToken ct)
+    {
+        // Async MoveNext: 1888 bytes, 104 blocks, 42 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
+        // Async call: Sekai.Common1ButtonDialog.SetMessageBodyText x1
+        // Async call: Sekai.PresentRewardDialog.Setup x1
+        // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
+        // Async call: Sekai.ScreenManager.get_Instance x1
+        // Async call: System.Action..ctor x1
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
+        // Generated implementations: 4, 1920 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

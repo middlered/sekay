@@ -1477,7 +1477,7 @@ class MysekaiBGMSelectUtility
     B2:
         if (x20 == 0) goto B11;
         _ = Mysekai.FixtureController.FixtureId;
-        if (w9 == 0) goto B14;
+        if (w9 == 0) goto B16;
         Mysekai.MysekaiFixtureUtility.IsMusicPlay(/* … */);
         if (w0 == 0) goto B10;
 
@@ -1494,7 +1494,7 @@ class MysekaiBGMSelectUtility
         if (x0 == 0) goto B11;
         TailCall(Sekai.ScreenManager.PushUIScreen);
 
-    B14:
+    B16:
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.IsMusicPlay(/* … */);
         if (w0 != 0) goto B5;

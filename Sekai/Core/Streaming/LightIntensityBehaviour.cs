@@ -55,6 +55,37 @@ class LightIntensityBehaviour
         UnresolvedCall();
     }
 
+    private float GetEvaluateTimeForCurve(AnimationCurve curve, double clipTime)
+    {
+        if (x1 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
+        _ = UnityEngine.AnimationCurve.length;
+        // cmp w0, #1
+        if (ArmCondition.LT) goto B8;
+        _ = UnityEngine.AnimationCurve.keys;
+        _ = UnityEngine.AnimationCurve.length;
+        if (x20 == 0) goto B9;
+        // cmp w8, w9
+        if (ArmCondition.HS) goto B10;
+        _ = UnityEngine.Keyframe.time;
+        // fcmp s0, #0.0
+        if (ArmCondition.LE) goto B7;
+        // fcmp s1, s0
+        // fcmp s1, #0.0
+
+    B7:
+        return Result();
+
+    B8:
+        return Result();
+
+    B9:
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+    }
+
     private float GetGroupCurveDuration()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
@@ -100,23 +131,68 @@ class LightIntensityBehaviour
 
     public float GetIntensityValue(int allLightCount, int lightIndex, double clipTime)
     {
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B3;
-        Core.Streaming.LightIntensityBehaviour.IsOverrideIndex(/* … */);
-        if (w0 == 0) goto B3;
-        TailCall(Sekai.Core.Streaming.LightIntensityBehaviour.GetOverrideIntensityValue);
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B3:
+    B16:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
+        Core.Streaming.LightIntensityBehaviour.IsOverrideIndex(/* … */);
+        if (w0 == 0) goto B19;
+        Core.Streaming.LightIntensityBehaviour.GetOverrideIntensityValue(/* … */);
+        goto B31;
+
+    B19:
+        if (w8 == 0) goto B25;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B26;
+
+    B21:
+        if ((w8 & (1UL << 0)) != 0) goto B30;
+        // cmp x8, #0
+        UnresolvedCall();
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        // cmp x8, #0
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        System.String.Concat(/* … */);
+        if (w9 != 0) goto B24;
+        UnresolvedCall();
+
+    B24:
+        UnityEngine.Debug.LogError(/* … */);
+        goto B30;
+
+    B25:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B21;
+
+    B26:
         if (x8 == 0) goto B11;
-        if (x8 == 0) goto B10;
-        // cmp w9, w20
-        if (ArmCondition.LE) goto B10;
+        if (x8 == 0) goto B30;
+        // cmp w9, w21
+        if (ArmCondition.LE) goto B30;
         if (ArmCondition.LS) goto B12;
         if (x8 == 0) goto B11;
-        if (x0 == 0) goto B11;
+        Core.Streaming.LightIntensityBehaviour.GetEvaluateTimeForCurve(/* … */);
+        if (x20 == 0) goto B11;
         TailCall(UnityEngine.AnimationCurve.Evaluate);
 
-    B10:
+    B30:
+
+    B31:
         return Result();
 
     B11:
@@ -396,6 +472,12 @@ class LightIntensityBehaviour
 
     B9:
         UnresolvedCall();
+    }
+
+    public override void OnGraphStart(Playable playable)
+    {
+        UnityEngine.Playables.PlayableBehaviour.OnGraphStart(/* … */);
+        return;
     }
 
 }

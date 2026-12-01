@@ -5,17 +5,16 @@ class VirtualLiveAvatarMotionSelector
 {
     public VirtualLiveAvatarMotionSelector()
     {
-        TailCall(Sekai.VirtualLiveSelectorBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public override void Close()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B11;
-        UnresolvedCall();
-
-    B11:
+        if ((w8 & (1UL << 0)) == 0) goto B14;
         VirtualLiveSelectorBase.Close(/* … */);
         if (w8 == 0) goto B6;
+
+    B2:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B7;
 
@@ -24,6 +23,11 @@ class VirtualLiveAvatarMotionSelector
         if (x0 == 0) goto B8;
         CallIndirect(x9);
         TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
+
+    B14:
+        UnresolvedCall();
+        VirtualLiveSelectorBase.Close(/* … */);
+        if (w8 != 0) goto B2;
 
     B6:
         UnresolvedCall();
@@ -276,18 +280,22 @@ class VirtualLiveAvatarMotionSelector
 
     public override void Open()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B11;
-        UnresolvedCall();
-
-    B11:
+        if ((w8 & (1UL << 0)) == 0) goto B14;
         VirtualLiveSelectorBase.Open(/* … */);
         if (w8 == 0) goto B6;
+
+    B2:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B7;
 
     B3:
         if (x0 == 0) goto B8;
         TailJumpIndirect(x3);
+
+    B14:
+        UnresolvedCall();
+        VirtualLiveSelectorBase.Open(/* … */);
+        if (w8 != 0) goto B2;
 
     B6:
         UnresolvedCall();
@@ -303,16 +311,20 @@ class VirtualLiveAvatarMotionSelector
 
     public override void Setup()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B12:
+        if ((w8 & (1UL << 0)) == 0) goto B15;
         VirtualLiveSelectorBase.Setup(/* … */);
         if (w8 == 0) goto B5;
+
+    B2:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B6;
         goto B8;
+
+    B15:
+        UnresolvedCall();
+        UnresolvedCall();
+        VirtualLiveSelectorBase.Setup(/* … */);
+        if (w8 != 0) goto B2;
 
     B5:
         UnresolvedCall();

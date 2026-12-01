@@ -63,6 +63,13 @@ class ScreenLayerMultiLiveLoading
     B2:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B6;
+
+    B12:
+        if (w9 == 0) goto B15;
+
+    B13:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B16;
         goto B10;
 
     B4:
@@ -76,7 +83,7 @@ class ScreenLayerMultiLiveLoading
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B12;
 
     B6:
         if (x0 == 0) goto B11;
@@ -85,6 +92,17 @@ class ScreenLayerMultiLiveLoading
         CallIndirect(x9);
         if (x0 == 0) goto B11;
         CheerfulCarnival.MultiplayControllerBase<object>.Destroy(/* … */);
+        if (w9 != 0) goto B13;
+
+    B15:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B10;
+
+    B16:
+        if (x0 == 0) goto B11;
+        CallIndirect(x9);
+        UnresolvedCall();
 
     B10:
         UnresolvedCall();
@@ -95,9 +113,23 @@ class ScreenLayerMultiLiveLoading
         UnresolvedCall();
     }
 
+    private void NotifyCustomMusicScoreNotFound()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B5;
+        if (x0 == 0) goto B5;
+        TailJumpIndirect(x2);
+
+    B5:
+        UnresolvedCall();
+    }
+
     private void OnAllPlayerInGameReady()
     {
-        // Async MoveNext: 1696 bytes, 108 blocks, 39 conditional branches.
+        // Async MoveNext: 1676 bytes, 105 blocks, 38 conditional branches.
         // Async call: AdjustManager.TrackEvent x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Sekai.Multiplay.MultiLiveUtility.SaveConsumedBoostCount x1
@@ -105,7 +137,7 @@ class ScreenLayerMultiLiveLoading
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add x3
         // Async call: System.Int32.ToString x2
-        // Generated implementations: 2, 1708 bytes total.
+        // Generated implementations: 2, 1688 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -120,6 +152,7 @@ class ScreenLayerMultiLiveLoading
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
         ScreenLayerMultiLiveLoading.SetupMatchingController(/* … */);
+        UnresolvedCall();
         TailCall(Sekai.ScreenLayer.ScreenBootDone);
     }
 
@@ -297,17 +330,16 @@ class ScreenLayerMultiLiveLoading
     B21:
         if (x8 == 0) goto B20;
         MusicCollaborationUtility.IsCollaborationMusicOutOfTermError(/* … */);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B24;
         TailCall(Sekai.ScreenLayerMultiLiveLoading.OnInterruptionAPI);
 
-    B11:
-        if (w8 != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
+    B24:
+        if (w8 == 0) goto B27;
         LiveUtility.IsNotPublishMusicError(/* … */);
+        if (w0 == 0) goto B28;
+
+    B26:
         UnresolvedCall();
-        if (w21 == 0) goto B17;
         CallConstructor<System.Action>(/* … */);
         if (w8 != 0) goto B16;
         UnresolvedCall();
@@ -315,7 +347,32 @@ class ScreenLayerMultiLiveLoading
     B16:
         TailCall(Sekai.LiveUtility.OpenNotPublishMusicErrorDialog);
 
-    B17:
+    B27:
+        UnresolvedCall();
+        LiveUtility.IsNotPublishMusicError(/* … */);
+        if (w0 != 0) goto B26;
+
+    B28:
+        if (w8 == 0) goto B35;
+        LiveUtility.IsCustomMusicScoreUnavailableError(/* … */);
+        if (w0 == 0) goto B36;
+
+    B30:
+        if ((w8 & (1UL << 0)) != 0) goto B32;
+        UnresolvedCall();
+
+    B32:
+        if (x8 == 0) goto B20;
+        if (x0 == 0) goto B20;
+        TailJumpIndirect(x2);
+
+    B35:
+        UnresolvedCall();
+        LiveUtility.IsCustomMusicScoreUnavailableError(/* … */);
+        if (w0 != 0) goto B30;
+
+    B36:
+        UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (w8 != 0) goto B19;
         UnresolvedCall();
@@ -371,32 +428,55 @@ class ScreenLayerMultiLiveLoading
     B17:
         if (x8 == 0) goto B16;
         MusicCollaborationUtility.IsCollaborationMusicOutOfTermError(/* … */);
-        if (w0 == 0) goto B7;
+        if (w0 == 0) goto B20;
         TailCall(Sekai.ScreenLayerMultiLiveLoading.OnInterruptionAPI);
 
-    B7:
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
+    B20:
+        if (w8 == 0) goto B23;
         LiveUtility.IsNotPublishMusicError(/* … */);
+        if (w0 == 0) goto B24;
+
+    B22:
         UnresolvedCall();
-        if (w21 == 0) goto B12;
         CallConstructor<System.Action>(/* … */);
         if (w8 == 0) goto B14;
         TailCall(Sekai.LiveUtility.OpenNotPublishMusicErrorDialog);
 
-    B12:
-        CallConstructor<System.Action>(/* … */);
-        if (w8 == 0) goto B15;
-        TailCall(Sekai.LiveUtility.OpenStartLiveAPIErrorCancelDialog);
+    B23:
+        UnresolvedCall();
+        LiveUtility.IsNotPublishMusicError(/* … */);
+        if (w0 != 0) goto B22;
+
+    B24:
+        if (w8 == 0) goto B31;
+        LiveUtility.IsCustomMusicScoreUnavailableError(/* … */);
+        if (w0 == 0) goto B32;
+
+    B26:
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+        UnresolvedCall();
+
+    B28:
+        if (x8 == 0) goto B16;
+        if (x0 == 0) goto B16;
+        TailJumpIndirect(x2);
 
     B14:
         UnresolvedCall();
         TailCall(Sekai.LiveUtility.OpenNotPublishMusicErrorDialog);
 
-    B15:
+    B31:
         UnresolvedCall();
+        LiveUtility.IsCustomMusicScoreUnavailableError(/* … */);
+        if (w0 != 0) goto B26;
+
+    B32:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (w8 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
         TailCall(Sekai.LiveUtility.OpenStartLiveAPIErrorCancelDialog);
 
     B16:
@@ -610,6 +690,32 @@ class ScreenLayerMultiLiveLoading
         UnresolvedCall();
     }
 
+    private UniTaskVoid OnOkReceivedCustomMusicScoreNotFoundAsync()
+    {
+        // Async MoveNext: 1672 bytes, 110 blocks, 42 conditional branches.
+        // Async call: CP.LogUtility.LogError x1
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x1
+        // Async call: Sekai.AssetBundleManager.StopDownloadCoroutine x1
+        // Async call: Sekai.CheerfulCarnival.MultiplayControllerBase<object>.get_InRoom x1
+        // Async call: Sekai.ScreenManager.GetLayerComponent<object> x2
+        // Async call: Sekai.ScreenManager.RebuildScreen x1
+        // Async call: Sekai.ScreenManager.RemoveScreenCoroutine x1
+        // Async call: Sekai.ScreenManager.get_Instance x4
+        // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: UnityEngine.Object.op_Equality x2
+        // Async call: UnityEngine.Object.op_Inequality x1
+        // Generated implementations: 3, 2076 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        return Result();
+    }
+
     private void OnPreDownloadFinished(AssetBundleManager.DownloadInfo info)
     {
         TailCall(Sekai.ScreenLayerMultiLiveLoading.StartMainDownload);
@@ -644,6 +750,63 @@ class ScreenLayerMultiLiveLoading
         return;
 
     B9:
+        UnresolvedCall();
+    }
+
+    private void OnReceiveCustomMusicScoreNotFound(string sendPlayerId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B27;
+        if (x8 == 0) goto B27;
+        if (x8 == 0) goto B27;
+        CP.Realtime.Room.GetPlayer(/* … */);
+        if (x8 == 0) goto B27;
+        if (x0 == 0) goto B27;
+        MultiLive.MultiLiveRoomBase.GetSelectedCustomScoreId(/* … */);
+        if (x24 == 0) goto B26;
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B26;
+        MusicSettingDataList.LoadFromStorage(/* … */);
+        if (x8 == 0) goto B27;
+        if (x8 == 0) goto B27;
+        if (x0 == 0) goto B27;
+        MusicSettingDataList.GetOrCreateSettingData(/* … */);
+        if (x8 == 0) goto B27;
+        if (x0 == 0) goto B27;
+        MusicSettingData.GetCustomMusicScoreId(/* … */);
+        System.String.op_Equality(/* … */);
+        if (w0 == 0) goto B17;
+        if (x8 == 0) goto B27;
+        MusicSettingData.SetCustomMusicScoreId(/* … */);
+
+    B17:
+        if (x8 == 0) goto B27;
+        if (x8 == 0) goto B27;
+        if (x0 == 0) goto B27;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        MusicSettingDataList.SaveToStorage(/* … */);
+        if (x8 == 0) goto B27;
+        if (x8 == 0) goto B27;
+        if (x0 == 0) goto B24;
+        MultiLivePlayableCustomMusicScoresModel.RemoveScore(/* … */);
+
+    B24:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B27;
+        UserDataManager.RemoveCustomMusicScoreBookmark(/* … */);
+
+    B26:
+        ScreenLayerMultiLiveLoading.ShowCustomMusicScoreNotFoundDialog(/* … */);
+        return;
+
+    B27:
         UnresolvedCall();
     }
 
@@ -772,7 +935,7 @@ class ScreenLayerMultiLiveLoading
 
     private void SetupMatchingController()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B30;
         if (w8 == 0) goto B7;
 
     B2:
@@ -787,7 +950,9 @@ class ScreenLayerMultiLiveLoading
         if ((w0 & (1UL << 0)) == 0) goto B10;
         goto B25;
 
-    B6:
+    B30:
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -837,6 +1002,11 @@ class ScreenLayerMultiLiveLoading
         if (x8 == 0) goto B26;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x22 == 0) goto B26;
+        UnresolvedCall();
+        if (x8 == 0) goto B26;
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x22 == 0) goto B26;
         UnresolvedCall();
         if (x0 == 0) goto B26;
@@ -902,6 +1072,51 @@ class ScreenLayerMultiLiveLoading
         UnresolvedCall();
     }
 
+    private void ShowCustomMusicScoreNotFoundDialog()
+    {
+        // Generated implementations: 1, 168 bytes total.
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        _ = ScreenManager.Instance;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x22 == 0) goto B10;
+        ScreenManager.Show1ButtonDialog<object>(/* … */);
+        TailCall(Unresolved);
+
+    B10:
+        UnresolvedCall();
+    }
+
     private void StartDownload()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -922,10 +1137,10 @@ class ScreenLayerMultiLiveLoading
         MVSaveSettingUtility.AddMVCache(/* … */);
         _ = UnityEngine.Component.gameObject;
         Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -939,7 +1154,9 @@ class ScreenLayerMultiLiveLoading
 
     private UniTaskVoid StartDownloadAsync(CancellationToken ct)
     {
-        // Async MoveNext: 2668 bytes, 140 blocks, 48 conditional branches.
+        // Async MoveNext: 4456 bytes, 251 blocks, 91 conditional branches.
+        // Async call: CP.LogUtility.LogError x3
+        // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Sekai.AssetBundleManager.StartBundleListDownload x2
@@ -949,15 +1166,23 @@ class ScreenLayerMultiLiveLoading
         // Async call: Sekai.BootAssetUtility.GetPreDownloadAssetBundleNameList x1
         // Async call: Sekai.BootAssetUtility.GetPrePreDownloadAssetBundleNameList x1
         // Async call: Sekai.CutInControlUtility.SetupCutInFlag x1
+        // Async call: Sekai.LiveMusicData.set_MusicScore x1
+        // Async call: Sekai.LiveUtility.ConvertToMusicScore x1
+        // Async call: Sekai.MusicScoreMaker.Common.MusicScoreDataDownloader..ctor x1
+        // Async call: Sekai.MusicScoreMaker.Common.MusicScoreDataDownloader.ExecuteAsync x1
         // Async call: Sekai.ScreenLayerMultiLiveLoading.StartMainDownload x1
+        // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
+        // Async call: Sekai.ScreenManager.get_Instance x1
+        // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
-        // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x2
-        // Generated implementations: 6, 2720 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        // Async call: System.String.IsNullOrEmpty x3
+        // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x3
+        // Generated implementations: 7, 4656 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

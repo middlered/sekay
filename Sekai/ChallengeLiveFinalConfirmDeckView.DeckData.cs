@@ -49,16 +49,17 @@ class ChallengeLiveFinalConfirmDeckView.DeckData
         if (x8 == 0) goto B19;
         // cmp w24, w9
         if (ArmCondition.HS) goto B20;
+        if (x0 == 0) goto B19;
+        CardViewDataBase.ExistsCard(/* … */);
+        if (w0 == 0) goto B32;
         if (x8 == 0) goto B19;
-        if (w8 == 0) goto B25;
+        // cmp w24, w9
+        if (ArmCondition.HS) goto B20;
+        if (x8 == 0) goto B19;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (x25 != 0) goto B26;
-        goto B19;
 
-    B25:
+    B32:
         if (x25 == 0) goto B19;
-
-    B26:
         // cmp w24, w9
         if (ArmCondition.HS) goto B20;
         // cmp w9, w8
@@ -435,15 +436,15 @@ class ChallengeLiveFinalConfirmDeckView.DeckData
 
     B9:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
-    B11:
-        if (x23 != 0) goto B15;
-        if (w9 != 0) goto B14;
+    B39:
+        if (x22 != 0) goto B15;
+        if (w9 != 0) goto B41;
         UnresolvedCall();
 
-    B14:
+    B41:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -462,28 +463,22 @@ class ChallengeLiveFinalConfirmDeckView.DeckData
     B30:
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.NE) goto B32;
+        if (ArmCondition.NE) goto B43;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x23 == 0) goto B29;
         UserDataManager.GetCard(/* … */);
         UnresolvedCall();
-        CallConstructor<CardViewDataBase>(/* … */);
+        CallConstructor<CardDeckCutOutViewDataBase>(/* … */);
         goto B36;
 
-    B32:
-        if ((w8 & (1UL << 0)) != 0) goto B34;
-        UnresolvedCall();
-
-    B34:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x23 == 0) goto B29;
+    B43:
+        CardDeckCutOutViewDataBase.CreateEmptyCardData(/* … */);
 
     B36:
         if (x20 == 0) goto B29;
         UnresolvedCall();
-        // cmp x26, x8
+        // cmp x21, x8
         if (ArmCondition.LT) goto B18;
 
     B26:

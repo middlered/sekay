@@ -472,9 +472,8 @@ class VirtualLiveLobbyChatWindow
 
     public void OnClickPlayerDetail(string userId)
     {
-        // Generated implementations: 2, 368 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B15;
-        UnresolvedCall();
+        // Generated implementations: 2, 356 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -485,9 +484,9 @@ class VirtualLiveLobbyChatWindow
         UnresolvedCall();
         UnresolvedCall();
 
-    B15:
+    B18:
         UnresolvedCall();
-        CallConstructor<Multiplay.VirtualLiveLobbyChatWindow.<>c__DisplayClass44_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
@@ -510,7 +509,7 @@ class VirtualLiveLobbyChatWindow
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (w8 == 0) goto B12;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B21;
 
     B10:
         UnresolvedCall();
@@ -526,7 +525,7 @@ class VirtualLiveLobbyChatWindow
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B10;
 
-    B13:
+    B21:
         return;
 
     B14:
@@ -620,8 +619,8 @@ class VirtualLiveLobbyChatWindow
 
     private void SetupButton(string otherUserId, int index)
     {
-        // Generated implementations: 5, 2008 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        // Generated implementations: 5, 2000 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -629,9 +628,9 @@ class VirtualLiveLobbyChatWindow
         UnresolvedCall();
         UnresolvedCall();
 
-    B17:
+    B18:
         UnresolvedCall();
-        CallConstructor<Multiplay.VirtualLiveLobbyChatWindow.<>c__DisplayClass46_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();

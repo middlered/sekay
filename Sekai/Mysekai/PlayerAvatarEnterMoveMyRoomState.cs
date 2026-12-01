@@ -17,13 +17,13 @@ class PlayerAvatarEnterMoveMyRoomState
 
     private UniTask EnableAvatar()
     {
-        // Async MoveNext: 1484 bytes, 105 blocks, 42 conditional branches.
+        // Async MoveNext: 1476 bytes, 104 blocks, 41 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
-        // Async call: Sekai.Avatar.AvatarBase.SetVisible x1
         // Async call: Sekai.Mysekai.GameStateManager.get_CurrentType x1
+        // Async call: Sekai.Mysekai.PlayerAvatarView.SetVisible x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 1496 bytes total.
+        // Generated implementations: 2, 1488 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

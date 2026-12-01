@@ -32,6 +32,14 @@ class MusicSettingDataList
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B13:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
         if (x0 == 0) goto B9;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
 

@@ -96,8 +96,7 @@ class VirtualLiveLobbyPlayerInfo
     public void OnClickPlayerDetail()
     {
         // Generated implementations: 1, 56 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -107,7 +106,7 @@ class VirtualLiveLobbyPlayerInfo
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         if (w8 != 0) goto B4;
         UnresolvedCall();
 
@@ -126,7 +125,7 @@ class VirtualLiveLobbyPlayerInfo
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (w8 == 0) goto B11;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B18;
 
     B9:
         UnresolvedCall();
@@ -142,7 +141,7 @@ class VirtualLiveLobbyPlayerInfo
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B9;
 
-    B12:
+    B18:
         return;
 
     B13:
@@ -383,7 +382,7 @@ class VirtualLiveLobbyPlayerInfo
         if (x8 == 0) goto B82;
         CP.TextUtility.StringToLong(/* … */);
         Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B140;
+        if ((w0 & (1UL << 0)) == 0) goto B148;
         if (w8 != 0) goto B38;
         UnresolvedCall();
 
@@ -391,23 +390,9 @@ class VirtualLiveLobbyPlayerInfo
         WordingManager.Get(/* … */);
         goto B41;
 
-    B140:
-        if (x25 == 0) goto B94;
-        if ((w8 & (1UL << 0)) != 0) goto B143;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B143:
-        Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
-        if (w0 == 0) goto B147;
-        if (w8 != 0) goto B146;
-        UnresolvedCall();
-
-    B146:
-        WordingManager.Get(/* … */);
-        goto B41;
-
-    B147:
+    B148:
+        if (x0 == 0) goto B94;
+        _ = Avatar.AvatarInfoBase.NickName;
 
     B41:
         if (x24 == 0) goto B80;

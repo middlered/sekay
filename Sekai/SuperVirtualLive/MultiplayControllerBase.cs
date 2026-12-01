@@ -544,15 +544,19 @@ class MultiplayControllerBase
 
     protected IEnumerator Rejoin()
     {
-        // Generated implementations: 7, 1264 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        // Generated implementations: 7, 1280 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<SuperVirtualLive.MultiplayControllerBase.<Rejoin>d__52>(/* … */);
+        if (x20 == 0) goto B9;
         UnresolvedCall();
         return Result();
+
+    B9:
+        UnresolvedCall();
     }
 
     protected void SaveConnectData()
@@ -978,12 +982,13 @@ class MultiplayControllerBase
         LiveTransitioner.Destroy(/* … */);
 
     B22:
-        if ((w8 & (1UL << 0)) != 0) goto B35;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B35:
+    B36:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<SuperVirtualLive.MultiplayControllerBase.<Rejoin>d__52>(/* … */);
+        if (x21 == 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);

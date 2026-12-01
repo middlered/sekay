@@ -29,12 +29,12 @@ class ColorfulPassView
 
     private void CreateData(UserShopItemResponse response, UserColorfulPassReceiveResponse colorfulPassResponse, IReadOnlyList<UserOfflineEvent> userOfflineEvents)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B8:
+    B11:
         UnresolvedCall();
-        CallConstructor<CrystalShop.Data.ColorfulPassItemData>(/* … */);
+        CallConstructor<CrystalShop.Data.ShopBaseItemData>(/* … */);
         if (x23 == 0) goto B6;
         CallIndirect(x9);
         UnresolvedCall();

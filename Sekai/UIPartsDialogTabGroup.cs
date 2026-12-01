@@ -161,9 +161,29 @@ class UIPartsDialogTabGroup
         if (x21 == 0) goto B41;
         CallIndirect(x9);
         ImprovedLinq.Last<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B41;
+        if (x21 == 0) goto B41;
+        if ((w8 & (1UL << 0)) == 0) goto B51;
+        if (w9 == 0) goto B52;
+
+    B49:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B27;
+        goto B54;
+
+    B51:
+        UnresolvedCall();
+        if (w9 != 0) goto B49;
+
+    B52:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B54;
+
+    B27:
         if (x0 == 0) goto B41;
         UnityEngine.GameObject.SetActive(/* … */);
+
+    B54:
         if (x8 == 0) goto B41;
         if (x21 == 0) goto B41;
         UnresolvedCall();
@@ -245,35 +265,74 @@ class UIPartsDialogTabGroup
         if (x0 == 0) goto B25;
         goto B26;
 
-    B22:
+    B29:
+
+    B30:
         UnityEngine.GameObject.SetActive(/* … */);
+
+    B31:
         if (x0 == 0) goto B25;
 
     B26:
         // cmp w20, w8
-        if (ArmCondition.GE) goto B24;
-        if (w9 == 0) goto B20;
+        if (ArmCondition.GE) goto B48;
+        if (w9 == 0) goto B37;
         // cmn w9, #1
-        if (ArmCondition.EQ) goto B20;
+        if (ArmCondition.EQ) goto B37;
         // cmp w20, w8
-        if (ArmCondition.EQ) goto B20;
+        if (ArmCondition.EQ) goto B37;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B25;
-        if (x0 == 0) goto B25;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 != 0) goto B26;
+        if (x28 == 0) goto B25;
+        if ((w8 & (1UL << 0)) == 0) goto B45;
+        if (w8 == 0) goto B46;
+
+    B35:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B31;
+        goto B21;
+
+    B37:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x22 == 0) goto B25;
+        if ((w8 & (1UL << 0)) == 0) goto B42;
+        if (w9 == 0) goto B43;
+
+    B40:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B31;
+        goto B18;
+
+    B42:
+        UnresolvedCall();
+        if (w9 != 0) goto B40;
+
+    B43:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B31;
+
+    B18:
+        if (x0 != 0) goto B29;
         goto B25;
 
-    B20:
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B25;
-        if (x0 != 0) goto B22;
+    B45:
+        UnresolvedCall();
+        if (w8 != 0) goto B35;
+
+    B46:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B31;
+
+    B21:
+        if (x0 == 0) goto B25;
+        goto B30;
+
+    B48:
+        return;
 
     B25:
         UnresolvedCall();
-
-    B24:
-        return;
     }
 
     public void ShowBadge(int index, bool isShow)

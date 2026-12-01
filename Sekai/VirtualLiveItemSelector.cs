@@ -394,7 +394,7 @@ class VirtualLiveItemSelector
 
     B98:
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B233;
+        if ((w0 & (1UL << 0)) != 0) goto B239;
         goto B113;
 
     B100:
@@ -406,23 +406,12 @@ class VirtualLiveItemSelector
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B113;
 
-    B233:
+    B239:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (w9 == 0) goto B235;
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B109;
-        goto B113;
-
-    B235:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B113;
-
-    B109:
         if (x21 == 0) goto B188;
-        if (x8 == 0) goto B188;
-        if (x8 == 0) goto B188;
+        if (x8 == 0) goto B113;
+        if (x8 == 0) goto B113;
         if (x20 == 0) goto B188;
         if (x0 == 0) goto B188;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
@@ -661,15 +650,15 @@ class VirtualLiveItemSelector
     B34:
         VirtualLiveItemSelector.GetCellData(/* … */);
         if (x0 != 0) goto B38;
-        goto B36;
+        goto B39;
 
     B35:
         VirtualLiveItemSelector.GetCellData(/* … */);
         if (x0 != 0) goto B38;
 
-    B36:
+    B39:
         UnresolvedCall();
-        CallConstructor<VirtualLiveItemCellViewData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
@@ -794,12 +783,12 @@ class VirtualLiveItemSelector
     B58:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B60;
-        if (x1 != 0) goto B63;
+        if (x1 != 0) goto B64;
         goto B61;
 
     B60:
         UnresolvedCall();
-        if (x1 != 0) goto B63;
+        if (x1 != 0) goto B64;
 
     B61:
         if (w9 != 0) goto B62;
@@ -810,10 +799,10 @@ class VirtualLiveItemSelector
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B63:
+    B64:
         System.Linq.Enumerable.Min<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        CallConstructor<VirtualLiveItemCellViewData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B43;
         UnresolvedCall();
         UnresolvedCall();
@@ -1195,10 +1184,10 @@ class VirtualLiveItemSelector
         if (x0 == 0) goto B20;
         MasterDataManager.ExistsVirtualItemRelation(/* … */);
         if (w0 == 0) goto B19;
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B23;
         UnresolvedCall();
 
-    B22:
+    B23:
         TimeUtility.GetCurrentTimestamp(/* … */);
         VirtualLiveItemCellViewData.AddStartTempLimitTimestamp(/* … */);
 
@@ -1387,14 +1376,14 @@ class VirtualLiveItemSelector
 
     protected override void OnSetupCell(ListViewItem item, int index)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B38;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B38:
-        if (x20 == 0) goto B6;
+    B44:
+        if (x19 == 0) goto B6;
         // cmp w11, w10
         if (ArmCondition.HS) goto B5;
         goto B6;
@@ -1435,18 +1424,22 @@ class VirtualLiveItemSelector
     B24:
         if (x0 == 0) goto B37;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x20 == 0) goto B37;
+        if (x19 == 0) goto B37;
         VirtualLiveItemCell.Setup(/* … */);
         if (x0 == 0) goto B37;
         Core.VirtualLive.VirtualLiveItemMessageDialog.IsSelectedMessageQuantity(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B36;
-        _ = VirtualLiveItemCell.IsActive;
+        if (x0 == 0) goto B37;
+        _ = UnityEngine.Behaviour.enabled;
         if (w0 == 0) goto B36;
         if (x8 == 0) goto B37;
         if (x8 == 0) goto B37;
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B36;
-        VirtualLiveItemCell.SetCellActive(/* … */);
+        if (x0 == 0) goto B37;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        if (x0 == 0) goto B37;
+        UI.CustomButton.ShowCover(/* … */);
 
     B36:
         return;
@@ -1537,13 +1530,17 @@ class VirtualLiveItemSelector
         if (x0 == 0) goto B35;
         Core.VirtualLive.VirtualLiveItemMessageDialog.IsSelectedMessageQuantity(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B34;
-        _ = VirtualLiveItemCell.IsActive;
+        if (x0 == 0) goto B35;
+        _ = UnityEngine.Behaviour.enabled;
         if (w0 == 0) goto B34;
         if (x8 == 0) goto B35;
         if (x8 == 0) goto B35;
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B34;
-        TailCall(Sekai.VirtualLiveItemCell.SetCellActive);
+        if (x0 == 0) goto B35;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        if (x0 == 0) goto B35;
+        TailCall(Sekai.UI.CustomButton.ShowCover);
 
     B34:
         return;
@@ -2153,10 +2150,10 @@ class VirtualLiveItemSelector
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x23 == 0) goto B17;
-        if (w8 != 0) goto B36;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B36:
+    B40:
         TimeUtility.GetCurrentTimestamp(/* … */);
         VirtualLiveItemCellViewData.AddStartTempLimitTimestamp(/* … */);
 

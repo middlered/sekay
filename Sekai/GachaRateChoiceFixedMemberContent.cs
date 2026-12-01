@@ -10,10 +10,10 @@ class GachaRateChoiceFixedMemberContent
 
     protected override UniTask CreateNormalRarityContent(CardRarityType rarityType, List<MasterGachaDetail> gachaDetails, int weightSum)
     {
-        // Async MoveNext: 1136 bytes, 61 blocks, 25 conditional branches.
+        // Async MoveNext: 1132 bytes, 61 blocks, 25 conditional branches.
         // Async call: Sekai.GachaRateChoiceFixedMemberContent.GetGachaBehaviourType x1
         // Async call: Sekai.GachaUtility.GetFixedRarityRate x1
-        // Generated implementations: 2, 1148 bytes total.
+        // Generated implementations: 2, 1144 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

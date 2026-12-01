@@ -5,14 +5,14 @@ class MatchingRoom
 {
     public MatchingRoom()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<MultiLive.MultiLiveMatchingRoomAdapter>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -91,7 +91,7 @@ class MatchingRoom
         UnresolvedCall();
     }
 
-    private UserMultiLiveClearScoreRequest ConvertInGameDataToResultData(long userId, string difficulty, LiveResultDataBase inGameData)
+    private UserMultiLiveClearScoreRequest ConvertInGameDataToResultData(long userId, string difficulty, string customScoreId, LiveResultDataBase inGameData)
     {
         // Generated implementations: 1, 64 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B38;
@@ -111,17 +111,19 @@ class MatchingRoom
     B38:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x22 == 0) goto B25;
+        if (x22 == 0) goto B54;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<UserMultiLiveClearScoreRequest>(/* … */);
-        if (x21 == 0) goto B25;
-        if (x23 == 0) goto B25;
-        if (x8 == 0) goto B25;
+        if (x19 == 0) goto B54;
+        if (x24 == 0) goto B54;
+        if (x8 == 0) goto B54;
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B46;
         _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
         if (w0 == 0) goto B16;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B25;
+        if (x0 == 0) goto B54;
         _ = MasterDataManager.IsValid;
         if (w0 == 0) goto B16;
         if ((w8 & (1UL << 0)) != 0) goto B11;
@@ -129,76 +131,67 @@ class MatchingRoom
         UnresolvedCall();
 
     B11:
-        if (x0 == 0) goto B25;
+        if (x0 == 0) goto B54;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B25;
+        if (x0 == 0) goto B54;
         MasterDataManager.GetMasterMusicAll(/* … */);
-        if (x0 == 0) goto B17;
+        if (x0 == 0) goto B48;
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         System.Array.Find<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B24;
+        if (x8 == 0) goto B50;
+        goto B47;
+
+    B46:
+
+    B47:
 
     B16:
         return Result();
 
-    B17:
+    B48:
         UnresolvedCall();
         UnresolvedCall();
-        if (x19 == 0) goto B25;
+        if (x20 == 0) goto B54;
         if (x0 == 0) goto B20;
         UnresolvedCall();
         if (x0 == 0) goto B31;
 
     B20:
-        if (w8 == 0) goto B33;
+        if (w8 == 0) goto B55;
         UnresolvedCall();
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B49;
         UnresolvedCall();
 
-    B23:
+    B49:
+        goto B53;
+
+    B50:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x22 == 0) goto B54;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B52;
+        UnresolvedCall();
+
+    B52:
+
+    B53:
         CP.LogUtility.LogError(/* … */);
+        goto B16;
+
+    B54:
         UnresolvedCall();
 
-    B24:
+    B55:
         UnresolvedCall();
-        UnresolvedCall();
-        if (x20 != 0) goto B26;
-
-    B25:
-        UnresolvedCall();
-
-    B26:
-        if (x0 == 0) goto B28;
-        UnresolvedCall();
-        if (x0 == 0) goto B31;
-
-    B28:
-        if (w8 == 0) goto B33;
-        UnresolvedCall();
-        if (x19 == 0) goto B32;
-        UnresolvedCall();
-        if (x0 != 0) goto B32;
 
     B31:
         UnresolvedCall();
-        UnresolvedCall();
-
-    B32:
-        // tst w8, #0xfffffffe
-        if (ArmCondition.NE) goto B34;
-
-    B33:
-        UnresolvedCall();
-
-    B34:
-        UnresolvedCall();
-        if (w8 != 0) goto B36;
-        UnresolvedCall();
-
-    B36:
-        CP.LogUtility.LogError(/* … */);
         UnresolvedCall();
     }
 
@@ -497,16 +490,13 @@ class MatchingRoom
         if (w8 == 0) goto B85;
 
     B35:
-        if ((w8 & (1UL << 0)) != 0) goto B119;
+        if ((w8 & (1UL << 0)) != 0) goto B144;
 
     B36:
         UnresolvedCall();
 
-    B119:
-        if (w8 != 0) goto B121;
-        UnresolvedCall();
-
-    B121:
+    B144:
+        if (w8 == 0) goto B146;
         CP.LogUtility.LogError(/* … */);
         // cmp w22, #1
         if (ArmCondition.GT) goto B103;
@@ -606,7 +596,14 @@ class MatchingRoom
     B85:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B36;
-        goto B119;
+        goto B144;
+
+    B146:
+        UnresolvedCall();
+        CP.LogUtility.LogError(/* … */);
+        // cmp w22, #1
+        if (ArmCondition.GT) goto B103;
+        goto B122;
 
     B87:
         UnresolvedCall();
@@ -1220,6 +1217,7 @@ class MatchingRoom
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B8:
         MultiLive.MultiLiveRoomBase.Initialize(/* … */);
@@ -1279,6 +1277,8 @@ class MatchingRoom
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         CallConstructor<CP.Realtime.SyncProperty.Meta>(/* … */);
         if (x20 == 0) goto B7;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        CallConstructor<CP.Realtime.SyncProperty.Meta>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         CallConstructor<CP.Realtime.SyncProperty.Meta>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
@@ -2872,13 +2872,13 @@ class MatchingRoom
 
     public bool SetupPrivatePartyMatching(MultiLiveRoomMatchingController.PrivateRoomStartOptions options)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B22:
+    B25:
         UnresolvedCall();
         UnresolvedCall();
         MultiLive.MultiLiveRoomBase.SetupMasterLobby(/* … */);
@@ -3108,7 +3108,7 @@ class MatchingRoom
         CP.Realtime.Room.set_RoomId(/* … */);
         _ = MultiLive.MultiLiveRoomBase.TotalPowerLowerLimit;
         _ = MultiLive.MultiLiveRoomBase.TotalPowerUpperLimit;
-        return;
+        TailCall(Unresolved);
 
     B6:
         UnresolvedCall();

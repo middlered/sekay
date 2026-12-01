@@ -62,10 +62,10 @@ class CommonRewardVerticalListDialog
     public void Setup(List<UserResource> resources)
     {
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B7;
         return;
 
-    B6:
+    B7:
         DialogBase.Open(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();

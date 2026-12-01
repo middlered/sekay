@@ -465,7 +465,18 @@ class ScreenLayerFriend
 
     B17:
         if (x19 == 0) goto B24;
-        ScreenLayerHeader.HideScreenName(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B30;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B30:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B32;
+        UnresolvedCall();
+        CallConstructor<DG.Tweening.TweenCallback>(/* … */);
+        ScreenLayerHeader.AlphaScreenName(/* … */);
+
+    B32:
         TailCall(Sekai.ScreenLayerHeader.HideBackUIScreen);
 
     B19:
@@ -494,13 +505,12 @@ class ScreenLayerFriend
         TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
     }
 
-    public void OpenProfileOf(long userId, string location)
+    public void OpenProfileOf(long userId, FriendRequestSentLocation location)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
-        UnresolvedCall();
+    B5:
         if (x0 == 0) goto B4;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo(/* … */);
         return;
@@ -680,7 +690,7 @@ class ScreenLayerFriend
         return Result();
     }
 
-    public string get_RequestLocation()
+    public FriendRequestSentLocation get_RequestLocation()
     {
         return Result();
     }
@@ -705,9 +715,9 @@ class ScreenLayerFriend
         return;
     }
 
-    private void set_RequestLocation(string value)
+    private void set_RequestLocation(FriendRequestSentLocation value)
     {
-        TailCall(Unresolved);
+        return;
     }
 
 }

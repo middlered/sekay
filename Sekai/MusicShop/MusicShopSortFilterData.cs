@@ -22,9 +22,18 @@ class MusicShopSortFilterData
     public void Load()
     {
         ApplicationLocalSettings.LoadFromStorage(/* … */);
-        // cmp w8, #1
+        // cmp w8, #2
         if (ArmCondition.EQ) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B2;
         if (w8 != 0) goto B10;
+        if (x20 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        UnresolvedCall();
+        if (x8 != 0) goto B9;
+        goto B11;
+
+    B2:
         if (x20 == 0) goto B11;
         if (x8 == 0) goto B11;
         UnresolvedCall();
@@ -50,9 +59,18 @@ class MusicShopSortFilterData
     public void Save()
     {
         ApplicationLocalSettings.LoadFromStorage(/* … */);
-        // cmp w8, #1
+        // cmp w8, #2
         if (ArmCondition.EQ) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B2;
         if (w8 != 0) goto B10;
+        if (x19 == 0) goto B11;
+        if (x0 == 0) goto B11;
+        UnresolvedCall();
+        if (x0 != 0) goto B9;
+        goto B11;
+
+    B2:
         if (x19 == 0) goto B11;
         if (x0 == 0) goto B11;
         UnresolvedCall();

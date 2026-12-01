@@ -30,6 +30,28 @@ class ScreenLayerFreeLiveResult
         UnresolvedCall();
     }
 
+    private UniTaskVoid ExecuteCustomScoreReviewAsync()
+    {
+        // Async MoveNext: 2016 bytes, 116 blocks, 47 conditional branches.
+        // Async call: CP.LogUtility.LogError x2
+        // Async call: CP.LogUtility.LogException x1
+        // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
+        // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.AttachExternalCancellation<__Il2CppFullySharedGenericType> x1
+        // Async call: Sekai.ScreenLayer.ScreenWillExitDone x3
+        // Async call: Sekai.Service.CustomMusicScoreReviewService..ctor x1
+        // Async call: Sekai.Service.CustomMusicScoreReviewService.ExecuteAsync x1
+        // Async call: System.String.IsNullOrEmpty x1
+        // Generated implementations: 2, 2028 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        return Result();
+    }
+
     public override bool IsPlayingResultVoice()
     {
         if (x8 == 0) goto B5;
@@ -41,15 +63,16 @@ class ScreenLayerFreeLiveResult
 
     private UniTaskVoid OnAllStateEnd()
     {
-        // Async MoveNext: 1064 bytes, 60 blocks, 22 conditional branches.
+        // Async MoveNext: 1096 bytes, 65 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.AutoLiveUtility.CheckAndNextLive x1
         // Async call: Sekai.AutoLiveUtility.IsRunningConsecutiveAutoLive x1
+        // Async call: Sekai.Result.ScreenLayerFreeLiveResult.TryNavigateToMusicScoreMaker x1
         // Async call: Sekai.ScreenManager.PushUIScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1076 bytes total.
+        // Generated implementations: 2, 1108 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -62,7 +85,7 @@ class ScreenLayerFreeLiveResult
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 3020 bytes, 229 blocks, 70 conditional branches.
+        // Async MoveNext: 3012 bytes, 226 blocks, 69 conditional branches.
         // Async call: CP.API.APIUtility.SetErrorHandlingMessageChangeHandler x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x17
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
@@ -71,6 +94,7 @@ class ScreenLayerFreeLiveResult
         // Async call: Sekai.APIExecutor.get_Instance x2
         // Async call: Sekai.EventBreakTimeController.Initialize x1
         // Async call: Sekai.Extensions.MusicCategoryExtensions.GetCategoryName x2
+        // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreReviewButton.SetActive x1
         // Async call: Sekai.MusicUtility.GetUserMusicResult x2
         // Async call: Sekai.PreliminaryTournamentUtility.GetPreliminaryTournamentResult x1
         // Async call: Sekai.PutPreliminaryTournamentLiveClearAPI..ctor x1
@@ -85,7 +109,7 @@ class ScreenLayerFreeLiveResult
         // Async call: UnityEngine.Events.UnityAction..ctor x2
         // Async call: UnityEngine.Events.UnityEvent.AddListener x2
         // Async call: UnityEngine.Events.UnityEventBase.RemoveAllListeners x2
-        // Generated implementations: 3, 3080 bytes total.
+        // Generated implementations: 3, 3072 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B80;
         UnresolvedCall();
 
@@ -95,6 +119,11 @@ class ScreenLayerFreeLiveResult
         UnresolvedCall();
         UnresolvedCall();
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        return;
+    }
+
+    private void OnClickMusicScoreReviewButton(bool isReview)
+    {
         return;
     }
 
@@ -245,8 +274,11 @@ class ScreenLayerFreeLiveResult
     protected override void OnExited()
     {
         ScreenLayerLiveResultBase.OnExited(/* … */);
+        if (x8 == 0) goto B3;
         if (x0 == 0) goto B3;
-        TailCall(Sekai.Result.ResultCharacter3D.DestroyModel);
+        CallIndirect(x9);
+        Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.ToUniTask(/* … */);
+        TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
 
     B3:
         UnresolvedCall();
@@ -254,7 +286,11 @@ class ScreenLayerFreeLiveResult
 
     private void OnFinishLiveClearAPI(APICore<UserLiveClearRequest, UserLiveClearResponse> param)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B173;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -282,7 +318,7 @@ class ScreenLayerFreeLiveResult
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B173:
         if (x20 == 0) goto B134;
         if (x8 == 0) goto B134;
         // cmp w8, #0x12
@@ -324,9 +360,7 @@ class ScreenLayerFreeLiveResult
         if (x0 == 0) goto B134;
         if (x8 == 0) goto B134;
         if (x8 == 0) goto B134;
-        if (x0 == 0) goto B134;
-        _ = MasterMusicDifficulty.MusicDifficulty;
-        if (x8 == 0) goto B134;
+        if (x9 == 0) goto B134;
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B134;
@@ -341,16 +375,39 @@ class ScreenLayerFreeLiveResult
         if (x8 == 0) goto B134;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         System.Enum.ToString(/* … */);
-        if (x25 == 0) goto B134;
+        if (x27 == 0) goto B134;
         MasterDataManager.GetMasterPlayLevelScore(/* … */);
-        if (w9 != 0) goto B144;
+        if (w9 != 0) goto B179;
         UnresolvedCall();
 
-    B144:
+    B179:
         Core.Live.ScoreGaugeCalculator.Create(/* … */);
-        if (x27 == 0) goto B134;
+        if (x8 == 0) goto B134;
+        if (x22 == 0) goto B190;
+        if (x8 == 0) goto B183;
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        goto B190;
+
+    B183:
+        if (x8 == 0) goto B190;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B134;
+        if (x0 == 0) goto B134;
+        MasterDataManager.GetMasterCustomMusicScoreOfficialCreatorByScoreId(/* … */);
+        if (x0 == 0) goto B188;
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        goto B189;
+
+    B188:
+
+    B189:
+
+    B190:
+        if (x25 == 0) goto B134;
+        // cmp x22, #0
         UnresolvedCall();
-        CallConstructor<Result.SoloLiveMusicInfo.Data>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         if (x0 == 0) goto B134;
         Result.SoloLiveMusicInfo.SetData(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -358,7 +415,10 @@ class ScreenLayerFreeLiveResult
         if (x8 == 0) goto B134;
         if (x8 == 0) goto B134;
         UnresolvedCall();
-        CallConstructor<Result.SoloLiveScoreSummary.Data>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        ResultUtility.CheckLiveClear(/* … */);
+        // cmp w21, #0
+        UnresolvedCall();
         if (x0 == 0) goto B134;
         Result.SoloLiveScoreSummary.SetData(/* … */);
         UnresolvedCall();
@@ -386,23 +446,32 @@ class ScreenLayerFreeLiveResult
         if (x0 == 0) goto B134;
         if (x8 == 0) goto B134;
         UnresolvedCall();
-        CallConstructor<Result.SoloLiveScoreResult.Data>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x0 == 0) goto B134;
         Result.SoloLiveScoreResult.SetData(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B134;
         if (x8 == 0) goto B134;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B157;
+        if (ArmCondition.NE) goto B207;
+        if (x21 == 0) goto B134;
         if (x0 == 0) goto B134;
-        Result.SoloLiveScoreResult.SetupAutoLiveView(/* … */);
-        goto B159;
-
-    B157:
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B134;
-        Result.SoloLiveScoreResult.SetupNormalView(/* … */);
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B134;
+        goto B212;
 
-    B159:
+    B207:
+        if (x21 == 0) goto B134;
+        if (x0 == 0) goto B134;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B134;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B134;
+
+    B212:
+        UnityEngine.GameObject.SetActive(/* … */);
         Result.ScreenLayerFreeLiveResult.SetupFastRateFlick(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -533,7 +602,6 @@ class ScreenLayerFreeLiveResult
         if (x0 == 0) goto B134;
         if (x8 == 0) goto B134;
         if (x8 == 0) goto B134;
-        if (x8 == 0) goto B134;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B134;
@@ -548,13 +616,13 @@ class ScreenLayerFreeLiveResult
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B134;
-        if (x8 == 0) goto B132;
+        if (x8 == 0) goto B216;
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B134;
         if (x8 == 0) goto B134;
-        if (x21 == 0) goto B132;
-        if ((w8 & (1UL << 0)) == 0) goto B132;
+        if (x21 == 0) goto B216;
+        if ((w8 & (1UL << 0)) == 0) goto B216;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -578,6 +646,85 @@ class ScreenLayerFreeLiveResult
         if (x8 == 0) goto B134;
         if (x8 == 0) goto B134;
         InheritLimitData.Add(/* … */);
+
+    B216:
+        if (x8 == 0) goto B134;
+        if (x24 == 0) goto B238;
+        if (x25 == 0) goto B220;
+        Utility.UserDataUtility.GetResolvedDisplayUserName(/* … */);
+        goto B236;
+
+    B220:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B134;
+        if (x0 == 0) goto B134;
+        MasterDataManager.GetMasterCustomMusicScoreOfficialCreatorByScoreId(/* … */);
+        if (x0 == 0) goto B234;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B134;
+        MasterDataManager.GetMasterCustomMusicScoreOfficialCreatorProfile(/* … */);
+        if (x0 == 0) goto B230;
+        if (x21 == 0) goto B230;
+        if (x22 == 0) goto B231;
+
+    B227:
+        if (x23 == 0) goto B232;
+
+    B228:
+        if (x8 != 0) goto B235;
+        goto B134;
+
+    B230:
+        if (x22 != 0) goto B227;
+
+    B231:
+        if (x23 != 0) goto B228;
+
+    B232:
+        if (x8 != 0) goto B235;
+        goto B134;
+
+    B234:
+        if (x8 == 0) goto B134;
+
+    B235:
+
+    B236:
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x25 == 0) goto B134;
+        MusicScoreMaker.OutGame.Common.MusicScoreReviewButton.Setup(/* … */);
+        if (x8 == 0) goto B134;
+
+    B238:
+        if (x8 == 0) goto B132;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B134;
+        if (x8 == 0) goto B134;
+        if ((w8 & (1UL << 0)) != 0) goto B132;
+        if (x8 == 0) goto B134;
+        if (x0 == 0) goto B134;
+        ApiData.CustomMusicScoreLiveResultResponse.GetCustomScoreId(/* … */);
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B132;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B134;
+        if (x8 == 0) goto B134;
+        if (x8 == 0) goto B134;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B134;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B134;
+        if (w8 != 0) goto B252;
+        UnresolvedCall();
+
+    B252:
+        MusicUtility.GetCustomMusicScorePlayResult(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B134;
+        UserDataManager.UpdateCustomMusicScorePlayResult(/* … */);
 
     B132:
         ScreenLayerLiveResultBase.CheckFinishedScreenBootDone(/* … */);
@@ -691,11 +838,10 @@ class ScreenLayerFreeLiveResult
         if (x8 == 0) goto B93;
         if (x8 == 0) goto B93;
         System.Int32.ToString(/* … */);
-        if (x21 == 0) goto B93;
+        if (x22 == 0) goto B93;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B93;
-        if (x8 == 0) goto B93;
         if (x8 == 0) goto B93;
         if (x8 == 0) goto B93;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
@@ -720,9 +866,7 @@ class ScreenLayerFreeLiveResult
         if (x0 == 0) goto B93;
         if (x8 == 0) goto B93;
         if (x8 == 0) goto B93;
-        if (x0 == 0) goto B93;
-        _ = MasterMusicDifficulty.MusicDifficulty;
-        if (x8 == 0) goto B93;
+        if (x9 == 0) goto B93;
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B93;
@@ -735,19 +879,19 @@ class ScreenLayerFreeLiveResult
         if (x0 == 0) goto B93;
         Live.MusicScoreFactory.Create(/* … */);
         if (x0 == 0) goto B93;
-        if (w8 == 0) goto B119;
-        if (x28 != 0) goto B67;
+        if (w8 == 0) goto B137;
+        if (x24 != 0) goto B67;
         goto B64;
 
-    B119:
+    B137:
         UnresolvedCall();
-        if (x28 != 0) goto B67;
+        if (x24 != 0) goto B67;
 
     B64:
-        if (w9 != 0) goto B120;
+        if (w9 != 0) goto B138;
         UnresolvedCall();
 
-    B120:
+    B138:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -759,14 +903,15 @@ class ScreenLayerFreeLiveResult
         if (x0 == 0) goto B93;
         MasterDataManager.GetTechnicalScore(/* … */);
         if (x0 == 0) goto B93;
-        if (w8 != 0) goto B71;
+        if (w8 != 0) goto B140;
         UnresolvedCall();
 
-    B71:
+    B140:
         Core.Live.ScoreGaugeCalculator.Create(/* … */);
-        if (x24 == 0) goto B93;
+        if (x27 == 0) goto B93;
         UnresolvedCall();
-        CallConstructor<Result.SoloLiveMusicInfo.Data>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         if (x0 == 0) goto B93;
         Result.SoloLiveMusicInfo.SetData(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -774,7 +919,10 @@ class ScreenLayerFreeLiveResult
         if (x8 == 0) goto B93;
         if (x8 == 0) goto B93;
         UnresolvedCall();
-        CallConstructor<Result.SoloLiveScoreSummary.Data>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        ResultUtility.CheckLiveClear(/* … */);
+        // cmp w24, #0
+        UnresolvedCall();
         if (x0 == 0) goto B93;
         Result.SoloLiveScoreSummary.SetData(/* … */);
         UnresolvedCall();
@@ -802,11 +950,16 @@ class ScreenLayerFreeLiveResult
         if (x0 == 0) goto B93;
         if (x8 == 0) goto B93;
         UnresolvedCall();
-        CallConstructor<Result.SoloLiveScoreResult.Data>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x0 == 0) goto B93;
         Result.SoloLiveScoreResult.SetData(/* … */);
+        if (x20 == 0) goto B93;
         if (x0 == 0) goto B93;
-        Result.SoloLiveScoreResult.SetupNormalView(/* … */);
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B93;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B93;
+        UnityEngine.GameObject.SetActive(/* … */);
         Result.ScreenLayerFreeLiveResult.SetupFastRateFlick(/* … */);
         Result.ScreenLayerFreeLiveResult.SetupResultCharacter3D(/* … */);
 
@@ -931,6 +1084,19 @@ class ScreenLayerFreeLiveResult
 
     public override void OnWillExit()
     {
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B0;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        Cysharp.Threading.Tasks.UniTaskVoid.Forget(/* … */);
+        return;
+
+    B0:
         TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
     }
 
@@ -1066,32 +1232,82 @@ class ScreenLayerFreeLiveResult
         UnresolvedCall();
     }
 
-    public void SetActiveMusicSelectButton(bool isActive)
+    public void SetActiveMusicScoreReviewButton(bool isActive)
     {
-        // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B18;
+        if (x8 == 0) goto B18;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B11;
+        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B13;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B18;
+        if (x8 == 0) goto B18;
+        // cmp x21, x8
+        if (ArmCondition.NE) goto B13;
+
+    B11:
+        if (x0 == 0) goto B18;
+        TailCall(Sekai.MusicScoreMaker.OutGame.Common.MusicScoreReviewButton.SetActive);
+
+    B13:
+        if (w20 == 0) goto B16;
+        if (x0 == 0) goto B18;
+        MusicScoreMaker.OutGame.Common.MusicScoreReviewButton.ShowAsync(/* … */);
+        TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
+
+    B16:
+        if (x0 == 0) goto B18;
+        MusicScoreMaker.OutGame.Common.MusicScoreReviewButton.HideAsync(/* … */);
+        TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
+
+    B18:
+        UnresolvedCall();
+    }
+
+    public void SetActiveMusicSelectButton(bool isActive)
+    {
+        // Generated implementations: 1, 32 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B17:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B14;
+        if (x8 == 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
+        UnresolvedCall();
         if (x0 == 0) goto B14;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B25;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B8;
 
-    B5:
+    B2:
         if (x0 == 0) goto B14;
         UI.CustomButton.SetActive(/* … */);
         return;
 
-    B7:
+    B25:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B5;
+        if (w0 != 0) goto B2;
 
     B8:
         if (w20 == 0) goto B12;
@@ -1264,7 +1480,8 @@ class ScreenLayerFreeLiveResult
         if (x0 == 0) goto B31;
         if (x8 == 0) goto B31;
         UnresolvedCall();
-        CallConstructor<Result.ResultCharacter3D.Data>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         if (x0 == 0) goto B31;
         Result.ResultCharacter3D.SetData(/* … */);
         ScreenLayerLiveResultBase.CheckFinishedScreenBootDone(/* … */);
@@ -1351,6 +1568,53 @@ class ScreenLayerFreeLiveResult
         UnresolvedCall();
     }
 
+    private bool TryNavigateToMusicScoreMaker()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B19;
+        if (x19 == 0) goto B6;
+        if (x8 != 0) goto B7;
+        goto B13;
+
+    B6:
+        if (x8 == 0) goto B13;
+
+    B7:
+        if (x8 == 0) goto B15;
+        if (x9 == 0) goto B10;
+        if (x1 != 0) goto B16;
+
+    B10:
+        if (x8 == 0) goto B13;
+        MusicScoreMaker.OutGame.MusicScoreMakerUtility.TryNavigateToMusicScoreInfo(/* … */);
+        if (x19 != 0) goto B17;
+        goto B18;
+
+    B13:
+        MusicScoreMaker.OutGame.MusicScoreMakerUtility.TryNavigateToMusicScoreInfo(/* … */);
+        if (x19 != 0) goto B17;
+        goto B18;
+
+    B15:
+
+    B16:
+        MusicScoreMaker.OutGame.MusicScoreMakerUtility.TryNavigateToMusicScoreInfo(/* … */);
+        if (x19 == 0) goto B18;
+
+    B17:
+        UnresolvedCall();
+
+    B18:
+        return Result();
+
+    B19:
+        UnresolvedCall();
+    }
+
     public void UpdateProgressButtonText()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -1408,6 +1672,16 @@ class ScreenLayerFreeLiveResult
 
     public SoloLiveScoreSummary get_SoloLiveScoreSummary()
     {
+        return Result();
+    }
+
+    public bool get_UsedCustomMusicScore()
+    {
+        if (x8 == 0) goto B2;
+        // cmp x8, #0
+        return Result();
+
+    B2:
         return Result();
     }
 

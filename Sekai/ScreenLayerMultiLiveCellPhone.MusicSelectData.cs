@@ -3,13 +3,14 @@ namespace Sekai;
 
 class ScreenLayerMultiLiveCellPhone.MusicSelectData
 {
-    public MusicSelectData(int musicId, int vocalId, MusicDifficulty difficulty, MusicSelectSortType sortType)
+    public MusicSelectData(int musicId, int vocalId, MusicDifficulty difficulty, MusicSelectSortType sortType, Dictionary<MusicDifficulty, UserCustomMusicScorePublishedResponse> selectedCustomMusicScoreDic, Dictionary<MusicDifficulty, List<UserCustomMusicScorePublishedResponse>> selectableCustomMusicScoreListDic)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B7;
@@ -19,16 +20,27 @@ class ScreenLayerMultiLiveCellPhone.MusicSelectData
         CallConstructor<MasterMusicAllModel>(/* … */);
         if (x20 == 0) goto B7;
 
-    B5:
+    B11:
         UnresolvedCall();
-        // cmp w19, #4
-        return Result();
+        // cmp w22, #4
+        UnresolvedCall();
+        if (x0 == 0) goto B13;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        // cmp w0, #0
+        goto B14;
 
     B6:
-        if (x20 != 0) goto B5;
+        if (x20 != 0) goto B11;
 
     B7:
         UnresolvedCall();
+
+    B13:
+
+    B14:
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
     }
 
     public bool EnabledChangeVocal()
@@ -69,6 +81,21 @@ class ScreenLayerMultiLiveCellPhone.MusicSelectData
         return Result();
     }
 
+    public Dictionary<MusicDifficulty, List<UserCustomMusicScorePublishedResponse>> get_SelectableCustomMusicScoreListDic()
+    {
+        return Result();
+    }
+
+    public Dictionary<MusicDifficulty, UserCustomMusicScorePublishedResponse> get_SelectedCustomMusicScoreDic()
+    {
+        return Result();
+    }
+
+    public UserCustomMusicScorePublishedResponse get_SelectedMusicScore()
+    {
+        return Result();
+    }
+
     public bool get_ShowsHighScoreBadge()
     {
         return Result();
@@ -77,6 +104,21 @@ class ScreenLayerMultiLiveCellPhone.MusicSelectData
     public int get_VocalId()
     {
         return Result();
+    }
+
+    private void set_SelectableCustomMusicScoreListDic(Dictionary<MusicDifficulty, List<UserCustomMusicScorePublishedResponse>> value)
+    {
+        TailCall(Unresolved);
+    }
+
+    private void set_SelectedCustomMusicScoreDic(Dictionary<MusicDifficulty, UserCustomMusicScorePublishedResponse> value)
+    {
+        TailCall(Unresolved);
+    }
+
+    private void set_SelectedMusicScore(UserCustomMusicScorePublishedResponse value)
+    {
+        TailCall(Unresolved);
     }
 
 }

@@ -407,7 +407,7 @@ class TrolleyMobAvatarAimTarget
         _ = UnityEngine.Component.gameObject;
         Core.Streaming.TrolleyMobAvatarAimTarget.AttachAimConstraint(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Streaming.TrolleyMobAvatarAimTarget.MobAvatarAimContraintInfo>(/* … */);
         if (x23 == 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();

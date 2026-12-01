@@ -18,6 +18,8 @@ class SoloItemRewardState
         if (x0 == 0) goto B5;
         ScreenLayerLiveResultBase.SetActiveMusicAchievementButton(/* … */);
         if (x0 == 0) goto B5;
+        Result.ScreenLayerFreeLiveResult.SetActiveMusicScoreReviewButton(/* … */);
+        if (x0 == 0) goto B5;
         ScreenLayerLiveResultBase.SetActiveScreenShotButton(/* … */);
         TailCall(Sekai.Result.State.SoloResultBaseState.OnEnter);
 
@@ -52,14 +54,16 @@ class SoloItemRewardState
 
     protected override UniTaskVoid OnFinishStartAnimationAsync()
     {
-        // Async MoveNext: 1096 bytes, 69 blocks, 26 conditional branches.
+        // Async MoveNext: 1168 bytes, 79 blocks, 29 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
         // Async call: Sekai.AutoLiveUtility.IsRunningConsecutiveAutoLive x1
+        // Async call: Sekai.Result.ScreenLayerFreeLiveResult.SetActiveMusicScoreReviewButton x1
+        // Async call: Sekai.Result.ScreenLayerFreeLiveResult.get_UsedCustomMusicScore x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveMusicAchievementButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveOverlayButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveProgressButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowRankUpSubWindow x1
-        // Generated implementations: 2, 1108 bytes total.
+        // Generated implementations: 2, 1180 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

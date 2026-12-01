@@ -10,7 +10,8 @@ class UIPartsMusicInfo
 
     public void Setup(UIPartsMusicInfo.ViewData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -21,7 +22,7 @@ class UIPartsMusicInfo
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B29:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x20 == 0) goto B27;
         if (x0 == 0) goto B27;
@@ -51,13 +52,8 @@ class UIPartsMusicInfo
         _ = MasterMusicModel.Title;
         if (x22 == 0) goto B27;
         CallIndirect(x9);
-        System.Enum.ToString(/* … */);
         if (x0 == 0) goto B27;
-        System.String.ToUpper(/* … */);
-        if (x22 == 0) goto B27;
-        CallIndirect(x9);
-        if (x0 == 0) goto B27;
-        UIPartsMusicDifficulty.Setup(/* … */);
+        UIPartsMusicDifficultyLabel.Setup(/* … */);
         LiveSettingData.LoadFromStorage(/* … */);
         if (x0 == 0) goto B27;
         if (x8 == 0) goto B27;
@@ -68,8 +64,20 @@ class UIPartsMusicInfo
         ResultUtility.GetScoreRankColor(/* … */);
         if (x22 == 0) goto B27;
         CallIndirect(x9);
+        if ((w8 & (1UL << 0)) != 0) goto B33;
+        UnresolvedCall();
+
+    B33:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B35;
+        System.Nullable<__Il2CppFullySharedGenericStructType>.ToString(/* … */);
+        goto B36;
+
+    B35:
         MasterMusicAllModel.GetPlayLevelByDifficulty(/* … */);
         System.Int32.ToString(/* … */);
+
+    B36:
         if (x0 == 0) goto B27;
         // cmp w20, #6
         UnityEngine.GameObject.SetActive(/* … */);

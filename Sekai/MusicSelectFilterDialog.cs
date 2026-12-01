@@ -126,6 +126,17 @@ class MusicSelectFilterDialog
         _ = MusicSelectSortFilterData.MusicFilterType;
         _ = MusicSelectSortFilterData.UnCheckedFilterMVTypes;
         UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
+        if (x0 == 0) goto B4;
+        UI.CustomIndexToggleGroup.EnableToggle(/* … */);
+        goto B10;
+
+    B8:
+        if (x0 == 0) goto B4;
+        UI.CustomIndexToggleGroup.DisableToggle(/* … */);
+
+    B10:
         MusicSelectFilterDialog.SetupMVFilterType(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
@@ -137,6 +148,20 @@ class MusicSelectFilterDialog
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
 
     B4:
+        UnresolvedCall();
+    }
+
+    private void SetupExistCustomScoreToggle(bool enable)
+    {
+        if (w1 == 0) goto B3;
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.UI.CustomIndexToggleGroup.EnableToggle);
+
+    B3:
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.UI.CustomIndexToggleGroup.DisableToggle);
+
+    B5:
         UnresolvedCall();
     }
 

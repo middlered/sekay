@@ -351,16 +351,16 @@ class ScreenLayerStampSetting
     private bool IsContainsFavoriteStamp(int currentTabIndex, int stampId)
     {
         // Generated implementations: 1, 16 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<ScreenLayerStampSetting.<>c__DisplayClass66_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B5;
         if (x0 == 0) goto B5;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -420,7 +420,7 @@ class ScreenLayerStampSetting
     private void OnClickItem(StampSettingCell.ViewData data)
     {
         // Generated implementations: 3, 472 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -436,9 +436,9 @@ class ScreenLayerStampSetting
         UnresolvedCall();
         UnresolvedCall();
 
-    B32:
+    B33:
         UnresolvedCall();
-        CallConstructor<ScreenLayerStampSetting.<>c__DisplayClass52_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B31;
         UnresolvedCall();
         if (x8 == 0) goto B31;
@@ -1013,7 +1013,7 @@ class ScreenLayerStampSetting
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<ScreenLayerStampSetting.<>c__DisplayClass47_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B12;
 
     B5:
@@ -1022,7 +1022,7 @@ class ScreenLayerStampSetting
         if (x23 == 0) goto B12;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        CallConstructor<ScreenLayerStampSetting.<>c__DisplayClass47_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B12;
         UnresolvedCall();
 

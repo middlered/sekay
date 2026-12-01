@@ -2091,8 +2091,11 @@ class ScreenLayerGachaResult
 
     B6:
         if (x0 == 0) goto B48;
-        ScreenLayerHeader.InitializeExtension(/* … */);
+        if (x8 == 0) goto B56;
+        CallIndirect(x10);
         if (x0 == 0) goto B48;
+
+    B56:
         ScreenLayerHeader.HideScreen(/* … */);
 
     B10:

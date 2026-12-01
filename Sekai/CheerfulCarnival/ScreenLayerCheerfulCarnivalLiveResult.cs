@@ -104,7 +104,7 @@ class ScreenLayerCheerfulCarnivalLiveResult
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 4300 bytes, 308 blocks, 107 conditional branches.
+        // Async MoveNext: 4268 bytes, 305 blocks, 104 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
@@ -115,14 +115,16 @@ class ScreenLayerCheerfulCarnivalLiveResult
         // Async call: Sekai.CheerfulCarnival.MatchingRoom.ResultReady x1
         // Async call: Sekai.CheerfulCarnival.MultiplayControllerBase<object>.DestroyObject x1
         // Async call: Sekai.CheerfulCarnival.MultiplayControllerBase<object>.get_InRoom x1
+        // Async call: Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveResult.<>n__0 x1
         // Async call: Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveResult.OnCatchErrorDisconnected x1
-        // Async call: Sekai.EventBreakTimeController.Initialize x1
+        // Async call: Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveResult.SetActivePublicRoomOnceAgainButton x1
+        // Async call: Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveResult.SetActiveToEventTopButton x1
+        // Async call: Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveResult.SetupEventBreakTimeGauge x1
         // Async call: Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener x2
         // Async call: Sekai.MultiLive.MultiLiveRoomBase.get_MyPlayerIsPurePrivateRoomMember x1
         // Async call: Sekai.Multiplay.MultiLiveUtility.UpdateMultiLivePlayStatus x1
         // Async call: Sekai.ResultUtility.GetUnreadPlayedCutInVoiceGroupIds x1
         // Async call: Sekai.ScreenLayer.ScreenBootDone x2
-        // Async call: Sekai.ScreenLayerLiveResultBase.OnBoot x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveMusicAchievementButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveOverlayButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveProgressButton x1
@@ -131,7 +133,6 @@ class ScreenLayerCheerfulCarnivalLiveResult
         // Async call: Sekai.ScreenManager.ReleaseLoadingScreen x1
         // Async call: Sekai.ScreenManager.ShowLoadingScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
-        // Async call: Sekai.UI.CustomButton.SetActive x2
         // Async call: Sekai.UserLiveCharacterArchiveVoiceModel..ctor x1
         // Async call: System.Action..ctor x8
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
@@ -139,7 +140,7 @@ class ScreenLayerCheerfulCarnivalLiveResult
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x2
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 3, 4516 bytes total.
+        // Generated implementations: 3, 4484 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

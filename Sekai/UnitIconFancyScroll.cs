@@ -277,7 +277,7 @@ class UnitIconFancyScroll
         _ = MasterPenlightColorModel.IsExist;
         if (w0 == 0) goto B50;
         if (x0 == 0) goto B53;
-        goto B54;
+        goto B58;
 
     B41:
         CallIndirect(x8);
@@ -297,7 +297,7 @@ class UnitIconFancyScroll
         if (w0 == 0) goto B50;
         if (x0 == 0) goto B53;
 
-    B54:
+    B58:
         VirtualLivePenlightSelector.SetUnitType(/* … */);
 
     B50:
@@ -505,7 +505,7 @@ class UnitIconFancyScroll
         _ = MasterPenlightColorModel.IsExist;
         if (w0 == 0) goto B45;
         if (x0 == 0) goto B55;
-        goto B56;
+        goto B61;
 
     B45:
         if (x22 == 0) goto B55;
@@ -513,7 +513,7 @@ class UnitIconFancyScroll
         if (w0 == 0) goto B50;
         if (x0 == 0) goto B55;
 
-    B56:
+    B61:
         VirtualLivePenlightSelector.SetUnitType(/* … */);
 
     B50:

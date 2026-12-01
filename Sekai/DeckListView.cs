@@ -376,7 +376,7 @@ class DeckListView
         if (ArmCondition.LT) goto B71;
         goto B15;
 
-    B75:
+    B89:
         // cmp x21, #5
         DeckCardView.SetActive(/* … */);
 
@@ -398,7 +398,7 @@ class DeckListView
     B19:
         // cmp x21, x8
         if (ArmCondition.HS) goto B72;
-        if (x0 != 0) goto B75;
+        if (x0 != 0) goto B89;
 
     B21:
         UnresolvedCall();
@@ -497,7 +497,7 @@ class DeckListView
         if (ArmCondition.LT) goto B71;
         goto B85;
 
-    B83:
+    B96:
         DeckCardView.SetActive(/* … */);
 
     B84:
@@ -513,7 +513,7 @@ class DeckListView
         if ((w0 & (1UL << 0)) != 0) goto B84;
         // cmp x22, x8
         if (ArmCondition.HS) goto B72;
-        if (x0 != 0) goto B83;
+        if (x0 != 0) goto B96;
         goto B21;
 
     B71:

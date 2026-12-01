@@ -21,7 +21,7 @@ class PlayerAvatarSketchMotionState
         if (w8 == 0) goto B5;
 
     B2:
-        if (x21 != 0) goto B11;
+        if (x21 != 0) goto B16;
         goto B10;
 
     B4:
@@ -32,14 +32,12 @@ class PlayerAvatarSketchMotionState
         UnresolvedCall();
         if (x21 == 0) goto B10;
 
-    B11:
-        if (x21 == 0) goto B10;
+    B16:
+        if (x8 == 0) goto B10;
+        Mysekai.PlayerAvatarView.PlayAnimation(/* … */);
+        if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
-        Avatar.AvatarBase.set_AnimationSpeed(/* … */);
-        if (x0 == 0) goto B10;
-        Avatar.AvatarBase.ChangeMotion(/* … */);
-        if (x0 == 0) goto B10;
-        TailCall(Sekai.Mysekai.PlayerAvatarPresenter.ClearAvatarItem);
+        TailCall(Sekai.Mysekai.PlayerAvatarView.ClearAvatarItem);
 
     B10:
         UnresolvedCall();
@@ -79,9 +77,8 @@ class PlayerAvatarSketchMotionState
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B11;
-        if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
-        Avatar.AvatarBase.SetVisible(/* … */);
+        Mysekai.PlayerAvatarView.SetVisible(/* … */);
         return;
 
     B11:

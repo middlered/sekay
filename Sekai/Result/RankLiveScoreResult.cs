@@ -5,7 +5,7 @@ class RankLiveScoreResult
 {
     public RankLiveScoreResult()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.Result.ResultScreenBase..ctor);
     }
 
     public UniTask PlayCountUp(CancellationToken token)
@@ -70,13 +70,12 @@ class RankLiveScoreResult
 
     public UniTask PlayEndAnimation()
     {
-        // Async MoveNext: 1112 bytes, 70 blocks, 30 conditional branches.
+        // Async MoveNext: 1020 bytes, 62 blocks, 26 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
-        // Async call: Sekai.UI.UITextureLoader.Unload x1
+        // Async call: Sekai.Result.RankLiveScoreResult.Unload x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1124 bytes total.
+        // Generated implementations: 2, 1032 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

@@ -52,6 +52,11 @@ class UIPartsSpectrumAnalyzer
         TailCall(Sekai.UIPartsSpectrumAnalyzer.SetupSpectrumView);
     }
 
+    public void SetUseInGameBGM(bool useInGameBGM)
+    {
+        return;
+    }
+
     private void SetupSpectrumView(Vector3 scale)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -147,25 +152,57 @@ class UIPartsSpectrumAnalyzer
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
 
     B2:
         if (x8 == 0) goto B63;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if ((w20 & (1UL << 0)) == 0) goto B78;
         if (x0 == 0) goto B38;
-        _ = SoundManager.IsPausedBGM;
-        if (w0 == 0) goto B6;
-        goto B27;
-
-    B6:
+        _ = SoundManager.IsPausedIngameBGM;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if ((w22 & (1UL << 0)) != 0) goto B80;
+
+    B76:
         if (x0 == 0) goto B38;
         _ = SoundManager.IsPlayingBGM;
+        if (w20 == 0) goto B82;
+
+    B5:
+        goto B27;
+
+    B78:
+        if (x0 == 0) goto B38;
+        _ = SoundManager.IsPausedBGM;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if ((w22 & (1UL << 0)) == 0) goto B76;
+
+    B80:
+        if (x0 == 0) goto B38;
+        _ = SoundManager.IsPlayingIngameBGM;
+        if ((w20 & (1UL << 0)) != 0) goto B5;
+
+    B82:
         if ((w0 & (1UL << 0)) == 0) goto B26;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B86;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B39;
+        if (x0 == 0) goto B92;
+        BGMPlayer.GetIngameSpectrumLevels(/* … */);
+        goto B89;
+
+    B26:
+
+    B27:
+        TailCall(Sekai.UIPartsSpectrumAnalyzer.SetupSpectrumView);
+
+    B86:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B40;
+        if (x0 == 0) goto B93;
         BGMPlayer.GetSpectrumLevels(/* … */);
+
+    B89:
         if (x0 == 0) goto B28;
         goto B68;
 
@@ -183,27 +220,22 @@ class UIPartsSpectrumAnalyzer
         if (x0 == 0) goto B33;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B29;
-        // fcmp s8, #0.0
-        if (ArmCondition.NE) goto B71;
-        if (x21 == 0) goto B35;
+        // fcmp s8, s0
+        if (ArmCondition.PL) goto B71;
+        if (x21 == 0) goto B34;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B34;
+        if (x0 == 0) goto B36;
         UnityEngine.Transform.set_localScale(/* … */);
         goto B12;
 
     B71:
         UnresolvedCall();
         // fcmp s0, s10
-        if (x21 == 0) goto B37;
+        if (x21 == 0) goto B35;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B36;
+        if (x0 == 0) goto B37;
         UnityEngine.Transform.set_localScale(/* … */);
         goto B12;
-
-    B26:
-
-    B27:
-        TailCall(Sekai.UIPartsSpectrumAnalyzer.SetupSpectrumView);
 
     B28:
         UnresolvedCall();
@@ -255,6 +287,16 @@ class UIPartsSpectrumAnalyzer
     B40:
         UnresolvedCall();
         goto B65;
+
+    B92:
+        UnresolvedCall();
+        goto B65;
+
+    B93:
+        UnresolvedCall();
+        goto B65;
+        goto B58;
+        goto B58;
         goto B58;
         goto B58;
         goto B58;

@@ -600,8 +600,9 @@ class MatchingScreenReady
         if (x1 == 0) goto B171;
         if (x8 == 0) goto B172;
         if (x0 == 0) goto B169;
-        CheerfulCarnival.MatchingRoom.IsPartyReady(/* … */);
+        CheerfulCarnival.CarnivalRoomBase.GetPlayerStatus(/* … */);
         if (x20 == 0) goto B170;
+        // cmp w0, #3
         CheerfulCarnival.MatchingRoomPartyView.SetupReady(/* … */);
         goto B136;
 
@@ -882,17 +883,25 @@ class MatchingScreenReady
         if (x8 == 0) goto B18;
         if (x20 == 0) goto B18;
         _ = CP.Realtime.Room.MyPlayer;
-        CheerfulCarnival.MatchingRoom.IsPartyReady(/* … */);
-        if (w0 == 0) goto B8;
+        CheerfulCarnival.CarnivalRoomBase.GetPlayerStatus(/* … */);
+        // cmp w0, #4
+        if (ArmCondition.LT) goto B8;
         if (x8 == 0) goto B18;
-        if (x0 == 0) goto B18;
-        CheerfulCarnival.MatchingRoom.CancelPartyReady(/* … */);
-        goto B11;
+        if (x20 == 0) goto B18;
+        CheerfulCarnival.CarnivalRoomBase.GetRoomStep(/* … */);
+        // cmp w0, #3
+        if (ArmCondition.GT) goto B11;
+        goto B43;
 
     B8:
         if (x8 == 0) goto B18;
-        if (x0 == 0) goto B18;
-        CheerfulCarnival.MatchingRoom.PartyReady(/* … */);
+        if (x20 == 0) goto B18;
+        CheerfulCarnival.CarnivalRoomBase.GetRoomStep(/* … */);
+        // cmp w0, #3
+        if (ArmCondition.GT) goto B11;
+
+    B43:
+        CheerfulCarnival.CarnivalRoomBase.SetPlayerStatus(/* … */);
 
     B11:
         CheerfulCarnival.MatchingScreenReady.UpdateReadyButton(/* … */);
@@ -903,8 +912,9 @@ class MatchingScreenReady
         if (x8 == 0) goto B18;
         if (x21 == 0) goto B18;
         _ = CP.Realtime.Room.MyPlayer;
-        CheerfulCarnival.MatchingRoom.IsPartyReady(/* … */);
+        CheerfulCarnival.CarnivalRoomBase.GetPlayerStatus(/* … */);
         if (x0 == 0) goto B18;
+        // cmp w8, #3
         TailCall(Sekai.CheerfulCarnival.MatchingRoomPartyView.SetupReady);
 
     B18:
@@ -1131,8 +1141,15 @@ class MatchingScreenReady
         // cmp w8, #1
         if (ArmCondition.NE) goto B11;
         if (x8 == 0) goto B14;
+        if (x20 == 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B7:
         if (x0 == 0) goto B14;
-        CheerfulCarnival.MatchingRoom.GetParyId(/* … */);
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
         CheerfulCarnival.CarnivalRoomBase.GetTeamNameData(/* … */);
@@ -1141,14 +1158,15 @@ class MatchingScreenReady
     B11:
         CheerfulCarnival.MatchingScreenReady.CloseReadyScreenUI(/* … */);
         CheerfulCarnival.MatchingScreenReady.PlayMatchingStartAnimation(/* … */);
-        if (w8 != 0) goto B28;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B28:
+    B36:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Multiplay.MultiLiveUtility.StartCountDown(/* … */);
-        TailCall(Unresolved);
+        UnresolvedCall();
+        return;
 
     B14:
         UnresolvedCall();
@@ -1541,11 +1559,12 @@ class MatchingScreenReady
         if (x8 == 0) goto B7;
         if (x20 == 0) goto B7;
         _ = CP.Realtime.Room.MyPlayer;
-        CheerfulCarnival.MatchingRoom.IsPartyReady(/* … */);
+        CheerfulCarnival.CarnivalRoomBase.GetPlayerStatus(/* … */);
         if (x0 == 0) goto B7;
-        // cmp w20, #0
+        // cmp w20, #4
         UI.UIPartsCommonButton.SetWordingKey(/* … */);
         if (x0 == 0) goto B7;
+        // cmp w20, #4
         TailCall(Sekai.UI.UIPartsCommonButton.SetImage);
 
     B7:

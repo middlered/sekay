@@ -19,16 +19,16 @@ class LiveState
 
     public LiveState(LiveData liveData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.StateBase>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x20 == 0) goto B5;
         if (x8 == 0) goto B5;
@@ -41,7 +41,7 @@ class LiveState
 
     private void BindingAction(List<PlayableDirector> playableDirectors)
     {
-        // Generated implementations: 26, 3368 bytes total.
+        // Generated implementations: 26, 3364 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1815,14 +1815,14 @@ class LiveState
 
     B1063:
         UnresolvedCall();
-        goto B1196;
+        goto B1200;
 
     B1064:
 
-    B1196:
+    B1200:
         CallIndirect(x8);
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.LiveState.<>c__DisplayClass22_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B1088;
         UnresolvedCall();
         if (x22 == 0) goto B1087;
@@ -4087,7 +4087,7 @@ class LiveState
 
     public override void PreLoad(int index, LivePerformanceManager manager)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B46;
+        if ((w8 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4098,8 +4098,10 @@ class LiveState
         UnresolvedCall();
         UnresolvedCall();
 
-    B46:
-        Core.VirtualLive.StateBase.PreLoad(/* … */);
+    B54:
+        UnresolvedCall();
+        if (x20 == 0) goto B41;
+        UnresolvedCall();
         if (x8 == 0) goto B41;
         if (x8 == 0) goto B41;
         if (w9 != 0) goto B49;

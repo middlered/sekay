@@ -2275,7 +2275,6 @@ class AssetBundleNames
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
 
     B2:
         System.String.Format(/* … */);
@@ -2337,10 +2336,10 @@ class AssetBundleNames
     B38:
         if (w8 == 0) goto B44;
         UnresolvedCall();
-        if (w8 != 0) goto B41;
+        if (w8 != 0) goto B53;
         UnresolvedCall();
 
-    B41:
+    B53:
         CP.LogUtility.LogError(/* … */);
         System.String.Format(/* … */);
 
@@ -3963,6 +3962,15 @@ class AssetBundleNames
         UnresolvedCall();
         System.String.Format(/* … */);
         return Result();
+    }
+
+    public static string GetOfficialMusicScoreAssetBundleName(string assetBundleName)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        TailCall(System.String.Concat);
     }
 
     public static string GetOutOfRingAreaTransitionAnimationBundleName(int areaId)

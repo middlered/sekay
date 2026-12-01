@@ -148,25 +148,25 @@ class MultiCutinManager
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Dequeue(/* … */);
         if (x0 == 0) goto B29;
         _ = Core.Live.CollaborationComboVoicePlayer.IsPlaying;
-        if ((w0 & (1UL << 0)) != 0) goto B41;
+        if ((w0 & (1UL << 0)) != 0) goto B59;
         if (x8 == 0) goto B29;
         if (x9 == 0) goto B35;
-        if ((w9 & (1UL << 0)) != 0) goto B41;
+        if ((w9 & (1UL << 0)) != 0) goto B59;
 
     B35:
         if (x9 == 0) goto B37;
-        if ((w9 & (1UL << 0)) != 0) goto B41;
+        if ((w9 & (1UL << 0)) != 0) goto B59;
 
     B37:
         if (x9 == 0) goto B39;
-        if ((w9 & (1UL << 0)) != 0) goto B41;
+        if ((w9 & (1UL << 0)) != 0) goto B59;
 
     B39:
         if (x8 == 0) goto B52;
         // cmp w8, #1
         if (ArmCondition.NE) goto B52;
 
-    B41:
+    B59:
         Core.Live.MultiCutinManager.ReserveOutstandingCutin(/* … */);
 
     B28:

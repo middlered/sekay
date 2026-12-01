@@ -11,7 +11,6 @@ class DifficultySelectContent
     private void ApplyAllowedDifficulties()
     {
         if (x1 == 0) goto B5;
-        if (x8 == 0) goto B5;
         if (x0 == 0) goto B6;
         UnresolvedCall();
         if (x0 == 0) goto B6;
@@ -158,25 +157,23 @@ class DifficultySelectContent
 
     public void Refresh(MusicDifficulty defaultDifficulty)
     {
-        if (x0 == 0) goto B3;
+        if (x0 == 0) goto B11;
         _ = MasterMusicAllModel.Id;
         DifficultySelectContent.SetMusicData(/* … */);
         DifficultySelectContent.SetupViewMode(/* … */);
-        if (x1 != 0) goto B4;
-        goto B8;
-
-    B3:
-        DifficultySelectContent.SetupEmpty(/* … */);
-        DifficultySelectContent.SetupViewMode(/* … */);
         if (x1 == 0) goto B8;
 
-    B4:
-        if (x8 == 0) goto B8;
+    B5:
         if (x0 == 0) goto B9;
         UnresolvedCall();
         if (x0 == 0) goto B9;
         DifficultySelect.DisableDisallowed(/* … */);
         TailCall(Sekai.DifficultySelectContent.SetEnabledChangeModeButton);
+
+    B11:
+        DifficultySelectContent.SetupEmpty(/* … */);
+        DifficultySelectContent.SetupViewMode(/* … */);
+        if (x1 != 0) goto B5;
 
     B8:
         return;
@@ -264,7 +261,6 @@ class DifficultySelectContent
         if (x0 == 0) goto B7;
         DifficultySelect.Setup(/* … */);
         if (x1 == 0) goto B6;
-        if (x8 == 0) goto B6;
         if (x0 == 0) goto B7;
         UnresolvedCall();
         if (x0 == 0) goto B7;
@@ -278,10 +274,11 @@ class DifficultySelectContent
         UnresolvedCall();
     }
 
-    public void Setup(int musicId, MusicDifficulty defaultDifficulty, MusicDifficulty[] allowedDifficulties)
+    public void Setup(int musicId, MusicDifficulty defaultDifficulty, MusicDifficulty[] allowedDifficulties, Dictionary<MusicDifficulty, UserCustomMusicScorePublishedResponse> selectMusicScoreDic, Dictionary<MusicDifficulty, List<UserCustomMusicScorePublishedResponse>> selectableMusicScoreListDic)
     {
-        // Generated implementations: 1, 172 bytes total.
+        // Generated implementations: 2, 228 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -297,8 +294,14 @@ class DifficultySelectContent
         UnresolvedCall();
         if (x0 == 0) goto B7;
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         if (x0 == 0) goto B7;
         UI.UIPartsCommonBalloon.Initialize(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x21 == 0) goto B7;
+        UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B7;
@@ -363,6 +366,11 @@ class DifficultySelectContent
 
     private void SetupViewMode(MusicDifficulty musicDifficulty)
     {
+        if ((w8 & (1UL << 0)) != 0) goto B29;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B29:
         Extensions.MusicDifficultyExtensions.IsAppend(/* … */);
         if (w0 == 0) goto B2;
         goto B8;
@@ -383,33 +391,45 @@ class DifficultySelectContent
     B8:
         if (x8 == 0) goto B26;
 
-    B10:
-        // cmp x20, x9
+    B31:
+        // cmp x21, x9
         if (ArmCondition.GE) goto B15;
         if (x0 == 0) goto B26;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B26;
-        // cmp x20, x21
+        // cmp x21, x22
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 != 0) goto B10;
+        if (x8 != 0) goto B31;
 
     B26:
         UnresolvedCall();
 
     B15:
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B34;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        // cmp w0, #0
+        // ccmp x8, #0, #4, ne
+        if (ArmCondition.NE) goto B38;
+
+    B34:
+        if (x0 == 0) goto B39;
+
+    B35:
         _ = MasterMusicAllModel.ExistsAppend;
-        if (w0 == 0) goto B20;
-        if (x0 == 0) goto B26;
+        if (x0 == 0) goto B40;
+        if (w8 == 0) goto B40;
         _ = MasterMusicAllModel.MusicDifficultyCount;
         // cmp w0, #1
-        if (x19 != 0) goto B21;
-        goto B26;
+        goto B40;
 
-    B20:
+    B38:
+        // cmp w8, #0
+        if (x0 != 0) goto B35;
+
+    B39:
+
+    B40:
         if (x19 == 0) goto B26;
-
-    B21:
         // cmp w8, #1
         if (ArmCondition.LT) goto B25;
 
@@ -442,6 +462,11 @@ class DifficultySelectContent
 
     B7:
         return;
+    }
+
+    public void set_OnClickChangeMusicScore(Action<MusicDifficulty> value)
+    {
+        TailCall(Unresolved);
     }
 
     public void set_OnClickDifficulty(Action<MusicDifficulty> value)

@@ -162,34 +162,16 @@ class MusicSelectDifficultyButton
         if (x20 == 0) goto B45;
         if (x0 == 0) goto B65;
         _ = UnityEngine.Component.gameObject;
-        MusicViewDataBase.ExistsDifficulty(/* … */);
-        if (x21 == 0) goto B65;
-        UnityEngine.GameObject.SetActive(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B74;
+        UnresolvedCall();
+
+    B74:
         if (x0 == 0) goto B65;
-        _ = UnityEngine.Component.gameObject;
-        MusicViewDataBase.ExistsDifficulty(/* … */);
-        if (x21 == 0) goto B65;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B65;
-        _ = UnityEngine.Component.gameObject;
-        MusicViewDataBase.ExistsDifficulty(/* … */);
-        if (x21 == 0) goto B65;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B65;
-        _ = UnityEngine.Component.gameObject;
-        MusicViewDataBase.ExistsDifficulty(/* … */);
-        if (x21 == 0) goto B65;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B65;
-        _ = UnityEngine.Component.gameObject;
-        MusicViewDataBase.ExistsDifficulty(/* … */);
-        if (x21 == 0) goto B65;
-        UnityEngine.GameObject.SetActive(/* … */);
-        MusicViewDataBase.IsReleased(/* … */);
-        if (w20 == 0) goto B59;
-        if (x0 == 0) goto B65;
-        UI.CustomButton.HideCover(/* … */);
-        goto B61;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if (w0 == 0) goto B78;
+        MusicViewDataBase.GetPlayLevel(/* … */);
+        // cmp w0, #0
+        goto B79;
 
     B6:
         UnresolvedCall();
@@ -235,9 +217,104 @@ class MusicSelectDifficultyButton
         if (x0 == 0) goto B65;
         _ = UnityEngine.GameObject.gameObject;
         if (x0 == 0) goto B65;
-        goto B64;
+        TailCall(UnityEngine.GameObject.SetActive);
 
-    B59:
+    B78:
+
+    B79:
+        if (x21 == 0) goto B65;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B65;
+        _ = UnityEngine.Component.gameObject;
+        if ((w8 & (1UL << 0)) != 0) goto B83;
+        UnresolvedCall();
+
+    B83:
+        if (x0 == 0) goto B65;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if (w0 == 0) goto B86;
+        MusicViewDataBase.GetPlayLevel(/* … */);
+        // cmp w0, #0
+        goto B87;
+
+    B86:
+
+    B87:
+        if (x21 == 0) goto B65;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B65;
+        _ = UnityEngine.Component.gameObject;
+        if ((w8 & (1UL << 0)) != 0) goto B91;
+        UnresolvedCall();
+
+    B91:
+        if (x0 == 0) goto B65;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if (w0 == 0) goto B94;
+        MusicViewDataBase.GetPlayLevel(/* … */);
+        // cmp w0, #0
+        goto B95;
+
+    B94:
+
+    B95:
+        if (x21 == 0) goto B65;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B65;
+        _ = UnityEngine.Component.gameObject;
+        if ((w8 & (1UL << 0)) != 0) goto B99;
+        UnresolvedCall();
+
+    B99:
+        if (x0 == 0) goto B65;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if (w0 == 0) goto B102;
+        MusicViewDataBase.GetPlayLevel(/* … */);
+        // cmp w0, #0
+        goto B103;
+
+    B102:
+
+    B103:
+        if (x21 == 0) goto B65;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B65;
+        _ = UnityEngine.Component.gameObject;
+        if ((w8 & (1UL << 0)) != 0) goto B107;
+        UnresolvedCall();
+
+    B107:
+        if (x0 == 0) goto B65;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if (w0 == 0) goto B110;
+        MusicViewDataBase.GetPlayLevel(/* … */);
+        // cmp w0, #0
+        goto B111;
+
+    B110:
+
+    B111:
+        if (x21 == 0) goto B65;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B114;
+        UnresolvedCall();
+
+    B114:
+        if (x0 == 0) goto B65;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w0 == 0) goto B120;
+        if (w9 == 0) goto B121;
+        if ((w8 & (1UL << 0)) == 0) goto B121;
+
+    B118:
+        if (x0 == 0) goto B65;
+        UI.CustomButton.HideCover(/* … */);
+        goto B61;
+
+    B120:
+        if (w8 != 0) goto B118;
+
+    B121:
         if (x0 == 0) goto B65;
         UI.CustomButton.ShowCover(/* … */);
 
@@ -245,9 +322,8 @@ class MusicSelectDifficultyButton
         if (x0 == 0) goto B65;
         _ = UnityEngine.GameObject.gameObject;
         if (x0 == 0) goto B65;
-
-    B64:
-        TailCall(UnityEngine.GameObject.SetActive);
+        UnityEngine.GameObject.SetActive(/* … */);
+        return;
 
     B65:
         UnresolvedCall();

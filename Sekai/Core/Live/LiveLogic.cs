@@ -2253,7 +2253,13 @@ class LiveLogic
     public void Setup(LiveBootDataBase bootData, LiveViewBase[] liveViews)
     {
         // Generated implementations: 1, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B118;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2287,26 +2293,83 @@ class LiveLogic
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B118:
         UnresolvedCall();
         UnresolvedCall();
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B92;
-        if (x8 != 0) goto B5;
+        if (x8 != 0) goto B119;
         ApplicationLocalSettings.SetupLiveVolume(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B92;
 
-    B5:
-        if (x21 == 0) goto B92;
+    B119:
+        if (x22 == 0) goto B92;
         if (x8 == 0) goto B92;
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B120;
         UnresolvedCall();
 
-    B9:
+    B120:
         Live.LiveConfig.GetNoteDisplayOffsetTime(/* … */);
         Live.MusicScoreFactory.Create(/* … */);
         UnresolvedCall();
+        if (x8 == 0) goto B92;
+        if (x9 == 0) goto B149;
+        if (x8 == 0) goto B92;
+        if (x0 == 0) goto B92;
+        Live.MusicScore.InjectSkillFeverForCreatorScore(/* … */);
+        if (x8 == 0) goto B92;
+        if ((w8 & (1UL << 0)) != 0) goto B127;
+        UnresolvedCall();
+
+    B127:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B149;
+        if (x8 == 0) goto B92;
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        if (x8 == 0) goto B92;
+        if (x21 == 0) goto B92;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x23 == 0) goto B92;
+        if (x22 == 0) goto B140;
+        goto B135;
+
+    B134:
+        if (x23 == 0) goto B92;
+
+    B135:
+        if (x8 == 0) goto B92;
+        // cmp x21, x9
+        if (ArmCondition.GE) goto B147;
+        if (x1 == 0) goto B134;
+        // fcmp s0, s8
+        if (ArmCondition.LT) goto B134;
+        UnresolvedCall();
+        goto B134;
+
+    B140:
+        if (x8 == 0) goto B92;
+        goto B143;
+
+    B142:
+        if (x8 == 0) goto B92;
+
+    B143:
+        // cmp x9, x11
+        if (ArmCondition.GE) goto B147;
+        if (x12 == 0) goto B142;
+        // fcmp s0, s8
+        if (ArmCondition.LT) goto B142;
+        goto B92;
+
+    B147:
+        if (x22 == 0) goto B92;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
+        Live.MusicScore.AddEventArray(/* … */);
+
+    B149:
         if (x20 == 0) goto B92;
         // cmp w8, #1
         if (ArmCondition.LT) goto B109;

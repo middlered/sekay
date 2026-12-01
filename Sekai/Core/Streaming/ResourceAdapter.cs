@@ -376,7 +376,7 @@ class ResourceAdapter
         if (x8 == 0) goto B4;
         if (x8 == 0) goto B4;
         if (x0 == 0) goto B4;
-        TailCall(Sekai.Core.Streaming.MobAvatarPenlightController.ResetLivePenlightColor);
+        TailCall(Sekai.Core.Streaming.MobAvatarPenlightController.PauseLivePenlightColor);
 
     B4:
         UnresolvedCall();
@@ -397,12 +397,7 @@ class ResourceAdapter
         if (x8 == 0) goto B4;
         if (x8 == 0) goto B4;
         if (x0 == 0) goto B4;
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        if (x1 == 0) goto B8;
-        TailCall(Sekai.Core.Streaming.MobAvatarPenlightController.ChangeLivePenlightColorByMap);
-
-    B8:
-        return;
+        TailCall(Sekai.Core.Streaming.MobAvatarPenlightController.ResumeLivePenlightColor);
 
     B4:
         UnresolvedCall();
@@ -434,12 +429,6 @@ class ResourceAdapter
         Core.Streaming.StageManager.PlayMusic(/* … */);
         if (x0 == 0) goto B29;
         Core.Streaming.ResourceManager.SetupTimelineBehaviour(/* … */);
-        if (x8 == 0) goto B29;
-        if (x8 == 0) goto B29;
-        if (x19 == 0) goto B29;
-        Core.Streaming.MobAvatarPenlightController.RebuildMcPenlightCts(/* … */);
-        Core.Streaming.MobAvatarPenlightController.RebuildPenlightTalkCts(/* … */);
-        UnresolvedCall();
 
     B16:
         return;
@@ -554,6 +543,10 @@ class ResourceAdapter
         UnresolvedCall();
         // cmp w8, #1
         if (ArmCondition.NE) goto B13;
+        if (x8 == 0) goto B9;
+        if (x8 == 0) goto B9;
+        if (x0 == 0) goto B9;
+        Core.Streaming.MobAvatarPenlightController.StartLivePenlightColor(/* … */);
         if (x8 == 0) goto B9;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         UnresolvedCall();
@@ -788,12 +781,8 @@ class ResourceAdapter
     {
         if (x8 == 0) goto B4;
         if (x8 == 0) goto B4;
-        if (x19 == 0) goto B4;
-        Core.Streaming.MobAvatarPenlightController.ResetLivePenlightColor(/* … */);
-        UnresolvedCall();
-        Core.Streaming.MobAvatarPenlightController.RebuildMcPenlightCts(/* … */);
-        Core.Streaming.MobAvatarPenlightController.RebuildPenlightTalkCts(/* … */);
-        return;
+        if (x0 == 0) goto B4;
+        TailCall(Sekai.Core.Streaming.MobAvatarPenlightController.StartPenlightTalk);
 
     B4:
         UnresolvedCall();
@@ -809,9 +798,8 @@ class ResourceAdapter
         Core.Streaming.MobAvatarManager.StopTimelineControl(/* … */);
         if (x8 == 0) goto B10;
         if (x8 == 0) goto B10;
-        if (x20 == 0) goto B10;
-        Core.Streaming.MobAvatarPenlightController.ResetLivePenlightColor(/* … */);
-        UnresolvedCall();
+        if (x0 == 0) goto B10;
+        Core.Streaming.MobAvatarPenlightController.StopLivePenlightColor(/* … */);
         if (x8 == 0) goto B9;
         TailJumpIndirect(x2);
 

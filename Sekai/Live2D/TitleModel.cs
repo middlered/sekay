@@ -104,8 +104,11 @@ class TitleModel
         if (x0 == 0) goto B39;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         UnresolvedCall();
-        if (x0 == 0) goto B39;
-        Live2D.Live2DEyeBlinkController.WakeUp(/* … */);
+        if (x8 == 0) goto B39;
+        // cmp w9, #3
+        if (ArmCondition.NE) goto B50;
+
+    B50:
         if (x0 == 0) goto B39;
         _ = Live2D.Cubism.Core.CubismModel.Parameters;
         Live2D.Cubism.Core.ArrayExtensionMethods.FindById(/* … */);

@@ -165,6 +165,26 @@ class CustomButton
         UnresolvedCall();
     }
 
+    private UniTask HoldRepeatUniTask(CancellationToken token)
+    {
+        // Async MoveNext: 2140 bytes, 141 blocks, 59 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.Delay x2
+        // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
+        // Async call: System.Threading.CancellationTokenSource.Dispose x1
+        // Async call: System.TimeSpan.FromSeconds x2
+        // Generated implementations: 2, 2152 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     protected virtual void KillPressTween()
     {
         if (x0 == 0) goto B3;
@@ -391,10 +411,11 @@ class CustomButton
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B26;
+        if (ArmCondition.EQ) goto B38;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B27;
         InputManager.EnableControledTouchCount(/* … */);
@@ -406,12 +427,12 @@ class CustomButton
 
     B28:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B15;
+        if (ArmCondition.NE) goto B37;
 
     B8:
         UnityEngine.UI.Selectable.OnPointerDown(/* … */);
         CallIndirect(x9);
-        if (w0 == 0) goto B26;
+        if (w0 == 0) goto B38;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B27;
         InputManager.RegisterTouchControl(/* … */);
@@ -427,8 +448,10 @@ class CustomButton
         if (x8 == 0) goto B30;
         goto B21;
 
-    B15:
-        goto B26;
+    B37:
+
+    B38:
+        return;
 
     B30:
         if (w9 != 0) goto B32;
@@ -444,7 +467,7 @@ class CustomButton
 
     B33:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B26;
+        if (ArmCondition.NE) goto B40;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B27;
         InputManager.CancelLongPressCheck(/* … */);
@@ -455,9 +478,30 @@ class CustomButton
         CallConstructor<System.Action>(/* … */);
         if (x22 == 0) goto B27;
         // cmp x8, #0
-        TailCall(Sekai.InputManager.StartLongPressCheck);
+        InputManager.StartLongPressCheck(/* … */);
 
-    B26:
+    B40:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B38;
+        if (x0 == 0) goto B43;
+        System.Threading.CancellationTokenSource.Cancel(/* … */);
+
+    B43:
+        UnresolvedCall();
+        CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B27;
+        _ = System.Threading.CancellationTokenSource.Token;
+        if ((w8 & (1UL << 0)) != 0) goto B46;
+        UnresolvedCall();
+
+    B46:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         return;
 
     B27:
@@ -472,13 +516,13 @@ class CustomButton
     B2:
         UnityEngine.UI.Selectable.OnPointerExit(/* … */);
         // cmp w8, #1
-        if (ArmCondition.NE) goto B11;
+        if (ArmCondition.NE) goto B16;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
         InputManager.EnableTouchControl(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B11;
+        if (ArmCondition.NE) goto B16;
 
     B6:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -488,13 +532,17 @@ class CustomButton
         if (x0 == 0) goto B12;
         InputManager.FinishControlSelectable(/* … */);
         // cmp w8, #1
-        if (ArmCondition.NE) goto B11;
+        if (ArmCondition.NE) goto B16;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
-        TailCall(Sekai.InputManager.CancelLongPressCheck);
+        InputManager.CancelLongPressCheck(/* … */);
 
-    B11:
-        return;
+    B16:
+        if (x0 == 0) goto B18;
+        System.Threading.CancellationTokenSource.Cancel(/* … */);
+
+    B18:
+        TailCall(Unresolved);
 
     B12:
         UnresolvedCall();
@@ -524,7 +572,12 @@ class CustomButton
     B8:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
-        TailCall(Sekai.InputManager.CancelLongPressCheck);
+        InputManager.CancelLongPressCheck(/* … */);
+        if (x0 == 0) goto B14;
+        System.Threading.CancellationTokenSource.Cancel(/* … */);
+
+    B14:
+        TailCall(Unresolved);
 
     B10:
         UnresolvedCall();
@@ -658,6 +711,11 @@ class CustomButton
 
     B8:
         UnresolvedCall();
+    }
+
+    public void SetHoldRepeatEvent(Action action)
+    {
+        TailCall(Unresolved);
     }
 
     public void SetInteraction(ButtonViewInteractionBase buttonViewInteraction)
@@ -796,6 +854,17 @@ class CustomButton
         UnresolvedCall();
     }
 
+    public void StopHoldRepeat()
+    {
+        if (x0 == 0) goto B3;
+        System.Threading.CancellationTokenSource.Cancel(/* … */);
+        if (x0 == 0) goto B3;
+        System.Threading.CancellationTokenSource.Dispose(/* … */);
+
+    B3:
+        TailCall(Unresolved);
+    }
+
     public Vector3 get_BaseScale()
     {
         return Result();
@@ -806,7 +875,17 @@ class CustomButton
         return Result();
     }
 
+    public bool get_EnableHoldRepeat()
+    {
+        return Result();
+    }
+
     public bool get_EnableLongPress()
+    {
+        return Result();
+    }
+
+    public float get_HoldRepeatInterval()
     {
         return Result();
     }
@@ -846,7 +925,17 @@ class CustomButton
         TailCall(Unresolved);
     }
 
+    public void set_EnableHoldRepeat(bool value)
+    {
+        return;
+    }
+
     public void set_EnableLongPress(bool value)
+    {
+        return;
+    }
+
+    public void set_HoldRepeatInterval(float value)
     {
         return;
     }

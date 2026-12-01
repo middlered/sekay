@@ -41,11 +41,11 @@ class NPCAvatarSomeCharacterCommunicationExecutor
 
     B9:
         CallIndirect(x8);
-        if (x0 == 0) goto B72;
+        if (x0 == 0) goto B39;
         goto B12;
 
     B11:
-        if (x19 == 0) goto B72;
+        if (x19 == 0) goto B39;
 
     B12:
         if (x9 == 0) goto B16;
@@ -64,7 +64,7 @@ class NPCAvatarSomeCharacterCommunicationExecutor
     B18:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B29;
-        if (x19 == 0) goto B75;
+        if (x19 == 0) goto B41;
         if (x9 == 0) goto B24;
 
     B22:
@@ -80,29 +80,14 @@ class NPCAvatarSomeCharacterCommunicationExecutor
 
     B26:
         CallIndirect(x8);
-        if (x0 == 0) goto B74;
-        if (x8 == 0) goto B39;
-        // cmp w8, #0x14
-        if (ArmCondition.NE) goto B11;
-        if (x0 == 0) goto B63;
-        Mysekai.SomeCharacterCommunication.NPCAvatarSomeCharacterCommunicationLuaController.Dispose(/* … */);
-
-    B63:
-        UnresolvedCall();
-        Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B67;
-        if (x8 == 0) goto B41;
-        if (x0 == 0) goto B41;
-        Mysekai.NPCAvatarAIModel.ForceUpdateRandomWalkBackTalkData(/* … */);
-
-    B67:
-        if (x8 == 0) goto B40;
         if (x0 == 0) goto B40;
-        Mysekai.NPCAvatarAIModel.SetImmediatelyExecuteNextObjective(/* … */);
-        if (x8 == 0) goto B73;
-        if (x0 == 0) goto B73;
-        Mysekai.NPCAvatarAIModel.SetCanInterruptTalkData(/* … */);
+        _ = Mysekai.NPCAvatarPresenter.CurrentStateType;
+        // cmp w0, #0x14
+        if (ArmCondition.NE) goto B11;
+        Mysekai.NPCAvatarPresenter.EndSomeCharacterCommunication(/* … */);
+        Mysekai.NPCAvatarPresenter.ForceUpdateRandomWalkBackObjective(/* … */);
+        Mysekai.NPCAvatarPresenter.SetImmediatelyExecuteNextObjective(/* … */);
+        Mysekai.NPCAvatarPresenter.SetCanInterruptTalkData(/* … */);
         goto B11;
 
     B29:
@@ -128,22 +113,6 @@ class NPCAvatarSomeCharacterCommunicationExecutor
     B37:
         if (x19 != 0) goto B44;
         return;
-
-    B72:
-        UnresolvedCall();
-        goto B42;
-
-    B73:
-        UnresolvedCall();
-        goto B42;
-
-    B74:
-        UnresolvedCall();
-        goto B42;
-
-    B75:
-        UnresolvedCall();
-        goto B42;
 
     B39:
         UnresolvedCall();
@@ -172,9 +141,6 @@ class NPCAvatarSomeCharacterCommunicationExecutor
         goto B78;
         goto B78;
         goto B78;
-        goto B78;
-        goto B78;
-        goto B78;
 
     B78:
         // cmp w1, #1
@@ -192,7 +158,7 @@ class NPCAvatarSomeCharacterCommunicationExecutor
 
     private static UniTask<bool> DoSomeCommunicationAsync(NPCAvatarPresenter mainCharacter, List<NPCAvatarPresenter> subCharacters, CancellationToken ct)
     {
-        // Async MoveNext: 4592 bytes, 253 blocks, 93 conditional branches.
+        // Async MoveNext: 4716 bytes, 255 blocks, 94 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAny x1
@@ -202,17 +168,16 @@ class NPCAvatarSomeCharacterCommunicationExecutor
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetImmediatelyExecuteNextObjective x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective x1
         // Async call: Sekai.Mysekai.NPCAvatarSomeCharacterCommunicationExecutor.DissolveCharacters x1
-        // Async call: Sekai.Mysekai.NPCAvatarSomeCharacterCommunicationExecutor.RotateCenter x1
-        // Async call: Sekai.Mysekai.NPCAvatarSomeCharacterCommunicationExecutor.<>c__DisplayClass6_0..ctor x1
         // Async call: Sekai.Mysekai.NPCAvatarSomeCharacterCommunicationGroup..ctor x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
+        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
-        // Generated implementations: 7, 5784 bytes total.
+        // Generated implementations: 7, 5900 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -235,7 +200,7 @@ class NPCAvatarSomeCharacterCommunicationExecutor
 
     public static UniTask<bool> ExecuteAsync(CancellationToken objectiveCancellationToken, NPCAvatarPresenter mainCharacter, IReadOnlyList<NPCAvatarPresenter> nearNpcs)
     {
-        // Async MoveNext: 2936 bytes, 156 blocks, 55 conditional branches.
+        // Async MoveNext: 2932 bytes, 156 blocks, 55 conditional branches.
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.Extensions.CollectionExtensions.RandomPick<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.Mysekai.NPCAvatarSomeCharacterCommunicationExecutor.DoSomeCommunicationAsync x1
@@ -253,7 +218,7 @@ class NPCAvatarSomeCharacterCommunicationExecutor
         // Async call: System.Threading.CancellationTokenSource.Cancel x1
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 5, 3160 bytes total.
+        // Generated implementations: 5, 3156 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -405,7 +370,7 @@ class NPCAvatarSomeCharacterCommunicationExecutor
     public static bool IsAnyCharacterExecuting(NPCAvatarPresenter[] nearNPCs)
     {
         // Generated implementations: 2, 152 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -417,9 +382,9 @@ class NPCAvatarSomeCharacterCommunicationExecutor
         UnresolvedCall();
         UnresolvedCall();
 
-    B13:
+    B14:
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCAvatarSomeCharacterCommunicationExecutor.<>c__DisplayClass9_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B12;
         UnresolvedCall();
         if (w8 == 0) goto B10;

@@ -5,14 +5,14 @@ class VirtualLiveBootData
 {
     public VirtualLiveBootData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<BootDataBase>(/* … */);
         UnityEngine.Resources.Load<object>(/* … */);
         TailCall(Unresolved);
     }
@@ -1699,19 +1699,28 @@ class VirtualLiveBootData
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B21;
+        if (x8 == 0) goto B31;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
-        UserDataManager.GetVirtualLiveReward(/* … */);
-        if (x0 == 0) goto B13;
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B21:
+    B26:
+        if (x0 == 0) goto B32;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if (w0 == 0) goto B32;
+        if (x0 == 0) goto B15;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B31;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B32;
+
+    B31:
         return Result();
 
-    B13:
+    B32:
         return Result();
 
     B15:

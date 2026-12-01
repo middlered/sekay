@@ -5,14 +5,7 @@ class LivePlayerController
 {
     public LivePlayerController(SuperVirtualLiveBaseController controller)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
-        UnresolvedCall();
-        CallConstructor<UnityEngine.AI.NavMeshPath>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<SuperVirtualLive.PlayerControllerBase>(/* … */);
         TailCall(Unresolved);
     }
 
@@ -295,11 +288,11 @@ class LivePlayerController
     protected override StateBehaviour PadMoveState()
     {
         // Generated implementations: 1, 1304 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B7:
         SuperVirtualLive.PlayerControllerBase.PadMoveState(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -473,6 +466,15 @@ class LivePlayerController
     public void StartJumpTime()
     {
         return;
+    }
+
+    public void StartJumpTime(float maxHeight, float powerMin, float powerMax, float gravity, bool isInfinite)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.SuperVirtualLive.PlayerView.StartJumpMode);
+
+    B2:
+        UnresolvedCall();
     }
 
     public void StartPenlightTime(int penlightColorId)

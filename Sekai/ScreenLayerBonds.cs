@@ -5,42 +5,41 @@ class ScreenLayerBonds
 {
     public ScreenLayerBonds()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.ScreenLayer..ctor);
     }
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B12;
+        if (w8 == 0) goto B17;
 
-    B10:
-        _ = ScreenManager.Instance;
-        if (x0 != 0) goto B3;
-        goto B8;
-
-    B6:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B10;
-
-    B12:
-        UnresolvedCall();
+    B15:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B8;
 
     B3:
         ScreenManager.GetBootData<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B13:
+    B16:
         UnresolvedCall();
-        CallConstructor<ScreenLayerBonds.<SetupLive2DAsync>d__25>(/* … */);
-        if (x20 == 0) goto B8;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
+        ScreenLayer.ScreenBootDone(/* … */);
         return;
+
+    B6:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B15;
+
+    B17:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B3;
 
     B8:
         UnresolvedCall();
@@ -221,7 +220,7 @@ class ScreenLayerBonds
 
     public override void OnWillExit()
     {
-        return;
+        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
     }
 
     private void SetBackUnitGround(CustomRawImage image, int characterId)
@@ -431,18 +430,14 @@ class ScreenLayerBonds
     private IEnumerator SetupLive2DAsync(int mainId, int partnerId)
     {
         // Generated implementations: 8, 1388 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<ScreenLayerBonds.<SetupLive2DAsync>d__25>(/* … */);
-        if (x22 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
 }

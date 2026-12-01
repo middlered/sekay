@@ -37,12 +37,19 @@ class ScreenLayerRankLiveMatching
         if (ArmCondition.NE) goto B12;
         if (x0 == 0) goto B13;
         UnresolvedCall();
-        if (x0 == 0) goto B13;
+        if (x19 == 0) goto B13;
         // cmp w11, w10
         if (ArmCondition.LO) goto B13;
         // cmp x9, x8
         if (ArmCondition.NE) goto B13;
-        TailCall(Sekai.RankLive.Matching.MatchingState.get_CurrentState);
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        if (x0 == 0) goto B13;
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
 
     B12:
         return Result();
@@ -168,8 +175,8 @@ class ScreenLayerRankLiveMatching
         ScreenManager.AddScreen(/* … */);
         if (x8 == 0) goto B57;
         if (x19 == 0) goto B57;
-        if (x0 == 0) goto B57;
-        RankLive.Matching.StampOrganizer.Teardown(/* … */);
+        if (x8 == 0) goto B57;
+        Multiplay.MultiLiveUtility.RemoveStampScreen(/* … */);
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B57;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -207,14 +214,12 @@ class ScreenLayerRankLiveMatching
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 2376 bytes, 135 blocks, 47 conditional branches.
+        // Async MoveNext: 2420 bytes, 135 blocks, 47 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.DeckUtility.GetMainUserDeck x1
         // Async call: Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>.Add x4
-        // Async call: Sekai.RankLive.Matching.MatchingState..ctor x1
         // Async call: Sekai.RankLive.Matching.MatchingView.HideSearchView x1
-        // Async call: Sekai.RankLive.Matching.OtherScreenState..ctor x2
         // Async call: Sekai.RankMatchUtility.GetMasterRankMatchSeasonImmediatelyBefore x1
         // Async call: Sekai.RankMatchUtility.GetMasterRankMatchSeasonInSession x1
         // Async call: Sekai.RankMatchUtility.TryGetPlayableTimeOf x1
@@ -227,7 +232,7 @@ class ScreenLayerRankLiveMatching
         // Async call: Sekai.TimeUtility.GetCurrentTimestamp x1
         // Async call: System.Action..ctor x2
         // Async call: System.Delegate.Combine x2
-        // Async call: System.Object..ctor x3
+        // Async call: System.Object..ctor x6
         // Async call: UnityEngine.CanvasGroup.set_alpha x1
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x2
         // Async call: UnityEngine.Component.get_gameObject x2
@@ -235,7 +240,7 @@ class ScreenLayerRankLiveMatching
         // Async call: UnityEngine.Events.UnityEvent.AddListener x1
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 3, 2468 bytes total.
+        // Generated implementations: 3, 2512 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

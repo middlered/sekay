@@ -24,11 +24,11 @@ class Common1ButtonDialog
 
     B7:
         UnresolvedCall();
-        goto B11;
+        goto B12;
 
     B8:
 
-    B11:
+    B12:
         CallIndirect(x8);
         TailCall(Sekai.DialogBase.ChangeWindowSize);
 
@@ -127,9 +127,7 @@ class Common1ButtonDialog
 
     public void Initialize(string messageBodyKey, string okButtonLabelKey, Action onClickOK, DialogSize dialogSize = (DialogSize)3, bool allowCloseExternal = true)
     {
-        DialogBase.SetupDialogSize(/* … */);
-        DialogBase.SetActiveBackground(/* … */);
-        DialogBase.SetCloseExternal(/* … */);
+        DialogBase.Initialize(/* … */);
         TailCall(Sekai.Common1ButtonDialog.Initialize);
     }
 
@@ -147,6 +145,7 @@ class Common1ButtonDialog
 
     protected override void OnCloseExternal()
     {
+        DialogBase.OnCloseExternal(/* … */);
         TailJumpIndirect(x2);
     }
 

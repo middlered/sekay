@@ -18,6 +18,11 @@ class VirtualLiveAddonSettings
         return Result();
     }
 
+    public bool get_SkipBaseStageLoad()
+    {
+        return Result();
+    }
+
     public bool get_UseStagePerformance()
     {
         return Result();

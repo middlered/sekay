@@ -36,7 +36,7 @@ class ScreenLayerRankLiveResult
     private void ExecuteFinishAPI(long userId, int seasonId, string liveId, IngameResultJson myScore, IngameResultJson rivalScore, MusicCategory musicCategory, bool isMirrored)
     {
         // Generated implementations: 1, 292 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -48,9 +48,9 @@ class ScreenLayerRankLiveResult
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B10:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<RankLive.Result.ScreenLayerRankLiveResult.<>c__DisplayClass71_0>(/* … */);
         if (x24 == 0) goto B7;
         RankMatchUtility.GetJwtEncodedScore(/* … */);
         RankMatchUtility.GetJwtEncodedScore(/* … */);
@@ -319,19 +319,21 @@ class ScreenLayerRankLiveResult
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 4212 bytes, 271 blocks, 102 conditional branches.
+        // Async MoveNext: 4000 bytes, 261 blocks, 96 conditional branches.
         // Async call: CP.LogUtility.LogException x1
-        // Async call: Sekai.EventBreakTimeController.Initialize x1
         // Async call: Sekai.RankLive.Realtime.LiveRankMatchController.DestroySelf x1
         // Async call: Sekai.RankLive.Realtime.LiveRankMatchController.get_Exist x1
         // Async call: Sekai.RankLive.Realtime.LiveRankMatchController.get_Instance x1
         // Async call: Sekai.RankLive.Realtime.MatchingHealthCheckRequest..ctor x1
         // Async call: Sekai.RankLive.Realtime.RankMatchRoomMatchingController.TakeOver x1
         // Async call: Sekai.RankLive.Realtime.RankMatchRoomMatchingController.get_Instance x3
+        // Async call: Sekai.RankLive.Result.ScreenLayerRankLiveResult.<>n__0 x1
         // Async call: Sekai.RankLive.Result.ScreenLayerRankLiveResult.OnCatchDisconnected x1
+        // Async call: Sekai.RankLive.Result.ScreenLayerRankLiveResult.SafelyCancelPreProcess x1
         // Async call: Sekai.RankLive.Result.ScreenLayerRankLiveResult.SafelyDisconnectAndCleanUp x1
+        // Async call: Sekai.RankLive.Result.ScreenLayerRankLiveResult.SetupEventBreakTimeGauge x1
+        // Async call: Sekai.RankLive.Result.ScreenLayerRankLiveResult.StartPreProcess x1
         // Async call: Sekai.ScreenLayer.ScreenBootDone x4
-        // Async call: Sekai.ScreenLayerLiveResultBase.OnBoot x1
         // Async call: Sekai.ScreenManager.ReleaseLoadingScreen x2
         // Async call: Sekai.ScreenManager.ShowLoadingScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x3
@@ -339,16 +341,13 @@ class ScreenLayerRankLiveResult
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x4
         // Async call: System.Delegate.Combine x4
         // Async call: System.Threading.CancellationTokenSource..ctor x1
-        // Async call: System.Threading.CancellationTokenSource.Cancel x1
-        // Async call: System.Threading.CancellationTokenSource.Dispose x1
-        // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Application.get_internetReachability x1
         // Async call: UnityEngine.Events.UnityAction..ctor x2
         // Async call: UnityEngine.Events.UnityEvent.AddListener x2
         // Async call: UnityEngine.Events.UnityEventBase.RemoveAllListeners x2
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 4, 4656 bytes total.
+        // Generated implementations: 4, 4444 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -364,14 +363,14 @@ class ScreenLayerRankLiveResult
     private void OnCatchDisconnected(MatchMakeDefine.DisconnectReason reason)
     {
         // Generated implementations: 2, 460 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B13:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<RankLive.Result.ScreenLayerRankLiveResult.<>c__DisplayClass97_0>(/* … */);
         if (x20 == 0) goto B9;
         UnresolvedCall();
         if (x0 == 0) goto B8;
@@ -780,7 +779,7 @@ class ScreenLayerRankLiveResult
     private void SafelyDisconnectAndCleanUp(Action onDisconnected)
     {
         // Generated implementations: 1, 240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B40;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -788,9 +787,9 @@ class ScreenLayerRankLiveResult
         UnresolvedCall();
         UnresolvedCall();
 
-    B40:
+    B41:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<RankLive.Result.ScreenLayerRankLiveResult.<>c__DisplayClass98_0>(/* … */);
         if (x21 == 0) goto B38;
         UnresolvedCall();
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Exist;
@@ -991,8 +990,6 @@ class ScreenLayerRankLiveResult
         if (x0 == 0) goto B64;
         if (x8 == 0) goto B64;
         if (x8 == 0) goto B64;
-        if (x0 == 0) goto B64;
-        _ = MasterMusicDifficulty.MusicDifficulty;
         if (x20 == 0) goto B64;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B64;
@@ -1329,7 +1326,7 @@ class ScreenLayerRankLiveResult
 
     private UniTask StartPreProcess(CancellationToken ctx)
     {
-        // Async MoveNext: 5168 bytes, 347 blocks, 173 conditional branches.
+        // Async MoveNext: 5176 bytes, 347 blocks, 173 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x2
@@ -1343,7 +1340,7 @@ class ScreenLayerRankLiveResult
         // Async call: Sekai.ScreenLayerLiveResultBase.SetHasActiveEvent x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x4
         // Async call: System.Int64.ToString x2
-        // Generated implementations: 6, 5244 bytes total.
+        // Generated implementations: 6, 5252 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

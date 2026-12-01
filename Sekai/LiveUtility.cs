@@ -688,6 +688,77 @@ class LiveUtility
         UnresolvedCall();
     }
 
+    public static MusicScore ConvertToMusicScore(MusicScoreMakerData musicScoreMakerData)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B15;
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        UnityEngine.Resources.Load<object>(/* … */);
+        if (w8 == 0) goto B16;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B17;
+
+    B7:
+        if (x8 == 0) goto B19;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+
+    B9:
+        if (w8 == 0) goto B21;
+
+    B10:
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+
+    B11:
+        UnresolvedCall();
+
+    B12:
+        if (w8 != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        CP.LogUtility.LogError(/* … */);
+
+    B15:
+        return Result();
+
+    B16:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B7;
+
+    B17:
+        LiveSettingData.LoadFromStorage(/* … */);
+        if (x0 == 0) goto B23;
+        TailCall(Sekai.MusicScoreMaker.Ingame.Models.MusicScoreMakerData.ToMusicScore);
+
+    B19:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+
+    B20:
+        UnresolvedCall();
+        if (w8 != 0) goto B10;
+
+    B21:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B11;
+        goto B12;
+
+    B23:
+        UnresolvedCall();
+    }
+
     public static Vector2 EarlyVec2Lerp(Vector2 a, Vector2 b, float t)
     {
         // fcmp s4, #0.0
@@ -1207,6 +1278,35 @@ class LiveUtility
 
     B3:
         return Result();
+    }
+
+    public static bool IsCustomMusicScoreUnavailableError(APIResult result)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B10;
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B8;
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B7;
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B9;
+
+    B7:
+        return Result();
+
+    B8:
+        return Result();
+
+    B9:
+        TailCall(System.String.op_Equality);
+
+    B10:
+        UnresolvedCall();
     }
 
     public static bool IsJudgmentTiming(JudgeFrameType frameType, float offsetJudgeTime)

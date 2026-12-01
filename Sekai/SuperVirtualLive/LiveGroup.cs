@@ -32,9 +32,12 @@ class LiveGroup
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
+        if (x9 == 0) goto B13;
+        if (x8 != 0) goto B21;
+        if (x8 == 0) goto B13;
+
+    B21:
         if (x0 == 0) goto B13;
-        SuperVirtualLive.RoomBase.GetScheduleId(/* … */);
-        if (x20 == 0) goto B13;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         if (x0 == 0) goto B13;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);

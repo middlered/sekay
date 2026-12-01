@@ -121,19 +121,39 @@ class LifeView
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B9;
-        if (x0 == 0) goto B9;
+        if (x8 == 0) goto B32;
+        if (x0 == 0) goto B32;
         _ = UnityEngine.SpriteRenderer.size;
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B32;
         _ = UnityEngine.SpriteRenderer.size;
-        if (x0 == 0) goto B9;
+        if (x21 == 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
+        if (w8 != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
+        ColorUtility.Create(/* … */);
+        ColorUtility.Create(/* … */);
         NumberView.Setup(/* … */);
-        if (x0 == 0) goto B9;
+        if (x21 == 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
+        UnresolvedCall();
+
+    B29:
+        if (w8 != 0) goto B31;
+        UnresolvedCall();
+
+    B31:
+        ColorUtility.Create(/* … */);
+        ColorUtility.Create(/* … */);
         NumberView.Setup(/* … */);
         LifeView.SetupButton(/* … */);
         TailCall(Sekai.LifeView.Clear);
 
-    B9:
+    B32:
         UnresolvedCall();
     }
 

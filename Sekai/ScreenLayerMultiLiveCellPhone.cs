@@ -296,9 +296,10 @@ class ScreenLayerMultiLiveCellPhone
         UnresolvedCall();
     }
 
-    public void SetupFinalConfirm(int musicId, int vocalId, MusicDifficulty difficulty)
+    public void SetupFinalConfirm(int musicId, int vocalId, MusicDifficulty difficulty, bool isDifficultySelectDisabled = false, Dictionary<MusicDifficulty, UserCustomMusicScorePublishedResponse> selectedCustomMusicScoreDic, Dictionary<MusicDifficulty, List<UserCustomMusicScorePublishedResponse>> selectableCustomMusicScoreListDic)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -337,6 +338,25 @@ class ScreenLayerMultiLiveCellPhone
         CallConstructor<MasterMusicAllModel>(/* … */);
         if (x0 == 0) goto B23;
         UIPartsGroupMusicDifficultyClearStatus.Setup(/* … */);
+        if ((w25 & (1UL << 0)) == 0) goto B36;
+        if (x8 == 0) goto B41;
+        if ((w8 & (1UL << 0)) == 0) goto B42;
+
+    B32:
+        if (w8 == 0) goto B43;
+
+    B33:
+        if ((w8 & (1UL << 0)) != 0) goto B35;
+
+    B34:
+        UnresolvedCall();
+
+    B35:
+        goto B37;
+
+    B36:
+
+    B37:
         if (x0 == 0) goto B23;
         DifficultySelectContent.Setup(/* … */);
         if (x0 == 0) goto B23;
@@ -345,7 +365,7 @@ class ScreenLayerMultiLiveCellPhone
         JacketContent.MoveToJacketPosition(/* … */);
         if (x0 == 0) goto B23;
         MusicInfoContent.Setup(/* … */);
-        if (x23 == 0) goto B23;
+        if (x26 == 0) goto B23;
         _ = MasterMusicAllModel.ExistsMultipleMusicVocals;
         UnresolvedCall();
         CallConstructor<CommonButtonContent.EnableButtonInfo>(/* … */);
@@ -356,6 +376,19 @@ class ScreenLayerMultiLiveCellPhone
         if (x0 == 0) goto B23;
         CollaborationModeToggle.SwitchIsTouchable(/* … */);
         TailJumpIndirect(x3);
+
+    B41:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B32;
+
+    B42:
+        UnresolvedCall();
+        if (w8 != 0) goto B33;
+
+    B43:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+        goto B35;
 
     B23:
         UnresolvedCall();
@@ -556,6 +589,15 @@ class ScreenLayerMultiLiveCellPhone
         TailCall(Unresolved);
 
     B5:
+        UnresolvedCall();
+    }
+
+    public void set_OnClickChangeMusicScore(Action<MusicDifficulty> value)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Unresolved);
+
+    B2:
         UnresolvedCall();
     }
 

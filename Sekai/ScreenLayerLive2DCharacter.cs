@@ -75,30 +75,37 @@ class ScreenLayerLive2DCharacter
         UnresolvedCall();
     }
 
-    public void FadeInScreen(float duration)
+    public void FadeInScreen(float duration, bool activateGameObject = true)
     {
+        if (w1 == 0) goto B6;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B2;
         UnityEngine.GameObject.SetActive(/* … */);
+
+    B6:
         TailCall(DG.Tweening.ShortcutExtensions46.DOFade);
 
     B2:
         UnresolvedCall();
     }
 
-    public void FadeOutScreen(float duration)
+    public void FadeOutScreen(float duration, bool deactivateGameObject = true)
     {
         // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B4:
         DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
+        if (w20 == 0) goto B6;
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         TailCall(DG.Tweening.TweenSettingsExtensions.OnComplete<object>);
+
+    B6:
+        return;
     }
 
     public int GetCharacterId(int index = 0)
@@ -467,7 +474,7 @@ class ScreenLayerLive2DCharacter
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B28;
+        if ((w8 & (1UL << 0)) == 0) goto B31;
         if ((w8 & (1UL << 0)) == 0) goto B5;
 
     B2:
@@ -475,7 +482,11 @@ class ScreenLayerLive2DCharacter
         if ((w0 & (1UL << 0)) == 0) goto B6;
         goto B17;
 
-    B28:
+    B31:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -490,7 +501,7 @@ class ScreenLayerLive2DCharacter
         if ((w0 & (1UL << 0)) != 0) goto B17;
 
     B6:
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B46;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B8:
@@ -510,7 +521,7 @@ class ScreenLayerLive2DCharacter
     B14:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B19;
+        if (x0 == 0) goto B47;
         UIPartsLive2DAndTalkWindowViewer.OnInitComponent(/* … */);
         goto B8;
 
@@ -519,14 +530,42 @@ class ScreenLayerLive2DCharacter
 
     B17:
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B46;
         UnityEngine.Transform.SetAsFirstSibling(/* … */);
-        return;
-
-    B19:
+        if ((w8 & (1UL << 0)) != 0) goto B38;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B20:
+    B36:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B46;
+        ScreenManager.GetCurrentUIScreenType(/* … */);
+        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B39;
+
+    B38:
+        return;
+
+    B39:
+        if (x0 == 0) goto B46;
+
+    B41:
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B38;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (w8 != 0) goto B44;
+        UnresolvedCall();
+
+    B44:
+        Live2dViewerUtility.GetViewPosition(/* … */);
+        if (x22 == 0) goto B46;
+        UIPartsLive2DAndTalkWindowViewer.OnChangeUILayer(/* … */);
+        if (x0 != 0) goto B41;
+
+    B46:
+        UnresolvedCall();
+
+    B47:
         UnresolvedCall();
         goto B23;
         goto B23;

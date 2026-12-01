@@ -5,7 +5,7 @@ class CostumeShopWearDialog
 {
     public CostumeShopWearDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.Common2ButtonDialog..ctor);
     }
 
     protected override void OnClickOK()
@@ -88,16 +88,15 @@ class CostumeShopWearDialog
 
     private void OnFinishAPI(APICore<UserCharacterCostume3DRequest, SuiteUserCommonResponse> apiCore)
     {
-        if (x1 == 0) goto B4;
+        if (x1 == 0) goto B11;
         // cmp w8, #0x12
-        if (ArmCondition.NE) goto B7;
-        CP.SystemUtility.SafeCallback(/* … */);
-        TailJumpIndirect(x2);
+        if (ArmCondition.NE) goto B10;
+        TailCall(Sekai.Common2ButtonDialog.OnClickOK);
 
-    B7:
+    B10:
         return;
 
-    B4:
+    B11:
         UnresolvedCall();
     }
 

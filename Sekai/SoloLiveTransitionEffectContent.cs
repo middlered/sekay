@@ -10,6 +10,11 @@ class SoloLiveTransitionEffectContent
 
     private void Awake()
     {
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B0;
+        return;
+
+    B0:
         TailCall(Sekai.SoloLiveTransitionEffectContent.StopAllEffect);
     }
 
@@ -162,6 +167,16 @@ class SoloLiveTransitionEffectContent
 
     B7:
         UnresolvedCall();
+    }
+
+    public bool get_SuppressAwakeStopEffect()
+    {
+        return Result();
+    }
+
+    public void set_SuppressAwakeStopEffect(bool value)
+    {
+        return;
     }
 
 }

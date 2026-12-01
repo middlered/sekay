@@ -5,7 +5,7 @@ class ColorUtility
 {
     static ColorUtility()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -72,7 +72,7 @@ class ColorUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B7:
         PaletteUtility.GetColorCode(/* … */);
         UnresolvedCall();
         PaletteUtility.GetColorCode(/* … */);
@@ -94,6 +94,8 @@ class ColorUtility
         ColorUtility.Create(/* … */);
         ColorUtility.Create(/* … */);
         ColorUtility.Create(/* … */);
+        ColorUtility.Create(/* … */);
+        PaletteUtility.GetColorCode(/* … */);
         ColorUtility.Create(/* … */);
         PaletteUtility.GetColorCode(/* … */);
         ColorUtility.Create(/* … */);

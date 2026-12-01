@@ -18,12 +18,17 @@ class OutGameBgmPlayer
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x20 == 0) goto B11;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x20 == 0) goto B11;
@@ -139,6 +144,19 @@ class OutGameBgmPlayer
         UnresolvedCall();
 
     B6:
+        if (x0 == 0) goto B4;
+        TailCall(Sekai.OutGameController.PlayBgm);
+
+    B4:
+        UnresolvedCall();
+    }
+
+    private void PlayMusicScoreMaker()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
         if (x0 == 0) goto B4;
         TailCall(Sekai.OutGameController.PlayBgm);
 

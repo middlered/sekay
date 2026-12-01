@@ -33,25 +33,40 @@ class MeshFlareParaTrack
 
     B2:
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B16:
+    B20:
         UnityEngine.Playables.ScriptPlayable<object>.Create(/* … */);
-        if (x21 == 0) goto B15;
+        if (x20 == 0) goto B15;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x21 == 0) goto B15;
+        if (x20 == 0) goto B15;
         UnityEngine.Playables.PlayableDirector.GetGenericBinding(/* … */);
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B22;
         // cmp w11, w10
-        if (ArmCondition.HS) goto B19;
+        if (ArmCondition.HS) goto B31;
 
-    B18:
-        if (x20 == 0) goto B14;
+    B22:
+        if (x22 == 0) goto B14;
 
-    B9:
+    B23:
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
+        UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B29;
+
+    B28:
         Core.Live.MeshFlareParaTrack.SetParamTypeForClip(/* … */);
+        // cmp x24, x8
+        if (ArmCondition.LT) goto B28;
+
+    B29:
         if (w8 != 0) goto B11;
         UnresolvedCall();
 
@@ -62,9 +77,9 @@ class MeshFlareParaTrack
         UnityEngine.Playables.ScriptPlayable<object>.op_Implicit(/* … */);
         return Result();
 
-    B19:
+    B31:
         // cmp x9, x8
-        if (x20 != 0) goto B9;
+        if (x22 != 0) goto B23;
 
     B14:
         UnresolvedCall();
@@ -102,30 +117,31 @@ class MeshFlareParaTrack
 
     protected override void OnCreateClip(TimelineClip clip)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
-        if (x20 == 0) goto B6;
-        System.Enum.ToString(/* … */);
-        UnresolvedCall();
-        if (x8 == 0) goto B6;
-        // cmp w12, w11
-        if (ArmCondition.LO) goto B6;
-        // cmp x10, x9
-        if (ArmCondition.EQ) goto B7;
-
-    B6:
-        return;
-
-    B7:
-        return;
+        TailCall(Sekai.Core.Live.MeshFlareParaTrack.SetParamTypeForClip);
     }
 
     private void OnValidate()
     {
-        TailCall(Sekai.Core.Live.MeshFlareParaTrack.SetParamTypeForClip);
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+
+    B3:
+        UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B7;
+
+    B6:
+        Core.Live.MeshFlareParaTrack.SetParamTypeForClip(/* … */);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B6;
+
+    B7:
+        return;
+
+    B8:
+        UnresolvedCall();
     }
 
     private void SetParamTypeForClip()
@@ -138,32 +154,14 @@ class MeshFlareParaTrack
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B15;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B14;
-        goto B7;
+        if (ArmCondition.LT) goto B19;
 
-    B5:
+    B18:
+        Core.Live.MeshFlareParaTrack.SetParamTypeForClip(/* … */);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B18;
 
-    B6:
-        // cmp x24, x9
-        if (ArmCondition.GE) goto B14;
-
-    B7:
-        if ((w8 & (1UL << 0)) != 0) goto B9;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B9:
-        if (x23 == 0) goto B5;
-        System.Enum.ToString(/* … */);
-        UnresolvedCall();
-        if (x9 == 0) goto B6;
-        // cmp w13, w12
-        if (ArmCondition.LO) goto B6;
-        // cmp x11, x10
-        if (ArmCondition.NE) goto B6;
-        goto B6;
-
-    B14:
+    B19:
         return;
 
     B15:
@@ -180,16 +178,17 @@ class MeshFlareParaTrack
         if (x20 == 0) goto B6;
         System.Enum.ToString(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B6;
-        // cmp w12, w11
+        if (x0 == 0) goto B6;
+        // cmp w11, w10
         if (ArmCondition.LO) goto B6;
-        // cmp x10, x9
-        if (ArmCondition.EQ) goto B7;
+        // cmp x9, x8
+        if (ArmCondition.EQ) goto B11;
 
     B6:
         return;
 
-    B7:
+    B11:
+        Core.Live.MeshFlareParaClip.SetParamType(/* … */);
         return;
     }
 

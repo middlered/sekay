@@ -136,16 +136,16 @@ class Live2dViewerUtility
     public static bool IsUsedScreenType(MenuScreenType screenType)
     {
         // Generated implementations: 1, 16 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Live2dViewerUtility.<>c__DisplayClass9_0>(/* … */);
         if (x20 == 0) goto B6;
         if (w8 != 0) goto B5;
         UnresolvedCall();

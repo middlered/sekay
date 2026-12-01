@@ -8,7 +8,7 @@ class UIPartsMusicDifficulty
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
-    public void Hide()
+    public virtual void Hide()
     {
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B2;
@@ -75,7 +75,7 @@ class UIPartsMusicDifficulty
         return;
     }
 
-    public void Show()
+    public virtual void Show()
     {
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B2;

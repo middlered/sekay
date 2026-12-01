@@ -5,7 +5,7 @@ class ScreenLayerBondsCharacterSelect
 {
     public ScreenLayerBondsCharacterSelect()
     {
-        TailCall(Sekai.ScreenLayer..ctor);
+        TailCall(Sekai.ScreenLayerCharacterSelectBase..ctor);
     }
 
     private void AnimationCurrentUnitCell()
@@ -138,12 +138,12 @@ class ScreenLayerBondsCharacterSelect
     B6:
         ScreenManager.GetBootData<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B8;
-        goto B13;
+        goto B15;
 
     B8:
         if (x19 == 0) goto B10;
 
-    B13:
+    B15:
         // cmp w8, #0
         ScreenLayerCharacterSelectBase.OnBoot(/* … */);
         ScreenLayer.ScreenBootDone(/* … */);
@@ -335,7 +335,7 @@ class ScreenLayerBondsCharacterSelect
 
     protected override void OnExitStart()
     {
-        return;
+        TailCall(Sekai.ScreenLayerCharacterSelectBase.OnExitStart);
     }
 
     protected override void OnExited()
@@ -354,7 +354,7 @@ class ScreenLayerBondsCharacterSelect
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B10;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         ScreenLayerCharacterSelectBase.OnInitComponent(/* … */);
         if (w8 == 0) goto B7;
 
@@ -371,7 +371,7 @@ class ScreenLayerBondsCharacterSelect
     B5:
         TailCall(Sekai.ScreenLayerBondsCharacterSelect.UpdateMessageText);
 
-    B10:
+    B12:
         UnresolvedCall();
         ScreenLayerCharacterSelectBase.OnInitComponent(/* … */);
         if (w8 != 0) goto B2;
@@ -387,48 +387,17 @@ class ScreenLayerBondsCharacterSelect
 
     protected override void OnScreenStart()
     {
-        return;
+        TailCall(Sekai.ScreenLayerCharacterSelectBase.OnScreenStart);
     }
 
     protected override void OnSelectedTab(UIPartsLeftTabListCellBase.ViewData tab)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B9;
-        if ((w8 & (1UL << 0)) == 0) goto B10;
-
-    B5:
-        if (x20 == 0) goto B11;
-
-    B6:
-        // cmp w11, w9
-        if (ArmCondition.HS) goto B12;
-        // cmp w11, w9
-        if (ArmCondition.LO) goto B13;
-
-    B8:
-        // cmp x9, x8
-        goto B14;
-
-    B9:
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B5;
 
-    B10:
-        UnresolvedCall();
-        if (x20 != 0) goto B6;
-
-    B11:
-        goto B14;
-
-    B12:
-        // cmp x10, x8
-        // cmp w11, w9
-        if (ArmCondition.HS) goto B8;
-
-    B13:
-
-    B14:
-        UnresolvedCall();
+    B17:
+        ScreenLayerCharacterSelectBase.OnSelectedTab(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         CallIndirect(x9);
@@ -684,18 +653,18 @@ class ScreenLayerBondsCharacterSelect
         // cmp w8, #1
         if (ArmCondition.EQ) goto B10;
         if (w8 != 0) goto B18;
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B20:
+    B40:
         WordingManager.Get(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B28;
-        if (w8 == 0) goto B29;
-
-    B22:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B30;
-        goto B32;
+        ScreenLayerCharacterSelectBase.ChangeMessageText(/* … */);
+        if (x0 == 0) goto B19;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B19;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B19;
+        TailCall(Sekai.UIPartsCharacterIcon.set_CharacterId);
 
     B10:
         if (w8 != 0) goto B12;
@@ -709,58 +678,16 @@ class ScreenLayerBondsCharacterSelect
         if (x0 == 0) goto B19;
         _ = MasterGameCharacter.FullName;
         System.String.Format(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B35;
-        if (w8 == 0) goto B36;
-
-    B26:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B37;
-        goto B39;
+        ScreenLayerCharacterSelectBase.ChangeMessageText(/* … */);
+        if (x0 == 0) goto B19;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B19;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B19;
+        TailCall(Sekai.UIPartsCharacterIcon.set_CharacterId);
 
     B18:
         return;
-
-    B28:
-        UnresolvedCall();
-        if (w8 != 0) goto B22;
-
-    B29:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B32;
-
-    B30:
-        if (x0 == 0) goto B19;
-        UI.CustomTextMesh.SetText(/* … */);
-
-    B32:
-        if (x0 == 0) goto B19;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B19;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B19;
-        TailCall(Sekai.UIPartsCharacterIcon.set_CharacterId);
-
-    B35:
-        UnresolvedCall();
-        if (w8 != 0) goto B26;
-
-    B36:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B39;
-
-    B37:
-        if (x0 == 0) goto B19;
-        UI.CustomTextMesh.SetText(/* … */);
-
-    B39:
-        if (x0 == 0) goto B19;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B19;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B19;
-        TailCall(Sekai.UIPartsCharacterIcon.set_CharacterId);
 
     B19:
         UnresolvedCall();

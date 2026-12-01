@@ -1485,22 +1485,37 @@ class NPCAvatarAITalkDataFactory
         if (x0 == 0) goto B49;
         _ = Mysekai.NPCAvatarPresenter.Position;
         if (x21 == 0) goto B49;
-        _ = Mysekai.NPCAvatarPresenter.TalkData;
-        if (x0 == 0) goto B44;
-        _ = Mysekai.NPCAvatarPresenter.TalkData;
-        if (x0 == 0) goto B49;
-        if (x0 == 0) goto B55;
+        if (x8 == 0) goto B49;
+        if (x8 == 0) goto B49;
+        if (x19 == 0) goto B75;
+        if (x0 == 0) goto B70;
         _ = Mysekai.FixtureController.IsDisposed;
-        if ((w0 & (1UL << 0)) == 0) goto B27;
-
-    B55:
+        if ((w0 & (1UL << 0)) == 0) goto B74;
         goto B28;
 
     B22:
         _ = Mysekai.FixtureController.LocatedSiteType;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x8 == 0) goto B60;
+        if (x8 == 0) goto B72;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
+
+    B24:
+        UnresolvedCall();
+        if (w8 != 0) goto B38;
+
+    B25:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B57;
+        goto B40;
+
+    B70:
+        Mysekai.NPCAvatarAITalkDataFactory.GetTargetPosition(/* … */);
+        if ((w28 & (1UL << 0)) == 0) goto B75;
+        goto B29;
+
+    B72:
+        UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B24;
 
     B37:
@@ -1513,31 +1528,20 @@ class NPCAvatarAITalkDataFactory
         UnresolvedCall();
 
     B40:
-        if (w8 != 0) goto B59;
+        if (w8 != 0) goto B73;
         UnresolvedCall();
 
-    B59:
+    B73:
         CP.LogUtility.LogError(/* … */);
-        goto B44;
+        goto B75;
 
-    B60:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B37;
-
-    B24:
-        UnresolvedCall();
-        if (w8 != 0) goto B38;
-
-    B25:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B57;
-        goto B40;
-
-    B27:
+    B74:
 
     B28:
         Mysekai.NPCAvatarAITalkDataFactory.GetTargetPosition(/* … */);
-        if ((w28 & (1UL << 0)) == 0) goto B21;
+        if ((w28 & (1UL << 0)) == 0) goto B75;
+
+    B29:
         _ = Mysekai.FixtureController.ActionPoints;
         if (x0 == 0) goto B49;
         if (x9 == 0) goto B34;
@@ -1553,8 +1557,10 @@ class NPCAvatarAITalkDataFactory
         if (x0 != 0) goto B46;
         goto B49;
 
-    B21:
-        goto B44;
+    B75:
+
+    B44:
+        return Result();
 
     B45:
         CallIndirect(x8);
@@ -1566,9 +1572,7 @@ class NPCAvatarAITalkDataFactory
         if (x0 == 0) goto B49;
         _ = UnityEngine.Transform.rotation;
         Mysekai.NPCAvatarAITalkData.CreateSomeCharacterFixtureActionTalkData(/* … */);
-
-    B44:
-        return Result();
+        goto B44;
 
     B49:
         UnresolvedCall();
@@ -1668,6 +1672,10 @@ class NPCAvatarAITalkDataFactory
         if (ArmCondition.LT) goto B39;
         goto B7;
 
+    B24:
+        if (x0 == 0) goto B28;
+        UnresolvedCall();
+
     B6:
         // cmp w22, w8
         if (ArmCondition.GE) goto B39;
@@ -1698,8 +1706,9 @@ class NPCAvatarAITalkDataFactory
     B35:
         // fcmp s0, s1
         if (ArmCondition.MI) goto B6;
-        _ = Mysekai.NPCAvatarPresenter.TalkData;
-        if (x0 == 0) goto B28;
+        if (x8 == 0) goto B28;
+        if (x8 == 0) goto B28;
+        if (x8 == 0) goto B28;
         if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         goto B12;
@@ -1707,11 +1716,6 @@ class NPCAvatarAITalkDataFactory
     B23:
         UnresolvedCall();
         goto B31;
-
-    B24:
-        if (x0 == 0) goto B28;
-        UnresolvedCall();
-        goto B6;
 
     B26:
         if (ArmCondition.GE) goto B29;
@@ -2119,7 +2123,7 @@ class NPCAvatarAITalkDataFactory
 
     private static ValueTuple<bool, Vector3> GetNearOtherCharacterPosition(INPCAvatarAIModel aiModel, Vector3 position)
     {
-        // Generated implementations: 4, 496 bytes total.
+        // Generated implementations: 4, 648 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -2267,7 +2271,7 @@ class NPCAvatarAITalkDataFactory
         if (ArmCondition.LT) goto B47;
         if (x19 == 0) goto B41;
         if (x22 == 0) goto B62;
-        goto B28;
+        goto B21;
 
     B19:
         UnresolvedCall();
@@ -2276,10 +2280,10 @@ class NPCAvatarAITalkDataFactory
         // cmp x25, x8
         if (ArmCondition.GE) goto B47;
 
-    B28:
+    B21:
         _ = Mysekai.NPCAvatarPresenter.Position;
         Mysekai.NPCAvatarAITalkDataFactory.HasNPCWithinRange(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B55;
+        if ((w0 & (1UL << 0)) != 0) goto B28;
         _ = Mysekai.NPCAvatarPresenter.Position;
         if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
@@ -2287,19 +2291,19 @@ class NPCAvatarAITalkDataFactory
     B31:
         UnityEngine.AI.NavMesh.SamplePosition(/* … */);
         _ = UnityEngine.AI.NavMeshHit.hit;
-        if ((w0 & (1UL << 0)) == 0) goto B55;
+        if ((w0 & (1UL << 0)) == 0) goto B28;
         UnresolvedCall();
         CallConstructor<UnityEngine.AI.NavMeshPath>(/* … */);
         _ = UnityEngine.AI.NavMeshHit.position;
         UnityEngine.AI.NavMesh.CalculatePath(/* … */);
-        if (w0 == 0) goto B55;
+        if (w0 == 0) goto B28;
         if (x20 == 0) goto B41;
         UnresolvedCall();
 
-    B55:
+    B28:
         _ = Mysekai.NPCAvatarPresenter.Position;
         Mysekai.NPCAvatarAITalkDataFactory.HasNPCWithinRange(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B21;
+        if ((w0 & (1UL << 0)) != 0) goto B67;
         _ = Mysekai.NPCAvatarPresenter.Position;
         if ((w8 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
@@ -2307,16 +2311,16 @@ class NPCAvatarAITalkDataFactory
     B57:
         UnityEngine.AI.NavMesh.SamplePosition(/* … */);
         _ = UnityEngine.AI.NavMeshHit.hit;
-        if ((w0 & (1UL << 0)) == 0) goto B21;
+        if ((w0 & (1UL << 0)) == 0) goto B67;
         UnresolvedCall();
         CallConstructor<UnityEngine.AI.NavMeshPath>(/* … */);
         _ = UnityEngine.AI.NavMeshHit.position;
         UnityEngine.AI.NavMesh.CalculatePath(/* … */);
-        if (w0 == 0) goto B21;
+        if (w0 == 0) goto B67;
         if (x20 == 0) goto B41;
         UnresolvedCall();
 
-    B21:
+    B67:
         _ = Mysekai.NPCAvatarPresenter.Position;
         Mysekai.NPCAvatarAITalkDataFactory.HasNPCWithinRange(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B20;
@@ -2340,7 +2344,7 @@ class NPCAvatarAITalkDataFactory
 
     B62:
 
-    B63:
+    B43:
         _ = Mysekai.NPCAvatarPresenter.Position;
         Mysekai.NPCAvatarAITalkDataFactory.HasNPCWithinRange(/* … */);
         if (w0 == 0) goto B41;
@@ -2351,7 +2355,7 @@ class NPCAvatarAITalkDataFactory
         Mysekai.NPCAvatarAITalkDataFactory.HasNPCWithinRange(/* … */);
         if (w0 == 0) goto B41;
         // cmp x22, x8
-        if (ArmCondition.LT) goto B63;
+        if (ArmCondition.LT) goto B43;
 
     B47:
         return Result();

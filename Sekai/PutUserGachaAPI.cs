@@ -71,13 +71,13 @@ class PutUserGachaAPI
         UnresolvedCall();
 
     B15:
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B79;
         UnresolvedCall();
 
-    B17:
+    B79:
         CP.LogUtility.LogError(/* … */);
         UnresolvedCall();
-        CallConstructor<UserGachaRequest>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B71;
 

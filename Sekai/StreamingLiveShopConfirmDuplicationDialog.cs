@@ -11,9 +11,11 @@ class StreamingLiveShopConfirmDuplicationDialog
     private void AdjustSize(int itemCount)
     {
         // cmp w1, #2
-        if (ArmCondition.GE) goto B14;
+        if (ArmCondition.GE) goto B19;
+        if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
-        DialogSetting.SetSize(/* … */);
+        // cmp w8, #0
+        DialogSizeFitter.Setup(/* … */);
         if (x20 == 0) goto B11;
         _ = UnityEngine.RectTransform.sizeDelta;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
@@ -21,9 +23,11 @@ class StreamingLiveShopConfirmDuplicationDialog
         if (x0 == 0) goto B11;
         TailCall(UnityEngine.RectOffset.set_top);
 
-    B14:
+    B19:
+        if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
-        DialogSetting.SetSize(/* … */);
+        // cmp w8, #0
+        DialogSizeFitter.Setup(/* … */);
         if (x19 == 0) goto B11;
         _ = UnityEngine.RectTransform.sizeDelta;
         TailCall(UnityEngine.RectTransform.set_sizeDelta);

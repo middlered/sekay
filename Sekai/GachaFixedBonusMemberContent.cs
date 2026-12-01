@@ -10,11 +10,10 @@ class GachaFixedBonusMemberContent
 
     protected override UniTask CaseNormalGacha()
     {
-        // Async MoveNext: 1000 bytes, 61 blocks, 25 conditional branches.
-        // Async call: Sekai.GachaMemberContent.Create x1
+        // Async MoveNext: 1124 bytes, 63 blocks, 26 conditional branches.
         // Async call: Sekai.GachaMemberContent.CreateWordCell x1
         // Async call: Sekai.GachaUtility.GetFixedRarityRate x1
-        // Generated implementations: 2, 1012 bytes total.
+        // Generated implementations: 2, 1136 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

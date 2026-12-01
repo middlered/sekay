@@ -123,19 +123,16 @@ class ExpReward
 
     public UniTask PlayStartAnimation(CancellationToken token)
     {
-        // Async MoveNext: 1544 bytes, 93 blocks, 35 conditional branches.
+        // Async MoveNext: 1844 bytes, 97 blocks, 36 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Cysharp.Threading.Tasks.UniTask<__Il2CppFullySharedGenericType>.op_Implicit x1
         // Async call: Sekai.Extensions.AnimatorExtensions.GetAnimationClipLength x1
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
-        // Async call: Sekai.Result.DeckCardExpCell.PlayExpGaugeAnimation x1
-        // Async call: Sekai.Result.ExpReward.PlayBondGaugeAnimationAsync x1
+        // Async call: Sekai.Result.ResultScreenBase.SetActive x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: UnityEngine.Component.get_gameObject x1
-        // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1556 bytes total.
+        // Generated implementations: 2, 1856 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -151,7 +148,7 @@ class ExpReward
     public void SetData(ExpReward.Data data)
     {
         // Generated implementations: 4, 1076 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B133;
+        if ((w8 & (1UL << 0)) != 0) goto B145;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -171,9 +168,9 @@ class ExpReward
         UnresolvedCall();
         UnresolvedCall();
 
-    B133:
+    B145:
         UnresolvedCall();
-        CallConstructor<Result.ExpReward.<>c__DisplayClass25_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B130;
         UnresolvedCall();
         UnresolvedCall();
@@ -341,7 +338,7 @@ class ExpReward
         if (x24 == 0) goto B128;
         if (x8 == 0) goto B130;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B144;
+        if ((w0 & (1UL << 0)) == 0) goto B147;
         BondsUtility.GetUserBond(/* … */);
         if (x0 == 0) goto B96;
         System.Int32.ToString(/* … */);
@@ -353,9 +350,9 @@ class ExpReward
         if (x0 == 0) goto B130;
         goto B100;
 
-    B144:
+    B147:
         UnresolvedCall();
-        CallConstructor<Result.ExpReward.<>c__DisplayClass25_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x8 == 0) goto B130;
         if (x10 == 0) goto B130;
         // cmp w8, #1

@@ -81,20 +81,27 @@ class LiveSettingData
 
     public static void SaveToStorage(LiveSettingData data)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
-        if (w8 == 0) goto B4;
-
-    B2:
-        TailCall(Sekai.PersistentDataUtility.Save<__Il2CppFullySharedGenericType>);
-
-    B3:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B4:
         UnresolvedCall();
-        TailCall(Sekai.PersistentDataUtility.Save<__Il2CppFullySharedGenericType>);
+
+    B7:
+        if (w8 == 0) goto B10;
+        PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B11;
+
+    B9:
+        TailCall(Sekai.SUS.Converter.InvalidateLiveSettingCache);
+
+    B10:
+        UnresolvedCall();
+        PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B9;
+
+    B11:
+        UnresolvedCall();
+        TailCall(Sekai.SUS.Converter.InvalidateLiveSettingCache);
     }
 
     public void SetNoteShowRate(float optionValue)
@@ -203,6 +210,11 @@ class LiveSettingData
     }
 
     public MVQualityType get_QualityType()
+    {
+        return Result();
+    }
+
+    public int get_ScoreSelectType()
     {
         return Result();
     }
@@ -363,6 +375,11 @@ class LiveSettingData
     }
 
     public void set_QualityType(MVQualityType value)
+    {
+        return;
+    }
+
+    public void set_ScoreSelectType(int value)
     {
         return;
     }

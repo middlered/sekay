@@ -5,12 +5,12 @@ class ScreenLayerBlockList
 {
     public ScreenLayerBlockList()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.ScreenLayer..ctor);
     }
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        return;
+        TailCall(Sekai.ScreenLayer.ScreenBootDone);
     }
 
     protected override void OnExitScene()
@@ -137,10 +137,9 @@ class ScreenLayerBlockList
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B9;
+        if (x19 == 0) goto B15;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -157,7 +156,7 @@ class ScreenLayerBlockList
         if (x0 == 0) goto B10;
         TailCall(Sekai.ScreenManager.ShowBackground);
 
-    B9:
+    B15:
         return;
 
     B10:
@@ -171,7 +170,7 @@ class ScreenLayerBlockList
 
     public override void OnWillExit()
     {
-        return;
+        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
     }
 
 }

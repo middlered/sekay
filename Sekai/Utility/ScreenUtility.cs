@@ -217,37 +217,52 @@ class ScreenUtility
         UnresolvedCall();
     }
 
-    public static void ToMusicShop()
+    public static void ToMusicShop(int targetMusicId = 0)
     {
         // Generated implementations: 2, 288 bytes total.
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B2:
-        _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
-        goto B32;
+    B49:
+        if (w20 == 0) goto B62;
+        UnresolvedCall();
+        CallConstructor<ScreenLayerMusicShop.BootArg>(/* … */);
+        if (w8 != 0) goto B52;
 
-    B4:
+    B51:
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
 
-    B5:
-        UnresolvedCall();
+    B52:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B32;
+        ScreenManager.IsInstantiatedScreen(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B58;
+        if (w8 != 0) goto B56;
+        UnresolvedCall();
 
-    B6:
+    B56:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B32;
+        ScreenManager.PreloadUIScreen(/* … */);
+
+    B58:
+        if (w8 != 0) goto B60;
+        UnresolvedCall();
+
+    B60:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B32;
         ScreenManager.PushUIScreen(/* … */);
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B32;
@@ -258,6 +273,10 @@ class ScreenUtility
 
     B9:
         return;
+
+    B62:
+        if (w8 != 0) goto B52;
+        goto B51;
 
     B10:
         UnresolvedCall();

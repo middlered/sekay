@@ -5,7 +5,7 @@ class SekaiManaClip
 {
     static SekaiManaClip()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -17,7 +17,7 @@ class SekaiManaClip
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnityEngine.Shader.PropertyToID(/* … */);
         UnityEngine.Shader.PropertyToID(/* … */);
         UnityEngine.Shader.PropertyToID(/* … */);
@@ -47,9 +47,11 @@ class SekaiManaClip
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
-        if (x21 == 0) goto B19;
+        if (x21 == 0) goto B21;
         if (x9 == 0) goto B7;
 
     B5:
@@ -62,6 +64,13 @@ class SekaiManaClip
         CallIndirect(x8);
         if (x22 != 0) goto B10;
         goto B19;
+
+    B21:
+        if (w8 != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        TailCall(UnityEngine.Debug.LogWarning);
 
     B9:
         CallIndirect(x8);
@@ -113,17 +122,16 @@ class SekaiManaClip
 
     public string GetFilePath()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         System.String.IsNullOrEmpty(/* … */);
-        if (w0 == 0) goto B4;
-        return Result();
-
-    B4:
-        if (x19 == 0) goto B12;
+        if (w0 != 0) goto B17;
+        if (x19 == 0) goto B15;
         if (x9 == 0) goto B9;
 
     B7:
@@ -135,28 +143,34 @@ class SekaiManaClip
         UnresolvedCall();
         goto B11;
 
+    B15:
+        if (w8 != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        UnityEngine.Debug.LogWarning(/* … */);
+
+    B17:
+        return Result();
+
     B10:
 
     B11:
         TailJumpIndirect(x4);
-
-    B12:
-        UnresolvedCall();
     }
 
     public string GetFilePathSecond()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         System.String.IsNullOrEmpty(/* … */);
-        if (w0 == 0) goto B4;
-        return Result();
-
-    B4:
-        if (x19 == 0) goto B12;
+        if (w0 != 0) goto B17;
+        if (x19 == 0) goto B15;
         if (x9 == 0) goto B9;
 
     B7:
@@ -168,36 +182,56 @@ class SekaiManaClip
         UnresolvedCall();
         goto B11;
 
+    B15:
+        if (w8 != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        UnityEngine.Debug.LogWarning(/* … */);
+
+    B17:
+        return Result();
+
     B10:
 
     B11:
         TailJumpIndirect(x4);
-
-    B12:
-        UnresolvedCall();
     }
 
     public int GetSeekFrame(double seekTimeSec, bool loop)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B2:
-        if ((w19 & (1UL << 0)) == 0) goto B5;
-        // fcmp d0, d1
-        if (ArmCondition.LT) goto B13;
-        UnresolvedCall();
-        goto B13;
-
-    B5:
-        if (w8 != 0) goto B12;
+    B14:
+        // fcmp d8, #0.0
+        if (ArmCondition.PL) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B12:
+    B17:
+        if (w8 != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        return Result();
+
+    B20:
+        if ((w19 & (1UL << 0)) == 0) goto B23;
+        // fcmp d8, d1
+        if (ArmCondition.LT) goto B26;
+        UnresolvedCall();
+        goto B26;
+
+    B23:
+        if (w8 != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
         System.Math.Min(/* … */);
 
-    B13:
-        // fcmp d0, d1
+    B26:
+        // fcmp d8, d0
         return Result();
     }
 
@@ -268,9 +302,11 @@ class SekaiManaClip
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B9;
+        if (x19 == 0) goto B11;
         if (x9 == 0) goto B7;
 
     B5:
@@ -282,11 +318,15 @@ class SekaiManaClip
         UnresolvedCall();
         TailJumpIndirect(x3);
 
+    B11:
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        TailCall(UnityEngine.Debug.LogWarning);
+
     B8:
         TailJumpIndirect(x3);
-
-    B9:
-        UnresolvedCall();
     }
 
     public void ReplaceMovieInfo(MovieInfo movieInfo)
@@ -295,7 +335,7 @@ class SekaiManaClip
         if ((w8 & (1UL << 0)) == 0) goto B5;
 
     B2:
-        if (x20 != 0) goto B6;
+        if (x20 != 0) goto B9;
 
     B3:
         return;
@@ -310,7 +350,7 @@ class SekaiManaClip
         UnresolvedCall();
         if (x20 == 0) goto B3;
 
-    B6:
+    B9:
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         UnresolvedCall();
         System.Nullable<__Il2CppFullySharedGenericStructType>.Equals(/* … */);
@@ -321,6 +361,20 @@ class SekaiManaClip
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         return;
+    }
+
+    private int RoundNegativeSeekFrame(double seekFrame)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        // fcmp d0, d1
+        return Result();
     }
 
     public void SetResolver(IManaResolver resolver)
@@ -410,18 +464,9 @@ class SekaiManaClip
 
     B10:
         if (x8 == 0) goto B71;
-        if ((w9 & (1UL << 0)) == 0) goto B16;
-        if (w8 != 0) goto B73;
+        // cmp w8, #0
+        if (w9 != 0) goto B75;
         UnresolvedCall();
-
-    B73:
-        goto B75;
-
-    B16:
-        if (w8 != 0) goto B74;
-        UnresolvedCall();
-
-    B74:
 
     B75:
         if (x24 == 0) goto B71;
@@ -551,6 +596,23 @@ class SekaiManaClip
         return Result();
     }
 
+    public static float get_DebugMovieStartTimeOffset()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return Result();
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return Result();
+    }
+
     public double get_FrameRate()
     {
         return Result();
@@ -584,6 +646,23 @@ class SekaiManaClip
     {
         // fcmp d0, #0.0
         return Result();
+    }
+
+    public static void set_DebugMovieStartTimeOffset(float value)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return;
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return;
     }
 
     private void set_Resolver(IManaResolver value)

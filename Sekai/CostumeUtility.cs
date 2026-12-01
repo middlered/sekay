@@ -39,7 +39,7 @@ class CostumeUtility
     public static MasterCostume3D GetAvailableHeadCostume3D(int characterId, UnitType partType, int hairCostume3dId)
     {
         // Generated implementations: 3, 404 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -52,9 +52,9 @@ class CostumeUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
-        CallConstructor<CostumeUtility.<>c__DisplayClass22_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B13;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B13;
@@ -282,7 +282,7 @@ class CostumeUtility
     public static List<MasterCostume3D> GetEnableCostume3DList(int gameCharacterId, UnitType partType)
     {
         // Generated implementations: 3, 172 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B84;
+        if ((w8 & (1UL << 0)) != 0) goto B103;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -304,9 +304,9 @@ class CostumeUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B84:
+    B103:
         UnresolvedCall();
-        CallConstructor<CostumeUtility.<>c__DisplayClass13_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (w8 != 0) goto B4;
@@ -514,7 +514,7 @@ class CostumeUtility
 
     public static ValueTuple<CostumeReleaseConditionType, string> GetReleaseCondition(MasterCostume3DDataModel targetCostume)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -526,9 +526,9 @@ class CostumeUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B22:
+    B23:
         UnresolvedCall();
-        CallConstructor<CostumeUtility.<>c__DisplayClass5_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B21;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;

@@ -31,7 +31,7 @@ class MasterBillingShopTabChildrenModel
 
     public bool IsPublished(long currentTime, bool isLiveMissionInSession)
     {
-        // Generated implementations: 1, 152 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

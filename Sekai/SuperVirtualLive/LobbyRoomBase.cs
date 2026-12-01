@@ -5,18 +5,7 @@ class LobbyRoomBase
 {
     public LobbyRoomBase()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B8:
-        UnresolvedCall();
-        if (w8 == 0) goto B10;
-        TailCall(CP.Realtime.Room..ctor);
-
-    B10:
-        UnresolvedCall();
-        TailCall(CP.Realtime.Room..ctor);
+        TailCall(Sekai.SuperVirtualLive.RoomBase..ctor);
     }
 
     public void ChangeLobbyStatus(PlayerPropertyConst.LobbyStatus status)
@@ -39,7 +28,7 @@ class LobbyRoomBase
 
     public override void Initialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -48,10 +37,10 @@ class LobbyRoomBase
         UnresolvedCall();
         UnresolvedCall();
 
-    B4:
+    B5:
         SuperVirtualLive.RoomBase.Initialize(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<SuperVirtualLive.LobbyChatData>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<SuperVirtualLive.LobbyBallCollisionData>(/* … */);
@@ -223,30 +212,24 @@ class LobbyRoomBase
 
     protected override void OnNetworkObjectDestroy(NetworkObject nobj)
     {
-        if (x8 == 0) goto B6;
-        CallIndirect(x9);
-
-    B6:
+        SuperVirtualLive.RoomBase.OnNetworkObjectDestroy(/* … */);
         return;
     }
 
     protected override void OnNetworkObjectInstantiated(NetworkObject nobj, GameObject go)
     {
-        if (x8 == 0) goto B6;
-        CallIndirect(x9);
-
-    B6:
+        SuperVirtualLive.RoomBase.OnNetworkObjectInstantiated(/* … */);
         return;
     }
 
     protected override void OnPlayerPropertyChanged(Player target, HashSet<string> changeProps)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         SuperVirtualLive.RoomBase.OnPlayerPropertyChanged(/* … */);
         if (x21 == 0) goto B9;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
@@ -266,22 +249,12 @@ class LobbyRoomBase
 
     protected override void OnRoomPropertyChanged(HashSet<string> changeProps)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B8:
-        if (x19 == 0) goto B10;
-        TailCall(System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains);
-
-    B10:
-        UnresolvedCall();
+        TailCall(Sekai.SuperVirtualLive.RoomBase.OnRoomPropertyChanged);
     }
 
     protected override void OnRoomSyncComplete()
     {
-        UnresolvedCall();
-        SuperVirtualLive.RoomBase.SetupMasterData(/* … */);
+        SuperVirtualLive.RoomBase.OnRoomSyncComplete(/* … */);
         // cmp w8, #1
         if (ArmCondition.NE) goto B2;
 
@@ -291,41 +264,24 @@ class LobbyRoomBase
 
     protected override void OnRoomSyncError()
     {
+        SuperVirtualLive.RoomBase.OnRoomSyncError(/* … */);
         // cmp w8, #1
-        if (ArmCondition.NE) goto B6;
+        if (ArmCondition.NE) goto B8;
 
-    B6:
+    B8:
         return;
     }
 
     protected override void OnSwitchMasterClient(Player masterClient)
     {
-        CP.Realtime.Room.OnSwitchMasterClient(/* … */);
-        if (x8 == 0) goto B17;
-        CallIndirect(x9);
+        SuperVirtualLive.RoomBase.OnSwitchMasterClient(/* … */);
+        _ = SuperVirtualLive.RoomBase.MyPlayerIsPurePrivateRoomMember;
+        if (w0 == 0) goto B28;
+        if (x8 == 0) goto B28;
+        TailJumpIndirect(x3);
 
-    B17:
-        _ = CP.Realtime.Room.MyPlayer;
-        if ((w8 & (1UL << 0)) != 0) goto B19;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B19:
-        if (x21 == 0) goto B24;
-        if (x0 == 0) goto B25;
-        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B24;
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B24;
-        if (x8 == 0) goto B24;
-        CallIndirect(x9);
-
-    B24:
+    B28:
         return;
-
-    B25:
-        UnresolvedCall();
     }
 
     public void PublishRoom()
@@ -344,10 +300,7 @@ class LobbyRoomBase
         CP.Realtime.SyncProperty.PackToObject(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B18;
-        if (x8 != 0) goto B23;
-        if (x8 == 0) goto B18;
-
-    B23:
+        SuperVirtualLive.RoomBase.GetScheduleId(/* … */);
         CP.BinarySerializer.Serialize<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B18;
         // cmp w8, #3
@@ -431,7 +384,7 @@ class LobbyRoomBase
 
     public UniTask<bool> StartVirtualLiveLobby()
     {
-        // Async MoveNext: 932 bytes, 51 blocks, 15 conditional branches.
+        // Async MoveNext: 940 bytes, 51 blocks, 15 conditional branches.
         // Async call: CP.Realtime.Room.SendPlayerProperty x1
         // Async call: CP.Realtime.Room.get_MyPlayer x1
         // Async call: CP.Realtime.SyncProperty.AddSendData x2
@@ -440,7 +393,7 @@ class LobbyRoomBase
         // Async call: Sekai.SuperVirtualLive.RoomBase.ClearAvatarProperties x1
         // Async call: Sekai.VirtualLiveUtility.GetRoomSyncType x1
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 2, 1024 bytes total.
+        // Generated implementations: 2, 1032 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

@@ -242,28 +242,36 @@ class APICore<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>
 
     public IEnumerator SendRequest(MonoBehaviour parentObj, bool isUnarchive)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<APICore.<SendRequest>d__35<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x22 == 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B6:
+        UnresolvedCall();
     }
 
     public IEnumerator SendStubRequest(MonoBehaviour parentObj)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<APICore.<SendStubRequest>d__37<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x21 == 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B6:
+        UnresolvedCall();
     }
 
     public void SetCertificateHandler(CertificateHandler certificateHandler)

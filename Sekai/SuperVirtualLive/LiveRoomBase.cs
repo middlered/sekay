@@ -5,31 +5,12 @@ class LiveRoomBase
 {
     public LiveRoomBase()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B8:
-        UnresolvedCall();
-        if (w8 == 0) goto B10;
-        TailCall(CP.Realtime.Room..ctor);
-
-    B10:
-        UnresolvedCall();
-        TailCall(CP.Realtime.Room..ctor);
+        TailCall(Sekai.SuperVirtualLive.RoomBase..ctor);
     }
 
     public override void ClearCallbacks()
     {
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        SuperVirtualLive.RoomBase.ClearCallbacks(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -98,34 +79,14 @@ class LiveRoomBase
     public bool FinishVirtualLive()
     {
         _ = CP.Realtime.Room.MyPlayer;
-        if ((w8 & (1UL << 0)) != 0) goto B17;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B17:
-        if (x20 == 0) goto B20;
-        if (x0 == 0) goto B25;
-        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
-        Multiplay.MultiplayUtility.IsFlagValid(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B24;
-
-    B20:
-        if ((w8 & (1UL << 0)) != 0) goto B22;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B22:
-        if (x0 == 0) goto B25;
-        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
-        Multiplay.MultiplayUtility.IsFlagValid(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B24;
+        SuperVirtualLive.RoomBase.CheckPlayerFlag(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B28;
+        SuperVirtualLive.RoomBase.CheckRoomFlag(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B28;
         SuperVirtualLive.RoomBase.UpdateRoomFlag(/* … */);
 
-    B24:
+    B28:
         return Result();
-
-    B25:
-        UnresolvedCall();
     }
 
     protected Nullable<VirtualLiveScheduleStatus> GetUserScheduleStatus()
@@ -194,7 +155,7 @@ class LiveRoomBase
 
     public override void Initialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -205,7 +166,7 @@ class LiveRoomBase
         UnresolvedCall();
         UnresolvedCall();
 
-    B4:
+    B5:
         SuperVirtualLive.RoomBase.Initialize(/* … */);
         UnresolvedCall();
         CallConstructor<SuperVirtualLive.LiveItemData>(/* … */);
@@ -340,10 +301,10 @@ class LiveRoomBase
 
     protected override void OnLeavePlayer(string userId)
     {
-        if (x9 == 0) goto B6;
+        if (x9 == 0) goto B7;
         CallIndirect(x10);
 
-    B6:
+    B7:
         TailCall(Sekai.SuperVirtualLive.RoomBase.OnLeavePlayer);
     }
 
@@ -493,32 +454,26 @@ class LiveRoomBase
 
     protected override void OnNetworkObjectDestroy(NetworkObject nobj)
     {
-        if (x8 == 0) goto B6;
-        CallIndirect(x9);
-
-    B6:
+        SuperVirtualLive.RoomBase.OnNetworkObjectDestroy(/* … */);
         return;
     }
 
     protected override void OnNetworkObjectInstantiated(NetworkObject nobj, GameObject go)
     {
-        if (x8 == 0) goto B6;
-        CallIndirect(x9);
-
-    B6:
+        SuperVirtualLive.RoomBase.OnNetworkObjectInstantiated(/* … */);
         return;
     }
 
     protected override void OnPlayerPropertyChanged(Player target, HashSet<string> changeProps)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
+    B26:
         SuperVirtualLive.RoomBase.OnPlayerPropertyChanged(/* … */);
         if (x21 == 0) goto B23;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
@@ -567,36 +522,22 @@ class LiveRoomBase
 
     protected override void OnRoomPropertyChanged(HashSet<string> changeProps)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B8:
-        if (x19 == 0) goto B10;
-        TailCall(System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains);
-
-    B10:
-        UnresolvedCall();
+        TailCall(Sekai.SuperVirtualLive.RoomBase.OnRoomPropertyChanged);
     }
 
     protected override void OnRoomSyncComplete()
     {
-        UnresolvedCall();
-        TailCall(Sekai.SuperVirtualLive.RoomBase.SetupMasterData);
+        TailCall(Sekai.SuperVirtualLive.RoomBase.OnRoomSyncComplete);
     }
 
     protected override void OnRoomSyncError()
     {
-        return;
+        TailCall(Sekai.SuperVirtualLive.RoomBase.OnRoomSyncError);
     }
 
     protected override void OnSwitchMasterClient(Player masterClient)
     {
-        CP.Realtime.Room.OnSwitchMasterClient(/* … */);
-        if (x8 == 0) goto B8;
-        CallIndirect(x9);
-
-    B8:
+        SuperVirtualLive.RoomBase.OnSwitchMasterClient(/* … */);
         if (x8 == 0) goto B4;
         TailJumpIndirect(x2);
 
@@ -734,7 +675,7 @@ class LiveRoomBase
     B24:
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.NE) goto B28;
+        if (ArmCondition.NE) goto B36;
         if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
@@ -754,29 +695,15 @@ class LiveRoomBase
 
     B12:
         UnresolvedCall();
-        if (w20 != 0) goto B28;
-        if ((w8 & (1UL << 0)) == 0) goto B28;
+        if (w20 != 0) goto B36;
+        if ((w8 & (1UL << 0)) == 0) goto B36;
         SuperVirtualLive.RoomBase.UpdatePlayerFlag(/* … */);
         return Result();
 
-    B28:
+    B36:
         _ = CP.Realtime.Room.MyPlayer;
-        if ((w8 & (1UL << 0)) != 0) goto B30;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B30:
-        if (x19 == 0) goto B33;
-        if (x0 == 0) goto B34;
-        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
-        Multiplay.MultiplayUtility.IsFlagValid(/* … */);
+        SuperVirtualLive.RoomBase.CheckPlayerFlag(/* … */);
         return Result();
-
-    B33:
-        return Result();
-
-    B34:
-        UnresolvedCall();
     }
 
     public long get_LiveElapsedTime()

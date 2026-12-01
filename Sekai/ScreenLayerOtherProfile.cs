@@ -5,12 +5,28 @@ class ScreenLayerOtherProfile
 {
     public ScreenLayerOtherProfile()
     {
+        TailCall(Sekai.ScreenLayer..ctor);
+    }
+
+    private bool IsHideMenuButton()
+    {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B6;
+        // cmp w8, #7
+        if (ArmCondition.NE) goto B5;
+        return Result();
+
+    B5:
+        // cmp w8, #0
+        // ccmp w8, #9, #4, ne
+        return Result();
+
+    B6:
         UnresolvedCall();
-        TailCall(Sekai.ScreenLayer..ctor);
     }
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
@@ -86,7 +102,7 @@ class ScreenLayerOtherProfile
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B22;
         if (w8 == 0) goto B5;
 
     B2:
@@ -94,9 +110,7 @@ class ScreenLayerOtherProfile
         if (x0 != 0) goto B6;
         goto B21;
 
-    B4:
-        UnresolvedCall();
-        UnresolvedCall();
+    B22:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -109,7 +123,7 @@ class ScreenLayerOtherProfile
 
     B6:
         ScreenManager.IsExistInScreenMap(/* … */);
-        if (w0 == 0) goto B16;
+        if (w0 == 0) goto B23;
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
@@ -120,30 +134,38 @@ class ScreenLayerOtherProfile
         if (w8 == 0) goto B13;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B14;
-        goto B16;
 
-    B13:
+    B23:
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+
+    B24:
         UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B16;
 
-    B14:
-        if (x20 == 0) goto B21;
-        SuperVirtualLive.ScreenLayerSuperVirtualLiveLobbyHeader.set_EnableScreenShot(/* … */);
-
-    B16:
-        System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B19;
+    B25:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B21;
         // cmp w8, #7
-        if (ArmCondition.NE) goto B20;
+        if (ArmCondition.EQ) goto B19;
+        // cmp w8, #9
+        if (ArmCondition.EQ) goto B19;
+        if (w8 != 0) goto B20;
 
     B19:
         HeaderUtility.HideMenuButton(/* … */);
 
     B20:
         TailCall(Sekai.ScreenLayerOtherProfileBase.OnInitComponent);
+
+    B13:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B23;
+
+    B14:
+        if (x20 == 0) goto B21;
+        SuperVirtualLive.ScreenLayerSuperVirtualLiveLobbyHeader.set_EnableScreenShot(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+        goto B25;
 
     B21:
         UnresolvedCall();

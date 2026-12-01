@@ -56,7 +56,8 @@ class MultiLiveMemberScoreDetailDialogPlayerCell
         CallIndirect(x9);
         if (x0 == 0) goto B57;
         System.String.ToUpper(/* … */);
-        if (x0 == 0) goto B57;
+        CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
+        if (x24 == 0) goto B57;
         UIPartsMultiLiveDifficulty.SetViewDifficulty(/* … */);
         // cmp w8, #1
         if (ArmCondition.NE) goto B61;

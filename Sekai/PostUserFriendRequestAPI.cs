@@ -3,9 +3,10 @@ namespace Sekai;
 
 class PostUserFriendRequestAPI
 {
-    public PostUserFriendRequestAPI(long opponentUserId, string message, string sentLocation)
+    public PostUserFriendRequestAPI(long opponentUserId, string message, FriendRequestSentLocation sentLocation)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -27,8 +28,10 @@ class PostUserFriendRequestAPI
         UnresolvedCall();
         if (x0 == 0) goto B9;
         UnresolvedCall();
-        if (x0 == 0) goto B9;
-        TailCall(Unresolved);
+        System.Enum.ToString(/* … */);
+        if (x20 == 0) goto B9;
+        UnresolvedCall();
+        return Result();
 
     B9:
         UnresolvedCall();

@@ -100,6 +100,32 @@ class SceneTransitionBlank
         UnresolvedCall();
     }
 
+    private UniTask CleanUpMemoryAsync()
+    {
+        // Async MoveNext: 2088 bytes, 127 blocks, 53 conditional branches.
+        // Async call: CP.ExpandableCacheBase.CleanupAll x1
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x6
+        // Async call: Cysharp.Threading.Tasks.UnityAsyncExtensions.ToUniTask x1
+        // Async call: Sekai.AssetBundleManager.CleanUpMemory x1
+        // Async call: Sekai.AssetManager.ClearBundleElementCacheAll x1
+        // Async call: Sekai.AssetManager.ForceDisposeAll x1
+        // Async call: Sekai.Core.Rendering.RenderConfig.DestroySekaiRenderers x1
+        // Async call: Sekai.MasterDataManager.DisposeSnippetCache x1
+        // Async call: Sekai.SoundManager.ClearUnloadIgnoreSoundBundle x1
+        // Async call: Sekai.SoundManager.UnloadSoundBundleAll x1
+        // Async call: UnityEngine.Resources.UnloadUnusedAssets x1
+        // Generated implementations: 2, 2100 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     private void ForceGC()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -115,6 +141,23 @@ class SceneTransitionBlank
         TailCall(System.GC.Collect);
     }
 
+    private UniTask ForceGCAsync()
+    {
+        // Async MoveNext: 1080 bytes, 58 blocks, 25 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.RunOnThreadPool x1
+        // Async call: System.Action..ctor x1
+        // Async call: System.GC.Collect x2
+        // Generated implementations: 2, 1092 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     protected override void Start()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -123,44 +166,71 @@ class SceneTransitionBlank
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B21;
-        // cmp w8, #3
-        if (ArmCondition.LE) goto B27;
-        // cmp w8, #6
-        if (ArmCondition.GT) goto B30;
         // cmp w8, #4
-        if (ArmCondition.EQ) goto B16;
-        // cmp w8, #5
-        if (ArmCondition.EQ) goto B9;
-        goto B13;
-
-    B27:
-        if (w8 == 0) goto B11;
+        if (ArmCondition.GT) goto B36;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B18;
-        // cmp w8, #2
+        if (ArmCondition.GT) goto B40;
+        if (w8 == 0) goto B7;
+        // cmp w8, #1
         if (ArmCondition.NE) goto B13;
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
-        goto B20;
+        goto B50;
 
-    B30:
+    B36:
         // cmp w8, #7
-        if (ArmCondition.EQ) goto B9;
-        // cmp w8, #8
+        if (ArmCondition.GT) goto B44;
+        // cmp w8, #5
+        // ccmp w8, #7, #4, ne
         if (ArmCondition.NE) goto B13;
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
-        goto B20;
+        goto B50;
+
+    B40:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B9;
+        // cmp w8, #4
+        if (ArmCondition.NE) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B50;
+        UnresolvedCall();
+        goto B50;
+
+    B44:
+        // cmp w8, #8
+        if (ArmCondition.EQ) goto B11;
+        // cmp w8, #9
+        if (ArmCondition.NE) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B48;
+        UnresolvedCall();
+
+    B48:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        return;
+
+    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B50;
+        UnresolvedCall();
+        goto B50;
 
     B9:
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
-        goto B20;
+        goto B50;
 
     B11:
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
-        goto B20;
+
+    B50:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
 
     B13:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -168,21 +238,6 @@ class SceneTransitionBlank
         if (x0 == 0) goto B21;
         if (x19 == 0) goto B21;
         TailCall(Sekai.SceneManager.RequestScene);
-
-    B16:
-        if ((w8 & (1UL << 0)) != 0) goto B20;
-        UnresolvedCall();
-        goto B20;
-
-    B18:
-        if ((w8 & (1UL << 0)) != 0) goto B20;
-        UnresolvedCall();
-
-    B20:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
 
     B21:
         UnresolvedCall();
@@ -197,6 +252,23 @@ class SceneTransitionBlank
     B2:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        return Result();
+    }
+
+    private UniTask ToMusicScoreMaker()
+    {
+        // Async MoveNext: 1140 bytes, 66 blocks, 27 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
+        // Async call: Sekai.SceneManager.RequestScene x1
+        // Generated implementations: 2, 1152 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         return Result();
     }

@@ -287,7 +287,7 @@ class LiveNoteSettingDialog
 
     private UniTask SetupCoroutine()
     {
-        // Async MoveNext: 1836 bytes, 96 blocks, 31 conditional branches.
+        // Async MoveNext: 2136 bytes, 122 blocks, 39 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x3
         // Async call: DG.Tweening.ShortcutExtensions46.DOColor x1
@@ -301,10 +301,14 @@ class LiveNoteSettingDialog
         // Async call: Sekai.SoundManager.LoadSoundBundle x1
         // Async call: Sekai.SoundManager.Pause x1
         // Async call: System.GC.Collect x1
-        // Async call: UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType> x1
-        // Async call: UnityEngine.Component.get_gameObject x1
+        // Async call: UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType> x2
+        // Async call: UnityEngine.Component.GetComponentInParent<__Il2CppFullySharedGenericType> x1
+        // Async call: UnityEngine.Component.get_gameObject x2
+        // Async call: UnityEngine.GameObject.AddComponent<object> x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 3, 1896 bytes total.
+        // Async call: UnityEngine.Object.op_Equality x2
+        // Async call: UnityEngine.Object.op_Inequality x1
+        // Generated implementations: 3, 2196 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

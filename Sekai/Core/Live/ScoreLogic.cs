@@ -250,9 +250,14 @@ class ScoreLogic
         UnresolvedCall();
 
     B46:
-        if (w20 == 0) goto B48;
+        if (w20 == 0) goto B67;
 
     B47:
+
+    B67:
+        if (x8 == 0) goto B64;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B48;
 
     B48:
 
@@ -277,7 +282,7 @@ class ScoreLogic
         UnresolvedCall();
         UnresolvedCall();
         if (w20 != 0) goto B47;
-        goto B48;
+        goto B67;
     }
 
     public virtual void CalculateScore(INote note, bool dropOut = false)
@@ -322,7 +327,7 @@ class ScoreLogic
 
     public virtual void Damage(INote noteInfo)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B111;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -334,7 +339,7 @@ class ScoreLogic
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B111:
         if (x20 == 0) goto B98;
         if (x9 == 0) goto B7;
 
@@ -475,15 +480,65 @@ class ScoreLogic
     B105:
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.NE) goto B106;
+        if (ArmCondition.NE) goto B122;
         if (x9 == 0) goto B62;
 
     B60:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B65;
+        if (ArmCondition.EQ) goto B112;
         if (ArmCondition.NE) goto B60;
 
     B62:
+        UnresolvedCall();
+        goto B113;
+
+    B112:
+
+    B113:
+        CallIndirect(x9);
+        if (x9 == 0) goto B117;
+
+    B115:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B118;
+        if (ArmCondition.NE) goto B115;
+
+    B117:
+        UnresolvedCall();
+        goto B119;
+
+    B118:
+
+    B119:
+        CallIndirect(x8);
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        if (w8 == 0) goto B135;
+        // fcmp s1, s0
+        if (ArmCondition.PL) goto B122;
+
+    B121:
+
+    B122:
+        if (x8 == 0) goto B126;
+        if (x8 == 0) goto B126;
+        if (x8 == 0) goto B126;
+
+    B126:
+        if ((w8 & (1UL << 0)) != 0) goto B128;
+        UnresolvedCall();
+
+    B128:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B106;
+        if (x9 == 0) goto B133;
+
+    B131:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B65;
+        if (ArmCondition.NE) goto B131;
+
+    B133:
         UnresolvedCall();
         goto B107;
 
@@ -491,6 +546,12 @@ class ScoreLogic
         // cmp w21, #1
         if (ArmCondition.GE) goto B102;
         goto B110;
+
+    B135:
+        UnresolvedCall();
+        // fcmp s1, s0
+        if (ArmCondition.MI) goto B121;
+        goto B122;
 
     B65:
 
@@ -505,17 +566,13 @@ class ScoreLogic
 
     B70:
         UnresolvedCall();
-        goto B108;
+        goto B136;
 
     B71:
 
-    B108:
+    B136:
         CallIndirect(x8);
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (w8 != 0) goto B109;
-        UnresolvedCall();
-
-    B109:
         // cmp w21, #1
         if (ArmCondition.LT) goto B110;
         // fcmp s1, s0
@@ -743,9 +800,14 @@ class ScoreLogic
         if (x0 == 0) goto B32;
         MasterDataManager.GetMasterIngameComboScoreFactors(/* … */);
         UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B45;
+        _ = ClientConfig.MusicScoreMaker.ScoreCalculateFactor;
+
+    B45:
         if (x8 == 0) goto B32;
-        if (x9 == 0) goto B32;
-        if (x9 == 0) goto B32;
+        if (x0 == 0) goto B32;
+        _ = LiveMusicData.PlayLevel;
         if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 

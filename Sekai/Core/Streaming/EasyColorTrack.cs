@@ -38,20 +38,27 @@ class EasyColorTrack
     B2:
         if (x23 == 0) goto B13;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B5:
+    B15:
         UnityEngine.Object.FindObjectOfType<object>(/* … */);
-        UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B8;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B6;
+        if (x24 == 0) goto B13;
+        _ = UnityEngine.Component.gameObject;
+        if (w9 != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        UnityEngine.Object.Destroy(/* … */);
+
+    B6:
         UnresolvedCall();
         CallConstructor<UnityEngine.GameObject>(/* … */);
         if (x24 == 0) goto B13;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
-
-    B8:
-        if (x24 == 0) goto B13;
+        if (x0 == 0) goto B13;
         Core.Streaming.EasyColorController.SetUp(/* … */);
         if (w8 != 0) goto B11;
         UnresolvedCall();

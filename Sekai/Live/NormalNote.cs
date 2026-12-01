@@ -3,7 +3,13 @@ namespace Sekai.Live;
 
 class NormalNote
 {
-    public NormalNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, LiveBundleBuildData bundleBuildData, float speedRatio, NoteType type)
+    public NormalNote()
+    {
+        CallConstructor<System.Object>(/* … */);
+        TailJumpIndirect(x3);
+    }
+
+    public NormalNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, float speedRatio, NoteType type, float laneOffset)
     {
         CallConstructor<Live.NoteBase>(/* … */);
         return Result();

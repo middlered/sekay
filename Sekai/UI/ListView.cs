@@ -835,7 +835,7 @@ class ListView
         return;
     }
 
-    public void OnEndDrag(PointerEventData eventData)
+    public virtual void OnEndDrag(PointerEventData eventData)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();

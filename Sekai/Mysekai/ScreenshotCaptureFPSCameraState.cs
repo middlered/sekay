@@ -5,14 +5,11 @@ class ScreenshotCaptureFPSCameraState
 {
     public ScreenshotCaptureFPSCameraState(FieldCamera camera)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B8:
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        _ = ClientConfig.Mysekai.FieldCameraConfigAddDistanceRatio;
-        _ = ClientConfig.Mysekai.FieldCameraConfigMoveLookAtRatio;
+    B10:
+        CallConstructor<Mysekai.FieldCameraStateBase>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
         CallConstructor<Mysekai.FieldCameraModel>(/* … */);
@@ -51,16 +48,16 @@ class ScreenshotCaptureFPSCameraState
     public override void OnDrag(Vector2 pos, Vector2 delta)
     {
         if (x8 == 0) goto B5;
-        if ((w9 & (1UL << 0)) != 0) goto B2;
-        if (x9 == 0) goto B5;
-        // fcmp s0, s2
-        // fcmp s0, #0.0
-        // fcmp s1, s2
-        // fcmp s1, s4
-        if (x8 == 0) goto B5;
-
-    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         return;
+
+    B11:
+        if (x8 == 0) goto B5;
+        // fcmp s1, s2
+        // fcmp s1, #0.0
+        // fcmp s0, s2
+        // fcmp s0, s4
+        TailCall(Sekai.Mysekai.FieldCameraStateBase.SetRotate);
 
     B5:
         UnresolvedCall();
@@ -130,16 +127,7 @@ class ScreenshotCaptureFPSCameraState
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B32;
         Mysekai.Site.SiteObjectManager.ShowAll(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B36;
-        UnresolvedCall();
-
-    B36:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B32;
-        Mysekai.FixtureManager.GetHouseView(/* … */);
-        if (x0 == 0) goto B32;
-        Mysekai.HouseView.ResetHouseDither(/* … */);
-        return;
+        TailCall(Sekai.Mysekai.FieldCameraStateBase.ResetHouseDither);
 
     B28:
         UnresolvedCall();
@@ -188,18 +176,12 @@ class ScreenshotCaptureFPSCameraState
         if (x8 == 0) goto B10;
         if (x8 == 0) goto B10;
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
-        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B10;
+        Mysekai.FieldCamera.UpdateRotation(/* … */);
         if (x0 == 0) goto B10;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B10;
-        UnityEngine.Transform.set_rotation(/* … */);
-        if (x0 == 0) goto B10;
-        _ = UnityEngine.Component.transform;
-        if (x8 == 0) goto B10;
-        if (x0 == 0) goto B10;
-        _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B10;
-        _ = UnityEngine.Transform.forward;
+        _ = Mysekai.FieldCamera.Forward;
         UnityEngine.Quaternion.LookRotation(/* … */);
         if (x20 == 0) goto B10;
         TailCall(UnityEngine.Transform.set_rotation);

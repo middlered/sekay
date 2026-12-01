@@ -95,10 +95,10 @@ class CommonRewardSubWindowDialog
         goto B9;
 
     B37:
-        if ((w8 & (1UL << 0)) == 0) goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B38;
         return;
 
-    B31:
+    B38:
         TailCall(Sekai.DialogBase.Open);
 
     B32:

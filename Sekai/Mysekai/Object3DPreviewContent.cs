@@ -168,8 +168,30 @@ class Object3DPreviewContent
 
     private void SetupPostProcess()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B23:
+        if (x0 == 0) goto B12;
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B27;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B28;
+        goto B2;
+
+    B27:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B2;
+
+    B28:
+        if (x0 == 0) goto B12;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B12;
+        UnityEngine.GameObject.AddComponent<object>(/* … */);
 
     B2:
         if (x0 == 0) goto B12;
@@ -187,8 +209,9 @@ class Object3DPreviewContent
     B17:
         if (x0 == 0) goto B12;
 
-    B18:
-        TailCall(UnityEngine.Transform.set_position);
+    B31:
+        UnityEngine.Transform.set_position(/* … */);
+        return;
 
     B7:
         UnresolvedCall();
@@ -205,7 +228,7 @@ class Object3DPreviewContent
 
     B20:
         UnresolvedCall();
-        if (x19 != 0) goto B18;
+        if (x19 != 0) goto B31;
 
     B12:
         UnresolvedCall();

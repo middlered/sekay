@@ -5,24 +5,49 @@ class CustomInputFieldTextMesh
 {
     public CustomInputFieldTextMesh()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
-        if (w8 == 0) goto B4;
-
-    B2:
-        TailCall(TMPro.TMP_InputField..ctor);
-
-    B3:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        UnresolvedCall();
+
+    B7:
+        UnresolvedCall();
+        if (w8 == 0) goto B4;
+        TailCall(TMPro.TMP_InputField..ctor);
 
     B4:
         UnresolvedCall();
         TailCall(TMPro.TMP_InputField..ctor);
     }
 
+    private void ApplyValidatedTextIfValid(string target)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
+        NGWordChecker.CheckNGWords(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
+
+    B4:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B7;
+
+    B6:
+        return;
+
+    B7:
+        TailCall(Unresolved);
+    }
+
     protected override void Awake()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -37,12 +62,20 @@ class CustomInputFieldTextMesh
         UnresolvedCall();
         CallConstructor<TMPro.TMP_InputField.OnValidateInput>(/* … */);
         System.Delegate.Combine(/* … */);
-        if (x0 == 0) goto B6;
+        if (x0 == 0) goto B11;
         // cmp x9, x1
         if (ArmCondition.NE) goto B7;
 
-    B6:
-        TailCall(TMPro.TMP_InputField.set_onValidateInput);
+    B11:
+        TMPro.TMP_InputField.set_onValidateInput(/* … */);
+        UnresolvedCall();
+        CallConstructor<UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B13;
+        UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.AddListener(/* … */);
+        TailCall(Unresolved);
+
+    B13:
+        UnresolvedCall();
 
     B7:
         UnresolvedCall();
@@ -53,17 +86,27 @@ class CustomInputFieldTextMesh
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
         CallConstructor<TMPro.TMP_InputField.OnValidateInput>(/* … */);
         System.Delegate.Remove(/* … */);
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B7;
         // cmp x9, x1
         if (ArmCondition.NE) goto B5;
 
-    B4:
-        TailCall(TMPro.TMP_InputField.set_onValidateInput);
+    B7:
+        TMPro.TMP_InputField.set_onValidateInput(/* … */);
+        UnresolvedCall();
+        CallConstructor<UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B9;
+        TailCall(UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.RemoveListener);
+
+    B9:
+        UnresolvedCall();
 
     B5:
         UnresolvedCall();
@@ -101,11 +144,19 @@ class CustomInputFieldTextMesh
 
     B2:
         // cmp w8, #1
-        if (ArmCondition.LT) goto B6;
+        if (ArmCondition.LT) goto B17;
         if (x20 == 0) goto B15;
         // cmp w9, w8
-        if (ArmCondition.LE) goto B6;
+        if (ArmCondition.LE) goto B17;
         return;
+
+    B17:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
+        NGWordChecker.CheckNGWords(/* … */);
+        if (w0 == 0) goto B6;
+        TMPro.TMP_InputField.SetTextWithoutNotify(/* … */);
+        TailCall(Sekai.NGWordChecker.ShowNGWordSubWindow);
 
     B6:
         System.String.op_Equality(/* … */);
@@ -275,6 +326,29 @@ class CustomInputFieldTextMesh
 
     B2:
         return;
+    }
+
+    private void OnValueChangedInternal(string currentText)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
+        NGWordChecker.CheckNGWords(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
+
+    B4:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B7;
+
+    B6:
+        return;
+
+    B7:
+        TailCall(Unresolved);
     }
 
     public void SetActive(bool active)

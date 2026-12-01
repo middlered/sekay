@@ -56,7 +56,7 @@ class ReceiveFriendInviteListState
     private void OnApprove(int dataIndex)
     {
         // Generated implementations: 2, 400 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -66,9 +66,9 @@ class ReceiveFriendInviteListState
         UnresolvedCall();
         UnresolvedCall();
 
-    B17:
+    B19:
         UnresolvedCall();
-        CallConstructor<ReceiveFriendInviteListState.<>c__DisplayClass9_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
         if (x0 == 0) goto B14;
@@ -254,14 +254,14 @@ class ReceiveFriendInviteListState
         // cmp w8, #1
         if (ArmCondition.LT) goto B7;
 
-    B17:
+    B18:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         CallConstructor<ReceiveFriendInviteViewData>(/* … */);
         if (x23 == 0) goto B15;
         UnresolvedCall();
         // cmp w22, w8
-        if (ArmCondition.LT) goto B17;
+        if (ArmCondition.LT) goto B18;
 
     B7:
         if (w8 == 0) goto B14;

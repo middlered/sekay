@@ -3,26 +3,27 @@ namespace Sekai.Live;
 
 class FlickNote
 {
-    public FlickNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, LiveBundleBuildData bundleBuildData, float speedRatio, NoteType type, NoteDirection direction)
+    public FlickNote()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
-    B7:
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        TailCall(Sekai.Live.NoteBase..ctor);
+    }
+
+    public FlickNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, float speedRatio, NoteType type, NoteDirection direction, float laneOffset, float screenDpiToInch)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Live.NoteBase>(/* … */);
-        if (x20 == 0) goto B6;
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
-        LiveUtility.ScreenDpiToInch(/* … */);
         return Result();
-
-    B6:
-        UnresolvedCall();
     }
 
     private void AddInputResult(ref LiveTouch touch, ref bool isUpdatedDelta, ref bool isTrueDirection)
@@ -322,6 +323,23 @@ class FlickNote
 
     B29:
         UnresolvedCall();
+    }
+
+    public override void ResetNote()
+    {
+        Live.NoteBase.ResetNote(/* … */);
+        if (x8 == 0) goto B4;
+
+    B2:
+        // cmp x9, x10
+        if (ArmCondition.GE) goto B5;
+        if (x8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+
+    B5:
+        return;
     }
 
     private void UpdateDelta(Vector2 touchDelta, ref bool isUpdatedDelta, ref bool isTrueDirection)

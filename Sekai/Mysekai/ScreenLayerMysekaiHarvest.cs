@@ -220,7 +220,7 @@ class ScreenLayerMysekaiHarvest
 
     B4:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B11;
+        if (x0 != 0) goto B23;
         goto B17;
 
     B21:
@@ -247,25 +247,22 @@ class ScreenLayerMysekaiHarvest
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B17;
 
-    B11:
+    B23:
+        _ = ScreenManager.OnExecuteMysekaiBackKeyProcess;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         System.Delegate.Combine(/* … */);
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B24;
         // cmp x9, x1
         if (ArmCondition.NE) goto B14;
-        // cmp x9, x1
-        if (ArmCondition.EQ) goto B16;
 
-    B14:
-        UnresolvedCall();
-
-    B15:
-
-    B16:
-        TailCall(Unresolved);
+    B24:
+        TailCall(Sekai.ScreenManager.set_OnExecuteMysekaiBackKeyProcess);
 
     B17:
+        UnresolvedCall();
+
+    B14:
         UnresolvedCall();
     }
 
@@ -310,18 +307,18 @@ class ScreenLayerMysekaiHarvest
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B9;
 
-    B3:
+    B12:
+        _ = ScreenManager.OnExecuteMysekaiBackKeyProcess;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         System.Delegate.Remove(/* … */);
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B13;
         // cmp x9, x1
         if (ArmCondition.NE) goto B6;
-        // cmp x9, x1
-        if (ArmCondition.EQ) goto B11;
 
-    B6:
-        UnresolvedCall();
+    B13:
+        ScreenManager.set_OnExecuteMysekaiBackKeyProcess(/* … */);
+        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
 
     B7:
         UnresolvedCall();
@@ -332,16 +329,13 @@ class ScreenLayerMysekaiHarvest
     B8:
         UnresolvedCall();
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B3;
+        if (x0 != 0) goto B12;
 
     B9:
         UnresolvedCall();
 
-    B10:
-
-    B11:
+    B6:
         UnresolvedCall();
-        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
     }
 
     private void Setup()

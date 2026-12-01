@@ -5,15 +5,14 @@ class GachaFixedCharacterSelectMemberContent
 {
     public GachaFixedCharacterSelectMemberContent()
     {
-        TailCall(Sekai.GachaCharacterSelectMemberContent..ctor);
+        TailCall(Sekai.GachaMemberContent..ctor);
     }
 
     protected override UniTask CreateSelectCharacterCell(CardRarityType rarity, float rarityRate)
     {
-        // Async MoveNext: 968 bytes, 58 blocks, 24 conditional branches.
-        // Async call: Sekai.GachaCharacterSelectMemberContent.CreateSelectCharacterCell x1
+        // Async MoveNext: 1076 bytes, 60 blocks, 25 conditional branches.
         // Async call: Sekai.GachaUtility.GetFixedRarityRate x1
-        // Generated implementations: 2, 980 bytes total.
+        // Generated implementations: 2, 1088 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

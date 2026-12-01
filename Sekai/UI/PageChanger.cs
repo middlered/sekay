@@ -397,28 +397,36 @@ class PageChanger
         return;
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UI.PageChanger.<ScrollCore>d__49>(/* … */);
+        if (x21 == 0) goto B7;
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
         TailCall(Unresolved);
+
+    B7:
+        UnresolvedCall();
     }
 
     protected IEnumerator ScrollCore(int index)
     {
         // Generated implementations: 6, 540 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UI.PageChanger.<ScrollCore>d__49>(/* … */);
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public void SetPage(int pageIndex)
@@ -585,14 +593,18 @@ class PageChanger
     protected virtual IEnumerator UpdateCellPosition(int index)
     {
         // Generated implementations: 6, 748 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UI.PageChanger.<UpdateCellPosition>d__52>(/* … */);
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public Action<PageChangerCell, int> get_OnChangPageCell()

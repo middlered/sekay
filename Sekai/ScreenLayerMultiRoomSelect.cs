@@ -5,19 +5,19 @@ class ScreenLayerMultiRoomSelect
 {
     public ScreenLayerMultiRoomSelect()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         CallConstructor<MultiLive.MultiRoomMatchingOrganizer>(/* … */);
         UnresolvedCall();
-        TailCall(Sekai.ScreenLayerMultiRoomSelectBase..ctor);
+        TailCall(Sekai.ScreenLayer..ctor);
     }
 
     protected override void ChangeContent(ScreenLayerMultiRoomSelectBase.ContentType type, bool isAnim = true)
     {
-        // Generated implementations: 4, 564 bytes total.
+        // Generated implementations: 4, 560 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -60,7 +60,7 @@ class ScreenLayerMultiRoomSelect
         goto B29;
 
     B12:
-        if ((w21 & (1UL << 0)) == 0) goto B32;
+        if ((w21 & (1UL << 0)) == 0) goto B37;
         // cmp w1, #0
         UnresolvedCall();
         UnresolvedCall();
@@ -81,7 +81,7 @@ class ScreenLayerMultiRoomSelect
         if (w0 == 0) goto B28;
         TailCall(Sekai.ScreenLayerMultiRoomSelectBase.SetContentPanelActive);
 
-    B32:
+    B37:
         ScreenLayerMultiRoomSelectBase.SetContentPanelActive(/* … */);
         if (w8 == 0) goto B27;
         if (w8 != 0) goto B34;
@@ -146,7 +146,7 @@ class ScreenLayerMultiRoomSelect
 
     B12:
         Multiplay.MultiLiveUtility.IsPenalty(/* … */);
-        if (w0 == 0) goto B26;
+        if (w0 == 0) goto B29;
         if (x8 == 0) goto B22;
         if ((w8 & (1UL << 0)) == 0) goto B23;
 
@@ -166,7 +166,7 @@ class ScreenLayerMultiRoomSelect
     B20:
         TailCall(CP.LogUtility.LogError);
 
-    B26:
+    B29:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
@@ -211,15 +211,25 @@ class ScreenLayerMultiRoomSelect
         if (ArmCondition.NE) goto B12;
         EventUtility.IsPlayableEvent(/* … */);
         if (w0 == 0) goto B12;
-        if (w8 == 0) goto B37;
-        if (x20 == 0) goto B38;
+        if (w8 != 0) goto B42;
+        UnresolvedCall();
 
-    B31:
+    B42:
+        if (x20 != 0) goto B44;
+        if (w8 != 0) goto B43;
+        UnresolvedCall();
+
+    B43:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+
+    B44:
         TailCall(Sekai.EventUtility.ShowStartCheerfulCarnivalAnnounceDialog);
 
     B12:
         Multiplay.MultiLiveUtility.IsPenalty(/* … */);
-        if (w0 == 0) goto B33;
+        if (w0 == 0) goto B46;
         if (x8 == 0) goto B23;
         if ((w8 & (1UL << 0)) == 0) goto B24;
 
@@ -233,20 +243,23 @@ class ScreenLayerMultiRoomSelect
         UnresolvedCall();
 
     B18:
-        if (w8 != 0) goto B32;
+        if (w8 != 0) goto B45;
         UnresolvedCall();
 
-    B32:
+    B45:
         TailCall(CP.LogUtility.LogError);
 
-    B33:
+    B46:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        TailCall(Sekai.ScreenLayerMultiRoomSelectBase.EnterPrivateRoom);
+        CallIndirect(x9);
+        CallIndirect(x9);
+        if (x23 == 0) goto B48;
+        TailCall(Sekai.RoomIdJoinContent.Setup);
 
     B23:
         UnresolvedCall();
@@ -261,19 +274,8 @@ class ScreenLayerMultiRoomSelect
         if ((w8 & (1UL << 0)) == 0) goto B17;
         goto B18;
 
-    B37:
+    B48:
         UnresolvedCall();
-        if (x20 != 0) goto B31;
-
-    B38:
-        if (w8 != 0) goto B35;
-        UnresolvedCall();
-
-    B35:
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        UnresolvedCall();
-        TailCall(Sekai.EventUtility.ShowStartCheerfulCarnivalAnnounceDialog);
     }
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
@@ -337,18 +339,23 @@ class ScreenLayerMultiRoomSelect
 
     protected override void OnExitStart()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B18;
-        ScreenLayerMultiRoomSelectBase.OnExitStart(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B22;
+        if ((w8 & (1UL << 0)) == 0) goto B23;
+
+    B21:
         if (w8 == 0) goto B7;
 
     B3:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B11;
+        if (x0 != 0) goto B24;
         goto B15;
 
-    B18:
+    B22:
         UnresolvedCall();
-        ScreenLayerMultiRoomSelectBase.OnExitStart(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B21;
+
+    B23:
+        UnresolvedCall();
         if (w8 != 0) goto B3;
 
     B7:
@@ -356,7 +363,14 @@ class ScreenLayerMultiRoomSelect
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B15;
 
-    B11:
+    B24:
+        ScreenManager.GetNextUIScreenType(/* … */);
+        if (w8 != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B15;
         ScreenManager.GetNextUIScreenType(/* … */);
         // cmp w0, #0x26
         if (ArmCondition.NE) goto B13;
@@ -372,7 +386,7 @@ class ScreenLayerMultiRoomSelect
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -381,8 +395,8 @@ class ScreenLayerMultiRoomSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
-        ScreenLayerMultiRoomSelectBase.OnInitComponent(/* … */);
+    B6:
+        CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -400,15 +414,39 @@ class ScreenLayerMultiRoomSelect
 
     protected override void OnJoinRoom()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B25;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B33;
+        if ((w8 & (1UL << 0)) == 0) goto B34;
 
-    B25:
-        ScreenLayerMultiRoomSelectBase.OnJoinRoom(/* … */);
+    B30:
+        if (w8 == 0) goto B35;
+
+    B31:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B36;
+        goto B38;
+
+    B33:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B30;
+
+    B34:
+        UnresolvedCall();
+        if (w8 != 0) goto B31;
+
+    B35:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B38;
+
+    B36:
+        if (x0 == 0) goto B22;
+        CallIndirect(x9);
+
+    B38:
         if (x8 == 0) goto B22;
         if (x8 == 0) goto B22;
         if (w8 == 0) goto B17;
@@ -462,16 +500,37 @@ class ScreenLayerMultiRoomSelect
         if (w8 == 0) goto B20;
 
     B5:
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B23:
-        if (w8 != 0) goto B24;
+    B26:
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B24:
+    B27:
         CP.LogUtility.WriteLog(/* … */);
-        ScreenLayerMultiRoomSelectBase.CloseMatchingDialog(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B31;
+        if (w8 == 0) goto B32;
+
+    B29:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B33;
+        goto B35;
+
+    B31:
+        UnresolvedCall();
+        if (w8 != 0) goto B29;
+
+    B32:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B35;
+
+    B33:
+        if (x0 == 0) goto B36;
+        CallIndirect(x9);
+
+    B35:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Multiplay.MultiLiveUtility.ShowErrorDialogWithErrorCode(/* … */);
@@ -488,6 +547,9 @@ class ScreenLayerMultiRoomSelect
     B20:
         UnresolvedCall();
         goto B5;
+
+    B36:
+        UnresolvedCall();
     }
 
     protected override void PlayExitAnimation()
@@ -690,7 +752,7 @@ class ScreenLayerMultiRoomSelect
     private void StartMatching(MasterMultiLiveLobby master)
     {
         // Generated implementations: 2, 440 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -703,9 +765,9 @@ class ScreenLayerMultiRoomSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B29:
+    B31:
         UnresolvedCall();
-        CallConstructor<ScreenLayerMultiRoomSelect.<>c__DisplayClass19_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();

@@ -667,6 +667,15 @@ class SekaiManaTrack
         UnresolvedCall();
     }
 
+    public void RequestSeekReset()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.LivePerformance.SekaiManaMixerBehaviour.RequestSeekReset);
+
+    B2:
+        return;
+    }
+
     public void SetResolver(IManaResolver resolver)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;

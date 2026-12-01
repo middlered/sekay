@@ -60,10 +60,10 @@ class ScreenLayerWishList
         if (x0 == 0) goto B24;
         // cmp w8, #1
         if (ArmCondition.LT) goto B17;
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B13:
+    B25:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -171,7 +171,7 @@ class ScreenLayerWishList
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B22;
         UnresolvedCall();
-        CallConstructor<ScreenLayerWishList.<>c__DisplayClass15_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B24;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) != 0) goto B43;
@@ -253,8 +253,8 @@ class ScreenLayerWishList
 
     private void ExecuteAPI(bool doBackscreen = true)
     {
-        // Generated implementations: 1, 336 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        // Generated implementations: 1, 332 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -262,9 +262,9 @@ class ScreenLayerWishList
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B11:
         UnresolvedCall();
-        CallConstructor<ScreenLayerWishList.<>c__DisplayClass28_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
@@ -299,10 +299,10 @@ class ScreenLayerWishList
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B4:
+    B16:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -341,16 +341,16 @@ class ScreenLayerWishList
     private bool IsExitLock()
     {
         // Generated implementations: 1, 144 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B45;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B45:
+    B49:
         UnresolvedCall();
-        CallConstructor<ScreenLayerWishList.<>c__DisplayClass26_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x8 == 0) goto B22;
         if (x9 == 0) goto B23;
         // cmp w8, w9
@@ -453,9 +453,9 @@ class ScreenLayerWishList
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B15;
 
-    B2:
+    B14:
         _ = ScreenManager.Instance;
         if (x0 != 0) goto B6;
         goto B13;
@@ -468,19 +468,19 @@ class ScreenLayerWishList
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B14;
 
-    B5:
+    B15:
         UnresolvedCall();
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B13;
 
     B6:
         if (x8 == 0) goto B12;
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B9:
+    B16:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B13;
         ScreenManager.GetBootData<__Il2CppFullySharedGenericType>(/* … */);
@@ -650,7 +650,7 @@ class ScreenLayerWishList
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B41;
         UnresolvedCall();
-        CallConstructor<ScreenLayerWishList.<>c__DisplayClass18_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B116;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B31;
@@ -692,7 +692,7 @@ class ScreenLayerWishList
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
         UnresolvedCall();
-        CallConstructor<ScreenLayerWishList.<>c__DisplayClass18_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B118;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B49;
@@ -958,10 +958,10 @@ class ScreenLayerWishList
         if (x19 == 0) goto B8;
 
     B10:
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B12:
+    B16:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B15;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
@@ -992,10 +992,10 @@ class ScreenLayerWishList
         ScreenLayer.ScreenWillExitDone(/* … */);
         ScreenLayerWishList.IsExitLock(/* … */);
         if (w0 == 0) goto B8;
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B10:
+    B12:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);

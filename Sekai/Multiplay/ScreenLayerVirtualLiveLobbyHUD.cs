@@ -30,19 +30,9 @@ class ScreenLayerVirtualLiveLobbyHUD
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B12;
 
-    B3:
-        if (x19 == 0) goto B13;
-        if (x0 == 0) goto B6;
-        DG.Tweening.TweenExtensions.Kill(/* … */);
-
-    B6:
-        if (x0 == 0) goto B8;
-        DG.Tweening.TweenExtensions.Kill(/* … */);
-
-    B8:
-        _ = UnityEngine.Component.gameObject;
+    B4:
         if (x0 == 0) goto B13;
-        TailCall(UnityEngine.GameObject.SetActive);
+        TailCall(Sekai.Multiplay.VirtualLiveLobbyPlayerInfo.Close);
 
     B10:
         UnresolvedCall();
@@ -51,7 +41,7 @@ class ScreenLayerVirtualLiveLobbyHUD
     B11:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B3;
+        if (w0 != 0) goto B4;
 
     B12:
         return;
@@ -147,12 +137,7 @@ class ScreenLayerVirtualLiveLobbyHUD
         if (x0 == 0) goto B13;
         CallIndirect(x9);
         if (x21 == 0) goto B13;
-        UnresolvedCall();
-        if (x0 == 0) goto B13;
-        UnityEngine.GameObject.SetActive(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        Multiplay.VirtualLiveLobbyIconView.CreateIcon(/* … */);
+        Multiplay.VirtualLiveLobbyIconView.Setup(/* … */);
 
     B12:
         return Result();
@@ -335,7 +320,7 @@ class ScreenLayerVirtualLiveLobbyHUD
 
     public VirtualLiveLobbyPlayerInfo ShowPlayerInfo(PlayerView player)
     {
-        // Generated implementations: 1, 104 bytes total.
+        // Generated implementations: 1, 108 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
@@ -412,7 +397,7 @@ class ScreenLayerVirtualLiveLobbyHUD
     B28:
         if (x22 == 0) goto B34;
 
-    B29:
+    B46:
         Multiplay.VirtualLiveLobbyPlayerInfo.Open(/* … */);
 
     B30:
@@ -428,7 +413,7 @@ class ScreenLayerVirtualLiveLobbyHUD
 
     B33:
         UnresolvedCall();
-        if (x22 != 0) goto B29;
+        if (x22 != 0) goto B46;
 
     B34:
         UnresolvedCall();

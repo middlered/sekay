@@ -30,8 +30,9 @@ class MultiPraiseTextView
     {
         if (x0 == 0) goto B4;
         Core.Live.SkillTextViewThumbnail.Initialize(/* … */);
+        if (x8 == 0) goto B4;
         if (x0 == 0) goto B4;
-        TailCall(Sekai.Core.Live.SkillTextViewThumbnail.SetFrameColor);
+        TailCall(UnityEngine.SpriteRenderer.set_color);
 
     B4:
         UnresolvedCall();

@@ -630,8 +630,9 @@ class MatchingScreenPartyMatching
         if (w0 == 0) goto B17;
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B18;
-        _ = CheerfulCarnival.MatchingRoom.IsPartyRoomFull;
+        MultiLive.MultiLiveRoomBase.GetPartyMemberCount(/* … */);
         if (x19 == 0) goto B18;
+        // cmp w0, #5
         TailCall(UnityEngine.Behaviour.set_enabled);
 
     B17:

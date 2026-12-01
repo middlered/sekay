@@ -30,7 +30,7 @@ class UIUtility
     public static Tweener BlinkImage(Graphic image, float interval, int count, float delay, Action onFinished)
     {
         // Generated implementations: 3, 92 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -43,9 +43,9 @@ class UIUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<UIUtility.<>c__DisplayClass25_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
@@ -200,7 +200,7 @@ class UIUtility
     public static Tweener FadeAlpha(Graphic image, float target, float duration, float delay, Action onFinished)
     {
         // Generated implementations: 3, 92 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -212,9 +212,9 @@ class UIUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<UIUtility.<>c__DisplayClass26_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
@@ -532,7 +532,7 @@ class UIUtility
         UnresolvedCall();
     }
 
-    public static LiveTransitioner PlayLiveTransition(LiveTransitioner.TransitionType type, Action onFinished, string seName = "SE_AREA_TRANSITION_SEKAI", bool showsLoading = false, float timeout = 0)
+    public static LiveTransitioner PlayLiveTransition(LiveTransitioner.TransitionType type, Action onFinished, string seName = "SE_AREA_TRANSITION_SEKAI", bool showsLoading = false, float timeout = 0, float delay = 1, float duration = 1)
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
@@ -834,7 +834,7 @@ class UIUtility
     public static void ShowDownloadErrorDialog(AssetBundleManager.DownloadInfo downloadInfo, Action onCancel)
     {
         // Generated implementations: 3, 208 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -852,9 +852,9 @@ class UIUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B31:
+    B38:
         UnresolvedCall();
-        CallConstructor<UIUtility.<>c__DisplayClass35_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B30;
         UnresolvedCall();
         if (x8 == 0) goto B30;
@@ -1387,7 +1387,7 @@ class UIUtility
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B154;
         UnresolvedCall();
-        CallConstructor<UIUtility.<>c__DisplayClass23_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B216;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B145;
@@ -1798,7 +1798,7 @@ class UIUtility
         if (x0 == 0) goto B672;
         MasterDataManager.GetMasterGameCharacter(/* … */);
         UnresolvedCall();
-        CallConstructor<UIUtility.<>c__DisplayClass18_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (w8 == 0) goto B60;
         // cmp w8, #1
         if (ArmCondition.NE) goto B1175;
@@ -1914,7 +1914,7 @@ class UIUtility
         if (x26 == 0) goto B1244;
         // cmp w8, #1
         if (ArmCondition.LT) goto B1244;
-        goto B1181;
+        goto B1303;
 
     B86:
         if (w8 == 0) goto B180;
@@ -1926,9 +1926,9 @@ class UIUtility
         // cmp w27, w8
         if (ArmCondition.GE) goto B1244;
 
-    B1181:
+    B1303:
         UnresolvedCall();
-        CallConstructor<UIUtility.<>c__DisplayClass18_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B603;
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B95;
@@ -2007,7 +2007,7 @@ class UIUtility
         // cmp w0, #0x15
         if (ArmCondition.NE) goto B201;
         UnresolvedCall();
-        CallConstructor<UIUtility.<>c__DisplayClass18_2>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B717;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) != 0) goto B1232;
@@ -2608,7 +2608,7 @@ class UIUtility
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B429;
         UnresolvedCall();
-        CallConstructor<UIUtility.<>c__DisplayClass18_3>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B1274;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B404;
@@ -2791,7 +2791,7 @@ class UIUtility
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B498;
         UnresolvedCall();
-        CallConstructor<UIUtility.<>c__DisplayClass18_4>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B1281;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B479;
@@ -2875,7 +2875,7 @@ class UIUtility
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B556;
         UnresolvedCall();
-        CallConstructor<UIUtility.<>c__DisplayClass18_5>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B1284;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B512;
@@ -3022,7 +3022,7 @@ class UIUtility
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B590;
         UnresolvedCall();
-        CallConstructor<UIUtility.<>c__DisplayClass18_6>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B1290;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B568;

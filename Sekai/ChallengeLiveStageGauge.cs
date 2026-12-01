@@ -10,28 +10,32 @@ class ChallengeLiveStageGauge
 
     public IEnumerator AddCountUp(int getPoint, float duration, CancellationToken token)
     {
-        // Generated implementations: 6, 600 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 612 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ChallengeLiveStageGauge.<AddCountUp>d__12>(/* … */);
+        if (x22 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public UniTask Countup(float duration, int characterId, int startRank, int startPoint, int getPoint, CancellationToken token)
     {
-        // Async MoveNext: 1004 bytes, 51 blocks, 18 conditional branches.
+        // Async MoveNext: 1016 bytes, 51 blocks, 18 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.ChallengeLiveStageGauge.Setup x3
         // Async call: Sekai.ChallengeLiveUtility.GetChallengeLiveStageRandAndCurrentPoint x2
         // Async call: Sekai.ChallengeLiveUtility.GetChallengeLiveStageTotalPoint x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 2, 1016 bytes total.
+        // Generated implementations: 2, 1028 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

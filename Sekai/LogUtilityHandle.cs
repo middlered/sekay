@@ -20,16 +20,16 @@ class LogUtilityHandle
     public static void HandleException(string logString, string stackTrace, LogType type)
     {
         if ((w8 & (1UL << 0)) == 0) goto B3;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B10;
 
-    B6:
+    B9:
         TailCall(Sekai.LogUtilityHandle.PlayHandleExceptionSE);
 
     B3:
         UnresolvedCall();
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B9;
 
-    B7:
+    B10:
         UnresolvedCall();
         TailCall(Sekai.LogUtilityHandle.PlayHandleExceptionSE);
     }
@@ -57,7 +57,7 @@ class LogUtilityHandle
     B2:
         _ = UnityEngine.Application.isPlaying;
         if (w0 != 0) goto B6;
-        goto B25;
+        goto B34;
 
     B4:
         UnresolvedCall();
@@ -71,16 +71,53 @@ class LogUtilityHandle
     B5:
         UnresolvedCall();
         _ = UnityEngine.Application.isPlaying;
-        if (w0 == 0) goto B25;
+        if (w0 == 0) goto B34;
 
     B6:
-        if (w8 == 0) goto B26;
+        if (w8 == 0) goto B30;
+        _ = EnvironmentConfig.EnableErrorSound;
+        if (w0 != 0) goto B31;
+        goto B34;
 
-    B25:
+    B30:
+        UnresolvedCall();
+        _ = EnvironmentConfig.EnableErrorSound;
+        if (w0 == 0) goto B34;
+
+    B31:
+        _ = UnityEngine.Time.time;
+        if (w8 != 0) goto B33;
+        UnresolvedCall();
+
+    B33:
+        // fcmp s0, s1
+        // ccmp w9, #4, #0, pl
+        if (ArmCondition.EQ) goto B35;
+
+    B34:
         return;
 
-    B26:
-        TailCall(Unresolved);
+    B35:
+        if (w9 != 0) goto B37;
+        UnresolvedCall();
+
+    B37:
+        if (w19 == 0) goto B41;
+        // cmp w19, #4
+        if (ArmCondition.NE) goto B34;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B44;
+        goto B43;
+
+    B41:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B44;
+
+    B43:
+        TailCall(Sekai.SoundManager.PlaySEOneShot);
+
+    B44:
+        UnresolvedCall();
     }
 
 }

@@ -167,7 +167,7 @@ class RankIconView
 
     public UniTask PlayRankUpAnimation(MasterRankMatchTier nextTier, CancellationToken ctx)
     {
-        // Async MoveNext: 2624 bytes, 148 blocks, 46 conditional branches.
+        // Async MoveNext: 2620 bytes, 148 blocks, 46 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x3
@@ -175,14 +175,14 @@ class RankIconView
         // Async call: Sekai.AssetManager.Dispose x1
         // Async call: Sekai.AssetManager.LoadAssetBundle<object> x1
         // Async call: Sekai.RankLive.RankIconView.ResetClassView x1
-        // Async call: Sekai.RankLive.RankIconView.<>c__DisplayClass24_0..ctor x1
         // Async call: Sekai.RankMatchUtility.GetMasterRankMatchGrade x1
         // Async call: Sekai.RankMatchUtility.IsBestGrade x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x3
+        // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Animator.Play x1
         // Async call: UnityEngine.Animator.SetBool x2
         // Async call: UnityEngine.UI.RawImage.set_texture x2
-        // Generated implementations: 5, 3260 bytes total.
+        // Generated implementations: 5, 3256 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -202,12 +202,12 @@ class RankIconView
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
-        // Async call: Sekai.RankLive.RankIconView.<>c__DisplayClass21_0..ctor x1
         // Async call: Sekai.RankMatchUtility.GetClassCountOf x1
         // Async call: Sekai.RankMatchUtility.GetMasterRankMatchGrade x1
         // Async call: Sekai.RankMatchUtility.IsBestGrade x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x3
         // Async call: UnityEngine.Animator.Play x2
         // Async call: UnityEngine.Behaviour.set_enabled x3

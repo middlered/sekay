@@ -68,7 +68,8 @@ class LightColorBehaviour
         if (ArmCondition.LE) goto B13;
         if (ArmCondition.LS) goto B15;
         if (x8 == 0) goto B14;
-        if (x0 == 0) goto B14;
+        Core.Streaming.LightColorBehaviour.GetEvaluateTimeForCurve(/* … */);
+        if (x20 == 0) goto B14;
         TailCall(UnityEngine.AnimationCurve.Evaluate);
 
     B13:
@@ -107,7 +108,8 @@ class LightColorBehaviour
         if (ArmCondition.LE) goto B13;
         if (ArmCondition.LS) goto B15;
         if (x8 == 0) goto B14;
-        if (x0 == 0) goto B14;
+        Core.Streaming.LightColorBehaviour.GetEvaluateTimeForCurve(/* … */);
+        if (x20 == 0) goto B14;
         TailCall(UnityEngine.AnimationCurve.Evaluate);
 
     B13:
@@ -146,7 +148,8 @@ class LightColorBehaviour
         if (ArmCondition.LE) goto B13;
         if (ArmCondition.LS) goto B15;
         if (x8 == 0) goto B14;
-        if (x0 == 0) goto B14;
+        Core.Streaming.LightColorBehaviour.GetEvaluateTimeForCurve(/* … */);
+        if (x20 == 0) goto B14;
         TailCall(UnityEngine.AnimationCurve.Evaluate);
 
     B13:
@@ -161,18 +164,44 @@ class LightColorBehaviour
 
     public Color GetColorValue(int allLightCount, int lightIndex, double clipTime)
     {
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B3;
-        Core.Streaming.LightColorBehaviour.IsOverrideIndex(/* … */);
-        if (w0 == 0) goto B3;
-        Core.Streaming.LightColorBehaviour.GetOverrideColorValue(/* … */);
-        return Result();
+        if ((w8 & (1UL << 0)) != 0) goto B46;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B3:
+    B46:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B49;
+        Core.Streaming.LightColorBehaviour.IsOverrideIndex(/* … */);
+        if (w0 == 0) goto B49;
+        Core.Streaming.LightColorBehaviour.GetOverrideColorValue(/* … */);
+        goto B43;
+
+    B49:
+        if (w8 == 0) goto B53;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B54;
+
+    B51:
+        if ((w8 & (1UL << 0)) == 0) goto B57;
+        goto B43;
+
+    B53:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B51;
+
+    B54:
         if (x8 == 0) goto B22;
-        if (x8 == 0) goto B27;
+        if (x8 == 0) goto B56;
         // cmp w8, w20
-        if (ArmCondition.LE) goto B27;
+        if (ArmCondition.LE) goto B56;
         Core.Streaming.LightColorBehaviour.GetColorR(/* … */);
         Core.Streaming.LightColorBehaviour.GetColorG(/* … */);
         Core.Streaming.LightColorBehaviour.GetColorB(/* … */);
@@ -181,9 +210,29 @@ class LightColorBehaviour
         // fcmp s2, s9
         // fcmp s11, #0.0
         if (ArmCondition.NE) goto B28;
-        return Result();
+        goto B43;
 
-    B27:
+    B56:
+        goto B43;
+
+    B57:
+        // cmp x8, #0
+        UnresolvedCall();
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        // cmp x8, #0
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        System.String.Concat(/* … */);
+        if (w9 != 0) goto B59;
+        UnresolvedCall();
+
+    B59:
+        UnityEngine.Debug.LogError(/* … */);
+
+    B43:
         return Result();
 
     B28:
@@ -191,9 +240,7 @@ class LightColorBehaviour
         // fcmp s11, s9
         // fcmp s9, #0.0
         if (ArmCondition.NE) goto B30;
-
-    B10:
-        return Result();
+        goto B43;
 
     B30:
         // fcmp s0, #0.0
@@ -210,34 +257,63 @@ class LightColorBehaviour
         // cmp w8, #1
         if (ArmCondition.LE) goto B36;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B39;
+        if (ArmCondition.EQ) goto B63;
         // cmp w8, #3
-        if (ArmCondition.EQ) goto B40;
+        if (ArmCondition.EQ) goto B64;
         // cmp w8, #4
-        if (ArmCondition.NE) goto B43;
-        goto B10;
+        if (ArmCondition.NE) goto B38;
+        goto B43;
 
     B36:
-        if (w8 == 0) goto B41;
+        if (w8 == 0) goto B65;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B43;
-        goto B42;
+        if (ArmCondition.NE) goto B38;
+        goto B43;
 
-    B39:
-        return Result();
+    B63:
+        goto B43;
 
-    B40:
-        goto B10;
+    B64:
+        goto B43;
 
-    B41:
+    B65:
+        goto B43;
 
-    B42:
-        return Result();
-
-    B43:
-        return Result();
+    B38:
+        goto B43;
 
     B22:
+        UnresolvedCall();
+    }
+
+    private float GetEvaluateTimeForCurve(AnimationCurve curve, double clipTime)
+    {
+        if (x1 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
+        _ = UnityEngine.AnimationCurve.length;
+        // cmp w0, #1
+        if (ArmCondition.LT) goto B8;
+        _ = UnityEngine.AnimationCurve.keys;
+        _ = UnityEngine.AnimationCurve.length;
+        if (x20 == 0) goto B9;
+        // cmp w8, w9
+        if (ArmCondition.HS) goto B10;
+        _ = UnityEngine.Keyframe.time;
+        // fcmp s0, #0.0
+        if (ArmCondition.LE) goto B7;
+        // fcmp s1, s0
+        // fcmp s1, #0.0
+
+    B7:
+        return Result();
+
+    B8:
+        return Result();
+
+    B9:
+        UnresolvedCall();
+
+    B10:
         UnresolvedCall();
     }
 
@@ -599,6 +675,12 @@ class LightColorBehaviour
 
     B9:
         UnresolvedCall();
+    }
+
+    public override void OnGraphStart(Playable playable)
+    {
+        UnityEngine.Playables.PlayableBehaviour.OnGraphStart(/* … */);
+        return;
     }
 
     private void RGBToHSV(float r, float g, float b, out float h, out float s, out float v)

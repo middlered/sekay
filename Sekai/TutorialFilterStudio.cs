@@ -5,7 +5,7 @@ class TutorialFilterStudio
 {
     public TutorialFilterStudio()
     {
-        TailCall(Sekai.SubScreenStudio..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     protected override void Awake()

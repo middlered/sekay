@@ -21,14 +21,13 @@ class RankUpStage
 
     public UniTask Play(CancellationToken token)
     {
-        // Async MoveNext: 1140 bytes, 71 blocks, 28 conditional branches.
+        // Async MoveNext: 1276 bytes, 73 blocks, 29 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
-        // Async call: Sekai.RankUp.RankUpCommonTitle.PlayAnimation x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
         // Async call: UnityEngine.CanvasGroup.set_alpha x1
-        // Generated implementations: 2, 1152 bytes total.
+        // Generated implementations: 2, 1288 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

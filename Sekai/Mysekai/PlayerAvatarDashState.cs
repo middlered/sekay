@@ -44,11 +44,8 @@ class PlayerAvatarDashState
 
     B6:
         if (x20 == 0) goto B24;
-        if (x21 == 0) goto B24;
-        if (x0 == 0) goto B24;
-        Avatar.AvatarBase.set_AnimationSpeed(/* … */);
-        if (x0 == 0) goto B24;
-        Avatar.AvatarBase.ChangeMotion(/* … */);
+        if (x8 == 0) goto B24;
+        Mysekai.PlayerAvatarView.PlayAnimation(/* … */);
         if (x8 == 0) goto B24;
         if (x8 == 0) goto B24;
         if (w9 == 0) goto B32;
@@ -127,14 +124,9 @@ class PlayerAvatarDashState
         // fcmp s0, s1
         // fcmp s0, s2
         if (x8 == 0) goto B49;
-        if (x9 == 0) goto B49;
-        // cmp w10, #1
-        if (ArmCondition.NE) goto B22;
         if (x0 == 0) goto B49;
-        Avatar.AvatarBase.set_AnimationSpeed(/* … */);
+        Mysekai.PlayerAvatarView.UpdateAnimationSpeed(/* … */);
         if (x8 == 0) goto B49;
-
-    B22:
         if (x0 == 0) goto B49;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B49;

@@ -153,21 +153,26 @@ class DebugOptionBase<object>
 
     public DebugOptionBase()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B8;
+        UnresolvedCall();
+
+    B8:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         TailCall(Sekai.ThirdPartyExtentions.DebugOptionBase<object>.InitProperty);
     }
 
-    void Sekai_ThirdPartyExtentions_DebugOptionBase_object___ExportProperty (Sekai_ThirdPartyExtentions_DebugOptionBase_T__o* __this, System_String_o* name, const MethodInfo_457F91C* method) // Native signature
+    void Sekai_ThirdPartyExtentions_DebugOptionBase_object___ExportProperty (Sekai_ThirdPartyExtentions_DebugOptionBase_T__o* __this, System_String_o* name, const MethodInfo_47AD5DC* method) // Native signature
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -249,7 +254,7 @@ class DebugOptionBase<object>
         UnresolvedCall();
     }
 
-    void Sekai_ThirdPartyExtentions_DebugOptionBase_object___ExportProperty (Sekai_ThirdPartyExtentions_DebugOptionBase_T__o* __this, const MethodInfo_457F84C* method) // Native signature
+    void Sekai_ThirdPartyExtentions_DebugOptionBase_object___ExportProperty (Sekai_ThirdPartyExtentions_DebugOptionBase_T__o* __this, const MethodInfo_47AD50C* method) // Native signature
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -271,13 +276,13 @@ class DebugOptionBase<object>
         return;
     }
 
-    void Sekai_ThirdPartyExtentions_DebugOptionBase_object___ImportProperty (Sekai_ThirdPartyExtentions_DebugOptionBase_T__o* __this, System_String_o* name, const MethodInfo_457EEE4* method) // Native signature
+    void Sekai_ThirdPartyExtentions_DebugOptionBase_object___ImportProperty (Sekai_ThirdPartyExtentions_DebugOptionBase_T__o* __this, System_String_o* name, const MethodInfo_47ACBA4* method) // Native signature
     {
         ThirdPartyExtentions.DebugOptionBase<object>.ImportPropertyValue(/* … */);
         return;
     }
 
-    void Sekai_ThirdPartyExtentions_DebugOptionBase_object___ImportProperty (Sekai_ThirdPartyExtentions_DebugOptionBase_T__o* __this, const MethodInfo_457EDFC* method) // Native signature
+    void Sekai_ThirdPartyExtentions_DebugOptionBase_object___ImportProperty (Sekai_ThirdPartyExtentions_DebugOptionBase_T__o* __this, const MethodInfo_47ACABC* method) // Native signature
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -661,8 +666,14 @@ class DebugOptionBase<object>
         CallIndirect(x9);
         System.String.Concat(/* … */);
         UnresolvedCall();
+        if (x24 == 0) goto B23;
+        // cmp w23, #1
+        if (ArmCondition.LT) goto B28;
         if (x0 == 0) goto B23;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
+        System.Array.Clear(/* … */);
+        System.Array.Clear(/* … */);
+
+    B28:
         // cmp w8, #1
         if (ArmCondition.LT) goto B17;
         goto B14;

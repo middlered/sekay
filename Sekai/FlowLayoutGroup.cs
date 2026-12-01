@@ -260,9 +260,7 @@ class FlowLayoutGroup
         if (w9 == 0) goto B22;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-
-    B13:
-        return;
+        goto B13;
 
     B22:
         UnresolvedCall();
@@ -274,8 +272,22 @@ class FlowLayoutGroup
         if (x0 == 0) goto B19;
         UnityEngine.UI.ScrollRect.set_verticalNormalizedPosition(/* … */);
         if (x8 == 0) goto B19;
+        if (w9 == 0) goto B27;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B13;
+
+    B26:
+        if (x8 == 0) goto B19;
         if (x0 == 0) goto B19;
         TailCall(UnityEngine.UI.Scrollbar.set_value);
+
+    B27:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B26;
+
+    B13:
+        return;
 
     B19:
         UnresolvedCall();

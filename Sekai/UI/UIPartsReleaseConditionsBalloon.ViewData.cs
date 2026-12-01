@@ -3,16 +3,20 @@ namespace Sekai.UI;
 
 class UIPartsReleaseConditionsBalloon.ViewData
 {
-    public ViewData(int releaseConditionId, bool needsCanvas = true)
+    public ViewData(int releaseConditionId, bool needsCanvas = true, int extraId = 0)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x21 == 0) goto B17;
         CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
@@ -91,5 +95,5 @@ class UIPartsReleaseConditionsBalloon.ViewData
         return Result();
     }
 
-    // Generated implementations without a unique parent method: 1.
+    // Generated implementations without a unique parent method: 2.
 }

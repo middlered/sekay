@@ -5,7 +5,7 @@ class DeckCardThumbnail
 {
     public DeckCardThumbnail()
     {
-        TailCall(Sekai.DeckCardViewBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     protected override void Awake()
@@ -20,11 +20,14 @@ class DeckCardThumbnail
 
     public override void Setup(CardDeckCutOutViewDataBase data, Action<CardDeckCutOutViewDataBase> onClick, Action<CardDeckCutOutViewDataBase> onLongPress)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B12:
-        DeckCardViewBase.Setup(/* … */);
+    B15:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        DeckCardViewBase.SetView(/* … */);
         if (x20 == 0) goto B9;
         CardViewDataBase.ExistsCard(/* … */);
         if (x0 == 0) goto B9;

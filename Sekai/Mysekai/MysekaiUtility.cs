@@ -3274,7 +3274,7 @@ class MysekaiUtility
 
     private static UniTaskVoid OnJoinComplete(Action onMatchingSuccess)
     {
-        // Async MoveNext: 1628 bytes, 93 blocks, 38 conditional branches.
+        // Async MoveNext: 1636 bytes, 93 blocks, 38 conditional branches.
         // Async call: CP.LogUtility.WriteLog x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
@@ -3283,7 +3283,7 @@ class MysekaiUtility
         // Async call: Sekai.UserDataManager.RemoveTemporaryCache x1
         // Async call: System.Action..ctor x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 3, 1772 bytes total.
+        // Generated implementations: 3, 1780 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -4082,7 +4082,7 @@ class MysekaiUtility
 
     private static UniTask ShowTutorialStory(GameObject commandObj)
     {
-        // Async MoveNext: 1476 bytes, 84 blocks, 32 conditional branches.
+        // Async MoveNext: 1484 bytes, 84 blocks, 32 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.MysekaiUtility.<>c__DisplayClass72_0..ctor x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x2
@@ -4090,7 +4090,7 @@ class MysekaiUtility
         // Async call: Sekai.UIUtility.PlayLiveTransition x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 7, 2456 bytes total.
+        // Generated implementations: 7, 2468 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

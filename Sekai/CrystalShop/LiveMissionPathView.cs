@@ -30,12 +30,12 @@ class LiveMissionPathView
 
     public void CreateData(UserShopItemResponse response)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B8:
+    B10:
         UnresolvedCall();
-        CallConstructor<CrystalShop.Data.LiveMissionPathItemData>(/* … */);
+        CallConstructor<CrystalShop.Data.ShopBaseItemData>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B6;
         CallIndirect(x9);

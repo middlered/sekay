@@ -21,13 +21,13 @@ class MultiLiveResultMemberScoreDetailPlayerCell
 
     private void FriendButtonProcessAsync(long targetUserId)
     {
-        // Async MoveNext: 1032 bytes, 67 blocks, 27 conditional branches.
+        // Async MoveNext: 1012 bytes, 67 blocks, 27 conditional branches.
         // Async call: Sekai.FriendButtonForEachStatus.Refresh x1
         // Async call: Sekai.FriendButtonForEachStatus.set_Enable x1
         // Async call: Sekai.FriendUtility.ExecuteForApprovalStatus x1
         // Async call: Sekai.FriendUtility.GetApprovalStatusTypeOf x2
         // Async call: UnityEngine.Behaviour.set_enabled x2
-        // Generated implementations: 2, 1044 bytes total.
+        // Generated implementations: 2, 1024 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

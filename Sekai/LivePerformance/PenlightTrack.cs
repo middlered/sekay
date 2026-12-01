@@ -22,7 +22,10 @@ class PenlightTrack
 
     public override Playable CreateTrackMixer(PlayableGraph graph, GameObject go, int inputCount)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B53;
+        if ((w8 & (1UL << 0)) != 0) goto B62;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -31,7 +34,7 @@ class PenlightTrack
         UnresolvedCall();
         UnresolvedCall();
 
-    B53:
+    B62:
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B41;
         if (x9 == 0) goto B55;
@@ -43,15 +46,15 @@ class PenlightTrack
 
     B55:
         UnresolvedCall();
-        goto B56;
+        goto B63;
 
     B8:
 
-    B56:
+    B63:
         CallIndirect(x9);
 
-    B10:
-        if (x22 == 0) goto B38;
+    B64:
+        if (x24 == 0) goto B38;
         if (x9 == 0) goto B15;
 
     B13:
@@ -67,8 +70,8 @@ class PenlightTrack
 
     B17:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B26;
-        if (x22 == 0) goto B39;
+        if ((w0 & (1UL << 0)) == 0) goto B66;
+        if (x24 == 0) goto B39;
         if (x9 == 0) goto B23;
 
     B21:
@@ -85,10 +88,10 @@ class PenlightTrack
     B25:
         CallIndirect(x8);
         LivePerformance.PenlightTrack.RenameClipDisplayName(/* … */);
-        goto B10;
+        goto B64;
 
-    B26:
-        if (x23 == 0) goto B34;
+    B66:
+        if (x25 == 0) goto B67;
 
     B27:
         if (x9 == 0) goto B31;
@@ -107,15 +110,38 @@ class PenlightTrack
     B33:
         CallIndirect(x8);
 
-    B34:
-        if (x22 != 0) goto B42;
-        if (w8 != 0) goto B37;
+    B67:
+        if (x24 != 0) goto B42;
+        if (w8 != 0) goto B68;
         UnresolvedCall();
 
-    B37:
+    B68:
         UnityEngine.Playables.ScriptPlayable<object>.Create(/* … */);
+        if (x20 == 0) goto B41;
+        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B72;
+        UnityEngine.Playables.PlayableDirector.GetGenericBinding(/* … */);
+        if (x0 == 0) goto B72;
+        // cmp w11, w10
+        if (ArmCondition.HS) goto B76;
+
+    B72:
+        if (w8 != 0) goto B74;
+
+    B73:
+        UnresolvedCall();
+
+    B74:
+        UnityEngine.Playables.ScriptPlayable<object>.GetBehaviour(/* … */);
+        if (x0 == 0) goto B41;
+        UnresolvedCall();
         UnityEngine.Playables.ScriptPlayable<object>.op_Implicit(/* … */);
         return Result();
+
+    B76:
+        // cmp x9, x8
+        if (w8 != 0) goto B74;
+        goto B73;
 
     B38:
         UnresolvedCall();
@@ -141,8 +167,8 @@ class PenlightTrack
         if (ArmCondition.NE) goto B59;
         UnresolvedCall();
         UnresolvedCall();
-        if (x23 != 0) goto B27;
-        goto B34;
+        if (x25 != 0) goto B27;
+        goto B67;
 
     B59:
         UnresolvedCall();

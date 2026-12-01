@@ -71,6 +71,11 @@ class LiveViewBase
         return;
     }
 
+    public virtual void Finish(float duration)
+    {
+        TailJumpIndirect(x2);
+    }
+
     public virtual void Finish3D()
     {
         return;

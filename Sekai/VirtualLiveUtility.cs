@@ -111,11 +111,12 @@ class VirtualLiveUtility
         // Async call: Sekai.Common1ButtonDialog.SetMessageBodyText x1
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x2
         // Async call: Sekai.ScreenManager.get_Instance x2
+        // Async call: Sekai.VirtualLiveUtility.<>c__DisplayClass52_0..ctor x1
+        // Async call: Sekai.VirtualLiveUtility.<>c__DisplayClass52_1..ctor x1
         // Async call: Sekai.WordingManager.Get x1
         // Async call: System.Action..ctor x2
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x2
         // Async call: System.String.IsNullOrEmpty x1
         // Generated implementations: 6, 3420 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
@@ -245,11 +246,31 @@ class VirtualLiveUtility
 
     B26:
         if (x8 == 0) goto B34;
-        if (w9 != 0) goto B61;
-        UnresolvedCall();
+        if (w8 == 0) goto B73;
+        if ((w8 & (1UL << 0)) == 0) goto B74;
 
-    B61:
-        TimeUtility.IsWithinCurrentTime(/* … */);
+    B65:
+        if (w8 == 0) goto B75;
+
+    B66:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        System.Int64.Equals(/* … */);
+        if (w0 == 0) goto B71;
+        System.Int64.Equals(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B72;
+        // cmp x8, x20
+        if (w8 != 0) goto B39;
+        goto B38;
+
+    B34:
+        if (w8 != 0) goto B39;
+        goto B38;
+
+    B71:
+        // cmp x20, x21
+        if (ArmCondition.GE) goto B76;
+
+    B72:
         if (w8 != 0) goto B39;
 
     B38:
@@ -271,19 +292,32 @@ class VirtualLiveUtility
         if (x8 == 0) goto B45;
         goto B46;
 
-    B34:
-        if (w8 != 0) goto B39;
-        goto B38;
-
     B45:
 
     B46:
         return Result();
 
+    B73:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B65;
+
+    B74:
+        UnresolvedCall();
+        if (w8 != 0) goto B66;
+
+    B75:
+        UnresolvedCall();
+        goto B66;
+
     B50:
         UnresolvedCall();
         if (x8 != 0) goto B58;
         goto B26;
+
+    B76:
+        // cmp x8, x20
+        if (w8 != 0) goto B39;
+        goto B38;
 
     B54:
         UnresolvedCall();
@@ -384,36 +418,58 @@ class VirtualLiveUtility
         if ((w9 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
-        goto B47;
+        goto B52;
 
     B46:
-        if ((w9 & (1UL << 0)) != 0) goto B47;
+        if ((w9 & (1UL << 0)) != 0) goto B52;
 
     B12:
         UnresolvedCall();
 
-    B47:
+    B52:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         if (x8 == 0) goto B32;
-        if (w8 != 0) goto B48;
+        if (w8 != 0) goto B53;
         UnresolvedCall();
 
-    B48:
-        TimeUtility.IsWithinCurrentTime(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B7;
+    B53:
+        if ((w8 & (1UL << 0)) != 0) goto B55;
+        UnresolvedCall();
+
+    B55:
+        if (w8 != 0) goto B57;
+        UnresolvedCall();
+
+    B57:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        System.Int64.Equals(/* … */);
+        if (w0 == 0) goto B61;
+        System.Int64.Equals(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B7;
+        // cmp x8, x22
+        if (ArmCondition.GT) goto B7;
+        goto B27;
+
+    B61:
+        // cmp x22, x28
+        if (ArmCondition.LT) goto B7;
+        // cmp x8, x22
+        if (ArmCondition.LE) goto B7;
+
+    B27:
         if (x19 == 0) goto B33;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         goto B7;
 
     B29:
-        goto B50;
+        goto B64;
 
     B30:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B50:
+    B64:
         return Result();
 
     B32:
@@ -440,7 +496,7 @@ class VirtualLiveUtility
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B50;
+        if (x20 == 0) goto B64;
         UnresolvedCall();
 
     B44:
@@ -513,11 +569,14 @@ class VirtualLiveUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B38;
         if (x8 == 0) goto B38;
-        if (w8 != 0) goto B41;
-        UnresolvedCall();
+        if (w8 == 0) goto B46;
+        if ((w8 & (1UL << 0)) == 0) goto B47;
 
-    B41:
-        TimeUtility.TimestampToDateTime(/* … */);
+    B44:
+        if (w8 == 0) goto B48;
+
+    B45:
+        TimeUtility.UnixTimeToDateTime(/* … */);
         goto B27;
 
     B26:
@@ -547,6 +606,18 @@ class VirtualLiveUtility
 
     B34:
         return Result();
+
+    B46:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B44;
+
+    B47:
+        UnresolvedCall();
+        if (w8 != 0) goto B45;
+
+    B48:
+        UnresolvedCall();
+        goto B45;
 
     B38:
         UnresolvedCall();
@@ -605,29 +676,48 @@ class VirtualLiveUtility
         // cmp w0, #1
         if (ArmCondition.NE) goto B40;
 
-    B44:
-        // cmp x24, x8
+    B51:
+        // cmp x25, x8
         if (ArmCondition.GE) goto B40;
 
     B19:
-        if (w8 != 0) goto B45;
+        if (w8 != 0) goto B52;
         UnresolvedCall();
 
-    B45:
+    B52:
         VirtualLiveUtility.GetLatestBeginnerLiveSchedule(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B47;
-        UnresolvedCall();
+        if (w8 == 0) goto B57;
+        if ((w8 & (1UL << 0)) == 0) goto B58;
 
-    B47:
-        TimeUtility.TimestampToDateTime(/* … */);
-        if (x22 == 0) goto B42;
+    B54:
+        if (w8 == 0) goto B59;
+
+    B55:
+        TimeUtility.UnixTimeToDateTime(/* … */);
+        if (x23 != 0) goto B29;
+        goto B42;
+
+    B57:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B54;
+
+    B58:
+        UnresolvedCall();
+        if (w8 != 0) goto B55;
+
+    B59:
+        UnresolvedCall();
+        TimeUtility.UnixTimeToDateTime(/* … */);
+        if (x23 == 0) goto B42;
+
+    B29:
         if (w8 == 0) goto B41;
         TimeUtility.GetCurrentTime(/* … */);
         // tst w8, #0xfffffffe
         if (ArmCondition.EQ) goto B41;
         TimeUtility.IsSameDay(/* … */);
-        if (w0 == 0) goto B44;
+        if (w0 == 0) goto B51;
         if (w8 == 0) goto B37;
         if ((w8 & (1UL << 0)) != 0) goto B16;
         goto B38;
@@ -637,7 +727,7 @@ class VirtualLiveUtility
         VirtualLiveUtility.GetLatestBeginnerLiveSchedule(/* … */);
         VirtualLiveUtility.GetLiveScheduleStatus(/* … */);
         // cmp w0, #1
-        if (ArmCondition.EQ) goto B44;
+        if (ArmCondition.EQ) goto B51;
         goto B40;
 
     B37:
@@ -730,12 +820,12 @@ class VirtualLiveUtility
         if (ArmCondition.EQ) goto B41;
         UnresolvedCall();
         _ = System.DateTime.DayOfWeek;
-        if (w9 == 0) goto B45;
+        if (w9 == 0) goto B48;
         TimeUtility.GetDayOfWeekString(/* … */);
         if (x0 != 0) goto B15;
         goto B16;
 
-    B45:
+    B48:
         UnresolvedCall();
         TimeUtility.GetDayOfWeekString(/* … */);
         if (x0 == 0) goto B16;
@@ -879,7 +969,7 @@ class VirtualLiveUtility
     B7:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B125;
+        if (x22 == 0) goto B140;
         System.Collections.Generic.Dictionary.ValueCollection<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B9:
@@ -928,8 +1018,8 @@ class VirtualLiveUtility
     B28:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B125:
-        if (x20 == 0) goto B65;
+    B140:
+        if (x21 == 0) goto B65;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B31:
@@ -940,18 +1030,18 @@ class VirtualLiveUtility
         if ((w9 & (1UL << 0)) != 0) goto B127;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B36;
-        goto B128;
+        goto B142;
 
     B127:
-        if ((w9 & (1UL << 0)) != 0) goto B128;
+        if ((w9 & (1UL << 0)) != 0) goto B142;
 
     B36:
         UnresolvedCall();
 
-    B128:
+    B142:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B69;
+        if (x21 == 0) goto B69;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -964,24 +1054,49 @@ class VirtualLiveUtility
         if (x0 == 0) goto B70;
         _ = UserVirtualLiveBeginnerScheduleStatus.LiveScheduleStatus;
         if (w0 != 0) goto B31;
-        if (x20 == 0) goto B75;
+        if (x21 == 0) goto B75;
         _ = MasterVirtualLiveBeginnerSchedule.FirstLiveEndTime;
         if (x8 == 0) goto B76;
-        if (w8 != 0) goto B131;
+        if (w8 != 0) goto B145;
         UnresolvedCall();
 
-    B131:
-        TimeUtility.TimestampToDateTime(/* … */);
-        if (w8 != 0) goto B132;
+    B145:
+        if ((w8 & (1UL << 0)) != 0) goto B147;
         UnresolvedCall();
 
-    B132:
+    B147:
+        if (w8 != 0) goto B148;
+        UnresolvedCall();
+
+    B148:
+        TimeUtility.UnixTimeToDateTime(/* … */);
+        if (w8 != 0) goto B150;
+        UnresolvedCall();
+
+    B150:
         _ = System.DateTime.Day;
         _ = System.DateTime.Day;
         System.DateTime.AddDays(/* … */);
-        TimeUtility.DateTimeToTimestamp(/* … */);
-        TimeUtility.IsPassedCurrentTime(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B152;
+        UnresolvedCall();
+
+    B152:
+        if (w8 != 0) goto B154;
+        UnresolvedCall();
+
+    B154:
+        TimeUtility.DateTimeToUnixTime(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B156;
+        UnresolvedCall();
+
+    B156:
+        if (w8 != 0) goto B158;
+        UnresolvedCall();
+
+    B158:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        // cmp x0, x22
+        if (ArmCondition.LT) goto B31;
         if (x19 == 0) goto B78;
         UnresolvedCall();
         goto B31;
@@ -1052,11 +1167,11 @@ class VirtualLiveUtility
         goto B137;
         goto B137;
         goto B137;
-        goto B137;
-        goto B137;
-        goto B137;
         goto B133;
         goto B133;
+        goto B137;
+        goto B137;
+        goto B137;
         goto B133;
         goto B137;
         goto B137;
@@ -1083,8 +1198,8 @@ class VirtualLiveUtility
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B125;
-        UnresolvedCall();
+        if (x20 == 0) goto B140;
+        goto B139;
 
     B136:
         UnresolvedCall();
@@ -1097,6 +1212,8 @@ class VirtualLiveUtility
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B65;
+
+    B139:
         UnresolvedCall();
 
     B121:
@@ -1136,18 +1253,18 @@ class VirtualLiveUtility
         if ((w9 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
-        goto B54;
+        goto B65;
 
     B53:
-        if ((w9 & (1UL << 0)) != 0) goto B54;
+        if ((w9 & (1UL << 0)) != 0) goto B65;
 
     B11:
         UnresolvedCall();
 
-    B54:
+    B65:
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B31;
+        if (x22 == 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1158,18 +1275,26 @@ class VirtualLiveUtility
     B15:
         VirtualLiveUtility.GetLiveScheduleStatus(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B56;
+        if (w8 != 0) goto B67;
         UnresolvedCall();
 
-    B56:
-        TimeUtility.TimestampToDateTime(/* … */);
-        if (x22 == 0) goto B32;
+    B67:
+        if ((w8 & (1UL << 0)) != 0) goto B69;
+        UnresolvedCall();
+
+    B69:
+        if (w8 != 0) goto B71;
+        UnresolvedCall();
+
+    B71:
+        TimeUtility.UnixTimeToDateTime(/* … */);
+        if (x23 == 0) goto B32;
         if (w8 == 0) goto B29;
         TimeUtility.GetCurrentTime(/* … */);
         // tst w8, #0xfffffffe
         if (ArmCondition.EQ) goto B30;
         TimeUtility.IsSameDay(/* … */);
-        // cmp w21, #1
+        // cmp w22, #1
         if ((w8 & (1UL << 0)) == 0) goto B6;
         goto B27;
 
@@ -1203,9 +1328,6 @@ class VirtualLiveUtility
         UnresolvedCall();
         goto B60;
         goto B60;
-        goto B48;
-        goto B48;
-        goto B60;
         goto B60;
         goto B60;
         goto B60;
@@ -1213,6 +1335,9 @@ class VirtualLiveUtility
         goto B48;
         goto B60;
         goto B48;
+        goto B48;
+        goto B48;
+        goto B60;
         goto B48;
 
     B60:
@@ -1240,24 +1365,54 @@ class VirtualLiveUtility
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B15:
+    B18:
         VirtualLiveUtility.GetLatestBeginnerLiveSchedule(/* … */);
-        if (w9 != 0) goto B17;
-        UnresolvedCall();
+        if (w8 == 0) goto B24;
+        if ((w8 & (1UL << 0)) == 0) goto B25;
 
-    B17:
-        TimeUtility.TimestampToDateTime(/* … */);
-        TimeUtility.TimestampToDateTime(/* … */);
+    B20:
+        if (w8 == 0) goto B26;
+
+    B21:
+        TimeUtility.UnixTimeToDateTime(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B27;
+
+    B22:
+        if (w8 == 0) goto B28;
+
+    B23:
+        TimeUtility.UnixTimeToDateTime(/* … */);
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         return Result();
+
+    B24:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+
+    B25:
+        UnresolvedCall();
+        if (w8 != 0) goto B21;
+
+    B26:
+        UnresolvedCall();
+        TimeUtility.UnixTimeToDateTime(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+
+    B27:
+        UnresolvedCall();
+        if (w8 != 0) goto B23;
+
+    B28:
+        UnresolvedCall();
+        goto B23;
     }
 
     public static Dictionary<int, MasterVirtualLive> GetLatestLiveMap()
     {
-        // Generated implementations: 2, 148 bytes total.
+        // Generated implementations: 2, 216 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -1449,61 +1604,117 @@ class VirtualLiveUtility
     public static LiveScheduleStatus GetLiveScheduleStatus(long startAt, long endAt)
     {
         if ((w8 & (1UL << 0)) == 0) goto B10;
-        if (w8 == 0) goto B38;
+        if (w8 == 0) goto B52;
 
-    B36:
+    B44:
         TimeUtility.GetCurrentTimestamp(/* … */);
-        TimeUtility.IsPassedTime(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B3;
+        // cmp x0, x20
+        if (ArmCondition.GE) goto B53;
 
-    B37:
-        return Result();
+    B45:
+        if (w8 == 0) goto B63;
+        if ((w8 & (1UL << 0)) == 0) goto B64;
+
+    B47:
+        if (w8 == 0) goto B65;
+
+    B48:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        System.Int64.Equals(/* … */);
+        if (w0 == 0) goto B54;
+        System.Int64.Equals(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B16;
+        // cmp x8, x21
+        if (ArmCondition.GT) goto B16;
+        goto B56;
 
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B36;
+        if (w8 != 0) goto B44;
 
-    B38:
+    B52:
         UnresolvedCall();
         TimeUtility.GetCurrentTimestamp(/* … */);
-        TimeUtility.IsPassedTime(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B37;
+        // cmp x0, x20
+        if (ArmCondition.LT) goto B45;
 
-    B3:
-        if (w8 == 0) goto B41;
-        TimeUtility.IsWithinCurrentTime(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B16;
-
-    B40:
+    B53:
         return Result();
 
-    B41:
-        UnresolvedCall();
-        TimeUtility.IsWithinCurrentTime(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B40;
+    B54:
+        // cmp x21, x19
+        if (ArmCondition.LT) goto B16;
+        // cmp x8, x21
+        if (ArmCondition.LE) goto B16;
+
+    B56:
+        return Result();
 
     B16:
         if (w8 == 0) goto B31;
+        if (w8 == 0) goto B70;
+
+    B57:
+        if ((w8 & (1UL << 0)) == 0) goto B71;
+
+    B58:
         if (w8 == 0) goto B26;
 
-    B42:
-        TimeUtility.IsWithinCurrentTime(/* … */);
-        // cmp w0, #0
+    B59:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        System.Int64.Equals(/* … */);
+        if (w0 == 0) goto B66;
+        System.Int64.Equals(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B69;
+        // cmp x8, x20
+        if (ArmCondition.LE) goto B68;
+        goto B69;
+
+    B63:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B47;
+
+    B64:
+        UnresolvedCall();
+        if (w8 != 0) goto B48;
+
+    B65:
+        UnresolvedCall();
+        goto B48;
+
+    B66:
+        // cmp x20, x21
+        if (ArmCondition.LT) goto B69;
+        // cmp x8, x20
+        if (ArmCondition.LE) goto B69;
+
+    B68:
+        return Result();
+
+    B69:
         return Result();
 
     B31:
         UnresolvedCall();
-        if (w8 != 0) goto B42;
+        if (w8 != 0) goto B57;
+
+    B70:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B58;
+
+    B71:
+        UnresolvedCall();
+        if (w8 != 0) goto B59;
 
     B26:
         UnresolvedCall();
-        goto B42;
+        goto B59;
     }
 
     public static UniTask<ValueTuple<VirtualLiveState, string>> GetNearVirtualLiveState()
     {
-        // Async MoveNext: 3068 bytes, 189 blocks, 64 conditional branches.
+        // Async MoveNext: 3076 bytes, 189 blocks, 64 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.MasterVirtualLive.GetAppealText x1
@@ -1523,7 +1734,7 @@ class VirtualLiveUtility
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.String.op_Equality x4
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x6
-        // Generated implementations: 4, 3384 bytes total.
+        // Generated implementations: 4, 3392 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1545,9 +1756,9 @@ class VirtualLiveUtility
     {
         // Generated implementations: 1, 24 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B35;
+        if (w8 == 0) goto B45;
 
-    B34:
+    B44:
         TimeUtility.GetCurrentTimestamp(/* … */);
         if (x19 != 0) goto B6;
         goto B32;
@@ -1559,9 +1770,9 @@ class VirtualLiveUtility
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B34;
+        if (w8 != 0) goto B44;
 
-    B35:
+    B45:
         UnresolvedCall();
         TimeUtility.GetCurrentTimestamp(/* … */);
         if (x19 == 0) goto B32;
@@ -1926,7 +2137,7 @@ class VirtualLiveUtility
 
     public static Dictionary<int, MasterVirtualLive> GetPastLiveMap(int intervalDay, int offset = 0)
     {
-        // Generated implementations: 3, 280 bytes total.
+        // Generated implementations: 3, 440 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1952,30 +2163,44 @@ class VirtualLiveUtility
     B2:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (w8 != 0) goto B31;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B31:
+    B36:
         TimeUtility.GetCurrentTimestamp(/* … */);
-        if (x20 == 0) goto B35;
-        TimeUtility.TimestampToDateTime(/* … */);
-        if (w8 != 0) goto B33;
+        if (x20 == 0) goto B48;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
 
-    B33:
+    B39:
+        if (w8 != 0) goto B40;
+        UnresolvedCall();
+
+    B40:
+        TimeUtility.UnixTimeToDateTime(/* … */);
+        if (w8 != 0) goto B41;
+        UnresolvedCall();
+
+    B41:
         _ = System.DateTime.Hour;
         _ = System.DateTime.Minute;
         _ = System.DateTime.Second;
         _ = System.DateTime.Millisecond;
-        if (w8 != 0) goto B34;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B34:
+    B43:
         CallConstructor<System.TimeSpan>(/* … */);
         System.DateTime.op_Subtraction(/* … */);
-        TimeUtility.DateTimeToTimestamp(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B46;
+        if (w8 == 0) goto B47;
+
+    B45:
+        TimeUtility.DateTimeToUnixTime(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B35;
+        if (x0 == 0) goto B48;
+
+    B16:
         MasterDataManager.GetMasterVirtualLiveMap(/* … */);
         if (x0 == 0) goto B30;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
@@ -1988,6 +2213,19 @@ class VirtualLiveUtility
         if (w8 == 0) goto B25;
         if (x22 != 0) goto B29;
         goto B26;
+
+    B46:
+        UnresolvedCall();
+        if (w8 != 0) goto B45;
+
+    B47:
+        UnresolvedCall();
+        TimeUtility.DateTimeToUnixTime(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B16;
+
+    B48:
+        UnresolvedCall();
 
     B24:
         goto B30;
@@ -2017,9 +2255,6 @@ class VirtualLiveUtility
 
     B30:
         return Result();
-
-    B35:
-        UnresolvedCall();
     }
 
     public static ValueTuple<bool, string> GetPlayerHUDIconStatus(PlayerPropertyConst.LobbyStatus lobbyStatus)
@@ -2154,7 +2389,7 @@ class VirtualLiveUtility
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B68;
+        if (x0 == 0) goto B84;
         MasterDataManager.GetMasterVirtualLiveMap(/* … */);
         if (x0 == 0) goto B37;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
@@ -2162,7 +2397,7 @@ class VirtualLiveUtility
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (x0 == 0) goto B68;
+        if (x0 == 0) goto B84;
         System.Collections.Generic.Dictionary.ValueCollection<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B7:
@@ -2171,41 +2406,63 @@ class VirtualLiveUtility
         if ((w9 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
-        goto B62;
+        goto B70;
 
     B61:
-        if ((w9 & (1UL << 0)) != 0) goto B62;
+        if ((w9 & (1UL << 0)) != 0) goto B70;
 
     B12:
         UnresolvedCall();
 
-    B62:
+    B70:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B7;
-        if (w8 != 0) goto B63;
+        if (x21 == 0) goto B7;
+        if (w8 != 0) goto B71;
         UnresolvedCall();
 
-    B63:
-        TimeUtility.IsWithinCurrentTime(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B7;
+    B71:
+        if ((w8 & (1UL << 0)) != 0) goto B73;
+        UnresolvedCall();
+
+    B73:
+        if (w8 != 0) goto B75;
+        UnresolvedCall();
+
+    B75:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        System.Int64.Equals(/* … */);
+        if (w0 == 0) goto B79;
+        System.Int64.Equals(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B7;
+        // cmp x8, x22
+        if (ArmCondition.GT) goto B7;
+        goto B26;
+
+    B79:
+        // cmp x22, x26
+        if (ArmCondition.LT) goto B7;
+        // cmp x8, x22
+        if (ArmCondition.LE) goto B7;
+
+    B26:
         // cmp w8, #1
         if (ArmCondition.NE) goto B35;
         if (x8 == 0) goto B43;
         if (w9 == 0) goto B44;
         if (x0 == 0) goto B42;
         _ = MasterVirtualLiveBeginnerSchedule.DayOfWeek;
-        if (w8 != 0) goto B64;
+        if (w8 != 0) goto B81;
         UnresolvedCall();
 
-    B64:
+    B81:
         TimeUtility.GetCurrentTime(/* … */);
-        if (w8 != 0) goto B65;
+        if (w8 != 0) goto B82;
         UnresolvedCall();
 
-    B65:
+    B82:
         _ = System.DateTime.DayOfWeek;
-        // cmp w21, w0
+        // cmp w22, w0
         if (ArmCondition.NE) goto B7;
 
     B35:
@@ -2224,23 +2481,23 @@ class VirtualLiveUtility
 
     B40:
         UnresolvedCall();
-        goto B67;
+        goto B85;
+
+    B84:
+        UnresolvedCall();
 
     B42:
         UnresolvedCall();
-        goto B67;
+        goto B85;
 
     B43:
         UnresolvedCall();
-        goto B67;
+        goto B85;
 
     B44:
         UnresolvedCall();
 
-    B67:
-
-    B68:
-        UnresolvedCall();
+    B85:
         goto B56;
         goto B56;
         goto B56;
@@ -2378,28 +2635,50 @@ class VirtualLiveUtility
 
     public static TimeSpan GetUntilLiveTimeSpan(MasterVirtualLiveBeginnerSchedule schedule)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B15;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B26;
+        if (w8 == 0) goto B27;
 
-    B15:
-        if (w8 != 0) goto B17;
-        UnresolvedCall();
-
-    B17:
+    B22:
         VirtualLiveUtility.GetLatestBeginnerLiveSchedule(/* … */);
-        if (w9 != 0) goto B19;
-        UnresolvedCall();
+        if (w8 == 0) goto B28;
 
-    B19:
-        TimeUtility.TimestampToDateTime(/* … */);
+    B23:
+        if ((w8 & (1UL << 0)) == 0) goto B29;
+
+    B24:
+        if (w8 == 0) goto B30;
+
+    B25:
+        TimeUtility.UnixTimeToDateTime(/* … */);
         TimeUtility.GetCurrentTime(/* … */);
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
     B7:
         TailCall(System.DateTime.op_Subtraction);
+
+    B26:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B22;
+
+    B27:
+        UnresolvedCall();
+        VirtualLiveUtility.GetLatestBeginnerLiveSchedule(/* … */);
+        if (w8 != 0) goto B23;
+
+    B28:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B24;
+
+    B29:
+        UnresolvedCall();
+        if (w8 != 0) goto B25;
+
+    B30:
+        UnresolvedCall();
+        goto B25;
     }
 
     public static TimeSpan GetUntilLiveTimeSpan(MasterVirtualLiveSchedule schedule)
@@ -2410,17 +2689,32 @@ class VirtualLiveUtility
 
     B2:
         if (x19 == 0) goto B12;
-        if (w8 != 0) goto B15;
-        UnresolvedCall();
+        if (w8 == 0) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
 
-    B15:
-        TimeUtility.TimestampToDateTime(/* … */);
+    B18:
+        if (w8 == 0) goto B22;
+
+    B19:
+        TimeUtility.UnixTimeToDateTime(/* … */);
         TimeUtility.GetCurrentTime(/* … */);
         if (w8 != 0) goto B8;
         UnresolvedCall();
 
     B8:
         TailCall(System.DateTime.op_Subtraction);
+
+    B20:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+
+    B21:
+        UnresolvedCall();
+        if (w8 != 0) goto B19;
+
+    B22:
+        UnresolvedCall();
+        goto B19;
 
     B12:
         UnresolvedCall();
@@ -2433,9 +2727,9 @@ class VirtualLiveUtility
 
     B2:
         VirtualLiveUtility.GetLatestBeginnerLiveSchedule(/* … */);
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B10;
 
-    B7:
+    B9:
         TimeUtility.GetCurrentTimestamp(/* … */);
         return Result();
 
@@ -2447,11 +2741,12 @@ class VirtualLiveUtility
     B5:
         UnresolvedCall();
         VirtualLiveUtility.GetLatestBeginnerLiveSchedule(/* … */);
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B9;
 
-    B8:
+    B10:
         UnresolvedCall();
-        goto B7;
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        return Result();
     }
 
     public static long GetUntilLiveTimestamp(MasterVirtualLiveSchedule schedule)
@@ -2461,11 +2756,11 @@ class VirtualLiveUtility
 
     B2:
         if (x19 == 0) goto B6;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B10;
         TimeUtility.GetCurrentTimestamp(/* … */);
         return Result();
 
-    B8:
+    B10:
         UnresolvedCall();
         TimeUtility.GetCurrentTimestamp(/* … */);
         return Result();
@@ -2701,10 +2996,10 @@ class VirtualLiveUtility
 
     B16:
         if (x20 == 0) goto B48;
-        if (w8 != 0) goto B55;
+        if (w8 != 0) goto B63;
         UnresolvedCall();
 
-    B55:
+    B63:
         TimeUtility.GetCurrentTimestamp(/* … */);
         VirtualLiveUtility.GetUntilLiveTimeSpan(/* … */);
         if (x8 == 0) goto B48;
@@ -2736,7 +3031,7 @@ class VirtualLiveUtility
         VirtualLiveUtility.GetLatestBeginnerLiveSchedule(/* … */);
         if (w8 == 0) goto B44;
 
-    B59:
+    B64:
         TimeUtility.GetCurrentTimestamp(/* … */);
         VirtualLiveUtility.GetUntilLiveTimeSpan(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -2767,11 +3062,11 @@ class VirtualLiveUtility
     B43:
         UnresolvedCall();
         VirtualLiveUtility.GetLatestBeginnerLiveSchedule(/* … */);
-        if (w8 != 0) goto B59;
+        if (w8 != 0) goto B64;
 
     B44:
         UnresolvedCall();
-        goto B59;
+        goto B64;
 
     B45:
         UnresolvedCall();
@@ -2806,7 +3101,7 @@ class VirtualLiveUtility
         // Async call: System.Action..ctor x3
         // Async call: System.Double.ToString x1
         // Async call: System.Math.Round x1
-        // Generated implementations: 8, 3768 bytes total.
+        // Generated implementations: 8, 3776 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -3082,10 +3377,10 @@ class VirtualLiveUtility
         // Async call: Sekai.HonorRewardSubWindowDialog.Setup x1
         // Async call: Sekai.ScreenManager.ShowSubWindowDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
+        // Async call: Sekai.VirtualLiveUtility.<>c__DisplayClass31_0..ctor x1
         // Async call: Sekai.WordingManager.Get x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Generated implementations: 4, 1568 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
@@ -3219,7 +3514,7 @@ class VirtualLiveUtility
     private static void ShowPrivateMemberCountRewardsDialog(VirtualLiveRewardData reward, Action finished)
     {
         // Generated implementations: 1, 248 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3228,10 +3523,10 @@ class VirtualLiveUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
+    B32:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B23;
+        if (x22 == 0) goto B23;
         UnresolvedCall();
         if (x19 == 0) goto B23;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -3250,11 +3545,21 @@ class VirtualLiveUtility
         UserDataManager.GetUnreadTopics(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (w8 != 0) goto B27;
+        if (w8 == 0) goto B41;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
+
+    B35:
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
 
-    B27:
-        TailCall(Sekai.UIUtility.ShowRewardDialog);
+    B36:
+        if (w8 != 0) goto B38;
+        UnresolvedCall();
+
+    B38:
+        UIUtility.ShowRewardDialog(/* … */);
+        goto B40;
 
     B16:
         UnresolvedCall();
@@ -3267,11 +3572,16 @@ class VirtualLiveUtility
 
     B28:
         UnresolvedCall();
-        if (x19 == 0) goto B30;
+        if (x19 == 0) goto B40;
         TailJumpIndirect(x2);
 
-    B30:
+    B40:
         return;
+
+    B41:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B35;
+        goto B36;
 
     B23:
         UnresolvedCall();
@@ -3279,7 +3589,7 @@ class VirtualLiveUtility
 
     private static UniTask ShowResponseRewardDialog(UserVirtualLiveUpdateResponse response, string liveName, bool isStreamingLive = false)
     {
-        // Async MoveNext: 5552 bytes, 327 blocks, 121 conditional branches.
+        // Async MoveNext: 5416 bytes, 325 blocks, 120 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x3
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x6
@@ -3287,14 +3597,15 @@ class VirtualLiveUtility
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.UIUtility.ShowRewardDialog x1
         // Async call: Sekai.VirtualLiveHomeRewardSubWindowDialog.Setup x1
+        // Async call: Sekai.VirtualLiveUtility.ShowHonorRewardDialog x1
+        // Async call: Sekai.VirtualLiveUtility.<>c__DisplayClass30_0..ctor x1
         // Async call: System.Action..ctor x3
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x9
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x3
         // Async call: System.Linq.Enumerable.Concat<__Il2CppFullySharedGenericType> x6
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x3
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x9
-        // Async call: System.Object..ctor x1
-        // Generated implementations: 18, 6832 bytes total.
+        // Generated implementations: 18, 6696 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -3397,10 +3708,10 @@ class VirtualLiveUtility
     B16:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B20:
+    B21:
         TailCall(Sekai.UIUtility.PlayLiveTransition);
 
     B19:
@@ -3409,7 +3720,7 @@ class VirtualLiveUtility
 
     public static bool ShowTutorialStoryFromSelect(Action onFinished, Object obj)
     {
-        // Generated implementations: 2, 812 bytes total.
+        // Generated implementations: 2, 816 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -3465,16 +3776,16 @@ class VirtualLiveUtility
     B26:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x19 == 0) goto B20;
+        if (x19 == 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B20;
+        if (x8 == 0) goto B13;
         if (x1 == 0) goto B8;
         if (x9 == 0) goto B8;
         System.Linq.Enumerable.Concat<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B20;
+        if (x8 == 0) goto B13;
 
     B8:
         if (x1 == 0) goto B11;
@@ -3485,26 +3796,41 @@ class VirtualLiveUtility
     B11:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B15;
-        if (w9 == 0) goto B34;
+        if (w9 == 0) goto B43;
         TailCall(Sekai.VirtualLiveUtility.ShowPrivateMemberCountRewardsDialog);
 
     B15:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B13;
         UserDataManager.GetUnreadTopics(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (w8 != 0) goto B33;
+        if (w8 == 0) goto B44;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
+
+    B39:
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
 
-    B33:
-        TailCall(Sekai.UIUtility.ShowRewardDialog);
+    B40:
+        if (w8 != 0) goto B42;
+        UnresolvedCall();
 
-    B34:
+    B42:
+        UIUtility.ShowRewardDialog(/* … */);
+        return;
+
+    B43:
         UnresolvedCall();
         TailCall(Sekai.VirtualLiveUtility.ShowPrivateMemberCountRewardsDialog);
 
-    B20:
+    B44:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B39;
+        goto B40;
+
+    B13:
         UnresolvedCall();
     }
 
@@ -3540,10 +3866,10 @@ class VirtualLiveUtility
         ScreenManager.DisableTapScreen(/* … */);
 
     B10:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B14:
+    B15:
         TailCall(Sekai.UIUtility.PlayLiveTransition);
 
     B13:

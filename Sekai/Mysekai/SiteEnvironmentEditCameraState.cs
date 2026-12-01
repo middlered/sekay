@@ -20,10 +20,7 @@ class SiteEnvironmentEditCameraState
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        _ = ClientConfig.Mysekai.FieldCameraConfigAddDistanceRatio;
-        _ = ClientConfig.Mysekai.FieldCameraConfigMoveLookAtRatio;
+        CallConstructor<Mysekai.FieldCameraStateBase>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
@@ -76,10 +73,10 @@ class SiteEnvironmentEditCameraState
     public override void OnDrag(Vector2 pos, Vector2 delta)
     {
         if (x8 == 0) goto B4;
-        if ((w8 & (1UL << 0)) == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B7;
         return;
 
-    B6:
+    B7:
         Mysekai.FieldCameraStateBase.MoveLookAt(/* … */);
         TailCall(Sekai.Mysekai.FieldCameraStateBase.ClampCameraLookAtToFloorBounds);
 
@@ -94,23 +91,29 @@ class SiteEnvironmentEditCameraState
 
     public void OnEnter()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
-        if (x10 == 0) goto B16;
+    B23:
+        if (x0 == 0) goto B16;
         if (x8 == 0) goto B16;
         if (x9 == 0) goto B16;
+        _ = Mysekai.FieldCamera.PrevState;
+        // cmp w0, #2
+        if (ArmCondition.NE) goto B27;
+        if (x9 == 0) goto B16;
         if (x10 == 0) goto B16;
-        // cmp w10, #2
-        if (ArmCondition.NE) goto B19;
-        goto B20;
+        if (x8 == 0) goto B16;
+        goto B28;
 
-    B19:
+    B27:
+        if (x9 == 0) goto B16;
 
-    B20:
+    B28:
+        if (x9 == 0) goto B16;
+        if (x8 == 0) goto B16;
         Mysekai.FieldCameraStateBase.DoTweenCameraSetting(/* … */);
         if (x8 == 0) goto B16;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -178,16 +181,14 @@ class SiteEnvironmentEditCameraState
 
     public override void OnPinch(float distance)
     {
-        if (x8 == 0) goto B4;
-        if ((w9 & (1UL << 0)) != 0) goto B2;
-        if (x8 == 0) goto B4;
-        // fcmp s0, s3
-        // fcmp s0, s2
-
-    B2:
+        if (x8 == 0) goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
         return;
 
-    B4:
+    B10:
+        TailCall(Sekai.Mysekai.FieldCameraStateBase.AddDistance);
+
+    B11:
         UnresolvedCall();
     }
 

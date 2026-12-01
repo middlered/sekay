@@ -180,6 +180,10 @@ class ResourceManager
         if (x22 == 0) goto B25;
         UnresolvedCall();
         if (x8 == 0) goto B25;
+        if (w8 != 0) goto B62;
+        UnresolvedCall();
+
+    B62:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B56;
@@ -215,31 +219,74 @@ class ResourceManager
 
     public void SetupTimelineBehaviour()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 72 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B23:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         if (x8 == 0) goto B17;
         if (x19 == 0) goto B17;
         _ = Core.Streaming.StreamingLivePerformanceController.PerformancePlayableTimelineAsset;
         if (w8 == 0) goto B7;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B8;
+        if ((w0 & (1UL << 0)) == 0) goto B25;
 
-    B6:
+    B24:
         return;
 
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B6;
+        if ((w0 & (1UL << 0)) != 0) goto B24;
 
-    B8:
+    B25:
         _ = UnityEngine.Component.transform;
         Core.Streaming.StreamingLivePerformanceController.SetupEffectClip(/* … */);
         _ = UnityEngine.Component.transform;
         Core.Streaming.StreamingLivePerformanceController.SetupMeshClip(/* … */);
+        if (x0 == 0) goto B17;
+        CallIndirect(x9);
+        if (x22 == 0) goto B17;
+        if (x0 == 0) goto B32;
+        // cmp w11, w10
+        if (ArmCondition.HS) goto B34;
+        // cmp w12, w10
+        if (ArmCondition.LO) goto B35;
+
+    B30:
+        // cmp x10, x9
+        UnresolvedCall();
+        if (x8 != 0) goto B36;
+        goto B17;
+
+    B32:
+        UnresolvedCall();
+        if (x8 != 0) goto B36;
+        goto B17;
+
+    B34:
+        // cmp x8, x9
+        // cmp w12, w10
+        if (ArmCondition.HS) goto B30;
+
+    B35:
+        UnresolvedCall();
+        if (x8 == 0) goto B17;
+
+    B36:
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
         Core.Streaming.StreamingLivePerformanceController.SetupJumpTimeClip(/* … */);
         Core.Streaming.StreamingLivePerformanceController.SetupActionTimeClip(/* … */);
         if (x0 == 0) goto B17;
@@ -254,11 +301,11 @@ class ResourceManager
 
     B19:
         UnresolvedCall();
-        goto B20;
+        goto B37;
 
     B15:
 
-    B20:
+    B37:
         CallIndirect(x9);
         TailCall(Sekai.Core.Streaming.StreamingLivePerformanceController.SetupShoutTimeClip);
 

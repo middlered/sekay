@@ -1120,10 +1120,10 @@ class MysekaiPresetUtility
     B41:
         CallIndirect(x8);
         if (x0 == 0) goto B59;
-        if (w8 != 0) goto B89;
+        if (w8 != 0) goto B93;
         UnresolvedCall();
 
-    B89:
+    B93:
         Mysekai.MysekaiFixtureUtility.IsListUncountedFixtures(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B26;
         if (w8 != 0) goto B47;
@@ -1768,9 +1768,9 @@ class MysekaiPresetUtility
         if (x19 == 0) goto B66;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        // cmp w26, #1
+        // cmp w27, #1
         if (ArmCondition.LT) goto B65;
-        goto B71;
+        goto B104;
 
     B68:
         if (x0 == 0) goto B66;
@@ -1780,15 +1780,15 @@ class MysekaiPresetUtility
         if (x20 == 0) goto B66;
         UnresolvedCall();
 
-    B70:
-        // cmp w26, w21
+    B103:
+        // cmp w27, w21
         if (ArmCondition.EQ) goto B65;
 
-    B71:
+    B104:
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiPresetUtility.<>c__DisplayClass65_0>(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x23 == 0) goto B66;
+        if (x24 == 0) goto B66;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B66;
@@ -1797,28 +1797,63 @@ class MysekaiPresetUtility
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B68;
         if (x0 == 0) goto B66;
-        if (w9 == 0) goto B80;
-        Mysekai.MysekaiFixtureUtility.IsWallAppearance(/* … */);
-        if (w0 == 0) goto B24;
+        if (w8 == 0) goto B110;
+        if ((w8 & (1UL << 0)) == 0) goto B111;
 
-    B77:
+    B108:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B112;
+        goto B66;
+
+    B110:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B108;
+
+    B111:
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B66;
+
+    B112:
+        MasterDataManager.GetMasterFixture(/* … */);
+        if (x0 == 0) goto B24;
+        // cmp w8, #4
+        if (ArmCondition.NE) goto B24;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B66;
         if (w8 == 0) goto B83;
         if (x1 != 0) goto B85;
         goto B38;
 
-    B80:
-        UnresolvedCall();
-        Mysekai.MysekaiFixtureUtility.IsWallAppearance(/* … */);
-        if (w0 != 0) goto B77;
-
     B24:
         if (x8 == 0) goto B66;
-        if (w9 == 0) goto B87;
-        Mysekai.MysekaiFixtureUtility.IsFloorAppearance(/* … */);
-        if (w0 == 0) goto B70;
-        goto B88;
+        if (w8 == 0) goto B119;
+        if ((w8 & (1UL << 0)) == 0) goto B120;
+
+    B117:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B121;
+        goto B66;
+
+    B119:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B117;
+
+    B120:
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B66;
+
+    B121:
+        MasterDataManager.GetMasterFixture(/* … */);
+        if (x0 == 0) goto B103;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B103;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B66;
+        if (w8 == 0) goto B94;
+        if (x1 != 0) goto B96;
+        goto B50;
 
     B83:
         UnresolvedCall();
@@ -1839,18 +1874,6 @@ class MysekaiPresetUtility
         if (w8 == 0) goto B92;
         if (x1 != 0) goto B100;
         goto B46;
-
-    B87:
-        UnresolvedCall();
-        Mysekai.MysekaiFixtureUtility.IsFloorAppearance(/* … */);
-        if (w0 == 0) goto B70;
-
-    B88:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B66;
-        if (w8 == 0) goto B94;
-        if (x1 != 0) goto B96;
-        goto B50;
 
     B92:
         UnresolvedCall();
@@ -1903,7 +1926,7 @@ class MysekaiPresetUtility
     B100:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 != 0) goto B63;
-        goto B70;
+        goto B103;
 
     B65:
         return Result();
@@ -2974,40 +2997,61 @@ class MysekaiPresetUtility
         if ((w9 & (1UL << 0)) != 0) goto B95;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
-        goto B96;
+        goto B114;
 
     B95:
-        if ((w9 & (1UL << 0)) != 0) goto B96;
+        if ((w9 & (1UL << 0)) != 0) goto B114;
 
     B19:
         UnresolvedCall();
 
-    B96:
+    B114:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B51;
-        if (w8 != 0) goto B97;
+        if (x22 == 0) goto B52;
+        if (w8 != 0) goto B115;
         UnresolvedCall();
 
-    B97:
-        Mysekai.MysekaiFixtureUtility.IsHomeFixture(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B14;
+    B115:
+        if ((w8 & (1UL << 0)) != 0) goto B117;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B117:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B52;
+        if (x0 == 0) goto B50;
+        MasterDataManager.GetMasterFixture(/* … */);
+        if (x0 == 0) goto B14;
+        if (w8 != 0) goto B121;
+        UnresolvedCall();
+
+    B121:
+        if ((w8 & (1UL << 0)) != 0) goto B123;
+        UnresolvedCall();
+
+    B123:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B50;
+        MasterDataManager.GetMasterSystemFixture(/* … */);
+        if (x0 == 0) goto B14;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B14;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B53;
         UserDataManager.GetUserMysekaiFixture(/* … */);
         if (x0 == 0) goto B14;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B54;
+        if (x0 == 0) goto B129;
         MasterDataManager.GetMysekaiFixtures(/* … */);
-        if (x0 == 0) goto B53;
+        if (x0 == 0) goto B54;
         // cmp w8, #1
         if (ArmCondition.LT) goto B14;
 
-    B99:
-        if (x19 == 0) goto B50;
+    B126:
+        if (x21 == 0) goto B51;
         // cmp w10, w11
         if (ArmCondition.EQ) goto B101;
-        if (ArmCondition.NE) goto B99;
+        if (ArmCondition.NE) goto B126;
         goto B14;
 
     B101:
@@ -3017,9 +3061,9 @@ class MysekaiPresetUtility
 
     B102:
 
-    B103:
+    B127:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 != 0) goto B106;
+        if (x22 != 0) goto B106;
         // cmp w8, #2
         if (ArmCondition.EQ) goto B4;
         goto B71;
@@ -3043,6 +3087,11 @@ class MysekaiPresetUtility
     B54:
         UnresolvedCall();
         goto B70;
+
+    B129:
+        UnresolvedCall();
+        goto B70;
+        goto B68;
         goto B68;
         goto B68;
         goto B68;
@@ -3061,7 +3110,7 @@ class MysekaiPresetUtility
         if (ArmCondition.NE) goto B79;
         UnresolvedCall();
         UnresolvedCall();
-        goto B103;
+        goto B127;
 
     B105:
         UnresolvedCall();
@@ -4966,64 +5015,87 @@ class MysekaiPresetUtility
         if (x19 == 0) goto B59;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
-    B84:
+    B102:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B46;
         if ((w9 & (1UL << 0)) != 0) goto B85;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
-        goto B86;
+        goto B104;
 
     B85:
-        if ((w9 & (1UL << 0)) != 0) goto B86;
+        if ((w9 & (1UL << 0)) != 0) goto B104;
 
     B17:
         UnresolvedCall();
 
-    B86:
+    B104:
         UnresolvedCall();
         UnresolvedCall();
-        if (x28 == 0) goto B52;
-        if (x8 == 0) goto B53;
-        // cmp w20, #1
-        if (ArmCondition.MI) goto B84;
+        if (x22 == 0) goto B121;
+        if (x8 == 0) goto B52;
+        // cmp w23, #1
+        if (ArmCondition.MI) goto B102;
         goto B89;
 
-    B88:
-        // cmp w20, #0
-        if (ArmCondition.LE) goto B84;
+    B106:
+        // cmp w23, #0
+        if (ArmCondition.LE) goto B102;
 
     B89:
         if (x0 == 0) goto B55;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x21 == 0) goto B54;
-        if (w8 != 0) goto B91;
+        if (x24 == 0) goto B54;
+        if (w8 != 0) goto B108;
         UnresolvedCall();
 
-    B91:
-        Mysekai.MysekaiFixtureUtility.IsBlock(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B88;
-        if (w8 != 0) goto B94;
+    B108:
+        if ((w8 & (1UL << 0)) != 0) goto B110;
         UnresolvedCall();
 
-    B94:
+    B110:
+        if (w8 == 0) goto B113;
+        if ((w8 & (1UL << 0)) == 0) goto B114;
+        goto B115;
+
+    B113:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B115;
+
+    B114:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B115:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B53;
+        MasterDataManager.GetMasterFixture(/* … */);
+        if (x0 == 0) goto B92;
+        System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B106;
+
+    B92:
+        if (w8 != 0) goto B118;
+        UnresolvedCall();
+
+    B118:
         Mysekai.MysekaiPresetUtility.GetUserNormalFixtureCount(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B56;
         UserDataManager.GetUserMysekaiFixture(/* … */);
-        if (x0 == 0) goto B96;
-        // cmp w8, w22
-        if (ArmCondition.GE) goto B88;
+        if (x0 == 0) goto B120;
+        // cmp w8, w25
+        if (ArmCondition.GE) goto B106;
         goto B44;
 
-    B96:
-        // cmp w8, w22
-        if (ArmCondition.GE) goto B88;
+    B120:
+        // cmp w8, w25
+        if (ArmCondition.GE) goto B106;
 
     B44:
         if (x0 == 0) goto B57;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
-        goto B88;
+        goto B106;
 
     B46:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
@@ -5032,6 +5104,10 @@ class MysekaiPresetUtility
 
     B48:
         return Result();
+
+    B121:
+        UnresolvedCall();
+        goto B58;
 
     B52:
         UnresolvedCall();
@@ -5060,6 +5136,7 @@ class MysekaiPresetUtility
 
     B59:
         UnresolvedCall();
+        goto B97;
         goto B97;
         goto B97;
         goto B97;
@@ -5773,7 +5850,7 @@ class MysekaiPresetUtility
 
     public static bool IsHouseIncludedInLayout(MysekaiSiteType siteType, List<UserMysekaiSiteHousingLayoutData> layouts)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B77;
+        if ((w8 & (1UL << 0)) != 0) goto B98;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5785,8 +5862,8 @@ class MysekaiPresetUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B77:
-        if (x19 == 0) goto B93;
+    B98:
+        if (x20 == 0) goto B93;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B4:
@@ -5818,26 +5895,47 @@ class MysekaiPresetUtility
         if ((w9 & (1UL << 0)) != 0) goto B81;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B19;
-        goto B82;
+        goto B101;
 
     B81:
-        if ((w9 & (1UL << 0)) != 0) goto B82;
+        if ((w9 & (1UL << 0)) != 0) goto B101;
 
     B19:
         UnresolvedCall();
 
-    B82:
+    B101:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B45;
-        if (w8 != 0) goto B83;
+        if (x22 == 0) goto B46;
+        if (w8 != 0) goto B102;
         UnresolvedCall();
 
-    B83:
-        Mysekai.MysekaiFixtureUtility.IsHomeFixture(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B14;
+    B102:
+        if ((w8 & (1UL << 0)) != 0) goto B104;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B104:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B46;
+        if (x0 == 0) goto B45;
+        MasterDataManager.GetMasterFixture(/* … */);
+        if (x0 == 0) goto B14;
+        if (w8 != 0) goto B108;
+        UnresolvedCall();
+
+    B108:
+        if ((w8 & (1UL << 0)) != 0) goto B110;
+        UnresolvedCall();
+
+    B110:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B45;
+        MasterDataManager.GetMasterSystemFixture(/* … */);
+        if (x0 == 0) goto B14;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B14;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B115;
         UserDataManager.GetUserMysekaiFixture(/* … */);
         if (x0 == 0) goto B38;
         // cmp w8, #0
@@ -5852,9 +5950,9 @@ class MysekaiPresetUtility
 
     B40:
 
-    B86:
+    B113:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 != 0) goto B90;
+        if (x22 != 0) goto B90;
         // cmp w8, #2
         if (ArmCondition.EQ) goto B4;
         goto B58;
@@ -5866,6 +5964,11 @@ class MysekaiPresetUtility
     B46:
         UnresolvedCall();
         goto B92;
+
+    B115:
+        UnresolvedCall();
+        goto B92;
+        goto B87;
         goto B87;
         goto B87;
         goto B87;
@@ -5879,7 +5982,7 @@ class MysekaiPresetUtility
         if (ArmCondition.NE) goto B66;
         UnresolvedCall();
         UnresolvedCall();
-        goto B86;
+        goto B113;
 
     B89:
         UnresolvedCall();
@@ -5901,12 +6004,12 @@ class MysekaiPresetUtility
         UnresolvedCall();
         goto B69;
         goto B74;
+        goto B74;
         goto B68;
 
     B68:
 
     B69:
-        goto B74;
         goto B74;
         goto B74;
         goto B74;
@@ -8679,15 +8782,81 @@ class MysekaiPresetUtility
         _ = Mysekai.FixtureController.UId;
         if (x0 == 0) goto B209;
         CallIndirect(x9);
-        if (w8 == 0) goto B228;
-        Mysekai.MysekaiFixtureUtility.IsCustomFixtureCollection(/* … */);
-        if (w0 != 0) goto B21;
-        goto B76;
+        if (w8 == 0) goto B275;
+        if ((w8 & (1UL << 0)) == 0) goto B276;
 
-    B228:
+    B274:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B277;
+        goto B209;
+
+    B275:
         UnresolvedCall();
-        Mysekai.MysekaiFixtureUtility.IsCustomFixtureCollection(/* … */);
-        if (w0 == 0) goto B76;
+        if ((w8 & (1UL << 0)) != 0) goto B274;
+
+    B276:
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B209;
+
+    B277:
+        MasterDataManager.GetMasterCustomFixture(/* … */);
+        if (x0 == 0) goto B279;
+        if (w8 == 0) goto B21;
+
+    B279:
+        if (w8 == 0) goto B283;
+        if ((w8 & (1UL << 0)) == 0) goto B284;
+
+    B281:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B285;
+        goto B209;
+
+    B283:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B281;
+
+    B284:
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B209;
+
+    B285:
+        MasterDataManager.GetMasterCustomFixture(/* … */);
+        if (x0 == 0) goto B76;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B76;
+        if (x19 == 0) goto B209;
+        if (x0 == 0) goto B209;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B290:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B301;
+        if ((w9 & (1UL << 0)) != 0) goto B294;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B295;
+        goto B296;
+
+    B294:
+        if ((w9 & (1UL << 0)) != 0) goto B296;
+
+    B295:
+        UnresolvedCall();
+
+    B296:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x22 == 0) goto B51;
+        if (x0 == 0) goto B52;
+        System.String.Contains(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B290;
+        if (x0 == 0) goto B303;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
+
+    B301:
+        goto B207;
 
     B21:
         if (x19 == 0) goto B209;
@@ -8711,11 +8880,11 @@ class MysekaiPresetUtility
     B45:
         UnresolvedCall();
         UnresolvedCall();
-        if (x22 == 0) goto B51;
-        if (x0 == 0) goto B52;
+        if (x22 == 0) goto B53;
+        if (x0 == 0) goto B302;
         System.String.Contains(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        if (x0 == 0) goto B53;
+        if (x0 == 0) goto B304;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
 
     B50:
@@ -8732,14 +8901,45 @@ class MysekaiPresetUtility
     B53:
         UnresolvedCall();
         goto B213;
+
+    B302:
+        UnresolvedCall();
+        goto B213;
+
+    B303:
+        UnresolvedCall();
+        goto B213;
+
+    B304:
+        UnresolvedCall();
+        goto B213;
+        goto B69;
+        goto B69;
+        goto B315;
+        goto B315;
         goto B69;
         goto B69;
         goto B69;
+        goto B315;
+        goto B315;
+        goto B315;
         goto B69;
-        goto B69;
-        goto B69;
+        goto B315;
 
     B69:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B314;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x22 == 0) goto B279;
+        goto B214;
+
+    B314:
+        UnresolvedCall();
+        goto B226;
+
+    B315:
         // cmp w1, #1
         if (ArmCondition.NE) goto B103;
         UnresolvedCall();
@@ -8748,17 +8948,28 @@ class MysekaiPresetUtility
         if (x22 != 0) goto B214;
 
     B76:
-        if (w8 == 0) goto B231;
-        Mysekai.MysekaiFixtureUtility.IsCustomFixturePenlight(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B84;
-        goto B112;
+        if (w8 == 0) goto B318;
+        if ((w8 & (1UL << 0)) == 0) goto B319;
 
-    B231:
+    B317:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B320;
+        goto B209;
+
+    B318:
         UnresolvedCall();
-        Mysekai.MysekaiFixtureUtility.IsCustomFixturePenlight(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B112;
+        if ((w8 & (1UL << 0)) != 0) goto B317;
 
-    B84:
+    B319:
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B209;
+
+    B320:
+        MasterDataManager.GetMasterCustomFixture(/* … */);
+        if (x0 == 0) goto B112;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B112;
         if (x19 == 0) goto B209;
         if (x0 == 0) goto B209;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
@@ -8821,17 +9032,28 @@ class MysekaiPresetUtility
         if (x22 != 0) goto B214;
 
     B112:
-        if (w8 == 0) goto B234;
-        Mysekai.MysekaiFixtureUtility.IsCustomFixtureHonor(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B120;
-        goto B148;
+        if (w8 == 0) goto B324;
+        if ((w8 & (1UL << 0)) == 0) goto B325;
 
-    B234:
+    B323:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B326;
+        goto B209;
+
+    B324:
         UnresolvedCall();
-        Mysekai.MysekaiFixtureUtility.IsCustomFixtureHonor(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B148;
+        if ((w8 & (1UL << 0)) != 0) goto B323;
 
-    B120:
+    B325:
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B209;
+
+    B326:
+        MasterDataManager.GetMasterCustomFixture(/* … */);
+        if (x0 == 0) goto B148;
+        // cmp w8, #4
+        if (ArmCondition.NE) goto B148;
         if (x19 == 0) goto B209;
         if (x0 == 0) goto B209;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
@@ -8894,17 +9116,28 @@ class MysekaiPresetUtility
         if (x22 != 0) goto B214;
 
     B148:
-        if (w8 == 0) goto B237;
-        Mysekai.MysekaiFixtureUtility.IsCustomFixtureBondsHonor(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B156;
-        goto B239;
+        if (w8 == 0) goto B330;
+        if ((w8 & (1UL << 0)) == 0) goto B331;
 
-    B237:
+    B329:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B332;
+        goto B209;
+
+    B330:
         UnresolvedCall();
-        Mysekai.MysekaiFixtureUtility.IsCustomFixtureBondsHonor(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B239;
+        if ((w8 & (1UL << 0)) != 0) goto B329;
 
-    B156:
+    B331:
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B209;
+
+    B332:
+        MasterDataManager.GetMasterCustomFixture(/* … */);
+        if (x0 == 0) goto B334;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B334;
         if (x19 == 0) goto B209;
         if (x0 == 0) goto B209;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
@@ -8960,87 +9193,35 @@ class MysekaiPresetUtility
 
     B182:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B254;
-        UnresolvedCall();
-        UnresolvedCall();
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x22 != 0) goto B214;
-
-    B239:
-        if (w8 != 0) goto B241;
-        UnresolvedCall();
-
-    B241:
-        Mysekai.MysekaiFixtureUtility.IsCustomFixtureRecordJacket(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B263;
-        if (x19 == 0) goto B209;
-        if (x0 == 0) goto B209;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-
-    B195:
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B249;
-        if ((w9 & (1UL << 0)) != 0) goto B242;
-        UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B243;
-        goto B244;
-
-    B242:
-        if ((w9 & (1UL << 0)) != 0) goto B244;
-
-    B243:
-        UnresolvedCall();
-
-    B244:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x22 == 0) goto B250;
-        if (x0 == 0) goto B251;
-        System.String.Contains(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B195;
-        if (x0 == 0) goto B252;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
-
-    B249:
-        goto B207;
-
-    B250:
-        UnresolvedCall();
-        goto B213;
-
-    B251:
-        UnresolvedCall();
-        goto B213;
-
-    B252:
-        UnresolvedCall();
-        goto B213;
-
-    B254:
-        UnresolvedCall();
-        goto B226;
-        goto B261;
-        goto B261;
-        goto B261;
-        goto B261;
-        goto B261;
-        goto B261;
-
-    B261:
-        // cmp w1, #1
         if (ArmCondition.NE) goto B215;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x22 != 0) goto B214;
 
-    B263:
-        if (w8 != 0) goto B265;
-        UnresolvedCall();
+    B334:
+        if (w8 == 0) goto B337;
+        if ((w8 & (1UL << 0)) == 0) goto B338;
 
-    B265:
-        Mysekai.MysekaiFixtureUtility.IsCustomFixturePhoto(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B208;
+    B336:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B339;
+        goto B209;
+
+    B337:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B336;
+
+    B338:
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B209;
+
+    B339:
+        MasterDataManager.GetMasterCustomFixture(/* … */);
+        if (x0 == 0) goto B208;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B208;
         if (x19 == 0) goto B209;
         if (x0 == 0) goto B209;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
@@ -9152,7 +9333,7 @@ class MysekaiPresetUtility
         if ((w0 & (1UL << 0)) != 0) goto B95;
         if (x20 == 0) goto B111;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-        goto B147;
+        goto B171;
 
     B6:
         if (w8 == 0) goto B70;
@@ -9160,51 +9341,69 @@ class MysekaiPresetUtility
     B7:
         Mysekai.MysekaiPresetUtility.RemoveStackedCustomFixture(/* … */);
 
-    B147:
+    B171:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B93;
         if ((w9 & (1UL << 0)) != 0) goto B148;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
-        goto B149;
+        goto B172;
 
     B148:
-        if ((w9 & (1UL << 0)) != 0) goto B149;
+        if ((w9 & (1UL << 0)) != 0) goto B172;
 
     B13:
         UnresolvedCall();
 
-    B149:
+    B172:
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B164;
+        if (x0 == 0) goto B98;
         Mysekai.FixtureManager.GetFixture(/* … */);
-        if (x0 == 0) goto B147;
+        if (x0 == 0) goto B171;
         if (w8 != 0) goto B18;
         UnresolvedCall();
 
     B18:
         Mysekai.MysekaiPresetUtility.RemoveStackedFixture(/* … */);
         _ = Mysekai.FixtureController.UId;
-        if (x0 == 0) goto B167;
+        if (x0 == 0) goto B99;
         CallIndirect(x9);
         _ = Mysekai.FixtureController.FixtureId;
-        if (w8 != 0) goto B151;
+        if (w8 != 0) goto B174;
         UnresolvedCall();
 
-    B151:
-        Mysekai.MysekaiFixtureUtility.IsCustomFixture(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B6;
+    B174:
+        if ((w8 & (1UL << 0)) != 0) goto B176;
+        UnresolvedCall();
+
+    B176:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B193;
+        MasterDataManager.GetMasterFixture(/* … */);
+        if (x0 == 0) goto B179;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B6;
+
+    B179:
         _ = Mysekai.FixtureController.FixtureId;
-        if (w8 != 0) goto B153;
+        if (w8 != 0) goto B180;
         UnresolvedCall();
 
-    B153:
-        Mysekai.MysekaiFixtureUtility.IsCanvasFixture(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B51;
-        if (x19 == 0) goto B106;
-        if (x0 == 0) goto B105;
+    B180:
+        if ((w8 & (1UL << 0)) != 0) goto B182;
+        UnresolvedCall();
+
+    B182:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B194;
+        MasterDataManager.GetMasterFixture(/* … */);
+        if (x0 == 0) goto B51;
+        // cmp w8, #7
+        if (ArmCondition.NE) goto B51;
+        if (x19 == 0) goto B197;
+        if (x0 == 0) goto B199;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B36:
@@ -9213,18 +9412,18 @@ class MysekaiPresetUtility
         if ((w9 & (1UL << 0)) != 0) goto B154;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B41;
-        goto B155;
+        goto B185;
 
     B154:
-        if ((w9 & (1UL << 0)) != 0) goto B155;
+        if ((w9 & (1UL << 0)) != 0) goto B185;
 
     B41:
         UnresolvedCall();
 
-    B155:
+    B185:
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B73;
+        if (x22 == 0) goto B73;
         if (x0 == 0) goto B74;
         System.String.Contains(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B36;
@@ -9233,16 +9432,16 @@ class MysekaiPresetUtility
 
     B47:
 
-    B66:
+    B186:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 != 0) goto B168;
-        // cmp w22, #3
-        if (ArmCondition.EQ) goto B147;
-        if (w22 != 0) goto B93;
+        if (x22 != 0) goto B198;
+        // cmp w23, #3
+        if (ArmCondition.EQ) goto B171;
+        if (w23 != 0) goto B93;
 
     B51:
-        if (x19 == 0) goto B99;
-        if (x0 == 0) goto B98;
+        if (x19 == 0) goto B106;
+        if (x0 == 0) goto B105;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B54:
@@ -9251,18 +9450,18 @@ class MysekaiPresetUtility
         if ((w9 & (1UL << 0)) != 0) goto B157;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B59;
-        goto B158;
+        goto B189;
 
     B157:
-        if ((w9 & (1UL << 0)) != 0) goto B158;
+        if ((w9 & (1UL << 0)) != 0) goto B189;
 
     B59:
         UnresolvedCall();
 
-    B158:
+    B189:
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B71;
+        if (x22 == 0) goto B71;
         if (x0 == 0) goto B72;
         System.String.Contains(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B54;
@@ -9271,12 +9470,12 @@ class MysekaiPresetUtility
 
     B65:
 
-    B159:
+    B66:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 != 0) goto B104;
-        // cmp w21, #3
-        if (ArmCondition.EQ) goto B147;
-        if (w21 == 0) goto B147;
+        if (x21 != 0) goto B104;
+        // cmp w22, #3
+        if (ArmCondition.EQ) goto B171;
+        if (w22 == 0) goto B171;
         goto B93;
 
     B70:
@@ -9306,18 +9505,25 @@ class MysekaiPresetUtility
     B76:
         UnresolvedCall();
         goto B110;
+        goto B191;
+        goto B191;
         goto B91;
         goto B91;
-        goto B162;
-        goto B162;
+        goto B191;
+        goto B191;
+        goto B191;
+        goto B191;
+
+    B191:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B195;
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B186;
         goto B91;
         goto B91;
         goto B91;
         goto B91;
-        goto B162;
-        goto B162;
-        goto B162;
-        goto B162;
 
     B91:
         // cmp w1, #1
@@ -9325,13 +9531,6 @@ class MysekaiPresetUtility
         UnresolvedCall();
         UnresolvedCall();
         goto B66;
-
-    B162:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B165;
-        UnresolvedCall();
-        UnresolvedCall();
-        goto B159;
 
     B93:
 
@@ -9341,20 +9540,6 @@ class MysekaiPresetUtility
 
     B95:
         return;
-
-    B164:
-        UnresolvedCall();
-        goto B110;
-
-    B165:
-
-    B166:
-        UnresolvedCall();
-        goto B125;
-
-    B167:
-        UnresolvedCall();
-        goto B110;
 
     B96:
 
@@ -9370,6 +9555,20 @@ class MysekaiPresetUtility
         UnresolvedCall();
         goto B110;
 
+    B193:
+        UnresolvedCall();
+        goto B110;
+
+    B194:
+        UnresolvedCall();
+        goto B110;
+
+    B195:
+
+    B196:
+        UnresolvedCall();
+        goto B125;
+
     B104:
         UnresolvedCall();
         goto B110;
@@ -9382,7 +9581,15 @@ class MysekaiPresetUtility
         UnresolvedCall();
         goto B110;
 
-    B168:
+    B197:
+        UnresolvedCall();
+        goto B110;
+
+    B198:
+        UnresolvedCall();
+        goto B110;
+
+    B199:
         UnresolvedCall();
 
     B110:
@@ -9392,10 +9599,14 @@ class MysekaiPresetUtility
 
     B112:
         UnresolvedCall();
-        goto B166;
         goto B97;
+        goto B196;
+        goto B140;
         goto B124;
         goto B124;
+        goto B140;
+        goto B140;
+        goto B140;
         goto B140;
         goto B140;
         goto B140;
@@ -9404,8 +9615,6 @@ class MysekaiPresetUtility
     B124:
 
     B125:
-        goto B140;
-        goto B140;
         goto B140;
         goto B140;
         goto B140;

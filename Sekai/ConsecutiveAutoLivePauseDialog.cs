@@ -23,7 +23,7 @@ class ConsecutiveAutoLivePauseDialog
 
     B2:
         AutoLiveUtility.LoadConsecutiveAutoLiveData(/* … */);
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B16;
         // cmp w8, #1
         if (ArmCondition.EQ) goto B10;
         if (w8 != 0) goto B14;
@@ -35,8 +35,8 @@ class ConsecutiveAutoLivePauseDialog
         if (x19 == 0) goto B15;
         TailJumpIndirect(x3);
 
-    B9:
-        TailJumpIndirect(x2);
+    B16:
+        TailCall(Sekai.DialogBase.Close);
 
     B10:
         if (w8 != 0) goto B12;

@@ -5,12 +5,12 @@ class SekaiRenderPipelineInstance
 {
     public SekaiRenderPipelineInstance(SekaiRenderPipelineAsset asset)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         CallConstructor<UnityEngine.Rendering.RenderPipeline>(/* … */);
         UnresolvedCall();
         UnresolvedCall();

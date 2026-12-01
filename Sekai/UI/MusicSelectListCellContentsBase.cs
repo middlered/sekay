@@ -131,7 +131,7 @@ class MusicSelectListCellContentsBase
         if (x0 == 0) goto B76;
         UIPartsGroupMusicDifficultyClearStatus.Hide(/* … */);
         if (x0 == 0) goto B76;
-        UIPartsMusicDifficulty.Hide(/* … */);
+        CallIndirect(x9);
         goto B22;
 
     B81:
@@ -142,6 +142,7 @@ class MusicSelectListCellContentsBase
         if (x0 == 0) goto B76;
         UIPartsGroupMusicDifficultyClearStatus.Show(/* … */);
         if (x8 == 0) goto B76;
+        if (x9 == 0) goto B76;
         if (x0 == 0) goto B76;
         UIPartsGroupMusicDifficultyClearStatus.Setup(/* … */);
         UI.MusicSelectListCellContentsBase.SetupPlayLevel(/* … */);
@@ -152,19 +153,18 @@ class MusicSelectListCellContentsBase
         if (x0 == 0) goto B76;
         UIPartsGroupMusicDifficultyClearStatus.Show(/* … */);
         if (x8 == 0) goto B76;
+        if (x9 == 0) goto B76;
         if (x0 == 0) goto B76;
         UIPartsGroupMusicDifficultyClearStatus.Setup(/* … */);
         UI.MusicSelectListCellContentsBase.SetupPlayLevel(/* … */);
-        if (x0 == 0) goto B76;
-        if (x8 == 0) goto B76;
-        if (w8 == 0) goto B95;
-        if (x23 == 0) goto B76;
-        goto B91;
+        UI.MusicSelectListCellContentsBase.SetupPreliminaryTournamentBadgeObj(/* … */);
+        goto B24;
 
     B16:
         if (x0 == 0) goto B76;
         UIPartsGroupMusicDifficultyClearStatus.Show(/* … */);
         if (x8 == 0) goto B76;
+        if (x9 == 0) goto B76;
         if (x0 == 0) goto B76;
         UIPartsGroupMusicDifficultyClearStatus.Setup(/* … */);
         UI.MusicSelectListCellContentsBase.SetupPlayLevel(/* … */);
@@ -175,8 +175,6 @@ class MusicSelectListCellContentsBase
 
     B22:
         if (x0 == 0) goto B76;
-
-    B91:
         UnityEngine.GameObject.SetActive(/* … */);
 
     B24:
@@ -191,10 +189,10 @@ class MusicSelectListCellContentsBase
         MusicViewDataBase.IsReleased(/* … */);
         if (x8 == 0) goto B76;
         if (x8 == 0) goto B76;
-        if (w9 != 0) goto B94;
+        if (w8 != 0) goto B106;
         UnresolvedCall();
 
-    B94:
+    B106:
         MusicUtility.HasMusicCategoryOf(/* … */);
         if (x8 == 0) goto B76;
         if (x8 == 0) goto B76;
@@ -282,11 +280,6 @@ class MusicSelectListCellContentsBase
     B75:
         TailCall(Sekai.UIPartsCheckBox.set_CheckDefaultValue);
 
-    B95:
-        UI.MusicSelectCellBase.ViewData.IsPreliminaryTournamentMusic(/* … */);
-        if (x23 == 0) goto B76;
-        goto B91;
-
     B76:
         UnresolvedCall();
     }
@@ -324,6 +317,7 @@ class MusicSelectListCellContentsBase
     private void SetupClearStatus()
     {
         if (x8 == 0) goto B3;
+        if (x9 == 0) goto B3;
         if (x0 == 0) goto B3;
         TailCall(Sekai.UIPartsGroupMusicDifficultyClearStatus.Setup);
 
@@ -348,22 +342,36 @@ class MusicSelectListCellContentsBase
         if (x0 == 0) goto B16;
         if (x8 == 0) goto B24;
         MusicViewDataBase.ExistsDifficulty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B10;
+        if ((w0 & (1UL << 0)) != 0) goto B66;
+        if (x22 == 0) goto B55;
+        if ((w8 & (1UL << 0)) != 0) goto B63;
+        UnresolvedCall();
+
+    B63:
+        if (x0 == 0) goto B6;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if (x8 != 0) goto B66;
+
+    B6:
         if (x8 == 0) goto B55;
         if (x8 == 0) goto B55;
         if (x0 == 0) goto B55;
         MasterMusicAllModel.GetDefaultDifficulty(/* … */);
 
-    B10:
-        if (x8 == 0) goto B55;
-        if (x0 == 0) goto B55;
-        MusicViewDataBase.GetPlayLevel(/* … */);
-        // cmp w0, #1
-        if (ArmCondition.LT) goto B33;
-        if (x0 == 0) goto B55;
-        UIPartsMusicDifficultyPlayLevel.Setup(/* … */);
-        if (x0 == 0) goto B55;
-        TailCall(Sekai.UIPartsMusicDifficulty.Show);
+    B66:
+        if (x22 == 0) goto B55;
+        if ((w8 & (1UL << 0)) != 0) goto B69;
+        UnresolvedCall();
+
+    B69:
+        if (x0 == 0) goto B74;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w0 == 0) goto B74;
+        if (x8 == 0) goto B74;
+        // cmp w2, #1
+        if (ArmCondition.GE) goto B76;
+        goto B33;
 
     B16:
         if (x8 == 0) goto B47;
@@ -379,11 +387,23 @@ class MusicSelectListCellContentsBase
         UnresolvedCall();
 
     B21:
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B73;
         UnresolvedCall();
 
-    B23:
-        goto B32;
+    B73:
+        goto B77;
+
+    B74:
+        if (x0 == 0) goto B33;
+        MusicViewDataBase.GetPlayLevel(/* … */);
+        // cmp w2, #1
+        if (ArmCondition.LT) goto B33;
+
+    B76:
+        if (x0 == 0) goto B55;
+        UIPartsMusicDifficultyPlayLevel.Setup(/* … */);
+        if (x0 == 0) goto B55;
+        goto B79;
 
     B24:
         if (x8 == 0) goto B51;
@@ -404,7 +424,7 @@ class MusicSelectListCellContentsBase
 
     B31:
 
-    B32:
+    B77:
         TailCall(CP.LogUtility.LogError);
 
     B33:
@@ -437,7 +457,9 @@ class MusicSelectListCellContentsBase
     B45:
         CP.LogUtility.LogError(/* … */);
         if (x0 == 0) goto B55;
-        UIPartsMusicDifficulty.Hide(/* … */);
+
+    B79:
+        CallIndirect(x9);
         return;
 
     B47:
@@ -479,15 +501,23 @@ class MusicSelectListCellContentsBase
 
     private void SetupPreliminaryTournamentBadgeObj()
     {
-        if (x0 == 0) goto B9;
         if (x9 == 0) goto B9;
-        if (w9 == 0) goto B13;
-        if (x19 == 0) goto B9;
+        if (x8 == 0) goto B9;
+        if (w10 == 0) goto B20;
+        if (x0 == 0) goto B9;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B13:
-        UI.MusicSelectCellBase.ViewData.IsPreliminaryTournamentMusic(/* … */);
-        if (x19 == 0) goto B9;
+    B20:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B22;
+        _ = MusicViewDataBase.MusicId;
+        PreliminaryTournamentUtility.IsSpecifiedMusic(/* … */);
+        goto B23;
+
+    B22:
+
+    B23:
+        if (x0 == 0) goto B9;
         TailCall(UnityEngine.GameObject.SetActive);
 
     B9:
@@ -496,8 +526,17 @@ class MusicSelectListCellContentsBase
 
     public void UpdateTournamentBadgeActive()
     {
+        if (x8 == 0) goto B6;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B14;
         if (x0 == 0) goto B6;
-        UI.MusicSelectCellBase.ViewData.IsPreliminaryTournamentMusic(/* … */);
+        _ = MusicViewDataBase.MusicId;
+        PreliminaryTournamentUtility.IsSpecifiedMusic(/* … */);
+        goto B15;
+
+    B14:
+
+    B15:
         if (x19 == 0) goto B6;
         TailCall(UnityEngine.GameObject.SetActive);
 

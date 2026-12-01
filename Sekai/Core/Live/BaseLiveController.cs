@@ -41,6 +41,22 @@ class BaseLiveController
         UnresolvedCall();
     }
 
+    protected void CallPreExit()
+    {
+        if (x8 == 0) goto B5;
+        if (x8 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
+        TailJumpIndirect(x2);
+
+    B4:
+        // cmp x8, #0
+        TailJumpIndirect(x2);
+
+    B5:
+        UnresolvedCall();
+    }
+
     private void CheckBackKey()
     {
         TailCall(UnityEngine.Input.GetKeyDown);
@@ -48,7 +64,7 @@ class BaseLiveController
 
     protected IEnumerator LiveStart(float waitTime)
     {
-        // Generated implementations: 6, 664 bytes total.
+        // Generated implementations: 6, 816 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -217,7 +233,7 @@ class BaseLiveController
 
     protected virtual IEnumerator MusicReady()
     {
-        // Generated implementations: 6, 892 bytes total.
+        // Generated implementations: 6, 1012 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -366,8 +382,18 @@ class BaseLiveController
 
     protected virtual void OnFinished()
     {
+        if (x8 == 0) goto B6;
+        if (x8 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
+        TailJumpIndirect(x2);
+
+    B5:
         // cmp x8, #0
         TailJumpIndirect(x2);
+
+    B6:
+        UnresolvedCall();
     }
 
     protected virtual void OnMusicStart()

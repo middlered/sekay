@@ -5,7 +5,7 @@ class DeckCardView
 {
     public DeckCardView()
     {
-        TailCall(Sekai.DeckCardViewBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     private void OnClickCostumeSelect(MasterGameCharacter masterGameCharacter, CostumePartType partType, bool isMVOnlyDeck)
@@ -225,15 +225,18 @@ class DeckCardView
 
     public override void Setup(CardDeckCutOutViewDataBase data, Action<CardDeckCutOutViewDataBase> onClick, Action<CardDeckCutOutViewDataBase> onLongPress)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B30:
-        DeckCardViewBase.Setup(/* … */);
+    B34:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        DeckCardViewBase.SetView(/* … */);
         if (x0 == 0) goto B25;
         CardViewDataBase.ExistsCard(/* … */);
         if (w0 == 0) goto B24;
@@ -261,7 +264,7 @@ class DeckCardView
         UnresolvedCall();
         if (x8 == 0) goto B25;
         UnresolvedCall();
-        if (x20 == 0) goto B25;
+        if (x19 == 0) goto B25;
         if (x0 == 0) goto B20;
         UnresolvedCall();
         if (x0 == 0) goto B27;

@@ -5,7 +5,7 @@ class CharacterArchiveAreaTalkFilterDialog
 {
     public CharacterArchiveAreaTalkFilterDialog()
     {
-        TailCall(Sekai.Common2ButtonDialog..ctor);
+        TailCall(Sekai.CharacterArchive.CharacterArchiveSortFilterDialogBase..ctor);
     }
 
     private void ChangeCheckSelectedAll(bool check)

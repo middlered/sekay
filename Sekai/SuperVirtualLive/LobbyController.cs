@@ -100,7 +100,7 @@ class LobbyController
 
     private void GoToLive()
     {
-        // Generated implementations: 1, 68 bytes total.
+        // Generated implementations: 1, 64 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -120,10 +120,10 @@ class LobbyController
         ScreenManager.DisableTapScreen(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B8:
+    B10:
         TailCall(Sekai.UIUtility.PlayLiveTransition);
 
     B9:

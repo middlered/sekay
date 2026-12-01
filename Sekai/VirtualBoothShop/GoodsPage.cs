@@ -18,7 +18,7 @@ class GoodsPage
 
     private void Awake()
     {
-        // Generated implementations: 2, 768 bytes total.
+        // Generated implementations: 2, 764 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

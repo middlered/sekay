@@ -5,12 +5,12 @@ class AreaTalkState
 {
     public AreaTalkState(ScreenLayerCharacterArchive owner, CharacterArchivePageBase targetPage, Action<bool> setActiveInfoButton)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -404,7 +404,7 @@ class AreaTalkState
 
     private IEnumerator InitAllPage()
     {
-        // Generated implementations: 7, 856 bytes total.
+        // Generated implementations: 7, 860 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -530,7 +530,7 @@ class AreaTalkState
 
     public override void OnExit()
     {
-        CharacterArchive.State.BaseCharacterArchivePageState.ClearRefreshCoroutine(/* … */);
+        CharacterArchive.State.BaseCharacterArchivePageState.OnExit(/* … */);
         if (x8 == 0) goto B4;
         if (x0 == 0) goto B5;
         CharacterArchive.ScreenLayerCharacterArchive.ChangeEnableToggle(/* … */);
@@ -704,13 +704,13 @@ class AreaTalkState
 
     private void RefreshAllPage()
     {
-        // Generated implementations: 1, 476 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        // Generated implementations: 1, 480 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B15:
+    B19:
         CharacterArchive.State.BaseCharacterArchivePageState.LoadLocalData(/* … */);
         CharacterArchive.State.AreaTalkState.CreateShowViewData(/* … */);
         UnresolvedCall();

@@ -167,10 +167,10 @@ class LiveOutUIController
         LiveOutUIController.Instantiate(/* … */);
 
     B5:
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B7:
+    B11:
         TailCall(Sekai.UIUtility.PlayLiveTransition);
 
     B8:
@@ -550,6 +550,322 @@ class LiveOutUIController
         return;
 
     B16:
+        UnresolvedCall();
+    }
+
+    public void ShowMusicScoreMakerFullComboCheckPauseDialog(Action onClickResume, Action onClickReturnToEditor, Action onClickRetry)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
+
+    B2:
+        if (w8 == 0) goto B13;
+
+    B3:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+        LiveOutUIController.Instantiate(/* … */);
+
+    B5:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x22 == 0) goto B14;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x23 == 0) goto B14;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B14;
+        ScreenManager.ShowMultiButtonDialog<object>(/* … */);
+        return;
+
+    B11:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+
+    B12:
+        UnresolvedCall();
+        if (w8 != 0) goto B3;
+
+    B13:
+        UnresolvedCall();
+        goto B3;
+
+    B14:
+        UnresolvedCall();
+    }
+
+    public void ShowMusicScoreMakerFullComboFailedDialog(Action onClickReturnToEditor, Action onClickRetry)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
+
+    B2:
+        if (w8 == 0) goto B22;
+
+    B3:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+        LiveOutUIController.Instantiate(/* … */);
+
+    B5:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x21 == 0) goto B23;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x22 == 0) goto B23;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B23;
+        ScreenManager.ShowMultiButtonDialog<object>(/* … */);
+        if (x0 == 0) goto B19;
+        CommonMultiButtonDialog.GetButton(/* … */);
+        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B15;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B23;
+        UnityEngine.GameObject.SetActive(/* … */);
+
+    B15:
+        CommonMultiButtonDialog.GetButton(/* … */);
+        if (x0 == 0) goto B19;
+        if (x0 == 0) goto B19;
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B19;
+        UI.UIPartsCommonButton.SetPrimary(/* … */);
+
+    B19:
+        return;
+
+    B20:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+
+    B21:
+        UnresolvedCall();
+        if (w8 != 0) goto B3;
+
+    B22:
+        UnresolvedCall();
+        goto B3;
+
+    B23:
+        UnresolvedCall();
+    }
+
+    public void ShowMusicScoreMakerFullComboSuccessDialog(Action onClickReturnToEditor, Action onClickRetry, Action onClickProceedToPublish)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B16;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
+
+    B2:
+        if (w8 == 0) goto B18;
+
+    B3:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+        LiveOutUIController.Instantiate(/* … */);
+
+    B5:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x22 == 0) goto B19;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x23 == 0) goto B19;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B19;
+        ScreenManager.ShowMultiButtonDialog<object>(/* … */);
+        if (x0 == 0) goto B15;
+        CommonMultiButtonDialog.GetButton(/* … */);
+        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B15;
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B15;
+        UI.UIPartsCommonButton.SetPrimary(/* … */);
+
+    B15:
+        return;
+
+    B16:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+
+    B17:
+        UnresolvedCall();
+        if (w8 != 0) goto B3;
+
+    B18:
+        UnresolvedCall();
+        goto B3;
+
+    B19:
+        UnresolvedCall();
+    }
+
+    public void ShowMusicScoreMakerTestPlayFinishDialog(Action onClickRetry, Action onClickFinish)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
+
+    B2:
+        if (w8 == 0) goto B9;
+
+    B3:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B10;
+        if (w8 == 0) goto B11;
+
+    B5:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B12;
+
+    B6:
+        ScreenManager.Show2ButtonDialog<object>(/* … */);
+        return;
+
+    B7:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+
+    B8:
+        UnresolvedCall();
+        if (w8 != 0) goto B3;
+
+    B9:
+        UnresolvedCall();
+        goto B3;
+
+    B10:
+        LiveOutUIController.Instantiate(/* … */);
+        if (w8 != 0) goto B5;
+
+    B11:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B6;
+
+    B12:
+        UnresolvedCall();
+    }
+
+    public void ShowMusicScoreMakerTestPlayPauseDialog(Action onClickResume, Action onClickReturnToEditor, Action onClickRetry)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B10;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
+
+    B2:
+        if (w8 == 0) goto B12;
+
+    B3:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+        LiveOutUIController.Instantiate(/* … */);
+
+    B5:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x22 == 0) goto B13;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B13;
+        TailCall(Sekai.ScreenManager.ShowMultiButtonDialog<object>);
+
+    B10:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+
+    B11:
+        UnresolvedCall();
+        if (w8 != 0) goto B3;
+
+    B12:
+        UnresolvedCall();
+        goto B3;
+
+    B13:
         UnresolvedCall();
     }
 

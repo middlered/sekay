@@ -27,46 +27,36 @@ class MasterGachaModel
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B12;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B18;
-        UnresolvedCall();
-
-    B18:
-        CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
-        // cmp w8, #0
-        // cmp w9, #0
+        _ = MasterGacha.Type;
+        _ = MasterGacha.ExistsGachaBonus;
+        _ = MasterGacha.ExistsItemReceivableGachaBonus;
+        _ = MasterGacha.ExistAnyGachaBonus;
         _ = MasterGacha.IsTicketOnlyGacha;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B24;
-        // cmp w8, #0
-        if (ArmCondition.GT) goto B21;
-        // cmp w9, #1
-        if (ArmCondition.LT) goto B22;
-
-    B21:
-        if (w9 == 0) goto B27;
-
-    B22:
-        if (w8 != 0) goto B24;
-        if (w8 == 0) goto B28;
-
-    B24:
-        // cmp w8, #0
-        goto B29;
+        _ = MasterGacha.IsColorfulSelectGacha;
+        if ((w0 & (1UL << 0)) == 0) goto B47;
+        goto B50;
 
     B12:
-        if (w8 != 0) goto B26;
+        if (w8 != 0) goto B46;
         UnresolvedCall();
 
-    B26:
+    B46:
         TailCall(UnityEngine.Debug.LogError);
 
-    B27:
-        goto B29;
+    B47:
+        _ = MasterGacha.IsSelectGacha;
+        if ((w0 & (1UL << 0)) == 0) goto B49;
+        goto B50;
+
+    B49:
+        _ = MasterGacha.IsRateSelectGacha;
+        if ((w0 & (1UL << 0)) == 0) goto B28;
+        goto B50;
 
     B28:
         // cmp w8, #0
 
-    B29:
+    B50:
         _ = MasterGacha.GachaBehaviorsByGroupFilters;
         UnresolvedCall();
         if (x8 == 0) goto B13;
@@ -82,7 +72,7 @@ class MasterGachaModel
         if (x0 == 0) goto B13;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B42;
+        if (w8 == 0) goto B51;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B13;
         MasterDataManager.GetMasterRateChoiceGachaWishesByGroupId(/* … */);
@@ -90,8 +80,11 @@ class MasterGachaModel
         if (w9 == 0) goto B37;
 
     B34:
-        if (x1 != 0) goto B41;
+        if (x1 != 0) goto B52;
         goto B38;
+
+    B51:
+        return Result();
 
     B36:
         UnresolvedCall();
@@ -99,7 +92,7 @@ class MasterGachaModel
 
     B37:
         UnresolvedCall();
-        if (x1 != 0) goto B41;
+        if (x1 != 0) goto B52;
 
     B38:
         if (w10 != 0) goto B40;
@@ -110,13 +103,10 @@ class MasterGachaModel
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B41:
+    B52:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        UnresolvedCall();
-
-    B42:
-        return Result();
+        TailCall(Unresolved);
 
     B13:
         UnresolvedCall();
@@ -180,40 +170,26 @@ class MasterGachaModel
 
     private MasterGachaModel.MemberSelectGachaType GetMemberSelectGachaType(MasterGacha gacha)
     {
-        if (x1 == 0) goto B14;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B9;
-        // cmp w8, #0
-        if (ArmCondition.GT) goto B4;
-        // cmp w9, #1
-        if (ArmCondition.LT) goto B5;
+        if (x1 == 0) goto B23;
+        _ = MasterGacha.IsColorfulSelectGacha;
+        if ((w0 & (1UL << 0)) == 0) goto B18;
+        return Result();
 
-    B4:
-        if (w9 == 0) goto B10;
+    B18:
+        _ = MasterGacha.IsSelectGacha;
+        if ((w0 & (1UL << 0)) == 0) goto B20;
+        return Result();
 
-    B5:
-        if (w8 != 0) goto B9;
-        if (w8 != 0) goto B8;
-        if (w8 == 0) goto B13;
+    B20:
+        _ = MasterGacha.IsRateSelectGacha;
+        if ((w0 & (1UL << 0)) == 0) goto B22;
+        return Result();
 
-    B8:
-        if (w8 == 0) goto B11;
-
-    B9:
+    B22:
         // cmp w8, #0
         return Result();
 
-    B10:
-        return Result();
-
-    B11:
-        if (w8 == 0) goto B9;
-        return Result();
-
-    B13:
-        return Result();
-
-    B14:
+    B23:
         UnresolvedCall();
     }
 
@@ -230,14 +206,14 @@ class MasterGachaModel
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B7;
-        if (x8 == 0) goto B7;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B6;
+        if (x0 == 0) goto B7;
+        _ = MasterGacha.ExistsItemReceivableGachaBonus;
+        if (w0 == 0) goto B12;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         TailCall(ImprovedLinq.Any<__Il2CppFullySharedGenericType>);
 
-    B6:
+    B12:
         return Result();
 
     B7:

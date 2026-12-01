@@ -415,18 +415,17 @@ class CrystalShopContent
 
     private UniTask ExecuteBillingShopItemExchangeAPI(ShopBaseItemData.Setting data)
     {
-        // Async MoveNext: 2024 bytes, 116 blocks, 45 conditional branches.
+        // Async MoveNext: 2148 bytes, 118 blocks, 46 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.APIExecutor.get_Instance x1
-        // Async call: Sekai.CrystalShop.CrystalShopContent.ForceLoad x1
         // Async call: Sekai.Purchase.PurchaseManager.ShowSuccessDialog x1
         // Async call: Sekai.PutUserBillingShopItemExchangeAPI..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 2232 bytes total.
+        // Generated implementations: 4, 2356 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1744,9 +1743,8 @@ class CrystalShopContent
 
     private UniTask OnFinishedCompletedReward()
     {
-        // Async MoveNext: 940 bytes, 57 blocks, 24 conditional branches.
-        // Async call: Sekai.CrystalShop.CrystalShopContent.ForceLoad x1
-        // Generated implementations: 2, 952 bytes total.
+        // Async MoveNext: 1068 bytes, 59 blocks, 25 conditional branches.
+        // Generated implementations: 2, 1080 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1798,15 +1796,13 @@ class CrystalShopContent
 
     private void OnSelectCellTabList(CrystalShopContent.TabCellData data)
     {
-        // Async MoveNext: 2012 bytes, 131 blocks, 55 conditional branches.
+        // Async MoveNext: 2336 bytes, 137 blocks, 58 conditional branches.
         // Async call: Sekai.CrystalShop.CrystalShopContent.CheckReadHistory x1
-        // Async call: Sekai.CrystalShop.CrystalShopContent.Execute x2
-        // Async call: Sekai.CrystalShop.CrystalShopContent.ForceLoad x1
         // Async call: Sekai.CrystalShop.CrystalShopContent.IsProductUpdate x1
         // Async call: Sekai.CrystalShop.CrystalShopContent.SaveReadHistory x1
         // Async call: Sekai.CrystalShop.CrystalShopContent.SelectedViews x1
         // Async call: Sekai.CrystalShop.CrystalShopContent.UpdateTabReadHistory x1
-        // Generated implementations: 2, 2024 bytes total.
+        // Generated implementations: 2, 2348 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1862,6 +1858,7 @@ class CrystalShopContent
         // Async call: Sekai.CrystalShop.CrystalShopContent.HideNetworkIndicatorScreen x11
         // Async call: Sekai.CrystalShop.CrystalShopContent.IsProductUpdate x1
         // Async call: Sekai.CrystalShop.CrystalShopContent.ShowNetworkIndicatorScreen x1
+        // Async call: Sekai.CrystalShop.CrystalShopContent.<>c__DisplayClass70_0..ctor x1
         // Async call: Sekai.CrystalShop.Data.ShopBaseItemData.Setting.get_IsLiveMissionPass x1
         // Async call: Sekai.CrystalShop.Data.ShopBaseItemData.Setting.ExtensionSetting.UpdateUserColorfulPass x1
         // Async call: Sekai.CrystalShop.Data.ShopBaseItemData.Setting.ExtensionSetting.UpdateUserMysekaiColorfulPass x1
@@ -1879,10 +1876,9 @@ class CrystalShopContent
         // Async call: System.Action..ctor x3
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.DateTime.op_GreaterThan x1
-        // Async call: System.Object..ctor x1
         // Async call: System.String.Concat x2
         // Async call: System.String.op_Equality x1
-        // Generated implementations: 6, 7324 bytes total.
+        // Generated implementations: 6, 7772 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1944,15 +1940,15 @@ class CrystalShopContent
     private void PurchaseOnFinish(ShopBaseItemData.Setting data, APICore<EmptyRequest, UserShopItemResponse> apiCore)
     {
         // Generated implementations: 2, 852 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B8:
         UnresolvedCall();
-        CallConstructor<CrystalShop.CrystalShopContent.<>c__DisplayClass72_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B5;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1971,12 +1967,12 @@ class CrystalShopContent
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Sekai.CrystalShop.CrystalShopContent.OnShopReReflectCallBack x1
+        // Async call: Sekai.CrystalShop.CrystalShopContent.<>c__DisplayClass33_0..ctor x1
         // Async call: Sekai.Purchase.PurchaseManager.GetReceiptPendingStatus x1
         // Async call: Sekai.Purchase.PurchaseManager.ShowPaymentPendingDialog x1
         // Async call: Sekai.Purchase.PurchaseManager.ShowReReflectDialog x1
         // Async call: System.Action..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
-        // Async call: System.Object..ctor x1
         // Generated implementations: 6, 2772 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();

@@ -8,6 +8,31 @@ class ScreenLayerLiveTop
         TailCall(Sekai.ScreenLayer..ctor);
     }
 
+    private void GoToMusicScoreMakerTop()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B6;
+
+    B3:
+        TailCall(Sekai.ScreenManager.PushUIScreen);
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B3;
+
+    B6:
+        UnresolvedCall();
+    }
+
     private void GoToRankLiveTopWithPenaltyCheck()
     {
         // Generated implementations: 1, 132 bytes total.
@@ -84,9 +109,29 @@ class ScreenLayerLiveTop
 
     private bool IsDisplyedCellPhoneScreen(MenuScreenType menuScreenType)
     {
-        // cmp w1, #0x7b
-        // cmp w1, #0x4d
-        // cmp w1, #0x25
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B3:
+        UnresolvedCall();
+        System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
+        System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
+        return Result();
+    }
+
+    private bool IsSlideAnimationScreen(MenuScreenType target)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
+        System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
     }
 
@@ -548,6 +593,8 @@ class ScreenLayerLiveTop
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         EventUtility.GetMasterEventInSession(/* … */);
@@ -654,6 +701,9 @@ class ScreenLayerLiveTop
         UI.UIPartsCommonBalloon.Initialize(/* … */);
         if (x0 == 0) goto B47;
         UI.UIPartsCommonBalloon.Initialize(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
         return;
 
     B47:
@@ -667,7 +717,7 @@ class ScreenLayerLiveTop
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B17;
         goto B15;
 
     B4:
@@ -686,14 +736,18 @@ class ScreenLayerLiveTop
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B15;
 
-    B6:
+    B17:
         ScreenManager.GetPrevUIScreenType(/* … */);
-        // cmp w0, #0x25
-        if (ArmCondition.EQ) goto B14;
-        // cmp w0, #0x4d
-        if (ArmCondition.EQ) goto B14;
-        // cmp w0, #0x7b
-        if (ArmCondition.EQ) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B19:
+        UnresolvedCall();
+        System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
+        System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B20;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;
         SoundManager.PlaySEOneShot(/* … */);
@@ -710,7 +764,7 @@ class ScreenLayerLiveTop
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         DG.Tweening.TweenSettingsExtensions.OnComplete<object>(/* … */);
 
-    B14:
+    B20:
         return;
 
     B15:
@@ -790,19 +844,22 @@ class ScreenLayerLiveTop
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B10;
 
-    B3:
+    B17:
         ScreenManager.GetNextUIScreenType(/* … */);
-        // cmp w0, #0x60
-        if (ArmCondition.GT) goto B11;
-        // cmp w0, #0xf
-        if (ArmCondition.EQ) goto B15;
-        // cmp w0, #0x25
-        if (ArmCondition.EQ) goto B14;
-        // cmp w0, #0x4d
-        if (ArmCondition.EQ) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B7:
-        TailCall(Sekai.ScreenLayerLiveTop.PlayExitAnimation);
+    B19:
+        UnresolvedCall();
+        System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
+        System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 == 0) goto B22;
+
+    B21:
+        ScreenLayerLiveTop.PlayExitAnimation(/* … */);
+        return;
 
     B8:
         UnresolvedCall();
@@ -813,24 +870,25 @@ class ScreenLayerLiveTop
     B9:
         UnresolvedCall();
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B3;
+        if (x0 != 0) goto B17;
 
     B10:
         UnresolvedCall();
 
-    B11:
-        // cmp w0, #0x61
-        if (ArmCondition.EQ) goto B15;
-        // cmp w0, #0x102
-        if (ArmCondition.EQ) goto B15;
-        // cmp w0, #0x7b
-        if (ArmCondition.NE) goto B7;
+    B22:
+        // cmp w20, #0xf
+        if (ArmCondition.EQ) goto B25;
+        // cmp w20, #0x102
+        if (ArmCondition.EQ) goto B25;
+        // cmp w20, #0x61
+        if (ArmCondition.NE) goto B26;
 
-    B14:
-        TailCall(Sekai.ScreenLayerLiveTop.PlayExitAnimation);
+    B25:
+        ScreenLayer.ExitAnimationDone(/* … */);
+        return;
 
-    B15:
-        TailCall(Sekai.ScreenLayer.ExitAnimationDone);
+    B26:
+        goto B21;
     }
 
     protected override void PlayStartAnimation()
@@ -842,12 +900,20 @@ class ScreenLayerLiveTop
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B6;
 
-    B3:
+    B8:
         ScreenManager.GetPrevUIScreenType(/* … */);
-        // cmp w0, #0x7b
-        // cmp w0, #0x4d
-        // cmp w0, #0x25
-        TailCall(Sekai.ScreenLayerLiveTop.PlayEnterAnimation);
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
+        System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w0, #0
+        ScreenLayerLiveTop.PlayEnterAnimation(/* … */);
+        return;
 
     B4:
         UnresolvedCall();
@@ -858,7 +924,7 @@ class ScreenLayerLiveTop
     B5:
         UnresolvedCall();
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B3;
+        if (x0 != 0) goto B8;
 
     B6:
         UnresolvedCall();

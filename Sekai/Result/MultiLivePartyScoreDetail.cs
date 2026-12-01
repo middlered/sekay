@@ -5,7 +5,7 @@ class MultiLivePartyScoreDetail
 {
     public MultiLivePartyScoreDetail()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.Result.ResultScreenBase..ctor);
     }
 
     private List<MultiLiveUtility.MemberRankRow> BuildRankingRows(MultiLivePartyScoreDetail.Data data)
@@ -149,6 +149,21 @@ class MultiLivePartyScoreDetail
         UnresolvedCall();
     }
 
+    private void OnClickConfirmSelectedScore()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B5;
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 == 0) goto B5;
+        TailCall(Sekai.Dialog.ConfirmCustomRoomMusicScoreDialog.Show);
+
+    B5:
+        return;
+    }
+
     private void OnClickMemberScore()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
@@ -182,14 +197,13 @@ class MultiLivePartyScoreDetail
 
     public UniTaskVoid PlayEndAnimationAsync(CancellationToken token)
     {
-        // Async MoveNext: 1148 bytes, 67 blocks, 25 conditional branches.
-        // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
+        // Async MoveNext: 1292 bytes, 69 blocks, 25 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x2
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
+        // Async call: Sekai.Result.ResultScreenBase.SetActive x1
         // Async call: UnityEngine.Behaviour.set_enabled x2
         // Async call: UnityEngine.CanvasGroup.set_interactable x1
-        // Async call: UnityEngine.Component.get_gameObject x1
-        // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1160 bytes total.
+        // Generated implementations: 2, 1304 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -223,17 +237,37 @@ class MultiLivePartyScoreDetail
 
     public UniTask PlayStartAnimation(CancellationToken token)
     {
-        // Async MoveNext: 2008 bytes, 128 blocks, 52 conditional branches.
+        // Async MoveNext: 1996 bytes, 127 blocks, 51 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: Sekai.Result.MultiLivePartyScoreDetail.ShowEffectAll x1
+        // Async call: Sekai.Result.ResultScreenBase.SetActive x1
         // Async call: UnityEngine.Behaviour.set_enabled x2
-        // Async call: UnityEngine.Component.get_gameObject x1
-        // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 2020 bytes total.
+        // Generated implementations: 2, 2008 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
     B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public UniTask SetActiveConfirmSelectedScoreButton(bool active, CancellationToken token)
+    {
+        // Async MoveNext: 748 bytes, 44 blocks, 15 conditional branches.
+        // Async call: DG.Tweening.ShortcutExtensions46.DOFade x1
+        // Async call: Sekai.TweenAwaiter.GetAwaiter x1
+        // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
+        // Async call: UnityEngine.CanvasGroup.set_interactable x1
+        // Async call: UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType> x1
+        // Generated implementations: 2, 760 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -275,7 +309,10 @@ class MultiLivePartyScoreDetail
     public void SetData(MultiLivePartyScoreDetail.Data data, Action<long> onPushedOpenProfileButton)
     {
         // Generated implementations: 1, 56 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B47;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -287,9 +324,9 @@ class MultiLivePartyScoreDetail
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B47:
         UnresolvedCall();
-        if (x21 == 0) goto B41;
+        if (x20 == 0) goto B41;
         // cmp w8, #1
         if (ArmCondition.NE) goto B5;
         Result.MultiLivePartyScoreDetail.BuildRankingRows(/* … */);
@@ -301,10 +338,10 @@ class MultiLivePartyScoreDetail
     B6:
         goto B8;
 
-    B43:
+    B48:
         MultiLiveResultMemberScoreDetailPlayerCell.SetupEmpty(/* … */);
         // cmp x23, #5
-        if (ArmCondition.EQ) goto B40;
+        if (ArmCondition.EQ) goto B54;
 
     B8:
         UnresolvedCall();
@@ -341,7 +378,7 @@ class MultiLivePartyScoreDetail
         if (x8 == 0) goto B41;
         // cmp x23, x9
         if (ArmCondition.HS) goto B45;
-        if (x0 != 0) goto B43;
+        if (x0 != 0) goto B48;
         goto B41;
 
     B28:
@@ -349,7 +386,7 @@ class MultiLivePartyScoreDetail
     B29:
         if (x9 == 0) goto B41;
         if (x8 == 0) goto B41;
-        if (x22 == 0) goto B33;
+        if (x19 == 0) goto B33;
         System.Int64.Parse(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         // cmp w0, #0
@@ -373,10 +410,24 @@ class MultiLivePartyScoreDetail
         // cmp x23, #5
         if (ArmCondition.NE) goto B8;
 
-    B40:
+    B54:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B41;
+        if (x0 == 0) goto B41;
+        UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
+        if (x0 == 0) goto B61;
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 == 0) goto B61;
+        if (x8 == 0) goto B41;
+        UnresolvedCall();
+        CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
+        if (x20 == 0) goto B41;
+        UnityEngine.Events.UnityEvent.AddListener(/* … */);
+
+    B61:
         return;
 
     B41:

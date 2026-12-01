@@ -209,15 +209,15 @@ class ScreenLayerMyList
 
     protected override void LoadSortFilterConfig()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         UnresolvedCall();
-        CallConstructor<FreeLiveMusicSelectSortFilterConfig>(/* … */);
+        CallConstructor<MyListSelectSortFilterConfig>(/* … */);
         UnresolvedCall();
         CallConstructor<MusicSelectSortFilterData>(/* … */);
         UnresolvedCall();
@@ -580,6 +580,7 @@ class ScreenLayerMyList
 
     private void SetupCellPhone()
     {
+        // Generated implementations: 1, 12 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

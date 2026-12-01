@@ -248,15 +248,16 @@ class ScreenShotCameraController
 
     private UniTask SaveProcess(byte[] encodeBytes, Action onFinished, CancellationToken ct)
     {
-        // Async MoveNext: 2168 bytes, 117 blocks, 46 conditional branches.
+        // Async MoveNext: 2240 bytes, 123 blocks, 49 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x2
-        // Async call: Sekai.ScreenShotCameraController.UpdateBGMVolume x1
         // Async call: Sekai.ScreenShotUtility.SaveToNativeGallery x1
+        // Async call: Sekai.SoundManager.SetAisacVolumeBGM x1
         // Async call: System.Action..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.UI.Selectable.set_interactable x1
-        // Generated implementations: 6, 2232 bytes total.
+        // Generated implementations: 6, 2304 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -610,21 +611,21 @@ class ScreenShotCameraController
 
     private void TakeScreenShot()
     {
-        // Async MoveNext: 1780 bytes, 90 blocks, 32 conditional branches.
+        // Async MoveNext: 1840 bytes, 95 blocks, 35 conditional branches.
         // Async call: CP.LogUtility.LogError x1
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x4
         // Async call: Sekai.ScreenShotCameraController.TakeScreenShotOutGame x1
-        // Async call: Sekai.ScreenShotCameraController.UpdateBGMVolume x1
         // Async call: Sekai.ScreenShotUxGenerator.PlayUx x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
+        // Async call: Sekai.SoundManager.SetAisacVolumeBGM x1
         // Async call: System.Action..ctor x1
         // Async call: System.String.Format x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.UI.Selectable.set_interactable x1
-        // Generated implementations: 3, 1800 bytes total.
+        // Generated implementations: 3, 1860 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -798,18 +799,12 @@ class ScreenShotCameraController
 
     B8:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B13;
+        if (ArmCondition.NE) goto B16;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B6;
-        if (x19 == 0) goto B6;
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-        UnresolvedCall();
-        UnresolvedCall();
+        TailCall(Sekai.SoundManager.SetAisacVolumeBGM);
 
-    B12:
-        TailCall(CriWare.CriAtomExCategory.SetAisacControl);
-
-    B13:
+    B16:
         return;
 
     B6:

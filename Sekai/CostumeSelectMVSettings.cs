@@ -285,7 +285,7 @@ class CostumeSelectMVSettings
         UnresolvedCall();
         if (x0 == 0) goto B51;
         if (x8 == 0) goto B51;
-        goto B64;
+        goto B66;
 
     B46:
         if (x8 == 0) goto B51;
@@ -303,7 +303,7 @@ class CostumeSelectMVSettings
         CallConstructor<MVOnlyDeckFixCostumeLocalData>(/* … */);
         UnresolvedCall();
 
-    B64:
+    B66:
         MVOnlyDeckCacheData.SaveMVOnlyDeckCacheData(/* … */);
 
     B50:

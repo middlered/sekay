@@ -306,7 +306,7 @@ class ResourceBoxUtility
 
     public static string GetResourceName(int resourceId, ResourceType resourceType, bool useFreeJewelText = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B359;
+        if ((w8 & (1UL << 0)) != 0) goto B360;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -337,9 +337,9 @@ class ResourceBoxUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B359:
+    B360:
         UnresolvedCall();
-        CallConstructor<Utility.ResourceBoxUtility.<>c__DisplayClass9_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B153;
         // cmp w23, #0x3e4
         if (ArmCondition.GT) goto B9;

@@ -3,18 +3,14 @@ namespace Sekai.Live;
 
 class LongNote
 {
-    public LongNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, NoteType type, LiveBundleBuildData bundleBuildData, float speedRatio, NoteLineType lineType = (NoteLineType)0)
+    public LongNote()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
+        TailCall(System.Object..ctor);
+    }
 
-    B8:
+    public LongNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, NoteType type, float speedRatio, float laneOffset, NoteLineType lineType = (NoteLineType)0)
+    {
         CallConstructor<Live.NoteBase>(/* … */);
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
-        LiveUtility.GetLaneOffset(/* … */);
         return Result();
     }
 
@@ -48,6 +44,68 @@ class LongNote
         TailJumpIndirect(x3);
 
     B5:
+        UnresolvedCall();
+    }
+
+    public void AddNoteListAndSetupChildNote(NoteBase note)
+    {
+        // Generated implementations: 2, 324 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x22 == 0) goto B18;
+        UnresolvedCall();
+        if (x0 == 0) goto B18;
+        UnresolvedCall();
+        if (x0 == 0) goto B18;
+        UnresolvedCall();
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        if (x1 != 0) goto B11;
+        if (w9 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B11:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        if (w8 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        if (x1 != 0) goto B17;
+        if (w9 != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B17:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
+        TailCall(Unresolved);
+
+    B18:
         UnresolvedCall();
     }
 
@@ -619,12 +677,10 @@ class LongNote
         TailCall(CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>);
     }
 
-    public override void SetChildNote(NoteBase note)
+    public void SortNoteList()
     {
-        // Generated implementations: 2, 204 bytes total.
+        // Generated implementations: 2, 324 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -636,50 +692,40 @@ class LongNote
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B18;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B4;
         UnresolvedCall();
 
-    B5:
-        if (x23 != 0) goto B9;
-        if (w9 != 0) goto B8;
+    B4:
+        if (x22 != 0) goto B8;
+        if (w9 != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
     B8:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B9:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B11:
-        if (x23 != 0) goto B15;
-        if (w9 != 0) goto B14;
+    B10:
+        if (x21 != 0) goto B14;
+        if (w9 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
     B14:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B15:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x0 == 0) goto B18;
-        UnresolvedCall();
-        if (x0 == 0) goto B18;
-        UnresolvedCall();
-        return;
-
-    B18:
-        UnresolvedCall();
+        TailCall(Unresolved);
     }
 
     public float get_JudgedLaneEnd()
@@ -787,12 +833,12 @@ class LongNote
         return Result();
     }
 
-    public override NoteLineType get_LineType()
+    public override NoteState get_State()
     {
         return Result();
     }
 
-    public override NoteState get_State()
+    public bool get_WasHoldingWhenTerminated()
     {
         return Result();
     }
@@ -996,16 +1042,18 @@ class LongNote
         CallIndirect(x9);
         // cmp w0, #1
         if (ArmCondition.NE) goto B19;
+        // cmp w20, #6
+        if (ArmCondition.EQ) goto B28;
         // cmp w20, #2
         if (ArmCondition.EQ) goto B20;
-        goto B21;
+        goto B30;
 
     B19:
         CallIndirect(x9);
         // cmp w20, #2
-        if (ArmCondition.NE) goto B21;
+        if (ArmCondition.NE) goto B22;
         // cmp w0, #5
-        if (ArmCondition.NE) goto B21;
+        if (ArmCondition.NE) goto B22;
 
     B20:
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
@@ -1014,20 +1062,37 @@ class LongNote
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
         goto B24;
 
-    B21:
-        // cmp w20, #1
-        if (ArmCondition.EQ) goto B25;
+    B22:
         // cmp w20, #6
+        if (ArmCondition.NE) goto B30;
+
+    B28:
+        CallIndirect(x9);
+        // cmp w0, #3
+        if (ArmCondition.NE) goto B31;
+        goto B32;
+
+    B30:
+        // cmp w20, #1
         if (ArmCondition.NE) goto B24;
         goto B26;
 
     B24:
         return;
 
-    B25:
+    B31:
+        CallIndirect(x9);
+        // cmp w0, #2
+
+    B32:
 
     B26:
         TailJumpIndirect(x2);
+    }
+
+    public void set_WasHoldingWhenTerminated(bool value)
+    {
+        return;
     }
 
 }

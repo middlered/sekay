@@ -23,23 +23,29 @@ class PostUserMultiLiveAPI
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B4:
+    B43:
         CallConstructor<APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<UserMultiLiveRequest>(/* … */);
         UnresolvedCall();
-        if (x20 == 0) goto B42;
+        if (x21 == 0) goto B42;
         if (x8 == 0) goto B42;
         if (x0 == 0) goto B42;
         UnresolvedCall();
-        if (x22 == 0) goto B42;
+        if (x19 == 0) goto B42;
         if (x8 == 0) goto B42;
         if (x9 == 0) goto B42;
         if (x23 == 0) goto B42;
+        if ((w9 & (1UL << 0)) == 0) goto B47;
+        goto B49;
+
+    B47:
         if (x9 == 0) goto B42;
+
+    B49:
         if (x9 == 0) goto B42;
         if (x9 == 0) goto B42;
         if (x8 == 0) goto B42;
@@ -55,7 +61,7 @@ class PostUserMultiLiveAPI
         CallConstructor<UserPrivateRoomSettings>(/* … */);
         if (x8 == 0) goto B42;
         System.Enum.ToString(/* … */);
-        if (x22 == 0) goto B42;
+        if (x23 == 0) goto B42;
         UnresolvedCall();
         if (x0 == 0) goto B42;
         _ = MultiLive.MultiLiveRoomBase.TotalPowerLowerLimit;
@@ -66,19 +72,19 @@ class PostUserMultiLiveAPI
         if (w0 == 0) goto B34;
         if (x0 == 0) goto B42;
         MultiLive.MultiLiveRoomBase.GetCustomRoomSettingData(/* … */);
-        if (w8 == 0) goto B29;
-        if (x24 != 0) goto B33;
-        goto B30;
+        if (w8 == 0) goto B52;
+        if (x25 != 0) goto B33;
+        goto B53;
 
-    B29:
+    B52:
         UnresolvedCall();
-        if (x24 != 0) goto B33;
+        if (x25 != 0) goto B33;
 
-    B30:
-        if (w9 != 0) goto B32;
+    B53:
+        if (w9 != 0) goto B54;
         UnresolvedCall();
 
-    B32:
+    B54:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -103,12 +109,18 @@ class PostUserMultiLiveAPI
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B42;
         CP.MathUtility.ClampMax(/* … */);
-        if (x22 == 0) goto B42;
+        if (x24 == 0) goto B42;
 
     B40:
         if (x0 == 0) goto B42;
         MultiLive.MatchingRoom.GetLiveId(/* … */);
         UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B59;
+        if (x0 == 0) goto B42;
+        UnresolvedCall();
+
+    B59:
         return Result();
 
     B42:

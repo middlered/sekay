@@ -115,13 +115,36 @@ class PlayListWorldsController
         // cmp w20, w8
         if (ArmCondition.LT) goto B31;
         if (ArmCondition.LT) goto B45;
+        goto B58;
 
-    B53:
-        if (x0 == 0) goto B46;
-        // cmp w20, w22
-        PlayListWorldCell.SetShowAlivableTimeText(/* … */);
-        // cmp w22, w8
-        if (ArmCondition.LT) goto B53;
+    B57:
+        // cmp w24, w8
+        if (ArmCondition.GE) goto B45;
+
+    B58:
+        if (x28 == 0) goto B46;
+        if ((w8 & (1UL << 0)) == 0) goto B63;
+        if (w8 == 0) goto B64;
+
+    B61:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B57;
+        goto B65;
+
+    B63:
+        UnresolvedCall();
+        if (w8 != 0) goto B61;
+
+    B64:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B57;
+
+    B65:
+        DG.Tweening.ShortcutExtensions.DOKill(/* … */);
+        // cmp w23, w24
+        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
+        goto B57;
 
     B45:
         return;
@@ -179,19 +202,20 @@ class PlayListWorldsController
         if ((w9 & (1UL << 0)) != 0) goto B75;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
-        goto B76;
+        goto B86;
 
     B75:
-        if ((w9 & (1UL << 0)) != 0) goto B76;
+        if ((w9 & (1UL << 0)) != 0) goto B86;
 
     B12:
         UnresolvedCall();
 
-    B76:
+    B86:
         UnresolvedCall();
         UnresolvedCall();
+        if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
-        PlayListWorldCell.ChangeActiveHereIcon(/* … */);
+        UnityEngine.GameObject.SetActive(/* … */);
         goto B7;
 
     B16:
@@ -211,10 +235,6 @@ class PlayListWorldsController
     B21:
         if (x0 == 0) goto B54;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-        goto B23;
-
-    B79:
-        PlayListWorldCell.ChangeActiveHereIcon(/* … */);
 
     B23:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
@@ -233,10 +253,16 @@ class PlayListWorldsController
     B29:
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B52;
+        if (x21 == 0) goto B99;
         CallIndirect(x9);
-        if ((w0 & (1UL << 0)) == 0) goto B79;
-        PlayListWorldCell.ChangeActiveHereIcon(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B93;
+        if (x0 == 0) goto B52;
+        UnityEngine.GameObject.SetActive(/* … */);
+        goto B23;
+
+    B93:
+        if (x0 == 0) goto B51;
+        UnityEngine.GameObject.SetActive(/* … */);
         goto B23;
 
     B35:
@@ -252,19 +278,20 @@ class PlayListWorldsController
         if ((w9 & (1UL << 0)) != 0) goto B83;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B43;
-        goto B84;
+        goto B95;
 
     B83:
-        if ((w9 & (1UL << 0)) != 0) goto B84;
+        if ((w9 & (1UL << 0)) != 0) goto B95;
 
     B43:
         UnresolvedCall();
 
-    B84:
+    B95:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B51;
-        PlayListWorldCell.ChangeActiveHereIcon(/* … */);
+        if (x8 == 0) goto B98;
+        if (x0 == 0) goto B98;
+        UnityEngine.GameObject.SetActive(/* … */);
         goto B38;
 
     B47:
@@ -272,6 +299,14 @@ class PlayListWorldsController
 
     B48:
         return;
+
+    B98:
+        UnresolvedCall();
+        goto B53;
+
+    B99:
+        UnresolvedCall();
+        goto B53;
 
     B51:
         UnresolvedCall();
@@ -295,7 +330,8 @@ class PlayListWorldsController
         goto B65;
         goto B65;
         goto B65;
-        goto B70;
+        goto B65;
+        goto B65;
         goto B65;
         goto B70;
 
@@ -311,6 +347,7 @@ class PlayListWorldsController
     B68:
         UnresolvedCall();
         goto B74;
+        goto B70;
 
     B70:
         // cmp w1, #1
@@ -341,7 +378,7 @@ class PlayListWorldsController
 
     public bool CheckExitPlayingReleaseAnimation()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 80 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -424,16 +461,28 @@ class PlayListWorldsController
         if ((w8 & (1UL << 0)) != 0) goto B84;
         PlayListWorldsController.CheckExitPlayingReleaseAnimation(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B84;
-        if (x20 == 0) goto B157;
+        if (x20 == 0) goto B188;
         PlayListWorldsController.GetLocalPosition(/* … */);
-        if (w8 == 0) goto B154;
-        if (x1 == 0) goto B9;
+        if (w8 == 0) goto B169;
+        if (x22 != 0) goto B172;
+        goto B9;
 
-    B151:
+    B169:
+        UnresolvedCall();
+        if (x22 != 0) goto B172;
+
+    B9:
+        if (w9 != 0) goto B171;
+        UnresolvedCall();
+
+    B171:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B172:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B157;
-
-    B152:
+        if (x0 == 0) goto B188;
         if (x9 == 0) goto B153;
 
     B15:
@@ -443,33 +492,15 @@ class PlayListWorldsController
 
     B153:
         UnresolvedCall();
-        goto B158;
-
-    B154:
-        UnresolvedCall();
-        if (x1 != 0) goto B151;
-
-    B9:
-        if (w9 != 0) goto B156;
-        UnresolvedCall();
-
-    B156:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B152;
-
-    B157:
-        UnresolvedCall();
+        goto B173;
 
     B18:
 
-    B158:
+    B173:
         CallIndirect(x9);
 
-    B159:
-        if (x22 == 0) goto B85;
+    B174:
+        if (x23 == 0) goto B85;
         if (x9 == 0) goto B25;
 
     B23:
@@ -486,7 +517,7 @@ class PlayListWorldsController
     B27:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B75;
-        if (x22 == 0) goto B87;
+        if (x23 == 0) goto B86;
         if (x9 == 0) goto B33;
 
     B31:
@@ -503,33 +534,43 @@ class PlayListWorldsController
     B35:
         CallIndirect(x8);
         if (x0 == 0) goto B88;
-        if (x8 == 0) goto B86;
+        if (x8 == 0) goto B87;
         if ((w9 & (1UL << 0)) == 0) goto B49;
+        if (x26 == 0) goto B93;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
+        UnresolvedCall();
+
+    B41:
         if (x0 == 0) goto B92;
-        _ = GroupAreaButton.ImageRectTransform;
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         PlayListWorldsController.CheckIntoRect(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B66;
-        if (x8 == 0) goto B97;
-        if (x0 == 0) goto B96;
-        _ = GroupAreaButton.ImageRectTransform;
+        if (x8 == 0) goto B187;
+        if (x26 == 0) goto B186;
+        if ((w8 & (1UL << 0)) != 0) goto B47;
+        UnresolvedCall();
+
+    B47:
+        if (x0 == 0) goto B97;
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         PlayListWorldsController.CheckIntoRect(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B70;
 
     B49:
-        if (x8 == 0) goto B89;
-        if (x0 == 0) goto B90;
+        if (x8 == 0) goto B90;
+        if (x0 == 0) goto B89;
         _ = MasterAreaModel.IsOutOfRing;
         if ((w0 & (1UL << 0)) == 0) goto B55;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B94;
-        _ = UnityEngine.Transform.parent;
         if (x0 == 0) goto B95;
+        _ = UnityEngine.Transform.parent;
+        if (x0 == 0) goto B94;
         _ = UnityEngine.Transform.localPosition;
         goto B164;
 
     B55:
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B93;
+        if (x0 == 0) goto B96;
         _ = UnityEngine.Transform.localPosition;
 
     B164:
@@ -545,7 +586,7 @@ class PlayListWorldsController
         if (x0 == 0) goto B91;
         _ = UnityEngine.Transform.localScale;
         // fcmp s1, s0
-        if (ArmCondition.PL) goto B159;
+        if (ArmCondition.PL) goto B174;
         if (x8 == 0) goto B75;
         CallIndirect(x9);
         goto B75;
@@ -644,6 +685,17 @@ class PlayListWorldsController
         UnresolvedCall();
         goto B107;
 
+    B186:
+        UnresolvedCall();
+        goto B107;
+
+    B187:
+        UnresolvedCall();
+        goto B107;
+
+    B188:
+        UnresolvedCall();
+
     B101:
         UnresolvedCall();
 
@@ -667,6 +719,8 @@ class PlayListWorldsController
         UnresolvedCall();
 
     B107:
+        goto B144;
+        goto B144;
         goto B144;
         goto B144;
         goto B144;
@@ -873,7 +927,7 @@ class PlayListWorldsController
 
     B45:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B53;
+        if (ArmCondition.NE) goto B66;
         if (x20 == 0) goto B42;
         if (x8 == 0) goto B42;
         if (w9 == 0) goto B43;
@@ -916,9 +970,33 @@ class PlayListWorldsController
     B21:
         if (x0 == 0) goto B42;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x28 == 0) goto B42;
+        if ((w8 & (1UL << 0)) == 0) goto B62;
+        if (w8 == 0) goto B63;
+
+    B59:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B64;
+
+    B60:
+        if (x0 != 0) goto B31;
+        goto B42;
+
+    B62:
+        UnresolvedCall();
+        if (w8 != 0) goto B59;
+
+    B63:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B60;
+
+    B64:
+        DG.Tweening.ShortcutExtensions.DOKill(/* … */);
+        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
         if (x0 == 0) goto B42;
-        PlayListWorldCell.SetShowAlivableTimeText(/* … */);
-        if (x0 == 0) goto B42;
+
+    B31:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B42;
         PlayListWorldCell.SetActiveAreaGroup(/* … */);
@@ -946,7 +1024,7 @@ class PlayListWorldsController
 
     B40:
 
-    B53:
+    B66:
         return;
 
     B42:
@@ -1140,7 +1218,9 @@ class PlayListWorldsController
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B15;
-        PlayListWorldCell.Hide(/* … */);
+        _ = PlayListWorldCell.CachedCanvasGroup;
+        if (x0 == 0) goto B15;
+        UnityEngine.CanvasGroup.set_alpha(/* … */);
         goto B4;
 
     B13:
@@ -1672,12 +1752,12 @@ class PlayListWorldsController
     B18:
         _ = MasterAreaModel.IsOutOfRing;
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        if (x0 == 0) goto B223;
+        if (x0 == 0) goto B224;
         UnresolvedCall();
         goto B8;
 
     B21:
-        if (x21 == 0) goto B224;
+        if (x21 == 0) goto B225;
         UnresolvedCall();
         goto B8;
 
@@ -1691,13 +1771,13 @@ class PlayListWorldsController
         if (w19 != 0) goto B208;
 
     B27:
-        if (x8 != 0) goto B29;
+        if (x8 != 0) goto B507;
         ImprovedLinq.Count<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B29:
+    B507:
         if (x8 != 0) goto B31;
         ImprovedLinq.Count<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -1726,16 +1806,16 @@ class PlayListWorldsController
         if (ArmCondition.GE) goto B37;
 
     B476:
-        if (x20 == 0) goto B226;
+        if (x20 == 0) goto B228;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B227;
+        if (x0 == 0) goto B229;
         _ = UnityEngine.Transform.parent;
         if (w8 != 0) goto B45;
         UnresolvedCall();
 
     B45:
         UnityEngine.Object.Instantiate<object>(/* … */);
-        if (x28 == 0) goto B225;
+        if (x28 == 0) goto B227;
         UnresolvedCall();
         // cmp w19, w8
         if (ArmCondition.LT) goto B476;
@@ -1797,28 +1877,28 @@ class PlayListWorldsController
         if (ArmCondition.GE) goto B484;
 
     B482:
-        if (x20 == 0) goto B231;
+        if (x20 == 0) goto B232;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B233;
+        if (x0 == 0) goto B234;
         _ = UnityEngine.Transform.parent;
         if (w8 != 0) goto B78;
         UnresolvedCall();
 
     B78:
         UnityEngine.Object.Instantiate<object>(/* … */);
-        if (x0 == 0) goto B230;
+        if (x0 == 0) goto B231;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B232;
+        if (x0 == 0) goto B233;
         UnityEngine.GameObject.SetActive(/* … */);
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B229;
+        if (x0 == 0) goto B230;
         _ = UnityEngine.Transform.localScale;
-        if (w8 != 0) goto B483;
+        if (w8 != 0) goto B512;
         UnresolvedCall();
 
-    B483:
+    B512:
         PlayListWorldCell.SetScale(/* … */);
-        if (x0 == 0) goto B234;
+        if (x0 == 0) goto B235;
         UnresolvedCall();
         // cmp w19, w8
         if (ArmCondition.LT) goto B482;
@@ -1836,7 +1916,7 @@ class PlayListWorldsController
     B89:
         if (x0 == 0) goto B210;
         // cmp w9, w8
-        if (ArmCondition.GE) goto B487;
+        if (ArmCondition.GE) goto B513;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B213;
         _ = UnityEngine.Component.gameObject;
@@ -1849,8 +1929,8 @@ class PlayListWorldsController
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt(/* … */);
         goto B89;
 
-    B487:
-        if (x21 == 0) goto B249;
+    B513:
+        if (x26 == 0) goto B249;
 
     B97:
         if (x0 == 0) goto B211;
@@ -1909,11 +1989,11 @@ class PlayListWorldsController
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
         if (x0 == 0) goto B251;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-        if (x25 == 0) goto B492;
+        if (x25 == 0) goto B516;
 
     B121:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B490;
+        if ((w0 & (1UL << 0)) == 0) goto B515;
         if ((w9 & (1UL << 0)) != 0) goto B489;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B126;
@@ -1931,12 +2011,10 @@ class PlayListWorldsController
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
         goto B121;
 
-    B490:
-
-    B491:
+    B515:
         goto B131;
 
-    B492:
+    B516:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if (w0 != 0) goto B264;
 
@@ -1944,10 +2022,10 @@ class PlayListWorldsController
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x0 != 0) goto B252;
         // cmp w19, #0x1c
-        if (ArmCondition.EQ) goto B134;
+        if (ArmCondition.EQ) goto B478;
         if (w19 != 0) goto B208;
 
-    B134:
+    B478:
         if (x0 == 0) goto B253;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         if (x25 == 0) goto B145;
@@ -2068,8 +2146,10 @@ class PlayListWorldsController
     B181:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B228;
-        PlayListWorldCell.AdjustBalloonHeight(/* … */);
+        if (x20 == 0) goto B223;
+        if (x24 == 0) goto B223;
+        _ = UnityEngine.Transform.localPosition;
+        UnityEngine.Transform.set_localPosition(/* … */);
         PlayListWorldCell.AdjustHereIconHeight(/* … */);
         goto B175;
 
@@ -2103,8 +2183,10 @@ class PlayListWorldsController
     B196:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B235;
-        PlayListWorldCell.AdjustBalloonHeight(/* … */);
+        if (x20 == 0) goto B226;
+        if (x23 == 0) goto B226;
+        _ = UnityEngine.Transform.localPosition;
+        UnityEngine.Transform.set_localPosition(/* … */);
         PlayListWorldCell.AdjustHereIconHeight(/* … */);
         goto B190;
 
@@ -2114,10 +2196,10 @@ class PlayListWorldsController
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 != 0) goto B278;
         // cmp w19, #0x2c
-        if (ArmCondition.EQ) goto B203;
+        if (ArmCondition.EQ) goto B522;
         if (w19 != 0) goto B208;
 
-    B203:
+    B522:
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
@@ -2508,8 +2590,6 @@ class PlayListWorldsController
         goto B454;
         goto B387;
         goto B387;
-        goto B387;
-        goto B387;
         goto B454;
         goto B454;
         goto B454;
@@ -2526,13 +2606,13 @@ class PlayListWorldsController
         goto B399;
         goto B405;
         goto B405;
-        goto B405;
-        goto B405;
         goto B454;
         goto B454;
         goto B454;
         goto B454;
         goto B454;
+        goto B387;
+        goto B387;
 
     B387:
         // cmp w28, #1
@@ -2563,6 +2643,8 @@ class PlayListWorldsController
     B402:
         UnresolvedCall();
         goto B461;
+        goto B405;
+        goto B405;
 
     B405:
         // cmp w28, #1
@@ -2630,7 +2712,7 @@ class PlayListWorldsController
         if (ArmCondition.NE) goto B448;
         UnresolvedCall();
         UnresolvedCall();
-        goto B491;
+        goto B131;
 
     B448:
         UnresolvedCall();
@@ -2889,11 +2971,12 @@ class PlayListWorldsController
     B83:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B66;
+        // cmp w28, w19
         _ = MasterAreaModel.IsOutOfRing;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B66;
         if (x0 == 0) goto B66;
-        // cmp w28, w19
-        PlayListWorldCell.ChangeActiveHereIcon(/* … */);
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B66;
         _ = MasterAreaModel.IsCollaborationRealityWorld;
         if (w0 == 0) goto B58;
@@ -3212,7 +3295,7 @@ class PlayListWorldsController
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B5;
 
-    B33:
+    B40:
         PlayListWorldCell.Hide(/* … */);
 
     B5:
@@ -3237,7 +3320,7 @@ class PlayListWorldsController
         if (x0 == 0) goto B18;
         _ = MasterAreaModel.Id;
         // cmp w0, w19
-        if (ArmCondition.NE) goto B33;
+        if (ArmCondition.NE) goto B40;
         PlayListWorldCell.Hide(/* … */);
         goto B5;
 
@@ -3301,7 +3384,7 @@ class PlayListWorldsController
 
     private UniTask WaitAndActivateAreaGroup(PlayListWorldCell cell, CancellationToken ct)
     {
-        // Async MoveNext: 1360 bytes, 89 blocks, 34 conditional branches.
+        // Async MoveNext: 1444 bytes, 97 blocks, 37 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.AreaUtility.IsExistAvailableGroupArea x1
         // Async call: Sekai.MasterAreaModel.get_GroupId x1
@@ -3309,7 +3392,8 @@ class PlayListWorldsController
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 3, 1416 bytes total.
+        // Async call: UnityEngine.Object.op_Equality x1
+        // Generated implementations: 3, 1656 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

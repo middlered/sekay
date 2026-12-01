@@ -307,7 +307,7 @@ class NpcAvatarTalkObjective
 
     private UniTask MoveAsync(NPCBehaviourReferences reference, Action<AvatarMoveStatus> onEnd)
     {
-        // Async MoveNext: 1944 bytes, 127 blocks, 47 conditional branches.
+        // Async MoveNext: 1948 bytes, 127 blocks, 47 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiCharacterTalkMotion x1
         // Async call: Sekai.Mysekai.AvatarDataStore.FindNPC x1
@@ -829,10 +829,10 @@ class NpcAvatarTalkObjective
 
     private UniTask<bool> TryPlaySomeCharacterCommunicationWhileDoingWait(NPCBehaviourReferences reference, CancellationToken objectiveCancellationToken)
     {
-        // Async MoveNext: 892 bytes, 52 blocks, 20 conditional branches.
+        // Async MoveNext: 888 bytes, 52 blocks, 20 conditional branches.
         // Async call: Sekai.Mysekai.NPCAvatarCommunicationWhileDoingWaitController.WaitWhileCommunicationAsync x1
         // Async call: Sekai.Mysekai.NpcAvatarTalkObjective.IsNeededSomeCharacterCommunicationWhileDoingWait x1
-        // Generated implementations: 2, 984 bytes total.
+        // Generated implementations: 2, 980 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -855,16 +855,18 @@ class NpcAvatarTalkObjective
 
     private UniTask<bool> TryPlayTimelineAsync(NPCBehaviourReferences reference, NPCAvatarAITalkData talkData, CancellationToken objectiveCancellationToken)
     {
-        // Async MoveNext: 2116 bytes, 148 blocks, 55 conditional branches.
+        // Async MoveNext: 2076 bytes, 145 blocks, 53 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.AttachExternalCancellation x1
         // Async call: Sekai.Mysekai.AvatarDataStore.FindNPC x1
+        // Async call: Sekai.Mysekai.NPCAvatarAITalkData.get_HasFixutureTimeline x1
+        // Async call: Sekai.Mysekai.NPCAvatarAITalkData.get_IsSomeNpcFixtureAction x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ChangeAnimation x1
         // Async call: Sekai.Mysekai.NPCAvatarStateMachine.ChangeStatus x2
-        // Async call: Sekai.Mysekai.NpcAvatarTalkObjective.<>c__DisplayClass19_0..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 2272 bytes total.
+        // Async call: System.Object..ctor x1
+        // Generated implementations: 3, 2232 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -887,19 +889,19 @@ class NpcAvatarTalkObjective
 
     private UniTask<bool> TryPlayTweetAsync(NPCBehaviourReferences reference, int tweetId, CancellationToken objectiveCancellationToken)
     {
-        // Async MoveNext: 2664 bytes, 158 blocks, 57 conditional branches.
+        // Async MoveNext: 2656 bytes, 158 blocks, 57 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Sekai.Mysekai.AvatarDataStore.FindNPC x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.GetViewTransform x2
         // Async call: Sekai.Mysekai.NPCAvatarStateMachine.ChangeStatus x1
         // Async call: Sekai.Mysekai.NpcAvatarTalkObjective.TryRotateBeforeRotation x1
-        // Async call: Sekai.Mysekai.NpcAvatarTalkObjective.<>c__DisplayClass21_0..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
+        // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Quaternion.Internal_MakePositive x2
         // Async call: UnityEngine.Quaternion.Internal_ToEulerRad x2
         // Async call: UnityEngine.Transform.get_rotation x2
-        // Generated implementations: 4, 2868 bytes total.
+        // Generated implementations: 4, 2860 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

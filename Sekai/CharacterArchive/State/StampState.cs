@@ -5,10 +5,10 @@ class StampState
 {
     public StampState(ScreenLayerCharacterArchive owner, CharacterArchivePageBase targetPage, Action<bool> setActiveInfoButton)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B16:
+    B17:
         CallConstructor<CharacterArchive.State.BaseCharacterArchivePageState>(/* … */);
         if (x20 == 0) goto B6;
         // cmp w11, w9
@@ -18,10 +18,10 @@ class StampState
 
     B5:
         // cmp x9, x8
-        goto B13;
+        goto B18;
 
     B6:
-        goto B13;
+        goto B18;
 
     B7:
         // cmp x10, x8
@@ -30,7 +30,7 @@ class StampState
 
     B8:
 
-    B13:
+    B18:
         UnresolvedCall();
         CallConstructor<CharacterArchive.SortFilterDisplayStatus>(/* … */);
         CharacterArchive.State.BaseCharacterArchivePageState.LoadLocalData(/* … */);
@@ -348,13 +348,13 @@ class StampState
 
     private UniTask DisposeAsync()
     {
-        // Async MoveNext: 920 bytes, 54 blocks, 21 conditional branches.
+        // Async MoveNext: 924 bytes, 55 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.CharacterArchive.State.BaseCharacterArchivePageState.DisposeAsset x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 932 bytes total.
+        // Generated implementations: 2, 936 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -424,11 +424,13 @@ class StampState
 
     public override void OnExit()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B14;
-        CharacterArchive.State.BaseCharacterArchivePageState.ClearRefreshCoroutine(/* … */);
-        if (w8 == 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B3:
+    B17:
+        CharacterArchive.State.BaseCharacterArchivePageState.OnExit(/* … */);
+        if (w8 == 0) goto B9;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B10;
 
@@ -444,12 +446,6 @@ class StampState
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B11;
         TailCall(Unresolved);
-
-    B14:
-        UnresolvedCall();
-        UnresolvedCall();
-        CharacterArchive.State.BaseCharacterArchivePageState.ClearRefreshCoroutine(/* … */);
-        if (w8 != 0) goto B3;
 
     B9:
         UnresolvedCall();
@@ -509,7 +505,7 @@ class StampState
 
     public override void OpenFilerDialog(Action<SortFilterDisplayStatus> onUpdateSortFilter)
     {
-        // Generated implementations: 1, 188 bytes total.
+        // Generated implementations: 1, 192 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -546,13 +542,13 @@ class StampState
 
     private void RefreshAllPage()
     {
-        // Generated implementations: 1, 372 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        // Generated implementations: 1, 376 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B18:
         CharacterArchive.State.BaseCharacterArchivePageState.LoadLocalData(/* … */);
         CharacterArchive.State.StampState.CreateShowViewData(/* … */);
         UnresolvedCall();

@@ -32,11 +32,10 @@ class MysekaiBlueprintPreview
 
     public void Dispose()
     {
-        if (x8 == 0) goto B2;
-        if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.Object3DPreview.Release);
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.Mysekai.MysekaiBlueprint3DPreview.Dispose);
 
-    B2:
+    B8:
         UnresolvedCall();
     }
 
@@ -130,11 +129,10 @@ class MysekaiBlueprintPreview
 
     public Texture GetPreviewTexture()
     {
-        if (x8 == 0) goto B2;
-        if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.Object3DPreview.GetTexture);
+        if (x0 == 0) goto B7;
+        TailCall(Sekai.Mysekai.MysekaiBlueprint3DPreview.GetPreviewTexture);
 
-    B2:
+    B7:
         UnresolvedCall();
     }
 
@@ -272,7 +270,7 @@ class MysekaiBlueprintPreview
     private void OpenToolDescriptionDialog(MasterMysekaiBlueprint blueprint)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -284,9 +282,9 @@ class MysekaiBlueprintPreview
         UnresolvedCall();
         UnresolvedCall();
 
-    B18:
+    B19:
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiBlueprintPreview.<>c__DisplayClass21_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B17;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -329,11 +327,10 @@ class MysekaiBlueprintPreview
 
     public void ResetRotation()
     {
-        if (x8 == 0) goto B2;
-        if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.Object3DPreview.ResetRotation);
+        if (x0 == 0) goto B7;
+        TailCall(Sekai.Mysekai.MysekaiBlueprint3DPreview.ResetRotation);
 
-    B2:
+    B7:
         UnresolvedCall();
     }
 
@@ -371,16 +368,8 @@ class MysekaiBlueprintPreview
         if (x8 == 0) goto B20;
         if (x0 == 0) goto B20;
         MasterDataManager.GetMasterFixture(/* … */);
-        if (x21 == 0) goto B20;
-        if ((w8 & (1UL << 0)) != 0) goto B25;
-        UnresolvedCall();
-
-    B25:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if (x0 == 0) goto B20;
+        Mysekai.SystemFixtureIcon.Setup(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         if (w9 == 0) goto B27;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -410,14 +399,11 @@ class MysekaiBlueprintPreview
         if (w0 == 0) goto B18;
         Mysekai.MysekaiBlueprintPreview.GenerateCells(/* … */);
         if (x0 == 0) goto B20;
-        goto B30;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B18:
         if (x0 == 0) goto B20;
-
-    B30:
-        UnityEngine.GameObject.SetActive(/* … */);
-        return;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B20:
         UnresolvedCall();
@@ -452,9 +438,7 @@ class MysekaiBlueprintPreview
         if (x0 == 0) goto B15;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B15;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B15;
-        UnityEngine.GameObject.SetActive(/* … */);
+        Mysekai.SystemFixtureIcon.SetActive(/* … */);
         if (x20 == 0) goto B15;
         if (x0 == 0) goto B15;
         TailJumpIndirect(x3);
@@ -465,13 +449,13 @@ class MysekaiBlueprintPreview
 
     public UniTask SetupAsync(MasterMysekaiBlueprint masterMysekaiBlueprint)
     {
-        // Async MoveNext: 1108 bytes, 77 blocks, 31 conditional branches.
+        // Async MoveNext: 1100 bytes, 77 blocks, 31 conditional branches.
         // Async call: Sekai.ApiData.MasterMysekaiBlueprint.get_MysekaiCraftType x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupAsync x1
         // Async call: Sekai.Mysekai.MysekaiBlueprintPreview.SetFixture x1
         // Async call: Sekai.Mysekai.MysekaiBlueprintPreview.SetTool x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1120 bytes total.
+        // Generated implementations: 2, 1112 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

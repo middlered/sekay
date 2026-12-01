@@ -5,7 +5,7 @@ class CostumeState
 {
     public CostumeState(ScreenLayerCharacterArchive owner, CharacterArchivePageBase targetPage, CharacterArchivePageBase costumeViewerPage, CharacterArchivePageBase costumeCostumeColorPage, CharacterArchiveTabController categoryTabController, Action<bool> setActiveInfoButton, Action<SortFilterDisplayStatus> onSwitchCostumeViewer, Action<SortFilterDisplayStatus> onSwitchCostumeList)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B35;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -19,7 +19,7 @@ class CostumeState
         UnresolvedCall();
         UnresolvedCall();
 
-    B35:
+    B37:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -911,13 +911,13 @@ class CostumeState
 
     public override void OnExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
-        CharacterArchive.State.BaseCharacterArchivePageState.ClearRefreshCoroutine(/* … */);
+    B13:
+        CharacterArchive.State.BaseCharacterArchivePageState.OnExit(/* … */);
         if (x0 == 0) goto B11;
         CharacterArchive.ScreenLayerCharacterArchive.ArchiveBackButtonSetActive(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -945,10 +945,10 @@ class CostumeState
         // cmp w1, #1
         // cmp w1, #2
         // cmp w8, w19
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B5;
         return;
 
-    B4:
+    B5:
         CharacterArchive.State.BaseCharacterArchivePageState.ClearRefreshCoroutine(/* … */);
         TailCall(Sekai.CharacterArchive.State.CostumeState.RefreshViewData);
     }
@@ -1036,7 +1036,7 @@ class CostumeState
 
     public override void OpenFilerDialog(Action<SortFilterDisplayStatus> onUpdateSortFilter)
     {
-        // Generated implementations: 1, 192 bytes total.
+        // Generated implementations: 1, 196 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
@@ -1073,7 +1073,7 @@ class CostumeState
 
     private void RefreshViewData(CostumePartType partType)
     {
-        // Generated implementations: 1, 412 bytes total.
+        // Generated implementations: 1, 416 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

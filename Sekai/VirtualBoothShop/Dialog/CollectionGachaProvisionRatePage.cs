@@ -11,7 +11,7 @@ class CollectionGachaProvisionRatePage
     public void Setup(int gachaId)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -20,34 +20,23 @@ class CollectionGachaProvisionRatePage
         UnresolvedCall();
         UnresolvedCall();
 
-    B26:
+    B43:
         Utility.CollectionGachaUtility.FindMasterCustomProfileCollectionGachaDetailByGachaId(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B23;
         _ = MasterDataManager.CustomProfileResourcesTable;
+        Utility.CollectionGachaUtility.CalcTotalWeight(/* … */);
         if (x20 == 0) goto B23;
-        // cmp w9, #1
-        if (ArmCondition.LT) goto B41;
-        goto B31;
+        // cmp w8, #1
+        if (x21 == 0) goto B55;
+        if (ArmCondition.LT) goto B56;
 
-    B30:
-        if (ArmCondition.EQ) goto B34;
-
-    B31:
-        if (x11 == 0) goto B23;
-        // cmp w12, w22
-        if (ArmCondition.NE) goto B30;
-        goto B30;
-
-    B34:
-        if (x21 == 0) goto B19;
-
-    B35:
+    B48:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        // cmp x26, x8
+        // cmp x28, x8
         if (ArmCondition.HS) goto B20;
-        if (x23 == 0) goto B23;
+        if (x24 == 0) goto B23;
         UnresolvedCall();
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         if (x0 == 0) goto B23;
@@ -57,20 +46,25 @@ class CollectionGachaProvisionRatePage
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B23;
-        if (x9 == 0) goto B39;
-        if (x22 != 0) goto B40;
+        Utility.CollectionGachaUtility.CalcGachaPickRate(/* … */);
+        if (x24 == 0) goto B52;
+        if (x23 != 0) goto B53;
         goto B23;
 
-    B39:
-        if (x22 == 0) goto B23;
+    B52:
+        if (x23 == 0) goto B23;
 
-    B40:
-        // cmp x26, x8
+    B53:
+        // cmp x28, x8
         VirtualBoothShop.Dialog.Parts.ProvisionRateCell.Setup(/* … */);
-        // cmp x26, x8
-        if (ArmCondition.LT) goto B35;
+        // cmp x28, x8
+        if (ArmCondition.LT) goto B48;
+        goto B56;
 
-    B41:
+    B55:
+        if (ArmCondition.GE) goto B19;
+
+    B56:
         return;
 
     B19:

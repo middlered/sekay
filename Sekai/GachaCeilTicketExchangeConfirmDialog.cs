@@ -138,9 +138,8 @@ class GachaCeilTicketExchangeConfirmDialog
         System.Int32.ToString(/* … */);
         if (x20 == 0) goto B73;
         CallIndirect(x9);
-        if (x8 == 0) goto B73;
         if (x0 == 0) goto B73;
-        UI.CustomText.SetWordingText(/* … */);
+        DialogHeader.set_TitleKey(/* … */);
         if (x0 == 0) goto B73;
         UI.CustomText.SetWordingText(/* … */);
         UnresolvedCall();

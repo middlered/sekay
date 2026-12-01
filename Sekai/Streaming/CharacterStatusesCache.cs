@@ -98,6 +98,7 @@ class CharacterStatusesCache
     B6:
         CP.ExpandableCache<__Il2CppFullySharedGenericType>.GetCache(/* … */);
         if (x0 == 0) goto B8;
+        if (x8 == 0) goto B8;
         return Result();
 
     B8:
@@ -220,6 +221,11 @@ class CharacterStatusesCache
         return Result();
     }
 
+    public int get_ValidCount()
+    {
+        return Result();
+    }
+
     public static CharacterStatus[] op_Implicit(CharacterStatusesCache cache)
     {
         if (x0 == 0) goto B5;
@@ -235,6 +241,11 @@ class CharacterStatusesCache
     }
 
     private void set_InUseCache(bool value)
+    {
+        return;
+    }
+
+    private void set_ValidCount(int value)
     {
         return;
     }

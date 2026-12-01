@@ -54,6 +54,11 @@ class FrontMusicVideoView
         TailCall(DG.Tweening.ShortcutExtensions.DOColor);
     }
 
+    public override void Finish(float duration)
+    {
+        TailCall(DG.Tweening.ShortcutExtensions.DOColor);
+    }
+
     private void HideScreenShotButton()
     {
         TailCall(Sekai.Core.Live.FrontMusicVideoView.SetVisibleScreenShotButton);

@@ -101,39 +101,37 @@ class SpecialSeasonUtility
         if (x0 == 0) goto B18;
         MasterDataManager.GetMasterSpecialSeasons(/* … */);
         if (x0 == 0) goto B51;
-        if (w8 == 0) goto B71;
+        if (w8 == 0) goto B84;
         TimeUtility.GetCurrentTimestamp(/* … */);
-        if (w8 == 0) goto B14;
+        if (w8 == 0) goto B85;
 
-    B6:
-        if (x21 == 0) goto B15;
+    B81:
+        if (x1 == 0) goto B15;
 
-    B7:
+    B82:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B18;
 
     B68:
-        if (x9 == 0) goto B69;
+        if (x9 == 0) goto B83;
 
     B10:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B72;
+        if (ArmCondition.EQ) goto B86;
         if (ArmCondition.NE) goto B10;
 
-    B69:
+    B83:
         UnresolvedCall();
-        CallIndirect(x9);
-        if (x0 != 0) goto B73;
-        goto B52;
+        goto B87;
 
-    B71:
+    B84:
         UnresolvedCall();
         TimeUtility.GetCurrentTimestamp(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B81;
 
-    B14:
+    B85:
         UnresolvedCall();
-        if (x21 != 0) goto B7;
+        if (x1 != 0) goto B82;
 
     B15:
         if (w9 != 0) goto B17;
@@ -149,17 +147,13 @@ class SpecialSeasonUtility
     B18:
         UnresolvedCall();
 
-    B72:
-        CallIndirect(x9);
-        if (x0 == 0) goto B52;
+    B86:
 
-    B73:
-        goto B22;
+    B87:
+        CallIndirect(x9);
 
     B21:
         if (x20 == 0) goto B52;
-
-    B22:
         if (x9 == 0) goto B26;
 
     B24:
@@ -176,7 +170,7 @@ class SpecialSeasonUtility
     B28:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B42;
-        if (x20 == 0) goto B54;
+        if (x20 == 0) goto B53;
         if (x9 == 0) goto B34;
 
     B32:
@@ -192,26 +186,13 @@ class SpecialSeasonUtility
 
     B36:
         CallIndirect(x8);
-        if (x0 == 0) goto B53;
-        if (w8 != 0) goto B74;
+        if (x0 == 0) goto B54;
+        if (w8 != 0) goto B88;
         UnresolvedCall();
 
-    B74:
-        System.Int64.Equals(/* … */);
-        if (w0 == 0) goto B78;
-        System.Int64.Equals(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B21;
-        // cmp x8, x19
-        if (ArmCondition.GT) goto B21;
-        goto B40;
-
-    B78:
-        // cmp x24, x19
-        if (ArmCondition.GT) goto B21;
-        // cmp x8, x19
-        if (ArmCondition.LE) goto B21;
-
-    B40:
+    B88:
+        TimeUtility.IsWithinTime(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B21;
         if (x21 != 0) goto B43;
         goto B50;
 
@@ -370,7 +351,7 @@ class SpecialSeasonUtility
         if (x0 == 0) goto B16;
         MasterDataManager.GetMasterSpecialSeasons(/* … */);
         if (x0 == 0) goto B18;
-        if (w8 == 0) goto B29;
+        if (w8 == 0) goto B36;
         TimeUtility.GetCurrentTimestamp(/* … */);
         // cmp w8, #1
         if (ArmCondition.LT) goto B18;
@@ -381,33 +362,21 @@ class SpecialSeasonUtility
     B7:
         UnresolvedCall();
 
-    B22:
-        // cmp w24, w8
-        if (ArmCondition.GE) goto B30;
+    B33:
+        // cmp w26, w8
+        if (ArmCondition.GE) goto B37;
 
     B9:
         if (x22 == 0) goto B16;
-        if (w8 == 0) goto B26;
-        System.Int64.Equals(/* … */);
-        if (w0 == 0) goto B27;
-
-    B24:
-        System.Int64.Equals(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B22;
-        // cmp x8, x20
-        if (ArmCondition.GT) goto B22;
+        if (w8 == 0) goto B35;
+        TimeUtility.IsWithinTime(/* … */);
+        if (w0 == 0) goto B33;
         goto B14;
 
-    B26:
+    B35:
         UnresolvedCall();
-        System.Int64.Equals(/* … */);
-        if (w0 != 0) goto B24;
-
-    B27:
-        // cmp x26, x20
-        if (ArmCondition.GT) goto B22;
-        // cmp x8, x20
-        if (ArmCondition.LE) goto B22;
+        TimeUtility.IsWithinTime(/* … */);
+        if (w0 == 0) goto B33;
 
     B14:
         if (x21 != 0) goto B7;
@@ -418,7 +387,7 @@ class SpecialSeasonUtility
     B16:
         UnresolvedCall();
 
-    B29:
+    B36:
         UnresolvedCall();
         TimeUtility.GetCurrentTimestamp(/* … */);
         // cmp w8, #1
@@ -426,7 +395,7 @@ class SpecialSeasonUtility
 
     B18:
 
-    B30:
+    B37:
         return Result();
     }
 

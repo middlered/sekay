@@ -79,6 +79,25 @@ class LiveViewExt
         UnresolvedCall();
     }
 
+    public static void Finish(LiveViewBase[] liveViews, float duration)
+    {
+        if (x0 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B5;
+
+    B3:
+        if (x0 == 0) goto B6;
+        CallIndirect(x9);
+        // cmp w20, w8
+        if (ArmCondition.LT) goto B3;
+
+    B5:
+        return;
+
+    B6:
+        UnresolvedCall();
+    }
+
     public static void Finish3D(LiveViewBase[] liveViews)
     {
         if (x0 == 0) goto B5;

@@ -312,12 +312,12 @@ class MotionStreamingCharacterSekai
         CallIndirect(x9);
         if (x0 == 0) goto B139;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B70;
+        if (w0 == 0) goto B142;
         if (x0 == 0) goto B139;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
 
-    B70:
-        // cmp w23, #0x13
+    B142:
+        // cmp w23, #0x21
         if (ArmCondition.NE) goto B61;
         goto B61;
 
@@ -348,12 +348,12 @@ class MotionStreamingCharacterSekai
         CallIndirect(x9);
         if (x0 == 0) goto B139;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B93;
+        if (w0 == 0) goto B143;
         if (x0 == 0) goto B139;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
 
-    B93:
-        // cmp w23, #0x13
+    B143:
+        // cmp w23, #0x21
         if (ArmCondition.NE) goto B85;
         goto B85;
 

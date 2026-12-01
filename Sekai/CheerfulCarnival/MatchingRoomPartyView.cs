@@ -422,6 +422,7 @@ class MatchingRoomPartyView
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -771,22 +772,30 @@ class MatchingRoomPartyView
 
     public void UpdateStampPosition()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B53;
+        if (w8 == 0) goto B54;
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+    B51:
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B5;
+        goto B26;
 
-    B4:
+    B53:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B51;
+
+    B54:
+        UnresolvedCall();
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B26;
+
+    B5:
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Equality(/* … */);

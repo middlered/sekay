@@ -5,11 +5,11 @@ class ConsecutiveAutoLiveSettingDialog
 {
     public ConsecutiveAutoLiveSettingDialog()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -197,7 +197,7 @@ class ConsecutiveAutoLiveSettingDialog
     private void OnUpdateItem(int dataIndex, int itemIndex, GameObject instance)
     {
         // Generated implementations: 1, 56 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -212,9 +212,9 @@ class ConsecutiveAutoLiveSettingDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B32:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ConsecutiveAutoLiveSettingDialog.<>c__DisplayClass10_0>(/* … */);
         if (x20 == 0) goto B27;
         if (x0 == 0) goto B27;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
@@ -275,7 +275,7 @@ class ConsecutiveAutoLiveSettingDialog
     public void Setup()
     {
         // Generated implementations: 6, 456 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B89;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -314,9 +314,9 @@ class ConsecutiveAutoLiveSettingDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B89:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ConsecutiveAutoLiveSettingDialog.<>c__DisplayClass9_0>(/* … */);
         if (x20 == 0) goto B59;
         UnresolvedCall();
         UnresolvedCall();

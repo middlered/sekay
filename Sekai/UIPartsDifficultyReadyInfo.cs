@@ -19,17 +19,36 @@ class UIPartsDifficultyReadyInfo
 
     public void Setup(UIPartsDifficultyReadyInfo.ReadyType ready)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B59;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w19, #1
+    B59:
+        // cmp w8, w19
+        if (ArmCondition.EQ) goto B16;
+        // cmp w19, #2
         if (ArmCondition.EQ) goto B9;
+        // cmp w19, #1
+        if (ArmCondition.EQ) goto B4;
         if (w19 != 0) goto B19;
+        if (w8 != 0) goto B64;
+        UnresolvedCall();
+
+    B64:
+        WordingManager.Get(/* … */);
+        PaletteUtility.GetColor(/* … */);
+        if (x19 == 0) goto B21;
+        CallIndirect(x9);
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B67;
+        CallIndirect(x9);
+        goto B14;
+
+    B4:
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -39,7 +58,7 @@ class UIPartsDifficultyReadyInfo
         if (x19 == 0) goto B20;
         CallIndirect(x9);
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B22;
+        if (x0 == 0) goto B23;
         CallIndirect(x9);
         goto B14;
 
@@ -50,16 +69,18 @@ class UIPartsDifficultyReadyInfo
     B11:
         WordingManager.Get(/* … */);
         PaletteUtility.GetColor(/* … */);
-        if (x19 == 0) goto B21;
+        if (x19 == 0) goto B22;
         CallIndirect(x9);
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B68;
         CallIndirect(x9);
 
     B14:
         if (x0 == 0) goto B17;
         UI.CustomTextMesh.SetText(/* … */);
         if (x0 != 0) goto B18;
+
+    B16:
         return;
 
     B17:
@@ -94,40 +115,34 @@ class UIPartsDifficultyReadyInfo
     B23:
         UnresolvedCall();
         goto B50;
-        // cmp w1, #1
-        if (ArmCondition.EQ) goto B45;
-        goto B53;
-        // cmp w1, #1
-        if (ArmCondition.EQ) goto B45;
-        goto B53;
-        // cmp w1, #1
-        if (ArmCondition.EQ) goto B45;
-        goto B53;
-        // cmp w1, #1
-        if (ArmCondition.EQ) goto B45;
-        goto B53;
-        // cmp w1, #1
-        if (ArmCondition.EQ) goto B45;
-        goto B53;
-        // cmp w1, #1
-        if (ArmCondition.EQ) goto B45;
-        goto B53;
-        // cmp w1, #1
-        if (ArmCondition.EQ) goto B45;
-        goto B53;
-        // cmp w1, #1
-        if (ArmCondition.EQ) goto B45;
-        goto B53;
-        // cmp w1, #1
-        if (ArmCondition.EQ) goto B45;
-        goto B53;
-        // cmp w1, #1
-        if (ArmCondition.EQ) goto B45;
-        goto B53;
+
+    B67:
+        UnresolvedCall();
+        goto B50;
+
+    B68:
+        UnresolvedCall();
+        goto B50;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B74;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+
+    B73:
+
+    B74:
         // cmp w1, #1
         if (ArmCondition.NE) goto B53;
-
-    B45:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

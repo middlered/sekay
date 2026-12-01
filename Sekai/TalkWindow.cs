@@ -386,7 +386,7 @@ class TalkWindow
     private void PlayActive(float targetAlpha, float duration = 0.15, Action onComplete)
     {
         // Generated implementations: 2, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -399,9 +399,9 @@ class TalkWindow
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B16:
         UnresolvedCall();
-        CallConstructor<TalkWindow.<>c__DisplayClass105_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
@@ -439,19 +439,15 @@ class TalkWindow
     private void PlayWords(bool startFirst = true)
     {
         CP.SystemUtility.StopCoroutine(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<TalkWindow.<ShowWords>d__95>(/* … */);
-        if (x22 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
-
-    B5:
-        UnresolvedCall();
     }
 
     public void RefreshMode(ScenarioPlayerData playerData)
@@ -785,19 +781,15 @@ class TalkWindow
 
     private IEnumerator ShowWords(bool startFirst = true)
     {
-        // Generated implementations: 6, 1476 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 6, 1524 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<TalkWindow.<ShowWords>d__95>(/* … */);
-        if (x21 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     private void UpdateMeshInfoCache()

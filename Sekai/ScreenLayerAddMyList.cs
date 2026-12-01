@@ -5,7 +5,7 @@ class ScreenLayerAddMyList
 {
     public ScreenLayerAddMyList()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.ScreenLayer..ctor);
     }
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
@@ -41,18 +41,18 @@ class ScreenLayerAddMyList
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B12;
 
-    B15:
-        return;
+    B17:
+        TailCall(Sekai.ScreenLayer.ScreenBootDone);
 
     B11:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B15;
+        if (w0 == 0) goto B17;
 
     B12:
         if (x20 == 0) goto B14;
         ScreenLayerMusicSelectBackground.ChangeDifficulty(/* … */);
-        return;
+        TailCall(Sekai.ScreenLayer.ScreenBootDone);
 
     B14:
         UnresolvedCall();
@@ -123,7 +123,7 @@ class ScreenLayerAddMyList
     public override void OnWillExit()
     {
         // Generated implementations: 4, 224 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -137,10 +137,11 @@ class ScreenLayerAddMyList
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B13:
+        ScreenLayer.ScreenWillExitDone(/* … */);
         if (x0 == 0) goto B10;
         MusicMyListSelectLayer.IsEdited(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B14;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -161,8 +162,8 @@ class ScreenLayerAddMyList
         if (x0 == 0) goto B10;
         TailCall(Sekai.ScreenManager.ShowMultiButtonDialog<object>);
 
-    B12:
-        return;
+    B14:
+        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
 
     B10:
         UnresolvedCall();

@@ -20,12 +20,17 @@ class OutGameBackgroundPlayer
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x20 == 0) goto B13;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x20 == 0) goto B13;
@@ -222,6 +227,31 @@ class OutGameBackgroundPlayer
         return;
 
     B38:
+        UnresolvedCall();
+    }
+
+    private void ChangeMusicScoreMaker()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        AssetBundleNames.GetResultBackGroundBundleName(/* … */);
+        AssetBundleNames.GetResultBackGroundFileName(/* … */);
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.ScreenManager.ShowBackgroundSync);
+
+    B8:
         UnresolvedCall();
     }
 

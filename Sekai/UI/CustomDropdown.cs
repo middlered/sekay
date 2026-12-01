@@ -5,18 +5,19 @@ class CustomDropdown
 {
     public CustomDropdown()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B3;
-        if (w8 == 0) goto B4;
-
-    B2:
-        TailCall(TMPro.TMP_Dropdown..ctor);
-
-    B3:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B4:
         UnresolvedCall();
+        UnresolvedCall();
+
+    B7:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
         TailCall(TMPro.TMP_Dropdown..ctor);
     }
 
@@ -76,6 +77,19 @@ class CustomDropdown
         UnresolvedCall();
     }
 
+    public void ClearItemClickCallbacks()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B4;
+        TailCall(System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear);
+
+    B4:
+        UnresolvedCall();
+    }
+
     public bool Contains(int index)
     {
         if ((w8 & (1UL << 0)) != 0) goto B7;
@@ -94,7 +108,10 @@ class CustomDropdown
     protected override GameObject CreateBlocker(Canvas rootCanvas)
     {
         TMPro.TMP_Dropdown.CreateBlocker(/* … */);
+        if ((w9 & (1UL << 0)) != 0) goto B3;
         UI.CustomDropdown.TargetScrollPosition(/* … */);
+
+    B3:
         return Result();
     }
 
@@ -113,6 +130,11 @@ class CustomDropdown
         UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
+        UI.CustomDropdown.SetupItemClickEvents(/* … */);
+
+    B10:
         return Result();
 
     B4:
@@ -135,24 +157,55 @@ class CustomDropdown
         if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B12:
         _ = TMPro.TMP_Dropdown.IsExpanded;
         if ((w0 & (1UL << 0)) != 0) goto B8;
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B13:
+    B15:
         UI.CustomSelectableDefine.PlaySE(/* … */);
         TMPro.TMP_Dropdown.OnPointerClick(/* … */);
         UI.CustomDropdown.SetLayout(/* … */);
         UI.CustomDropdown.SetArrowObject(/* … */);
         UI.CustomDropdown.AdjustHeight(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
+        if (w8 == 0) goto B19;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B20;
+
+    B18:
+        UI.CustomDropdown.UpdateAllItemCallbacks(/* … */);
         if (x8 == 0) goto B8;
+
+    B7:
         TailJumpIndirect(x2);
+
+    B19:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B18;
+
+    B20:
+        if (x8 == 0) goto B24;
+        if (w8 != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(/* … */);
+        UI.CustomDropdown.TargetScrollPosition(/* … */);
+        UI.CustomDropdown.UpdateAllItemCallbacks(/* … */);
+        if (x8 != 0) goto B7;
 
     B8:
         return;
+
+    B24:
+        UnresolvedCall();
     }
 
     public override void OnSelect(BaseEventData eventData)
@@ -163,6 +216,32 @@ class CustomDropdown
 
     B2:
         return;
+    }
+
+    public void Refresh(List<string> keys, int index)
+    {
+        TMPro.TMP_Dropdown.ClearOptions(/* … */);
+        TMPro.TMP_Dropdown.AddOptions(/* … */);
+        TailCall(TMPro.TMP_Dropdown.SetValueWithoutNotify);
+    }
+
+    public void RegisterOnValueChanged(Action<int> callback)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B5;
+        UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
+        UnresolvedCall();
+        CallConstructor<UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B5;
+        TailCall(UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.AddListener);
+
+    B5:
+        UnresolvedCall();
     }
 
     private void SetArrowObject(bool isSelected)
@@ -302,6 +381,27 @@ class CustomDropdown
         UnresolvedCall();
     }
 
+    public void SetOnItemClick(int index, Action callback)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x2 == 0) goto B5;
+        if (x0 == 0) goto B7;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        return;
+
+    B5:
+        if (x0 == 0) goto B7;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);
+        return;
+
+    B7:
+        UnresolvedCall();
+    }
+
     public void SetOnPointerClick(Action onPointerClick)
     {
         TailCall(Unresolved);
@@ -340,6 +440,60 @@ class CustomDropdown
         UnresolvedCall();
     }
 
+    private void SetupItemClickEvents(TMP_Dropdown.DropdownItem[] items)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B17;
+        goto B7;
+
+    B5:
+        UnityEngine.GameObject.AddComponent<object>(/* … */);
+
+    B6:
+        // cmp w22, w8
+        if (ArmCondition.GE) goto B17;
+
+    B7:
+        _ = TMPro.TMP_Dropdown.options;
+        if (x0 == 0) goto B16;
+        // cmp w22, w8
+        if (ArmCondition.GE) goto B17;
+        // cmp w22, w8
+        if (ArmCondition.HS) goto B18;
+        if (x21 == 0) goto B16;
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (w9 == 0) goto B14;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B6;
+        goto B15;
+
+    B14:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B6;
+
+    B15:
+        _ = UnityEngine.Component.gameObject;
+        if (x0 != 0) goto B5;
+
+    B16:
+        UnresolvedCall();
+
+    B17:
+        return;
+
+    B18:
+        UnresolvedCall();
+    }
+
     private void TargetScrollPosition()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -365,6 +519,184 @@ class CustomDropdown
         TailCall(UnityEngine.RectTransform.set_anchoredPosition);
 
     B12:
+        UnresolvedCall();
+    }
+
+    private void UpdateAllItemCallbacks()
+    {
+        // Generated implementations: 1, 28 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B42;
+        if (w8 == 0) goto B6;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B7;
+        goto B42;
+
+    B6:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B42;
+
+    B7:
+        if (x0 == 0) goto B49;
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
+        if (w0 == 0) goto B42;
+        if (x0 == 0) goto B49;
+        UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B42;
+        if (x0 == 0) goto B49;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B13:
+        System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B40;
+        if ((w9 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B18;
+        goto B19;
+
+    B17:
+        if ((w9 & (1UL << 0)) != 0) goto B19;
+
+    B18:
+        UnresolvedCall();
+
+    B19:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if ((w9 & (1UL << 0)) != 0) goto B22;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B23;
+        goto B24;
+
+    B22:
+        if ((w9 & (1UL << 0)) != 0) goto B24;
+
+    B23:
+        UnresolvedCall();
+
+    B24:
+        UnresolvedCall();
+        UnresolvedCall();
+        // cmp w8, w9
+        if (ArmCondition.GE) goto B13;
+        // cmp w8, w9
+        if (ArmCondition.HS) goto B43;
+        if (x22 == 0) goto B45;
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B29;
+        UnresolvedCall();
+
+    B29:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B32;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B47;
+        UnityEngine.GameObject.AddComponent<object>(/* … */);
+
+    B32:
+        if ((w9 & (1UL << 0)) != 0) goto B35;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B36;
+        goto B37;
+
+    B35:
+        if ((w9 & (1UL << 0)) != 0) goto B37;
+
+    B36:
+        UnresolvedCall();
+
+    B37:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x20 == 0) goto B46;
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x21 == 0) goto B44;
+        UnresolvedCall();
+        goto B13;
+
+    B40:
+
+    B41:
+        System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x19 != 0) goto B50;
+
+    B42:
+        return;
+
+    B43:
+        UnresolvedCall();
+        goto B48;
+
+    B44:
+        UnresolvedCall();
+        goto B48;
+
+    B45:
+        UnresolvedCall();
+        goto B48;
+
+    B46:
+        UnresolvedCall();
+        goto B48;
+
+    B47:
+        UnresolvedCall();
+
+    B48:
+
+    B49:
+        UnresolvedCall();
+
+    B50:
+        UnresolvedCall();
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
+
+    B65:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B68;
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B41;
+
+    B68:
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
     }
 

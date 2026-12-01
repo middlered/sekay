@@ -38,10 +38,10 @@ class UIPartsFixtureThumbnail.FixtureThumbnailData
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (w9 != 0) goto B15;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B15:
+    B16:
         Mysekai.MysekaiFixtureUtility.GetFixtureThumbnailAssetBundleName(/* … */);
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.GetFixtureThumbnailFileName(/* … */);
@@ -81,10 +81,10 @@ class UIPartsFixtureThumbnail.FixtureThumbnailData
         if (x0 == 0) goto B10;
         MasterDataManager.GetMysekaiFixtureSubGenre(/* … */);
         UnresolvedCall();
-        if (w9 != 0) goto B15;
+        if (w9 != 0) goto B16;
         UnresolvedCall();
 
-    B15:
+    B16:
         Mysekai.MysekaiFixtureUtility.GetFixtureThumbnailAssetBundleName(/* … */);
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.GetFixtureThumbnailFileName(/* … */);
@@ -119,10 +119,10 @@ class UIPartsFixtureThumbnail.FixtureThumbnailData
         if (x0 == 0) goto B8;
         MasterDataManager.GetMysekaiFixtureSubGenre(/* … */);
         UnresolvedCall();
-        if (w9 != 0) goto B13;
+        if (w9 != 0) goto B14;
         UnresolvedCall();
 
-    B13:
+    B14:
         Mysekai.MysekaiFixtureUtility.GetFixtureThumbnailAssetBundleName(/* … */);
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.GetFixtureThumbnailFileName(/* … */);
@@ -164,10 +164,10 @@ class UIPartsFixtureThumbnail.FixtureThumbnailData
         UnresolvedCall();
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (w9 != 0) goto B14;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B14:
+    B15:
         Mysekai.MysekaiFixtureUtility.GetFixtureThumbnailAssetBundleName(/* … */);
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.GetFixtureThumbnailFileName(/* … */);
@@ -206,10 +206,10 @@ class UIPartsFixtureThumbnail.FixtureThumbnailData
         if (x0 == 0) goto B9;
         MasterDataManager.GetMysekaiFixtureSubGenre(/* … */);
         UnresolvedCall();
-        if (w9 != 0) goto B14;
+        if (w9 != 0) goto B15;
         UnresolvedCall();
 
-    B14:
+    B15:
         Mysekai.MysekaiFixtureUtility.GetFixtureThumbnailAssetBundleName(/* … */);
         UnresolvedCall();
         Mysekai.MysekaiFixtureUtility.GetFixtureThumbnailFileName(/* … */);

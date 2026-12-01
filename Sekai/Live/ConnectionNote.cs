@@ -3,7 +3,12 @@ namespace Sekai.Live;
 
 class ConnectionNote
 {
-    public ConnectionNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, LiveBundleBuildData bundleBuildData, NoteType type, float speedRatio, NoteLineType lineType = (NoteLineType)0)
+    public ConnectionNote()
+    {
+        TailCall(Sekai.Live.NoteBase..ctor);
+    }
+
+    public ConnectionNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, NoteType type, float speedRatio, float laneOffset, NoteLineType lineType = (NoteLineType)0)
     {
         CallConstructor<Live.NoteBase>(/* … */);
         return Result();
@@ -210,11 +215,6 @@ class ConnectionNote
 
     B23:
         UnresolvedCall();
-    }
-
-    public override NoteLineType get_LineType()
-    {
-        return Result();
     }
 
 }

@@ -40,11 +40,11 @@ class SkillTextViewAnimation
 
     B9:
         if (x0 == 0) goto B11;
-        Core.Live.SkillTextViewThumbnail.FadeOutImmediate(/* … */);
+        Core.Live.SkillTextViewThumbnail.ChangeAllAlpha(/* … */);
 
     B11:
         if (x0 == 0) goto B13;
-        Core.Live.SkillTextViewThumbnail.FadeOutImmediate(/* … */);
+        Core.Live.SkillTextViewThumbnail.ChangeAllAlpha(/* … */);
 
     B13:
         if (x0 == 0) goto B16;
@@ -58,8 +58,8 @@ class SkillTextViewAnimation
 
     private void CreateAnimation()
     {
-        // Generated implementations: 5, 660 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        // Generated implementations: 5, 648 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -73,9 +73,9 @@ class SkillTextViewAnimation
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
+    B35:
         UnresolvedCall();
-        CallConstructor<Core.Live.SkillTextViewAnimation.<>c__DisplayClass22_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B24;
         UnresolvedCall();
         if (x0 == 0) goto B24;

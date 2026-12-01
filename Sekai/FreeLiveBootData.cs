@@ -3,6 +3,12 @@ namespace Sekai;
 
 class FreeLiveBootData
 {
+    public FreeLiveBootData(int musicId, string difficulty, int vocalId)
+    {
+        CallConstructor<LiveBootDataBase>(/* … */);
+        return Result();
+    }
+
     public FreeLiveBootData(int musicId, string difficulty, int vocalId, int deckId, LivePlayMode playMode, LiveMusicData.CollaborationModeState collaboModeState, MusicCategory category = (MusicCategory)4)
     {
         if ((w8 & (1UL << 0)) != 0) goto B7;
@@ -68,14 +74,74 @@ class FreeLiveBootData
         UnresolvedCall();
     }
 
+    public string get_CustomMusicScoreAuthorName()
+    {
+        return Result();
+    }
+
+    public string get_CustomMusicScoreId()
+    {
+        return Result();
+    }
+
+    public string get_CustomMusicScorePath()
+    {
+        return Result();
+    }
+
+    public string get_CustomMusicScoreTitle()
+    {
+        return Result();
+    }
+
     public int[] get_DeckFormationIndexes()
     {
         return Result();
     }
 
+    public bool get_IsOfficialMusicScore()
+    {
+        return Result();
+    }
+
+    public Nullable<MenuScreenType> get_ReturnScreenType()
+    {
+        return Result();
+    }
+
+    public void set_CustomMusicScoreAuthorName(string value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_CustomMusicScoreId(string value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_CustomMusicScorePath(string value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_CustomMusicScoreTitle(string value)
+    {
+        TailCall(Unresolved);
+    }
+
     public void set_DeckFormationIndexes(int[] value)
     {
         TailCall(Unresolved);
+    }
+
+    public void set_IsOfficialMusicScore(bool value)
+    {
+        return;
+    }
+
+    public void set_ReturnScreenType(Nullable<MenuScreenType> value)
+    {
+        return;
     }
 
 }

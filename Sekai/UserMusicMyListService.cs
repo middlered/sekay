@@ -10,34 +10,26 @@ class UserMusicMyListService
 
     public static void PatchMusicMyList(int num, APICore<A, B>.OnAPIEventHandler callBack)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B14:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B12;
-        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B11:
+    B16:
+        if (w8 != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
         CallConstructor<APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         _ = APIExecutor.Instance;
         if (x0 == 0) goto B5;
-
-    B7:
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
-
-    B12:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B11;
-
-    B13:
-        UnresolvedCall();
-        CallConstructor<APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        _ = APIExecutor.Instance;
-        if (x0 != 0) goto B7;
 
     B5:
         UnresolvedCall();
@@ -57,10 +49,10 @@ class UserMusicMyListService
         UnresolvedCall();
 
     B4:
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B9:
+    B10:
         CallConstructor<APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();

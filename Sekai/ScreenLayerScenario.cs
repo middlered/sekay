@@ -122,7 +122,7 @@ class ScreenLayerScenario
 
     private UniTask FinishScreen()
     {
-        // Async MoveNext: 2548 bytes, 164 blocks, 66 conditional branches.
+        // Async MoveNext: 2580 bytes, 164 blocks, 66 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.ScenarioStudioCamera.BlurFadeOut x1
@@ -133,7 +133,7 @@ class ScreenLayerScenario
         // Async call: Sekai.TutorialManager.get_IsTutorial x1
         // Async call: Sekai.UIUtility.PlayLiveTransition x4
         // Async call: System.Action..ctor x4
-        // Generated implementations: 6, 3144 bytes total.
+        // Generated implementations: 6, 3180 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -406,13 +406,12 @@ class ScreenLayerScenario
 
     B10:
         _ = ScreenManager.Instance;
-        if ((w8 & (1UL << 0)) != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
-    B28:
+    B30:
         UnresolvedCall();
-        CallConstructor<ScreenLayerScenario.<UnloadSoundBundle>d__113>(/* … */);
-        if (x21 == 0) goto B27;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x20 == 0) goto B27;
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
@@ -1950,18 +1949,14 @@ class ScreenLayerScenario
     private IEnumerator UnloadSoundBundle()
     {
         // Generated implementations: 6, 1652 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<ScreenLayerScenario.<UnloadSoundBundle>d__113>(/* … */);
-        if (x20 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     private void Update()

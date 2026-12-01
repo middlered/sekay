@@ -5,15 +5,15 @@ class LiveReward
 {
     public LiveReward()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.Result.ResultScreenBase..ctor);
     }
 
     private void AddLimitedRewardThumbnails(LimitedTermScoreRankRewardResult[] limitedRewards)
@@ -168,7 +168,7 @@ class LiveReward
 
     public void PlayEndAnimation(CancellationToken token)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 12 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -275,20 +275,19 @@ class LiveReward
 
     public UniTask PlayStartAnimation(CancellationToken token)
     {
-        // Async MoveNext: 1952 bytes, 83 blocks, 27 conditional branches.
+        // Async MoveNext: 1940 bytes, 82 blocks, 26 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: DG.Tweening.ShortcutExtensions.DOLocalMoveX x1
         // Async call: DG.Tweening.TweenCallback..ctor x1
         // Async call: DG.Tweening.TweenSettingsExtensions.OnComplete<object> x1
+        // Async call: Sekai.Result.ResultScreenBase.SetActive x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
-        // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.Component.get_transform x5
-        // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Transform.get_localPosition x3
         // Async call: UnityEngine.Transform.set_localPosition x1
-        // Generated implementations: 3, 1968 bytes total.
+        // Generated implementations: 3, 1956 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

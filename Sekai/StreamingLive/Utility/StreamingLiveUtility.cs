@@ -1859,7 +1859,7 @@ class StreamingLiveUtility
         // Async call: Sekai.VirtualLiveBootData.Setup x1
         // Async call: System.Action..ctor x2
         // Async call: System.Object..ctor x1
-        // Generated implementations: 6, 3020 bytes total.
+        // Generated implementations: 6, 3028 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

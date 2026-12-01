@@ -375,15 +375,178 @@ class VLResourceManager
 
     public void InstanceMusicVideoModel()
     {
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B9:
         Live.Model.MusicVideoModel.CreateInstance(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:
-        if (x0 == 0) goto B4;
-        TailCall(Sekai.Live.Model.MusicVideoModel.RegisterSetup3DType);
+        if (x0 == 0) goto B63;
+        Live.Model.MusicVideoModel.RegisterSetup3DType(/* … */);
+        if (x8 == 0) goto B63;
+        if (x8 == 0) goto B63;
+        System.Linq.Enumerable.OfType<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B63;
+        if (x9 == 0) goto B17;
 
-    B4:
+    B15:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B19;
+        if (ArmCondition.NE) goto B15;
+
+    B17:
+        UnresolvedCall();
+        CallIndirect(x9);
+        if (x0 != 0) goto B20;
+        goto B57;
+
+    B19:
+        CallIndirect(x9);
+        if (x0 == 0) goto B57;
+
+    B20:
+        goto B22;
+
+    B21:
+        if (x20 == 0) goto B57;
+
+    B22:
+        if (x9 == 0) goto B26;
+
+    B24:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B27;
+        if (ArmCondition.NE) goto B24;
+
+    B26:
+        UnresolvedCall();
+        goto B28;
+
+    B27:
+
+    B28:
+        CallIndirect(x8);
+        if ((w0 & (1UL << 0)) == 0) goto B47;
+        if (x20 == 0) goto B59;
+        if (x9 == 0) goto B34;
+
+    B32:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B35;
+        if (ArmCondition.NE) goto B32;
+
+    B34:
+        UnresolvedCall();
+        goto B36;
+
+    B35:
+
+    B36:
+        CallIndirect(x8);
+        if (x0 == 0) goto B58;
+        if (w8 != 0) goto B38;
+        UnresolvedCall();
+
+    B38:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B21;
+        if (w8 != 0) goto B41;
+        UnresolvedCall();
+
+    B41:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
+        UnresolvedCall();
+
+    B44:
+        if (x8 == 0) goto B60;
+        if (x0 == 0) goto B61;
+        Live.Model.MusicVideoModel.RegisterVLAddonSettings(/* … */);
+        goto B21;
+
+    B47:
+        if (x20 == 0) goto B55;
+
+    B48:
+        if (x9 == 0) goto B52;
+
+    B50:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B53;
+        if (ArmCondition.NE) goto B50;
+
+    B52:
+        UnresolvedCall();
+        goto B54;
+
+    B53:
+
+    B54:
+        CallIndirect(x8);
+
+    B55:
+        if (x19 != 0) goto B64;
+        return;
+
+    B57:
+        UnresolvedCall();
+        goto B62;
+
+    B58:
+        UnresolvedCall();
+        goto B62;
+
+    B59:
+        UnresolvedCall();
+        goto B62;
+
+    B60:
+        UnresolvedCall();
+        goto B62;
+
+    B61:
+        UnresolvedCall();
+
+    B62:
+
+    B63:
+        UnresolvedCall();
+
+    B64:
+        UnresolvedCall();
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+
+    B76:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B79;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x20 != 0) goto B48;
+        goto B55;
+
+    B79:
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
     }
 
@@ -2023,7 +2186,7 @@ class VLResourceManager
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (w8 == 0) goto B52;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B134;
+        if (w0 == 0) goto B148;
 
     B129:
         if ((w8 & (1UL << 0)) != 0) goto B31;
@@ -2084,9 +2247,9 @@ class VLResourceManager
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B129;
 
-    B134:
+    B148:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.VirtualLive.VLResourceManager.<>c__DisplayClass29_0>(/* … */);
         if (x28 == 0) goto B147;
         if (x26 == 0) goto B147;
         if (x8 == 0) goto B147;

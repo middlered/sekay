@@ -5,10 +5,10 @@ class CharacterMonitorTrack
 {
     public CharacterMonitorTrack()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         if (w8 == 0) goto B4;
         TailCall(UnityEngine.Timeline.TrackAsset..ctor);
 
@@ -153,6 +153,7 @@ class CharacterMonitorTrack
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnityEngine.Timeline.TrackAsset.CreateTrackMixer(/* … */);
@@ -161,17 +162,17 @@ class CharacterMonitorTrack
 
     B4:
         UnityEngine.Playables.ScriptPlayable<object>.Create(/* … */);
-        if (x20 == 0) goto B85;
+        if (x20 == 0) goto B138;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B9;
-        goto B109;
+        goto B140;
 
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B109;
+        if (w0 == 0) goto B140;
 
     B9:
         UnityEngine.Shader.Find(/* … */);
@@ -179,8 +180,8 @@ class CharacterMonitorTrack
         CallConstructor<UnityEngine.Material>(/* … */);
         UnresolvedCall();
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
-        if (x0 == 0) goto B109;
-        if (x23 == 0) goto B85;
+        if (x0 == 0) goto B140;
+        if (x23 == 0) goto B138;
         UnityEngine.Playables.PlayableDirector.GetGenericBinding(/* … */);
         if (x0 == 0) goto B15;
         // cmp w11, w9
@@ -204,7 +205,7 @@ class CharacterMonitorTrack
 
     B18:
         UnresolvedCall();
-        if (x8 == 0) goto B85;
+        if (x8 == 0) goto B138;
         if (w8 != 0) goto B21;
         UnresolvedCall();
 
@@ -212,7 +213,7 @@ class CharacterMonitorTrack
         UnityEngine.Playables.ScriptPlayable<object>.GetBehaviour(/* … */);
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x24 == 0) goto B85;
+        if (x24 == 0) goto B138;
         UnresolvedCall();
         UnresolvedCall();
         LivePerformance.CharacterMonitorMixerBehaviour.Setup(/* … */);
@@ -232,8 +233,8 @@ class CharacterMonitorTrack
     B101:
         CallIndirect(x8);
 
-    B102:
-        if (x22 == 0) goto B86;
+    B117:
+        if (x23 == 0) goto B86;
         if (x9 == 0) goto B34;
 
     B32:
@@ -249,8 +250,8 @@ class CharacterMonitorTrack
 
     B36:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B50;
-        if (x22 == 0) goto B87;
+        if ((w0 & (1UL << 0)) == 0) goto B119;
+        if (x23 == 0) goto B87;
         if (x9 == 0) goto B42;
 
     B40:
@@ -273,10 +274,10 @@ class CharacterMonitorTrack
         // cmp x9, x8
         if (ArmCondition.NE) goto B112;
         LivePerformance.CharacterMonitorClip.Setup(/* … */);
-        goto B102;
+        goto B117;
 
-    B50:
-        if (x23 == 0) goto B58;
+    B119:
+        if (x24 == 0) goto B120;
 
     B51:
         if (x9 == 0) goto B55;
@@ -295,41 +296,71 @@ class CharacterMonitorTrack
     B57:
         CallIndirect(x8);
 
-    B58:
-        if (x22 != 0) goto B90;
-        // cmp w24, #6
+    B120:
+        if (x23 != 0) goto B90;
+        // cmp w28, #6
         if (ArmCondition.EQ) goto B61;
-        if (w24 != 0) goto B84;
+        if (w28 != 0) goto B141;
 
     B61:
         if (w8 != 0) goto B63;
         UnresolvedCall();
 
     B63:
-        if (x8 == 0) goto B85;
-        if (x22 == 0) goto B85;
+        if (x8 == 0) goto B138;
+        if (x23 == 0) goto B138;
         UnityEngine.Material.SetTexture(/* … */);
-        if (x0 == 0) goto B85;
+        if (x0 == 0) goto B138;
         UnityEngine.Material.SetTexture(/* … */);
-        if (x8 == 0) goto B85;
+        if (x8 == 0) goto B138;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x20 == 0) goto B85;
+        System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B134;
+        if (x8 == 0) goto B127;
+        // cmp w12, w11
+        if (ArmCondition.HS) goto B130;
+
+    B127:
+        if (w8 == 0) goto B131;
+
+    B128:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B134;
+        goto B132;
+
+    B130:
+        // cmp x10, x9
+        if (w8 != 0) goto B128;
+
+    B131:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B134;
+
+    B132:
+        if (x21 == 0) goto B138;
+
+    B134:
+        if (x20 == 0) goto B138;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B109;
+        if (ArmCondition.LT) goto B139;
         goto B71;
 
     B70:
         // cmp w24, w8
-        if (ArmCondition.GE) goto B109;
+        if (ArmCondition.GE) goto B139;
 
     B71:
-        if (x28 == 0) goto B85;
-        if (x25 == 0) goto B85;
+        if (x28 == 0) goto B138;
+        if (x25 == 0) goto B138;
         // cmp w8, #1
         if (ArmCondition.LT) goto B70;
         goto B76;
+
+    B135:
+        UnresolvedCall();
 
     B108:
         // cmp x26, x8
@@ -338,25 +369,26 @@ class CharacterMonitorTrack
     B76:
         LivePerformance.CharacterMonitorTrack.CreateMeshInfo(/* … */);
         if (x0 == 0) goto B108;
-        if (x0 == 0) goto B85;
+        if (x0 == 0) goto B138;
         UnityEngine.Renderer.set_sharedMaterial(/* … */);
-        if (x8 == 0) goto B85;
-        if (x0 == 0) goto B85;
-        UnresolvedCall();
-        goto B108;
+        if (x0 == 0) goto B138;
+        Core.ShaderProperty.OnUpdate(/* … */);
+        if (x0 != 0) goto B135;
 
-    B109:
+    B138:
+        UnresolvedCall();
+
+    B139:
+
+    B140:
         if (w9 != 0) goto B111;
         UnresolvedCall();
 
     B111:
         UnityEngine.Playables.ScriptPlayable<object>.op_Implicit(/* … */);
 
-    B84:
+    B141:
         return Result();
-
-    B85:
-        UnresolvedCall();
 
     B112:
         UnresolvedCall();
@@ -389,8 +421,8 @@ class CharacterMonitorTrack
         if (ArmCondition.NE) goto B99;
         UnresolvedCall();
         UnresolvedCall();
-        if (x23 != 0) goto B51;
-        goto B58;
+        if (x24 != 0) goto B51;
+        goto B120;
 
     B99:
         UnresolvedCall();
@@ -574,6 +606,94 @@ class CharacterMonitorTrack
 
     B13:
         return;
+    }
+
+    public void SetMeshIntensity(float clipIntensity)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        // fcmp s0, s1
+        // fcmp s0, s1
+        // fcmp s1, s0
+        if (ArmCondition.MI) goto B20;
+        if (x0 == 0) goto B24;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B7:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B11;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B12;
+        goto B13;
+
+    B11:
+        if ((w9 & (1UL << 0)) != 0) goto B13;
+
+    B12:
+        UnresolvedCall();
+
+    B13:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x23 == 0) goto B21;
+        if (w8 != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B7;
+        if (x0 == 0) goto B22;
+        Core.ShaderProperty.OnUpdate(/* … */);
+        goto B7;
+
+    B19:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B20:
+        return;
+
+    B21:
+        UnresolvedCall();
+        goto B23;
+
+    B22:
+        UnresolvedCall();
+
+    B23:
+
+    B24:
+        UnresolvedCall();
+        goto B30;
+        goto B30;
+        goto B30;
+        goto B30;
+        goto B30;
+        goto B30;
+
+    B30:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B33;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x19 == 0) goto B20;
+        UnresolvedCall();
+
+    B33:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
     }
 
 }

@@ -10,10 +10,10 @@ class MultiLiveMatchingRoomPlayerCell
 
     public void Empty(int index)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B2:
+    B15:
         UnresolvedCall();
         if (x0 == 0) goto B11;
         MultiLivePlayerCellCommonInfo.Empty(/* … */);

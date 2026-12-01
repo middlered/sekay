@@ -5,7 +5,7 @@ class CustomRoomRuleSettingCheckDialog
 {
     public CustomRoomRuleSettingCheckDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.Common1ButtonDialog..ctor);
     }
 
     private void InitializeUI(CustomRoomSettingData initial, Nullable<int> inputTotalPowerMax, Nullable<int> inputTotalPowerMin)
@@ -23,6 +23,28 @@ class CustomRoomRuleSettingCheckDialog
         UnresolvedCall();
 
     B2:
+        if (x0 == 0) goto B84;
+        UI.CustomIndexToggleGroup.SetSelectedIndexWithoutNotify(/* … */);
+        if (x8 == 0) goto B84;
+
+    B93:
+        if (x0 == 0) goto B84;
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B101;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B84;
+        // cmp w21, w8
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        if (x8 == 0) goto B84;
+        if (x0 == 0) goto B84;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B84;
+        // cmp w21, w8
+        UnityEngine.UI.Selectable.set_interactable(/* … */);
+        if (x8 != 0) goto B93;
+        goto B84;
+
+    B101:
         if (x0 == 0) goto B84;
         UI.CustomIndexToggleGroup.SetSelectedIndexWithoutNotify(/* … */);
         if (x8 == 0) goto B84;

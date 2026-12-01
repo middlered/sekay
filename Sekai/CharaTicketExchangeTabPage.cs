@@ -5,20 +5,20 @@ class CharaTicketExchangeTabPage
 {
     public CharaTicketExchangeTabPage()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.ExchangeTabPageBase..ctor);
     }
 
     private void CreateCardTicketItemList()
@@ -380,7 +380,7 @@ class CharaTicketExchangeTabPage
         if (x0 == 0) goto B33;
         MasterDataManager.GetMasterResourceBox(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x21 == 0) goto B33;
+        if (x22 == 0) goto B33;
         if (x8 == 0) goto B33;
         if (w9 == 0) goto B34;
         if (x8 == 0) goto B33;
@@ -390,7 +390,7 @@ class CharaTicketExchangeTabPage
         if (w9 == 0) goto B34;
         if (x8 == 0) goto B33;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x22 == 0) goto B33;
+        if (x23 == 0) goto B33;
         if (x0 == 0) goto B33;
         MasterDataManager.GetMasterCardCostume3DList(/* … */);
         if (x0 == 0) goto B17;
@@ -398,27 +398,27 @@ class CharaTicketExchangeTabPage
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
 
-    B35:
+    B42:
         goto B26;
 
     B17:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B35;
+        if ((w0 & (1UL << 0)) != 0) goto B42;
 
     B18:
-        if (w8 == 0) goto B37;
-        if (x26 != 0) goto B25;
-        goto B22;
+        if (w8 == 0) goto B44;
+        if (x27 != 0) goto B25;
+        goto B45;
 
-    B37:
+    B44:
         UnresolvedCall();
-        if (x26 != 0) goto B25;
+        if (x27 != 0) goto B25;
 
-    B22:
-        if (w9 != 0) goto B24;
+    B45:
+        if (w9 != 0) goto B46;
         UnresolvedCall();
 
-    B24:
+    B46:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -764,14 +764,7 @@ class CharaTicketExchangeTabPage
         if (x0 == 0) goto B24;
         UnresolvedCall();
         ApplicationLocalSettings.SaveToStorage(/* … */);
-        CallIndirect(x9);
-        CallIndirect(x9);
-        CallIndirect(x9);
-        if ((w0 & (1UL << 0)) != 0) goto B11;
-        ExchangeTabPageBase.ShowErrorDialog(/* … */);
-
-    B11:
-        CP.SystemUtility.SafeCallback(/* … */);
+        ExchangeTabPageBase.UpdateListView(/* … */);
         return;
 
     B12:
@@ -833,14 +826,7 @@ class CharaTicketExchangeTabPage
         if (x0 == 0) goto B24;
         UnresolvedCall();
         ApplicationLocalSettings.SaveToStorage(/* … */);
-        CallIndirect(x9);
-        CallIndirect(x9);
-        CallIndirect(x9);
-        if ((w0 & (1UL << 0)) != 0) goto B11;
-        ExchangeTabPageBase.ShowErrorDialog(/* … */);
-
-    B11:
-        CP.SystemUtility.SafeCallback(/* … */);
+        ExchangeTabPageBase.UpdateListView(/* … */);
         return;
 
     B12:
@@ -904,6 +890,7 @@ class CharaTicketExchangeTabPage
     {
         // Async MoveNext: 1476 bytes, 94 blocks, 34 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Sekai.CharaTicketExchangeTabPage.<>c__DisplayClass34_0..ctor x1
         // Async call: Sekai.GachaUtility.TransitionSpinAnimationAsync x1
         // Async call: Sekai.MasterDataManager.GetMasterCardCostume3DList x1
         // Async call: Sekai.ScreenLayerHeader.ShowScreen x1
@@ -911,7 +898,6 @@ class CharaTicketExchangeTabPage
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.UIUtility.ShowRewardDialog x1
         // Async call: System.Action..ctor x1
-        // Async call: System.Object..ctor x1
         // Generated implementations: 3, 1568 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
@@ -926,18 +912,18 @@ class CharaTicketExchangeTabPage
 
     private UniTask OnFinishedShowRewardDialog(List<MasterCardCostume3D> costumes, CancellationToken ct)
     {
-        // Async MoveNext: 3820 bytes, 236 blocks, 91 conditional branches.
+        // Async MoveNext: 3764 bytes, 229 blocks, 89 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: CP.SystemUtility.SafeCallback x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.ActionSetReleaseSubWindowDialog.Show x1
+        // Async call: Sekai.CharaTicketExchangeTabPage.<>c__DisplayClass35_0..ctor x1
         // Async call: Sekai.CostumeUtility.SortCostumeReward x1
         // Async call: Sekai.DialogUtility.ShowGetCostumeDialog x1
         // Async call: Sekai.ExchangeTabPageBase.ShowErrorDialog x1
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.MasterDataManager.GetMasterCostume3D x1
         // Async call: Sekai.ReleasedActionSets.CreateReleasedActionSets x1
-        // Async call: Sekai.TicketExchangeCell.ViewData.get_HasFreebie x1
         // Async call: Sekai.TimeUtility.GetCurrentTimestamp x1
         // Async call: Sekai.UIUtility.ShowRewardDialog x1
         // Async call: Sekai.UserDataManager.GetUnreadTopics x1
@@ -950,8 +936,7 @@ class CharaTicketExchangeTabPage
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray x3
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
-        // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 3852 bytes total.
+        // Generated implementations: 4, 3796 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

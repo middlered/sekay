@@ -40,7 +40,7 @@ class ScreenLayerArchiveEventSelect
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        CallConstructor<UnityEngine.MonoBehaviour>(/* … */);
+        CallConstructor<ScreenLayer>(/* … */);
         return Result();
 
     B4:
@@ -1827,10 +1827,11 @@ class ScreenLayerArchiveEventSelect
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 472 bytes, 21 blocks, 9 conditional branches.
+        // Async MoveNext: 480 bytes, 22 blocks, 9 conditional branches.
+        // Async call: Sekai.ScreenLayer.ScreenBootDone x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 484 bytes total.
+        // Generated implementations: 2, 492 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -2527,7 +2528,7 @@ class ScreenLayerArchiveEventSelect
 
     private IEnumerator OnWillExitCoroutine()
     {
-        // Generated implementations: 6, 244 bytes total.
+        // Generated implementations: 6, 252 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

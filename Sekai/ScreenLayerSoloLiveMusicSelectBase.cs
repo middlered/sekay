@@ -281,7 +281,7 @@ class ScreenLayerSoloLiveMusicSelectBase
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
 
-    B3:
+    B15:
         return;
 
     B4:
@@ -292,7 +292,7 @@ class ScreenLayerSoloLiveMusicSelectBase
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B3;
+        if ((w0 & (1UL << 0)) != 0) goto B15;
 
     B6:
         if (x20 == 0) goto B11;

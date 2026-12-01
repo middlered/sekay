@@ -5,7 +5,7 @@ class GachaFixedRarityRate
 {
     public GachaFixedRarityRate()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.GachaRarityRateBase..ctor);
     }
 
     public override void Setup(MasterGacha master)
@@ -22,20 +22,16 @@ class GachaFixedRarityRate
         if (x0 == 0) goto B35;
         goto B6;
 
-    B37:
+    B67:
         // fcmp s9, #0.0
-
-    B38:
-        UnityEngine.GameObject.SetActive(/* … */);
-
-    B39:
+        GachaRarityRateUnit.SetActive(/* … */);
         if (x0 == 0) goto B35;
 
     B6:
         // cmp w21, w8
         if (ArmCondition.GE) goto B36;
         // cmp w21, #2
-        if (ArmCondition.NE) goto B47;
+        if (ArmCondition.NE) goto B70;
         GachaUtility.TryGetRarityRateOf(/* … */);
         // cmp w0, #0
         GachaUtility.TryGetRarityRateOf(/* … */);
@@ -47,83 +43,79 @@ class GachaFixedRarityRate
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x22 == 0) goto B35;
-        if (x0 == 0) goto B35;
-        CallIndirect(x9);
+        GachaRarityRateUnit.set_Text(/* … */);
         if (x0 == 0) goto B35;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B35;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B35;
-        // fcmp s9, #0.0
-        _ = UnityEngine.GameObject.activeSelf;
-        // cmp w26, w0
-        if (ArmCondition.EQ) goto B39;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 != 0) goto B37;
+        if (x0 != 0) goto B67;
         goto B35;
 
-    B47:
+    B70:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B35;
-        _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B35;
-        _ = UnityEngine.GameObject.activeSelf;
-        if (w0 == 0) goto B39;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B35;
-        goto B38;
+        GachaRarityRateUnit.SetActive(/* … */);
+        if (x0 != 0) goto B6;
+        goto B35;
 
     B15:
         if (x0 == 0) goto B35;
-        goto B28;
-
-    B53:
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B36;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x21 == 0) goto B35;
+        GachaRarityRateUnit.set_Text(/* … */);
+        if (x0 == 0) goto B35;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B35;
+        // fcmp s0, #0.0
+        GachaRarityRateUnit.SetActive(/* … */);
+        if (x8 == 0) goto B35;
+        // cmp w8, #2
+        if (ArmCondition.LT) goto B36;
+        GachaUtility.TryGetRarityRateOf(/* … */);
+        // cmp w0, #0
+        GachaUtility.TryGetRarityRateOf(/* … */);
+        // cmp w0, #0
+        if (x0 == 0) goto B35;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x21 == 0) goto B35;
+        GachaRarityRateUnit.set_Text(/* … */);
+        if (x0 == 0) goto B35;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B35;
+        // fcmp s0, #0.0
+        GachaRarityRateUnit.SetActive(/* … */);
         if (x0 == 0) goto B35;
 
     B28:
         // cmp w21, w8
         if (ArmCondition.GE) goto B36;
-        // cmp w21, #1
-        if (ArmCondition.NE) goto B56;
-        GachaUtility.TryGetRarityRateOf(/* … */);
-        // cmp w0, #0
-        GachaUtility.TryGetRarityRateOf(/* … */);
-        // cmp w0, #0
-        goto B58;
-
-    B56:
         // cmp w8, #2
-        if (ArmCondition.NE) goto B58;
+        if (ArmCondition.NE) goto B31;
         GachaUtility.TryGetRarityRateOf(/* … */);
-
-    B58:
         if (x0 == 0) goto B35;
+
+    B31:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x22 == 0) goto B35;
-        if (x0 == 0) goto B35;
-        CallIndirect(x9);
+        GachaRarityRateUnit.set_Text(/* … */);
         if (x0 == 0) goto B35;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B35;
-        _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B35;
-        // fcmp s9, #0.0
-        _ = UnityEngine.GameObject.activeSelf;
-        // cmp w26, w0
-        if (ArmCondition.EQ) goto B53;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B35;
-        // fcmp s9, #0.0
-        UnityEngine.GameObject.SetActive(/* … */);
-        goto B53;
-
-    B36:
-        return;
+        // fcmp s0, #0.0
+        GachaRarityRateUnit.SetActive(/* … */);
+        if (x0 != 0) goto B28;
 
     B35:
         UnresolvedCall();
+
+    B36:
+        return;
     }
 
 }

@@ -180,16 +180,21 @@ class Background3DView
 
     public override void OnUpdate(float time)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B28:
+    B39:
         Core.Live.LiveViewBase.OnUpdate(/* … */);
-        if (x0 == 0) goto B21;
-        Live.Background3DPlayer.OnUpdate(/* … */);
+        if (x8 == 0) goto B21;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B43;
+        if (x0 == 0) goto B43;
+        CallIndirect(x9);
+
+    B43:
         if (x0 == 0) goto B21;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
@@ -199,19 +204,22 @@ class Background3DView
         if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
-        goto B31;
+        goto B44;
 
     B30:
-        if ((w9 & (1UL << 0)) != 0) goto B31;
+        if ((w9 & (1UL << 0)) != 0) goto B44;
 
     B13:
         UnresolvedCall();
 
-    B31:
+    B44:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B20;
-        Live.Background3DPlayer.OnUpdate(/* … */);
+        if (x8 == 0) goto B20;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B8;
+        if (x0 == 0) goto B8;
+        CallIndirect(x9);
         goto B8;
 
     B18:
@@ -254,15 +262,22 @@ class Background3DView
 
     B27:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B6;
+        if (ArmCondition.NE) goto B35;
         if (x0 == 0) goto B20;
         UnityEngine.Playables.PlayableDirector.set_time(/* … */);
         if (x0 == 0) goto B20;
         UnityEngine.Playables.PlayableDirector.Pause(/* … */);
 
-    B6:
-        if (x0 == 0) goto B20;
-        Live.Background3DPlayer.Pause(/* … */);
+    B35:
+        if (x20 == 0) goto B20;
+        if (x0 == 0) goto B37;
+        Live.TimelineNode.OnPause(/* … */);
+
+    B37:
+        if (x0 == 0) goto B39;
+        Live.CharacterNode.OnPause(/* … */);
+
+    B39:
         if (x0 == 0) goto B20;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
@@ -272,19 +287,24 @@ class Background3DView
         if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
-        goto B15;
+        goto B40;
 
     B29:
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
 
     B14:
         UnresolvedCall();
 
-    B15:
+    B40:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B19;
-        Live.Background3DPlayer.Pause(/* … */);
+        if (x19 == 0) goto B19;
+        if (x0 == 0) goto B43;
+        Live.TimelineNode.OnPause(/* … */);
+
+    B43:
+        if (x0 == 0) goto B9;
+        Live.CharacterNode.OnPause(/* … */);
         goto B9;
 
     B17:
@@ -327,15 +347,22 @@ class Background3DView
 
     B27:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B6;
+        if (ArmCondition.NE) goto B35;
         if (x0 == 0) goto B20;
         UnityEngine.Playables.PlayableDirector.set_time(/* … */);
         if (x0 == 0) goto B20;
         UnityEngine.Playables.PlayableDirector.Resume(/* … */);
 
-    B6:
-        if (x0 == 0) goto B20;
-        Live.Background3DPlayer.Resume(/* … */);
+    B35:
+        if (x20 == 0) goto B20;
+        if (x0 == 0) goto B37;
+        Live.TimelineNode.OnResume(/* … */);
+
+    B37:
+        if (x0 == 0) goto B39;
+        Live.CharacterNode.OnResume(/* … */);
+
+    B39:
         if (x0 == 0) goto B20;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
@@ -345,19 +372,24 @@ class Background3DView
         if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
-        goto B15;
+        goto B40;
 
     B29:
-        if ((w9 & (1UL << 0)) != 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B40;
 
     B14:
         UnresolvedCall();
 
-    B15:
+    B40:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B19;
-        Live.Background3DPlayer.Resume(/* … */);
+        if (x19 == 0) goto B19;
+        if (x0 == 0) goto B43;
+        Live.TimelineNode.OnResume(/* … */);
+
+    B43:
+        if (x0 == 0) goto B9;
+        Live.CharacterNode.OnResume(/* … */);
         goto B9;
 
     B17:
@@ -392,16 +424,19 @@ class Background3DView
 
     public override void Retry()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
+    B34:
         Core.Live.LiveViewBase.Retry(/* … */);
-        if (x0 == 0) goto B19;
-        Live.Background3DPlayer.Retry(/* … */);
+        if (x8 == 0) goto B19;
+        if (x0 == 0) goto B37;
+        Live.TimelineNode.OnRetry(/* … */);
+
+    B37:
         if (x0 == 0) goto B19;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
@@ -411,19 +446,20 @@ class Background3DView
         if ((w9 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
-        goto B28;
+        goto B38;
 
     B27:
-        if ((w9 & (1UL << 0)) != 0) goto B28;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
 
     B12:
         UnresolvedCall();
 
-    B28:
+    B38:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B18;
-        Live.Background3DPlayer.Retry(/* … */);
+        if (x8 == 0) goto B18;
+        if (x0 == 0) goto B7;
+        Live.TimelineNode.OnRetry(/* … */);
         goto B7;
 
     B16:

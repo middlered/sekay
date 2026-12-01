@@ -11,7 +11,7 @@ class CharacterUtility
     public static int[] CheckedCharacterIdsToUnCheckedCharacterIds(int[] checkedCharacterIds)
     {
         // Generated implementations: 2, 136 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -23,9 +23,9 @@ class CharacterUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterUtility.<>c__DisplayClass29_0>(/* … */);
         if (x19 == 0) goto B11;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -58,7 +58,7 @@ class CharacterUtility
     public static int[] CheckedCharacterUnitIdsToUnCheckedCharacterUnitIds(int[] checkedCharacterUnitIds)
     {
         // Generated implementations: 2, 136 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -70,9 +70,9 @@ class CharacterUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterUtility.<>c__DisplayClass30_0>(/* … */);
         if (x19 == 0) goto B11;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -414,7 +414,7 @@ class CharacterUtility
     public static List<MasterGameCharacter> GetUnitCharacters(UnitType unitType)
     {
         // Generated implementations: 2, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -426,9 +426,9 @@ class CharacterUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterUtility.<>c__DisplayClass22_0>(/* … */);
         if (x20 == 0) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
@@ -1081,7 +1081,7 @@ class CharacterUtility
     public static int[] UncheckedCharacterIdsToCheckedCharacterIds(int[] uncheckedCharacterIds)
     {
         // Generated implementations: 2, 136 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1094,9 +1094,9 @@ class CharacterUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterUtility.<>c__DisplayClass27_0>(/* … */);
         if (x19 == 0) goto B13;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1135,7 +1135,7 @@ class CharacterUtility
     public static int[] UncheckedCharacterUnitIdsToCheckedCharacterUnitIds(int[] uncheckedCharacterIds)
     {
         // Generated implementations: 2, 136 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1148,9 +1148,9 @@ class CharacterUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterUtility.<>c__DisplayClass28_0>(/* … */);
         if (x19 == 0) goto B13;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;

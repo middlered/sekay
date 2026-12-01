@@ -85,22 +85,23 @@ class NPCAvatarChangeSiteController
         if ((w9 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B35;
+        goto B45;
 
     B34:
-        if ((w9 & (1UL << 0)) != 0) goto B35;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
 
     B10:
         UnresolvedCall();
 
-    B35:
+    B45:
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B20;
-        _ = Mysekai.NPCAvatarPresenter.CurrentSiteType;
-        // cmp w0, w20
+        if (x1 == 0) goto B20;
+        if (x8 == 0) goto B51;
+        if (x8 == 0) goto B51;
+        // cmp w8, w20
         if (ArmCondition.EQ) goto B5;
-        CallConstructor<Mysekai.NPCAvatarChangeSiteData>(/* … */);
+        UnresolvedCall();
         if (x19 == 0) goto B21;
         UnresolvedCall();
         goto B5;
@@ -108,8 +109,12 @@ class NPCAvatarChangeSiteController
     B17:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B38:
+    B50:
         return Result();
+
+    B51:
+        UnresolvedCall();
+        goto B22;
 
     B20:
         UnresolvedCall();
@@ -134,7 +139,7 @@ class NPCAvatarChangeSiteController
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B38;
+        if (x20 == 0) goto B50;
         UnresolvedCall();
 
     B42:
@@ -194,14 +199,13 @@ class NPCAvatarChangeSiteController
 
     private static UniTask ChangeSiteAsync(List<NPCAvatarChangeSiteData> moveCharacterDataList, CancellationToken ct)
     {
-        // Async MoveNext: 2088 bytes, 123 blocks, 47 conditional branches.
-        // Async call: Sekai.Mysekai.NPCAvatarChangeSiteController.MonitorCharacterObjectiveAsync x1
+        // Async MoveNext: 2200 bytes, 124 blocks, 48 conditional branches.
         // Async call: Sekai.Mysekai.NPCAvatarChangeSiteController.MoveNPC x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x2
-        // Generated implementations: 2, 2100 bytes total.
+        // Generated implementations: 2, 2212 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -234,7 +238,7 @@ class NPCAvatarChangeSiteController
     private static MysekaiTalkData[] GetMasterTalksByFixtures(ICollection<FixtureController> putFixtures, bool onlyUnRead = false)
     {
         // Generated implementations: 3, 544 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -247,9 +251,9 @@ class NPCAvatarChangeSiteController
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCAvatarChangeSiteController.<>c__DisplayClass14_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B11;
         if (w8 != 0) goto B5;
         UnresolvedCall();
@@ -282,8 +286,13 @@ class NPCAvatarChangeSiteController
     private static bool HasCharactersMovedAsExpected(NPCAvatarChangeSiteData notArrivedCharacterData)
     {
         if (x1 == 0) goto B6;
-        _ = Mysekai.NPCAvatarPresenter.CurrentObjectiveType;
-        // cmp w0, #5
+        if (x8 == 0) goto B6;
+        if (x8 == 0) goto B6;
+        if (x8 == 0) goto B12;
+        // cmp w8, #5
+        return Result();
+
+    B12:
         return Result();
 
     B6:
@@ -502,22 +511,23 @@ class NPCAvatarChangeSiteController
         if ((w9 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
-        goto B36;
+        goto B46;
 
     B35:
-        if ((w9 & (1UL << 0)) != 0) goto B36;
+        if ((w9 & (1UL << 0)) != 0) goto B46;
 
     B11:
         UnresolvedCall();
 
-    B36:
+    B46:
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B21;
-        _ = Mysekai.NPCAvatarPresenter.CurrentSiteType;
-        // cmp w0, w20
+        if (x1 == 0) goto B21;
+        if (x8 == 0) goto B52;
+        if (x8 == 0) goto B52;
+        // cmp w8, w20
         if (ArmCondition.EQ) goto B6;
-        CallConstructor<Mysekai.NPCAvatarChangeSiteData>(/* … */);
+        UnresolvedCall();
         if (x19 == 0) goto B22;
         UnresolvedCall();
         goto B6;
@@ -525,8 +535,12 @@ class NPCAvatarChangeSiteController
     B18:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B39:
+    B51:
         return Result();
+
+    B52:
+        UnresolvedCall();
+        goto B23;
 
     B21:
         UnresolvedCall();
@@ -551,7 +565,7 @@ class NPCAvatarChangeSiteController
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B39;
+        if (x20 == 0) goto B51;
         UnresolvedCall();
 
     B43:
@@ -563,7 +577,7 @@ class NPCAvatarChangeSiteController
     private static List<NPCAvatarPresenter> LotteryCharacters(MysekaiSiteType siteType)
     {
         // Generated implementations: 10, 472 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B74;
+        if ((w8 & (1UL << 0)) != 0) goto B103;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -607,9 +621,9 @@ class NPCAvatarChangeSiteController
         UnresolvedCall();
         UnresolvedCall();
 
-    B74:
+    B103:
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCAvatarChangeSiteController.<>c__DisplayClass13_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B73;
         if (w8 != 0) goto B5;
         UnresolvedCall();
@@ -671,7 +685,7 @@ class NPCAvatarChangeSiteController
         if (x0 == 0) goto B73;
         if (x8 == 0) goto B28;
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCAvatarChangeSiteController.<>c__DisplayClass13_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (w8 == 0) goto B87;
         if (x1 == 0) goto B48;
 
@@ -711,7 +725,7 @@ class NPCAvatarChangeSiteController
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x22 == 0) goto B86;
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCAvatarChangeSiteController.<>c__DisplayClass13_2>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = Mysekai.MysekaiTalkData.MasterMysekaiCharacterTalk;
         if (x0 == 0) goto B73;
         if (w9 != 0) goto B84;
@@ -862,11 +876,10 @@ class NPCAvatarChangeSiteController
 
     private static UniTask MonitorCharacterObjectiveAsync(NPCAvatarChangeSiteData moveCharacterData, CancellationToken token)
     {
-        // Async MoveNext: 1120 bytes, 72 blocks, 31 conditional branches.
+        // Async MoveNext: 1148 bytes, 77 blocks, 35 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
-        // Async call: Sekai.Mysekai.NPCAvatarChangeSiteController.HasCharactersMovedAsExpected x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 2, 1132 bytes total.
+        // Generated implementations: 2, 1160 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -887,10 +900,15 @@ class NPCAvatarChangeSiteController
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
         // cmp w8, #1
         if (ArmCondition.NE) goto B18;
-        Mysekai.NPCAvatarPresenter.SetSiteChangeObjective(/* … */);
-        Mysekai.NPCAvatarPresenter.SetChangeSiteData(/* … */);
-        Mysekai.NPCAvatarPresenter.SetImmediatelyExecuteNextObjective(/* … */);
-        Mysekai.NPCAvatarPresenter.SetCanInterruptTalkData(/* … */);
+        if (x8 == 0) goto B11;
+        if (x0 == 0) goto B11;
+        Mysekai.NPCAvatarAIModel.SetSiteChangeObjective(/* … */);
+        if (x8 == 0) goto B11;
+        if (x0 == 0) goto B11;
+        Mysekai.NPCAvatarAIModel.SetImmediatelyExecuteNextObjective(/* … */);
+        if (x8 == 0) goto B11;
+        if (x0 == 0) goto B11;
+        Mysekai.NPCAvatarAIModel.SetCanInterruptTalkData(/* … */);
 
     B18:
         return;
@@ -918,20 +936,19 @@ class NPCAvatarChangeSiteController
 
     public static UniTask StartChangeSiteLoop(CancellationToken ct)
     {
-        // Async MoveNext: 2284 bytes, 139 blocks, 61 conditional branches.
+        // Async MoveNext: 2372 bytes, 141 blocks, 62 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.ClientConfig.Mysekai.get_CharacterChangeSiteIntervalSecond x1
         // Async call: Sekai.ClientConfig.Mysekai.get_CharacterChangeSiteRate x1
         // Async call: Sekai.Mysekai.NPCAvatarChangeSiteController.AllCharacterArrived x1
         // Async call: Sekai.Mysekai.NPCAvatarChangeSiteController.Cancel x1
-        // Async call: Sekai.Mysekai.NPCAvatarChangeSiteController.ChangeSiteAsync x1
         // Async call: Sekai.Mysekai.NPCAvatarChangeSiteController.Reset x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ForEach x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Random.Range x1
-        // Generated implementations: 3, 2300 bytes total.
+        // Generated implementations: 3, 2388 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

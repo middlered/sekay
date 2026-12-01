@@ -5,12 +5,12 @@ class MultiLiveRoom
 {
     public MultiLiveRoom()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<MultiLive.MultiLiveInGameAdapter>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         TailCall(Sekai.MultiLive.MultiLiveRoomBase..ctor);
     }
@@ -98,8 +98,10 @@ class MultiLiveRoom
     public override void ClearEvents()
     {
         MultiLive.MultiLiveRoomBase.ClearEvents(/* … */);
-        if (x0 == 0) goto B2;
-        TailCall(Sekai.MultiLive.MultiLiveInGameAdapter.ClearEventAll);
+        if (x19 == 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        TailCall(Unresolved);
 
     B2:
         UnresolvedCall();
@@ -214,6 +216,7 @@ class MultiLiveRoom
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B6:
         MultiLive.MultiLiveRoomBase.Initialize(/* … */);
@@ -259,6 +262,8 @@ class MultiLiveRoom
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         CallConstructor<CP.Realtime.SyncProperty.Meta>(/* … */);
         if (x20 == 0) goto B5;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        CallConstructor<CP.Realtime.SyncProperty.Meta>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         CallConstructor<CP.Realtime.SyncProperty.Meta>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
@@ -559,7 +564,7 @@ class MultiLiveRoom
         CP.Realtime.Room.set_RoomId(/* … */);
         _ = MultiLive.MultiLiveRoomBase.TotalPowerLowerLimit;
         _ = MultiLive.MultiLiveRoomBase.TotalPowerUpperLimit;
-        return;
+        TailCall(Unresolved);
 
     B6:
         UnresolvedCall();

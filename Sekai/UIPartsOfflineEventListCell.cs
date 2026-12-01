@@ -42,8 +42,8 @@ class UIPartsOfflineEventListCell
     B2:
         UnresolvedCall();
         if (x20 == 0) goto B15;
-        UIPartsOfflineEventListCellViewModel.GetEventName(/* … */);
-        if (x21 == 0) goto B15;
+        if (x8 == 0) goto B15;
+        if (x0 == 0) goto B15;
         UI.CustomTextMesh.SetText(/* … */);
         UIPartsOfflineEventListCellViewModel.GetEntryEvaluationPeriodMessage(/* … */);
         if (x21 == 0) goto B15;

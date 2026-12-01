@@ -200,25 +200,7 @@ class CharacterRankExpRewardDialog
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B16;
-        UnresolvedCall();
-
-    B16:
-        goto B18;
-
-    B17:
-        UnresolvedCall();
-        // cmp x0, x21
-        if (ArmCondition.EQ) goto B21;
-
-    B18:
-        System.Delegate.Combine(/* … */);
-        if (x0 == 0) goto B17;
-        // cmp x9, x1
-        if (ArmCondition.EQ) goto B17;
-        UnresolvedCall();
-
-    B21:
+        DialogBase.add_OnOpen(/* … */);
         return;
 
     B11:
@@ -259,7 +241,7 @@ class CharacterRankExpRewardDialog
 
     protected override void Update()
     {
-        return;
+        TailCall(Sekai.DialogBase.Update);
     }
 
 }

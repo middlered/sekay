@@ -6,18 +6,18 @@ class AreaObjectStatic
     public AreaObjectStatic()
     {
         if ((w8 & (1UL << 0)) == 0) goto B3;
-        if (w8 == 0) goto B4;
+        if (w8 == 0) goto B6;
 
-    B2:
-        TailCall(Sekai.AreaObjectBase..ctor);
+    B5:
+        TailCall(UnityEngine.MonoBehaviour..ctor);
 
     B3:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B5;
 
-    B4:
+    B6:
         UnresolvedCall();
-        TailCall(Sekai.AreaObjectBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public void AdjustPosition(bool isViewToCell = false)
@@ -44,7 +44,7 @@ class AreaObjectStatic
         UnityEngine.Component.GetComponentInParent<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B10;
+        if ((w0 & (1UL << 0)) == 0) goto B66;
         goto B54;
 
     B9:
@@ -52,11 +52,11 @@ class AreaObjectStatic
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B54;
 
-    B10:
-        if (x21 == 0) goto B55;
+    B66:
+        if (x22 == 0) goto B55;
         if (w8 == 0) goto B14;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B15;
+        if ((w0 & (1UL << 0)) == 0) goto B67;
         goto B54;
 
     B14:
@@ -64,8 +64,9 @@ class AreaObjectStatic
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B54;
 
-    B15:
-        AreaObjectBase.set_GridData(/* … */);
+    B67:
+        UnresolvedCall();
+        if (x23 == 0) goto B55;
         if (w8 == 0) goto B18;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
@@ -79,7 +80,7 @@ class AreaObjectStatic
     B19:
         // cmp w8, #1
         if (ArmCondition.EQ) goto B60;
-        if (w8 != 0) goto B51;
+        if (w8 != 0) goto B72;
         if (w9 != 0) goto B58;
         UnresolvedCall();
 
@@ -102,8 +103,8 @@ class AreaObjectStatic
     B30:
         // fcmp s0, s2
         // fcmp s1, s2
-        if (w9 != 0) goto B63;
-        goto B63;
+        if (w9 != 0) goto B71;
+        goto B71;
 
     B60:
         if (w9 != 0) goto B62;
@@ -111,7 +112,7 @@ class AreaObjectStatic
 
     B62:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B51;
+        if (w0 == 0) goto B72;
         AreaObjectBase.ViewToCalcPosition(/* … */);
         AreaObjectBase.UpdateCellPosition(/* … */);
         AreaObjectBase.UpdateViewPosition(/* … */);
@@ -120,7 +121,7 @@ class AreaObjectStatic
     B36:
         if (x8 == 0) goto B55;
 
-    B63:
+    B71:
         AreaObjectBase.ConvertCellToCalcPosition(/* … */);
         AreaObjectBase.UpdateCellPosition(/* … */);
         AreaObjectBase.UpdateViewPosition(/* … */);
@@ -129,7 +130,7 @@ class AreaObjectStatic
 
     B65:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B51;
+        if (w0 == 0) goto B72;
 
     B40:
         if (x0 == 0) goto B55;
@@ -155,11 +156,8 @@ class AreaObjectStatic
         if (x20 == 0) goto B55;
         UnityEngine.Transform.set_localPosition(/* … */);
 
-    B51:
-        if (x8 == 0) goto B55;
-        AreaObjectBase.GetDrawOrder(/* … */);
-        if (x0 == 0) goto B55;
-        AreaObjectStaticView.SetDrawOrder(/* … */);
+    B72:
+        AreaObjectStatic.UpdateDrawOrder(/* … */);
 
     B54:
         return;
@@ -207,10 +205,7 @@ class AreaObjectStatic
         if (x20 == 0) goto B4;
         UnresolvedCall();
         AreaObjectBase.ViewToCalcPosition(/* … */);
-        if (x8 == 0) goto B4;
-        AreaObjectBase.GetDrawOrder(/* … */);
-        if (x0 == 0) goto B4;
-        TailCall(Sekai.AreaObjectStaticView.SetDrawOrder);
+        TailCall(Sekai.AreaObjectStatic.UpdateDrawOrder);
 
     B4:
         UnresolvedCall();
@@ -218,7 +213,7 @@ class AreaObjectStatic
 
     protected override void Start()
     {
-        TailCall(Sekai.AreaObjectBase.Start);
+        return;
     }
 
     private void Update()
@@ -228,10 +223,23 @@ class AreaObjectStatic
 
     private void UpdateDrawOrder()
     {
-        if (x8 == 0) goto B3;
-        AreaObjectBase.GetDrawOrder(/* … */);
+        if (x9 == 0) goto B3;
+        // cmp w10, #1
+        if (ArmCondition.EQ) goto B9;
+        if (w10 != 0) goto B11;
+        // fcmp s0, s1
+        if (x0 != 0) goto B10;
+        goto B3;
+
+    B9:
+        // fcmp s1, s0
         if (x0 == 0) goto B3;
+
+    B10:
         TailCall(Sekai.AreaObjectStaticView.SetDrawOrder);
+
+    B11:
+        if (x0 != 0) goto B10;
 
     B3:
         UnresolvedCall();
@@ -262,25 +270,23 @@ class AreaObjectStatic
         if (w8 == 0) goto B10;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B4;
-        goto B11;
+        goto B18;
 
     B10:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B4;
 
-    B11:
-        AreaObjectBase.set_GridData(/* … */);
+    B18:
+        UnresolvedCall();
+        if (x21 == 0) goto B17;
         if (w8 != 0) goto B13;
         UnresolvedCall();
 
     B13:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B4;
-        if (x8 == 0) goto B17;
-        AreaObjectBase.GetDrawOrder(/* … */);
-        if (x0 == 0) goto B17;
-        AreaObjectStaticView.SetDrawOrder(/* … */);
+        AreaObjectStatic.UpdateDrawOrder(/* … */);
         return;
 
     B17:

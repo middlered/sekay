@@ -198,7 +198,7 @@ class BirthdayPartyPresenter
 
     public UniTask ExecuteAsync(int masterBirthdayPartyId, FixtureController targetFixture)
     {
-        // Async MoveNext: 17132 bytes, 1059 blocks, 526 conditional branches.
+        // Async MoveNext: 17144 bytes, 1059 blocks, 526 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.Realtime.MultiplayCore<object>.get_IsConnected x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x18
@@ -237,6 +237,8 @@ class BirthdayPartyPresenter
         // Async call: Sekai.Mysekai.SiteEnvironmentUtility.GetSiteEnvironmentId x1
         // Async call: Sekai.ScreenManager.ShowSubWindowDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x3
+        // Async call: Sekai.ScreenManager.get_OnExecuteMysekaiBackKeyProcess x1
+        // Async call: Sekai.ScreenManager.set_OnExecuteMysekaiBackKeyProcess x2
         // Async call: Sekai.Service.MysekaiSystemFixtureActionService..ctor x1
         // Async call: Sekai.Service.MysekaiSystemFixtureActionService.ExecuteAPI x1
         // Async call: Sekai.SoundManager.GetCurrentBGMName x1
@@ -246,7 +248,7 @@ class BirthdayPartyPresenter
         // Async call: System.Delegate.Remove x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Threading.CancellationTokenSource.get_Token x3
-        // Generated implementations: 2, 17144 bytes total.
+        // Generated implementations: 2, 17156 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -263,11 +265,11 @@ class BirthdayPartyPresenter
     {
         // Async MoveNext: 1280 bytes, 72 blocks, 28 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
-        // Async call: Sekai.BirthdayPartyPresenter.<>c__DisplayClass43_0..ctor x1
         // Async call: Sekai.ScreenManager.FadeIn x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Generated implementations: 4, 1312 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
@@ -285,11 +287,11 @@ class BirthdayPartyPresenter
     {
         // Async MoveNext: 1280 bytes, 72 blocks, 28 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
-        // Async call: Sekai.BirthdayPartyPresenter.<>c__DisplayClass44_0..ctor x1
         // Async call: Sekai.ScreenManager.FadeOut x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Generated implementations: 4, 1312 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
@@ -597,14 +599,13 @@ class BirthdayPartyPresenter
 
     private UniTask OnClickBackButton()
     {
-        // Async MoveNext: 1424 bytes, 83 blocks, 33 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
-        // Async call: Sekai.BirthdayPartyPresenter.IsEnableClickBackKey x1
+        // Async MoveNext: 1588 bytes, 89 blocks, 36 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.BirthdayPartyPresenter.ShowCloseBirthdayConfirmDialog x1
-        // Async call: Sekai.BirthdayPartyPresenter.UpdateUI x1
         // Async call: Sekai.Mysekai.GameStateManager.GetContext<object> x1
+        // Async call: Sekai.Mysekai.GameStateManager.get_CurrentType x1
         // Async call: Sekai.Mysekai.MysekaiBirthdayPartyContext.SetAfterClosedStateType x1
-        // Generated implementations: 2, 1436 bytes total.
+        // Generated implementations: 2, 1600 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -713,11 +714,10 @@ class BirthdayPartyPresenter
 
     private UniTask OnStartFadeInCallBack()
     {
-        // Async MoveNext: 972 bytes, 61 blocks, 25 conditional branches.
+        // Async MoveNext: 1072 bytes, 63 blocks, 26 conditional branches.
         // Async call: Sekai.BirthdayPartyPresenter.CreateBirthdayCharacter x1
         // Async call: Sekai.BirthdayPartyPresenter.DestroyCharacters x1
-        // Async call: Sekai.BirthdayPartyPresenter.DownloadVoiceAsync x1
-        // Generated implementations: 2, 984 bytes total.
+        // Generated implementations: 2, 1084 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -856,7 +856,7 @@ class BirthdayPartyPresenter
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B14;
+        if (x0 != 0) goto B15;
         goto B13;
 
     B4:
@@ -870,28 +870,25 @@ class BirthdayPartyPresenter
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B13;
 
-    B14:
-        UnresolvedCall();
+    B15:
+        ScreenManager.set_OnExecuteMysekaiBackKeyProcess(/* … */);
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B13;
+        _ = ScreenManager.OnExecuteMysekaiBackKeyProcess;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         System.Delegate.Combine(/* … */);
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B17;
         // cmp x9, x1
         if (ArmCondition.NE) goto B10;
-        // cmp x9, x1
-        if (ArmCondition.EQ) goto B12;
 
-    B10:
-        UnresolvedCall();
-
-    B11:
-
-    B12:
-        TailCall(Unresolved);
+    B17:
+        TailCall(Sekai.ScreenManager.set_OnExecuteMysekaiBackKeyProcess);
 
     B13:
+        UnresolvedCall();
+
+    B10:
         UnresolvedCall();
     }
 
@@ -923,7 +920,7 @@ class BirthdayPartyPresenter
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B30;
+        if (x0 != 0) goto B31;
         goto B29;
 
     B4:
@@ -938,8 +935,8 @@ class BirthdayPartyPresenter
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B29;
 
-    B30:
-        UnresolvedCall();
+    B31:
+        ScreenManager.set_OnExecuteMysekaiBackKeyProcess(/* … */);
         _ = Mysekai.Site.SiteManager.Instance;
         if (x0 == 0) goto B29;
         if (w8 == 0) goto B16;
@@ -1150,12 +1147,12 @@ class BirthdayPartyPresenter
     {
         // Async MoveNext: 1656 bytes, 82 blocks, 30 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
-        // Async call: Sekai.BirthdayPartyPresenter.<>c__DisplayClass19_0..ctor x1
         // Async call: Sekai.Common2ButtonDialog.SetWordingText x1
         // Async call: Sekai.ScreenManager.Show2ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Action..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Generated implementations: 5, 1780 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -1306,11 +1303,11 @@ class BirthdayPartyPresenter
     {
         // Async MoveNext: 1444 bytes, 69 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
-        // Async call: Sekai.BirthdayPartyPresenter.<>c__DisplayClass31_0..ctor x1
         // Async call: Sekai.ScreenManager.Show2ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Action..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Generated implementations: 5, 1568 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -1333,10 +1330,10 @@ class BirthdayPartyPresenter
 
     private UniTask<bool> ShowConfirmDialog(bool isActioned)
     {
-        // Async MoveNext: 944 bytes, 46 blocks, 14 conditional branches.
+        // Async MoveNext: 936 bytes, 46 blocks, 14 conditional branches.
         // Async call: Sekai.BirthdayPartyPresenter.ShowAfterSecondTimeConfirmDialog x1
         // Async call: Sekai.BirthdayPartyPresenter.ShowFirstConfirmDialog x1
-        // Generated implementations: 2, 1036 bytes total.
+        // Generated implementations: 2, 1028 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1359,12 +1356,12 @@ class BirthdayPartyPresenter
     {
         // Async MoveNext: 1656 bytes, 82 blocks, 30 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
-        // Async call: Sekai.BirthdayPartyPresenter.<>c__DisplayClass20_0..ctor x1
         // Async call: Sekai.Common2ButtonDialog.SetWordingText x1
         // Async call: Sekai.ScreenManager.Show2ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Action..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Generated implementations: 5, 1780 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -1410,16 +1407,16 @@ class BirthdayPartyPresenter
 
     private UniTask WaitCharacterTalk()
     {
-        // Async MoveNext: 1904 bytes, 116 blocks, 45 conditional branches.
+        // Async MoveNext: 1900 bytes, 116 blocks, 45 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.BirthdayPartyPresenter.HideCharacterTalkIcon x1
-        // Async call: Sekai.BirthdayPartyPresenter.<>c__DisplayClass21_0..ctor x1
         // Async call: Sekai.Mysekai.AvatarDataStore.FindNPC x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
+        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
-        // Generated implementations: 4, 2004 bytes total.
+        // Generated implementations: 4, 2000 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

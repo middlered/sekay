@@ -317,12 +317,15 @@ class SkillTextView
 
     public void SetThumbnailFrameColor(Color color)
     {
+        if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
-        Core.Live.SkillTextViewThumbnail.SetFrameColor(/* … */);
+        UnityEngine.SpriteRenderer.set_color(/* … */);
+        if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
-        Core.Live.SkillTextViewThumbnail.SetFrameColor(/* … */);
+        UnityEngine.SpriteRenderer.set_color(/* … */);
+        if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
-        TailCall(Sekai.Core.Live.SkillTextViewThumbnail.SetFrameColor);
+        TailCall(UnityEngine.SpriteRenderer.set_color);
 
     B7:
         UnresolvedCall();

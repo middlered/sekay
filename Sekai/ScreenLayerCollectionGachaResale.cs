@@ -239,13 +239,13 @@ class ScreenLayerCollectionGachaResale
         ScreenManager.GetNextUIScreenType(/* … */);
         // cmp w0, #0xca
         if (ArmCondition.NE) goto B13;
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B15:
+    B16:
         _ = ScreenManager.Instance;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerCollectionGachaSpinAnimation.BootData>(/* … */);
         if (x20 == 0) goto B14;
         UnresolvedCall();
 

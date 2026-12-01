@@ -323,7 +323,7 @@ class MatchingScreenSelectDifficulty
     private void OnChangeVocal()
     {
         // Generated implementations: 1, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -331,9 +331,9 @@ class MatchingScreenSelectDifficulty
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B63:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.MatchingScreenSelectDifficulty.<>c__DisplayClass26_0>(/* … */);
         MusicSettingDataList.LoadFromStorage(/* … */);
         if (x0 == 0) goto B21;
         _ = MasterMusicAllModel.Id;
@@ -554,11 +554,17 @@ class MatchingScreenSelectDifficulty
         if (x8 == 0) goto B17;
         if (x20 == 0) goto B17;
         _ = CP.Realtime.Room.MyPlayer;
-        CheerfulCarnival.MatchingRoom.IsReadyFinal(/* … */);
-        if (w0 == 0) goto B20;
+        CheerfulCarnival.CarnivalRoomBase.GetPlayerStatus(/* … */);
+        // cmp w0, #9
+        if (ArmCondition.LT) goto B20;
         if (x8 == 0) goto B17;
-        if (x0 == 0) goto B17;
-        CheerfulCarnival.MatchingRoom.CancelReadyFinal(/* … */);
+        if (x20 == 0) goto B17;
+        CheerfulCarnival.CarnivalRoomBase.GetVersusRoomStep(/* … */);
+        // cmp w0, #2
+        if (ArmCondition.GT) goto B27;
+        CheerfulCarnival.CarnivalRoomBase.SetPlayerStatus(/* … */);
+
+    B27:
         TailCall(Sekai.CheerfulCarnival.MatchingScreenSelectDifficulty.UpdatePrepareDisplay);
 
     B20:
@@ -863,7 +869,7 @@ class MatchingScreenSelectDifficulty
 
     private void SetupView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B116;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -885,7 +891,7 @@ class MatchingScreenSelectDifficulty
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B116:
         if (w8 != 0) goto B4;
         UnresolvedCall();
 
@@ -925,10 +931,10 @@ class MatchingScreenSelectDifficulty
         UnresolvedCall();
         if (x0 == 0) goto B76;
         _ = MasterMusicAllModel.Id;
-        if (w8 != 0) goto B21;
+        if (w9 != 0) goto B119;
         UnresolvedCall();
 
-    B21:
+    B119:
         MusicUtility.GetCurrentVocalId(/* … */);
         Multiplay.MultiLiveUtility.GetLiveTypeEnum(/* … */);
         if (x21 == 0) goto B76;
@@ -1023,7 +1029,7 @@ class MatchingScreenSelectDifficulty
 
     B59:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B74;
+        if ((w0 & (1UL << 0)) == 0) goto B126;
         if ((w9 & (1UL << 0)) != 0) goto B110;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B64;
@@ -1038,21 +1044,28 @@ class MatchingScreenSelectDifficulty
     B65:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B77;
-        if (x0 == 0) goto B78;
+        if (x8 == 0) goto B127;
+        if (x0 == 0) goto B77;
         CP.Realtime.Room.GetPlayer(/* … */);
         if (x0 == 0) goto B59;
-        if (x8 == 0) goto B82;
+        if (x8 == 0) goto B83;
         if (x0 == 0) goto B80;
         MultiLive.MultiLiveRoomBase.GetSelectedDifficulty(/* … */);
-        if (x8 == 0) goto B83;
-        if (x0 == 0) goto B81;
-        CheerfulCarnival.MatchingRoom.GetReadyFinal(/* … */);
-        if (x22 == 0) goto B79;
+        if (x8 == 0) goto B82;
+        if (x8 == 0) goto B81;
+        if ((w8 & (1UL << 0)) != 0) goto B123;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B123:
+        if (x0 == 0) goto B79;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        if (x24 == 0) goto B78;
+        // cmp w8, #9
         CheerfulCarnival.MatchingRoomPartyView.SetupDifficulty(/* … */);
         goto B59;
 
-    B74:
+    B126:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B75:
@@ -1063,6 +1076,10 @@ class MatchingScreenSelectDifficulty
 
     B76:
         UnresolvedCall();
+
+    B127:
+        UnresolvedCall();
+        goto B84;
 
     B77:
         UnresolvedCall();
@@ -1104,6 +1121,7 @@ class MatchingScreenSelectDifficulty
         goto B112;
         goto B112;
         goto B112;
+        goto B112;
 
     B112:
         // cmp w1, #1
@@ -1122,26 +1140,31 @@ class MatchingScreenSelectDifficulty
 
     private void TransitionLoading()
     {
-        // Async MoveNext: 1424 bytes, 106 blocks, 38 conditional branches.
+        // Async MoveNext: 1836 bytes, 137 blocks, 47 conditional branches.
+        // Async call: CP.LogUtility.LogException x1
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: CP.SystemUtility.DelayCall x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.ApplicationLocalSettings.LoadFromStorage x1
         // Async call: Sekai.ApplicationLocalSettings.SaveToStorage x1
         // Async call: Sekai.CheerfulCarnival.CarnivalRoomBase.GetVersusRoomMembers x1
         // Async call: Sekai.CheerfulCarnival.CarnivalRoomBase.get_UniqueTeamId x1
+        // Async call: Sekai.CheerfulCarnival.MatchingRoomPartyView.ExitAnimation x1
         // Async call: Sekai.CheerfulCarnival.MatchingScreenSelectDifficulty.SetupBootData x1
         // Async call: Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalMatchingRoom.HideComponent x1
+        // Async call: Sekai.MasterMusicDifficulty.get_MusicDifficulty x1
         // Async call: Sekai.MultiLive.MultiLiveRoomBase.StopCountDownTimer x1
         // Async call: Sekai.MultiLive.MultiLiveRoomBase.StopDisconnectCountDownTimer x1
-        // Async call: Sekai.MultiLiveMatchingRoomPlayerCell.PlayScreenOutTween x1
         // Async call: Sekai.Multiplay.MultiLiveUtility.HideCountDown x1
+        // Async call: Sekai.MusicPlayHistory.MusicPlayHistoryService..ctor x1
+        // Async call: Sekai.MusicPlayHistory.MusicPlayHistoryService.AddPlayHistory x1
         // Async call: Sekai.Service.HonorMissionDataService.StampUseHistory x1
         // Async call: Sekai.Service.MultiLiveDataService.LoadComboCutin x1
         // Async call: Sekai.UI.BoostRecoveryDialog.CancelBoostRecoveryDialog x1
         // Async call: System.Action..ctor x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.get_activeSelf x1
-        // Generated implementations: 2, 1436 bytes total.
+        // Generated implementations: 2, 1848 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1163,9 +1186,24 @@ class MatchingScreenSelectDifficulty
         if (x20 == 0) goto B10;
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B10;
-        CheerfulCarnival.MatchingRoom.GetReadyFinal(/* … */);
+        CP.Realtime.Room.GetPlayer(/* … */);
+        if (x0 == 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B17:
         if (x0 == 0) goto B10;
-        TailCall(Sekai.ScreenLayerCheerfulLiveCellPhone.SwitchFinalConfirmButtonState);
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w8, #9
+        if (x0 == 0) goto B10;
+
+    B19:
+        ScreenLayerCheerfulLiveCellPhone.SwitchFinalConfirmButtonState(/* … */);
+        return;
+
+    B20:
+        if (x0 != 0) goto B19;
 
     B10:
         UnresolvedCall();

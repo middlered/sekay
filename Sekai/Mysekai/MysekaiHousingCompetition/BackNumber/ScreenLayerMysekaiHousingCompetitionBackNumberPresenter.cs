@@ -434,7 +434,6 @@ class ScreenLayerMysekaiHousingCompetitionBackNumberPresenter
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
 
     B2:
         UnresolvedCall();

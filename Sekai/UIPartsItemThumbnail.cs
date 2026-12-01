@@ -223,7 +223,7 @@ class UIPartsItemThumbnail
         // cmp w8, #7
         if (ArmCondition.NE) goto B38;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIPartsItemThumbnail.<>c__DisplayClass45_0>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B49;
         MasterDataManager.GetMasterCard(/* … */);
@@ -338,7 +338,7 @@ class UIPartsItemThumbnail
     private void OpenResourceBoxDetailDialog()
     {
         // Generated implementations: 1, 32 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -346,9 +346,9 @@ class UIPartsItemThumbnail
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIPartsItemThumbnail.<>c__DisplayClass47_0>(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();
 
@@ -502,7 +502,7 @@ class UIPartsItemThumbnail
 
     public void Setup(UserResource userResource, Action<AssetManager.BundleElement> onSuccess, Action<AssetManager.BundleElement> onError)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B854;
+        if ((w8 & (1UL << 0)) != 0) goto B1011;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -534,9 +534,9 @@ class UIPartsItemThumbnail
         UnresolvedCall();
         UnresolvedCall();
 
-    B854:
+    B1011:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIPartsItemThumbnail.<>c__DisplayClass25_0>(/* … */);
         if (x24 == 0) goto B380;
         UnresolvedCall();
         UnresolvedCall();
@@ -2385,14 +2385,14 @@ class UIPartsItemThumbnail
 
     public void Setup(UserResource userResource, Action<AssetManager.BundleElement> onSuccess, Action<AssetManager.BundleElement> onError, Action<UserResource> onClick)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIPartsItemThumbnail.<>c__DisplayClass26_0>(/* … */);
         if (x20 == 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();

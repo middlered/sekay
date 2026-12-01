@@ -39,11 +39,7 @@ class StampSelectCardContent
         if (ArmCondition.NE) goto B15;
         if (x0 == 0) goto B16;
         _ = StampCardData.CardAssetBundleName;
-        if (x8 == 0) goto B16;
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B15;
-        if (x0 == 0) goto B16;
-        TailCall(Sekai.StampCardCompleteMissionIcon.Setup);
+        TailCall(Sekai.StampCardMissionButton.SetupRewardIcon);
 
     B15:
         return;

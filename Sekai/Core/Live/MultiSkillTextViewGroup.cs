@@ -172,18 +172,18 @@ class MultiSkillTextViewGroup
         if ((w9 & (1UL << 0)) != 0) goto B142;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
-        goto B143;
+        goto B177;
 
     B142:
-        if ((w9 & (1UL << 0)) != 0) goto B143;
+        if ((w9 & (1UL << 0)) != 0) goto B177;
 
     B11:
         UnresolvedCall();
 
-    B143:
+    B177:
         UnresolvedCall();
         UnresolvedCall();
-        if (x27 == 0) goto B171;
+        if (x19 == 0) goto B58;
         // cmn w8, #1
         if (ArmCondition.EQ) goto B6;
         System.String.IsNullOrEmpty(/* … */);
@@ -192,14 +192,14 @@ class MultiSkillTextViewGroup
         if (x0 == 0) goto B62;
         MasterDataManager.GetMasterCard(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B144;
+        if (w8 != 0) goto B178;
         UnresolvedCall();
 
-    B144:
+    B178:
         AssetBundleNames.GetCharacterThumbnailName(/* … */);
-        if (x19 == 0) goto B59;
+        if (x20 == 0) goto B59;
         AssetBundleNames.GetCardAssetBundleName(/* … */);
-        if (x20 == 0) goto B63;
+        if (x21 == 0) goto B63;
         AssetManager.LoadAssetBundle<object>(/* … */);
         if (x0 == 0) goto B61;
         CallIndirect(x9);
@@ -212,12 +212,7 @@ class MultiSkillTextViewGroup
         ColorUtility.GetMultiLivePlayerColor(/* … */);
         if (x0 == 0) goto B60;
         Core.Live.SkillTextViewThumbnail.Initialize(/* … */);
-        if (x0 == 0) goto B58;
-        Core.Live.SkillTextViewThumbnail.SetFrameColor(/* … */);
-        if (x0 == 0) goto B58;
-        Core.Live.SkillTextViewThumbnail.SetFrameColor(/* … */);
-        if (x0 == 0) goto B58;
-        Core.Live.SkillTextViewThumbnail.SetFrameColor(/* … */);
+        Core.Live.SkillTextView.SetThumbnailFrameColor(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B151;
         UnresolvedCall();
 
@@ -232,53 +227,18 @@ class MultiSkillTextViewGroup
         if ((w8 & (1UL << 0)) == 0) goto B6;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x19 == 0) goto B64;
+        if (x20 == 0) goto B65;
         MasterDataManager.GetMasterCard(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B154;
+        if (w8 != 0) goto B182;
         UnresolvedCall();
 
-    B154:
+    B182:
         AssetBundleNames.GetCharacterThumbnailName(/* … */);
-        if (x19 == 0) goto B65;
-        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        AssetBundleNames.GetCardAssetBundleName(/* … */);
         if (x20 == 0) goto B66;
-        AssetManager.LoadAssetBundle<object>(/* … */);
-        if (w8 != 0) goto B48;
-        UnresolvedCall();
-
-    B48:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B157;
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        if (w8 != 0) goto B51;
-        UnresolvedCall();
-
-    B51:
-        UnityEngine.Debug.LogError(/* … */);
-        goto B6;
-
-    B157:
-        if (x20 == 0) goto B68;
-        CallIndirect(x9);
-        CallIndirect(x9);
-        UnityEngine.Sprite.Create(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x21 == 0) goto B72;
-        MasterDataManager.GetMasterCard(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B161;
-        UnresolvedCall();
-
-    B161:
-        AssetBundleNames.GetCharacterThumbnailName(/* … */);
-        if (x23 == 0) goto B71;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         AssetBundleNames.GetCardAssetBundleName(/* … */);
-        if (x21 == 0) goto B69;
+        if (x21 == 0) goto B64;
         AssetManager.LoadAssetBundle<object>(/* … */);
         if (w8 != 0) goto B165;
         UnresolvedCall();
@@ -296,13 +256,48 @@ class MultiSkillTextViewGroup
         goto B6;
 
     B40:
-        if (x21 == 0) goto B73;
+        if (x21 == 0) goto B68;
         CallIndirect(x9);
         CallIndirect(x9);
         UnityEngine.Sprite.Create(/* … */);
-        if (x0 == 0) goto B70;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        if (x22 == 0) goto B70;
+        MasterDataManager.GetMasterCard(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w8 != 0) goto B186;
+        UnresolvedCall();
+
+    B186:
+        AssetBundleNames.GetCharacterThumbnailName(/* … */);
+        if (x24 == 0) goto B69;
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        AssetBundleNames.GetCardAssetBundleName(/* … */);
+        if (x22 == 0) goto B72;
+        AssetManager.LoadAssetBundle<object>(/* … */);
+        if (w8 != 0) goto B190;
+        UnresolvedCall();
+
+    B190:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B194;
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (w8 != 0) goto B193;
+        UnresolvedCall();
+
+    B193:
+        UnityEngine.Debug.LogError(/* … */);
+        goto B6;
+
+    B194:
+        if (x22 == 0) goto B73;
+        CallIndirect(x9);
+        CallIndirect(x9);
+        UnityEngine.Sprite.Create(/* … */);
+        if (x0 == 0) goto B71;
         Core.Live.SkillTextViewThumbnail.Initialize(/* … */);
-        if (x0 == 0) goto B70;
+        if (x0 == 0) goto B71;
         Core.Live.SkillTextViewThumbnail.Initialize(/* … */);
         goto B6;
 
@@ -311,10 +306,6 @@ class MultiSkillTextViewGroup
 
     B57:
         return;
-
-    B171:
-        UnresolvedCall();
-        goto B74;
 
     B58:
         UnresolvedCall();
@@ -379,7 +370,6 @@ class MultiSkillTextViewGroup
         UnresolvedCall();
 
     B74:
-        goto B173;
         goto B173;
         goto B173;
         goto B173;

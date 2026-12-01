@@ -5,7 +5,7 @@ class CommentClip
 {
     public CommentClip()
     {
-        TailCall(Sekai.MCTimeline.MCTimelineBaseClip..ctor);
+        TailCall(UnityEngine.Playables.PlayableAsset..ctor);
     }
 
     public override Playable CreatePlayable(PlayableGraph graph, GameObject owner)

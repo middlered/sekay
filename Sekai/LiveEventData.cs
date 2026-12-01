@@ -19,7 +19,7 @@ class LiveEventData
 
     public LiveEventData(IngameLotterySkill[] skills, IngameComboCutin[] comboCutIns, int deckId, bool isAuto)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -29,13 +29,13 @@ class LiveEventData
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<LiveEventData.<>c__DisplayClass10_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x25 == 0) goto B8;
         CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B5;
@@ -61,7 +61,7 @@ class LiveEventData
 
     public LiveEventData(IngameLotterySkill[] skills, IngameComboCutin[] comboCutIns, int[] deckCardIds, bool isAuto)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -71,16 +71,16 @@ class LiveEventData
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<LiveEventData.<>c__DisplayClass11_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x25 == 0) goto B8;
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B5;
+        if (x22 == 0) goto B5;
         LiveEventData.SortCutInData(/* … */);
 
     B5:
@@ -103,7 +103,7 @@ class LiveEventData
 
     public LiveEventData(LiveDeckMember[] deckMembers, MultiLivePartyMember[] multiMembers, int deckId, string randomSeed, bool isTournament)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B38;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -131,18 +131,18 @@ class LiveEventData
         UnresolvedCall();
         UnresolvedCall();
 
-    B38:
+    B40:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<LiveEventData.<>c__DisplayClass12_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B35;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        CallConstructor<LiveEventData.<>c__DisplayClass12_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -260,7 +260,7 @@ class LiveEventData
 
     public LiveEventData(LiveDeckMember[] deckMembers, MultiLivePartyMember[] ownPartyMembers, MultiLivePartyMember[] opponentPartyMembers, int deckId, string randomSeed)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -286,18 +286,18 @@ class LiveEventData
         UnresolvedCall();
         UnresolvedCall();
 
-    B15:
+    B17:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<LiveEventData.<>c__DisplayClass13_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B14;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        CallConstructor<LiveEventData.<>c__DisplayClass13_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -432,8 +432,8 @@ class LiveEventData
 
     private void SortCutInData(IngameComboCutin[] comboCutIns)
     {
-        // Generated implementations: 4, 88 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        // Generated implementations: 4, 80 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -451,9 +451,9 @@ class LiveEventData
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
+    B26:
         UnresolvedCall();
-        CallConstructor<LiveEventData.<>c__DisplayClass14_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
@@ -521,8 +521,8 @@ class LiveEventData
 
     private void SortCutInDataMulti(List<CutinData> multiCutIns)
     {
-        // Generated implementations: 4, 104 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        // Generated implementations: 4, 96 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -539,9 +539,9 @@ class LiveEventData
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
+    B26:
         UnresolvedCall();
-        CallConstructor<LiveEventData.<>c__DisplayClass15_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();

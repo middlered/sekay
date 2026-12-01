@@ -12,13 +12,13 @@ class PutUserLoginStatusAPI
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B7:
+    B8:
         CallConstructor<APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<PutUserLoginStatusRequest>(/* … */);
         UnresolvedCall();
         System.Enum.ToString(/* … */);
         if (x20 == 0) goto B6;

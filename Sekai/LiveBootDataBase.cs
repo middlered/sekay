@@ -143,6 +143,11 @@ class LiveBootDataBase
         return Result();
     }
 
+    public bool get_IsCustomMusicScore()
+    {
+        return Result();
+    }
+
     public bool get_IsEventPlayed()
     {
         return Result();
@@ -224,6 +229,11 @@ class LiveBootDataBase
     }
 
     public void set_IsAuto(bool value)
+    {
+        return;
+    }
+
+    public void set_IsCustomMusicScore(bool value)
     {
         return;
     }

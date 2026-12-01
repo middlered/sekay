@@ -81,13 +81,12 @@ class TutorialUnitQuestionTitle
         if (x0 == 0) goto B12;
         CallIndirect(x9);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B13:
+    B15:
         UnresolvedCall();
-        CallConstructor<TutorialUnitQuestionTitle.<PlayCore>d__6>(/* … */);
-        if (x20 == 0) goto B12;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
 
@@ -98,18 +97,14 @@ class TutorialUnitQuestionTitle
     private IEnumerator PlayCore()
     {
         // Generated implementations: 6, 664 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<TutorialUnitQuestionTitle.<PlayCore>d__6>(/* … */);
-        if (x20 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
 }

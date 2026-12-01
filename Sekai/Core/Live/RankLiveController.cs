@@ -84,7 +84,7 @@ class RankLiveController
 
     private IEnumerator MultiLiveReady()
     {
-        // Generated implementations: 6, 1884 bytes total.
+        // Generated implementations: 6, 1888 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -655,10 +655,10 @@ class RankLiveController
         // cmp x9, x8
         if (ArmCondition.NE) goto B22;
         if ((w8 & (1UL << 0)) != 0) goto B21;
-        if ((w8 & (1UL << 0)) != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
-    B26:
+    B27:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

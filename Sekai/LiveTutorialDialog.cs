@@ -50,8 +50,8 @@ class LiveTutorialDialog
         // Async MoveNext: 1900 bytes, 124 blocks, 45 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: Sekai.AssetBundleNames.GetTutorialMovieName x1
+        // Async call: Sekai.Common2ButtonDialog.Open x1
         // Async call: Sekai.LiveTutorialCell.LiveTutorialData..ctor x1
-        // Async call: Sekai.LiveTutorialDialog.<>n__0 x1
         // Async call: Sekai.UI.PageChanger.SetPage x1
         // Async call: Sekai.UI.PageChanger.Setup x1
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1

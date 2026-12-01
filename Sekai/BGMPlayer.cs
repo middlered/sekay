@@ -12,7 +12,7 @@ class BGMPlayer
         System.Type.GetTypeFromHandle(/* … */);
         if (x0 == 0) goto B6;
 
-    B3:
+    B7:
         CallIndirect(x9);
         CallConstructor<CriPlayer>(/* … */);
         TailJumpIndirect(x2);
@@ -25,7 +25,7 @@ class BGMPlayer
     B5:
         UnresolvedCall();
         System.Type.GetTypeFromHandle(/* … */);
-        if (x0 != 0) goto B3;
+        if (x0 != 0) goto B7;
 
     B6:
         UnresolvedCall();
@@ -34,14 +34,18 @@ class BGMPlayer
     private IEnumerator BpmEventCoroutine(int channnelIndex)
     {
         // Generated implementations: 6, 724 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<BGMPlayer.<BpmEventCoroutine>d__87>(/* … */);
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public void Cleanup3DPlayer()
@@ -109,6 +113,13 @@ class BGMPlayer
         if (x0 == 0) goto B3;
         CallIndirect(x9);
         UnresolvedCall();
+        if (x0 == 0) goto B7;
+        CriWare.CriAtomExOutputAnalyzer.DetachExPlayer(/* … */);
+        if (x0 == 0) goto B3;
+        CallIndirect(x9);
+        UnresolvedCall();
+
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -160,6 +171,19 @@ class BGMPlayer
         UnresolvedCall();
     }
 
+    public void GetIngameSpectrumLevels(ref float[] buffers)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(CriWare.CriAtomExOutputAnalyzer.GetSpectrumLevels);
+
+    B2:
+        if (x0 == 0) goto B4;
+        TailCall(System.Array.Clear);
+
+    B4:
+        UnresolvedCall();
+    }
+
     public float GetRmslevel(int channnel = 0)
     {
         if (x0 == 0) goto B5;
@@ -180,12 +204,13 @@ class BGMPlayer
 
     public override void Initialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B55:
+        CriPlayer.Initialize(/* … */);
         UnresolvedCall();
         CallConstructor<CriWare.CriAtomExOutputAnalyzer>(/* … */);
         UnresolvedCall();
@@ -215,7 +240,7 @@ class BGMPlayer
         CriWare.CriAtomExPlayer.SetSoundRendererType(/* … */);
         if (x8 == 0) goto B53;
         if (w9 == 0) goto B51;
-        if (x21 == 0) goto B53;
+        if (x22 == 0) goto B53;
         UnresolvedCall();
         if (w8 == 0) goto B51;
         UnresolvedCall();
@@ -241,7 +266,7 @@ class BGMPlayer
         if (x8 == 0) goto B53;
         // tst w9, #0xfffffffe
         if (ArmCondition.EQ) goto B51;
-        if (x21 == 0) goto B53;
+        if (x22 == 0) goto B53;
         UnresolvedCall();
         // tst w8, #0xfffffffe
         if (ArmCondition.EQ) goto B51;
@@ -273,9 +298,23 @@ class BGMPlayer
         if (x8 == 0) goto B53;
         if (w9 == 0) goto B51;
         if (x0 == 0) goto B53;
+        CriWare.CriAtomExOutputAnalyzer.AttachExPlayer(/* … */);
+        UnresolvedCall();
+        CallConstructor<CriWare.CriAtomExOutputAnalyzer>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B53;
         TailCall(CriWare.CriAtomExOutputAnalyzer.AttachExPlayer);
 
     B51:
+        UnresolvedCall();
+    }
+
+    public bool IsIngamePlayerFading()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(CriWare.CriAtomExPlayer.IsFading);
+
+    B2:
         UnresolvedCall();
     }
 
@@ -327,7 +366,7 @@ class BGMPlayer
 
     B2:
         // cmp w19, #2
-        if (ArmCondition.LT) goto B11;
+        if (ArmCondition.LT) goto B27;
         if (x8 == 0) goto B22;
         if ((w8 & (1UL << 0)) == 0) goto B23;
 
@@ -345,7 +384,7 @@ class BGMPlayer
     B10:
         CP.LogUtility.LogError(/* … */);
 
-    B11:
+    B27:
         CP.SystemUtility.StopCoroutine(/* … */);
         CP.SystemUtility.StopCoroutine(/* … */);
         CriPlayer.GetPlaybackIndex(/* … */);
@@ -679,14 +718,14 @@ class BGMPlayer
         if (ArmCondition.LS) goto B77;
         if (x10 == 0) goto B76;
         // cmp w9, #1
-        if (ArmCondition.LT) goto B60;
+        if (ArmCondition.LT) goto B82;
 
     B19:
         // cmp w12, w11
         if (ArmCondition.EQ) goto B34;
         // cmp w9, w26
         if (ArmCondition.NE) goto B19;
-        goto B60;
+        goto B82;
 
     B22:
         if (x8 == 0) goto B30;
@@ -775,7 +814,7 @@ class BGMPlayer
 
     B59:
 
-    B60:
+    B82:
         CriPlayer.GetPlaybackIndex(/* … */);
         if (x8 == 0) goto B76;
         // cmp w9, w19
@@ -809,6 +848,21 @@ class BGMPlayer
         UnresolvedCall();
 
     B77:
+        UnresolvedCall();
+    }
+
+    public void ResetOutGameStackCount()
+    {
+        if (x8 == 0) goto B5;
+        // cmp w9, #1
+        if (ArmCondition.LT) goto B4;
+        // cmp x9, #1
+        if (ArmCondition.EQ) goto B4;
+
+    B4:
+        return;
+
+    B5:
         UnresolvedCall();
     }
 
@@ -885,6 +939,15 @@ class BGMPlayer
         UnresolvedCall();
     }
 
+    public void SetIngamePlayerFadeInTime(int ms)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(CriWare.CriAtomExPlayer.SetFadeInTime);
+
+    B2:
+        UnresolvedCall();
+    }
+
     public void SetValueToBGMAISAC(int channnelIndex, string controlName, float aisacValue)
     {
         if (x8 == 0) goto B4;
@@ -906,12 +969,13 @@ class BGMPlayer
         if (x8 == 0) goto B6;
         // cmp w9, w1
         if (ArmCondition.LS) goto B7;
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<BGMPlayer.<BpmEventCoroutine>d__87>(/* … */);
+        if (x21 == 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B6;
@@ -927,12 +991,13 @@ class BGMPlayer
     public void StartFadeLoop(int channelIndex, float fadeTime)
     {
         CP.SystemUtility.StopCoroutine(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<BGMPlayer.<StartFadeLoopCore>d__71>(/* … */);
+        if (x22 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B4;
@@ -944,15 +1009,19 @@ class BGMPlayer
 
     private IEnumerator StartFadeLoopCore(int channelIndex, float fadeTime)
     {
-        // Generated implementations: 6, 848 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 884 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<BGMPlayer.<StartFadeLoopCore>d__71>(/* … */);
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public void StopBgmFadeOut(int channnelIndex, float fadeTime)
@@ -985,6 +1054,27 @@ class BGMPlayer
     public void StopFadeLoop()
     {
         TailCall(CP.SystemUtility.StopCoroutine);
+    }
+
+    public void StopIngame()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(CriWare.CriAtomExPlayer.Stop);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void StopIngamePlayerWithFade(float fadeTimeSec)
+    {
+        if (x0 == 0) goto B3;
+        // fcmp s0, s1
+        CriWare.CriAtomExPlayer.SetFadeOutTime(/* … */);
+        if (x0 == 0) goto B3;
+        TailCall(CriWare.CriAtomExPlayer.Stop);
+
+    B3:
+        UnresolvedCall();
     }
 
     public void UpdateVirtualLiveAisac(string controlName, float value)
@@ -1147,6 +1237,15 @@ class BGMPlayer
         UnresolvedCall();
     }
 
+    public bool get_IsPausedIngameBGM()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(CriWare.CriAtomExPlayer.IsPaused);
+
+    B2:
+        UnresolvedCall();
+    }
+
     public bool get_IsPlaying()
     {
         if (x8 == 0) goto B9;
@@ -1170,6 +1269,17 @@ class BGMPlayer
         UnresolvedCall();
 
     B10:
+        UnresolvedCall();
+    }
+
+    public bool get_IsPlayingIngameBGM()
+    {
+        if (x0 == 0) goto B2;
+        CriWare.CriAtomExPlayer.GetStatus(/* … */);
+        // cmp w0, #2
+        return Result();
+
+    B2:
         UnresolvedCall();
     }
 

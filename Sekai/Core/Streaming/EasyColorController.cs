@@ -5,14 +5,14 @@ class EasyColorController
 {
     public EasyColorController()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -302,7 +302,7 @@ class EasyColorController
     B11:
         if (x8 == 0) goto B193;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Streaming.EasyColorData.StagePointLightData>(/* … */);
         if (x20 == 0) goto B193;
         UnresolvedCall();
         // cmp w22, w8

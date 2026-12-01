@@ -166,10 +166,10 @@ class SuperVirtualLiveController
         if (ArmCondition.HI) goto B7;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B6:
+    B17:
         TailCall(Sekai.UIUtility.PlayLiveTransition);
 
     B7:
@@ -1927,10 +1927,10 @@ class SuperVirtualLiveController
         Core.VirtualLive.VirtualLiveLogManager.Setup(/* … */);
         if (x0 == 0) goto B213;
         LoginStatusKeeper.Run(/* … */);
-        if (w8 != 0) goto B222;
+        if (w8 != 0) goto B226;
         UnresolvedCall();
 
-    B222:
+    B226:
         SekaiCharacterReflectionOffSettings.Clear(/* … */);
         LiveTransitioner.SafeFinish(/* … */);
         if (w9 == 0) goto B224;

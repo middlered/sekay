@@ -875,8 +875,14 @@ class StageManager
 
     public void PlayTimeline(Nullable<int> timelineId, ResourceManager resourceManager)
     {
-        // Generated implementations: 1, 32 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 104 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B106;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -892,7 +898,9 @@ class StageManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B106:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B82;
         UnresolvedCall();
 
@@ -919,12 +927,12 @@ class StageManager
     B14:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B107;
         UnresolvedCall();
 
-    B16:
+    B107:
         UnresolvedCall();
-        // cmp w23, w21
+        // cmp w24, w22
         if (ArmCondition.GT) goto B89;
         if ((w8 & (1UL << 0)) == 0) goto B89;
         UnresolvedCall();
@@ -943,18 +951,18 @@ class StageManager
     B90:
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.NE) goto B28;
+        if (ArmCondition.NE) goto B109;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x21 == 0) goto B92;
+        if (x22 == 0) goto B92;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B92;
         Core.Streaming.StreamingLivePerformanceController.DestroyEffectTrackObjects(/* … */);
         if (x0 == 0) goto B92;
         Core.Streaming.StreamingLivePerformanceController.DestroyScreenChangeEffectTrackObjects(/* … */);
 
-    B28:
+    B109:
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x21 == 0) goto B92;
+        if (x22 == 0) goto B92;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x23 == 0) goto B92;
         // cmp w8, #1
@@ -974,14 +982,14 @@ class StageManager
         Core.Streaming.StageManager.ResetShoutTime(/* … */);
         if (x8 == 0) goto B42;
 
-    B37:
-        // cmp x21, x9
+    B110:
+        // cmp x22, x9
         if (ArmCondition.GE) goto B42;
         if (x0 == 0) goto B92;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B92;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 != 0) goto B37;
+        if (x8 != 0) goto B110;
 
     B92:
         UnresolvedCall();
@@ -991,7 +999,7 @@ class StageManager
         if (x8 == 0) goto B92;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B50;
-        if (x21 == 0) goto B92;
+        if (x22 == 0) goto B92;
         // cmp w8, #1
         if (ArmCondition.LT) goto B50;
 
@@ -1008,7 +1016,7 @@ class StageManager
     B52:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B58;
-        if (x21 == 0) goto B92;
+        if (x22 == 0) goto B92;
         // cmp w8, #1
         if (ArmCondition.LT) goto B58;
 
@@ -1020,10 +1028,17 @@ class StageManager
 
     B58:
         if (x0 == 0) goto B92;
-        Core.Streaming.StreamingLivePerformanceController.PlayShortTimeline(/* … */);
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B67;
-        goto B100;
+        CallIndirect(x9);
+        if (x21 == 0) goto B92;
+        if (x0 == 0) goto B118;
+        // cmp w11, w10
+        if (ArmCondition.HS) goto B119;
+        // cmp w12, w10
+        if (ArmCondition.LO) goto B120;
+
+    B117:
+        // cmp x10, x9
+        goto B121;
 
     B95:
         UnresolvedCall();
@@ -1044,6 +1059,28 @@ class StageManager
 
     B79:
         return;
+
+    B118:
+        goto B121;
+
+    B119:
+        // cmp x8, x9
+        // cmp w12, w10
+        if (ArmCondition.HS) goto B117;
+
+    B120:
+
+    B121:
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x22 == 0) goto B92;
+        Core.Streaming.StreamingLivePerformanceController.PlayShortTimeline(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B67;
+        goto B100;
 
     B67:
         if (x0 == 0) goto B92;
@@ -2404,7 +2441,7 @@ class StageManager
 
     private IEnumerator UnloadUnusedAssetsAndGcCollectCoroutine(bool isUnloadAssets, bool isGcCollect)
     {
-        // Generated implementations: 6, 448 bytes total.
+        // Generated implementations: 6, 524 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 

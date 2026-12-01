@@ -46,9 +46,11 @@ class StoryReadConfirmDialog
 
     private void SetContentSize(bool showsCharacters)
     {
-        if (x0 == 0) goto B6;
         // cmp w1, #0
-        DialogSetting.SetSize(/* … */);
+        if (x8 == 0) goto B6;
+        if (x0 == 0) goto B6;
+        // cmp w8, #0
+        DialogSizeFitter.Setup(/* … */);
         if (x8 == 0) goto B6;
         if (x0 == 0) goto B6;
         // cmp w19, #0

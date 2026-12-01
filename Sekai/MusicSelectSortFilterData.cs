@@ -38,6 +38,22 @@ class MusicSelectSortFilterData
         UnresolvedCall();
     }
 
+    public void SetEnableExistCustomMusicScore(bool enable)
+    {
+        if ((w1 & (1UL << 0)) != 0) goto B5;
+        if (x0 == 0) goto B6;
+        if (x8 == 0) goto B6;
+        // cmp w9, #3
+        if (ArmCondition.NE) goto B5;
+        TailCall(Sekai.MusicSelectSortFilterConfigBase.SetFilterType);
+
+    B5:
+        return;
+
+    B6:
+        UnresolvedCall();
+    }
+
     public void SetFilterType(MusicSelectClearFilterType clearFilterType, MusicSelectMusicFilterType musicFilterType, MusicSelectMVFilterType[] unCheckedFilterMVTypes)
     {
         if (x0 == 0) goto B5;
@@ -78,6 +94,11 @@ class MusicSelectSortFilterData
 
     B3:
         UnresolvedCall();
+    }
+
+    public bool get_EnableExistCustomMusicScoreFilter()
+    {
+        return Result();
     }
 
     public string get_FreeWordFilterSetting()

@@ -32,6 +32,34 @@ class MyPlayerStatusHandler
         UnresolvedCall();
     }
 
+    public void SetPlayerStatusToCustomScore(MusicDifficulty musicDifficulty, string customScoreId = "")
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B11;
+        if (x0 == 0) goto B11;
+        CP.Realtime.SyncProperty.ClearSendData(/* … */);
+        if (x8 == 0) goto B11;
+        System.Enum.ToString(/* … */);
+        if (x22 == 0) goto B11;
+        CP.Realtime.SyncProperty.AddSendData(/* … */);
+        if (x8 == 0) goto B11;
+        if (x0 == 0) goto B11;
+        CP.Realtime.SyncProperty.AddSendData(/* … */);
+        if (x8 == 0) goto B10;
+        CallIndirect(x9);
+
+    B10:
+        return;
+
+    B11:
+        UnresolvedCall();
+    }
+
     public void SetPlayerStatusToFixedMusic(int musicId, EntrustStatus entrustStatus)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -92,9 +120,10 @@ class MyPlayerStatusHandler
         TailCall(Sekai.MultiLive.MyPlayerStatusHandler.SetPlayerStatus);
     }
 
-    public void SetPlayerStatusToReadyToLive(MusicDifficulty musicDifficulty)
+    public void SetPlayerStatusToReadyToLive(MusicDifficulty musicDifficulty, string customScoreId = "")
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -105,7 +134,10 @@ class MyPlayerStatusHandler
         CP.Realtime.SyncProperty.ClearSendData(/* … */);
         if (x8 == 0) goto B11;
         System.Enum.ToString(/* … */);
-        if (x21 == 0) goto B11;
+        if (x22 == 0) goto B11;
+        CP.Realtime.SyncProperty.AddSendData(/* … */);
+        if (x8 == 0) goto B11;
+        if (x0 == 0) goto B11;
         CP.Realtime.SyncProperty.AddSendData(/* … */);
         if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;

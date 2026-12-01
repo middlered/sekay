@@ -29,8 +29,7 @@ class ChallengeLiveFinalConfirmDeckView
         if (ArmCondition.LS) goto B13;
         if (x0 == 0) goto B12;
         if (x8 == 0) goto B12;
-        if (x8 == 0) goto B12;
-        UI.UIPartsCommonBalloon.Setup(/* … */);
+        ChallengeLiveDeckCardThumbnail.ShowReleaseConditionsBalloon(/* … */);
         return;
 
     B12:
@@ -137,7 +136,7 @@ class ChallengeLiveFinalConfirmDeckView
     public void Setup(ChallengeLiveFinalConfirmDeckView.DeckData deckData, TotalPowerDataModel totalPowerData)
     {
         // Generated implementations: 8, 648 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B369;
+        if ((w8 & (1UL << 0)) != 0) goto B380;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -179,9 +178,9 @@ class ChallengeLiveFinalConfirmDeckView
         UnresolvedCall();
         UnresolvedCall();
 
-    B369:
+    B380:
         UnresolvedCall();
-        CallConstructor<ChallengeLiveFinalConfirmDeckView.<>c__DisplayClass9_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x24 == 0) goto B206;
         UnresolvedCall();
         UnresolvedCall();
@@ -189,91 +188,79 @@ class ChallengeLiveFinalConfirmDeckView
         EventUtility.CreateCurrentEventTotalPowerDataModel(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B456;
-        if (x8 == 0) goto B457;
+        if (x0 == 0) goto B458;
+        if (x8 == 0) goto B207;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B372;
+        if ((w0 & (1UL << 0)) != 0) goto B470;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B211;
-        if (x8 == 0) goto B212;
+        if (x0 == 0) goto B212;
+        if (x8 == 0) goto B213;
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         System.Array.FindAll<__Il2CppFullySharedGenericType>(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B35;
 
-    B372:
-        if ((w8 & (1UL << 0)) != 0) goto B374;
-        UnresolvedCall();
-
-    B374:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x23 == 0) goto B208;
-        if (x0 == 0) goto B209;
-        CallIndirect(x9);
+    B470:
+        CardDeckCutOutViewDataBase.CreateEmptyCardData(/* … */);
         if (x0 == 0) goto B210;
+        CallIndirect(x9);
+        if (x0 == 0) goto B211;
         DeckCardViewBase.set_VisibleLock(/* … */);
         if (x8 == 0) goto B453;
-        goto B88;
+        goto B473;
 
     B13:
         if (x8 == 0) goto B453;
 
-    B88:
-        // cmp x23, x8
-        if (ArmCondition.GE) goto B388;
-        if ((w8 & (1UL << 0)) != 0) goto B380;
-        UnresolvedCall();
-
-    B380:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x24 == 0) goto B158;
-        if (x8 == 0) goto B161;
-        // cmp x23, x9
+    B473:
+        // cmp x22, x8
+        if (ArmCondition.GE) goto B483;
+        CardDeckCutOutViewDataBase.CreateEmptyCardData(/* … */);
+        if (x8 == 0) goto B158;
+        // cmp x22, x9
         if (ArmCondition.HS) goto B454;
-        if (x0 == 0) goto B160;
+        if (x0 == 0) goto B161;
         CallIndirect(x9);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B156;
+        if (x0 == 0) goto B160;
         MasterDataManager.GetMasterChallengeLiveDecks(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x25 == 0) goto B455;
+        if (x24 == 0) goto B156;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B157;
-        if (x24 == 0) goto B159;
+        if (x8 == 0) goto B455;
+        if (x23 == 0) goto B157;
         MasterDataManager.GetMasterReleaseCondition(/* … */);
-        if (x0 == 0) goto B162;
+        if (x0 == 0) goto B159;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B163;
+        if (x0 == 0) goto B162;
         UserDataManager.GetCharacter(/* … */);
-        if (x0 == 0) goto B164;
-        // cmp w24, w9
+        if (x0 == 0) goto B163;
+        // cmp w23, w9
         if (ArmCondition.LE) goto B30;
         if (x8 == 0) goto B165;
-        // cmp x23, x9
-        if (ArmCondition.HS) goto B170;
-        if (x0 == 0) goto B166;
+        // cmp x22, x9
+        if (ArmCondition.HS) goto B167;
+        if (x0 == 0) goto B168;
         DeckCardViewBase.set_VisibleLock(/* … */);
         goto B13;
 
     B30:
-        if (x8 == 0) goto B167;
-        // cmp x23, x9
-        if (ArmCondition.HS) goto B168;
+        if (x8 == 0) goto B166;
+        // cmp x22, x9
+        if (ArmCondition.HS) goto B164;
         if (x0 == 0) goto B169;
         DeckCardViewBase.set_VisibleLock(/* … */);
         goto B13;
 
-    B388:
+    B483:
         if (x0 == 0) goto B149;
 
     B389:
         TotalPowerDataModel.UpdateTotalPower(/* … */);
-        if (x0 == 0) goto B458;
+        if (x0 == 0) goto B208;
         TotalPowerDataModel.CreateTotalPowerViewData(/* … */);
-        if (x19 == 0) goto B207;
+        if (x19 == 0) goto B209;
         DeckTotalPowerView.Setup(/* … */);
 
     B155:
@@ -283,12 +270,12 @@ class ChallengeLiveFinalConfirmDeckView
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (w8 == 0) goto B393;
-        if (x25 != 0) goto B394;
+        if (x25 != 0) goto B484;
         goto B39;
 
     B393:
         UnresolvedCall();
-        if (x25 != 0) goto B394;
+        if (x25 != 0) goto B484;
 
     B39:
         if (w9 != 0) goto B41;
@@ -299,12 +286,12 @@ class ChallengeLiveFinalConfirmDeckView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B394:
+    B484:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x25 == 0) goto B213;
+        if (x0 == 0) goto B214;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
         ChallengeLiveFinalConfirmDeckView.DeckData.ToDeckViewData(/* … */);
-        if (x0 == 0) goto B214;
+        if (x0 == 0) goto B215;
         DeckView.DeckData.IsEmptyDeck(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B406;
         if (w8 != 0) goto B53;
@@ -312,10 +299,10 @@ class ChallengeLiveFinalConfirmDeckView
 
     B53:
         if (x24 != 0) goto B51;
-        if (w9 != 0) goto B396;
+        if (w9 != 0) goto B486;
         UnresolvedCall();
 
-    B396:
+    B486:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -337,7 +324,7 @@ class ChallengeLiveFinalConfirmDeckView
 
     B57:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B218;
+        if (x8 == 0) goto B219;
         System.Linq.Enumerable.Take<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x23 == 0) goto B67;
@@ -345,7 +332,7 @@ class ChallengeLiveFinalConfirmDeckView
 
     B402:
         // cmp x25, w8, sxtw
-        if (ArmCondition.GE) goto B72;
+        if (ArmCondition.GE) goto B487;
         // cmp x25, x9
         if (ArmCondition.GE) goto B64;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
@@ -355,7 +342,7 @@ class ChallengeLiveFinalConfirmDeckView
 
     B404:
         // cmp x25, x8
-        if (ArmCondition.HS) goto B194;
+        if (ArmCondition.HS) goto B192;
         if (x23 != 0) goto B402;
 
     B67:
@@ -367,24 +354,27 @@ class ChallengeLiveFinalConfirmDeckView
         UnresolvedCall();
         goto B366;
 
+    B487:
+        goto B72;
+
     B71:
         // cmp w8, #0
         if (ArmCondition.GT) goto B226;
 
     B72:
-        if (w8 == 0) goto B215;
-        if ((w8 & (1UL << 0)) != 0) goto B407;
+        if (w8 == 0) goto B216;
+        if ((w8 & (1UL << 0)) != 0) goto B488;
         UnresolvedCall();
 
-    B407:
+    B488:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B409;
+        if ((w8 & (1UL << 0)) == 0) goto B491;
         UnresolvedCall();
-        CallConstructor<ChallengeLiveFinalConfirmDeckView.<>c__DisplayClass9_1>(/* … */);
-        if (x8 == 0) goto B219;
-        if (w9 == 0) goto B221;
+        CallConstructor<System.Object>(/* … */);
+        if (x8 == 0) goto B221;
+        if (w9 == 0) goto B222;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x25 == 0) goto B223;
+        if (x24 == 0) goto B223;
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
@@ -393,114 +383,98 @@ class ChallengeLiveFinalConfirmDeckView
         CallIndirect(x9);
         goto B84;
 
-    B409:
-        if ((w8 & (1UL << 0)) != 0) goto B411;
-        UnresolvedCall();
-
-    B411:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x25 == 0) goto B220;
-        if (x0 == 0) goto B222;
+    B491:
+        CardDeckCutOutViewDataBase.CreateEmptyCardData(/* … */);
+        if (x0 == 0) goto B220;
         CallIndirect(x9);
 
     B84:
-        if (x0 == 0) goto B216;
+        if (x0 == 0) goto B217;
         DeckCardViewBase.set_VisibleLock(/* … */);
-        if (x8 == 0) goto B171;
-        goto B414;
+        if (x8 == 0) goto B170;
+        goto B494;
+
+    B493:
 
     B87:
-        if (x8 == 0) goto B171;
+        if (x8 == 0) goto B170;
 
-    B414:
-        // cmp x25, x8
+    B494:
+        // cmp x24, x8
         if (ArmCondition.GE) goto B127;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B175;
+        if (x0 == 0) goto B174;
         MasterDataManager.GetMasterChallengeLiveDecks(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x27 == 0) goto B178;
+        if (x26 == 0) goto B177;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B177;
-        if (x26 == 0) goto B173;
+        if (x8 == 0) goto B176;
+        if (x25 == 0) goto B172;
         MasterDataManager.GetMasterReleaseCondition(/* … */);
-        if (x0 == 0) goto B172;
+        if (x0 == 0) goto B171;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B174;
+        if (x0 == 0) goto B173;
         UserDataManager.GetCharacter(/* … */);
-        if (x0 == 0) goto B176;
-        // cmp w24, w8
+        if (x0 == 0) goto B175;
+        // cmp w25, w8
         if (ArmCondition.LE) goto B425;
-        if ((w8 & (1UL << 0)) != 0) goto B420;
-        UnresolvedCall();
-
-    B420:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x26 == 0) goto B183;
-        if (x8 == 0) goto B184;
-        // cmp x25, x9
-        if (ArmCondition.HS) goto B189;
-        if (x0 == 0) goto B187;
+        CardDeckCutOutViewDataBase.CreateEmptyCardData(/* … */);
+        if (x8 == 0) goto B182;
+        // cmp x24, x9
+        if (ArmCondition.HS) goto B186;
+        if (x0 == 0) goto B181;
         CallIndirect(x9);
-        if (x8 == 0) goto B181;
-        // cmp x25, x9
-        if (ArmCondition.HS) goto B190;
-        if (x0 == 0) goto B186;
-        DeckCardViewBase.set_VisibleLock(/* … */);
-        if (x8 == 0) goto B180;
-        // cmp w24, w9
+        if (x8 == 0) goto B184;
+        // cmp x24, x9
         if (ArmCondition.HS) goto B188;
-        goto B87;
+        if (x0 == 0) goto B180;
+        DeckCardViewBase.set_VisibleLock(/* … */);
+        if (x8 == 0) goto B183;
+        // cmp w25, w9
+        if (ArmCondition.LO) goto B493;
+        goto B179;
 
     B425:
-        if (x26 == 0) goto B182;
-        // cmp w24, w8
-        if (ArmCondition.HS) goto B192;
+        if (x26 == 0) goto B187;
+        // cmp w25, w8
+        if (ArmCondition.HS) goto B190;
         if ((w8 & (1UL << 0)) != 0) goto B426;
         UnresolvedCall();
 
     B426:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B431;
+        if ((w8 & (1UL << 0)) == 0) goto B510;
         UnresolvedCall();
-        CallConstructor<ChallengeLiveFinalConfirmDeckView.<>c__DisplayClass9_2>(/* … */);
-        if (x8 == 0) goto B195;
-        // cmp w24, w9
-        if (ArmCondition.HS) goto B201;
+        CallConstructor<System.Object>(/* … */);
+        if (x8 == 0) goto B199;
+        // cmp w25, w9
+        if (ArmCondition.HS) goto B193;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x26 == 0) goto B202;
+        if (x26 == 0) goto B195;
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
-        if (x1 == 0) goto B197;
-        if (x8 == 0) goto B196;
-        // cmp x25, x9
-        if (ArmCondition.HS) goto B204;
-        if (x0 == 0) goto B199;
+        if (x1 == 0) goto B196;
+        if (x8 == 0) goto B200;
+        // cmp x24, x9
+        if (ArmCondition.HS) goto B201;
+        if (x0 == 0) goto B197;
         CallIndirect(x9);
         goto B123;
 
-    B431:
-        if ((w8 & (1UL << 0)) != 0) goto B433;
-        UnresolvedCall();
-
-    B433:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x26 == 0) goto B200;
-        if (x8 == 0) goto B205;
-        // cmp x25, x9
-        if (ArmCondition.HS) goto B198;
-        if (x0 == 0) goto B203;
+    B510:
+        CardDeckCutOutViewDataBase.CreateEmptyCardData(/* … */);
+        if (x8 == 0) goto B194;
+        // cmp x24, x9
+        if (ArmCondition.HS) goto B202;
+        if (x0 == 0) goto B198;
         CallIndirect(x9);
 
     B123:
-        if (x8 == 0) goto B185;
-        // cmp x25, x9
-        if (ArmCondition.HS) goto B191;
-        if (x0 == 0) goto B179;
+        if (x8 == 0) goto B189;
+        // cmp x24, x9
+        if (ArmCondition.HS) goto B178;
+        if (x0 == 0) goto B185;
         DeckCardViewBase.set_VisibleLock(/* … */);
         goto B87;
 
@@ -544,7 +518,7 @@ class ChallengeLiveFinalConfirmDeckView
     B141:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B217;
+        if (x0 == 0) goto B218;
         // cmp w8, #1
         if (ArmCondition.LT) goto B449;
         goto B444;
@@ -556,7 +530,7 @@ class ChallengeLiveFinalConfirmDeckView
     B444:
         if (x22 == 0) goto B61;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B193;
+        if (x0 == 0) goto B191;
         UserDataManager.GetCard(/* … */);
         if (w8 != 0) goto B448;
         UnresolvedCall();
@@ -779,28 +753,8 @@ class ChallengeLiveFinalConfirmDeckView
         UnresolvedCall();
         goto B366;
 
-    B203:
-        UnresolvedCall();
-        goto B366;
-
-    B204:
-        UnresolvedCall();
-        goto B366;
-
-    B205:
-        UnresolvedCall();
-        goto B366;
-
     B206:
         UnresolvedCall();
-
-    B456:
-        UnresolvedCall();
-        goto B366;
-
-    B457:
-        UnresolvedCall();
-        goto B366;
 
     B458:
         UnresolvedCall();
@@ -885,9 +839,6 @@ class ChallengeLiveFinalConfirmDeckView
     B226:
         UnresolvedCall();
         goto B366;
-        goto B360;
-        goto B360;
-        goto B360;
         goto B360;
         goto B360;
         goto B360;

@@ -3,7 +3,12 @@ namespace Sekai.Live;
 
 class HiddenConnectionNote
 {
-    public HiddenConnectionNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, LiveBundleBuildData bundleBuildData, NoteType type, float speedRatio, NoteLineType lineType = (NoteLineType)0)
+    public HiddenConnectionNote()
+    {
+        TailCall(System.Object..ctor);
+    }
+
+    public HiddenConnectionNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, NoteType type, float speedRatio, float laneOffset, NoteLineType lineType = (NoteLineType)0)
     {
         CallConstructor<Live.NoteBase>(/* … */);
         return Result();
@@ -133,11 +138,6 @@ class HiddenConnectionNote
     }
 
     public override bool get_HasJudgment()
-    {
-        return Result();
-    }
-
-    public override NoteLineType get_LineType()
     {
         return Result();
     }

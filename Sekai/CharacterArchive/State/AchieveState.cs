@@ -5,10 +5,10 @@ class AchieveState
 {
     public AchieveState(ScreenLayerCharacterArchive owner, CharacterArchivePageBase targetPage, Action<bool> setActiveInfoButton)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B12:
+    B13:
         CallConstructor<CharacterArchive.State.BaseCharacterArchivePageState>(/* … */);
         if (x20 == 0) goto B6;
         // cmp w11, w9
@@ -542,7 +542,7 @@ class AchieveState
 
     private void RefreshAllPage()
     {
-        // Generated implementations: 1, 732 bytes total.
+        // Generated implementations: 1, 736 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

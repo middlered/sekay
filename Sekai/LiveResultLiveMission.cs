@@ -173,7 +173,10 @@ class LiveResultLiveMission
         _ = MasterLiveMissionModel.Requirement;
         if (x8 == 0) goto B8;
         UnresolvedCall();
-        CallConstructor<LiveResultLiveMission.GaugeAnimationData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         return Result();
 
     B8:
@@ -194,7 +197,10 @@ class LiveResultLiveMission
         _ = MasterLiveMissionModel.Requirement;
         if (x8 == 0) goto B8;
         UnresolvedCall();
-        CallConstructor<LiveResultLiveMission.GaugeAnimationData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         return Result();
 
     B8:
@@ -325,15 +331,13 @@ class LiveResultLiveMission
 
     public UniTask LiveMissionPointAnimationProcess(float animationSec, CancellationToken token)
     {
-        // Async MoveNext: 1584 bytes, 93 blocks, 29 conditional branches.
+        // Async MoveNext: 1720 bytes, 93 blocks, 30 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x2
-        // Async call: Sekai.LiveResultLiveMission.CalcBonusProgress x1
-        // Async call: Sekai.LiveResultLiveMission.CalcNormalProgress x1
-        // Async call: Sekai.LiveResultLiveMission.SetEnableBalloon x1
         // Async call: Sekai.LiveResultLiveMission.UpdateMissionProgress x5
+        // Async call: Sekai.UIPartsBalloon.Fade x1
         // Async call: UnityEngine.Time.get_deltaTime x2
-        // Generated implementations: 2, 1596 bytes total.
+        // Generated implementations: 2, 1732 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -514,15 +518,13 @@ class LiveResultLiveMission
 
     private void UpdateBonusGauge()
     {
-        if (x0 == 0) goto B9;
-        _ = LiveResultLiveMission.GaugeAnimationData.Progress;
-        if (x19 == 0) goto B5;
-
-    B8:
+        if (x8 == 0) goto B13;
+        if (x0 == 0) goto B5;
         TailCall(UnityEngine.UI.Image.set_fillAmount);
 
-    B9:
-        if (x19 != 0) goto B8;
+    B13:
+        if (x0 == 0) goto B5;
+        TailCall(UnityEngine.UI.Image.set_fillAmount);
 
     B5:
         UnresolvedCall();
@@ -560,9 +562,12 @@ class LiveResultLiveMission
         // fcmp s0, s8
         LiveResultLiveMission.ChangeCompleteAnimation(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B30;
-        if (x0 == 0) goto B31;
+        if (x22 == 0) goto B31;
         // fcmp s8, s0
-        LiveResultLiveMissionData.UpdatePaidMissionMaster(/* … */);
+        LiveResultLiveMissionData.CreateNextLiveMissionModel(/* … */);
+        UnresolvedCall();
+        LiveResultLiveMissionData.CreateNextLiveMissionModel(/* … */);
+        UnresolvedCall();
         if (w20 == 0) goto B7;
         if (x0 == 0) goto B31;
         LiveResultLiveMissionData.UpdateBonusMissionMaster(/* … */);
@@ -593,23 +598,22 @@ class LiveResultLiveMission
         // cmp w24, #1
         UnityEngine.GameObject.SetActive(/* … */);
         // cmp w8, #1
-        if (ArmCondition.NE) goto B35;
+        if (ArmCondition.NE) goto B44;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B31;
         SoundManager.PlaySE(/* … */);
         LiveResultLiveMission.ChangeRewardItemAnimation(/* … */);
 
-    B35:
+    B44:
         LiveResultLiveMission.UpdateNormalGauge(/* … */);
-        if (x0 == 0) goto B38;
-        _ = LiveResultLiveMission.GaugeAnimationData.Progress;
-        if (x21 != 0) goto B39;
-        goto B31;
+        if (x8 == 0) goto B23;
+        if (x0 == 0) goto B31;
+        goto B47;
 
-    B38:
-        if (x21 == 0) goto B31;
+    B23:
+        if (x0 == 0) goto B31;
 
-    B39:
+    B47:
         UnityEngine.UI.Image.set_fillAmount(/* … */);
         if ((w20 & (1UL << 0)) == 0) goto B27;
         if (x8 != 0) goto B28;
@@ -634,17 +638,16 @@ class LiveResultLiveMission
     private void UpdateNormalGauge()
     {
         if (x8 == 0) goto B3;
-        if (x9 == 0) goto B10;
+        if (x9 == 0) goto B14;
         // cmp x10, x9
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B14;
 
     B3:
         if (x0 == 0) goto B7;
         TailCall(UnityEngine.UI.Image.set_fillAmount);
 
-    B10:
-        _ = LiveResultLiveMission.GaugeAnimationData.Progress;
-        if (x19 == 0) goto B7;
+    B14:
+        if (x0 == 0) goto B7;
         TailCall(UnityEngine.UI.Image.set_fillAmount);
 
     B7:

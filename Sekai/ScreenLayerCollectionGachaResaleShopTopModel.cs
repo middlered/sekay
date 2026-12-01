@@ -5,7 +5,7 @@ class ScreenLayerCollectionGachaResaleShopTopModel
 {
     public ScreenLayerCollectionGachaResaleShopTopModel()
     {
-        // Generated implementations: 3, 280 bytes total.
+        // Generated implementations: 3, 284 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -279,8 +279,8 @@ class ScreenLayerCollectionGachaResaleShopTopModel
 
     private bool IsFilteringTarget(CollectionGachaResaleShopTopListCell.ViewData viewData, CollectionGachaResaleShopSortFilterConfig filterConfig)
     {
-        // Generated implementations: 2, 152 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        // Generated implementations: 2, 148 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -291,9 +291,9 @@ class ScreenLayerCollectionGachaResaleShopTopModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B21:
+    B25:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerCollectionGachaResaleShopTopModel.<>c__DisplayClass21_0>(/* … */);
         if (x19 == 0) goto B20;
         UnresolvedCall();
         if (x8 == 0) goto B20;
@@ -341,7 +341,7 @@ class ScreenLayerCollectionGachaResaleShopTopModel
     private bool IsTargetCell(MasterCustomProfileGachaShop shop)
     {
         // Generated implementations: 2, 180 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -359,9 +359,9 @@ class ScreenLayerCollectionGachaResaleShopTopModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B27:
+    B30:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerCollectionGachaResaleShopTopModel.<>c__DisplayClass19_0>(/* … */);
         if (x21 == 0) goto B26;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -573,8 +573,8 @@ class ScreenLayerCollectionGachaResaleShopTopModel
 
     private List<CollectionGachaResaleShopTopListCell.ViewData> SortAndFilterViewDatas(List<CollectionGachaResaleShopTopListCell.ViewData> list, CollectionGachaResaleShopSortFilterConfig filterConfig)
     {
-        // Generated implementations: 3, 100 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        // Generated implementations: 3, 108 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -587,9 +587,9 @@ class ScreenLayerCollectionGachaResaleShopTopModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B24:
+    B40:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerCollectionGachaResaleShopTopModel.<>c__DisplayClass20_0>(/* … */);
         if (x22 == 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();

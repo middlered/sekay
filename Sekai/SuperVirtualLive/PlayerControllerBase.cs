@@ -218,7 +218,7 @@ class PlayerControllerBase
 
     protected virtual StateBehaviour EmoteState()
     {
-        // Generated implementations: 1, 144 bytes total.
+        // Generated implementations: 1, 140 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -307,7 +307,7 @@ class PlayerControllerBase
 
     protected virtual StateBehaviour PadMoveState()
     {
-        // Generated implementations: 2, 1188 bytes total.
+        // Generated implementations: 2, 1180 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -332,7 +332,7 @@ class PlayerControllerBase
 
     protected virtual StateBehaviour ReadyState()
     {
-        // Generated implementations: 2, 304 bytes total.
+        // Generated implementations: 2, 300 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

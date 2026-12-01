@@ -52,21 +52,27 @@ class SkillData
         if (ArmCondition.LT) goto B38;
         goto B14;
 
+    B41:
+        MasterDataManager.GetMasterSkill(/* … */);
+        UnresolvedCall();
+
     B13:
         // cmp w27, w8
         if (ArmCondition.GE) goto B21;
 
     B14:
         if (x25 == 0) goto B33;
-        _ = LiveDeckMember.UseDoubleSkill;
+        if (x0 == 0) goto B33;
+        _ = MasterCard.HasSpecialTrainingSkill;
         if (w0 == 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B33;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x26 == 0) goto B33;
-        MasterDataManager.GetMasterSkill(/* … */);
+        if (x26 != 0) goto B41;
+
+    B33:
         UnresolvedCall();
-        goto B13;
 
     B21:
 
@@ -95,9 +101,6 @@ class SkillData
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         UnresolvedCall();
         return Result();
-
-    B33:
-        UnresolvedCall();
     }
 
     public SkillData(MultiLivePartyMember member, string randomSeed)
@@ -170,8 +173,10 @@ class SkillData
 
     B15:
         if (x22 == 0) goto B59;
-        _ = LiveDeckMember.UseDoubleSkill;
+        if (x0 == 0) goto B59;
+        _ = MasterCard.HasSpecialTrainingSkill;
         if (w0 == 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B59;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;

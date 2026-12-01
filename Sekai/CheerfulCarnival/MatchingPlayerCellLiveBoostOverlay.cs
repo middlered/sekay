@@ -5,7 +5,7 @@ class MatchingPlayerCellLiveBoostOverlay
 {
     public MatchingPlayerCellLiveBoostOverlay()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.CheerfulCarnival.MultilivePlayerCellOverlay..ctor);
     }
 
     public void DeleteMasterCache()
@@ -111,11 +111,12 @@ class MatchingPlayerCellLiveBoostOverlay
 
     public override void Initialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
+        CheerfulCarnival.MultilivePlayerCellOverlay.Initialize(/* … */);
         CheerfulCarnival.MatchingPlayerCellLiveBoostOverlay.SetActive(/* … */);
         if (x0 == 0) goto B8;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -190,7 +191,7 @@ class MatchingPlayerCellLiveBoostOverlay
 
     public override void Setup(string userId)
     {
-        UnresolvedCall();
+        CheerfulCarnival.MultilivePlayerCellOverlay.Setup(/* … */);
         CheerfulCarnival.MatchingPlayerCellLiveBoostOverlay.SetActive(/* … */);
         if (x0 == 0) goto B2;
         UnityEngine.GameObject.SetActive(/* … */);

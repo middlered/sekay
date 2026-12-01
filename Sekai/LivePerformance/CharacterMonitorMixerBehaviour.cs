@@ -168,30 +168,30 @@ class CharacterMonitorMixerBehaviour
 
     B2:
         UnityEngine.Playables.PlayableExtensions.GetInputCount<__Il2CppFullySharedGenericStructType>(/* … */);
-        if (x20 == 0) goto B70;
+        if (x20 == 0) goto B90;
         // cmp w0, #1
-        if (ArmCondition.LT) goto B70;
+        if (ArmCondition.LT) goto B90;
         if (x0 == 0) goto B71;
         _ = UnityEngine.Playables.PlayableDirector.time;
         Timeline.Common.PlayableUtil.GetCurrentClipIndexes(/* … */);
         if (x0 == 0) goto B20;
         if (w22 == 0) goto B20;
         LivePerformance.CharacterMonitorMixerBehaviour.CheckDisableDelayedFollow(/* … */);
-        if (x20 == 0) goto B71;
+        if (x21 == 0) goto B71;
         LivePerformance.CharacterMonitorMixerBehaviour.CheckHeadTracking(/* … */);
-        if (x20 == 0) goto B71;
+        if (x21 == 0) goto B71;
         // cmp w22, #1
-        if (ArmCondition.LE) goto B24;
+        if (ArmCondition.LE) goto B82;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x20 == 0) goto B71;
+        if (x21 == 0) goto B71;
         // cmp w8, w9
         if (ArmCondition.HS) goto B72;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B71;
+        if (x21 == 0) goto B71;
         // cmp w8, w9
         if (ArmCondition.HS) goto B72;
         if (x23 == 0) goto B71;
-        if (x20 == 0) goto B71;
+        if (x22 == 0) goto B71;
         if (x9 == 0) goto B18;
         // cmp w12, w11
         if (ArmCondition.HS) goto B37;
@@ -207,11 +207,11 @@ class CharacterMonitorMixerBehaviour
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B71;
         LivePerformance.CharacterMonitorTrack.SetActiveTargetMesh(/* … */);
-        goto B70;
+        goto B90;
 
-    B24:
+    B82:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x20 == 0) goto B71;
+        if (x21 == 0) goto B71;
         // cmp w8, w9
         if (ArmCondition.HS) goto B72;
         if (x8 == 0) goto B71;
@@ -221,15 +221,15 @@ class CharacterMonitorMixerBehaviour
         // cmp x10, x9
         if (ArmCondition.NE) goto B71;
         if (x9 == 0) goto B71;
-        if (x20 == 0) goto B50;
+        if (x22 == 0) goto B50;
 
     B32:
         if (x0 == 0) goto B71;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B71;
-        // cmp x21, #0
+        // cmp x20, #0
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x21 == 0) goto B53;
+        if (x20 == 0) goto B53;
         if (x0 == 0) goto B71;
         LivePerformance.CharacterMonitorTrack.SetActiveTargetMesh(/* … */);
         goto B68;
@@ -250,21 +250,21 @@ class CharacterMonitorMixerBehaviour
 
     B41:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B70;
+        if ((w0 & (1UL << 0)) != 0) goto B90;
         if (w8 != 0) goto B44;
         UnresolvedCall();
 
     B44:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B70;
+        if ((w0 & (1UL << 0)) != 0) goto B90;
         _ = UnityEngine.Timeline.TimelineClip.end;
-        if (x21 == 0) goto B71;
+        if (x20 == 0) goto B71;
         if (x8 == 0) goto B71;
-        if (x22 == 0) goto B71;
+        if (x21 == 0) goto B71;
         if (x9 == 0) goto B71;
         // fcmp s0, s2
         // fcmp s0, #0.0
-        if (x20 != 0) goto B32;
+        if (x22 != 0) goto B32;
 
     B50:
         if (x0 == 0) goto B71;
@@ -315,8 +315,10 @@ class CharacterMonitorMixerBehaviour
     B68:
         if (x0 == 0) goto B71;
         LivePerformance.CharacterMonitorCamera.UpdateCamera(/* … */);
+        if (x0 == 0) goto B71;
+        LivePerformance.CharacterMonitorTrack.SetMeshIntensity(/* … */);
 
-    B70:
+    B90:
         return;
 
     B71:

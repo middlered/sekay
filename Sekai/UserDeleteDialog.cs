@@ -56,6 +56,7 @@ class UserDeleteDialog
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -70,15 +71,20 @@ class UserDeleteDialog
         System.Type.GetTypeFromHandle(/* … */);
         if (x19 == 0) goto B10;
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B8:
+    B12:
         PersistentDataUtility.DeleteAllDataWithIgnore(/* … */);
         ApplicationLocalSettings.DeleteCache(/* … */);
         ACLocalCacheData.DeleteCache(/* … */);
         MultiLiveLocalCacheData.DeleteCache(/* … */);
         MusicSettingDataList.DeleteCache(/* … */);
+        if (w8 != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        MusicScoreMaker.Ingame.Utilities.MusicScoreMakerSettingsManager.DeleteCache(/* … */);
         ReadHistoryData.DeleteCache(/* … */);
         UsageHistoryData.DeleteCache(/* … */);
         StreamingLiveLocalCacheData.DeleteCache(/* … */);

@@ -67,12 +67,15 @@ class SoloLiveController
 
     private LiveResultAnimationType GetLiveResultAnimationType()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B37:
+        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         // cmp w8, #2
         if (ArmCondition.LO) goto B29;
         // cmp w8, #3
@@ -119,7 +122,16 @@ class SoloLiveController
 
     protected override IEnumerator MusicReady()
     {
+        if (x8 == 0) goto B9;
+        if (x8 == 0) goto B9;
+        // cmp x8, #1
+        if (ArmCondition.LT) goto B4;
+
+    B4:
         TailCall(Sekai.Core.Live.BaseLiveController.MusicReady);
+
+    B9:
+        UnresolvedCall();
     }
 
     protected override void OnAwake()
@@ -334,12 +346,13 @@ class SoloLiveController
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B31:
         Core.Live.BaseLiveController.OnExit(/* … */);
-        if (x20 == 0) goto B7;
+        if (x20 == 0) goto B42;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B7;
+        if (ArmCondition.LT) goto B42;
 
     B5:
         if (x0 == 0) goto B24;
@@ -347,15 +360,24 @@ class SoloLiveController
         // cmp x21, x8
         if (ArmCondition.LT) goto B5;
 
+    B42:
+        if (x8 == 0) goto B24;
+        if (x8 == 0) goto B24;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B24;
+        goto B57;
+
     B7:
         // cmp w8, #3
         if (ArmCondition.GE) goto B34;
-        if ((w8 & (1UL << 0)) != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
-        if (x8 == 0) goto B24;
-        goto B40;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B24;
+        if (x19 == 0) goto B52;
+        MusicScoreMaker.OutGame.MusicScoreMakerUtility.IsMusicScoreInfoReturnScreen(/* … */);
+        if (w0 == 0) goto B54;
+        goto B53;
 
     B34:
         if (x8 == 0) goto B24;
@@ -374,11 +396,44 @@ class SoloLiveController
 
     B38:
         if (x8 == 0) goto B24;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B39;
+        goto B24;
 
-    B40:
+    B52:
+        MusicScoreMaker.OutGame.MusicScoreMakerUtility.IsMusicScoreInfoReturnScreen(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B54;
+
+    B53:
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B58;
+
+    B54:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        if (x8 == 0) goto B24;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B24;
+
+    B39:
+
+    B57:
         TailCall(Sekai.SceneManager.RequestScene);
+
+    B58:
+        if ((w8 & (1UL << 0)) != 0) goto B60;
+        UnresolvedCall();
+
+    B60:
+        if (x19 == 0) goto B24;
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        if (x20 == 0) goto B24;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B24;
+        SceneManager.RequestScene(/* … */);
+        return;
 
     B24:
         UnresolvedCall();
@@ -396,6 +451,30 @@ class SoloLiveController
         return;
 
     B4:
+        UnresolvedCall();
+    }
+
+    protected override void OnFinished()
+    {
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        // cmp w8, #6
+        if (ArmCondition.NE) goto B7;
+
+    B5:
+        return;
+
+    B6:
+        TailCall(Sekai.Core.Live.BaseLiveController.OnFinished);
+
+    B7:
+        Core.Live.SoloLiveController.UpdateFullComboDataHashIfNeeded(/* … */);
+        TailCall(Sekai.Core.Live.SoloLiveController.ShowTestPlayFinishDialog);
+
+    B8:
         UnresolvedCall();
     }
 
@@ -430,17 +509,24 @@ class SoloLiveController
     B2:
         // cmp w8, #3
         if (ArmCondition.NE) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B27;
 
     B4:
         return;
+
+    B27:
+        if (x8 == 0) goto B26;
+        if (x8 == 0) goto B26;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
 
     B5:
         Core.Live.SoloLiveController.PauseLive(/* … */);
         AutoLiveUtility.IsCreatedConsecutiveAutoLiveData(/* … */);
         if (w0 == 0) goto B21;
         if (x8 == 0) goto B26;
-        goto B9;
+        goto B31;
 
     B24:
         ConsecutiveAutoLiveView.Pause(/* … */);
@@ -448,22 +534,22 @@ class SoloLiveController
     B8:
         if (x8 == 0) goto B26;
 
-    B9:
-        // cmp x24, x9
+    B31:
+        // cmp x23, x9
         if (ArmCondition.GE) goto B4;
-        if (w8 == 0) goto B13;
+        if (w9 == 0) goto B34;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B8;
         goto B14;
 
-    B13:
+    B34:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B8;
 
     B14:
         if (x8 == 0) goto B26;
-        // cmp x24, x9
+        // cmp x23, x9
         if (ArmCondition.HS) goto B22;
         if (x9 == 0) goto B8;
         // cmp w13, w12
@@ -567,25 +653,46 @@ class SoloLiveController
 
     protected override void OnRetry()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
+        Core.Live.SoloLiveController.RetryProcess(/* … */);
+        if (x20 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B17;
+
+    B15:
+        if (x0 == 0) goto B8;
+        CallIndirect(x9);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B15;
+
+    B17:
+        Core.Live.BaseLiveController.LiveStart(/* … */);
+        UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
+        goto B21;
+
+    B18:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B8;
         if (x8 == 0) goto B8;
         // cmp w8, #1
         if (ArmCondition.NE) goto B6;
         Core.Live.SoloLiveController.ExecuteTournamentLiveRetryAPI(/* … */);
-        goto B7;
+        goto B21;
 
     B6:
         Core.Live.SoloLiveController.RetryProcess(/* … */);
         Core.Live.SoloLiveController.ExecuteSoloLiveRetryAPI(/* … */);
 
-    B7:
+    B21:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Unresolved);
@@ -607,6 +714,19 @@ class SoloLiveController
         CallConstructor<System.Action>(/* … */);
         if (x20 == 0) goto B4;
         TailCall(Sekai.LiveOutUIController.ShowConfirmRetryDialog);
+
+    B4:
+        UnresolvedCall();
+    }
+
+    private void OnReturnToMusicScoreMaker()
+    {
+        if (x0 == 0) goto B4;
+        LiveOutUIController.Destroy(/* … */);
+        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B4;
+        // cmp w8, #0
+        TailCall(Sekai.Core.Live.SoloLiveController.SetFinish);
 
     B4:
         UnresolvedCall();
@@ -639,6 +759,59 @@ class SoloLiveController
 
     B2:
         return;
+    }
+
+    private void OnTestPlayConfirmCancel()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x20 == 0) goto B4;
+        TailCall(Sekai.LiveOutUIController.ShowMusicScoreMakerTestPlayPauseDialog);
+
+    B4:
+        UnresolvedCall();
+    }
+
+    private void OnTestPlayFinished()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // cmp w8, #6
+        if (ArmCondition.NE) goto B3;
+
+    B2:
+        return;
+
+    B3:
+        Core.Live.SoloLiveController.UpdateFullComboDataHashIfNeeded(/* … */);
+        TailCall(Sekai.Core.Live.SoloLiveController.ShowTestPlayFinishDialog);
+    }
+
+    private void OnTestPlayRetryConfirm()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x20 == 0) goto B4;
+        TailCall(Sekai.LiveOutUIController.ShowConfirmRetryDialog);
+
+    B4:
+        UnresolvedCall();
     }
 
     protected override void OnUpdate()
@@ -756,86 +929,28 @@ class SoloLiveController
 
     protected override void PreExit(float delay = 0, float waitTime = 4)
     {
-        // Generated implementations: 1, 152 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B29;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B29:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x19 == 0) goto B25;
-        UnresolvedCall();
         // cmp w8, #6
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B48;
         return;
 
-    B5:
-        if (w8 != 0) goto B8;
-        if (x21 == 0) goto B25;
+    B48:
+        if (w8 != 0) goto B50;
+        if (x8 == 0) goto B25;
         // cmp w8, #2
 
-    B8:
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B25;
-        if ((w8 & (1UL << 0)) != 0) goto B32;
-        UnresolvedCall();
-
-    B32:
-        goto B34;
-
-    B33:
-        UnresolvedCall();
-        // cmp x0, x23
-        if (ArmCondition.EQ) goto B37;
-
-    B34:
-        System.Delegate.Remove(/* … */);
-        if (x0 == 0) goto B33;
-        // cmp x9, x1
-        if (ArmCondition.EQ) goto B33;
-        goto B44;
-
-    B37:
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B25;
-        if ((w8 & (1UL << 0)) != 0) goto B40;
-        UnresolvedCall();
-
-    B40:
-        goto B42;
-
-    B41:
-        UnresolvedCall();
-        // cmp x0, x20
-        if (ArmCondition.EQ) goto B45;
-
-    B42:
-        System.Delegate.Remove(/* … */);
-        if (x0 == 0) goto B41;
-        // cmp x9, x1
-        if (ArmCondition.EQ) goto B41;
-
-    B44:
-        UnresolvedCall();
-
-    B45:
-        UnresolvedCall();
-        CallConstructor<CP.Tween.Callback>(/* … */);
-        TailCall(CP.DelayCall.Reserve);
+    B50:
+        if (x8 == 0) goto B25;
+        if (x8 == 0) goto B25;
+        // cmp w8, #0
+        TailCall(Sekai.Core.Live.SoloLiveController.SetFinish);
 
     B25:
         UnresolvedCall();
     }
 
-    private IEnumerator ResultAnim(float waitTime = 4)
+    private IEnumerator ResultAnim(float waitTime = 4, float finishWaitSeconds = 2)
     {
-        // Generated implementations: 6, 608 bytes total.
+        // Generated implementations: 6, 636 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -992,6 +1107,75 @@ class SoloLiveController
         UnresolvedCall();
     }
 
+    private void SetFinish(float delay, float waitTime, float finishWaitSeconds)
+    {
+        // Generated implementations: 1, 152 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x19 == 0) goto B20;
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x21 == 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        goto B8;
+
+    B7:
+        UnresolvedCall();
+        // cmp x0, x23
+        if (ArmCondition.EQ) goto B11;
+
+    B8:
+        System.Delegate.Remove(/* … */);
+        if (x0 == 0) goto B7;
+        // cmp x9, x1
+        if (ArmCondition.EQ) goto B7;
+        goto B18;
+
+    B11:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x21 == 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        goto B16;
+
+    B15:
+        UnresolvedCall();
+        // cmp x0, x20
+        if (ArmCondition.EQ) goto B19;
+
+    B16:
+        System.Delegate.Remove(/* … */);
+        if (x0 == 0) goto B15;
+        // cmp x9, x1
+        if (ArmCondition.EQ) goto B15;
+
+    B18:
+        UnresolvedCall();
+
+    B19:
+        UnresolvedCall();
+        CallConstructor<CP.Tween.Callback>(/* … */);
+        TailCall(CP.DelayCall.Reserve);
+
+    B20:
+        UnresolvedCall();
+    }
+
     public void ShowConsecutiveAutoLiveRetireDialog()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -1012,12 +1196,36 @@ class SoloLiveController
 
     public void ShowPauseDialog()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
+        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        if (x8 == 0) goto B19;
+        if (x8 == 0) goto B19;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x20 == 0) goto B4;
+        TailCall(Sekai.LiveOutUIController.ShowMusicScoreMakerFullComboCheckPauseDialog);
+
+    B17:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
@@ -1027,7 +1235,106 @@ class SoloLiveController
         if (x20 == 0) goto B4;
         TailCall(Sekai.LiveOutUIController.ShowPauseDialog);
 
+    B19:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x20 == 0) goto B4;
+        TailCall(Sekai.LiveOutUIController.ShowMusicScoreMakerTestPlayPauseDialog);
+
     B4:
+        UnresolvedCall();
+    }
+
+    private void ShowTestPlayFinishDialog()
+    {
+        // Generated implementations: 1, 48 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B19;
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if (x8 == 0) goto B7;
+        goto B8;
+
+    B7:
+
+    B8:
+        UnresolvedCall();
+        if (x8 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
+        if (x8 == 0) goto B19;
+        if (x0 == 0) goto B19;
+        _ = Core.Live.ScoreLogic.IsPerfectCombo;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (w24 == 0) goto B17;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x21 == 0) goto B19;
+        TailCall(Sekai.LiveOutUIController.ShowMusicScoreMakerFullComboSuccessDialog);
+
+    B15:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x20 == 0) goto B19;
+        TailCall(Sekai.LiveOutUIController.ShowMusicScoreMakerTestPlayFinishDialog);
+
+    B17:
+        if (x21 == 0) goto B19;
+        TailCall(Sekai.LiveOutUIController.ShowMusicScoreMakerFullComboFailedDialog);
+
+    B19:
+        UnresolvedCall();
+    }
+
+    private void UpdateFullComboDataHashIfNeeded()
+    {
+        if (x8 == 0) goto B12;
+        if (x0 == 0) goto B12;
+        _ = Core.Live.ScoreLogic.IsPerfectCombo;
+        if (w0 == 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if (x8 == 0) goto B10;
+        if (x19 == 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
+
+    B9:
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B11;
+
+    B10:
+        return;
+
+    B11:
+        TailCall(Unresolved);
+
+    B12:
         UnresolvedCall();
     }
 

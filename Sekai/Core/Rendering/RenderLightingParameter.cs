@@ -70,7 +70,47 @@ class RenderLightingParameter
         return Result();
     }
 
+    public int get_ChromaticAberrationMode()
+    {
+        return Result();
+    }
+
+    public Vector2 get_ChromaticAberrationOffsetB()
+    {
+        return Result();
+    }
+
+    public Vector2 get_ChromaticAberrationOffsetG()
+    {
+        return Result();
+    }
+
+    public Vector2 get_ChromaticAberrationOffsetR()
+    {
+        return Result();
+    }
+
+    public float get_ChromaticAberrationScaleB()
+    {
+        return Result();
+    }
+
+    public float get_ChromaticAberrationScaleG()
+    {
+        return Result();
+    }
+
+    public float get_ChromaticAberrationScaleR()
+    {
+        return Result();
+    }
+
     public Vector3 get_DirectionalLightVector()
+    {
+        return Result();
+    }
+
+    public bool get_EnableChromaticAberration()
     {
         return Result();
     }
@@ -190,7 +230,47 @@ class RenderLightingParameter
         return;
     }
 
+    public void set_ChromaticAberrationMode(int value)
+    {
+        return;
+    }
+
+    public void set_ChromaticAberrationOffsetB(Vector2 value)
+    {
+        return;
+    }
+
+    public void set_ChromaticAberrationOffsetG(Vector2 value)
+    {
+        return;
+    }
+
+    public void set_ChromaticAberrationOffsetR(Vector2 value)
+    {
+        return;
+    }
+
+    public void set_ChromaticAberrationScaleB(float value)
+    {
+        return;
+    }
+
+    public void set_ChromaticAberrationScaleG(float value)
+    {
+        return;
+    }
+
+    public void set_ChromaticAberrationScaleR(float value)
+    {
+        return;
+    }
+
     public void set_DirectionalLightVector(Vector3 value)
+    {
+        return;
+    }
+
+    public void set_EnableChromaticAberration(bool value)
     {
         return;
     }

@@ -5,7 +5,7 @@ class SwapGraphicButtonTapEffect
 {
     public SwapGraphicButtonTapEffect()
     {
-        TailCall(Sekai.UI.ButtonViewInteractionBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     protected virtual void Awake()

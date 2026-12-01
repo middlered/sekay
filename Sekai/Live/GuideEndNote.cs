@@ -3,9 +3,23 @@ namespace Sekai.Live;
 
 class GuideEndNote
 {
+    public GuideEndNote()
+    {
+        TailCall(Sekai.Live.ConnectionNote..ctor);
+    }
+
     public GuideEndNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, LiveBundleBuildData bundleBuildData, NoteType type, float speedRatio, NoteLineType lineType = (NoteLineType)0)
     {
-        CallConstructor<Live.FrictionHideNote>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        LiveUtility.GetLaneOffset(/* … */);
+        CallConstructor<Live.ConnectionNote>(/* … */);
         return Result();
     }
 

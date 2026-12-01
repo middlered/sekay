@@ -5,7 +5,9 @@ class MusicVideoModel
 {
     public MusicVideoModel(int cutInCount)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -13,7 +15,10 @@ class MusicVideoModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -68,6 +73,20 @@ class MusicVideoModel
         TailCall(Unresolved);
 
     B8:
+        UnresolvedCall();
+    }
+
+    public VirtualLiveAddonSettings GetVLAddonSettings(int musicId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B4;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        return Result();
+
+    B4:
         UnresolvedCall();
     }
 
@@ -256,6 +275,20 @@ class MusicVideoModel
     public void RegisterSetup3DType(SetupType.Setup3DType type)
     {
         return;
+    }
+
+    public void RegisterVLAddonSettings(int musicId, VirtualLiveAddonSettings settings)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B4;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        return;
+
+    B4:
+        UnresolvedCall();
     }
 
     public MusicVideoCameraModel[] get_CutInCameraModels()

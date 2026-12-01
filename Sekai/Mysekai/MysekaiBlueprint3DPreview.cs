@@ -256,8 +256,8 @@ class MysekaiBlueprint3DPreview
         // Async MoveNext: 1924 bytes, 97 blocks, 34 conditional branches.
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.ToUniTask x1
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
+        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.<WaitEndOfFrame>d__77..ctor x1
         // Async call: Sekai.Mysekai.Object3DPreview.CreateTextureAsync x1
-        // Async call: System.Object..ctor x1
         // Generated implementations: 2, 2016 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -1408,16 +1408,22 @@ class MysekaiBlueprint3DPreview
 
     public UniTask SetupAsync(MasterMysekaiBlueprint masterMysekaiBlueprint, int colorId, bool isNeedRotator = true)
     {
-        // Async MoveNext: 3780 bytes, 228 blocks, 92 conditional branches.
+        // Async MoveNext: 3596 bytes, 233 blocks, 96 conditional branches.
+        // Async call: CP.GameObjectUtility.IsNull<object> x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.ApiData.MasterMysekaiBlueprint.get_MysekaiCraftType x1
+        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetFixtureAsync x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetMinLength x1
+        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetShader x1
+        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetToolAsync x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupFixtureColorData x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.WaitLoading x1
-        // Async call: Sekai.Mysekai.Object3DPreview.HidePreviewImage x1
-        // Async call: Sekai.Mysekai.Object3DPreview.ShowLoadingCircle x1
+        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.LoadTarget..ctor x2
+        // Async call: Sekai.UIPartsLoadingCircle.set_Enable x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
+        // Async call: UnityEngine.Component.get_gameObject x1
+        // Async call: UnityEngine.GameObject.SetActive x1
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1432,15 +1438,19 @@ class MysekaiBlueprint3DPreview
 
     public UniTask SetupAsync(MasterMysekaiFixture fixture, int colorId, bool isNeedRotator = true)
     {
-        // Async MoveNext: 2336 bytes, 142 blocks, 55 conditional branches.
+        // Async MoveNext: 2388 bytes, 150 blocks, 60 conditional branches.
+        // Async call: CP.GameObjectUtility.IsNull<object> x2
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
-        // Async call: Sekai.Mysekai.FixtureColorDataCollectionFactory.CreateByResourceName x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetFixtureAsync x1
+        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetShader x1
+        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupFixtureColorData x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.WaitLoading x1
-        // Async call: Sekai.Mysekai.Object3DPreview.HidePreviewImage x1
-        // Async call: Sekai.Mysekai.Object3DPreview.ShowLoadingCircle x1
+        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.LoadTarget..ctor x2
+        // Async call: Sekai.UIPartsLoadingCircle.set_Enable x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
+        // Async call: UnityEngine.Component.get_gameObject x1
+        // Async call: UnityEngine.GameObject.SetActive x1
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1455,21 +1465,23 @@ class MysekaiBlueprint3DPreview
 
     public UniTask SetupCanvasAsync(int canvasId, int cardId, bool isTraining, bool isNeedRotator, CancellationToken token)
     {
-        // Async MoveNext: 1352 bytes, 72 blocks, 23 conditional branches.
+        // Async MoveNext: 1500 bytes, 83 blocks, 30 conditional branches.
+        // Async call: CP.GameObjectUtility.IsNull<object> x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterFixtures x1
         // Async call: Sekai.Mysekai.FixtureController.get_ViewObject x1
         // Async call: Sekai.Mysekai.FixtureFactory.CreateCanvasFixtureAsync x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.CalcPreviewScale x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.DisposeFixtureController x1
-        // Async call: Sekai.Mysekai.Object3DPreview.HidePreviewImage x1
+        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.<>c__DisplayClass47_0..ctor x1
         // Async call: Sekai.Mysekai.Object3DPreview.Release x1
         // Async call: Sekai.Mysekai.Object3DPreview.Setup x1
-        // Async call: Sekai.Mysekai.Object3DPreview.ShowLoadingCircle x1
+        // Async call: Sekai.UIPartsLoadingCircle.set_Enable x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType> x1
-        // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1420 bytes total.
+        // Async call: UnityEngine.Component.get_gameObject x1
+        // Async call: UnityEngine.GameObject.SetActive x1
+        // Generated implementations: 3, 1568 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1537,7 +1549,7 @@ class MysekaiBlueprint3DPreview
 
     private UniTask<GameObject> SetupDefaultFixtureAsync(MasterMysekaiFixture master, int colorId, CancellationToken token)
     {
-        // Async MoveNext: 2264 bytes, 122 blocks, 38 conditional branches.
+        // Async MoveNext: 2272 bytes, 122 blocks, 38 conditional branches.
         // Async call: Sekai.Mysekai.FixtureController.SetupCharacterFixturePreview x1
         // Async call: Sekai.Mysekai.FixtureController.get_ViewObject x2
         // Async call: Sekai.Mysekai.FixtureFactory.CreateFixtureAsync x2
@@ -1545,7 +1557,7 @@ class MysekaiBlueprint3DPreview
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupRoadFixtureAsync x1
         // Async call: Sekai.Mysekai.MysekaiFixtureUtility.IsFence x1
         // Async call: Sekai.Mysekai.MysekaiFixtureUtility.IsRoad x1
-        // Generated implementations: 2, 2356 bytes total.
+        // Generated implementations: 2, 2364 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1568,13 +1580,13 @@ class MysekaiBlueprint3DPreview
 
     private UniTask<GameObject> SetupFenceFixtureAsync(MasterMysekaiFixture master, int colorId, CancellationToken token)
     {
-        // Async MoveNext: 1632 bytes, 76 blocks, 25 conditional branches.
+        // Async MoveNext: 1644 bytes, 76 blocks, 25 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate x1
         // Async call: Sekai.Mysekai.FixtureFactory.CreateFixtureAsync x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupFencePreview x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupGroundPreviewAsync x1
         // Async call: UnityEngine.GameObject.get_transform x1
-        // Generated implementations: 2, 1724 bytes total.
+        // Generated implementations: 2, 1736 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1692,13 +1704,13 @@ class MysekaiBlueprint3DPreview
 
     private UniTask<FixtureController> SetupFixturePreviewAsync(MasterMysekaiFixture master, int colorId, CancellationToken token)
     {
-        // Async MoveNext: 1488 bytes, 78 blocks, 24 conditional branches.
+        // Async MoveNext: 1500 bytes, 78 blocks, 24 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupCanvasFixtureAsync x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupCustomFixtureAsync x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupDefaultFixtureAsync x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupObject3DPreview x1
         // Async call: Sekai.Mysekai.Object3DPreview.Release x1
-        // Generated implementations: 2, 1580 bytes total.
+        // Generated implementations: 2, 1592 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1766,13 +1778,13 @@ class MysekaiBlueprint3DPreview
 
     private UniTask<GameObject> SetupGroundPreviewAsync(CancellationToken token)
     {
-        // Async MoveNext: 1164 bytes, 56 blocks, 21 conditional branches.
+        // Async MoveNext: 1168 bytes, 56 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupGroundPreview x1
+        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.<>c__DisplayClass54_0..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1372 bytes total.
+        // Generated implementations: 4, 1376 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1834,13 +1846,13 @@ class MysekaiBlueprint3DPreview
 
     private UniTask<GameObject> SetupRoadFixtureAsync(MasterMysekaiFixture master, int colorId, CancellationToken token)
     {
-        // Async MoveNext: 1632 bytes, 76 blocks, 25 conditional branches.
+        // Async MoveNext: 1644 bytes, 76 blocks, 25 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate x1
         // Async call: Sekai.Mysekai.FixtureFactory.CreateFixtureAsync x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupGroundPreviewAsync x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupRoadPreview x1
         // Async call: UnityEngine.GameObject.get_transform x1
-        // Generated implementations: 2, 1724 bytes total.
+        // Generated implementations: 2, 1736 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -2028,19 +2040,21 @@ class MysekaiBlueprint3DPreview
     private IEnumerator WaitEndOfFrame()
     {
         // Generated implementations: 6, 288 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiBlueprint3DPreview.<WaitEndOfFrame>d__77>(/* … */);
         return Result();
     }
 
     private UniTask<bool> WaitLoading(MysekaiBlueprint3DPreview.LoadTarget loadTarget)
     {
-        // Async MoveNext: 1104 bytes, 62 blocks, 28 conditional branches.
-        // Generated implementations: 2, 1196 bytes total.
+        // Async MoveNext: 952 bytes, 58 blocks, 23 conditional branches.
+        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.WaitLoadingStatus x1
+        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.LoadTarget.Equals x2
+        // Generated implementations: 2, 1044 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

@@ -52,15 +52,11 @@ class SubscribeSSEConnection
 
     public void AcceptReceiveData(byte[] data, int length, string id)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
-        if (x8 == 0) goto B9;
-        // cmp x9, x0
-        if (ArmCondition.EQ) goto B8;
-
-    B7:
+        if ((w8 & (1UL << 0)) == 0) goto B11;
         return;
 
-    B8:
+    B11:
+        if (x0 == 0) goto B9;
         TailCall(Sekai.Streaming.SubscribeSSEReceiver.AcceptReceiveData);
 
     B9:
@@ -69,7 +65,7 @@ class SubscribeSSEConnection
 
     public UniTask BeginWebRequest(string targetAddress)
     {
-        // Async MoveNext: 1392 bytes, 82 blocks, 33 conditional branches.
+        // Async MoveNext: 1452 bytes, 85 blocks, 36 conditional branches.
         // Async call: Sekai.Streaming.RealTimeLiveTimeManager.get_Ticks x1
         // Async call: Sekai.Streaming.SubscribeSSEConnection.EndConnect x6
         // Async call: Sekai.Streaming.SubscribeSSEConnection.FailedToConnect x2
@@ -77,7 +73,7 @@ class SubscribeSSEConnection
         // Async call: System.Net.WebRequest.Create x1
         // Async call: System.String.IsNullOrEmpty x1
         // Async call: UnityEngine.Debug.LogError x1
-        // Generated implementations: 3, 2132 bytes total.
+        // Generated implementations: 3, 2200 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -97,28 +93,16 @@ class SubscribeSSEConnection
 
     private void ConnectionDied(Stream stream)
     {
-        if (x1 == 0) goto B11;
+        if (x1 == 0) goto B14;
         CallIndirect(x9);
 
-    B11:
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        if (x19 == 0) goto B10;
-        // cmp x8, x20
-        if (ArmCondition.EQ) goto B6;
-
-    B3:
+    B14:
+        if ((w8 & (1UL << 0)) == 0) goto B8;
         return;
-
-    B6:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
 
     B8:
         if (x0 == 0) goto B10;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        Streaming.SubscribeSSEReceiver.set_ReconnectFlag(/* … */);
-        return;
+        TailCall(Sekai.Streaming.SubscribeSSEReceiver.ConnectionDied);
 
     B10:
         UnresolvedCall();
@@ -171,14 +155,18 @@ class SubscribeSSEConnection
 
     private void FailedToConnect()
     {
-        if (x19 == 0) goto B4;
+        if (x21 == 0) goto B4;
         // cmp x8, x0
-        // ccmp x8, #0, #4, eq
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B12;
+
+    B11:
+        TailCall(Sekai.Streaming.SubscribeSSEConnection.EndConnect);
+
+    B12:
+        UnresolvedCall();
+        if (x8 == 0) goto B11;
         Streaming.SubscribeSSEConnection.EndConnect(/* … */);
         UnresolvedCall();
-
-    B8:
         TailCall(Sekai.Streaming.SubscribeSSEConnection.EndConnect);
 
     B4:
@@ -374,17 +362,17 @@ class SubscribeSSEConnection
 
     private UniTask ReadAsync(Stream stream)
     {
-        // Async MoveNext: 2096 bytes, 161 blocks, 73 conditional branches.
+        // Async MoveNext: 2140 bytes, 166 blocks, 76 conditional branches.
         // Async call: Sekai.Streaming.RealTimeLiveTimeManager.get_Ticks x1
-        // Async call: Sekai.Streaming.SubscribeSSEConnection.ConnectionDied x1
         // Async call: Sekai.Streaming.SubscribeSSEConnection.EndRead x3
         // Async call: Sekai.Streaming.SubscribeSSEConnection.InflateBuffer x1
         // Async call: Sekai.Streaming.SubscribeSSEConnection.SetReadData x2
+        // Async call: Sekai.Streaming.SubscribeSSEReceiver.ConnectionDied x1
         // Async call: Sekai.Streaming.SubscribeSSEReceiver.EndRead x3
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item x1
         // Async call: System.IO.Stream.ReadAsync x1
         // Async call: System.String.Contains x1
-        // Generated implementations: 2, 2108 bytes total.
+        // Generated implementations: 2, 2152 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

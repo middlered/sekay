@@ -14,15 +14,12 @@ class SomeCharacterTalkCameraState
 
     public SomeCharacterTalkCameraState(FieldCamera camera)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        _ = ClientConfig.Mysekai.FieldCameraConfigAddDistanceRatio;
-        _ = ClientConfig.Mysekai.FieldCameraConfigMoveLookAtRatio;
+    B11:
+        CallConstructor<Mysekai.FieldCameraStateBase>(/* … */);
         if (x20 == 0) goto B8;
         UnresolvedCall();
         CallConstructor<Mysekai.FieldCameraModel>(/* … */);
@@ -134,18 +131,14 @@ class SomeCharacterTalkCameraState
     public override void OnDrag(Vector2 pos, Vector2 delta)
     {
         // cmp w8, #1
-        if (ArmCondition.NE) goto B9;
-        if (x8 == 0) goto B4;
-        if (x19 == 0) goto B4;
-        UnresolvedCall();
-        // fcmp s12, s10
-        // fcmp s1, s3
-        // fcmp s1, s2
+        if (ArmCondition.NE) goto B13;
+        if (x0 == 0) goto B14;
+        TailCall(Sekai.Mysekai.FieldCamera.UpdateAngle);
 
-    B9:
+    B13:
         return;
 
-    B4:
+    B14:
         UnresolvedCall();
     }
 
@@ -209,17 +202,16 @@ class SomeCharacterTalkCameraState
     B18:
         // cmp w8, #1
         if (ArmCondition.NE) goto B23;
+        Mysekai.FieldCameraStateBase.AddDistance(/* … */);
         if (x8 == 0) goto B16;
         if (x8 == 0) goto B16;
-        // fcmp s0, s2
-        // fcmp s0, s1
         // fcmp s1, s2
-        if (ArmCondition.EQ) goto B22;
+        if (ArmCondition.EQ) goto B27;
         // fcmp s1, s2
         // fcmp s1, #0.0
 
-    B22:
-        // fcmp s4, #0.0
+    B27:
+        // fcmp s3, #0.0
         if (x20 == 0) goto B16;
         // fcmp s8, s2
         if (w8 == 0) goto B11;
@@ -248,7 +240,7 @@ class SomeCharacterTalkCameraState
     private void OnShowTalkCamera(MysekaiEventDataBase mysekaiEventDataBase)
     {
         // Generated implementations: 2, 156 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -261,9 +253,9 @@ class SomeCharacterTalkCameraState
         UnresolvedCall();
         UnresolvedCall();
 
-    B24:
+    B34:
         UnresolvedCall();
-        CallConstructor<Mysekai.SomeCharacterTalkCameraState.<>c__DisplayClass13_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B23;
         UnresolvedCall();
         if (x21 == 0) goto B8;

@@ -166,9 +166,23 @@ class Live2DModel
         if (x0 == 0) goto B85;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         UnresolvedCall();
+        if (x8 == 0) goto B85;
+        if (w9 == 0) goto B103;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B104;
+
+    B101:
+        if (x0 != 0) goto B49;
+        goto B85;
+
+    B103:
+        // cmp w9, #1
+        if (ArmCondition.EQ) goto B101;
+
+    B104:
         if (x0 == 0) goto B85;
-        Live2D.Live2DEyeBlinkController.Sleep(/* … */);
-        if (x0 == 0) goto B85;
+
+    B49:
         _ = Live2D.Cubism.Core.CubismModel.Parameters;
         Live2D.Cubism.Core.ArrayExtensionMethods.FindById(/* … */);
         if (w8 == 0) goto B54;
@@ -376,8 +390,20 @@ class Live2DModel
         Live2D.Live2DModel.GetBlendOutTime(/* … */);
         if (x21 == 0) goto B8;
         CP.PlayableAnimator.ChangeAnimation(/* … */);
-        if (x0 == 0) goto B8;
-        TailCall(Sekai.Live2D.Live2DEyeBlinkController.Sleep);
+        if (x8 == 0) goto B8;
+        if (w9 == 0) goto B15;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B16;
+
+    B14:
+        return;
+
+    B15:
+        // cmp w9, #1
+        if (ArmCondition.EQ) goto B14;
+
+    B16:
+        return;
 
     B8:
         UnresolvedCall();
@@ -388,8 +414,20 @@ class Live2DModel
         Live2D.Live2DModel.GetBlendInTime(/* … */);
         if (x22 == 0) goto B7;
         CP.PlayableAnimator.ChangeAnimation(/* … */);
-        if (x0 == 0) goto B7;
-        TailCall(Sekai.Live2D.Live2DEyeBlinkController.Sleep);
+        if (x8 == 0) goto B7;
+        if (w9 == 0) goto B14;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B15;
+
+    B13:
+        return;
+
+    B14:
+        // cmp w9, #1
+        if (ArmCondition.EQ) goto B13;
+
+    B15:
+        return;
 
     B7:
         UnresolvedCall();
@@ -399,8 +437,20 @@ class Live2DModel
     {
         if (x0 == 0) goto B7;
         CP.PlayableAnimator.ChangeAnimation(/* … */);
-        if (x0 == 0) goto B7;
-        TailCall(Sekai.Live2D.Live2DEyeBlinkController.Sleep);
+        if (x8 == 0) goto B7;
+        if (w9 == 0) goto B14;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B15;
+
+    B13:
+        return;
+
+    B14:
+        // cmp w9, #1
+        if (ArmCondition.EQ) goto B13;
+
+    B15:
+        return;
 
     B7:
         UnresolvedCall();
@@ -410,8 +460,20 @@ class Live2DModel
     {
         if (x0 == 0) goto B7;
         CP.PlayableAnimator.ChangeAnimation(/* … */);
-        if (x0 == 0) goto B7;
-        TailCall(Sekai.Live2D.Live2DEyeBlinkController.Sleep);
+        if (x8 == 0) goto B7;
+        if (w9 == 0) goto B14;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B15;
+
+    B13:
+        return;
+
+    B14:
+        // cmp w9, #1
+        if (ArmCondition.EQ) goto B13;
+
+    B15:
+        return;
 
     B7:
         UnresolvedCall();
@@ -598,12 +660,15 @@ class Live2DModel
         CP.PlayableAnimator.GetCurrentAnimationClip(/* … */);
         if (x0 == 0) goto B8;
         _ = UnityEngine.Motion.isLooping;
-        if ((w0 & (1UL << 0)) == 0) goto B10;
-        return;
+        if ((w0 & (1UL << 0)) != 0) goto B7;
+        if (x8 == 0) goto B8;
+        // cmp w9, #3
+        if (ArmCondition.NE) goto B16;
 
-    B10:
-        if (x0 == 0) goto B8;
-        TailCall(Sekai.Live2D.Live2DEyeBlinkController.WakeUp);
+    B16:
+
+    B7:
+        return;
 
     B8:
         UnresolvedCall();

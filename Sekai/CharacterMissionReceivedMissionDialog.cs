@@ -5,7 +5,7 @@ class CharacterMissionReceivedMissionDialog
 {
     public CharacterMissionReceivedMissionDialog()
     {
-        TailCall(Sekai.Common1ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     public void Setup(UserCharacterMissionV2Status[] reportedMissions)

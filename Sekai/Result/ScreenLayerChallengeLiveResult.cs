@@ -203,7 +203,7 @@ class ScreenLayerChallengeLiveResult
         UnresolvedCall();
         if (x8 == 0) goto B173;
         UnresolvedCall();
-        if (x24 == 0) goto B173;
+        if (x25 == 0) goto B173;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B173;
         ResultUtility.CalcScoreRank(/* … */);
@@ -229,10 +229,8 @@ class ScreenLayerChallengeLiveResult
         if (x0 == 0) goto B173;
         if (x8 == 0) goto B173;
         if (x8 == 0) goto B173;
-        if (x0 == 0) goto B173;
-        _ = MasterMusicDifficulty.MusicDifficulty;
-        if (x8 == 0) goto B173;
-        if (x8 == 0) goto B173;
+        if (x9 == 0) goto B173;
+        if (x9 == 0) goto B173;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B173;
         if (x8 == 0) goto B173;
@@ -240,14 +238,14 @@ class ScreenLayerChallengeLiveResult
         if (x8 == 0) goto B173;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         System.Enum.ToString(/* … */);
-        if (x23 == 0) goto B173;
+        if (x22 == 0) goto B173;
         MasterDataManager.GetMasterPlayLevelScore(/* … */);
-        if (w9 != 0) goto B188;
+        if (w9 != 0) goto B247;
         UnresolvedCall();
 
-    B188:
+    B247:
         Core.Live.ScoreGaugeCalculator.Create(/* … */);
-        if (x25 == 0) goto B173;
+        if (x26 == 0) goto B173;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -256,7 +254,7 @@ class ScreenLayerChallengeLiveResult
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         ResultUtility.CheckLiveClear(/* … */);
-        // cmp w26, #0
+        // cmp w27, #0
         UnresolvedCall();
         if (x0 == 0) goto B173;
         Result.SoloLiveScoreSummary.SetData(/* … */);
@@ -319,12 +317,7 @@ class ScreenLayerChallengeLiveResult
         UnresolvedCall();
         if (x8 == 0) goto B173;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<Result.LiveReward.Data>(/* … */);
         if (x0 == 0) goto B173;
         Result.LiveReward.SetData(/* … */);
         UnresolvedCall();
@@ -437,10 +430,7 @@ class ScreenLayerChallengeLiveResult
         UnresolvedCall();
         if (x8 == 0) goto B173;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<Result.ExpReward.Data>(/* … */);
         if (x0 == 0) goto B173;
         Result.ExpReward.SetData(/* … */);
         if (x0 == 0) goto B125;
@@ -489,7 +479,6 @@ class ScreenLayerChallengeLiveResult
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B173;
-        if (x8 == 0) goto B173;
         if (x8 == 0) goto B173;
         if (x8 == 0) goto B173;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);

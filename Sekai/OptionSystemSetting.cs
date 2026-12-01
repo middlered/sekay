@@ -39,7 +39,7 @@ class OptionSystemSetting
 
     private UniTask DeleteExtraMusicVocalAssetBundle(MusicCacheNumType musicCacheNumType)
     {
-        // Async MoveNext: 1316 bytes, 84 blocks, 32 conditional branches.
+        // Async MoveNext: 1304 bytes, 84 blocks, 32 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Sekai.CacheMusicVocalAssetDeleter.DeleteExtraMusicVocalAssetBundle x1
         // Async call: Sekai.CacheMusicVocalAssetDeleter.SetCacheNumType x1
@@ -49,7 +49,7 @@ class OptionSystemSetting
         // Async call: Sekai.OptionSystemSetting.HideNetworkIndicator x1
         // Async call: Sekai.OptionSystemSetting.ShowNetworkIndicator x1
         // Async call: Sekai.OptionSystemSetting.UpdateMusicBulkDownloadButton x1
-        // Generated implementations: 2, 1328 bytes total.
+        // Generated implementations: 2, 1316 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -84,7 +84,7 @@ class OptionSystemSetting
     private List<string> GetUserMusicLongMusicAssetBundleNameList()
     {
         // Generated implementations: 5, 732 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B117;
+        if ((w8 & (1UL << 0)) != 0) goto B159;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -115,9 +115,9 @@ class OptionSystemSetting
         UnresolvedCall();
         UnresolvedCall();
 
-    B117:
+    B159:
         UnresolvedCall();
-        CallConstructor<OptionSystemSetting.<>c__DisplayClass28_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x19 == 0) goto B93;
@@ -306,16 +306,16 @@ class OptionSystemSetting
         if (x20 == 0) goto B93;
         // cmp w8, #1
         if (ArmCondition.LT) goto B91;
-        goto B151;
+        goto B160;
 
     B150:
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
         // cmp x24, x8
         if (ArmCondition.GE) goto B91;
 
-    B151:
+    B160:
         UnresolvedCall();
-        CallConstructor<OptionSystemSetting.<>c__DisplayClass28_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         // cmp x24, x8
         if (ArmCondition.HS) goto B100;
         if (x22 == 0) goto B93;
@@ -593,9 +593,9 @@ class OptionSystemSetting
         if (x19 == 0) goto B83;
         if (ArmCondition.LT) goto B84;
 
-    B117:
+    B125:
         UnresolvedCall();
-        CallConstructor<OptionSystemSetting.<>c__DisplayClass27_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         // cmp x26, x8
         if (ArmCondition.HS) goto B93;
         if (x21 == 0) goto B121;
@@ -606,11 +606,11 @@ class OptionSystemSetting
         OptionSystemSetting.<GetUserMusicMVAssetBundleNameList>g__GetMVBundleNameList|27_0(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
         // cmp x26, x8
-        if (ArmCondition.LT) goto B117;
+        if (ArmCondition.LT) goto B125;
         goto B84;
 
     B83:
-        if (ArmCondition.GE) goto B119;
+        if (ArmCondition.GE) goto B126;
 
     B84:
         System.Linq.Enumerable.Distinct<__Il2CppFullySharedGenericType>(/* … */);
@@ -641,9 +641,9 @@ class OptionSystemSetting
     B91:
         UnresolvedCall();
 
-    B119:
+    B126:
         UnresolvedCall();
-        CallConstructor<OptionSystemSetting.<>c__DisplayClass27_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (w8 != 0) goto B120;
 
     B93:
@@ -875,7 +875,7 @@ class OptionSystemSetting
 
     private void OnClickMusicBulkDownload()
     {
-        // Generated implementations: 2, 740 bytes total.
+        // Generated implementations: 2, 768 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -968,15 +968,15 @@ class OptionSystemSetting
     private void OnDownloadError(AssetBundleManager.DownloadInfo downloadInfo)
     {
         // Generated implementations: 1, 176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<OptionSystemSetting.<>c__DisplayClass46_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -1017,7 +1017,7 @@ class OptionSystemSetting
 
     public void Setup(ApplicationLocalSettings settings, bool canAssetsSetting)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B46;
+        if ((w8 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1032,7 +1032,7 @@ class OptionSystemSetting
         UnresolvedCall();
         UnresolvedCall();
 
-    B46:
+    B58:
         UnresolvedCall();
         CallConstructor<OptionSystemSettingModel>(/* … */);
         UnresolvedCall();
@@ -1183,8 +1183,8 @@ class OptionSystemSetting
 
     private void ShowMVSaveNumSettingConfirmDialog(int cacheSettingToggleIndexBy3DMV, int cacheSettingToggleIndexBy2DMV, int cacheSettingToggleIndexByOriginalMV, double deleteTotalMVSize)
     {
-        // Generated implementations: 1, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        // Generated implementations: 1, 160 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1195,9 +1195,9 @@ class OptionSystemSetting
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B11:
         UnresolvedCall();
-        CallConstructor<OptionSystemSetting.<>c__DisplayClass31_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B8;
         UnresolvedCall();
         if (w8 != 0) goto B10;
@@ -1220,8 +1220,8 @@ class OptionSystemSetting
 
     private void ShowMusicSaveNumSettingConfirmDialog(MusicCacheNumType cacheNumType)
     {
-        // Generated implementations: 2, 136 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        // Generated implementations: 2, 284 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1233,9 +1233,9 @@ class OptionSystemSetting
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B21:
         UnresolvedCall();
-        CallConstructor<OptionSystemSetting.<>c__DisplayClass37_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B18;
         UnresolvedCall();
         if (w8 != 0) goto B20;
@@ -1280,7 +1280,7 @@ class OptionSystemSetting
     private void ShowMusicSaveNumSettingDialog()
     {
         // Generated implementations: 2, 168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1293,9 +1293,9 @@ class OptionSystemSetting
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
-        CallConstructor<OptionSystemSetting.<>c__DisplayClass36_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B13;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -1382,19 +1382,15 @@ class OptionSystemSetting
 
     private IEnumerator UpdateMVToggleIndexLocalData(int cacheSettingToggleIndexBy3DMV, int cacheSettingToggleIndexBy2DMV, int cacheSettingToggleIndexByOriginalMV)
     {
-        // Generated implementations: 6, 728 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 6, 720 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<OptionSystemSetting.<UpdateMVToggleIndexLocalData>d__32>(/* … */);
-        if (x23 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     private void UpdateMusicBulkDownloadButton()

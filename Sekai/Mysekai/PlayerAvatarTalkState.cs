@@ -21,7 +21,7 @@ class PlayerAvatarTalkState
         if (w8 == 0) goto B5;
 
     B2:
-        if (x19 != 0) goto B9;
+        if (x19 != 0) goto B13;
         goto B8;
 
     B4:
@@ -32,12 +32,9 @@ class PlayerAvatarTalkState
         UnresolvedCall();
         if (x19 == 0) goto B8;
 
-    B9:
-        if (x20 == 0) goto B8;
-        if (x0 == 0) goto B8;
-        Avatar.AvatarBase.set_AnimationSpeed(/* … */);
-        if (x0 == 0) goto B8;
-        TailCall(Sekai.Avatar.AvatarBase.ChangeMotion);
+    B13:
+        if (x8 == 0) goto B8;
+        TailCall(Sekai.Mysekai.PlayerAvatarView.PlayAnimation);
 
     B8:
         UnresolvedCall();

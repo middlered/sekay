@@ -7,11 +7,11 @@ class PostMultiLiveAPI
     {
         // Generated implementations: 1, 112 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B64;
 
-    B2:
+    B63:
         CallConstructor<APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 != 0) goto B6;
+        if (x21 != 0) goto B6;
         goto B60;
 
     B4:
@@ -29,18 +29,18 @@ class PostMultiLiveAPI
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B63;
 
-    B5:
+    B64:
         UnresolvedCall();
         CallConstructor<APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B60;
+        if (x21 == 0) goto B60;
 
     B6:
         if (x0 == 0) goto B60;
         MultiLive.MultiLiveRoomBase.GetPartyMembers(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MultiLiveRequest>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B60;
         if (x8 == 0) goto B60;
@@ -75,11 +75,17 @@ class PostMultiLiveAPI
         if (x8 == 0) goto B60;
         if (x0 == 0) goto B60;
         UnresolvedCall();
-        if (x21 == 0) goto B60;
+        if (x19 == 0) goto B60;
         if (x8 == 0) goto B60;
         if (x9 == 0) goto B60;
         if (x22 == 0) goto B60;
+        if ((w9 & (1UL << 0)) == 0) goto B69;
+        goto B71;
+
+    B69:
         if (x9 == 0) goto B60;
+
+    B71:
         if (x9 == 0) goto B60;
         if (x9 == 0) goto B60;
         if (x8 == 0) goto B60;
@@ -89,10 +95,10 @@ class PostMultiLiveAPI
         _ = MultiLive.MultiLiveRoomBase.IsPrivateRoom;
         if (w0 == 0) goto B51;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UserPrivateRoomSettings>(/* … */);
         if (x8 == 0) goto B60;
         System.Enum.ToString(/* … */);
-        if (x21 == 0) goto B60;
+        if (x22 == 0) goto B60;
         UnresolvedCall();
         if (x0 == 0) goto B60;
         _ = MultiLive.MultiLiveRoomBase.TotalPowerLowerLimit;
@@ -103,13 +109,13 @@ class PostMultiLiveAPI
         if (w0 == 0) goto B49;
         if (x0 == 0) goto B60;
         MultiLive.MultiLiveRoomBase.GetCustomRoomSettingData(/* … */);
-        if (w8 == 0) goto B44;
-        if (x22 != 0) goto B48;
+        if (w8 == 0) goto B75;
+        if (x23 != 0) goto B48;
         goto B45;
 
-    B44:
+    B75:
         UnresolvedCall();
-        if (x22 != 0) goto B48;
+        if (x23 != 0) goto B48;
 
     B45:
         if (w9 != 0) goto B47;
@@ -141,15 +147,21 @@ class PostMultiLiveAPI
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B60;
         CP.MathUtility.ClampMax(/* … */);
-        if (x21 == 0) goto B60;
+        if (x22 == 0) goto B60;
 
     B56:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B60;
         if (x8 == 0) goto B60;
-        if (x20 == 0) goto B60;
+        if (x21 == 0) goto B60;
         UserDataManager.set_LiveBeforeBoost(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B81;
+        if (x0 == 0) goto B60;
+        UnresolvedCall();
+
+    B81:
         return Result();
 
     B60:
@@ -190,15 +202,15 @@ class PostMultiLiveAPI
     private long GetUserId(List<PlayerInfo> partyInfo, int index)
     {
         // Generated implementations: 1, 20 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<PostMultiLiveAPI.<>c__DisplayClass2_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B6;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);

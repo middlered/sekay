@@ -60,6 +60,15 @@ class AnimatorExtensions
         UnresolvedCall();
     }
 
+    public static void InitializeState(Animator self, string stateName, int layer = 0)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(UnityEngine.Animator.Play);
+
+    B2:
+        UnresolvedCall();
+    }
+
     public static UniTask PlayAsync(Animator self, string stateName, CancellationToken ctx, bool skipAnimationOnCancel = false)
     {
         // Async MoveNext: 1192 bytes, 70 blocks, 29 conditional branches.

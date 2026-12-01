@@ -714,19 +714,19 @@ class InheritTopDialog
 
     private UniTask<PostStoreAccountInheritAPIResult> GetStoreLinkageAccount(string idToken, StoreAccountLinkagePlatformType platformType)
     {
-        // Async MoveNext: 1540 bytes, 68 blocks, 23 conditional branches.
+        // Async MoveNext: 1488 bytes, 66 blocks, 22 conditional branches.
         // Async call: CP.API.APIUtility.SetErrorHandlingMessageChangeHandler x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APICoreParam.ApiErrorHandlingMessageChangeHandler..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.APIExecutor.get_Instance x1
-        // Async call: Sekai.PostStoreAccountInheritAPI..ctor x1
+        // Async call: Sekai.InheritTopDialog.CreatePostStoreAccountInheritAPI x1
+        // Async call: Sekai.InheritTopDialog.<>c__DisplayClass53_0..ctor x1
         // Async call: Sekai.PostStoreAccountInheritAPIResult..ctor x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
-        // Generated implementations: 6, 2108 bytes total.
+        // Generated implementations: 6, 2056 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1961,12 +1961,12 @@ class InheritTopDialog
     private UniTask SignInPlatformAccount(AccountAuthenticator accountAuthenticator, Action<string> onSucceeded, Action onFailed)
     {
         // Async MoveNext: 1284 bytes, 70 blocks, 27 conditional branches.
+        // Async call: Sekai.InheritTopDialog.<>c__DisplayClass48_0..ctor x1
         // Async call: Sekai.PlatformAuth.AccountAuthenticator.SignInAccountAsync x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

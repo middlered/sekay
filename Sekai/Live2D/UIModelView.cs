@@ -28,16 +28,31 @@ class UIModelView
 
     B2:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B21;
+        if (w0 == 0) goto B32;
 
-    B19:
+    B23:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B17;
-        Live2D.Live2DModel.remove_OnChangeRenderActive(/* … */);
-        if (x0 == 0) goto B17;
-        Live2D.Live2DModel.Destroy(/* … */);
-        TailCall(Unresolved);
+        if (x21 == 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
+        goto B29;
+
+    B27:
+
+    B28:
+        UnresolvedCall();
+        // cmp x0, x23
+        if (ArmCondition.EQ) goto B33;
+
+    B29:
+        System.Delegate.Remove(/* … */);
+        if (x0 == 0) goto B27;
+        UnresolvedCall();
+        if (x0 != 0) goto B28;
+        UnresolvedCall();
 
     B12:
         UnresolvedCall();
@@ -50,10 +65,15 @@ class UIModelView
     B13:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B19;
+        if (w0 != 0) goto B23;
 
-    B21:
+    B32:
         return;
+
+    B33:
+        if (x0 == 0) goto B17;
+        Live2D.Live2DModel.Destroy(/* … */);
+        TailCall(Unresolved);
 
     B17:
         UnresolvedCall();
@@ -68,7 +88,13 @@ class UIModelView
         UnresolvedCall();
         Live2D.Live2DModelView<object>.BindModel(/* … */);
         if (x19 == 0) goto B6;
-        TailCall(Sekai.Live2D.ScenarioModel.SetCharacterId);
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<Character2DModel>(/* … */);
+        TailCall(Sekai.Live2D.ScenarioModel.SetLipSyncPowKValue);
 
     B6:
         UnresolvedCall();

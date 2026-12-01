@@ -277,81 +277,47 @@ class SceneManager
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B37;
+        if (x0 == 0) goto B61;
         UserDataManager.ResetUpdateHandler(/* … */);
-        // cmp w8, #3
-        if (ArmCondition.LE) goto B45;
-        // cmp w9, #2
-        if (ArmCondition.LO) goto B5;
-        // cmp w8, #8
-        if (ArmCondition.NE) goto B11;
-        // cmp w20, #8
-        if (ArmCondition.EQ) goto B26;
-        // cmp w20, #1
-        if (ArmCondition.EQ) goto B26;
-        if (w20 == 0) goto B19;
+        // cmp w8, #9
+        if (ArmCondition.HI) goto B57;
+        // tst w9, w10
+        if (ArmCondition.EQ) goto B45;
+        // cmp w8, #9
+        if (ArmCondition.NE) goto B24;
+
+    B53:
+
+    B24:
+
+    B54:
+        if (w20 != 0) goto B26;
+        CP.FramerateUtility.SetFrameRate(/* … */);
         goto B26;
 
     B45:
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B7;
-        // cmp w8, #2
-        if (ArmCondition.NE) goto B11;
-
-    B5:
-        // cmp w20, #1
-        if (ArmCondition.EQ) goto B23;
-        goto B24;
-
-    B7:
+        if (ArmCondition.EQ) goto B56;
+        // cmp w8, #8
+        if (ArmCondition.NE) goto B57;
         // cmp w20, #8
-        if (ArmCondition.HI) goto B29;
+        if (ArmCondition.EQ) goto B26;
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B26;
+        if (w20 != 0) goto B26;
+        goto B58;
+
+    B56:
+        // cmp w20, #9
+        if (ArmCondition.HI) goto B57;
         // tst w8, w9
         if (ArmCondition.EQ) goto B18;
-        if (w8 != 0) goto B27;
-        goto B31;
-
-    B11:
-        // cmp w20, #1
-        if (ArmCondition.NE) goto B24;
-        // cmp w8, #7
-        if (ArmCondition.EQ) goto B23;
-        goto B24;
-
-    B18:
-        // tst w8, #3
-        if (ArmCondition.EQ) goto B25;
-
-    B19:
-        if (w8 != 0) goto B21;
-        UnresolvedCall();
-
-    B21:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B37;
-        ScreenManager.FadeOut(/* … */);
-
-    B23:
-
-    B24:
-
-    B25:
-        if (w20 == 0) goto B30;
 
     B26:
         if (w8 == 0) goto B31;
-
-    B27:
         _ = ScreenManager.ExistsInstance;
         if (w0 != 0) goto B32;
         goto B47;
-
-    B29:
-        if (w20 != 0) goto B26;
-
-    B30:
-        CP.FramerateUtility.SetFrameRate(/* … */);
-        if (w8 != 0) goto B27;
 
     B31:
         UnresolvedCall();
@@ -364,7 +330,7 @@ class SceneManager
 
     B34:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B37;
+        if (x0 == 0) goto B61;
         ScreenManager.ExitScene(/* … */);
 
     B47:
@@ -377,7 +343,24 @@ class SceneManager
         UnityEngine.SceneManagement.SceneManager.LoadScene(/* … */);
         return;
 
-    B37:
+    B57:
+        goto B54;
+
+    B18:
+        // tst w8, #3
+        if (ArmCondition.EQ) goto B54;
+
+    B58:
+        if (w8 != 0) goto B59;
+        UnresolvedCall();
+
+    B59:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B61;
+        ScreenManager.FadeOut(/* … */);
+        goto B53;
+
+    B61:
         UnresolvedCall();
     }
 

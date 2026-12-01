@@ -333,17 +333,21 @@ class ScreenLayer
 
     public IEnumerator OnScreenLayerBoot(ScreenLayerData screenData, ScreenLayer.BootArgBase bootArg)
     {
-        // Generated implementations: 6, 540 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        // Generated implementations: 6, 544 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayer.<OnScreenLayerBoot>d__46>(/* … */);
+        if (x22 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B8:
+        UnresolvedCall();
     }
 
     public void OnScreenLayerExitScene()
@@ -353,15 +357,19 @@ class ScreenLayer
 
     public IEnumerator OnScreenLayerExitStart()
     {
-        // Generated implementations: 6, 404 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        // Generated implementations: 6, 416 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayer.<OnScreenLayerExitStart>d__62>(/* … */);
+        if (x20 == 0) goto B8;
         UnresolvedCall();
         return Result();
+
+    B8:
+        UnresolvedCall();
     }
 
     public void OnScreenLayerExited()

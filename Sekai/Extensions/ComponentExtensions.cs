@@ -213,38 +213,58 @@ class ComponentExtensions
     B41:
         // cmp w8, #1
         if (ArmCondition.LT) goto B52;
-        goto B44;
+        goto B58;
 
-    B43:
-        // cmp w24, w8
+    B57:
+        // cmp w25, w8
         if (ArmCondition.GE) goto B52;
 
-    B44:
-        if (x22 == 0) goto B53;
+    B58:
+        if (x23 == 0) goto B53;
         CallIndirect(x9);
-        if (w0 == 0) goto B43;
+        if (w0 == 0) goto B57;
         CallIndirect(x9);
-        if (w0 == 0) goto B43;
-        CallIndirect(x9);
-        System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B43;
-        if ((w23 & (1UL << 0)) != 0) goto B50;
+        if (w0 == 0) goto B57;
         CallIndirect(x9);
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B43;
+        if ((w0 & (1UL << 0)) != 0) goto B57;
+        if ((w24 & (1UL << 0)) != 0) goto B50;
+        CallIndirect(x9);
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B57;
 
     B50:
         CallIndirect(x9);
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B43;
+        if ((w0 & (1UL << 0)) != 0) goto B57;
         CallIndirect(x9);
         CallIndirect(x9);
-        goto B43;
+        goto B57;
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B65;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w0 == 0) goto B63;
+        UnresolvedCall();
+        goto B57;
 
     B52:
         return Result();
 
     B53:
+        UnresolvedCall();
+
+    B63:
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B64;
+
+    B64:
+        UnresolvedCall();
+
+    B65:
+        UnresolvedCall();
         UnresolvedCall();
     }
 

@@ -71,8 +71,8 @@ class BeginnerMissionDetailDialog
 
     public void SetTransitionV1(BeginnerMissionV1Type type)
     {
-        // Generated implementations: 13, 576 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B87;
+        // Generated implementations: 13, 1756 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B133;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -105,9 +105,9 @@ class BeginnerMissionDetailDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B87:
+    B133:
         UnresolvedCall();
-        CallConstructor<BeginnerMissionDetailDialog.<>c__DisplayClass18_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B86;
         UnresolvedCall();
         UnresolvedCall();
@@ -400,8 +400,8 @@ class BeginnerMissionDetailDialog
 
     public void SetTransitionV2(BeginnerMissionV2Type type)
     {
-        // Generated implementations: 17, 864 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B106;
+        // Generated implementations: 17, 2540 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B131;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -442,9 +442,9 @@ class BeginnerMissionDetailDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B106:
+    B131:
         UnresolvedCall();
-        CallConstructor<BeginnerMissionDetailDialog.<>c__DisplayClass19_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B105;
         UnresolvedCall();
         UnresolvedCall();

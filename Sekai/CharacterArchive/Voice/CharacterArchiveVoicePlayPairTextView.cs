@@ -10,10 +10,12 @@ class CharacterArchiveVoicePlayPairTextView
 
     private float GetContentsWidth(RectTransform marqueeTarget)
     {
+        if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
-        _ = CharacterArchive.Voice.VoicePlayWindowCharacterIconText.ContentsWidth;
+        CallIndirect(x9);
+        if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
-        _ = CharacterArchive.Voice.VoicePlayWindowCharacterIconText.ContentsWidth;
+        CallIndirect(x9);
         return Result();
 
     B5:

@@ -131,58 +131,6 @@ class ReceiveStatusAccepter
         UnresolvedCall();
     }
 
-    private void AdjustMcTimeline()
-    {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
-        if (x8 == 0) goto B19;
-        if (w8 == 0) goto B20;
-        if (w8 != 0) goto B21;
-        UnresolvedCall();
-
-    B21:
-        _ = Streaming.RealTimeLiveTimeManager.Ticks;
-        if (x0 == 0) goto B19;
-        goto B10;
-
-    B8:
-        if (w8 == 0) goto B18;
-        Streaming.ReceiveStatusAccepter.McTimelineAdjustInfoCache.RestoreCache(/* … */);
-        if (x0 == 0) goto B19;
-
-    B10:
-        // cmp w8, #0
-        if (ArmCondition.LE) goto B20;
-        System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Peek(/* … */);
-        if (x8 == 0) goto B19;
-        if (x1 == 0) goto B19;
-        // cmp x20, x8
-        if (ArmCondition.LT) goto B20;
-        Streaming.ReceiveStatusAccepter.AdjustMcTimeline(/* … */);
-        if (x0 == 0) goto B19;
-        System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Dequeue(/* … */);
-        if (x22 == 0) goto B19;
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
-        goto B8;
-
-    B18:
-        UnresolvedCall();
-        Streaming.ReceiveStatusAccepter.McTimelineAdjustInfoCache.RestoreCache(/* … */);
-        if (x0 != 0) goto B10;
-
-    B19:
-        UnresolvedCall();
-
-    B20:
-        return;
-    }
-
     private void AdjustMcTimeline(ReceiveStatusAccepter.McTimelineAdjustInfo info)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -335,7 +283,7 @@ class ReceiveStatusAccepter
         TailJumpIndirect(x3);
     }
 
-    private void AdjustMusic()
+    protected virtual void AdjustMcTimeline()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -356,7 +304,7 @@ class ReceiveStatusAccepter
 
     B8:
         if (w8 == 0) goto B18;
-        Streaming.ReceiveStatusAccepter.MusicAdjustInfoCache.RestoreCache(/* … */);
+        Streaming.ReceiveStatusAccepter.McTimelineAdjustInfoCache.RestoreCache(/* … */);
         if (x0 == 0) goto B19;
 
     B10:
@@ -367,7 +315,7 @@ class ReceiveStatusAccepter
         if (x1 == 0) goto B19;
         // cmp x20, x8
         if (ArmCondition.LT) goto B20;
-        Streaming.ReceiveStatusAccepter.AdjustMusic(/* … */);
+        Streaming.ReceiveStatusAccepter.AdjustMcTimeline(/* … */);
         if (x0 == 0) goto B19;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Dequeue(/* … */);
         if (x22 == 0) goto B19;
@@ -377,7 +325,7 @@ class ReceiveStatusAccepter
 
     B18:
         UnresolvedCall();
-        Streaming.ReceiveStatusAccepter.MusicAdjustInfoCache.RestoreCache(/* … */);
+        Streaming.ReceiveStatusAccepter.McTimelineAdjustInfoCache.RestoreCache(/* … */);
         if (x0 != 0) goto B10;
 
     B19:
@@ -553,6 +501,58 @@ class ReceiveStatusAccepter
 
     B64:
         CallIndirect(x8);
+        return;
+    }
+
+    protected virtual void AdjustMusic()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B19;
+        if (w8 == 0) goto B20;
+        if (w8 != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
+        _ = Streaming.RealTimeLiveTimeManager.Ticks;
+        if (x0 == 0) goto B19;
+        goto B10;
+
+    B8:
+        if (w8 == 0) goto B18;
+        Streaming.ReceiveStatusAccepter.MusicAdjustInfoCache.RestoreCache(/* … */);
+        if (x0 == 0) goto B19;
+
+    B10:
+        // cmp w8, #0
+        if (ArmCondition.LE) goto B20;
+        System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Peek(/* … */);
+        if (x8 == 0) goto B19;
+        if (x1 == 0) goto B19;
+        // cmp x20, x8
+        if (ArmCondition.LT) goto B20;
+        Streaming.ReceiveStatusAccepter.AdjustMusic(/* … */);
+        if (x0 == 0) goto B19;
+        System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Dequeue(/* … */);
+        if (x22 == 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+        goto B8;
+
+    B18:
+        UnresolvedCall();
+        Streaming.ReceiveStatusAccepter.MusicAdjustInfoCache.RestoreCache(/* … */);
+        if (x0 != 0) goto B10;
+
+    B19:
+        UnresolvedCall();
+
+    B20:
         return;
     }
 
@@ -937,8 +937,8 @@ class ReceiveStatusAccepter
 
     private void FixedUpdate()
     {
-        Streaming.ReceiveStatusAccepter.AdjustMusic(/* … */);
-        TailCall(Sekai.Streaming.ReceiveStatusAccepter.AdjustMcTimeline);
+        CallIndirect(x9);
+        TailJumpIndirect(x2);
     }
 
     public void OnChangedApplicationPause(bool pause)
@@ -1461,8 +1461,9 @@ class ReceiveStatusAccepter
         if (ArmCondition.LE) goto B24;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Peek(/* … */);
         if (x8 == 0) goto B23;
+        // cmp w2, #1
+        if (ArmCondition.LT) goto B18;
         if (x1 == 0) goto B23;
-        if (x8 == 0) goto B18;
         if (w8 == 0) goto B25;
         if (x8 == 0) goto B23;
         // cmp x20, x8
@@ -1492,7 +1493,7 @@ class ReceiveStatusAccepter
         UnresolvedCall();
     }
 
-    private void UpdateCharacterStatus(CharacterStatus[] data, long ticks)
+    private void UpdateCharacterStatus(CharacterStatus[] data, int validCount, long ticks)
     {
         if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
@@ -1500,116 +1501,142 @@ class ReceiveStatusAccepter
         UnresolvedCall();
 
     B53:
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        if (x8 == 0) goto B15;
-        if (x19 == 0) goto B52;
-        // cmp w8, w9
+        if ((w8 & (1UL << 0)) != 0) goto B101;
+        if (x8 == 0) goto B16;
+        // cmp w8, w21
         if (ArmCondition.NE) goto B16;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B3;
+        // cmp w21, #1
+        if (ArmCondition.LT) goto B101;
+        if (x19 == 0) goto B106;
 
     B9:
-        if (x8 == 0) goto B52;
-        // cmp w9, w10
-        if (ArmCondition.HS) goto B50;
-        if (x0 == 0) goto B52;
+        if (x8 == 0) goto B50;
+        // cmp w23, w9
+        if (ArmCondition.HS) goto B52;
+        // cmp w23, w9
+        if (ArmCondition.HS) goto B52;
+        if (x0 == 0) goto B50;
         Streaming.CharacterStatus.IsEqualsExcluseTime(/* … */);
         if (w0 == 0) goto B16;
-        // cmp w9, w8
-        if (ArmCondition.LT) goto B9;
-        goto B3;
-
-    B15:
-        if (x19 == 0) goto B52;
+        // cmp w25, w23
+        if (ArmCondition.NE) goto B9;
+        goto B101;
 
     B16:
         if (w8 == 0) goto B19;
         System.Math.Min(/* … */);
         // cmp w0, #1
-        if (ArmCondition.GE) goto B54;
-        goto B30;
+        if (ArmCondition.GE) goto B70;
+        goto B78;
 
     B19:
         UnresolvedCall();
         System.Math.Min(/* … */);
         // cmp w0, #1
-        if (ArmCondition.LT) goto B30;
+        if (ArmCondition.LT) goto B78;
 
-    B54:
-        if (x10 == 0) goto B61;
+    B70:
+        if (x19 == 0) goto B50;
+        if (x9 == 0) goto B102;
 
-    B56:
-        // cmp w9, w11
-        if (ArmCondition.EQ) goto B50;
-        if (x14 == 0) goto B52;
-        // cmp w11, w15
-        if (ArmCondition.HS) goto B50;
-        if (x15 == 0) goto B52;
-        // cmp w11, w16
-        if (ArmCondition.HS) goto B50;
-        if (x15 == 0) goto B52;
-        // cmp w11, w16
-        if (ArmCondition.HS) goto B50;
-        // cmp w13, w11
-        if (ArmCondition.NE) goto B56;
+    B72:
+        // cmp w10, w12
+        if (ArmCondition.EQ) goto B52;
+        if (x14 == 0) goto B50;
+        // cmp w12, w15
+        if (ArmCondition.HS) goto B52;
+        if (x15 == 0) goto B50;
+        // cmp w12, w16
+        if (ArmCondition.HS) goto B52;
+        if (x15 == 0) goto B50;
+        // cmp w12, w16
+        if (ArmCondition.HS) goto B52;
+        // cmp w11, w12
+        if (ArmCondition.NE) goto B72;
+        // cmp w11, #9
+        if (ArmCondition.GT) goto B30;
+
+    B78:
+        if (x10 == 0) goto B50;
+
+    B80:
+        // cmp w0, w8
+        if (ArmCondition.HS) goto B52;
+        if (x11 == 0) goto B50;
+        // cmp w0, w12
+        if (ArmCondition.HS) goto B52;
+        if (x11 == 0) goto B50;
+        // cmp w0, w12
+        if (ArmCondition.HS) goto B52;
+        // cmp x9, #0x2a
+        if (ArmCondition.NE) goto B80;
 
     B30:
-        if (x8 == 0) goto B32;
+        if (x8 == 0) goto B86;
         CallIndirect(x9);
 
-    B32:
-        if (x8 == 0) goto B34;
-        // cmp w8, w1
-        if (ArmCondition.EQ) goto B41;
+    B86:
+        if (x8 == 0) goto B88;
+        // cmp w8, w21
+        if (ArmCondition.EQ) goto B94;
 
-    B34:
+    B88:
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B3;
+        // cmp w21, #1
+        if (ArmCondition.LT) goto B101;
 
-    B36:
+    B90:
         UnresolvedCall();
         CallConstructor<Streaming.CharacterStatus>(/* … */);
-        if (x25 == 0) goto B52;
-        if (x21 == 0) goto B39;
+        if (x27 == 0) goto B50;
+        if (x22 == 0) goto B92;
         UnresolvedCall();
         if (x0 == 0) goto B48;
 
-    B39:
-        // cmp x22, x8
-        if (ArmCondition.HS) goto B50;
+    B92:
+        // cmp x23, x8
+        if (ArmCondition.HS) goto B52;
         UnresolvedCall();
-        // cmp x22, w1, sxtw
-        if (ArmCondition.LT) goto B36;
+        // cmp x26, x23
+        if (ArmCondition.NE) goto B90;
 
-    B41:
-        // cmp w1, #1
-        if (ArmCondition.LT) goto B3;
+    B94:
+        // cmp w21, #1
+        if (ArmCondition.LT) goto B101;
+        if (x19 == 0) goto B104;
 
     B43:
-        if (x8 == 0) goto B52;
-        // cmp w9, w10
-        if (ArmCondition.HS) goto B50;
-        if (x0 == 0) goto B52;
+        if (x8 == 0) goto B50;
+        // cmp w22, w9
+        if (ArmCondition.HS) goto B52;
+        // cmp w22, w9
+        if (ArmCondition.HS) goto B52;
+        if (x0 == 0) goto B50;
         Streaming.CharacterStatus.Copy(/* … */);
-        // cmp w9, w8
-        if (ArmCondition.LT) goto B43;
+        // cmp w21, w22
+        if (ArmCondition.NE) goto B43;
 
-    B3:
+    B101:
         return;
 
     B48:
         UnresolvedCall();
         UnresolvedCall();
 
-    B61:
-        if (w9 != 0) goto B51;
+    B102:
+        if (w10 == 0) goto B52;
+        UnresolvedCall();
+
+    B104:
+        if (x8 == 0) goto B50;
+        if (w8 == 0) goto B52;
 
     B50:
         UnresolvedCall();
 
-    B51:
+    B106:
+        if (x8 != 0) goto B50;
 
     B52:
         UnresolvedCall();
@@ -1644,8 +1671,9 @@ class ReceiveStatusAccepter
         if (ArmCondition.LE) goto B24;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Peek(/* … */);
         if (x8 == 0) goto B23;
+        // cmp w2, #1
+        if (ArmCondition.LT) goto B18;
         if (x1 == 0) goto B23;
-        if (x8 == 0) goto B18;
         if (w8 == 0) goto B25;
         if (x8 == 0) goto B23;
         // cmp x20, x8
@@ -1675,46 +1703,60 @@ class ReceiveStatusAccepter
         UnresolvedCall();
     }
 
-    private void UpdateReservedCharacterStatus(CharacterStatus[] data, long ticks)
+    private void UpdateReservedCharacterStatus(CharacterStatus[] data, int validCount, long ticks)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
-    B2:
+    B27:
+        if (w8 != 0) goto B29;
+        UnresolvedCall();
+
+    B29:
+        System.Math.Min(/* … */);
+        // cmp w0, #1
+        if (ArmCondition.LT) goto B35;
         if (x20 == 0) goto B19;
-        if (w8 == 0) goto B6;
-        System.Math.Min(/* … */);
-        // cmp w0, #1
-        if (ArmCondition.GE) goto B20;
-        goto B13;
+        if (x10 == 0) goto B42;
 
-    B6:
-        UnresolvedCall();
-        System.Math.Min(/* … */);
-        // cmp w0, #1
-        if (ArmCondition.LT) goto B13;
-
-    B20:
-        if (x10 == 0) goto B25;
-
-    B22:
-        // cmp w9, w11
+    B31:
+        // cmp w11, w12
         if (ArmCondition.EQ) goto B17;
         if (x14 == 0) goto B19;
-        // cmp w11, w15
+        // cmp w12, w15
         if (ArmCondition.HS) goto B17;
-        // cmp w13, w11
-        if (ArmCondition.NE) goto B22;
+        // cmp w9, w12
+        if (ArmCondition.NE) goto B31;
+        // cmp w9, #9
+        if (ArmCondition.GT) goto B13;
+
+    B35:
+        if (x10 == 0) goto B19;
+        // cmp x12, x13
+        // cmp x12, #0x14
+        // ccmp w9, w12, #0, hs
+        if (ArmCondition.LO) goto B21;
+
+    B38:
+        if (ArmCondition.NE) goto B38;
+
+    B21:
+
+    B39:
+        // cmp w9, w8
+        if (ArmCondition.HS) goto B17;
+        // cmp w11, #0xa
+        if (ArmCondition.NE) goto B39;
 
     B13:
-        if (x8 == 0) goto B15;
+        if (x8 == 0) goto B41;
         CallIndirect(x9);
 
-    B15:
+    B41:
         return;
 
-    B25:
-        if (w9 != 0) goto B18;
+    B42:
+        if (w11 != 0) goto B18;
 
     B17:
         UnresolvedCall();

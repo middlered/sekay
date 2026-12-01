@@ -567,6 +567,19 @@ class APIManager
         UnresolvedCall();
     }
 
+    public bool IsAnyAPIExecuting()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B4;
+        TailCall(ImprovedLinq.Any<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>);
+
+    B4:
+        return Result();
+    }
+
     public bool IsExecutingAPI(string apiId)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;

@@ -5,7 +5,7 @@ class ChallengeLiveCharacterSelectCell
 {
     public ChallengeLiveCharacterSelectCell()
     {
-        TailCall(Sekai.CharacterSelectCellBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     private void InitializeTween()
@@ -160,23 +160,14 @@ class ChallengeLiveCharacterSelectCell
 
     public override void Setup(MasterGameCharacter master, int index)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         CharacterSelectCellBase.SetupCharacterInfo(/* … */);
         if (x20 == 0) goto B16;
-        if (x21 == 0) goto B16;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
-        UserDataManager.GetCurrentChallengeLiveSoloStages(/* … */);
-        if (x0 == 0) goto B16;
-        // cmp w8, #1
         ChallengeLiveStageGauge.Setup(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
@@ -192,10 +183,10 @@ class ChallengeLiveCharacterSelectCell
         if (x0 == 0) goto B16;
         UnityEngine.GameObject.SetActive(/* … */);
         // cmp w8, #1
-        if (ArmCondition.NE) goto B15;
+        if (ArmCondition.NE) goto B24;
         TailCall(Sekai.ChallengeLiveCharacterSelectCell.InitializeTween);
 
-    B15:
+    B24:
         return;
 
     B16:

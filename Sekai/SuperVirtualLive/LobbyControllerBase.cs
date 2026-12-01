@@ -437,19 +437,21 @@ class LobbyControllerBase
     B2:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         TailCall(Sekai.UIUtility.PlayLiveTransition);
     }
 
     public UniTask<bool> Initialize()
     {
-        // Async MoveNext: 9576 bytes, 581 blocks, 191 conditional branches.
+        // Async MoveNext: 9716 bytes, 587 blocks, 195 conditional branches.
         // Async call: CP.FramerateUtility.SetFrameRate x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.Realtime.MultiplayCore<object>.get_InRoom x1
+        // Async call: CP.Realtime.Room.get_MyPlayer x1
+        // Async call: CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType> x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x9
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -488,7 +490,6 @@ class LobbyControllerBase
         // Async call: Sekai.SuperVirtualLive.PlayerManager.InitializeLobby x1
         // Async call: Sekai.SuperVirtualLive.PlayerManager.SetupLobbyPlayerController x1
         // Async call: Sekai.SuperVirtualLive.RoomBase.ChangePlace x1
-        // Async call: Sekai.SuperVirtualLive.RoomBase.get_MyPlayerIsPurePrivateRoomMember x1
         // Async call: Sekai.SuperVirtualLive.ScreenLayerSuperVirtualLiveLobby.Setup x1
         // Async call: Sekai.SuperVirtualLive.ScreenLayerSuperVirtualLiveLobbyHeader.Setup x1
         // Async call: Sekai.TimeUtility.IsPassedCurrentTime x1
@@ -508,7 +509,7 @@ class LobbyControllerBase
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.Transform.get_position x1
         // Async call: UnityEngine.Transform.set_position x1
-        // Generated implementations: 5, 9984 bytes total.
+        // Generated implementations: 5, 10124 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -921,15 +922,8 @@ class LobbyControllerBase
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B30;
         SoundManager.CleanupVirtualLive3DPlayers(/* … */);
-        if (x20 == 0) goto B30;
-        if (x0 == 0) goto B36;
-        CallIndirect(x9);
-
-    B36:
-        if (x0 == 0) goto B38;
-        Multiplay.LobbyFactory.UnloadSvlLobby(/* … */);
-
-    B38:
+        if (x0 == 0) goto B30;
+        SuperVirtualLive.LobbyFieldController.OnExit(/* … */);
         if (w9 == 0) goto B40;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B25;
@@ -1017,18 +1011,33 @@ class LobbyControllerBase
 
     B2:
         // cmp w20, #1
-        if (ArmCondition.EQ) goto B35;
+        if (ArmCondition.EQ) goto B45;
         if (w20 != 0) goto B9;
         if (x8 == 0) goto B19;
         if (x21 == 0) goto B19;
         _ = CP.Realtime.Room.MyPlayer;
-        SuperVirtualLive.RoomBase.IsPurePrivateRoomMember(/* … */);
-        if (x22 == 0) goto B19;
-        goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B35:
+    B41:
+        if (x22 == 0) goto B47;
+        if (x0 == 0) goto B19;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w9, #1
+        // ccmp w8, #1, #0, eq
+        if (x23 != 0) goto B48;
+        goto B19;
+
+    B45:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B37;
+        if (ArmCondition.EQ) goto B9;
+        return;
+
+    B47:
+        if (x23 == 0) goto B19;
+
+    B48:
 
     B9:
         if (x21 == 0) goto B19;
@@ -1043,9 +1052,7 @@ class LobbyControllerBase
         if (x1 == 0) goto B19;
         if (x0 == 0) goto B19;
         Service.VirtualLiveLogDataService.SendLog(/* … */);
-        TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
-
-    B37:
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         return;
 
     B19:

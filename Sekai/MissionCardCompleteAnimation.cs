@@ -23,7 +23,7 @@ class MissionCardCompleteAnimation
 
     public IEnumerator Play()
     {
-        // Generated implementations: 7, 656 bytes total.
+        // Generated implementations: 7, 652 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

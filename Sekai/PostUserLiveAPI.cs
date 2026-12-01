@@ -3,19 +3,20 @@ namespace Sekai;
 
 class PostUserLiveAPI
 {
-    public PostUserLiveAPI(int musicId, int musicDifficultyId, int deckId, int boostCount, int musicVocalId, bool isAuto = false, MusicCategory musicCategory = (MusicCategory)2)
+    public PostUserLiveAPI(int musicId, int musicDifficultyId, int deckId, int boostCount, int musicVocalId, bool isAuto = false, MusicCategory musicCategory = (MusicCategory)2, string customMusicScoreId)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         CallConstructor<APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         Extensions.MusicCategoryExtensions.GetCategoryName(/* … */);
+        UnresolvedCall();
         TailCall(Unresolved);
     }
 
@@ -51,6 +52,7 @@ class PostUserLiveAPI
         UnresolvedCall();
         CallConstructor<UserLiveRequest>(/* … */);
         if (x20 == 0) goto B13;
+        UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B13;

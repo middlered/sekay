@@ -263,21 +263,20 @@ class FixtureManager
 
     public void CreateBlockFixtureViewManager()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B10;
-        _ = UnityEngine.Component.transform;
-        if (w9 == 0) goto B11;
-
-    B9:
-        TailCall(Sekai.Mysekai.FixtureFactory.CreateBlockFixtureViewManager);
-
-    B10:
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
-        _ = UnityEngine.Component.transform;
-        if (w9 != 0) goto B9;
-
-    B11:
         UnresolvedCall();
-        TailCall(Sekai.Mysekai.FixtureFactory.CreateBlockFixtureViewManager);
+
+    B14:
+        _ = UnityEngine.Component.transform;
+        if (w9 != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        Mysekai.FixtureFactory.CreateBlockFixtureViewManager(/* … */);
+        UnityEngine.Component.GetComponentInChildren<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        return;
     }
 
     public MysekaiUniqueID CreateUniqueId()
@@ -1201,12 +1200,30 @@ class FixtureManager
 
     public void HideAllTransparentBlock(MysekaiSiteType siteType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B46;
+        if (w8 == 0) goto B47;
+
+    B44:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B48;
+        goto B2;
+
+    B46:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B44;
+
+    B47:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B2;
+
+    B48:
+        if (x8 == 0) goto B23;
 
     B2:
         if (x0 == 0) goto B23;
@@ -1767,12 +1784,30 @@ class FixtureManager
 
     public void ShowTransparentBlock(MysekaiSiteType siteType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B46;
+        if (w8 == 0) goto B47;
+
+    B44:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B48;
+        goto B2;
+
+    B46:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B44;
+
+    B47:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B2;
+
+    B48:
+        if (x8 == 0) goto B23;
 
     B2:
         if (x0 == 0) goto B23;

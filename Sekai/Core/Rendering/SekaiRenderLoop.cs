@@ -11,6 +11,7 @@ class SekaiRenderLoop
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         CallConstructor<System.Object>(/* … */);
@@ -28,6 +29,11 @@ class SekaiRenderLoop
         if (x22 == 0) goto B8;
         UnresolvedCall();
         CallConstructor<Core.Rendering.FlareLightPass>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B8;
+        CallIndirect(x9);
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B8;
         CallIndirect(x9);
@@ -206,6 +212,8 @@ class SekaiRenderLoop
 
     B11:
         if ((w8 & (1UL << 0)) != 0) goto B3;
+        if (x0 == 0) goto B8;
+        CallIndirect(x9);
         if (x0 == 0) goto B8;
         CallIndirect(x9);
         if (x0 == 0) goto B8;
@@ -765,6 +773,8 @@ class SekaiRenderLoop
         Core.Rendering.SekaiRenderLoop.DrawBlend(/* … */);
         if (x8 == 0) goto B32;
         if (w8 != 0) goto B36;
+        if (x0 == 0) goto B32;
+        CallIndirect(x9);
         if (x0 == 0) goto B32;
         CallIndirect(x9);
         if (x8 == 0) goto B32;

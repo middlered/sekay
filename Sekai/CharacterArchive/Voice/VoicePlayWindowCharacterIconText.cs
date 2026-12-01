@@ -11,21 +11,21 @@ class VoicePlayWindowCharacterIconText
     public void Initialize(CharacterArchiveVoicePlayDialogVoiceConfiguration configuration)
     {
         if (x1 == 0) goto B15;
-        _ = CharacterArchive.Voice.CharacterArchiveVoicePlayDialogVoiceConfiguration.ShouldShowCharacterIcon;
-        if (w0 == 0) goto B6;
+        if (x0 == 0) goto B6;
         UIPartsSmallCharacterIconConfigurationFactory.Create(/* … */);
         if (x0 == 0) goto B15;
         UIPartsCharacterSmallIcon.Setup(/* … */);
         if (x0 == 0) goto B15;
         UIPartsCharacterSmallIcon.Show(/* … */);
-        goto B20;
+        if (x0 != 0) goto B8;
+        goto B15;
 
     B6:
         if (x0 == 0) goto B15;
         UIPartsCharacterSmallIcon.Hide(/* … */);
-
-    B20:
         if (x0 == 0) goto B15;
+
+    B8:
         UI.CustomTextMesh.SetText(/* … */);
         if (x0 == 0) goto B15;
         _ = TMPro.TMP_Text.rectTransform;

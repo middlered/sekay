@@ -121,7 +121,7 @@ class ScreenLayerGachaSelect
     private void CreateData()
     {
         // Generated implementations: 6, 1008 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B237;
+        if ((w8 & (1UL << 0)) != 0) goto B292;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -183,9 +183,9 @@ class ScreenLayerGachaSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B237:
+    B292:
         UnresolvedCall();
-        CallConstructor<ScreenLayerGachaSelect.<>c__DisplayClass30_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B159;
         UnresolvedCall();
         if (x0 == 0) goto B159;
@@ -195,9 +195,9 @@ class ScreenLayerGachaSelect
         if (x8 == 0) goto B159;
         // cmp w8, #1
         if (ArmCondition.NE) goto B11;
-        if (x0 == 0) goto B11;
-        _ = ScreenLayerGachaSelect.GachaSelectTabViewData.MasterGacha;
-        if (x0 == 0) goto B159;
+        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B159;
+        if (x8 == 0) goto B159;
 
     B11:
         if (x20 != 0) goto B13;
@@ -232,10 +232,10 @@ class ScreenLayerGachaSelect
         UnresolvedCall();
         if (x0 == 0) goto B159;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
-        if (w8 != 0) goto B240;
+        if (w8 != 0) goto B296;
         UnresolvedCall();
 
-    B240:
+    B296:
         TimeUtility.GetCurrentTimestamp(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B159;
@@ -247,60 +247,57 @@ class ScreenLayerGachaSelect
         if (ArmCondition.LT) goto B63;
         goto B244;
 
-    B30:
-        UnresolvedCall();
-
     B243:
         // cmp w21, w8
         if (ArmCondition.GE) goto B63;
 
     B244:
         if (x28 == 0) goto B159;
-        if (w8 == 0) goto B246;
-        if (x22 != 0) goto B40;
+        if (w8 == 0) goto B298;
+        if (x1 != 0) goto B300;
         goto B37;
 
-    B246:
+    B298:
         UnresolvedCall();
-        if (x22 != 0) goto B40;
+        if (x1 != 0) goto B300;
 
     B37:
-        if (w9 != 0) goto B39;
+        if (w9 != 0) goto B299;
         UnresolvedCall();
 
-    B39:
+    B299:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B40:
+    B300:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B248;
-        if (x22 != 0) goto B47;
+        if (w8 == 0) goto B302;
+        if (x1 != 0) goto B303;
         goto B249;
 
-    B248:
+    B302:
         UnresolvedCall();
-        if (x22 != 0) goto B47;
+        if (x1 != 0) goto B303;
 
     B249:
-        if (w9 != 0) goto B250;
+        if (w9 != 0) goto B267;
         UnresolvedCall();
 
-    B250:
+    B267:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B47:
+    B303:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B243;
-        if (w8 != 0) goto B50;
+        if (w9 != 0) goto B306;
         UnresolvedCall();
 
-    B50:
+    B306:
         AssetBundleNames.GetGachaLogoName(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B243;
@@ -311,13 +308,13 @@ class ScreenLayerGachaSelect
 
     B53:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B252;
-        if (x22 != 0) goto B60;
+        if (w8 == 0) goto B308;
+        if (x20 != 0) goto B60;
         goto B253;
 
-    B252:
+    B308:
         UnresolvedCall();
-        if (x22 != 0) goto B60;
+        if (x20 != 0) goto B60;
 
     B253:
         if (w9 != 0) goto B254;
@@ -336,9 +333,11 @@ class ScreenLayerGachaSelect
         if (x20 == 0) goto B159;
         MasterGachaModel.Dummy(/* … */);
         UnresolvedCall();
-        CallConstructor<ScreenLayerGachaSelect.GachaSelectTabViewData>(/* … */);
-        if (x20 != 0) goto B30;
-        goto B159;
+        CallConstructor<UI.UIPartsLeftTabListThumbnailCell.ThumbnailViewData>(/* … */);
+        UnresolvedCall();
+        if (x20 == 0) goto B159;
+        UnresolvedCall();
+        goto B243;
 
     B63:
         if (x0 == 0) goto B159;
@@ -348,7 +347,7 @@ class ScreenLayerGachaSelect
 
     B67:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B264;
+        if ((w0 & (1UL << 0)) == 0) goto B314;
         if ((w9 & (1UL << 0)) != 0) goto B257;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B72;
@@ -380,16 +379,17 @@ class ScreenLayerGachaSelect
         if (x20 == 0) goto B164;
         UnresolvedCall();
         CallIndirect(x8);
-        if (w8 != 0) goto B258;
+        if (w8 != 0) goto B312;
         UnresolvedCall();
 
-    B258:
+    B312:
         AssetBundleNames.GetGachaLogoName(/* … */);
         AssetBundleNames.GetGachaScreenName(/* … */);
         UnresolvedCall();
         CallConstructor<MasterGachaModel>(/* … */);
         UnresolvedCall();
-        CallConstructor<ScreenLayerGachaSelect.GachaSelectTabViewData>(/* … */);
+        CallConstructor<UI.UIPartsLeftTabListThumbnailCell.ThumbnailViewData>(/* … */);
+        UnresolvedCall();
         if (x28 == 0) goto B165;
         UnresolvedCall();
         if (x0 == 0) goto B166;
@@ -414,10 +414,10 @@ class ScreenLayerGachaSelect
         if (ArmCondition.LT) goto B92;
 
     B94:
-        if (w8 != 0) goto B259;
+        if (w8 != 0) goto B313;
         UnresolvedCall();
 
-    B259:
+    B313:
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B101;
         if (x0 == 0) goto B171;
@@ -437,32 +437,32 @@ class ScreenLayerGachaSelect
         UnresolvedCall();
         goto B67;
 
-    B264:
+    B314:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B104:
         if (w8 == 0) goto B266;
-        if (x1 != 0) goto B268;
+        if (x1 != 0) goto B316;
         goto B108;
 
     B266:
         UnresolvedCall();
-        if (x1 != 0) goto B268;
+        if (x1 != 0) goto B316;
 
     B108:
-        if (w9 != 0) goto B267;
+        if (w9 != 0) goto B315;
         UnresolvedCall();
 
-    B267:
+    B315:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B268:
+    B316:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (x22 == 0) goto B159;
+        if (x20 == 0) goto B159;
         if (w8 == 0) goto B144;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -478,42 +478,41 @@ class ScreenLayerGachaSelect
         if ((w9 & (1UL << 0)) != 0) goto B269;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B121;
-        goto B270;
+        goto B317;
 
     B269:
-        if ((w9 & (1UL << 0)) != 0) goto B270;
+        if ((w9 & (1UL << 0)) != 0) goto B317;
 
     B121:
         UnresolvedCall();
 
-    B270:
+    B317:
         UnresolvedCall();
         UnresolvedCall();
-        if (x23 == 0) goto B173;
+        if (x20 == 0) goto B173;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B116;
-        if (x26 == 0) goto B174;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B280;
-
-    B274:
-        if (x24 == 0) goto B284;
-        // cmp w10, w9
-        if (ArmCondition.LO) goto B162;
-        // cmp x8, x1
-        if (ArmCondition.NE) goto B162;
-        _ = ScreenLayerGachaSelect.GachaSelectTabViewData.MasterGacha;
-        if (x0 == 0) goto B163;
-        // cmp w8, w9
-        if (ArmCondition.EQ) goto B142;
-        // cmp w27, w8
-        if (ArmCondition.LT) goto B274;
-
-    B280:
-        if (x8 == 0) goto B176;
-        _ = ScreenLayerGachaSelect.GachaSelectTabViewData.MasterGacha;
         if (x0 == 0) goto B175;
-        // cmp w24, w8
+        // cmp w9, #1
+        if (ArmCondition.LT) goto B328;
+
+    B321:
+        if (x8 == 0) goto B163;
+        // cmp w13, w12
+        if (ArmCondition.LO) goto B162;
+        // cmp x11, x1
+        if (ArmCondition.NE) goto B162;
+        if (x11 == 0) goto B284;
+        if (x11 == 0) goto B284;
+        // cmp w11, w12
+        if (ArmCondition.EQ) goto B142;
+        if (ArmCondition.NE) goto B321;
+
+    B328:
+        if (x8 == 0) goto B176;
+        if (x9 == 0) goto B174;
+        if (x9 == 0) goto B174;
+        // cmp w8, w9
         if (ArmCondition.NE) goto B116;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B116;
@@ -660,38 +659,36 @@ class ScreenLayerGachaSelect
         goto B218;
         goto B218;
         goto B218;
+        goto B231;
+        goto B340;
         goto B218;
-        goto B230;
-        goto B226;
+        goto B231;
+        goto B231;
+        goto B231;
         goto B218;
-        goto B230;
-        goto B230;
-        goto B230;
+        goto B340;
+        goto B340;
+        goto B340;
+        goto B231;
+        goto B231;
+        goto B340;
+        goto B231;
+        goto B231;
+        goto B231;
+        goto B231;
+        goto B340;
+        goto B231;
+        goto B340;
+        goto B340;
+        goto B340;
+        goto B340;
+        goto B231;
         goto B218;
-        goto B226;
-        goto B226;
-        goto B226;
-        goto B230;
-        goto B230;
-        goto B226;
-        goto B230;
-        goto B230;
-        goto B230;
-        goto B230;
-        goto B230;
-        goto B226;
-        goto B226;
-        goto B226;
-        goto B226;
-        goto B226;
-        goto B230;
+        goto B231;
+        goto B231;
+        goto B340;
+        goto B231;
         goto B218;
-        goto B218;
-        goto B218;
-        goto B230;
-        goto B230;
-        goto B230;
-        goto B226;
 
     B218:
         // cmp w1, #1
@@ -705,18 +702,16 @@ class ScreenLayerGachaSelect
     B221:
         UnresolvedCall();
         goto B235;
-        goto B226;
-        goto B230;
-        goto B230;
-        goto B226;
-        goto B230;
-        goto B230;
-
-    B226:
         goto B231;
-        goto B230;
+        goto B340;
+        goto B231;
+        goto B340;
+        goto B231;
+        goto B231;
 
-    B230:
+    B340:
+        goto B231;
+        goto B231;
 
     B231:
         // cmp w1, #1
@@ -864,7 +859,7 @@ class ScreenLayerGachaSelect
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B6;
 
-    B7:
+    B8:
         UnresolvedCall();
         CallConstructor<ScreenLayerGachaSelect.BootData>(/* … */);
         UnresolvedCall();
@@ -878,7 +873,7 @@ class ScreenLayerGachaSelect
     B5:
         UnresolvedCall();
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B7;
+        if (x0 != 0) goto B8;
 
     B6:
         UnresolvedCall();
@@ -968,15 +963,15 @@ class ScreenLayerGachaSelect
     private void OnDownloadError(AssetBundleManager.DownloadInfo downloadInfo)
     {
         // Generated implementations: 1, 168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<ScreenLayerGachaSelect.<>c__DisplayClass29_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -1031,33 +1026,56 @@ class ScreenLayerGachaSelect
     B2:
         if (x0 == 0) goto B29;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+        goto B5;
+
+    B52:
+        UnresolvedCall();
 
     B5:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B45;
+        if ((w0 & (1UL << 0)) == 0) goto B63;
         if ((w9 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B43;
+        goto B53;
 
     B42:
-        if ((w9 & (1UL << 0)) != 0) goto B43;
+        if ((w9 & (1UL << 0)) != 0) goto B53;
 
     B10:
         UnresolvedCall();
 
-    B43:
+    B53:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B32;
-        ScreenLayerGachaSelect.GachaSelectTabViewData.Dispose(/* … */);
-        goto B5;
+        if (x22 == 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B55;
+        UnresolvedCall();
 
-    B45:
+    B55:
+        if (x23 == 0) goto B52;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B52;
+        goto B59;
+
+    B58:
+        // cmp x24, w8, sxtw
+        if (ArmCondition.GE) goto B52;
+
+    B59:
+        if (x0 == 0) goto B58;
+        // cmp w12, w11
+        if (ArmCondition.LO) goto B58;
+        // cmp x10, x9
+        if (ArmCondition.NE) goto B58;
+        UnresolvedCall();
+        goto B58;
+
+    B63:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B46:
-        if (x21 == 0) goto B33;
+    B64:
+        if (x20 == 0) goto B33;
         UnresolvedCall();
         if (w0 == 0) goto B28;
         // cmp w2, #1
@@ -1070,10 +1088,10 @@ class ScreenLayerGachaSelect
     B29:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B48;
+        if (x0 == 0) goto B66;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
 
-    B48:
+    B66:
         UnresolvedCall();
         return;
 
@@ -1082,19 +1100,20 @@ class ScreenLayerGachaSelect
 
     B33:
         UnresolvedCall();
-        goto B36;
-        goto B36;
+        goto B68;
+        goto B68;
+        goto B68;
 
-    B36:
+    B68:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B39;
+        if (ArmCondition.NE) goto B71;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B46;
+        if (x21 == 0) goto B64;
         UnresolvedCall();
 
-    B39:
+    B71:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1201,7 +1220,7 @@ class ScreenLayerGachaSelect
 
     protected override void OnInitComponent()
     {
-        // Async MoveNext: 1236 bytes, 70 blocks, 23 conditional branches.
+        // Async MoveNext: 1228 bytes, 70 blocks, 23 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: ImprovedLinq.First<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.AssetBundleManager.InitBundleListDownloadInfo x1
@@ -1217,7 +1236,7 @@ class ScreenLayerGachaSelect
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.GameObject.SetActive x2
-        // Generated implementations: 3, 1284 bytes total.
+        // Generated implementations: 3, 1360 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1241,7 +1260,7 @@ class ScreenLayerGachaSelect
         // cmp w11, w10
         if (ArmCondition.LO) goto B5;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B15;
 
     B5:
         if (w8 == 0) goto B7;
@@ -1251,10 +1270,10 @@ class ScreenLayerGachaSelect
         UnresolvedCall();
         TailCall(UnityEngine.Debug.LogError);
 
-    B13:
-        if (x0 == 0) goto B12;
-        _ = ScreenLayerGachaSelect.GachaSelectTabViewData.MasterGacha;
-        if (x0 == 0) goto B12;
+    B15:
+        if (x8 == 0) goto B12;
+        if (x8 == 0) goto B12;
+        if (x8 == 0) goto B12;
         TailCall(Sekai.GachaHeaderExtension.Setup);
 
     B12:
@@ -1275,7 +1294,7 @@ class ScreenLayerGachaSelect
         UnresolvedCall();
 
     B20:
-        if (x1 == 0) goto B26;
+        if (x1 == 0) goto B30;
         // cmp w11, w9
         if (ArmCondition.LO) goto B28;
         // cmp x10, x8
@@ -1285,15 +1304,15 @@ class ScreenLayerGachaSelect
         // cmp x9, x8
         if (ArmCondition.NE) goto B28;
         UnresolvedCall();
-        if (x0 != 0) goto B27;
+        if (x8 != 0) goto B31;
         goto B14;
 
-    B26:
+    B30:
         UnresolvedCall();
-        if (x0 == 0) goto B14;
+        if (x8 == 0) goto B14;
 
-    B27:
-        _ = ScreenLayerGachaSelect.GachaSelectTabViewData.MasterGacha;
+    B31:
+        if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
         _ = MasterGacha.IsColorfulSelectGacha;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1399,30 +1418,30 @@ class ScreenLayerGachaSelect
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B36;
-        _ = ScreenLayerGachaSelect.GachaSelectTabViewData.MasterGacha;
-        if (x0 == 0) goto B37;
+        if (x20 == 0) goto B38;
+        if (x8 == 0) goto B36;
+        if (x8 == 0) goto B36;
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B4;
-        _ = ScreenLayerGachaSelect.GachaSelectTabViewData.MasterGacha;
-        if (x0 == 0) goto B41;
+        if (x8 == 0) goto B37;
+        if (x8 == 0) goto B37;
         if (w8 != 0) goto B19;
         UnresolvedCall();
 
     B19:
         AssetBundleNames.GetGachaLogoName(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B40;
-        AssetManager.LoadAssetBundle(/* … */);
         if (x0 == 0) goto B43;
+        AssetManager.LoadAssetBundle(/* … */);
+        if (x0 == 0) goto B41;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
-        _ = ScreenLayerGachaSelect.GachaSelectTabViewData.MasterGacha;
-        if (x0 == 0) goto B39;
+        if (x8 == 0) goto B39;
+        if (x8 == 0) goto B39;
         AssetBundleNames.GetGachaScreenName(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B42;
+        if (x0 == 0) goto B40;
         AssetManager.LoadAssetBundle(/* … */);
-        if (x0 == 0) goto B38;
+        if (x0 == 0) goto B42;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
         goto B4;
 
@@ -1510,9 +1529,6 @@ class ScreenLayerGachaSelect
         goto B77;
         goto B77;
         goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
 
     B77:
         // cmp w1, #1
@@ -1543,7 +1559,7 @@ class ScreenLayerGachaSelect
         if (x19 == 0) goto B14;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B6;
-        _ = ScreenLayerGachaSelect.GachaSelectTabViewData.MasterGacha;
+        if (x8 == 0) goto B14;
         GachaUtility.CanSpinColorfulPassOrDailyFreeGacha(/* … */);
         return;
 
@@ -1715,8 +1731,9 @@ class ScreenLayerGachaSelect
         if (x8 == 0) goto B83;
         if (x0 == 0) goto B84;
         ScreenGacha.SetUp(/* … */);
+        if (x8 == 0) goto B57;
         if (x0 == 0) goto B57;
-        ScreenLayerHeader.InitializeExtension(/* … */);
+        CallIndirect(x9);
 
     B57:
         _ = MasterGacha.ExistsGachaBonus;

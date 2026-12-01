@@ -6,8 +6,7 @@ class LiveMusicData
     public LiveMusicData(int musicId, string difficulty, int vocalId, string liveType, LiveMusicData.CollaborationModeState collaboModeState)
     {
         // Generated implementations: 2, 72 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B42;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -20,7 +19,7 @@ class LiveMusicData
         UnresolvedCall();
         UnresolvedCall();
 
-    B42:
+    B47:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B11;
@@ -38,13 +37,13 @@ class LiveMusicData
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
+        UnresolvedCall();
+        CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<MasterMusicAllModel>(/* … */);
@@ -174,7 +173,22 @@ class LiveMusicData
         return Result();
     }
 
+    public int get_CustomPlayLevel()
+    {
+        return Result();
+    }
+
     public MasterMusicDifficulty get_Difficulty()
+    {
+        return Result();
+    }
+
+    public MusicDifficulty get_DifficultyEnum()
+    {
+        return Result();
+    }
+
+    public string get_DifficultyString()
     {
         return Result();
     }
@@ -185,13 +199,64 @@ class LiveMusicData
         return Result();
     }
 
+    public bool get_IsTestPlay()
+    {
+        return Result();
+    }
+
+    public bool get_IsUseCustomScore()
+    {
+        return Result();
+    }
+
     public MasterMusic get_Music()
+    {
+        return Result();
+    }
+
+    public MusicScore get_MusicScore()
+    {
+        return Result();
+    }
+
+    public int get_PlayLevel()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B2;
+        return Result();
+
+    B2:
+        if (x8 == 0) goto B4;
+        return Result();
+
+    B4:
+        return Result();
+    }
+
+    public bool get_PlayStartEffectEnabled()
     {
         return Result();
     }
 
     public MasterPlayLevelScore get_Score()
     {
+        return Result();
+    }
+
+    public long get_StartMusicTimeMs()
+    {
+        return Result();
+    }
+
+    public int get_TotalNoteCount()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B2;
+        return Result();
+
+    B2:
+        if (x8 == 0) goto B4;
+        return Result();
+
+    B4:
         return Result();
     }
 
@@ -215,9 +280,19 @@ class LiveMusicData
         TailCall(Unresolved);
     }
 
-    public void set_Difficulty(MasterMusicDifficulty value)
+    public void set_CustomPlayLevel(int value)
     {
-        TailCall(Unresolved);
+        return;
+    }
+
+    public void set_IsTestPlay(bool value)
+    {
+        return;
+    }
+
+    public void set_IsUseCustomScore(bool value)
+    {
+        return;
     }
 
     public void set_Music(MasterMusic value)
@@ -225,9 +300,80 @@ class LiveMusicData
         TailCall(Unresolved);
     }
 
+    public void set_MusicScore(MusicScore value)
+    {
+        // Generated implementations: 2, 336 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        if (x8 == 0) goto B8;
+        if (x20 == 0) goto B7;
+        if (w8 == 0) goto B11;
+        if (x21 != 0) goto B15;
+        goto B12;
+
+    B7:
+
+    B8:
+        if ((w9 & (1UL << 0)) != 0) goto B16;
+
+    B9:
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B17;
+        goto B18;
+
+    B11:
+        UnresolvedCall();
+        if (x21 != 0) goto B15;
+
+    B12:
+        if (w9 != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B15:
+        System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.Count<__Il2CppFullySharedGenericType>(/* … */);
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        if ((w9 & (1UL << 0)) == 0) goto B9;
+
+    B16:
+        if ((w9 & (1UL << 0)) != 0) goto B18;
+
+    B17:
+        UnresolvedCall();
+
+    B18:
+        UnresolvedCall();
+        UnresolvedCall();
+        return;
+    }
+
+    public void set_PlayStartEffectEnabled(bool value)
+    {
+        return;
+    }
+
     public void set_Score(MasterPlayLevelScore value)
     {
         TailCall(Unresolved);
+    }
+
+    public void set_StartMusicTimeMs(long value)
+    {
+        return;
     }
 
     public void set_Vocal(MasterMusicVocal value)

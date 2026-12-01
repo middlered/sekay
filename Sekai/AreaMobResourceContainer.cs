@@ -89,7 +89,7 @@ class AreaMobResourceContainer
         if (ArmCondition.LT) goto B32;
         goto B27;
 
-    B40:
+    B43:
         AreaObjectCharacter.DuplicateWalkPathMobSetup(/* … */);
         AreaObjectCharacter.set_Enabled(/* … */);
         CallIndirect(x9);
@@ -109,12 +109,12 @@ class AreaMobResourceContainer
         if (w0 == 0) goto B30;
         ResourcePool<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B37;
-        goto B40;
+        goto B43;
 
     B30:
         if (x24 == 0) goto B37;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        goto B40;
+        goto B43;
 
     B32:
         return;
@@ -207,8 +207,11 @@ class AreaMobResourceContainer
         // cmp w21, w0
         if (ArmCondition.GE) goto B5;
         ResourcePool<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x28 == 0) goto B21;
         if (x0 == 0) goto B21;
-        AreaObjectCharacter.Unload(/* … */);
+        SpineModel.Unload(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         goto B14;
 
     B18:

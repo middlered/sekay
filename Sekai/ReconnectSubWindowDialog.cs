@@ -5,7 +5,7 @@ class ReconnectSubWindowDialog
 {
     public ReconnectSubWindowDialog()
     {
-        TailCall(Sekai.SubWindowDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     public UniTask Setup(bool enableCancel = true, Action onClose)

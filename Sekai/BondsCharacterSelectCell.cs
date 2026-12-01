@@ -5,7 +5,7 @@ class BondsCharacterSelectCell
 {
     public BondsCharacterSelectCell()
     {
-        TailCall(Sekai.CharacterSelectCellBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public override void Setup(MasterGameCharacter master, int index)
@@ -80,7 +80,7 @@ class BondsCharacterSelectCell
         UnityEngine.GameObject.SetActive(/* … */);
         BondsUtility.GetUserBond(/* … */);
         if (x8 == 0) goto B25;
-        if (x0 != 0) goto B26;
+        if (x0 != 0) goto B28;
         goto B27;
 
     B18:
@@ -102,7 +102,7 @@ class BondsCharacterSelectCell
     B25:
         if (x0 == 0) goto B27;
 
-    B26:
+    B28:
         TailCall(Sekai.BondsExpGauge.Setup);
 
     B27:

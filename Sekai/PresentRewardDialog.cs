@@ -32,6 +32,33 @@ class PresentRewardDialog
         UnresolvedCall();
     }
 
+    private void OnCreateCellForUserResource(ListViewItem item, int listIndex)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B9;
+        // cmp w10, w9
+        if (ArmCondition.LO) goto B8;
+        // cmp x8, x1
+        if (ArmCondition.NE) goto B8;
+        if (x8 == 0) goto B9;
+        // cmp w9, w10
+        if (ArmCondition.HS) goto B10;
+        UI.PresentRewardCell.Setup(/* … */);
+        return;
+
+    B8:
+        UnresolvedCall();
+
+    B9:
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+    }
+
     private void OnInstantiate(ListViewItem item)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -67,19 +94,78 @@ class PresentRewardDialog
 
     private UniTask SetCellData()
     {
-        // Async MoveNext: 1904 bytes, 112 blocks, 46 conditional branches.
+        if ((w8 & (1UL << 0)) == 0) goto B9;
+        if (x20 == 0) goto B10;
+
+    B6:
+        if (x8 == 0) goto B11;
+
+    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+
+    B9:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x20 != 0) goto B6;
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x8 != 0) goto B7;
+
+    B11:
+        UnresolvedCall();
+    }
+
+    private UniTask SetCellDataForUserResource()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+
+    B6:
+        UnresolvedCall();
+    }
+
+    private UniTask SetCellDataInternal(Action<ListViewItem, int> onCreateCell, int itemCount)
+    {
+        // Async MoveNext: 1812 bytes, 107 blocks, 44 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.UI.ListView.CreateViewItem x1
         // Async call: Sekai.UI.ListView.SetContentPosition x1
-        // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1924 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 3, 1832 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
-    B3:
+    B2:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -89,8 +175,8 @@ class PresentRewardDialog
 
     public UniTask Setup(List<UserPresentData> presents)
     {
-        // Async MoveNext: 1064 bytes, 59 blocks, 25 conditional branches.
-        // Generated implementations: 2, 1076 bytes total.
+        // Async MoveNext: 952 bytes, 57 blocks, 24 conditional branches.
+        // Async call: Sekai.PresentRewardDialog.SetCellData x1
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -103,4 +189,21 @@ class PresentRewardDialog
         return Result();
     }
 
+    public UniTask Setup(UserResource[] resources)
+    {
+        // Async MoveNext: 960 bytes, 58 blocks, 24 conditional branches.
+        // Async call: Sekai.PresentRewardDialog.SetCellDataForUserResource x1
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    // Generated implementations without a unique parent method: 4.
 }

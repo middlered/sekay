@@ -2454,6 +2454,7 @@ class CharacterModel
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x8 == 0) goto B23;
@@ -2464,7 +2465,7 @@ class CharacterModel
 
     B5:
         // cmp w22, w9
-        if (ArmCondition.GE) goto B18;
+        if (ArmCondition.GE) goto B28;
         if (x0 == 0) goto B23;
         _ = UnityEngine.Renderer.sharedMaterials;
         if (x0 == 0) goto B23;
@@ -2472,9 +2473,9 @@ class CharacterModel
         if (ArmCondition.LT) goto B4;
         goto B11;
 
-    B10:
+    B26:
         UnityEngine.Material.SetFloat(/* … */);
-        // cmp x26, x8
+        // cmp x27, x8
         if (ArmCondition.GE) goto B4;
 
     B11:
@@ -2482,16 +2483,27 @@ class CharacterModel
         if (ArmCondition.GE) goto B15;
         if (x21 == 0) goto B23;
         UnityEngine.Material.EnableKeyword(/* … */);
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
-        goto B10;
+        goto B26;
 
     B15:
         if (x21 == 0) goto B23;
         UnityEngine.Material.DisableKeyword(/* … */);
-        // cmp x26, x8
+        // cmp x27, x8
         if (ArmCondition.LT) goto B11;
         goto B4;
+
+    B28:
+        if (w8 == 0) goto B31;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B18;
+        goto B22;
+
+    B31:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B22;
 
     B18:
         if (x8 == 0) goto B23;
@@ -2935,9 +2947,13 @@ class CharacterModel
 
     public void UpdateMeshView(CharacterMeshOffClip.MeshOffState meshOffState)
     {
+        if ((w8 & (1UL << 0)) != 0) goto B43;
+        UnresolvedCall();
+
+    B43:
         if (x8 == 0) goto B31;
         if (x21 == 0) goto B30;
-        // cmp w9, w1
+        // cmp w9, w19
         if (ArmCondition.EQ) goto B30;
         // cmp w19, #1
         if (ArmCondition.LE) goto B36;
@@ -2948,7 +2964,7 @@ class CharacterModel
         // cmp w19, #4
         if (ArmCondition.NE) goto B29;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B14;
+        if (ArmCondition.LT) goto B47;
 
     B7:
         if (x8 == 0) goto B31;
@@ -2956,7 +2972,7 @@ class CharacterModel
         UnityEngine.Renderer.set_enabled(/* … */);
         // cmp w22, w8
         if (ArmCondition.LT) goto B7;
-        goto B14;
+        goto B47;
 
     B36:
         if (w19 == 0) goto B21;
@@ -2965,7 +2981,8 @@ class CharacterModel
         if (x8 == 0) goto B31;
         if (x0 == 0) goto B31;
         UnityEngine.Renderer.set_enabled(/* … */);
-        goto B26;
+        if (w9 != 0) goto B54;
+        goto B52;
 
     B16:
         if (x8 != 0) goto B12;
@@ -2978,13 +2995,24 @@ class CharacterModel
         if (x0 == 0) goto B31;
         UnityEngine.Renderer.set_enabled(/* … */);
 
+    B47:
+        if (w8 == 0) goto B50;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B14;
+        goto B29;
+
+    B50:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B29;
+
     B14:
         if (x0 == 0) goto B31;
         goto B28;
 
     B21:
         // cmp w8, #1
-        if (ArmCondition.LT) goto B26;
+        if (ArmCondition.LT) goto B51;
 
     B23:
         if (x8 == 0) goto B31;
@@ -2993,7 +3021,17 @@ class CharacterModel
         // cmp w22, w8
         if (ArmCondition.LT) goto B23;
 
-    B26:
+    B51:
+        if (w8 != 0) goto B53;
+
+    B52:
+        UnresolvedCall();
+
+    B53:
+
+    B54:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B29;
         if (x0 == 0) goto B31;
 
     B28:
@@ -3010,10 +3048,14 @@ class CharacterModel
 
     public void UpdateMeshView(bool isVisible)
     {
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
         if (x8 == 0) goto B10;
         if (x21 == 0) goto B9;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B7;
+        if (ArmCondition.LT) goto B15;
 
     B4:
         if (x8 == 0) goto B10;
@@ -3022,9 +3064,19 @@ class CharacterModel
         // cmp w22, w8
         if (ArmCondition.LT) goto B4;
 
+    B15:
+        if (w8 == 0) goto B17;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B9;
+
     B7:
         if (x0 == 0) goto B10;
         TailCall(Sekai.Core.CharacterShadowController.SetDrawEnable);
+
+    B17:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B7;
 
     B9:
         return;

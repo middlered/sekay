@@ -3,9 +3,14 @@ namespace Sekai.Live;
 
 class FrictionHideLongNote
 {
+    public FrictionHideLongNote()
+    {
+        TailCall(Sekai.Live.FrictionLongNote..ctor);
+    }
+
     public FrictionHideLongNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, NoteType type, LiveBundleBuildData bundleBuildData, float speedRatio, NoteLineType lineType = (NoteLineType)0)
     {
-        CallConstructor<Live.LongNote>(/* … */);
+        CallConstructor<Live.FrictionLongNote>(/* … */);
         return Result();
     }
 
@@ -276,13 +281,15 @@ class FrictionHideLongNote
 
     protected override void set_State(NoteState value)
     {
-        // cmp w1, #1
-        if (ArmCondition.EQ) goto B3;
         // cmp w1, #6
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B8;
+        // cmp w8, #2
+        // cmp w10, #5
         TailJumpIndirect(x2);
 
-    B3:
+    B8:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B4;
         TailJumpIndirect(x2);
 
     B4:

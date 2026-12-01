@@ -84,7 +84,7 @@ class ScreenLayerEventStorySelect
     B2:
         CallIndirect(x9);
         if (x8 == 0) goto B18;
-        if (w8 == 0) goto B20;
+        if (w8 == 0) goto B21;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B18;
@@ -109,7 +109,7 @@ class ScreenLayerEventStorySelect
         if (x0 == 0) goto B18;
         TailCall(Sekai.ChapterStoryListView.CreateStoryList);
 
-    B20:
+    B21:
         UnresolvedCall();
         CallConstructor<GetSuiteUserAPI>(/* … */);
         _ = APIExecutor.Instance;

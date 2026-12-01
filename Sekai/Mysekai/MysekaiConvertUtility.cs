@@ -443,7 +443,7 @@ class MysekaiConvertUtility
     public static IEnumerable<MysekaiConvertBlueprintItemModel> CreateMysekaiConvertBlueprintItemModels(MasterMysekaiConvertItem masterMysekaiConvertItem)
     {
         // Generated implementations: 1, 132 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B68;
+        if ((w8 & (1UL << 0)) != 0) goto B69;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -458,9 +458,9 @@ class MysekaiConvertUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B68:
+    B69:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiConvertUtility.<>c__DisplayClass14_0>(/* … */);
         if (x19 == 0) goto B31;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -901,7 +901,7 @@ class MysekaiConvertUtility
     public static IEnumerable<MysekaiConvertRecordItemModel> CreateMysekaiConvertRecordItemModels(MasterMysekaiConvertItem masterMysekaiConvertItem)
     {
         // Generated implementations: 2, 156 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B68;
+        if ((w8 & (1UL << 0)) != 0) goto B69;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -920,9 +920,9 @@ class MysekaiConvertUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B68:
+    B69:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiConvertUtility.<>c__DisplayClass15_0>(/* … */);
         if (x19 == 0) goto B33;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1089,7 +1089,7 @@ class MysekaiConvertUtility
     public static MysekaiConvertRandomBlueprintSelectCellData[] CreateRandomBlueprintSelectCellDataList(Action<int> onSelected)
     {
         // Generated implementations: 1, 116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1097,9 +1097,9 @@ class MysekaiConvertUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiConvertUtility.<>c__DisplayClass18_0>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1121,7 +1121,7 @@ class MysekaiConvertUtility
     public static MysekaiConvertRandomRecordSelectCellData[] CreateRandomRecordSelectCellDataList(Action<int> onSelected)
     {
         // Generated implementations: 2, 140 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1132,9 +1132,9 @@ class MysekaiConvertUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiConvertUtility.<>c__DisplayClass19_0>(/* … */);
         if (x19 == 0) goto B10;
         UnresolvedCall();
         Mysekai.MysekaiConvertUtility.GetValidMusicRecordCategories(/* … */);
@@ -1264,7 +1264,7 @@ class MysekaiConvertUtility
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B46;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiConvertUtility.<>c__DisplayClass21_0>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;

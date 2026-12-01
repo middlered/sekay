@@ -5,7 +5,7 @@ class FinalState
 {
     public FinalState()
     {
-        TailCall(Sekai.Core.VirtualLive.StateBase..ctor);
+        TailCall(System.Object..ctor);
     }
 
     public void Execute(long timeMs)
@@ -179,16 +179,21 @@ class FinalState
 
     public override void PreLoad(int index, LivePerformanceManager manager)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B12:
-        Core.VirtualLive.StateBase.PreLoad(/* … */);
-        if (w8 != 0) goto B13;
+    B16:
+        UnresolvedCall();
+        if (x20 == 0) goto B19;
+        UnresolvedCall();
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B13:
+    B18:
         return;
+
+    B19:
+        UnresolvedCall();
     }
 
     public void Resume(long timeMs)

@@ -5,7 +5,7 @@ class ScreenLayerAreaShop
 {
     public ScreenLayerAreaShop()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.ScreenLayer..ctor);
     }
 
     protected void CloseContent()
@@ -154,7 +154,7 @@ class ScreenLayerAreaShop
     B9:
         if (x0 == 0) goto B5;
         UnityEngine.Transform.set_position(/* … */);
-        return;
+        TailCall(Sekai.ScreenLayer.ScreenBootDone);
 
     B5:
         UnresolvedCall();
@@ -467,7 +467,7 @@ class ScreenLayerAreaShop
 
     public override void OnWillExit()
     {
-        return;
+        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
     }
 
     private void RefreshItemList()

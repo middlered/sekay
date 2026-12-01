@@ -97,18 +97,17 @@ class LiveNotesPreview
 
     B4:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B6;
+        if (w0 == 0) goto B26;
         UnityEngine.Shader.Find(/* … */);
         UnresolvedCall();
         CallConstructor<UnityEngine.Material>(/* … */);
         UnresolvedCall();
 
-    B6:
+    B26:
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B24;
         if (x0 == 0) goto B24;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
+        PreviewNormalNote.set_Alpha(/* … */);
         if (x0 == 0) goto B24;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B24;
@@ -196,15 +195,14 @@ class LiveNotesPreview
         if (ArmCondition.LT) goto B29;
 
     B15:
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
-    B17:
+    B39:
         Live.LiveConfig.GetNoteDisplayOffsetTime(/* … */);
-        // fcmp s1, #0.0
-        if (x8 == 0) goto B35;
         if (x0 == 0) goto B35;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
+        // fcmp s0, #0.0
+        PreviewNormalNote.set_Alpha(/* … */);
         if (w8 != 0) goto B21;
         UnresolvedCall();
 
@@ -225,15 +223,14 @@ class LiveNotesPreview
         if (x20 == 0) goto B35;
         UnityEngine.Transform.set_localScale(/* … */);
         // fcmp s9, s0
-        if (ArmCondition.GE) goto B30;
+        if (ArmCondition.GE) goto B18;
 
     B29:
         return;
 
-    B30:
-        if (x8 == 0) goto B35;
+    B18:
         if (x0 == 0) goto B35;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
+        PreviewNormalNote.set_Alpha(/* … */);
         if (x0 == 0) goto B35;
         _ = UnityEngine.Transform.localPosition;
         if (x19 == 0) goto B35;

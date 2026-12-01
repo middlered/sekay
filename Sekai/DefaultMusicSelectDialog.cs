@@ -5,7 +5,7 @@ class DefaultMusicSelectDialog
 {
     public DefaultMusicSelectDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.Common1ButtonDialog..ctor);
     }
 
     public override void Close()
@@ -61,13 +61,13 @@ class DefaultMusicSelectDialog
 
     public override void Open()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
-        DialogBase.Open(/* … */);
+    B13:
+        Common1ButtonDialog.Open(/* … */);
         if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);

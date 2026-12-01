@@ -296,13 +296,14 @@ class NotesViewManager
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         UnresolvedCall();
+        if (x8 == 0) goto B54;
         UnresolvedCall();
-        if (w9 != 0) goto B59;
+        if (w8 != 0) goto B65;
         UnresolvedCall();
 
-    B59:
+    B65:
         System.Type.GetTypeFromHandle(/* … */);
-        if (x21 == 0) goto B54;
+        if (x22 == 0) goto B54;
         if (x0 == 0) goto B23;
         UnresolvedCall();
         if (x0 == 0) goto B56;
@@ -312,7 +313,7 @@ class NotesViewManager
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<UnityEngine.GameObject>(/* … */);
-        if (x22 == 0) goto B54;
+        if (x23 == 0) goto B54;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B54;
@@ -320,15 +321,15 @@ class NotesViewManager
         if (x0 == 0) goto B54;
         UnityEngine.Transform.SetParent(/* … */);
         if (x8 == 0) goto B54;
-        if (w8 != 0) goto B30;
+        if (w8 != 0) goto B68;
         UnresolvedCall();
 
-    B30:
-        if (x21 == 0) goto B54;
+    B68:
+        if (x22 == 0) goto B54;
         NoteLineView.Setup(/* … */);
         UnresolvedCall();
         System.Type.GetTypeFromHandle(/* … */);
-        if (x21 == 0) goto B54;
+        if (x22 == 0) goto B54;
         if (x0 == 0) goto B34;
         UnresolvedCall();
         if (x0 == 0) goto B56;
@@ -338,7 +339,7 @@ class NotesViewManager
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<UnityEngine.GameObject>(/* … */);
-        if (x22 == 0) goto B54;
+        if (x23 == 0) goto B54;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B54;
@@ -351,10 +352,10 @@ class NotesViewManager
         // cmp w8, #1
         if (ArmCondition.NE) goto B52;
         UnresolvedCall();
-        if (w8 != 0) goto B43;
+        if (w9 != 0) goto B73;
         UnresolvedCall();
 
-    B43:
+    B73:
         System.Type.GetTypeFromHandle(/* … */);
         if (x20 == 0) goto B54;
         if (x0 == 0) goto B46;

@@ -10,33 +10,13 @@ class MysekaiBGMSelectListViewBase<__Il2CppFullySharedGenericType>
 
     public void ClearData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
-
-    B4:
-        if ((w8 & (1UL << 0)) != 0) goto B6;
-
-    B5:
-        UnresolvedCall();
-
-    B6:
-        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Sekai.Mysekai.MysekaiBGMSelectListViewBase<__Il2CppFullySharedGenericType>.UpdateData);
-
-    B7:
-        UnresolvedCall();
-        if (w8 != 0) goto B4;
-
-    B8:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        goto B6;
     }
 
     public void FocusToCenter()
@@ -63,7 +43,7 @@ class MysekaiBGMSelectListViewBase<__Il2CppFullySharedGenericType>
         if (x22 == 0) goto B12;
 
     B7:
-        if (x21 != 0) goto B22;
+        if (x21 != 0) goto B31;
         goto B30;
 
     B9:
@@ -105,7 +85,7 @@ class MysekaiBGMSelectListViewBase<__Il2CppFullySharedGenericType>
         UnresolvedCall();
         if (x21 == 0) goto B30;
 
-    B22:
+    B31:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
         // cmn w0, #1
         if (ArmCondition.EQ) goto B25;

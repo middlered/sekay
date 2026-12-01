@@ -746,6 +746,31 @@ class MusicSelectSingleListCell
         UnresolvedCall();
     }
 
+    private MusicClearStatus GetClearStatusWithCustomScore(MusicDifficulty difficulty)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B4;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        // cmp w8, #0
+        // ccmp x0, #0, #4, ne
+        if (ArmCondition.NE) goto B6;
+
+    B4:
+        if (x0 == 0) goto B7;
+        MusicViewDataBase.GetClearStatus(/* … */);
+        return Result();
+
+    B6:
+        ApiData.UserCustomMusicScorePublishedResponse.GetClearStatus(/* … */);
+        return Result();
+
+    B7:
+        UnresolvedCall();
+    }
+
     public virtual void Initialize()
     {
         TailCall(Sekai.UI.MusicSelectSingleListCell.ChangeNotHighlightedDisplay);
@@ -932,15 +957,16 @@ class MusicSelectSingleListCell
         UnresolvedCall();
     }
 
-    public virtual void Setup(MusicViewDataBase data, MusicDifficulty difficultyType)
+    public virtual void Setup(MusicViewDataBase data, MusicDifficulty difficultyType, Dictionary<MusicDifficulty, UserCustomMusicScorePublishedResponse> selectedCustomScores)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B189;
+        if ((w8 & (1UL << 0)) != 0) goto B197;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B189:
+    B197:
+        UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B80;
         if (x8 == 0) goto B14;
@@ -980,59 +1006,134 @@ class MusicSelectSingleListCell
         UI.MusicSelectSingleListCell.UpdatePlayLv(/* … */);
         if (x0 == 0) goto B86;
         MusicViewDataBase.ExistsDifficulty(/* … */);
-        if (x0 == 0) goto B87;
+        if ((w8 & (1UL << 0)) != 0) goto B200;
+        UnresolvedCall();
+
+    B200:
+        if (x0 == 0) goto B203;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        // cmp x0, #0
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B203;
+        ApiData.UserCustomMusicScorePublishedResponse.GetClearStatus(/* … */);
+        goto B205;
+
+    B203:
+        if (x0 == 0) goto B107;
         MusicViewDataBase.GetClearStatus(/* … */);
+
+    B205:
+        UI.MusicSelectSingleListCell.SetClearStatusImage(/* … */);
+        if (x0 == 0) goto B87;
+        MusicViewDataBase.ExistsDifficulty(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B208;
+        UnresolvedCall();
+
+    B208:
+        if (x0 == 0) goto B211;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        // cmp x0, #0
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B211;
+        ApiData.UserCustomMusicScorePublishedResponse.GetClearStatus(/* … */);
+        goto B213;
+
+    B211:
+        if (x0 == 0) goto B108;
+        MusicViewDataBase.GetClearStatus(/* … */);
+
+    B213:
         UI.MusicSelectSingleListCell.SetClearStatusImage(/* … */);
         if (x0 == 0) goto B88;
         MusicViewDataBase.ExistsDifficulty(/* … */);
-        if (x0 == 0) goto B89;
+        if ((w8 & (1UL << 0)) != 0) goto B216;
+        UnresolvedCall();
+
+    B216:
+        if (x0 == 0) goto B219;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        // cmp x0, #0
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B219;
+        ApiData.UserCustomMusicScorePublishedResponse.GetClearStatus(/* … */);
+        goto B221;
+
+    B219:
+        if (x0 == 0) goto B109;
         MusicViewDataBase.GetClearStatus(/* … */);
+
+    B221:
+        UI.MusicSelectSingleListCell.SetClearStatusImage(/* … */);
+        if (x0 == 0) goto B89;
+        MusicViewDataBase.ExistsDifficulty(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B224;
+        UnresolvedCall();
+
+    B224:
+        if (x0 == 0) goto B227;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        // cmp x0, #0
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B227;
+        ApiData.UserCustomMusicScorePublishedResponse.GetClearStatus(/* … */);
+        goto B229;
+
+    B227:
+        if (x0 == 0) goto B110;
+        MusicViewDataBase.GetClearStatus(/* … */);
+
+    B229:
         UI.MusicSelectSingleListCell.SetClearStatusImage(/* … */);
         if (x0 == 0) goto B90;
         MusicViewDataBase.ExistsDifficulty(/* … */);
-        if (x0 == 0) goto B91;
+        if ((w8 & (1UL << 0)) != 0) goto B232;
+        UnresolvedCall();
+
+    B232:
+        if (x0 == 0) goto B235;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        // cmp x0, #0
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B235;
+        ApiData.UserCustomMusicScorePublishedResponse.GetClearStatus(/* … */);
+        goto B237;
+
+    B235:
+        if (x0 == 0) goto B111;
         MusicViewDataBase.GetClearStatus(/* … */);
+
+    B237:
         UI.MusicSelectSingleListCell.SetClearStatusImage(/* … */);
-        if (x0 == 0) goto B92;
-        MusicViewDataBase.ExistsDifficulty(/* … */);
-        if (x0 == 0) goto B93;
-        MusicViewDataBase.GetClearStatus(/* … */);
-        UI.MusicSelectSingleListCell.SetClearStatusImage(/* … */);
-        if (x0 == 0) goto B94;
-        MusicViewDataBase.ExistsDifficulty(/* … */);
-        if (x0 == 0) goto B95;
-        MusicViewDataBase.GetClearStatus(/* … */);
-        UI.MusicSelectSingleListCell.SetClearStatusImage(/* … */);
-        if (x8 == 0) goto B96;
+        if (x8 == 0) goto B91;
         if (w8 != 0) goto B49;
         UnresolvedCall();
 
     B49:
         MusicUtility.HasMusicCategoryOf(/* … */);
-        if (x8 == 0) goto B97;
+        if (x8 == 0) goto B92;
         MusicUtility.HasMusicCategoryOf(/* … */);
-        if (x8 == 0) goto B98;
+        if (x8 == 0) goto B93;
         MusicUtility.HasMusicCategoryOf(/* … */);
+        if (x0 == 0) goto B94;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B95;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B96;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B97;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B98;
+        _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B99;
-        _ = UnityEngine.Component.gameObject;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B100;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B101;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B102;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B103;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B104;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B105;
         MusicViewDataBase.IsReleased(/* … */);
-        if (x0 == 0) goto B106;
+        if (x0 == 0) goto B101;
         _ = UnityEngine.GameObject.gameObject;
-        if (x0 == 0) goto B107;
+        if (x0 == 0) goto B102;
         // cmp w8, #0
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x20 == 0) goto B108;
+        if (x20 == 0) goto B103;
         // cmp w8, #1
         if (ArmCondition.LT) goto B65;
 
@@ -1044,14 +1145,16 @@ class MusicSelectSingleListCell
         if (ArmCondition.LT) goto B63;
 
     B65:
-        if (x0 == 0) goto B109;
+        if (x0 == 0) goto B104;
         UnityEngine.GameObject.SetActive(/* … */);
         UI.MusicSelectSingleListCell.UpdateTextColor(/* … */);
-        if (x0 == 0) goto B110;
+        if (x0 == 0) goto B105;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B111;
+        if (x0 == 0) goto B106;
         UnityEngine.GameObject.SetActive(/* … */);
-        goto B194;
+
+    B239:
+        return;
 
     B14:
         if (x8 == 0) goto B69;
@@ -1074,14 +1177,12 @@ class MusicSelectSingleListCell
         UnresolvedCall();
 
     B75:
-        if (w8 != 0) goto B77;
+        if (w8 != 0) goto B240;
         UnresolvedCall();
 
-    B77:
+    B240:
         CP.LogUtility.LogError(/* … */);
-
-    B194:
-        return;
+        goto B239;
 
     B79:
         UnresolvedCall();
@@ -1293,10 +1394,6 @@ class MusicSelectSingleListCell
         goto B180;
         goto B180;
         goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
-        goto B180;
 
     B180:
         // cmp w1, #1
@@ -1307,11 +1404,12 @@ class MusicSelectSingleListCell
         if (w0 == 0) goto B185;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B195;
+        if (w8 != 0) goto B241;
         UnresolvedCall();
 
-    B195:
-        TailCall(CP.LogUtility.LogException);
+    B241:
+        CP.LogUtility.LogException(/* … */);
+        return;
 
     B185:
         UnresolvedCall();

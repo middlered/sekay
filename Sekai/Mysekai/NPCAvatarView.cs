@@ -57,14 +57,14 @@ class NPCAvatarView
 
     private UniTask Blink()
     {
-        // Async MoveNext: 5036 bytes, 349 blocks, 141 conditional branches.
+        // Async MoveNext: 5124 bytes, 363 blocks, 148 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x6
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Mysekai.NPCAvatarView.ChangeEyeTexture x6
-        // Async call: Sekai.Mysekai.NPCAvatarView.get__ct x7
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x1
+        // Async call: System.Threading.CancellationTokenSource.get_Token x7
         // Async call: UnityEngine.Random.Range x7
-        // Generated implementations: 2, 5048 bytes total.
+        // Generated implementations: 2, 5136 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -394,20 +394,21 @@ class NPCAvatarView
 
     public UniTask ChangeAnimationAsync(int unitId, string animationName, bool hasExitTime, Action onEndCallback, float animationSpeed = 1, bool playEndMotion = true, float animationBlendTime = 0.5)
     {
-        // Async MoveNext: 3432 bytes, 213 blocks, 88 conditional branches.
-        // Async call: Sekai.Mysekai.NPCAvatarView.IsCurrentPlayingAnimationSameAs x1
+        // Async MoveNext: 3504 bytes, 217 blocks, 90 conditional branches.
+        // Async call: Sekai.Mysekai.MysekaiUtility.GetOriginAnimationName x1
         // Async call: Sekai.Mysekai.NPCAvatarView.PlayOneShotAnimationAsync x1
         // Async call: Sekai.Mysekai.NPCAvatarView.PlaySuffixAnimationAsync x2
         // Async call: Sekai.Mysekai.NPCAvatarView.TryPlayPrevEndAnimationAsync x1
         // Async call: System.String.EndsWith x1
-        // Async call: System.String.IsNullOrEmpty x1
+        // Async call: System.String.IsNullOrEmpty x2
+        // Async call: System.String.op_Equality x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.Cancel x1
         // Async call: System.Threading.CancellationTokenSource.Dispose x1
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 3444 bytes total.
+        // Generated implementations: 2, 3516 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -423,7 +424,7 @@ class NPCAvatarView
 
     public UniTask ChangeAnimationWithSuffixAsync(int unitId, string originalAnimationName, bool hasExitTime, NPCAvatarMotioSuffixType type, Action onEndCallback, float animationSpeed = 1, bool playEndMotion = true, float animationBlendTime = 0.5)
     {
-        // Async MoveNext: 3936 bytes, 249 blocks, 105 conditional branches.
+        // Async MoveNext: 3916 bytes, 249 blocks, 105 conditional branches.
         // Async call: Sekai.Mysekai.NPCAvatarView.PlaySuffixAnimationAsync x4
         // Async call: Sekai.Mysekai.NPCAvatarView.TryPlayPrevEndAnimationAsync x1
         // Async call: System.String.IsNullOrEmpty x1
@@ -432,7 +433,7 @@ class NPCAvatarView
         // Async call: System.Threading.CancellationTokenSource.Dispose x1
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x5
-        // Generated implementations: 2, 3948 bytes total.
+        // Generated implementations: 2, 3928 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -589,12 +590,12 @@ class NPCAvatarView
 
     public UniTask ChangeMaterialBrightnessAsync(float startBrightness, float endBrightness, float duration, CancellationToken ct)
     {
-        // Async MoveNext: 844 bytes, 48 blocks, 17 conditional branches.
+        // Async MoveNext: 840 bytes, 48 blocks, 17 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Mysekai.NPCAvatarView.UpdateMaterialBrightness x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Time.get_time x3
-        // Generated implementations: 2, 856 bytes total.
+        // Generated implementations: 2, 852 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -656,12 +657,12 @@ class NPCAvatarView
 
     private UniTask ChangeMouthTextureRandomTime(int index, int rangeS, int rangeE)
     {
-        // Async MoveNext: 1004 bytes, 62 blocks, 25 conditional branches.
+        // Async MoveNext: 1012 bytes, 64 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.Mysekai.NPCAvatarView.ChangeMouthTexture x1
-        // Async call: Sekai.Mysekai.NPCAvatarView.get__ct x1
+        // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Random.Range x1
-        // Generated implementations: 2, 1016 bytes total.
+        // Generated implementations: 2, 1024 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -752,11 +753,13 @@ class NPCAvatarView
 
     public UniTask DOLocalRotateAsync(Vector3 endValue, float duration, RotateMode mode, CancellationToken token)
     {
-        // Async MoveNext: 604 bytes, 31 blocks, 11 conditional branches.
-        // Async call: Sekai.Mysekai.NPCAvatarView.DOLocalRotate x1
+        // Async MoveNext: 680 bytes, 34 blocks, 13 conditional branches.
+        // Async call: DG.Tweening.ShortcutExtensions.DOLocalRotate x1
+        // Async call: DG.Tweening.TweenExtensions.Kill x1
         // Async call: Sekai.TweenAwaiter.GetAwaiter x1
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
-        // Generated implementations: 2, 616 bytes total.
+        // Async call: UnityEngine.Component.get_transform x1
+        // Generated implementations: 2, 692 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -950,7 +953,7 @@ class NPCAvatarView
 
     public UniTask DoLookAtAsync(Vector3 towards, float duration, CancellationToken token, Ease ease = (Ease)1, Nullable<Vector3> up)
     {
-        // Async MoveNext: 612 bytes, 31 blocks, 11 conditional branches.
+        // Async MoveNext: 608 bytes, 31 blocks, 11 conditional branches.
         // Async call: Sekai.Mysekai.NPCAvatarView.DoLookAt x1
         // Async call: Sekai.TweenAwaiter.GetAwaiter x1
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
@@ -968,7 +971,7 @@ class NPCAvatarView
 
     public UniTask DoLookAtAsync(Vector3 towards, float duration, Ease ease = (Ease)1, Nullable<Vector3> up)
     {
-        // Async MoveNext: 612 bytes, 31 blocks, 11 conditional branches.
+        // Async MoveNext: 608 bytes, 31 blocks, 11 conditional branches.
         // Async call: Sekai.Mysekai.NPCAvatarView.DoLookAt x1
         // Async call: Sekai.TweenAwaiter.GetAwaiter x1
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
@@ -1746,16 +1749,17 @@ class NPCAvatarView
 
     private UniTask LipSync()
     {
-        // Async MoveNext: 5052 bytes, 347 blocks, 141 conditional branches.
+        // Async MoveNext: 5356 bytes, 359 blocks, 148 conditional branches.
         // Async call: CriWare.CriAtomExOutputAnalyzer.GetRms x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x2
         // Async call: Sekai.Mysekai.NPCAvatarView.ChangeMouthTexture x4
-        // Async call: Sekai.Mysekai.NPCAvatarView.ChangeMouthTextureRandomTime x4
-        // Async call: Sekai.Mysekai.NPCAvatarView.get__ct x4
+        // Async call: Sekai.Mysekai.NPCAvatarView.ChangeMouthTextureRandomTime x2
+        // Async call: Sekai.Mysekai.NPCAvatarView.get__ct x1
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x1
+        // Async call: System.Threading.CancellationTokenSource.get_Token x3
         // Async call: UnityEngine.Random.Range x2
-        // Generated implementations: 2, 5064 bytes total.
+        // Generated implementations: 2, 5368 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1902,7 +1906,7 @@ class NPCAvatarView
     private List<MovePositionData> OrderByStartDistance(IList<MovePositionData> positionDataList)
     {
         // Generated implementations: 1, 176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1913,9 +1917,9 @@ class NPCAvatarView
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCAvatarView.<>c__DisplayClass120_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
         System.Linq.Enumerable.First<__Il2CppFullySharedGenericType>(/* … */);
@@ -1937,16 +1941,15 @@ class NPCAvatarView
 
     public UniTask PlayAnimationAsync(string animationName, Action onEndCallback, float animationSpeed = 1, float animationBlendTime = 0.5, CancellationToken ct)
     {
-        // Async MoveNext: 1904 bytes, 113 blocks, 47 conditional branches.
+        // Async MoveNext: 1960 bytes, 117 blocks, 49 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.Mysekai.NPCAvatarView.CrossFadeAnimation x1
-        // Async call: Sekai.Mysekai.NPCAvatarView.FindAnimationClip x1
-        // Async call: Sekai.Mysekai.NPCAvatarView.get__ct x1
+        // Async call: System.Collections.Generic.CollectionExtensions.GetValueOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
-        // Async call: System.Threading.CancellationTokenSource.get_Token x1
+        // Async call: System.Threading.CancellationTokenSource.get_Token x2
         // Async call: UnityEngine.AnimationClip.get_length x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1916 bytes total.
+        // Generated implementations: 2, 1972 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1963,16 +1966,16 @@ class NPCAvatarView
 
     private UniTask PlayOneShotAnimationAsync(string animationName, float crossFadeTime, CancellationToken ct, Action onEndCallback, float animationSpeed = 1)
     {
-        // Async MoveNext: 1276 bytes, 77 blocks, 30 conditional branches.
+        // Async MoveNext: 1320 bytes, 79 blocks, 31 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.Mysekai.NPCAvatarView.CrossFadeAnimation x1
-        // Async call: Sekai.Mysekai.NPCAvatarView.FindAnimationClip x1
+        // Async call: System.Collections.Generic.CollectionExtensions.GetValueOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.String.Concat x1
         // Async call: System.TimeSpan.FromSeconds x1
         // Async call: UnityEngine.AnimationClip.get_length x1
         // Async call: UnityEngine.Debug.LogError x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1288 bytes total.
+        // Generated implementations: 2, 1332 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1989,17 +1992,17 @@ class NPCAvatarView
 
     private UniTask PlaySuffixAnimationAsync(string animationName, string suffix, float crossFadeTime, CancellationToken ct, Action onEndCallback, float animationSpeed = 1)
     {
-        // Async MoveNext: 1384 bytes, 85 blocks, 33 conditional branches.
+        // Async MoveNext: 1424 bytes, 87 blocks, 34 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.Mysekai.NPCAvatarView.CrossFadeAnimation x1
-        // Async call: Sekai.Mysekai.NPCAvatarView.FindAnimationClip x1
+        // Async call: System.Collections.Generic.CollectionExtensions.GetValueOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.String.Concat x2
         // Async call: System.String.op_Equality x1
         // Async call: System.TimeSpan.FromSeconds x1
         // Async call: UnityEngine.AnimationClip.get_length x1
         // Async call: UnityEngine.Debug.LogError x1
         // Async call: UnityEngine.Object.op_Equality x2
-        // Generated implementations: 2, 1396 bytes total.
+        // Generated implementations: 2, 1436 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -3193,18 +3196,18 @@ class NPCAvatarView
 
     private UniTask<bool> TryPlayPrevEndAnimationAsync(bool hasExitTime, CancellationToken ct, float animationBlendTime)
     {
-        // Async MoveNext: 1616 bytes, 94 blocks, 36 conditional branches.
+        // Async MoveNext: 1624 bytes, 96 blocks, 37 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.Mysekai.NPCAvatarView.PlaySuffixAnimationAsync x1
-        // Async call: Sekai.Mysekai.NPCAvatarView.get__ct x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.String.Concat x2
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
+        // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Animator.get_runtimeAnimatorController x1
         // Async call: UnityEngine.RuntimeAnimatorController.get_animationClips x1
-        // Generated implementations: 3, 1812 bytes total.
+        // Generated implementations: 3, 1820 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

@@ -3,6 +3,16 @@ namespace Sekai.Extensions;
 
 class GraphicExtensions
 {
+    public static void SetColorKeepAlpha(Graphic graphic, Color color)
+    {
+        if (x0 == 0) goto B2;
+        CallIndirect(x9);
+        TailJumpIndirect(x2);
+
+    B2:
+        UnresolvedCall();
+    }
+
     public static void SetOpacity(Graphic graphic, float alpha)
     {
         if (x0 == 0) goto B2;
@@ -13,7 +23,7 @@ class GraphicExtensions
         UnresolvedCall();
     }
 
-    public static void ShowDisable<T>(T self, bool isOn, bool rebuildIfExists = false)
+    public static void ShowDisable<T>(T self, bool isOn, bool rebuildIfExists = false, bool forceEnable = false)
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -30,10 +40,10 @@ class GraphicExtensions
         if (w8 == 0) goto B10;
 
     B6:
-        if ((w9 & (1UL << 0)) == 0) goto B11;
+        if ((w9 & (1UL << 0)) == 0) goto B57;
 
-    B7:
-        if (x24 != 0) goto B22;
+    B56:
+        if (x25 != 0) goto B58;
         goto B12;
 
     B9:
@@ -42,11 +52,11 @@ class GraphicExtensions
 
     B10:
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) != 0) goto B7;
+        if ((w9 & (1UL << 0)) != 0) goto B56;
 
-    B11:
+    B57:
         UnresolvedCall();
-        if (x24 != 0) goto B22;
+        if (x25 != 0) goto B58;
 
     B12:
         if ((w8 & (1UL << 0)) == 0) goto B45;
@@ -74,11 +84,33 @@ class GraphicExtensions
     B21:
         UnresolvedCall();
 
-    B22:
+    B58:
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B49;
+        // cmp w8, #2
+        if (ArmCondition.LT) goto B66;
+        goto B62;
+
+    B61:
+        UnityEngine.Object.Destroy(/* … */);
+        // cmp w27, w8
+        if (ArmCondition.GE) goto B66;
+
+    B62:
+        // cmp w27, w8
+        if (ArmCondition.HS) goto B75;
+        if (x0 == 0) goto B49;
+        _ = UnityEngine.Component.gameObject;
+        if (w9 != 0) goto B61;
+        UnresolvedCall();
+        goto B61;
+
+    B66:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B25;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B26;
+        if (w0 != 0) goto B67;
         goto B31;
 
     B25:
@@ -86,9 +118,9 @@ class GraphicExtensions
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B31;
 
-    B26:
-        if (w22 == 0) goto B31;
-        if (x23 == 0) goto B49;
+    B67:
+        if (w23 == 0) goto B31;
+        if (x24 == 0) goto B49;
         _ = UnityEngine.Component.gameObject;
         if (w9 != 0) goto B52;
         UnresolvedCall();
@@ -99,18 +131,22 @@ class GraphicExtensions
     B31:
         if (w8 == 0) goto B41;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B42;
+        if (w0 == 0) goto B73;
 
     B33:
         UnresolvedCall();
         CallConstructor<UnityEngine.GameObject>(/* … */);
         Extensions.ComponentExtensions.CopyTo<object>(/* … */);
-        if (w8 != 0) goto B35;
+        if (w8 != 0) goto B69;
         UnresolvedCall();
 
-    B35:
-        if (x23 == 0) goto B49;
+    B69:
+        if (x24 == 0) goto B49;
         CallIndirect(x9);
+        if (w21 == 0) goto B72;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+
+    B72:
         _ = UnityEngine.UI.Graphic.rectTransform;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B49;
@@ -130,8 +166,8 @@ class GraphicExtensions
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B33;
 
-    B42:
-        if (x23 == 0) goto B49;
+    B73:
+        if (x24 == 0) goto B49;
 
     B43:
         _ = UnityEngine.Component.gameObject;
@@ -152,6 +188,9 @@ class GraphicExtensions
         goto B17;
 
     B49:
+        UnresolvedCall();
+
+    B75:
         UnresolvedCall();
     }
 

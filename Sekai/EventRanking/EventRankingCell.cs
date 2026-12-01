@@ -132,7 +132,6 @@ class EventRankingCell
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
 
     B2:
         if (x8 == 0) goto B17;

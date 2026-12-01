@@ -5,7 +5,7 @@ class MysekaiBirthdayPartyGatherService
 {
     public MysekaiBirthdayPartyGatherService()
     {
-        TailCall(Sekai.Service.ServiceBase..ctor);
+        TailCall(System.Object..ctor);
     }
 
     private UniTask<UserBirthdayPartyGatherResponse> ExecuteAPI(UserBirthdayPartyGatherRequest request, CancellationToken ct)
@@ -41,11 +41,10 @@ class MysekaiBirthdayPartyGatherService
 
     public UniTask<UserBirthdayPartyGatherResponse> ExecuteGather(MasterBirthdayParty[] birthdayParties, IReadOnlyList<MysekaiDropItemModel> gatherItems, CancellationToken ct)
     {
-        // Async MoveNext: 2260 bytes, 95 blocks, 34 conditional branches.
+        // Async MoveNext: 2256 bytes, 95 blocks, 34 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.ApiData.UserBirthdayPartyGatherRequest..ctor x1
         // Async call: Sekai.Service.MysekaiBirthdayPartyGatherService.ExecuteAPI x1
-        // Async call: Sekai.Service.MysekaiBirthdayPartyGatherService.<>c__DisplayClass2_0..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x6
         // Async call: System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.GroupBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -53,8 +52,9 @@ class MysekaiBirthdayPartyGatherService
         // Async call: System.Linq.Enumerable.ToDictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x2
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
+        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 12, 4144 bytes total.
+        // Generated implementations: 12, 4140 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

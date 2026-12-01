@@ -69,7 +69,7 @@ class SerialCodeCampaignUtility
 
     public static UniTask ShowRewardDialog(MasterSerialCodeCampaignRewardModel[] rewards, string rewardMessageKey, CancellationToken ct)
     {
-        // Async MoveNext: 2120 bytes, 105 blocks, 41 conditional branches.
+        // Async MoveNext: 2124 bytes, 105 blocks, 41 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.UIUtility.ShowRewardDialog x1
         // Async call: System.Action..ctor x1
@@ -80,7 +80,7 @@ class SerialCodeCampaignUtility
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x2
         // Async call: System.Object..ctor x1
-        // Generated implementations: 8, 2360 bytes total.
+        // Generated implementations: 8, 2364 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

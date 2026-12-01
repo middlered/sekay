@@ -103,22 +103,56 @@ class UserResourceFactory
 
     B2:
         // cmp w20, #0x15
-        if (ArmCondition.NE) goto B12;
+        if (ArmCondition.NE) goto B33;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x19 == 0) goto B20;
-        if (x0 == 0) goto B20;
+        if (x19 == 0) goto B23;
+        if (x0 == 0) goto B23;
         MasterDataManager.GetMysekaiBlueprintTermByBlueprintId(/* … */);
         if (x0 == 0) goto B12;
-        if (w8 != 0) goto B24;
-        UnresolvedCall();
+        if (w8 == 0) goto B34;
+        if ((w8 & (1UL << 0)) == 0) goto B35;
 
-    B24:
-        TailCall(Sekai.TimeUtility.IsWithinCurrentTime);
+    B28:
+        if (w8 == 0) goto B36;
+
+    B29:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        System.Int64.Equals(/* … */);
+        if (w0 == 0) goto B32;
+        System.Int64.Equals(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B37;
 
     B12:
         return Result();
 
-    B20:
+    B32:
+        // cmp x19, x20
+        if (ArmCondition.GE) goto B38;
+
+    B33:
+        return Result();
+
+    B34:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+
+    B35:
+        UnresolvedCall();
+        if (w8 != 0) goto B29;
+
+    B36:
+        UnresolvedCall();
+        goto B29;
+
+    B37:
+        // cmp x8, x19
+        return Result();
+
+    B38:
+        // cmp x8, x19
+        return Result();
+
+    B23:
         UnresolvedCall();
     }
 

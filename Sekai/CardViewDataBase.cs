@@ -78,11 +78,11 @@ class CardViewDataBase
         CallConstructor<System.Object>(/* … */);
         if (x8 == 0) goto B11;
         CardViewDataBase.SetupCardIdData(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B5:
-        if (x8 == 0) goto B11;
+    B14:
+        if (x21 == 0) goto B11;
         System.String.op_Equality(/* … */);
         CallIndirect(x9);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -637,10 +637,10 @@ class CardViewDataBase
 
     private void SetupMultiLivePartyMemberData(MultiLivePartyMember multiLivePartyMember)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         System.String.op_Equality(/* … */);
         CallIndirect(x9);
         return;

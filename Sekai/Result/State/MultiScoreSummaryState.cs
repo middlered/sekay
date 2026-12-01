@@ -22,6 +22,8 @@ class MultiScoreSummaryState
         ScreenLayerLiveResultBase.SetActiveProgressButton(/* … */);
         if (x0 == 0) goto B6;
         ScreenLayerLiveResultBase.SetActiveMusicAchievementButton(/* … */);
+        if (x0 == 0) goto B6;
+        Result.ScreenLayerMultiLiveResult.SetActiveMusicScoreReviewButton(/* … */);
         UnresolvedCall();
         CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
         UnresolvedCall();

@@ -242,13 +242,13 @@ class EventBreakTimeModel
         if (x8 == 0) goto B15;
         if (x9 == 0) goto B15;
         // cmp w8, w9
-        goto B18;
+        goto B19;
 
     B15:
 
-    B18:
+    B19:
         UnresolvedCall();
-        CallConstructor<EventBreakTimeViewData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         return Result();
 
     B17:

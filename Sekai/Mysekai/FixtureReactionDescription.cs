@@ -61,7 +61,7 @@ class FixtureReactionDescription
 
     private UniTask<bool> SetupReactionListAsync(FixtureReactionData fixtureReactionData, CancellationToken token)
     {
-        // Async MoveNext: 3344 bytes, 247 blocks, 122 conditional branches.
+        // Async MoveNext: 3340 bytes, 247 blocks, 122 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x2
@@ -77,7 +77,7 @@ class FixtureReactionDescription
         // Async call: UnityEngine.Component.get_transform x2
         // Async call: UnityEngine.Object.Instantiate<object> x3
         // Async call: UnityEngine.UI.ScrollRect.set_verticalNormalizedPosition x1
-        // Generated implementations: 2, 3436 bytes total.
+        // Generated implementations: 2, 3432 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

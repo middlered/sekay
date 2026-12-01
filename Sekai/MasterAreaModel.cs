@@ -89,15 +89,10 @@ class MasterAreaModel
 
     public AdditionalAreaType get_AdditionalAreaType()
     {
-        if (x19 == 0) goto B4;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
+        if (x0 == 0) goto B7;
+        TailCall(Sekai.MasterArea.get_AdditionalAreaType);
 
-    B3:
-        CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
-        return Result();
-
-    B4:
+    B7:
         UnresolvedCall();
     }
 
@@ -112,15 +107,10 @@ class MasterAreaModel
 
     public DisplayTimelineType get_DisplayTimelineType()
     {
-        if (x19 == 0) goto B4;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
+        if (x0 == 0) goto B7;
+        TailCall(Sekai.MasterArea.get_DisplayTimelineType);
 
-    B3:
-        CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
-        return Result();
-
-    B4:
+    B7:
         UnresolvedCall();
     }
 
@@ -168,13 +158,9 @@ class MasterAreaModel
 
     public bool get_IsCenterOfRing()
     {
-        if (x19 == 0) goto B4;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
-
-    B3:
-        CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
-        // cmp w8, #3
+        if (x0 == 0) goto B4;
+        _ = MasterArea.AdditionalAreaType;
+        // cmp w0, #3
         return Result();
 
     B4:
@@ -184,22 +170,18 @@ class MasterAreaModel
     public bool get_IsCollaborationRealityWorld()
     {
         // cmp w8, #1
-        if (ArmCondition.NE) goto B9;
-        if (x20 == 0) goto B10;
-        if ((w8 & (1UL << 0)) != 0) goto B13;
-        UnresolvedCall();
+        if (ArmCondition.NE) goto B17;
+        if (x0 == 0) goto B10;
+        _ = MasterArea.AdditionalAreaType;
+        if (w0 == 0) goto B6;
 
-    B13:
-        CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
-        if (w8 == 0) goto B6;
-
-    B9:
+    B17:
         return Result();
 
     B6:
         if (x8 == 0) goto B10;
         // cmp x9, #1
-        if (ArmCondition.LT) goto B9;
+        if (ArmCondition.LT) goto B17;
         // cmp x8, #0
         return Result();
 
@@ -224,23 +206,16 @@ class MasterAreaModel
 
     public bool get_IsOnRing()
     {
-        if (x22 == 0) goto B9;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
+        if (x0 == 0) goto B9;
+        _ = MasterArea.AdditionalAreaType;
+        // cmp w0, #2
+        if (ArmCondition.NE) goto B13;
+        return Result();
 
-    B3:
-        CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
-        // cmp w8, #2
-        if (ArmCondition.EQ) goto B8;
-        if (x19 == 0) goto B9;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
-        UnresolvedCall();
-
-    B7:
-        CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
-        // cmp w8, #3
-
-    B8:
+    B13:
+        if (x0 == 0) goto B9;
+        _ = MasterArea.AdditionalAreaType;
+        // cmp w0, #3
         return Result();
 
     B9:
@@ -249,13 +224,9 @@ class MasterAreaModel
 
     public bool get_IsOutOfRing()
     {
-        if (x19 == 0) goto B4;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
-
-    B3:
-        CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
-        // cmp w8, #2
+        if (x0 == 0) goto B4;
+        _ = MasterArea.AdditionalAreaType;
+        // cmp w0, #2
         return Result();
 
     B4:
@@ -300,20 +271,16 @@ class MasterAreaModel
 
     public bool get_ShouldShowLimitedView()
     {
-        if (x19 == 0) goto B7;
+        if (x0 == 0) goto B7;
         // cmp x8, #1
-        if (ArmCondition.LT) goto B6;
+        if (ArmCondition.LT) goto B10;
         // cmp x8, #1
-        if (ArmCondition.LT) goto B6;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
-        CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
-        // cmp w8, #2
+        if (ArmCondition.LT) goto B10;
+        _ = MasterArea.AdditionalAreaType;
+        // cmp w0, #2
         return Result();
 
-    B6:
+    B10:
         return Result();
 
     B7:
@@ -350,15 +317,10 @@ class MasterAreaModel
 
     public AreaViewType get_ViewType()
     {
-        if (x19 == 0) goto B4;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
+        if (x0 == 0) goto B7;
+        TailCall(Sekai.MasterArea.get_ViewType);
 
-    B3:
-        CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
-        return Result();
-
-    B4:
+    B7:
         UnresolvedCall();
     }
 

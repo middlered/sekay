@@ -119,12 +119,17 @@ class UserAccountManager
 
     public bool Create(UserRegistration apiResponse, string credential)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B20:
+    B21:
         UnresolvedCall();
-        CallConstructor<UserAccountData>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         UnresolvedCall();
         if (x21 == 0) goto B7;
         if (x0 == 0) goto B8;
@@ -173,12 +178,17 @@ class UserAccountManager
 
     public bool Create(long userId, string credential)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B17:
+    B18:
         UnresolvedCall();
-        CallConstructor<UserAccountData>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+        UnresolvedCall();
+
+    B20:
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B6;
         UnresolvedCall();
@@ -493,16 +503,16 @@ class UserAccountManager
     public void ExecuteGetUserGameData(Action<bool> onFinished)
     {
         // Generated implementations: 1, 84 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B8:
         UnresolvedCall();
-        CallConstructor<UserAccountManager.<>c__DisplayClass63_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
@@ -609,8 +619,8 @@ class UserAccountManager
 
     public void GetSignedCookieSigunature(Action<bool> onFinished, bool showErrorDialog = true)
     {
-        // Generated implementations: 3, 828 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        // Generated implementations: 3, 824 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -619,9 +629,9 @@ class UserAccountManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B12:
         UnresolvedCall();
-        CallConstructor<UserAccountManager.<>c__DisplayClass51_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
@@ -716,47 +726,52 @@ class UserAccountManager
 
     public void Load()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B35;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B35:
+    B39:
         UnresolvedCall();
-        CallConstructor<UserAccountData>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B41;
+        UnresolvedCall();
+
+    B41:
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:
         UnityEngine.PlayerPrefs.HasKey(/* … */);
-        if (w0 == 0) goto B36;
+        if (w0 == 0) goto B42;
         UnityEngine.PlayerPrefs.GetString(/* … */);
         goto B9;
 
-    B36:
+    B42:
 
     B9:
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
-        goto B37;
+        goto B43;
 
     B11:
         System.Int64.TryParse(/* … */);
 
-    B37:
-        if (x23 == 0) goto B22;
+    B43:
+        if (x24 == 0) goto B22;
         if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
     B15:
         UnityEngine.PlayerPrefs.HasKey(/* … */);
-        if (w0 == 0) goto B38;
+        if (w0 == 0) goto B44;
         UnityEngine.PlayerPrefs.GetString(/* … */);
         goto B18;
 
-    B38:
+    B44:
 
     B18:
         if (x20 == 0) goto B23;

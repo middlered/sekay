@@ -32,6 +32,7 @@ class MusicInfoView
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B15;
         if (x0 == 0) goto B10;
         SafeArea.SafeAreaAdjuster.Setup(/* … */);
         if (x0 == 0) goto B10;
@@ -47,6 +48,11 @@ class MusicInfoView
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         TailCall(DG.Tweening.DOVirtual.DelayedCall);
+
+    B15:
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B10;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B10:
         UnresolvedCall();
@@ -85,16 +91,20 @@ class MusicInfoView
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x20 == 0) goto B9;
+        if (x21 == 0) goto B9;
         if (x0 == 0) goto B9;
         UnityEngine.CanvasGroup.set_alpha(/* … */);
         if (x8 == 0) goto B9;
 
     B6:
         // cmp w22, w9
-        if (ArmCondition.GE) goto B10;
+        if (ArmCondition.GE) goto B11;
         if (x0 == 0) goto B9;
         UnityEngine.CanvasGroup.set_alpha(/* … */);
         if (x8 != 0) goto B6;
@@ -102,15 +112,47 @@ class MusicInfoView
     B9:
         UnresolvedCall();
 
-    B10:
-        if (x21 == 0) goto B9;
+    B11:
         if (x0 == 0) goto B9;
-        _ = MasterMusicDifficulty.MusicDifficulty;
-        if (x22 == 0) goto B9;
         UIPartsMusicDifficulty.Setup(/* … */);
         if (x8 == 0) goto B9;
-        if (x8 == 0) goto B9;
         Live.MusicInfoView.SetupDifficulty(/* … */);
+        if (x0 == 0) goto B9;
+        UnityEngine.GameObject.SetActive(/* … */);
+        // cmp w9, w11
+        if (ArmCondition.LO) goto B83;
+        // cmp x11, x10
+        if (ArmCondition.NE) goto B83;
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B83;
+        if (x23 != 0) goto B80;
+
+    B80:
+        if (x22 != 0) goto B16;
+
+    B81:
+
+    B16:
+        if (x0 == 0) goto B9;
+        UnityEngine.GameObject.SetActive(/* … */);
+        goto B19;
+
+    B83:
+        // cmp w9, w11
+        if (ArmCondition.LO) goto B89;
+        // cmp x8, x10
+        if (ArmCondition.NE) goto B89;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B89;
+        if (x23 == 0) goto B122;
+        if (x22 != 0) goto B16;
+        goto B81;
+
+    B89:
+
+    B19:
+        if (x0 == 0) goto B9;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;
         CallIndirect(x9);
@@ -118,7 +160,7 @@ class MusicInfoView
         if (x8 == 0) goto B9;
         if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;
-        if (x24 == 0) goto B22;
+        if (x27 == 0) goto B22;
         UnresolvedCall();
         if (x0 == 0) goto B61;
 
@@ -127,7 +169,7 @@ class MusicInfoView
         UnresolvedCall();
         if (x8 == 0) goto B9;
         if (x8 == 0) goto B9;
-        if (x24 == 0) goto B27;
+        if (x27 == 0) goto B27;
         UnresolvedCall();
         if (x0 == 0) goto B61;
 
@@ -137,7 +179,7 @@ class MusicInfoView
         UnresolvedCall();
         if (x8 == 0) goto B9;
         if (x8 == 0) goto B9;
-        if (x24 == 0) goto B32;
+        if (x27 == 0) goto B32;
         UnresolvedCall();
         if (x0 == 0) goto B61;
 
@@ -145,18 +187,18 @@ class MusicInfoView
         // cmp w8, #2
         if (ArmCondition.LS) goto B60;
         UnresolvedCall();
-        if (x22 == 0) goto B9;
+        if (x25 == 0) goto B9;
         UI.CustomTextMesh.SetWordingText(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B9;
         UnresolvedCall();
         CallConstructor<MasterMusicVocalModel>(/* … */);
-        if (w8 != 0) goto B37;
+        if (w8 != 0) goto B101;
         UnresolvedCall();
 
-    B37:
+    B101:
         MusicUtility.GetVocalText(/* … */);
-        if (x23 == 0) goto B9;
+        if (x26 == 0) goto B9;
         if (x0 == 0) goto B40;
         UnresolvedCall();
         if (x0 == 0) goto B61;
@@ -164,25 +206,50 @@ class MusicInfoView
     B40:
         if (w8 == 0) goto B60;
         UnresolvedCall();
-        if (x22 == 0) goto B9;
+        if (x25 == 0) goto B9;
         UI.CustomTextMesh.SetWordingText(/* … */);
         _ = LiveMusicData.IsCollaboration;
-        if (w8 == 0) goto B48;
+        if (w8 == 0) goto B107;
         if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;
         UIPartsMusicCollaborationRibbon.SetText(/* … */);
         if (x0 == 0) goto B9;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B9;
-        goto B51;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (w24 != 0) goto B109;
+        goto B120;
 
-    B48:
+    B107:
         if (x0 == 0) goto B9;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B9;
-
-    B51:
         UnityEngine.GameObject.SetActive(/* … */);
+        if (w24 == 0) goto B120;
+
+    B109:
+        if (x0 == 0) goto B9;
+        CallIndirect(x9);
+        if (x0 == 0) goto B9;
+        CallIndirect(x9);
+        if (x0 == 0) goto B9;
+        _ = UnityEngine.GameObject.transform;
+        if (x0 == 0) goto B9;
+        _ = UnityEngine.Transform.localPosition;
+        if (x0 == 0) goto B9;
+        _ = UnityEngine.GameObject.transform;
+        if (x0 == 0) goto B9;
+        UnityEngine.Transform.set_localPosition(/* … */);
+        if (x0 == 0) goto B9;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B9;
+        _ = UnityEngine.Transform.localPosition;
+        if (x0 == 0) goto B9;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B9;
+        UnityEngine.Transform.set_localPosition(/* … */);
+
+    B120:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B9;
         if (x8 == 0) goto B9;
@@ -205,6 +272,10 @@ class MusicInfoView
         _ = UnityEngine.Screen.width;
         TailCall(UnityEngine.Screen.get_height);
 
+    B122:
+        if (x22 != 0) goto B16;
+        goto B81;
+
     B60:
         UnresolvedCall();
 
@@ -222,7 +293,7 @@ class MusicInfoView
         // cmp w8, #1
         if (ArmCondition.HI) goto B7;
         if (x0 == 0) goto B14;
-        UIPartsMusicDifficulty.Hide(/* … */);
+        CallIndirect(x9);
         if (x0 == 0) goto B14;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B14;
@@ -230,7 +301,7 @@ class MusicInfoView
 
     B7:
         if (x0 == 0) goto B14;
-        UIPartsMusicDifficulty.Show(/* … */);
+        CallIndirect(x9);
         if (x0 == 0) goto B14;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B14;

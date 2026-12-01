@@ -5,7 +5,7 @@ class MultiScoreLogic
 {
     public MultiScoreLogic(LiveBundleBuildData data, bool isTournamentScoreCalculate)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -16,7 +16,7 @@ class MultiScoreLogic
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -29,8 +29,7 @@ class MultiScoreLogic
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
+        CallConstructor<Core.Live.ScoreLogic>(/* … */);
         Multiplay.MultiLiveUtility.GetFeverModeParameter(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -76,13 +75,24 @@ class MultiScoreLogic
         UnresolvedCall();
 
     B24:
-        if (w8 != 0) goto B34;
+        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B34:
+    B41:
         // fcmp s0, s1
         Core.Live.MultiScoreLogic.UpdateMultiLiveScore(/* … */);
-        TailCall(Sekai.Core.Live.LiveViewExt.UpdateScore);
+        if (x21 == 0) goto B46;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B46;
+
+    B44:
+        if (x0 == 0) goto B47;
+        CallIndirect(x9);
+        // cmp x22, x8
+        if (ArmCondition.LT) goto B44;
+
+    B46:
+        return;
 
     B35:
         Core.Live.MultiScoreLogic.CalculateTechnicalAddScore(/* … */);
@@ -104,6 +114,9 @@ class MultiScoreLogic
     B39:
         UnresolvedCall();
         goto B32;
+
+    B47:
+        UnresolvedCall();
     }
 
     private float CalculateTechnicalAddScore(INote note)
@@ -173,21 +186,8 @@ class MultiScoreLogic
 
     public override void LifeRecovery(int recoveryValue)
     {
-        if (x9 == 0) goto B12;
-        if ((w9 & (1UL << 0)) != 0) goto B22;
-        // cmp w1, #1
-        if (ArmCondition.LT) goto B21;
-        if (x9 == 0) goto B12;
-        // cmp w8, w9
-
-    B21:
-        Core.Live.LiveViewExt.UpdateLife(/* … */);
-
-    B22:
+        Core.Live.ScoreLogic.LifeRecovery(/* … */);
         TailCall(Sekai.Core.Live.MultiScoreLogic.UpdateMultiLiveScore);
-
-    B12:
-        UnresolvedCall();
     }
 
     public void LotteryPraiseTarget(float time, Action<string, int, int, float> callback)
@@ -356,7 +356,7 @@ class MultiScoreLogic
         if (x8 == 0) goto B70;
         System.Int64.ToString(/* … */);
         UnresolvedCall();
-        if (x26 == 0) goto B10;
+        if (x27 == 0) goto B10;
         // cmp w11, w9
         if (ArmCondition.HS) goto B12;
         // cmp w11, w9
@@ -388,7 +388,7 @@ class MultiScoreLogic
         UnresolvedCall();
         if (x8 == 0) goto B70;
         _ = MultiLive.LiveMultiLiveController.Instance;
-        if (x27 == 0) goto B70;
+        if (x20 == 0) goto B70;
         UnresolvedCall();
         UnresolvedCall();
         // cmp w8, #1
@@ -398,23 +398,23 @@ class MultiScoreLogic
     B67:
         UnresolvedCall();
 
-    B19:
-        // cmp x28, x8
+    B80:
+        // cmp x27, x8
         if (ArmCondition.GE) goto B35;
 
     B20:
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B29;
-        // cmp x28, x8
+        // cmp x27, x8
         if (ArmCondition.HS) goto B63;
         if (x0 == 0) goto B70;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         if (x25 == 0) goto B70;
-        // cmp x28, x8
+        // cmp x27, x8
         if (ArmCondition.HS) goto B63;
         if (x0 == 0) goto B70;
         CP.Realtime.Room.GetPlayer(/* … */);
-        // cmp x28, x9
+        // cmp x27, x9
         if (ArmCondition.HS) goto B63;
         if (x0 == 0) goto B70;
         // cmp x8, #0
@@ -423,9 +423,9 @@ class MultiScoreLogic
     B29:
         if (x8 == 0) goto B70;
         if (x9 == 0) goto B70;
-        // cmp x28, x10
+        // cmp x27, x10
         if (ArmCondition.HS) goto B63;
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B80;
         if (x0 != 0) goto B67;
 
     B70:
@@ -456,10 +456,10 @@ class MultiScoreLogic
 
     B72:
         if (x25 != 0) goto B48;
-        if (w9 != 0) goto B74;
+        if (w9 != 0) goto B85;
         UnresolvedCall();
 
-    B74:
+    B85:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -470,11 +470,11 @@ class MultiScoreLogic
         System.Linq.Enumerable.LastOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         Multiplay.MultiLiveUtility.CalcComboCountWhileFeverBegin(/* … */);
-        if (w8 != 0) goto B50;
+        if (w8 != 0) goto B86;
         UnresolvedCall();
 
-    B50:
-        if (x26 != 0) goto B54;
+    B86:
+        if (x27 != 0) goto B54;
         if (w9 != 0) goto B75;
         UnresolvedCall();
 
@@ -487,11 +487,11 @@ class MultiScoreLogic
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B76;
+        if (w8 != 0) goto B87;
         UnresolvedCall();
 
-    B76:
-        if (x24 != 0) goto B60;
+    B87:
+        if (x25 != 0) goto B60;
         if (w9 != 0) goto B59;
         UnresolvedCall();
 
@@ -504,10 +504,10 @@ class MultiScoreLogic
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Max(/* … */);
         System.Linq.Enumerable.Min(/* … */);
-        if (w8 != 0) goto B77;
+        if (w8 != 0) goto B88;
         UnresolvedCall();
 
-    B77:
+    B88:
         Core.Live.ScoreLogic.Setup(/* … */);
         Core.Live.MultiScoreLogic.UpdateMultiLiveScore(/* … */);
         return;
@@ -520,12 +520,12 @@ class MultiScoreLogic
     {
         if (x1 == 0) goto B5;
         CallIndirect(x9);
-        if (w0 == 0) goto B4;
+        if (w0 == 0) goto B6;
         _ = Live.NoteBase.Result;
         // cmp w0, #6
-        if (ArmCondition.LT) goto B4;
+        if (ArmCondition.LT) goto B6;
 
-    B4:
+    B6:
         Core.Live.ScoreLogic.UpdateCombo(/* … */);
         TailCall(Sekai.Core.Live.MultiScoreLogic.UpdateMultiLiveScore);
 
@@ -539,9 +539,9 @@ class MultiScoreLogic
         UnresolvedCall();
 
     B34:
-        if ((w8 & (1UL << 0)) != 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B46;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B33;
+        if (ArmCondition.NE) goto B46;
         if (x8 == 0) goto B28;
         if (x0 == 0) goto B28;
         _ = Multiplay.MultiLivePartyInfo.MemberCount;
@@ -557,7 +557,7 @@ class MultiScoreLogic
 
     B12:
         // cmp x26, x8
-        if (ArmCondition.GE) goto B32;
+        if (ArmCondition.GE) goto B41;
         // cmp x26, x8
         if (ArmCondition.HS) goto B29;
         if (x0 == 0) goto B28;
@@ -576,11 +576,19 @@ class MultiScoreLogic
         // cmp w8, #1
         if (ArmCondition.GE) goto B28;
 
-    B32:
+    B41:
         Multiplay.MultiLiveUtility.GetFeverModeFrom(/* … */);
-        Core.Live.LiveViewExt.UpdateMultiLiveFeverCharge(/* … */);
+        if (x19 == 0) goto B46;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B46;
 
-    B33:
+    B44:
+        if (x0 == 0) goto B28;
+        CallIndirect(x9);
+        // cmp x23, x8
+        if (ArmCondition.LT) goto B44;
+
+    B46:
         return;
 
     B28:
@@ -604,7 +612,17 @@ class MultiScoreLogic
         UnresolvedCall();
         CallIndirect(x9);
         Core.Live.MultiScoreLogic.UpdateFever(/* … */);
-        Core.Live.LiveViewExt.UpdateMultiLiveScore(/* … */);
+        if (x22 == 0) goto B21;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B21;
+
+    B19:
+        if (x0 == 0) goto B11;
+        CallIndirect(x9);
+        // cmp x23, x8
+        if (ArmCondition.LT) goto B19;
+
+    B21:
         return;
 
     B11:
@@ -675,7 +693,17 @@ class MultiScoreLogic
         Core.Live.MultiScoreLogic.UpdateMultiLiveScore(/* … */);
         if (x0 == 0) goto B9;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        Core.Live.LiveViewExt.UpdateMultiLivePraise(/* … */);
+        if (x21 == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B16;
+
+    B14:
+        if (x0 == 0) goto B9;
+        CallIndirect(x9);
+        // cmp x22, x8
+        if (ArmCondition.LT) goto B14;
+
+    B16:
         return;
 
     B9:

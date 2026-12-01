@@ -52,14 +52,18 @@ class LiveFrontView
     private void FadeIn()
     {
         // Generated implementations: 1, 100 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
+        if (x8 == 0) goto B5;
+        if (x8 == 0) goto B5;
+        if (x8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
         UnresolvedCall();
         CallConstructor<CP.TweenFloat.ValueChangeCallback>(/* … */);
         UnresolvedCall();
@@ -72,13 +76,31 @@ class LiveFrontView
         UnresolvedCall();
         TailJumpIndirect(x2);
 
+    B13:
+        Live.LiveFrontView.UpdateSpriteAlpha(/* … */);
+        if (x20 == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
+        AutoLiveUtility.IsRunningConsecutiveAutoLive(/* … */);
+        TailCall(UnityEngine.GameObject.SetActive);
+
+    B16:
+        return;
+
+    B17:
+        TailCall(UnityEngine.GameObject.SetActive);
+
     B5:
         UnresolvedCall();
     }
 
     private void FadeOut()
     {
-        // Generated implementations: 1, 72 bytes total.
+        TailCall(Sekai.Live.LiveFrontView.FadeOut);
+    }
+
+    private void FadeOut(float duration)
+    {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -103,6 +125,11 @@ class LiveFrontView
     }
 
     public override void Finish()
+    {
+        TailCall(Sekai.Live.LiveFrontView.FadeOut);
+    }
+
+    public override void Finish(float duration)
     {
         TailCall(Sekai.Live.LiveFrontView.FadeOut);
     }
@@ -185,10 +212,22 @@ class LiveFrontView
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
+        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
         Live.LiveFrontView.UpdateSpriteAlpha(/* … */);
         UnresolvedCall();
         CallConstructor<CP.Tween.Callback>(/* … */);
         TailCall(CP.DelayCall.Reserve);
+
+    B13:
+        if (x0 == 0) goto B7;
+        Live.MusicInfoView.Play(/* … */);
+        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B7;
+        if (x0 == 0) goto B7;
+        TailCall(UnityEngine.Material.set_color);
 
     B7:
         UnresolvedCall();
@@ -984,4 +1023,5 @@ class LiveFrontView
         return Result();
     }
 
+    // Generated implementations without a unique parent method: 1.
 }

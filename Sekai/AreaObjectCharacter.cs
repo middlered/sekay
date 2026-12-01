@@ -23,24 +23,32 @@ class AreaObjectCharacter
 
     B7:
         if ((w8 & (1UL << 0)) == 0) goto B10;
-        if (w8 == 0) goto B11;
+        if (w8 == 0) goto B13;
 
-    B9:
-        TailCall(Sekai.AreaObjectBase..ctor);
+    B12:
+        TailCall(UnityEngine.MonoBehaviour..ctor);
 
     B10:
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B12;
 
-    B11:
+    B13:
         UnresolvedCall();
-        TailCall(Sekai.AreaObjectBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     private void AdjustShadowFactor()
     {
-        AreaObjectBase.GetGridShadow(/* … */);
+        if (x0 == 0) goto B14;
+        AreaGridData.Cell(/* … */);
+        if (x0 == 0) goto B13;
         return;
+
+    B13:
+        return;
+
+    B14:
+        UnresolvedCall();
     }
 
     public void AttachActionSetDetail(ActionSetDetailPlayer actionSetDetailPlayer, Action<ActionSetDetailPlayer> onFinishActionSetPlayer)
@@ -239,12 +247,12 @@ class AreaObjectCharacter
 
     private void AwakeProcess()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B4:
+    B7:
         AreaObjectBase.Awake(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
@@ -277,7 +285,14 @@ class AreaObjectCharacter
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Dequeue(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B14;
-        AreaObjectBase.GetGridShadow(/* … */);
+        if (x0 == 0) goto B14;
+        AreaGridData.Cell(/* … */);
+        if (x0 == 0) goto B21;
+        goto B22;
+
+    B21:
+
+    B22:
         return;
 
     B14:
@@ -294,9 +309,7 @@ class AreaObjectCharacter
         if (w8 == 0) goto B5;
         // cmp w8, #1
         if (ArmCondition.EQ) goto B11;
-
-    B31:
-        return;
+        goto B54;
 
     B5:
         if (x21 == 0) goto B29;
@@ -304,11 +317,15 @@ class AreaObjectCharacter
         AreaObjectCharacter.CalcBlendMoveCell(/* … */);
         AreaObjectBase.ConvertCellToCalcPosition(/* … */);
         AreaObjectBase.ConvertCellToCalcPosition(/* … */);
-        AreaObjectBase.UpdateCellPosition(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B42;
+        UnresolvedCall();
+
+    B42:
+        if (x8 == 0) goto B29;
         AreaObjectCharacter.UpdateDirection(/* … */);
         AreaObjectCharacter.WalkAnimation(/* … */);
         // cmp w8, #1
-        if (ArmCondition.NE) goto B31;
+        if (ArmCondition.NE) goto B54;
 
     B11:
         if (x20 == 0) goto B29;
@@ -317,16 +334,24 @@ class AreaObjectCharacter
         // fcmp s1, s2
         // fcmp s1, #0.0
         if (x8 == 0) goto B29;
-        AreaObjectBase.UpdateCellPosition(/* … */);
+        if ((w9 & (1UL << 0)) != 0) goto B46;
+        UnresolvedCall();
+
+    B46:
+        if (x8 == 0) goto B29;
         // fcmp s0, s8
-        if (ArmCondition.LT) goto B31;
-        AreaObjectBase.UpdateCellPosition(/* … */);
-        // fcmp s0, s1
-        // cmp w10, w9
-        if (ArmCondition.NE) goto B37;
-        // fcmp s0, s1
-        // cmp w8, w10
-        if (ArmCondition.NE) goto B37;
+        if (ArmCondition.LT) goto B54;
+        if ((w9 & (1UL << 0)) != 0) goto B50;
+        UnresolvedCall();
+        if (x8 == 0) goto B29;
+
+    B50:
+        // fcmp s1, s2
+        // cmp w9, w10
+        if (ArmCondition.NE) goto B53;
+        // fcmp s1, s2
+        // cmp w8, w9
+        if (ArmCondition.NE) goto B53;
         if (x8 == 0) goto B29;
         if (x8 == 0) goto B29;
         if (x0 == 0) goto B29;
@@ -336,9 +361,11 @@ class AreaObjectCharacter
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B29;
         CallIndirect(x9);
-        return;
+        goto B54;
 
-    B37:
+    B53:
+
+    B54:
         return;
 
     B29:
@@ -472,11 +499,19 @@ class AreaObjectCharacter
 
     private void CalcShadowFactor()
     {
-        AreaObjectBase.GetGridShadow(/* … */);
+        if (x0 == 0) goto B20;
+        AreaGridData.Cell(/* … */);
+        if (x0 == 0) goto B19;
         // fcmp s1, s0
         if (ArmCondition.LE) goto B8;
+
+    B7:
         // fcmp s1, s0
         goto B10;
+
+    B19:
+        // fcmp s1, s0
+        if (ArmCondition.GT) goto B7;
 
     B8:
         if (ArmCondition.PL) goto B15;
@@ -486,6 +521,9 @@ class AreaObjectCharacter
 
     B15:
         return;
+
+    B20:
+        UnresolvedCall();
     }
 
     public void CancelAttachedDetailPlayer()
@@ -592,7 +630,26 @@ class AreaObjectCharacter
         ActionSetDetailPlayer.GetShowNewIcon(/* … */);
         if (x21 == 0) goto B26;
         AreaTalkBalloonController.ShowDependAreaClock(/* … */);
-        _ = AreaObjectBase.IsTapEvent;
+        if ((w8 & (1UL << 0)) == 0) goto B35;
+        if (w9 == 0) goto B36;
+
+    B33:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B37;
+        goto B24;
+
+    B35:
+        UnresolvedCall();
+        if (w9 != 0) goto B33;
+
+    B36:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B24;
+
+    B37:
+        if (x0 == 0) goto B26;
+        _ = UnityEngine.Behaviour.enabled;
         if (w0 == 0) goto B24;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -659,7 +716,26 @@ class AreaObjectCharacter
         ActionSetDetailPlayer.GetShowNewIcon(/* … */);
         if (x21 == 0) goto B26;
         AreaTalkBalloonController.ShowDependAreaClock(/* … */);
-        _ = AreaObjectBase.IsTapEvent;
+        if ((w8 & (1UL << 0)) == 0) goto B35;
+        if (w9 == 0) goto B36;
+
+    B33:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B37;
+        goto B24;
+
+    B35:
+        UnresolvedCall();
+        if (w9 != 0) goto B33;
+
+    B36:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B24;
+
+    B37:
+        if (x0 == 0) goto B26;
+        _ = UnityEngine.Behaviour.enabled;
         if (w0 == 0) goto B24;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -1003,12 +1079,13 @@ class AreaObjectCharacter
         UnresolvedCall();
         UnresolvedCall();
         if (x22 == 0) goto B13;
-        AreaObjectBase.set_GridData(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B13;
         AreaObjectCharacter.CreateViewObject(/* … */);
         AreaObjectCharacter.DuplicateBuildSpineModel(/* … */);
         if (w9 == 0) goto B16;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B17;
+        if ((w0 & (1UL << 0)) == 0) goto B20;
         goto B12;
 
     B16:
@@ -1016,7 +1093,7 @@ class AreaObjectCharacter
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B12;
 
-    B17:
+    B20:
         AreaObjectCharacter.AttachModelShader(/* … */);
         AreaObjectBase.AddTapEvent(/* … */);
         AreaObjectCharacter.InitActionSetMethods(/* … */);
@@ -1042,7 +1119,8 @@ class AreaObjectCharacter
         UnresolvedCall();
         UnresolvedCall();
         if (x23 == 0) goto B8;
-        AreaObjectBase.set_GridData(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B8;
         AreaObjectCharacter.CreateViewObject(/* … */);
         AreaObjectCharacter.DuplicateBuildSpineModel(/* … */);
         // cmp w1, #1
@@ -1443,10 +1521,10 @@ class AreaObjectCharacter
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
         // cmp w1, w9
-        if (ArmCondition.GE) goto B11;
+        if (ArmCondition.GE) goto B13;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
 
-    B11:
+    B13:
         AreaObjectBase.ConvertCellToCalcPosition(/* … */);
         if (x21 == 0) goto B10;
         AreaObjectBase.ConvertCellToCalcPosition(/* … */);
@@ -1570,8 +1648,13 @@ class AreaObjectCharacter
 
     protected override void LateUpdate()
     {
-        AreaObjectBase.UpdateViewPosition(/* … */);
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B4;
+        UnityEngine.Transform.set_localPosition(/* … */);
         TailCall(Sekai.AreaObjectBase.UpdateViewObjectPosition);
+
+    B4:
+        UnresolvedCall();
     }
 
     private bool MoveActionSetPathEnter(ActionSetDetailPlayer player, ActionSetPath currentPath)
@@ -1629,7 +1712,7 @@ class AreaObjectCharacter
     private bool MoveActionSetPathMove(ActionSetDetailPlayer player, ActionSetPath currentPath)
     {
         AreaObjectCharacter.IsPassSyncPath(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B21;
         AreaObjectCharacter.UpdateDirection(/* … */);
         if (x21 == 0) goto B11;
         AreaObjectCharacter.WalkAnimation(/* … */);
@@ -1641,14 +1724,23 @@ class AreaObjectCharacter
         AreaObjectCharacter.CheckAndShowBalloon(/* … */);
         AreaObjectCharacter.CheckAndShowEmoticon(/* … */);
         // fcmp s0, s8
-        if (ArmCondition.LT) goto B16;
+        if (ArmCondition.GE) goto B22;
+        if ((w8 & (1UL << 0)) == 0) goto B23;
 
-    B16:
-        AreaObjectBase.UpdateCellPosition(/* … */);
+    B19:
+        if (x8 == 0) goto B11;
+
+    B20:
+
+    B21:
         return Result();
 
-    B8:
-        return Result();
+    B22:
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+
+    B23:
+        UnresolvedCall();
+        if (x8 != 0) goto B20;
 
     B11:
         UnresolvedCall();
@@ -1684,11 +1776,15 @@ class AreaObjectCharacter
 
     protected override void OnClickObject()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
         return;
 
-    B11:
-        AreaObjectBase.OnClickObject(/* … */);
+    B15:
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B8;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B8;
@@ -1762,26 +1858,26 @@ class AreaObjectCharacter
         if (x8 == 0) goto B34;
         if (x8 == 0) goto B34;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B43;
+        if (ArmCondition.EQ) goto B48;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B40;
-        if (w8 != 0) goto B45;
+        if (ArmCondition.EQ) goto B47;
+        if (w8 != 0) goto B49;
         AreaObjectBase.RemoveTapEvent(/* … */);
         if (x0 == 0) goto B34;
         AreaObjectCharacterView.DestroyShopIcon(/* … */);
         UnresolvedCall();
-        goto B45;
+        goto B49;
 
-    B40:
+    B47:
         AreaObjectBase.AddTapEvent(/* … */);
         if (x8 == 0) goto B34;
         if (x8 == 0) goto B34;
         UnresolvedCall();
         if (x0 == 0) goto B34;
         AreaObjectCharacterView.DestroyShopIcon(/* … */);
-        goto B45;
+        goto B49;
 
-    B43:
+    B48:
         AreaObjectBase.AddTapEvent(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B34;
@@ -1792,8 +1888,15 @@ class AreaObjectCharacter
         if (x20 == 0) goto B34;
         AreaObjectCharacterView.CreateShopIcon(/* … */);
 
-    B45:
-        AreaObjectBase.GetGridShadow(/* … */);
+    B49:
+        if (x0 == 0) goto B34;
+        AreaGridData.Cell(/* … */);
+        if (x0 == 0) goto B52;
+        goto B53;
+
+    B52:
+
+    B53:
         return;
 
     B34:
@@ -1840,8 +1943,19 @@ class AreaObjectCharacter
         UnityEngine.Transform.set_localPosition(/* … */);
         AreaObjectBase.ViewToCalcPosition(/* … */);
         CallIndirect(x9);
-        AreaObjectBase.GetGridShadow(/* … */);
+        if (x0 == 0) goto B35;
+        AreaGridData.Cell(/* … */);
+        if (x0 == 0) goto B42;
+        if (x8 != 0) goto B24;
+        goto B35;
+
+    B34:
+        TailCall(Sekai.AreaObjectCharacter.set_Enabled);
+
+    B42:
         if (x8 == 0) goto B35;
+
+    B24:
         if (x0 == 0) goto B35;
         _ = PanoramaAreaWalkPathData.Snippets;
         if (x8 == 0) goto B35;
@@ -1859,9 +1973,6 @@ class AreaObjectCharacter
         if (x9 == 0) goto B35;
         AreaObjectCharacter.FadeAlpha(/* … */);
         return;
-
-    B34:
-        TailCall(Sekai.AreaObjectCharacter.set_Enabled);
 
     B35:
         UnresolvedCall();
@@ -1921,7 +2032,14 @@ class AreaObjectCharacter
         if (x8 == 0) goto B30;
         if (x9 == 0) goto B30;
         CallIndirect(x9);
-        AreaObjectBase.GetGridShadow(/* … */);
+        if (x0 == 0) goto B30;
+        AreaGridData.Cell(/* … */);
+        if (x0 == 0) goto B38;
+        goto B39;
+
+    B38:
+
+    B39:
         return;
 
     B30:
@@ -2043,7 +2161,8 @@ class AreaObjectCharacter
         UnresolvedCall();
         UnresolvedCall();
         if (x19 == 0) goto B3;
-        AreaObjectBase.set_GridData(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B3;
         return;
 
     B3:
@@ -2160,9 +2279,18 @@ class AreaObjectCharacter
 
     public void SetCellPosition(float x, float y)
     {
-        AreaObjectBase.AdjustCellPosition(/* … */);
-        AreaObjectBase.UpdateCellPosition(/* … */);
-        TailCall(Sekai.AreaObjectBase.UpdateViewPosition);
+        AreaObjectBase.ConvertCellToCalcPosition(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        if (x8 == 0) goto B12;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B12;
+        TailCall(UnityEngine.Transform.set_localPosition);
+
+    B12:
+        UnresolvedCall();
     }
 
     public void SetPanoramaPosition(Vector3 position)
@@ -2182,7 +2310,11 @@ class AreaObjectCharacter
         if (x0 == 0) goto B5;
         UnityEngine.Transform.set_localPosition(/* … */);
         AreaObjectBase.ViewToCalcPosition(/* … */);
-        AreaObjectBase.UpdateCellPosition(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        if (x8 == 0) goto B5;
         TailCall(Sekai.AreaObjectBase.AdjustCellPosition);
 
     B5:
@@ -2257,15 +2389,16 @@ class AreaObjectCharacter
     B36:
         AreaObjectCharacter.AwakeProcess(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B41;
         MasterDataManager.GetMasterCharacter2D(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B12;
+        if (x8 == 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B13;
-        AreaObjectBase.set_GridData(/* … */);
+        if (x21 == 0) goto B12;
+        UnresolvedCall();
+        if (x8 == 0) goto B13;
         AreaObjectCharacter.CreateViewObject(/* … */);
         AreaObjectCharacter.BuildSpineModel(/* … */);
         AreaObjectCharacter.AttachModelShader(/* … */);
@@ -2275,6 +2408,10 @@ class AreaObjectCharacter
         if (x0 == 0) goto B14;
         SpineModel.ChangeAnimation(/* … */);
         return;
+
+    B41:
+        UnresolvedCall();
+        goto B34;
 
     B11:
         UnresolvedCall();
@@ -2363,7 +2500,7 @@ class AreaObjectCharacter
 
     protected override void Start()
     {
-        TailCall(Sekai.AreaObjectBase.Start);
+        return;
     }
 
     public void StopMob(Transform backyard)
@@ -2457,13 +2594,13 @@ class AreaObjectCharacter
         // cmp w8, #2
         if (ArmCondition.EQ) goto B20;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B57;
+        if (ArmCondition.NE) goto B58;
         if (x20 == 0) goto B52;
         if (x0 == 0) goto B52;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B52;
         CallIndirect(x9);
-        if ((w0 & (1UL << 0)) == 0) goto B57;
+        if ((w0 & (1UL << 0)) == 0) goto B58;
         if (x1 == 0) goto B52;
         if (x9 == 0) goto B52;
         if (x0 == 0) goto B52;
@@ -2475,17 +2612,25 @@ class AreaObjectCharacter
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B52;
         CallIndirect(x9);
-        goto B57;
+        goto B58;
 
     B20:
         AreaObjectCharacter.BlendingActionSetPath(/* … */);
 
-    B57:
-        AreaObjectBase.GetGridShadow(/* … */);
+    B58:
+        if (x0 == 0) goto B52;
+        AreaGridData.Cell(/* … */);
+        if (x0 == 0) goto B61;
         // fcmp s0, s1
         if (ArmCondition.LE) goto B29;
+
+    B28:
         // fcmp s0, s1
         goto B31;
+
+    B61:
+        // fcmp s0, s1
+        if (ArmCondition.GT) goto B28;
 
     B29:
         if (ArmCondition.PL) goto B32;
@@ -2514,13 +2659,13 @@ class AreaObjectCharacter
     B38:
         // cmp w8, #1
         if (ArmCondition.EQ) goto B50;
-        if (w8 != 0) goto B57;
+        if (w8 != 0) goto B58;
         if (x8 == 0) goto B52;
         CallIndirect(x9);
         UnresolvedCall();
         if (x0 == 0) goto B52;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B57;
+        if (ArmCondition.LT) goto B58;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Peek(/* … */);
         if (x8 == 0) goto B52;
         if (x8 == 0) goto B52;
@@ -2534,15 +2679,15 @@ class AreaObjectCharacter
         // cmp w8, w10
         if (ArmCondition.NE) goto B51;
         AreaObjectCharacter.PlayActionSet(/* … */);
-        goto B57;
+        goto B58;
 
     B50:
         AreaObjectCharacter.RestartActionSet(/* … */);
-        goto B57;
+        goto B58;
 
     B51:
         AreaObjectCharacter.BlendActionSet(/* … */);
-        goto B57;
+        goto B58;
 
     B52:
         UnresolvedCall();
@@ -2553,7 +2698,8 @@ class AreaObjectCharacter
         UnresolvedCall();
         UnresolvedCall();
         if (x19 == 0) goto B3;
-        AreaObjectBase.set_GridData(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B3;
         return;
 
     B3:
@@ -2779,21 +2925,35 @@ class AreaObjectCharacter
         AreaObjectCharacter.WalkAnimationPanorama(/* … */);
         if (x21 == 0) goto B50;
         // fcmp s8, s0
-        if (ArmCondition.PL) goto B61;
+        if (ArmCondition.PL) goto B64;
         _ = UnityEngine.Time.deltaTime;
         if (x8 == 0) goto B50;
         // fcmp s1, s0
         if (ArmCondition.GE) goto B57;
         // fcmp s0, s1
         // fcmp s0, #0.0
-        goto B60;
+        if ((w8 & (1UL << 0)) == 0) goto B70;
+        goto B71;
+
+    B64:
+        if (x0 == 0) goto B50;
+        AreaGridData.Cell(/* … */);
+        if (x0 == 0) goto B73;
+
+    B66:
+        // fcmp s1, s0
+        if (ArmCondition.LE) goto B41;
+
+    B40:
+        // fcmp s1, s0
+        goto B43;
 
     B57:
         if (x0 == 0) goto B50;
         _ = PanoramaAreaWalkPathData.Snippets;
         if (x0 == 0) goto B50;
         // cmp w9, w8
-        if (ArmCondition.GE) goto B59;
+        if (ArmCondition.GE) goto B69;
         if (x20 == 0) goto B50;
         if (x0 == 0) goto B50;
         _ = PanoramaAreaWalkPathData.Snippets;
@@ -2812,22 +2972,26 @@ class AreaObjectCharacter
         AreaObjectCharacter.WalkSnippetToCalcPosition(/* … */);
         if (x8 == 0) goto B50;
         if (x9 == 0) goto B50;
-        goto B60;
+        if ((w8 & (1UL << 0)) == 0) goto B70;
+        goto B71;
 
-    B59:
+    B69:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         AreaObjectCharacter.FadeAlpha(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B71;
 
-    B60:
-        AreaObjectBase.UpdateCellPosition(/* … */);
+    B70:
+        UnresolvedCall();
 
-    B61:
-        AreaObjectBase.GetGridShadow(/* … */);
+    B71:
+        if (x0 == 0) goto B50;
+        AreaGridData.Cell(/* … */);
+        if (x0 != 0) goto B66;
+
+    B73:
         // fcmp s1, s0
-        if (ArmCondition.LE) goto B41;
-        // fcmp s1, s0
-        goto B43;
+        if (ArmCondition.GT) goto B40;
 
     B41:
         if (ArmCondition.PL) goto B44;
@@ -2879,24 +3043,24 @@ class AreaObjectCharacter
         if ((w9 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
-        goto B55;
+        goto B57;
 
     B54:
-        if ((w9 & (1UL << 0)) != 0) goto B55;
+        if ((w9 & (1UL << 0)) != 0) goto B57;
 
     B12:
         UnresolvedCall();
 
-    B55:
+    B57:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B23;
-        _ = AreaObjectAreaItem.ColorFader;
+        if (x8 == 0) goto B23;
+        if (x8 == 0) goto B24;
         if (w8 != 0) goto B17;
         UnresolvedCall();
 
     B17:
-        if (x19 == 0) goto B24;
+        if (x19 == 0) goto B60;
         ColorFader.Play(/* … */);
         goto B7;
 
@@ -2908,6 +3072,10 @@ class AreaObjectCharacter
 
     B21:
         return;
+
+    B60:
+        UnresolvedCall();
+        goto B52;
 
     B23:
         UnresolvedCall();
@@ -2945,6 +3113,7 @@ class AreaObjectCharacter
 
     B36:
         goto B46;
+        goto B43;
         goto B43;
         goto B43;
         goto B43;
@@ -3027,24 +3196,24 @@ class AreaObjectCharacter
         if ((w9 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B16;
-        goto B63;
+        goto B65;
 
     B62:
-        if ((w9 & (1UL << 0)) != 0) goto B63;
+        if ((w9 & (1UL << 0)) != 0) goto B65;
 
     B16:
         UnresolvedCall();
 
-    B63:
+    B65:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B27;
-        _ = AreaObjectAreaItem.ColorFader;
+        if (x8 == 0) goto B27;
+        if (x8 == 0) goto B28;
         if (w8 != 0) goto B21;
         UnresolvedCall();
 
     B21:
-        if (x19 == 0) goto B28;
+        if (x19 == 0) goto B68;
         ColorFader.Play(/* … */);
         goto B11;
 
@@ -3056,6 +3225,10 @@ class AreaObjectCharacter
 
     B25:
         return;
+
+    B68:
+        UnresolvedCall();
+        goto B60;
 
     B27:
         UnresolvedCall();
@@ -3100,6 +3273,7 @@ class AreaObjectCharacter
 
     B44:
         goto B54;
+        goto B51;
         goto B51;
         goto B51;
         goto B51;

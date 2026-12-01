@@ -527,15 +527,15 @@ class MusicViewDataBase
         // cmp w8, #0
         // cmp w8, #1
         if (ArmCondition.LT) goto B36;
-        goto B43;
+        goto B55;
 
     B15:
         // cmp x25, x8
         if (ArmCondition.GE) goto B36;
 
-    B43:
+    B55:
         UnresolvedCall();
-        CallConstructor<MusicViewDataBase.<>c__DisplayClass111_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         // cmp x25, x8
         if (ArmCondition.HS) goto B42;
         if (x21 == 0) goto B41;

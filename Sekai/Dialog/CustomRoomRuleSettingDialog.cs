@@ -69,6 +69,8 @@ class CustomRoomRuleSettingDialog
         UI.CustomIndexToggleGroup.SetSelectedIndexWithoutNotify(/* … */);
         if (x0 == 0) goto B10;
         UI.CustomIndexToggleGroup.SetSelectedIndexWithoutNotify(/* … */);
+        if (x0 == 0) goto B10;
+        UI.CustomIndexToggleGroup.SetSelectedIndexWithoutNotify(/* … */);
         if (x8 == 0) goto B10;
 
     B7:
@@ -237,6 +239,11 @@ class CustomRoomRuleSettingDialog
         return;
     }
 
+    private void OnScoreSelectTypeIndexChanged(int index)
+    {
+        return;
+    }
+
     private void OnScoreTypeIndexChanged(int index)
     {
         return;
@@ -244,8 +251,9 @@ class CustomRoomRuleSettingDialog
 
     public void Setup(Nullable<int> totalPowerMax, Nullable<int> totalPowerMin, CustomRoomSettingData initial, Action<CustomRoomSettingData, Nullable<int>, Nullable<int>> onDecide)
     {
-        // Generated implementations: 1, 1160 bytes total.
+        // Generated implementations: 1, 1168 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -277,6 +285,10 @@ class CustomRoomRuleSettingDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
         MasterDataManager.GetMasterConfigToInt(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x24 == 0) goto B11;
+        UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x24 == 0) goto B11;

@@ -112,11 +112,11 @@ class CheerfulCarnivalLiveController
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;
         _ = CP.Realtime.MultiplayCore<object>.InRoom;
-        if (w0 == 0) goto B6;
+        if (w0 == 0) goto B10;
         if (x0 == 0) goto B9;
         LiveOutUIController.ShowMultiLiveWaitingDialog(/* … */);
 
-    B6:
+    B10:
         LiveTransitioner.SafeFinish(/* … */);
         if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;

@@ -8,7 +8,22 @@ class MultiLiveFinalConfirmationPlayerCell.ViewData
         TailCall(System.Object..ctor);
     }
 
+    public string get_CustomScoreId()
+    {
+        return Result();
+    }
+
     public string get_Difficulty()
+    {
+        return Result();
+    }
+
+    public bool get_IsMasterClient()
+    {
+        return Result();
+    }
+
+    public PlayerStatus get_MasterClientStatus()
     {
         return Result();
     }
@@ -23,9 +38,29 @@ class MultiLiveFinalConfirmationPlayerCell.ViewData
         return Result();
     }
 
+    public ScoreSelectType get_ScoreSelectType()
+    {
+        return Result();
+    }
+
+    public void set_CustomScoreId(string value)
+    {
+        TailCall(Unresolved);
+    }
+
     public void set_Difficulty(string value)
     {
         TailCall(Unresolved);
+    }
+
+    public void set_IsMasterClient(bool value)
+    {
+        return;
+    }
+
+    public void set_MasterClientStatus(PlayerStatus value)
+    {
+        return;
     }
 
     public void set_PlayerInfo(PlayerInfo value)
@@ -34,6 +69,11 @@ class MultiLiveFinalConfirmationPlayerCell.ViewData
     }
 
     public void set_Prepared(bool value)
+    {
+        return;
+    }
+
+    public void set_ScoreSelectType(ScoreSelectType value)
     {
         return;
     }

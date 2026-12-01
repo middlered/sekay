@@ -411,11 +411,7 @@ class PlayerAvatarStateMachine
         Mysekai.PlayerStateActionData.SetInterceptFlag(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x0 == 0) goto B38;
-        Mysekai.PlayerStateActionData.SetInterceptFlag(/* … */);
+        CallConstructor<Mysekai.PlayerAvatarVisitOtherMysekaiState>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);

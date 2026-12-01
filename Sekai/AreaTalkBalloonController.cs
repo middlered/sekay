@@ -53,15 +53,38 @@ class AreaTalkBalloonController
 
     public void HidePause(float duration = 0.2)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B33:
+    B37:
         if (x0 == 0) goto B22;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+        // fcmp s8, #0.0
+        if (ArmCondition.LS) goto B12;
+
+    B39:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if (w0 == 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B43;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B44;
+        goto B45;
+
+    B43:
+        if ((w9 & (1UL << 0)) != 0) goto B45;
+
+    B44:
+        UnresolvedCall();
+
+    B45:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x19 == 0) goto B23;
+        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
+        goto B39;
 
     B12:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
@@ -81,7 +104,8 @@ class AreaTalkBalloonController
         UnresolvedCall();
         UnresolvedCall();
         if (x19 == 0) goto B23;
-        AreaTalkBalloon.FadeOut(/* … */);
+        if (x0 == 0) goto B23;
+        UnityEngine.CanvasGroup.set_alpha(/* … */);
         goto B12;
 
     B21:
@@ -92,6 +116,9 @@ class AreaTalkBalloonController
 
     B23:
         UnresolvedCall();
+        goto B29;
+        goto B29;
+        goto B29;
         goto B29;
         goto B29;
         goto B29;
@@ -280,7 +307,9 @@ class AreaTalkBalloonController
         CallIndirect(x9);
         _ = UnityEngine.Component.transform;
         if (x26 == 0) goto B31;
-        AreaTalkBalloon.SetupHUD(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         AreaTalkBalloon.PlayDependMapClock(/* … */);
@@ -292,15 +321,38 @@ class AreaTalkBalloonController
 
     public void ShowResume(float duration = 0.2)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B33:
+    B37:
         if (x0 == 0) goto B22;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+        // fcmp s8, #0.0
+        if (ArmCondition.LS) goto B12;
+
+    B39:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if (w0 == 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B43;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B44;
+        goto B45;
+
+    B43:
+        if ((w9 & (1UL << 0)) != 0) goto B45;
+
+    B44:
+        UnresolvedCall();
+
+    B45:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x19 == 0) goto B23;
+        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
+        goto B39;
 
     B12:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
@@ -320,7 +372,8 @@ class AreaTalkBalloonController
         UnresolvedCall();
         UnresolvedCall();
         if (x19 == 0) goto B23;
-        AreaTalkBalloon.FadeIn(/* … */);
+        if (x0 == 0) goto B23;
+        UnityEngine.CanvasGroup.set_alpha(/* … */);
         goto B12;
 
     B21:
@@ -331,6 +384,9 @@ class AreaTalkBalloonController
 
     B23:
         UnresolvedCall();
+        goto B29;
+        goto B29;
+        goto B29;
         goto B29;
         goto B29;
         goto B29;

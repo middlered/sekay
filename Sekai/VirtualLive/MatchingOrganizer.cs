@@ -247,8 +247,8 @@ class MatchingOrganizer
 
     public void JoinPrivateRoom(int inputRoomNumber, Action<Nullable<int>> onJoinComplete, Action onMatchingFailed, MatchingOrganizer.Mode mode = (MatchingOrganizer.Mode)0)
     {
-        // Generated implementations: 1, 524 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 528 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -257,9 +257,9 @@ class MatchingOrganizer
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<VirtualLive.MatchingOrganizer.<>c__DisplayClass34_0>(/* … */);
         if (x22 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();

@@ -17,13 +17,13 @@ class PlayerAvatarEnterMoveHouseState
 
     private UniTask DisableAvatar()
     {
-        // Async MoveNext: 1180 bytes, 81 blocks, 34 conditional branches.
+        // Async MoveNext: 1172 bytes, 80 blocks, 33 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
-        // Async call: Sekai.Avatar.AvatarBase.SetVisible x1
         // Async call: Sekai.Mysekai.GameStateManager.get_CurrentType x1
+        // Async call: Sekai.Mysekai.PlayerAvatarView.SetVisible x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 1192 bytes total.
+        // Generated implementations: 2, 1184 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -92,9 +92,8 @@ class PlayerAvatarEnterMoveHouseState
         if (x0 == 0) goto B8;
         Mysekai.PlayerStateActionData.SetInterceptFlag(/* … */);
         if (x8 == 0) goto B8;
-        if (x8 == 0) goto B8;
         if (x0 == 0) goto B8;
-        TailCall(Sekai.Avatar.AvatarBase.SetVisible);
+        TailCall(Sekai.Mysekai.PlayerAvatarView.SetVisible);
 
     B8:
         UnresolvedCall();

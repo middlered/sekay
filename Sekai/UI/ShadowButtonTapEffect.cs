@@ -5,7 +5,7 @@ class ShadowButtonTapEffect
 {
     public ShadowButtonTapEffect()
     {
-        TailCall(Sekai.UI.ButtonViewInteractionBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     private void Awake()

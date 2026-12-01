@@ -5,7 +5,7 @@ class CharacterMissionDetailDialog
 {
     public CharacterMissionDetailDialog()
     {
-        TailCall(Sekai.Common2ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     protected override void OnClickOK()

@@ -364,6 +364,30 @@ class MasterMusicAllModel
         UnresolvedCall();
     }
 
+    public float get_FillerSec()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x20 != 0) goto B5;
+        if (x8 == 0) goto B8;
+        UnresolvedCall();
+        CallConstructor<MasterMusicModel>(/* … */);
+        UnresolvedCall();
+        if (x20 == 0) goto B7;
+
+    B5:
+        if (x8 == 0) goto B8;
+        return Result();
+
+    B7:
+        return Result();
+
+    B8:
+        UnresolvedCall();
+    }
+
     public int get_Id()
     {
         if (x8 == 0) goto B2;
@@ -371,6 +395,42 @@ class MasterMusicAllModel
 
     B2:
         return Result();
+    }
+
+    public bool get_IsForVirtualSinger()
+    {
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = MasterMusicAllModel.MusicVocals;
+        if (x0 == 0) goto B6;
+        if (w9 == 0) goto B7;
+        if (x19 != 0) goto B11;
+        goto B8;
+
+    B6:
+        return Result();
+
+    B7:
+        UnresolvedCall();
+        if (x19 != 0) goto B11;
+
+    B8:
+        if (w10 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B11:
+        TailCall(System.Linq.Enumerable.All<__Il2CppFullySharedGenericType>);
     }
 
     public bool get_IsLimitedTimeMusic()

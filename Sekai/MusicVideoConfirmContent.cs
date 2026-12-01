@@ -315,13 +315,24 @@ class MusicVideoConfirmContent
     private void OnChangeVocal()
     {
         MusicSettingDataList.LoadFromStorage(/* … */);
-        if (x8 == 0) goto B6;
-        if (x8 == 0) goto B6;
-        if (x0 == 0) goto B6;
+        if (x8 == 0) goto B16;
+        if (x8 == 0) goto B16;
+        if (x0 == 0) goto B16;
         MusicSettingDataList.GetOrCreateSettingData(/* … */);
-        TailCall(Sekai.MusicSettingDataList.SaveToStorage);
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B6:
+    B14:
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
+        TailCall(Unresolved);
+
+    B16:
         UnresolvedCall();
     }
 

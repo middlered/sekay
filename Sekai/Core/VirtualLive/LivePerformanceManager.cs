@@ -739,7 +739,7 @@ class LivePerformanceManager
     public void Setup(VirtualLiveController controller)
     {
         // Generated implementations: 1, 204 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -748,18 +748,10 @@ class LivePerformanceManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B23:
+    B30:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B25;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B25:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.VirtualLive.MusicVideoManager>(/* … */);
         UnresolvedCall();
         if (x20 == 0) goto B19;
         _ = UnityEngine.Component.transform;

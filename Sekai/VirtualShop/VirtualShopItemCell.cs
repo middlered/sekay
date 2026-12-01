@@ -246,15 +246,27 @@ class VirtualShopItemCell
         if (x23 == 0) goto B133;
         UI.CustomTextMesh.SetWordingText(/* … */);
         if (x0 == 0) goto B133;
-        goto B151;
+        UI.CustomTextMesh.SetActive(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B186;
+        goto B187;
 
     B149:
         if (x0 == 0) goto B133;
-
-    B151:
         UI.CustomTextMesh.SetActive(/* … */);
-        _ = VirtualShop.VirtualShopItemCell.ViewData.IsCostPaidJewel;
-        if (w8 == 0) goto B156;
+        if ((w8 & (1UL << 0)) != 0) goto B187;
+
+    B186:
+        UnresolvedCall();
+
+    B187:
+        if (x23 == 0) goto B133;
+        if ((w8 & (1UL << 0)) != 0) goto B190;
+        UnresolvedCall();
+
+    B190:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B156;
         if (x0 == 0) goto B133;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B133;
@@ -318,8 +330,13 @@ class VirtualShopItemCell
         if (x8 == 0) goto B133;
         // cmp w24, #1
         if (ArmCondition.LT) goto B102;
-        if (x0 == 0) goto B133;
-        _ = VirtualShop.VirtualShopItemCell.ViewData.IsSoldOut;
+        if (x22 == 0) goto B133;
+        if ((w8 & (1UL << 0)) != 0) goto B194;
+        UnresolvedCall();
+
+    B194:
+        if (x8 == 0) goto B133;
+        System.String.op_Equality(/* … */);
         if (x0 != 0) goto B103;
         goto B133;
 

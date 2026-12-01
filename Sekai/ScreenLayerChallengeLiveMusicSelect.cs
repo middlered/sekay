@@ -239,6 +239,7 @@ class ScreenLayerChallengeLiveMusicSelect
 
     private void SetupCellPhone()
     {
+        // Generated implementations: 1, 12 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

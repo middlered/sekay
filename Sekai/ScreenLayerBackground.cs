@@ -5,7 +5,7 @@ class ScreenLayerBackground
 {
     public ScreenLayerBackground()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.ScreenLayer..ctor);
     }
 
     public void ChangeBackground(ScreenLayerBackground.BackgroundType type, Action<CrossFader.FinishedStatus> onFinished)
@@ -85,27 +85,31 @@ class ScreenLayerBackground
     public void HideBackground(Action<CrossFader.FinishedStatus> onFinished)
     {
         // cmp w8, #3
-        if (ArmCondition.GT) goto B21;
-        // cmp w8, #1
-        if (ArmCondition.EQ) goto B8;
-        // cmp w8, #2
+        if (ArmCondition.LE) goto B18;
+        // cmp w8, #5
+        if (ArmCondition.GT) goto B30;
+        // cmp w8, #4
         if (ArmCondition.EQ) goto B24;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B12;
+        if (x0 != 0) goto B15;
+        goto B16;
+
+    B18:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B10;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B31;
         // cmp w8, #3
         if (ArmCondition.NE) goto B12;
         if (x0 != 0) goto B15;
         goto B16;
 
-    B21:
-        // cmp w8, #4
-        if (ArmCondition.EQ) goto B10;
-        // cmp w8, #5
+    B30:
+        // cmp w8, #6
         if (ArmCondition.EQ) goto B14;
         // cmp w8, #7
         if (ArmCondition.NE) goto B12;
-        if (x0 != 0) goto B15;
-        goto B16;
-
-    B8:
         if (x0 != 0) goto B15;
         goto B16;
 
@@ -128,6 +132,10 @@ class ScreenLayerBackground
 
     B15:
         TailCall(Sekai.CommonBackground.Hide);
+
+    B31:
+        if (x0 != 0) goto B15;
+        goto B16;
     }
 
     private void HideBackgroundAll()
@@ -213,10 +221,11 @@ class ScreenLayerBackground
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        if (x0 == 0) goto B7;
+        ScreenLayer.ScreenBootDone(/* … */);
+        if (x0 == 0) goto B10;
         TailCall(Sekai.CrossFader.Initialize);
 
-    B7:
+    B10:
         UnresolvedCall();
     }
 
@@ -257,7 +266,7 @@ class ScreenLayerBackground
 
     public override void OnWillExit()
     {
-        return;
+        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
     }
 
     private void SetActiveCommonParticle(bool active)

@@ -177,7 +177,7 @@ class MusicSelectListCell
         UnresolvedCall();
     }
 
-    public virtual void Setup(MusicViewDataBase data, MusicDifficulty difficulty, MusicSelect.CellViewMode cellViewMode = (MusicSelect.CellViewMode)0, bool isCheck = false, bool isOpenTournament = false)
+    public virtual void Setup(MusicViewDataBase data, MusicDifficulty difficulty, MusicSelect.CellViewMode cellViewMode = (MusicSelect.CellViewMode)0, bool isCheck = false, bool isOpenTournament = false, Dictionary<MusicDifficulty, UserCustomMusicScorePublishedResponse> selectedCustomScores)
     {
         if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
@@ -187,7 +187,8 @@ class MusicSelectListCell
         UnresolvedCall();
         if (x0 == 0) goto B9;
         UnresolvedCall();
-        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B10;
+        UnresolvedCall();
         CallIndirect(x9);
         if (x0 == 0) goto B11;
         CallIndirect(x9);

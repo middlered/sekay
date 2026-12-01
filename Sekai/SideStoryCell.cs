@@ -228,7 +228,7 @@ class SideStoryCell
 
     private UniTask OnExitStartScenarioCore()
     {
-        // Async MoveNext: 2616 bytes, 171 blocks, 64 conditional branches.
+        // Async MoveNext: 2632 bytes, 173 blocks, 65 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Sekai.CardThumbnailViewDataBase..ctor x1
@@ -236,12 +236,12 @@ class SideStoryCell
         // Async call: Sekai.CardUtility.GetEpisodeReadBonus x1
         // Async call: Sekai.CardUtility.GetTotalPower x2
         // Async call: Sekai.HeaderUtility.HideHeader x1
+        // Async call: Sekai.HeaderUtility.ShowHeader x1
         // Async call: Sekai.MasterCardEpisodeModel.get_Power1BonusFixed x1
         // Async call: Sekai.MasterCardEpisodeModel.get_Power2BonusFixed x1
         // Async call: Sekai.MasterCardEpisodeModel.get_Power3BonusFixed x1
         // Async call: Sekai.ScreenManager.ShowSubWindowDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
-        // Async call: Sekai.SideStoryCell.OnErrorEpisodeAPI x1
         // Async call: Sekai.SideStoryCell.Setup x1
         // Async call: Sekai.SideStoryCell.ShowReadEpisodeRewardDialog x1
         // Async call: Sekai.UI.UIPartsEpisodeButton.SetActiveSkipBalloon x2
@@ -250,7 +250,7 @@ class SideStoryCell
         // Async call: Sekai.UserDataManager.GetCard x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
-        // Generated implementations: 4, 2800 bytes total.
+        // Generated implementations: 4, 2816 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -644,8 +644,8 @@ class SideStoryCell
 
     public void Setup(MasterCard master, Action onFinishStory, Action onPlayStory)
     {
-        // Generated implementations: 3, 380 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B59;
+        // Generated implementations: 3, 368 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -665,9 +665,9 @@ class SideStoryCell
         UnresolvedCall();
         UnresolvedCall();
 
-    B59:
+    B62:
         UnresolvedCall();
-        CallConstructor<SideStoryCell.<>c__DisplayClass31_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B58;
         UnresolvedCall();
         UnresolvedCall();
@@ -841,7 +841,7 @@ class SideStoryCell
 
     private void ShowEpisodeReadConfirmDialogCore(bool justUnlock)
     {
-        // Async MoveNext: 1312 bytes, 72 blocks, 23 conditional branches.
+        // Async MoveNext: 1384 bytes, 76 blocks, 25 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.AssetBundleNames.GetCardStoryScenarioBundleName x1
         // Async call: Sekai.AssetBundleNames.GetCardStoryVoiceBundleName x1
@@ -849,11 +849,11 @@ class SideStoryCell
         // Async call: Sekai.MasterCardEpisodeModel.get_ScenarioId x2
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
-        // Async call: Sekai.SideStoryCell.OnClickEpisodeReadConfirmDialogPlayExistVoice x1
-        // Async call: Sekai.SideStoryCell.OnClickEpisodeReadConfirmDialogPlayNoneVoice x1
+        // Async call: Sekai.SideStoryCell.ExecuteEpisodeAPI x2
+        // Async call: Sekai.SideStoryCell.PlayScenario x2
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
         // Async call: Sekai.StoryReadConfirmDialog.SetupAsync x1
-        // Generated implementations: 2, 1324 bytes total.
+        // Generated implementations: 2, 1396 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

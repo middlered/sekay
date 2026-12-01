@@ -114,12 +114,12 @@ class LiveMultiLiveController
         if (x20 == 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B15:
+    B16:
         UnresolvedCall();
-        CallConstructor<MultiLive.MultiLiveInGameAdapter>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         CallConstructor<MultiLive.MultiLiveRoomBase>(/* … */);
         UnresolvedCall();

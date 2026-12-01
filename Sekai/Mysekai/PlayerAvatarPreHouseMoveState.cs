@@ -18,9 +18,8 @@ class PlayerAvatarPreHouseMoveState
     public override void Initialize()
     {
         if (x8 == 0) goto B3;
-        if (x8 == 0) goto B3;
         if (x0 == 0) goto B3;
-        TailCall(Sekai.Avatar.AvatarBase.SetVisible);
+        TailCall(Sekai.Mysekai.PlayerAvatarView.SetVisible);
 
     B3:
         UnresolvedCall();

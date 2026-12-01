@@ -24,6 +24,8 @@ class CustomRoomCreateContent
         UI.CustomIndexToggleGroup.SetSelectedIndexWithoutNotify(/* … */);
         if (x0 == 0) goto B31;
         UI.CustomIndexToggleGroup.SetSelectedIndexWithoutNotify(/* … */);
+        if (x0 == 0) goto B31;
+        UI.CustomIndexToggleGroup.SetSelectedIndexWithoutNotify(/* … */);
         if (x8 == 0) goto B25;
         if (x8 == 0) goto B25;
         if (x8 == 0) goto B31;
@@ -718,12 +720,12 @@ class CustomRoomCreateContent
         if (w0 != 0) goto B15;
 
     B4:
-        if (x8 == 0) goto B6;
+        if (x8 == 0) goto B19;
 
     B5:
         CallIndirect(x9);
 
-    B6:
+    B19:
         CustomRoomCreateContent.GetSelectedDifficulties(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B18;
@@ -756,7 +758,7 @@ class CustomRoomCreateContent
         CallIndirect(x9);
         UnresolvedCall();
         if (x8 != 0) goto B5;
-        goto B6;
+        goto B19;
 
     B18:
         UnresolvedCall();
@@ -818,6 +820,11 @@ class CustomRoomCreateContent
     private void OnPlayerInfoSettingIndexChanged(int index)
     {
         // cmp w1, #0
+        return;
+    }
+
+    private void OnScoreSelectTypeIndexChanged(int index)
+    {
         return;
     }
 
@@ -923,8 +930,12 @@ class CustomRoomCreateContent
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B82;
+        MasterDataManager.GetMasterConfigToInt(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B27;
         MasterDataManager.GetMasterConfigToInt(/* … */);
@@ -933,9 +944,6 @@ class CustomRoomCreateContent
         MasterDataManager.GetMasterConfigToInt(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B29;
-        MasterDataManager.GetMasterConfigToInt(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B30;
         MasterDataManager.GetMasterConfigToInt(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -958,12 +966,12 @@ class CustomRoomCreateContent
     B10:
         UnresolvedCall();
         CallConstructor<MultiLive.MultiRoomMatchingOrganizer.CreatePrivateRoomRequest>(/* … */);
-        if (x21 == 0) goto B31;
+        if (x21 == 0) goto B30;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B32;
+        if (x20 == 0) goto B31;
         if (x9 == 0) goto B16;
 
     B14:
@@ -988,7 +996,7 @@ class CustomRoomCreateContent
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B33;
+        if (x20 == 0) goto B32;
         ConnectingSubWindowDialog.Setup(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -999,6 +1007,10 @@ class CustomRoomCreateContent
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B33;
+        UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B34;
@@ -1020,6 +1032,10 @@ class CustomRoomCreateContent
     B26:
         UnresolvedCall();
         goto B10;
+
+    B82:
+        UnresolvedCall();
+        goto B78;
 
     B27:
         UnresolvedCall();
@@ -1064,6 +1080,7 @@ class CustomRoomCreateContent
     B37:
         UnresolvedCall();
         goto B78;
+        goto B70;
         goto B70;
         goto B70;
         goto B70;

@@ -3,18 +3,15 @@ namespace Sekai;
 
 class ScreenLayerOtherProfileBase.BootArgs
 {
-    public BootArgs(long userId, string location, IMysekaiReportCategoryData mysekaiReportCategoryData)
+    public BootArgs(long userId, FriendRequestSentLocation location, IMysekaiReportCategoryData mysekaiReportCategoryData)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
-        UnresolvedCall();
 
     B2:
-        UnresolvedCall();
         CallConstructor<ScreenLayer.BootArgBase>(/* … */);
         UnresolvedCall();
-        UnresolvedCall();
-        if (w8 == 0) goto B10;
+        if (w8 == 0) goto B6;
         if ((w8 & (1UL << 0)) == 0) goto B7;
 
     B4:
@@ -23,7 +20,7 @@ class ScreenLayerOtherProfileBase.BootArgs
     B5:
         TailCall(Unresolved);
 
-    B10:
+    B6:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B4;
 
@@ -36,15 +33,9 @@ class ScreenLayerOtherProfileBase.BootArgs
         goto B5;
     }
 
-    public BootArgs(long userId, string location, string communityReportLocation)
+    public BootArgs(long userId, FriendRequestSentLocation location, string communityReportLocation)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
-        UnresolvedCall();
         CallConstructor<ScreenLayer.BootArgBase>(/* … */);
-        UnresolvedCall();
         TailCall(Unresolved);
     }
 

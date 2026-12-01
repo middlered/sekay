@@ -79,9 +79,9 @@ class TicketExchangeCell
         if (x8 == 0) goto B25;
         if (x0 == 0) goto B25;
         UnityEngine.GameObject.SetActive(/* … */);
+        if (x8 == 0) goto B25;
         if (x0 == 0) goto B25;
-        _ = TicketExchangeCell.ViewData.HasFreebie;
-        if (x20 == 0) goto B25;
+        // cmp x8, #0
         UnityEngine.GameObject.SetActive(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);

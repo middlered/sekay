@@ -379,7 +379,8 @@ class DeckView
 
     B106:
         if (x22 == 0) goto B39;
-        DeckCardView.SetActiveAttribute(/* … */);
+        if (x0 == 0) goto B39;
+        UIPartsCardInfoView.SetActiveAttribute(/* … */);
         DeckCardView.SetActiveFrame(/* … */);
         // cmp x24, x8
         if (ArmCondition.LT) goto B106;
@@ -502,7 +503,8 @@ class DeckView
 
     B3:
         if (x20 == 0) goto B7;
-        DeckCardView.SetActiveAttribute(/* … */);
+        if (x0 == 0) goto B7;
+        UIPartsCardInfoView.SetActiveAttribute(/* … */);
         DeckCardView.SetActiveFrame(/* … */);
         // cmp w22, w8
         if (ArmCondition.LT) goto B3;

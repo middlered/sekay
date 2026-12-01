@@ -5,22 +5,24 @@ class StageInfo
 {
     public StageInfo(int id = 1)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        TailCall(Unresolved);
+        UnresolvedCall();
+        return Result();
     }
 
-    public StageInfo(int id, bool overrideTexture, PenlightInfo penlightInfo, StageDecorationInfo[] stageDecorationInfos, bool enableLensFlare, bool enableWaterCaustics, bool enableHeightFog, bool enablePlanarReflection, bool enablePlanarReflectionSorting, bool enableEffectDistortion, bool inheritStage, int[] additionalOverrideTextureMusicVideoIds, bool overrideAdditionalStageTexture, StageDecorationInfo[] additionalStageDecorationInfos)
+    public StageInfo(int id, bool overrideTexture, PenlightInfo penlightInfo, StageDecorationInfo[] stageDecorationInfos, bool enableLensFlare, bool enableWaterCaustics, bool enableHeightFog, bool enablePlanarReflection, bool enablePlanarReflectionSorting, bool enableEffectDistortion, bool inheritStage, int[] additionalOverrideTextureMusicVideoIds, bool overrideAdditionalStageTexture, StageDecorationInfo[] additionalStageDecorationInfos, bool skipBaseStageLoad = false)
     {
         UnresolvedCall();
         UnresolvedCall();
-        TailCall(Unresolved);
+        UnresolvedCall();
+        return Result();
     }
 
     public int[] get_AdditionalOverrideTextureMusicVideoIds()
@@ -84,6 +86,11 @@ class StageInfo
     }
 
     public PenlightInfo get_PenlightInfo()
+    {
+        return Result();
+    }
+
+    public bool get_SkipBaseStageLoad()
     {
         return Result();
     }

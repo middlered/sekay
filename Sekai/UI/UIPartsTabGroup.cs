@@ -8,6 +8,16 @@ class UIPartsTabGroup
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
+    public void Hide()
+    {
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B2;
+        TailCall(UnityEngine.GameObject.SetActive);
+
+    B2:
+        UnresolvedCall();
+    }
+
     private void OnClickCell(int selectIndex)
     {
         UI.UIPartsTabGroup.SetupCell(/* … */);
@@ -363,6 +373,16 @@ class UIPartsTabGroup
     B46:
         UnresolvedCall();
         goto B17;
+    }
+
+    public void Show()
+    {
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B2;
+        TailCall(UnityEngine.GameObject.SetActive);
+
+    B2:
+        UnresolvedCall();
     }
 
     public void ShowCover(bool isShow)

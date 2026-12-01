@@ -5,7 +5,7 @@ class UIParts3DAvatarViewer
 {
     public UIParts3DAvatarViewer()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.UIParts3DViewerBase..ctor);
     }
 
     public void ChangeAccessory(MasterAvatarAccessory accessory)
@@ -140,7 +140,7 @@ class UIParts3DAvatarViewer
 
     B2:
         // cmp w9, #2
-        if (ArmCondition.LO) goto B12;
+        if (ArmCondition.LO) goto B13;
         // cmp w8, #2
         // ccmp w8, #4, #4, ne
         if (ArmCondition.NE) goto B9;
@@ -151,7 +151,7 @@ class UIParts3DAvatarViewer
         UnresolvedCall();
         goto B9;
 
-    B12:
+    B13:
         UIParts3DViewerBase.StartDownload(/* … */);
 
     B9:
@@ -165,15 +165,19 @@ class UIParts3DAvatarViewer
 
     public override IEnumerator Destroy()
     {
-        // Generated implementations: 6, 344 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 268 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIParts3DAvatarViewer.<Destroy>d__24>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     protected override List<string> GetDownloadBundles()
@@ -371,7 +375,7 @@ class UIParts3DAvatarViewer
     B2:
         if (x0 == 0) goto B7;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B9;
+        if (ArmCondition.LT) goto B11;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B7;
@@ -379,7 +383,7 @@ class UIParts3DAvatarViewer
         UIParts3DViewerBase.StartDownload(/* … */);
         return;
 
-    B9:
+    B11:
         TailCall(Sekai.UIParts3DViewerBase.StartDownload);
 
     B7:
@@ -555,7 +559,7 @@ class UIParts3DAvatarViewer
 
     B8:
         // cmp w8, #2
-        if (ArmCondition.NE) goto B16;
+        if (ArmCondition.NE) goto B17;
 
     B9:
         if (x0 == 0) goto B15;
@@ -565,7 +569,7 @@ class UIParts3DAvatarViewer
     B11:
         return;
 
-    B16:
+    B17:
         TailCall(Sekai.UIParts3DViewerBase.StartDownload);
 
     B13:

@@ -3,10 +3,14 @@ namespace Sekai.Live;
 
 class NoteBase
 {
-    public NoteBase(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, LiveBundleBuildData bundleBuildData, float speedRatio, NoteType type = (NoteType)0)
+    public NoteBase()
+    {
+        TailCall(System.Object..ctor);
+    }
+
+    public NoteBase(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, float speedRatio, float laneOffset, NoteType type = (NoteType)0)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -21,27 +25,22 @@ class NoteBase
         CallIndirect(x9);
         CallIndirect(x9);
         CallIndirect(x9);
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
-        LiveUtility.GetLaneOffset(/* … */);
         CallIndirect(x9);
         CallIndirect(x9);
         CallIndirect(x9);
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B7;
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         TailCall(Unresolved);
 
-    B7:
+    B5:
         UnresolvedCall();
     }
 
@@ -205,7 +204,18 @@ class NoteBase
         TailCall(CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>);
     }
 
-    public virtual void SetChildNote(NoteBase note)
+    public virtual void ResetNote()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        CallIndirect(x9);
+        CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        return;
+    }
+
+    public void SetChildNote(NoteBase note)
     {
         TailCall(Unresolved);
     }
@@ -237,6 +247,11 @@ class NoteBase
     public virtual void SetSkip(bool skip)
     {
         TailJumpIndirect(x3);
+    }
+
+    public void SetStateUnnotice(NoteState state)
+    {
+        return;
     }
 
     public virtual void Terminate()
@@ -334,7 +349,7 @@ class NoteBase
         return Result();
     }
 
-    public virtual NoteLineType get_LineType()
+    public NoteLineType get_LineType()
     {
         return Result();
     }
@@ -399,37 +414,37 @@ class NoteBase
         return Result();
     }
 
-    protected virtual void set_Category(NoteCategory value)
+    public virtual void set_Category(NoteCategory value)
     {
         return;
     }
 
-    private void set_DefaultLeftLane(int value)
+    public void set_DefaultLeftLane(int value)
     {
         return;
     }
 
-    private void set_DefaultRightLane(int value)
+    public void set_DefaultRightLane(int value)
     {
         return;
     }
 
-    protected void set_Direction(NoteDirection value)
+    public void set_Direction(NoteDirection value)
     {
         return;
     }
 
-    protected virtual void set_Id(int value)
+    public virtual void set_Id(int value)
     {
         return;
     }
 
-    protected virtual void set_IsFever(bool value)
+    public virtual void set_IsFever(bool value)
     {
         return;
     }
 
-    protected virtual void set_IsSkip(bool value)
+    public virtual void set_IsSkip(bool value)
     {
         return;
     }
@@ -469,12 +484,17 @@ class NoteBase
         return;
     }
 
-    protected void set_MusicScoreInfo(MusicScoreInfo value)
+    public void set_LineType(NoteLineType value)
     {
         return;
     }
 
-    protected void set_NoteList(List<NoteBase> value)
+    public void set_MusicScoreInfo(MusicScoreInfo value)
+    {
+        return;
+    }
+
+    public void set_NoteList(List<NoteBase> value)
     {
         TailCall(Unresolved);
     }
@@ -544,7 +564,7 @@ class NoteBase
         return;
     }
 
-    protected void set_Type(NoteType value)
+    public void set_Type(NoteType value)
     {
         return;
     }
@@ -554,7 +574,7 @@ class NoteBase
         TailCall(Unresolved);
     }
 
-    protected void set_offsetTime(float value)
+    public void set_offsetTime(float value)
     {
         return;
     }

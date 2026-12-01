@@ -5,7 +5,13 @@ class RenderProperty
 {
     static RenderProperty()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -65,7 +71,7 @@ class RenderProperty
         UnresolvedCall();
         UnresolvedCall();
 
-    B27:
+    B39:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -119,6 +125,13 @@ class RenderProperty
         CallConstructor<UnityEngine.Rendering.RenderTargetIdentifier>(/* … */);
         CallConstructor<UnityEngine.Rendering.RenderTargetIdentifier>(/* … */);
         UnityEngine.Shader.PropertyToID(/* … */);
+        UnityEngine.Shader.PropertyToID(/* … */);
+        UnityEngine.Shader.PropertyToID(/* … */);
+        UnityEngine.Shader.PropertyToID(/* … */);
+        UnityEngine.Shader.PropertyToID(/* … */);
+        UnityEngine.Shader.PropertyToID(/* … */);
+        UnityEngine.Shader.PropertyToID(/* … */);
+        CallConstructor<UnityEngine.Rendering.RenderTargetIdentifier>(/* … */);
         UnityEngine.Shader.PropertyToID(/* … */);
         UnityEngine.Shader.PropertyToID(/* … */);
         UnityEngine.Shader.PropertyToID(/* … */);
@@ -126,22 +139,22 @@ class RenderProperty
         UnityEngine.Shader.PropertyToID(/* … */);
         UnityEngine.Shader.PropertyToID(/* … */);
 
-    B3:
+    B40:
         UnresolvedCall();
         System.String.Format(/* … */);
         UnityEngine.Shader.PropertyToID(/* … */);
-        if (x24 == 0) goto B26;
-        // cmp x23, x8
+        if (x25 == 0) goto B26;
+        // cmp x22, x8
         if (ArmCondition.HS) goto B25;
         if (x8 == 0) goto B26;
-        // cmp x23, x10
+        // cmp x22, x10
         if (ArmCondition.HS) goto B25;
         CallConstructor<UnityEngine.Rendering.RenderTargetIdentifier>(/* … */);
-        if (x24 == 0) goto B26;
-        // cmp x23, x8
+        if (x25 == 0) goto B26;
+        // cmp x22, x8
         if (ArmCondition.HS) goto B25;
         // cmp x20, #0x13
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B40;
         UnresolvedCall();
         if (x10 == 0) goto B26;
         // tst w9, #0xfffffffc

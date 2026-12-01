@@ -35,10 +35,11 @@ class GachaFixedBonusMemberRecollectionContent
 
     private UniTask CreateMemberCell()
     {
-        // Async MoveNext: 1100 bytes, 61 blocks, 25 conditional branches.
-        // Async call: Sekai.GachaFixedBonusMemberRecollectionContent.GetContentType x1
+        // Async MoveNext: 1232 bytes, 71 blocks, 31 conditional branches.
+        // Async call: <PrivateImplementationDetails>.ThrowSwitchExpressionException x1
+        // Async call: Sekai.ApiData.MasterGachaBonusItemReceivableRewardGroup.get_GachaBonusRewardType x1
         // Async call: Sekai.GachaUtility.GetFixedRarityRate x1
-        // Generated implementations: 2, 1112 bytes total.
+        // Generated implementations: 2, 1244 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -52,10 +53,9 @@ class GachaFixedBonusMemberRecollectionContent
 
     private UniTask CreateRecollectionRandomGachaCells()
     {
-        // Async MoveNext: 1000 bytes, 61 blocks, 25 conditional branches.
-        // Async call: Sekai.GachaFixedBonusMemberRecollectionContent.CreateMemberCell x1
+        // Async MoveNext: 1108 bytes, 63 blocks, 26 conditional branches.
         // Async call: Sekai.GachaMemberContent.CreateWordCell x2
-        // Generated implementations: 2, 1012 bytes total.
+        // Generated implementations: 2, 1120 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -69,10 +69,9 @@ class GachaFixedBonusMemberRecollectionContent
 
     private UniTask CreateRecollectionSelectableGachaCells()
     {
-        // Async MoveNext: 976 bytes, 58 blocks, 24 conditional branches.
-        // Async call: Sekai.GachaFixedBonusMemberRecollectionContent.CreateMemberCell x1
+        // Async MoveNext: 1084 bytes, 60 blocks, 25 conditional branches.
         // Async call: Sekai.GachaMemberContent.CreateWordCell x1
-        // Generated implementations: 2, 988 bytes total.
+        // Generated implementations: 2, 1096 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

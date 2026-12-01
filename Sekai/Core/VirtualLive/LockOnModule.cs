@@ -408,22 +408,28 @@ class LockOnModule
 
     private bool IsTargetVisible(Rect rect, List<LockOnModule.CameraCheckJointParam> list)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B62;
+        if ((w8 & (1UL << 0)) != 0) goto B75;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B61:
+    B75:
+        if (x8 == 0) goto B80;
+        if (x0 == 0) goto B47;
+        System.WeakReference<object>.TryGetTarget(/* … */);
+        if (w0 == 0) goto B80;
+        if (x8 == 0) goto B47;
+        CallIndirect(x9);
+        if ((w8 & (1UL << 0)) == 0) goto B82;
+
+    B80:
+        if (w8 == 0) goto B62;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B63;
         goto B46;
-
-    B4:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B61;
 
     B62:
         UnresolvedCall();
@@ -434,7 +440,7 @@ class LockOnModule
         if (x20 == 0) goto B46;
         if (x0 == 0) goto B47;
         System.WeakReference<object>.TryGetTarget(/* … */);
-        if (w0 == 0) goto B45;
+        if (w0 == 0) goto B84;
         if (x8 == 0) goto B47;
         if (x0 == 0) goto B47;
         _ = UnityEngine.GameObject.transform;
@@ -455,7 +461,7 @@ class LockOnModule
         // cmp w8, #1
         if (ArmCondition.NE) goto B67;
         // fcmp s11, s0
-        if (ArmCondition.MI) goto B72;
+        if (ArmCondition.MI) goto B85;
 
     B67:
         if ((w8 & (1UL << 0)) == 0) goto B25;
@@ -467,6 +473,10 @@ class LockOnModule
 
     B23:
         goto B30;
+
+    B82:
+        Core.VirtualLive.LockOnModule.TrySwitchToAlternativeTarget(/* … */);
+        goto B46;
 
     B25:
         UnresolvedCall();
@@ -485,13 +495,23 @@ class LockOnModule
 
     B30:
         // fcmp s0, #0.0
-        if (ArmCondition.EQ) goto B45;
+        if (ArmCondition.EQ) goto B84;
         if (x0 == 0) goto B47;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B47;
         _ = UnityEngine.Transform.forward;
         // fcmp s0, #0.0
-        if (ArmCondition.MI) goto B45;
+        if (ArmCondition.PL) goto B70;
+
+    B84:
+
+    B46:
+        return Result();
+
+    B85:
+        goto B46;
+
+    B70:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B35:
@@ -524,14 +544,6 @@ class LockOnModule
         UnresolvedCall();
         goto B46;
 
-    B45:
-
-    B46:
-        return Result();
-
-    B72:
-        goto B46;
-
     B47:
         UnresolvedCall();
 
@@ -562,6 +574,42 @@ class LockOnModule
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+    }
+
+    public bool IsTargeting(CharacterModel characterModel)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if (w8 == 0) goto B6;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B7;
+
+    B3:
+
+    B4:
+        return Result();
+
+    B5:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B6:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B7:
+        if (x0 == 0) goto B4;
+        System.WeakReference<object>.TryGetTarget(/* … */);
+        if (w0 == 0) goto B4;
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        UnityEngine.Object.op_Equality(/* … */);
+        return Result();
     }
 
     public void RequestClearTarget(LockOnModule.ClearTargetType type)
@@ -894,6 +942,39 @@ class LockOnModule
         UnresolvedCall();
     }
 
+    private bool TryClearIfCharacterIdMismatch(CharacterModel model)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
+        if (x20 == 0) goto B11;
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        // cmp w20, w8
+        if (ArmCondition.NE) goto B8;
+
+    B7:
+        return Result();
+
+    B8:
+        if (w8 == 0) goto B10;
+        Core.VirtualLive.LockOnModule.ClearTargetImpl(/* … */);
+
+    B10:
+        return Result();
+
+    B11:
+        UnresolvedCall();
+    }
+
     public bool TryClearTarget(CharacterModel characterModel, LockOnModule.ClearTargetType type)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -914,6 +995,73 @@ class LockOnModule
 
     B7:
         return Result();
+    }
+
+    private bool TrySwitchToAlternativeTarget(CharacterModel currentModel)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B9;
+        CallIndirect(x9);
+        if (w8 == 0) goto B6;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B7;
+        goto B9;
+
+    B6:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B9;
+
+    B7:
+        if (w8 == 0) goto B11;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B12;
+
+    B9:
+
+    B10:
+        return Result();
+
+    B11:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B9;
+
+    B12:
+        if (x21 == 0) goto B23;
+        if (x20 == 0) goto B23;
+        UnresolvedCall();
+        Core.VirtualLive.LockOnModule.SetupNewTarget(/* … */);
+        // cmp w22, #1
+        if (ArmCondition.NE) goto B18;
+        // cmp w23, w20
+        if (ArmCondition.NE) goto B18;
+        if (x21 != 0) goto B21;
+        goto B22;
+
+    B18:
+        // cmp w22, #2
+        if (ArmCondition.NE) goto B20;
+        goto B22;
+
+    B20:
+        if (x21 == 0) goto B22;
+
+    B21:
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        CallIndirect(x8);
+
+    B22:
+        goto B10;
+
+    B23:
+        UnresolvedCall();
     }
 
     public void Update()
@@ -937,7 +1085,7 @@ class LockOnModule
         if (ArmCondition.NE) goto B110;
         if (x0 == 0) goto B111;
         System.WeakReference<object>.TryGetTarget(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B130;
+        if ((w0 & (1UL << 0)) == 0) goto B165;
         Core.VirtualLive.LockOnModule.IsStageOut(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B110;
         if (w8 != 0) goto B117;
@@ -972,6 +1120,8 @@ class LockOnModule
         if (x0 == 0) goto B111;
         System.WeakReference<object>.TryGetTarget(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B132;
+        Core.VirtualLive.LockOnModule.TryClearIfCharacterIdMismatch(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B110;
         Core.VirtualLive.LockOnModule.IsStageOut(/* … */);
         if (w0 != 0) goto B128;
         // fcmp s8, #0.0
@@ -989,16 +1139,19 @@ class LockOnModule
     B44:
         // fcmp s8, s0
         if (ArmCondition.LT) goto B110;
-        if (w9 != 0) goto B123;
+        if (x0 == 0) goto B111;
+        System.WeakReference<object>.TryGetTarget(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B165;
+        if (w8 != 0) goto B155;
         UnresolvedCall();
 
-    B123:
+    B155:
         // cmp w8, #1
         if (ArmCondition.NE) goto B99;
         if (x0 == 0) goto B111;
         if (x0 == 0) goto B111;
         _ = UnityEngine.GameObject.transform;
-        if (x0 != 0) goto B101;
+        if (x0 != 0) goto B169;
         goto B111;
 
     B124:
@@ -1012,19 +1165,15 @@ class LockOnModule
     B126:
         if (x0 == 0) goto B111;
         System.WeakReference<object>.TryGetTarget(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B130;
+        if ((w0 & (1UL << 0)) == 0) goto B165;
+        Core.VirtualLive.LockOnModule.TryClearIfCharacterIdMismatch(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B110;
         Core.VirtualLive.LockOnModule.IsStageOut(/* … */);
-        if (w0 == 0) goto B134;
+        if (w0 == 0) goto B158;
 
     B128:
         if (w8 == 0) goto B110;
-        Core.VirtualLive.LockOnModule.ClearTargetImpl(/* … */);
-        goto B110;
-
-    B130:
-        if (w8 == 0) goto B110;
-        Core.VirtualLive.LockOnModule.ClearTargetImpl(/* … */);
-        goto B110;
+        goto B167;
 
     B132:
         if (w8 == 0) goto B37;
@@ -1033,18 +1182,6 @@ class LockOnModule
     B37:
         UnresolvedCall();
         goto B110;
-
-    B134:
-        if (w8 != 0) goto B136;
-        UnresolvedCall();
-
-    B136:
-        // cmp w9, #1
-        if (ArmCondition.NE) goto B52;
-        // fcmp s8, #0.0
-        if (ArmCondition.LE) goto B69;
-        _ = UnityEngine.Time.deltaTime;
-        goto B73;
 
     B139:
         if (x0 == 0) goto B111;
@@ -1070,6 +1207,18 @@ class LockOnModule
     B68:
         goto B110;
 
+    B158:
+        if (w8 != 0) goto B136;
+        UnresolvedCall();
+
+    B136:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B52;
+        // fcmp s8, #0.0
+        if (ArmCondition.LE) goto B69;
+        _ = UnityEngine.Time.deltaTime;
+        goto B163;
+
     B52:
         if (w9 != 0) goto B54;
         UnresolvedCall();
@@ -1083,11 +1232,22 @@ class LockOnModule
 
     B57:
         // fcmp s8, s0
-        if (ArmCondition.LT) goto B73;
+        if (ArmCondition.LT) goto B163;
         if (w8 == 0) goto B146;
         Core.VirtualLive.LockOnModule.ClearTargetImpl(/* … */);
 
     B146:
+        goto B110;
+
+    B85:
+        if (x20 == 0) goto B162;
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        CallIndirect(x8);
+
+    B162:
+        if (x8 == 0) goto B110;
+        CallIndirect(x9);
         goto B110;
 
     B69:
@@ -1100,7 +1260,10 @@ class LockOnModule
 
     B72:
 
-    B73:
+    B163:
+        if (x0 == 0) goto B111;
+        System.WeakReference<object>.TryGetTarget(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B165;
         if (w8 != 0) goto B147;
         UnresolvedCall();
 
@@ -1113,6 +1276,15 @@ class LockOnModule
         if (x0 != 0) goto B82;
         goto B111;
 
+    B165:
+        if (w8 == 0) goto B110;
+
+    B167:
+        Core.VirtualLive.LockOnModule.ClearTargetImpl(/* … */);
+
+    B110:
+        return;
+
     B80:
         if (x0 == 0) goto B111;
         _ = UnityEngine.Component.transform;
@@ -1120,24 +1292,11 @@ class LockOnModule
 
     B82:
         _ = UnityEngine.Transform.rotation;
-        if (w8 != 0) goto B148;
+        if (w8 != 0) goto B168;
         UnresolvedCall();
 
-    B148:
+    B168:
         UnityEngine.Quaternion.Slerp(/* … */);
-
-    B110:
-        return;
-
-    B85:
-        if (x20 == 0) goto B87;
-        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        CallIndirect(x8);
-
-    B87:
-        if (x8 == 0) goto B110;
-        CallIndirect(x9);
         goto B110;
 
     B89:
@@ -1147,7 +1306,7 @@ class LockOnModule
 
     B91:
         // fcmp s8, s0
-        if (ArmCondition.LT) goto B73;
+        if (ArmCondition.LT) goto B163;
         if (x8 == 0) goto B94;
         CallIndirect(x9);
 
@@ -1167,9 +1326,9 @@ class LockOnModule
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B111;
 
-    B101:
+    B169:
         _ = UnityEngine.Transform.rotation;
-        if (x21 == 0) goto B103;
+        if (x20 == 0) goto B103;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         CallIndirect(x8);

@@ -180,10 +180,10 @@ class OutGameController
 
     private UniTask CreateScreenCore()
     {
-        // Async MoveNext: 8596 bytes, 570 blocks, 227 conditional branches.
+        // Async MoveNext: 9248 bytes, 622 blocks, 249 conditional branches.
         // Async call: CP.API.APIUtility.ExecuteGetModuleMaintenance x1
         // Async call: CP.LogUtility.LogException x1
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x8
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
@@ -197,21 +197,26 @@ class OutGameController
         // Async call: Sekai.MusicCacheSettingData.SaveToStorage x1
         // Async call: Sekai.MusicCacheSettingDataModel..ctor x1
         // Async call: Sekai.MusicCacheSettingDataModel.get_CacheNumType x2
+        // Async call: Sekai.MusicScoreMaker.OutGame.MusicScoreMakerUtility.IsMusicScoreInfoReturnScreen x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.MusicScoreMakerUtility.TryNavigateToMusicScoreInfo x1
         // Async call: Sekai.MusicUtility.ExcuteMusicVideoAPI x1
         // Async call: Sekai.OutGameController.PlayBgm x2
+        // Async call: Sekai.OutGameController.StackForMusicScoreMakerCreate x1
+        // Async call: Sekai.OutGameController.StackForMusicScoreMakerCreated x1
+        // Async call: Sekai.OutGameController.StackForMusicScoreMakerTop x1
+        // Async call: Sekai.OutGameController.SuperVirtualLiveComeBackForceComplete x1
         // Async call: Sekai.OutGameController.SuperVirtualLiveComeBackProcess x1
         // Async call: Sekai.ScreenLayerEventStorySelect.BootData..ctor x1
         // Async call: Sekai.ScreenLayerInventory.BootArg..ctor x1
         // Async call: Sekai.ScreenManager.AddScreen x2
-        // Async call: Sekai.ScreenManager.ChangeUIScreen x3
+        // Async call: Sekai.ScreenManager.ChangeUIScreen x4
         // Async call: Sekai.ScreenManager.ClearScreenStack x4
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.FadeOut x1
         // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
         // Async call: Sekai.ScreenManager.PushScreenStack x7
         // Async call: Sekai.ScreenManager.ReleaseLoadingScreen x1
-        // Async call: Sekai.ScreenManager.get_Instance x20
-        // Async call: Sekai.SuperVirtualLive.ConnectionStorageCache.Delete x1
+        // Async call: Sekai.ScreenManager.get_Instance x21
         // Async call: Sekai.SuperVirtualLive.ConnectionStorageCache.get_Exists x1
         // Async call: Sekai.TutorialManager.CreateBootScreen x1
         // Async call: Sekai.TutorialManager.get_IsTutorial x1
@@ -219,9 +224,10 @@ class OutGameController
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
+        // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>..ctor x2
         // Async call: System.Object..ctor x2
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 5, 8852 bytes total.
+        // Generated implementations: 5, 9504 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -268,7 +274,7 @@ class OutGameController
 
     private UniTask DownloadStartApp()
     {
-        // Async MoveNext: 4604 bytes, 281 blocks, 100 conditional branches.
+        // Async MoveNext: 4520 bytes, 274 blocks, 96 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.AdditionalDownloadConfirmDialog.Setup x1
@@ -280,6 +286,7 @@ class OutGameController
         // Async call: Sekai.LimitedTitleLocalCacheData.DeleteCache x1
         // Async call: Sekai.LimitedTitleLocalCacheData.LoadFromStorage x1
         // Async call: Sekai.LimitedTitleLocalCacheData.SaveToStorage x1
+        // Async call: Sekai.OutGameController.IsTutorialDL x2
         // Async call: Sekai.OutGameController.ProcessAfterDownload x1
         // Async call: Sekai.PersistentDataUtility.Delete<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.ScreenLayerLoading.SetupCategoryDownload x1
@@ -291,7 +298,7 @@ class OutGameController
         // Async call: Sekai.TitleUtility.GetDownloadRequireLimitedTitles x1
         // Async call: Sekai.TutorialManager.ShowDownloadDialog x1
         // Async call: Sekai.TutorialManager.get_IsRequireDownloadSelect x1
-        // Async call: Sekai.TutorialManager.get_IsTutorial x4
+        // Async call: Sekai.TutorialManager.get_IsTutorial x2
         // Async call: System.Action..ctor x3
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
@@ -303,7 +310,7 @@ class OutGameController
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Math.Round x1
         // Async call: System.Object..ctor x2
-        // Generated implementations: 7, 5236 bytes total.
+        // Generated implementations: 7, 5152 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -346,6 +353,7 @@ class OutGameController
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B18;
         // cmp w8, #5
+        // ccmp w8, #9, #4, ne
         if (ArmCondition.EQ) goto B12;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B18;
@@ -438,15 +446,15 @@ class OutGameController
     private void OnErrorDownload(AssetBundleManager.DownloadInfo info)
     {
         // Generated implementations: 1, 148 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<OutGameController.<>c__DisplayClass44_0>(/* … */);
         if (x20 == 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -714,7 +722,9 @@ class OutGameController
     public void PlayBgm(OutGameController.OutGameBgmType type)
     {
         // Generated implementations: 2, 224 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B87;
+        if ((w8 & (1UL << 0)) != 0) goto B128;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -750,21 +760,20 @@ class OutGameController
         UnresolvedCall();
         UnresolvedCall();
 
-    B87:
+    B128:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<OutGameController.<>c__DisplayClass64_0>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B86;
         SoundManager.GetCurrentBGMName(/* … */);
-        // cmp w22, #4
-        if (ArmCondition.LE) goto B95;
-        // cmp w22, #7
-        if (ArmCondition.GT) goto B103;
         // cmp w22, #5
-        if (ArmCondition.EQ) goto B33;
-        // cmp w22, #6
-        if (ArmCondition.EQ) goto B21;
-        // cmp w22, #7
+        if (ArmCondition.GT) goto B133;
+        // cmp w22, #2
+        if (ArmCondition.GT) goto B97;
+        if (w22 == 0) goto B11;
+        // cmp w22, #1
+        if (ArmCondition.EQ) goto B25;
+        // cmp w22, #2
         if (ArmCondition.NE) goto B120;
         if (w8 != 0) goto B93;
         UnresolvedCall();
@@ -774,14 +783,14 @@ class OutGameController
         if (x0 == 0) goto B86;
         goto B57;
 
-    B95:
-        // cmp w22, #1
-        if (ArmCondition.LE) goto B110;
-        // cmp w22, #2
+    B133:
+        // cmp w22, #8
+        if (ArmCondition.GT) goto B104;
+        // cmp w22, #6
+        if (ArmCondition.EQ) goto B144;
+        // cmp w22, #7
         if (ArmCondition.EQ) goto B29;
-        // cmp w22, #3
-        if (ArmCondition.EQ) goto B17;
-        // cmp w22, #4
+        // cmp w22, #8
         if (ArmCondition.NE) goto B120;
         if (w8 != 0) goto B101;
         UnresolvedCall();
@@ -791,12 +800,12 @@ class OutGameController
         if (x0 == 0) goto B86;
         goto B57;
 
-    B103:
-        // cmp w22, #8
-        if (ArmCondition.EQ) goto B37;
-        // cmp w22, #9
-        if (ArmCondition.EQ) goto B25;
-        // cmp w22, #0xa
+    B97:
+        // cmp w22, #3
+        if (ArmCondition.EQ) goto B17;
+        // cmp w22, #4
+        if (ArmCondition.EQ) goto B33;
+        // cmp w22, #5
         if (ArmCondition.NE) goto B120;
         if (w8 != 0) goto B108;
         UnresolvedCall();
@@ -806,9 +815,12 @@ class OutGameController
         if (x0 == 0) goto B86;
         goto B57;
 
-    B110:
-        if (w22 == 0) goto B11;
-        // cmp w22, #1
+    B104:
+        // cmp w22, #9
+        if (ArmCondition.EQ) goto B21;
+        // cmp w22, #0xa
+        if (ArmCondition.EQ) goto B37;
+        // cmp w22, #0xb
         if (ArmCondition.NE) goto B120;
         if (w8 != 0) goto B114;
         UnresolvedCall();
@@ -826,10 +838,28 @@ class OutGameController
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B86;
         ScreenManager.GetLayerComponent<object>(/* … */);
-        if (w8 == 0) goto B75;
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B58;
-        goto B76;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x22 == 0) goto B86;
+        if (x8 == 0) goto B86;
+        if (x0 == 0) goto B86;
+        MasterDataManager.GetMasterAreaPlaylistByAreaId(/* … */);
+        if (x8 == 0) goto B86;
+        goto B85;
+
+    B144:
+        if (w8 != 0) goto B146;
+        UnresolvedCall();
+
+    B146:
+        AssetBundleNames.GetMenuBGMName(/* … */);
+        if (x0 == 0) goto B86;
+        goto B57;
 
     B17:
         if (w8 != 0) goto B19;
@@ -931,7 +961,10 @@ class OutGameController
         if (w0 == 0) goto B58;
         if (x22 == 0) goto B86;
         if (x8 == 0) goto B86;
-        goto B85;
+
+    B85:
+        OutGameController.PlayAreaBGM(/* … */);
+        goto B58;
 
     B70:
         UnresolvedCall();
@@ -949,24 +982,25 @@ class OutGameController
     B74:
         TailCall(CP.SystemUtility.DelayCall);
 
-    B75:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B58;
-
-    B76:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x22 == 0) goto B86;
-        if (x8 == 0) goto B86;
-        if (x0 == 0) goto B86;
-        MasterDataManager.GetMasterAreaPlaylistByAreaId(/* … */);
-        if (x8 == 0) goto B86;
-
-    B85:
-        OutGameController.PlayAreaBGM(/* … */);
-        goto B58;
-
     B86:
+        UnresolvedCall();
+    }
+
+    private void PlayBgmBeforeLoading()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B6;
+        // cmp w8, #0xbbc
+        if (ArmCondition.NE) goto B5;
+        TailCall(Sekai.OutGameController.PlayBgm);
+
+    B5:
+        return;
+
+    B6:
         UnresolvedCall();
     }
 
@@ -1061,6 +1095,92 @@ class OutGameController
         UnresolvedCall();
     }
 
+    private void StackForMusicScoreMakerCreate()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        OutGameController.StackForMusicScoreMakerTop(/* … */);
+        if (w8 == 0) goto B5;
+
+    B2:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B6;
+
+    B3:
+        TailCall(Sekai.ScreenManager.PushScreenStack);
+
+    B4:
+        UnresolvedCall();
+        OutGameController.StackForMusicScoreMakerTop(/* … */);
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B3;
+
+    B6:
+        UnresolvedCall();
+    }
+
+    private void StackForMusicScoreMakerCreated()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        OutGameController.StackForMusicScoreMakerTop(/* … */);
+        if (w8 == 0) goto B5;
+
+    B2:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B6;
+
+    B3:
+        TailCall(Sekai.ScreenManager.PushScreenStack);
+
+    B4:
+        UnresolvedCall();
+        OutGameController.StackForMusicScoreMakerTop(/* … */);
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B3;
+
+    B6:
+        UnresolvedCall();
+    }
+
+    private void StackForMusicScoreMakerTop()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B6;
+        goto B9;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B9;
+
+    B6:
+        ScreenManager.ClearScreenStack(/* … */);
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B9;
+        ScreenManager.PushScreenStack(/* … */);
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B9;
+        TailCall(Sekai.ScreenManager.PushScreenStack);
+
+    B9:
+        UnresolvedCall();
+    }
+
     protected override void Start()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -1102,6 +1222,16 @@ class OutGameController
         CallConstructor<OutGameBackgroundPlayer>(/* … */);
         if (x21 == 0) goto B52;
         UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B68;
+        UnresolvedCall();
+
+    B68:
+        if (x8 == 0) goto B52;
+        // cmp w8, #0xbbc
+        if (ArmCondition.NE) goto B71;
+        OutGameController.PlayBgm(/* … */);
+
+    B71:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B52;
         ScreenManager.CreateEmptyBaseCamera(/* … */);

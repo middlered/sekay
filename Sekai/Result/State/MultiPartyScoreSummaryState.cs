@@ -18,6 +18,8 @@ class MultiPartyScoreSummaryState
         if (x0 == 0) goto B5;
         ScreenLayerLiveResultBase.SetActiveMusicAchievementButton(/* … */);
         if (x0 == 0) goto B5;
+        Result.ScreenLayerMultiLiveResult.SetActiveMusicScoreReviewButton(/* … */);
+        if (x0 == 0) goto B5;
         Result.ScreenLayerMultiLiveResult.StampSetup(/* … */);
         TailCall(Sekai.Result.State.MultiResultBaseState.OnEnter);
 

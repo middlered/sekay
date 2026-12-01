@@ -5,7 +5,7 @@ class ScreenLayerAreaShopBase
 {
     public ScreenLayerAreaShopBase()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.ScreenLayer..ctor);
     }
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
@@ -126,7 +126,7 @@ class ScreenLayerAreaShopBase
 
     public override void OnWillExit()
     {
-        return;
+        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
     }
 
     public virtual void Setup(int shopId, Vector3 spawnPosition)

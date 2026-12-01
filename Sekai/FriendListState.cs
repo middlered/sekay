@@ -64,10 +64,11 @@ class FriendListState
 
     private void OnOpenProfileAsync(int dataIndex)
     {
-        // Async MoveNext: 484 bytes, 31 blocks, 13 conditional branches.
+        // Async MoveNext: 456 bytes, 29 blocks, 10 conditional branches.
+        // Async call: Sekai.FriendViewData.get_UserId x2
         // Async call: Sekai.ScreenLayerFriend.OpenProfileOf x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x2
-        // Generated implementations: 2, 496 bytes total.
+        // Generated implementations: 2, 468 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -111,14 +112,14 @@ class FriendListState
         // cmp w8, #1
         if (ArmCondition.LT) goto B7;
 
-    B11:
+    B12:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         CallConstructor<FriendViewData>(/* … */);
         if (x22 == 0) goto B9;
         UnresolvedCall();
         // cmp w21, w8
-        if (ArmCondition.LT) goto B11;
+        if (ArmCondition.LT) goto B12;
 
     B7:
         return;
@@ -182,12 +183,11 @@ class FriendListState
         if (x0 == 0) goto B30;
         UnityEngine.GameObject.SetActive(/* … */);
         FriendListState.RefreshAllData(/* … */);
-        if (x8 == 0) goto B30;
-        if (x8 == 0) goto B30;
-        if (x8 == 0) goto B30;
+        if (x0 == 0) goto B30;
+        _ = FriendList.OnChangeSortType;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x20 == 0) goto B30;
+        if (x21 == 0) goto B30;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         if (x8 == 0) goto B30;
         UnresolvedCall();
@@ -365,25 +365,24 @@ class FriendListState
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         System.Delegate.Remove(/* … */);
-        if (x0 == 0) goto B77;
+        if (x0 == 0) goto B86;
         UnresolvedCall();
         if (x0 == 0) goto B59;
         UnresolvedCall();
         if (x0 == 0) goto B59;
         UnresolvedCall();
-        if (x8 != 0) goto B78;
+        if (x0 != 0) goto B87;
         goto B15;
 
-    B77:
+    B86:
         UnresolvedCall();
-        if (x8 == 0) goto B15;
+        if (x0 == 0) goto B15;
 
-    B78:
-        if (x8 == 0) goto B15;
-        if (x8 == 0) goto B15;
+    B87:
+        _ = FriendList.OnChangeSortType;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x20 == 0) goto B15;
+        if (x21 == 0) goto B15;
         UnityEngine.Events.UnityEvent.RemoveListener(/* … */);
         if (x20 == 0) goto B15;
         UnresolvedCall();

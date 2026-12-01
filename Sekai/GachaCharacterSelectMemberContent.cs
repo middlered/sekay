@@ -10,13 +10,13 @@ class GachaCharacterSelectMemberContent
 
     private UniTask CaseSelectCharacterGacha()
     {
-        // Async MoveNext: 1432 bytes, 82 blocks, 30 conditional branches.
+        // Async MoveNext: 1428 bytes, 82 blocks, 30 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.GachaMemberContent.CreateWordCell x1
         // Async call: Sekai.GachaUtility.TryGetRarityRateOf x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x4
-        // Generated implementations: 2, 1444 bytes total.
+        // Generated implementations: 2, 1440 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -30,11 +30,10 @@ class GachaCharacterSelectMemberContent
 
     protected virtual UniTask CreateSelectCharacterCell(CardRarityType rarity, float rarityRate)
     {
-        // Async MoveNext: 2308 bytes, 135 blocks, 52 conditional branches.
+        // Async MoveNext: 2460 bytes, 137 blocks, 53 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x2
         // Async call: Sekai.GachaCharacterSelectMemberContent.GetTargetListCaseSelectCharacterGacha x1
-        // Async call: Sekai.GachaMemberRateTopCell.SetupForSelectCharacterGacha x1
         // Async call: Sekai.GachaUtility.GetRarityTotalWeight x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindAll x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -46,7 +45,7 @@ class GachaCharacterSelectMemberContent
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.Object.set_name x1
-        // Generated implementations: 4, 2404 bytes total.
+        // Generated implementations: 4, 2556 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

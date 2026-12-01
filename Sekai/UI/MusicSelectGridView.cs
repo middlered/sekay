@@ -34,7 +34,8 @@ class MusicSelectGridView
     private List<MusicSelectCellBase.ViewData> CreateCellDataList(IReadOnlyList<MusicViewDataBase> musicDataList)
     {
         // Generated implementations: 1, 64 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B79;
+        if ((w8 & (1UL << 0)) != 0) goto B84;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -51,7 +52,7 @@ class MusicSelectGridView
         UnresolvedCall();
         UnresolvedCall();
 
-    B79:
+    B84:
         if (x21 == 0) goto B9;
         System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B9;
@@ -95,8 +96,8 @@ class MusicSelectGridView
 
     B20:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B32;
-        if (x21 == 0) goto B61;
+        if ((w0 & (1UL << 0)) == 0) goto B92;
+        if (x21 == 0) goto B60;
         if (x9 == 0) goto B26;
 
     B24:
@@ -106,23 +107,35 @@ class MusicSelectGridView
 
     B26:
         UnresolvedCall();
-        goto B80;
+        goto B85;
 
     B27:
 
-    B80:
+    B85:
         CallIndirect(x8);
         UnresolvedCall();
-        CallConstructor<UI.MusicSelectCellBase.ViewData>(/* … */);
-        if (x21 == 0) goto B62;
+        CallConstructor<System.Object>(/* … */);
+        if (x21 == 0) goto B98;
         UnresolvedCall();
-        if (x22 == 0) goto B60;
+        if (x23 == 0) goto B91;
+        if (x22 == 0) goto B91;
+        _ = MusicViewDataBase.MusicId;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B30;
+        if (x8 == 0) goto B63;
+        UnresolvedCall();
+        goto B30;
+
+    B91:
+        if (x22 == 0) goto B62;
+
+    B30:
         // cmp w8, w9
-        if (x19 == 0) goto B63;
+        if (x19 == 0) goto B61;
         UnresolvedCall();
         goto B13;
 
-    B32:
+    B92:
         if (x22 == 0) goto B40;
 
     B33:
@@ -144,46 +157,48 @@ class MusicSelectGridView
 
     B40:
         if (x21 != 0) goto B65;
-        if ((w25 & (1UL << 0)) != 0) goto B47;
+        // cmp w23, #9
+        if (ArmCondition.EQ) goto B95;
+        if (w23 != 0) goto B10;
+
+    B95:
+        if ((w26 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x21 == 0) goto B58;
+        if (x21 == 0) goto B99;
         UnresolvedCall();
         if (x8 == 0) goto B47;
-        if (x8 == 0) goto B58;
+        if (x8 == 0) goto B99;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B58;
+        if (x8 == 0) goto B99;
 
     B47:
-        if (x19 == 0) goto B58;
+        if (x19 == 0) goto B99;
         if (ArmCondition.EQ) goto B53;
 
-    B81:
+    B96:
         UnresolvedCall();
-        CallConstructor<UI.MusicSelectCellBase.ViewData>(/* … */);
-        if (x20 == 0) goto B58;
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B99;
         UnresolvedCall();
         UnresolvedCall();
-        if (ArmCondition.LO) goto B81;
+        if (ArmCondition.LO) goto B96;
 
     B53:
         // cmp w8, #0x11
         if (ArmCondition.GT) goto B10;
 
-    B82:
+    B97:
         UnresolvedCall();
-        CallConstructor<UI.MusicSelectCellBase.ViewData>(/* … */);
-        if (x20 == 0) goto B58;
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B99;
         UnresolvedCall();
         UnresolvedCall();
-        if (ArmCondition.LO) goto B82;
+        if (ArmCondition.LO) goto B97;
         goto B10;
-
-    B58:
-        UnresolvedCall();
 
     B59:
         UnresolvedCall();
@@ -197,6 +212,13 @@ class MusicSelectGridView
         UnresolvedCall();
         goto B64;
 
+    B98:
+        UnresolvedCall();
+        goto B64;
+
+    B99:
+        UnresolvedCall();
+
     B62:
         UnresolvedCall();
         goto B64;
@@ -208,25 +230,29 @@ class MusicSelectGridView
 
     B65:
         UnresolvedCall();
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
+        goto B104;
 
-    B74:
+    B104:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B78;
+        if (ArmCondition.NE) goto B105;
         UnresolvedCall();
         UnresolvedCall();
         if (x22 != 0) goto B33;
         goto B40;
 
-    B78:
+    B105:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -234,12 +260,11 @@ class MusicSelectGridView
 
     public UniTask ExecuteShuffleAsync(int targetMusicId, float power = 100000, CancellationToken ct)
     {
-        // Async MoveNext: 3264 bytes, 201 blocks, 79 conditional branches.
+        // Async MoveNext: 3284 bytes, 203 blocks, 81 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.ClientConfig.SoloLive.get_ShuffleTimeout x1
-        // Async call: Sekai.UI.MusicSelectGridCell.set_Select x1
         // Async call: Sekai.UI.MusicSelectGridView.GetSelectedItemIndex x1
         // Async call: Sekai.UI.MusicSelectGridView.SelectCell x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x2
@@ -249,10 +274,11 @@ class MusicSelectGridView
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
+        // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.Time.get_deltaTime x2
         // Async call: UnityEngine.UI.LoopScrollRectBase.ScrollToCell x1
-        // Generated implementations: 4, 3404 bytes total.
+        // Generated implementations: 4, 3416 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -495,35 +521,43 @@ class MusicSelectGridView
         if ((w9 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
-        goto B32;
+        goto B39;
 
     B31:
-        if ((w9 & (1UL << 0)) != 0) goto B32;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
 
     B9:
         UnresolvedCall();
 
-    B32:
+    B39:
         UnresolvedCall();
         UnresolvedCall();
+        if (x21 == 0) goto B24;
         if (x0 == 0) goto B24;
-        UI.MusicSelectGridCell.set_Select(/* … */);
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x8 == 0) goto B4;
         goto B4;
 
     B14:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B34:
-        if (x19 == 0) goto B25;
-        UI.MusicSelectGridCell.set_Select(/* … */);
+    B43:
+        if (x20 == 0) goto B25;
         if (x0 == 0) goto B25;
-        _ = UI.MusicSelectCellBase.ViewData.MusicId;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x8 == 0) goto B25;
+        if (x1 == 0) goto B49;
         if (x8 == 0) goto B21;
-        if (x9 == 0) goto B25;
+
+    B48:
         CallIndirect(x9);
 
     B21:
         return;
+
+    B49:
+        if (x8 != 0) goto B48;
+        goto B21;
 
     B24:
         UnresolvedCall();
@@ -539,13 +573,18 @@ class MusicSelectGridView
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B34;
+        if (x21 == 0) goto B43;
         UnresolvedCall();
 
     B30:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+    }
+
+    public void SetMusicCustomScoreDataDic(Dictionary<int, MusicSelectMusicCustomScoreData> musicCustomScoreDataDic)
+    {
+        TailCall(Unresolved);
     }
 
     public void SetMysekaiSettingBGM()
@@ -621,10 +660,10 @@ class MusicSelectGridView
         UnresolvedCall();
     }
 
-    public void Setup(List<MusicViewDataBase> musicDataList, IReadOnlyList<int> checkedMusicIds, MusicDifficulty difficulty, MusicSelect.CellViewMode cellViewMode, Action<bool, int> onCheckCellEvent, bool isOpenTournament = false)
+    public void Setup(List<MusicViewDataBase> musicDataList, IReadOnlyList<int> checkedMusicIds, MusicDifficulty difficulty, MusicSelect.CellViewMode cellViewMode, Action<bool, int> onCheckCellEvent, bool isOpenTournament = false, Dictionary<int, MusicSelectMusicCustomScoreData> musicCustomScoreDataDic)
     {
         // Generated implementations: 4, 320 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -638,7 +677,8 @@ class MusicSelectGridView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B38:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
@@ -787,14 +827,16 @@ class MusicSelectGridView
 
     B2:
         // cmp w8, #1
-        if (ArmCondition.LT) goto B23;
+        if (ArmCondition.LT) goto B39;
         // fcmp s0, s1
         // fcmp s0, #0.0
         // fcmp s0, s1
         if (x0 == 0) goto B24;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x21 == 0) goto B24;
-        _ = UI.MusicSelectCellBase.ViewData.MusicId;
+        if (x9 == 0) goto B32;
+
+    B32:
         System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
         if (x20 == 0) goto B24;
         _ = UnityEngine.Component.gameObject;
@@ -806,18 +848,29 @@ class MusicSelectGridView
         if (x20 == 0) goto B24;
         UnresolvedCall();
         CallIndirect(x9);
-        _ = UI.MusicSelectCellBase.ViewData.MusicId;
-        // cmp w0, w8
-        UI.MusicSelectGridCell.set_Select(/* … */);
+        if (x8 == 0) goto B35;
+
+    B35:
+        // cmp w8, w9
+        if (x0 == 0) goto B24;
+        // cmp w8, w9
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x8 == 0) goto B38;
+
+    B38:
         if (x0 == 0) goto B24;
         UnresolvedCall();
 
-    B23:
+    B39:
         return;
 
     B19:
         if (x20 == 0) goto B24;
-        UI.MusicSelectGridCell.SetupEmpty(/* … */);
+        if (x0 == 0) goto B24;
+        UI.CustomButton.SetActive(/* … */);
+        if (x0 == 0) goto B24;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x8 == 0) goto B39;
         return;
 
     B24:
@@ -895,16 +948,17 @@ class MusicSelectGridView
         UnresolvedCall();
     }
 
-    public void UpdateMusicDataList(List<MusicViewDataBase> musicDataList, IReadOnlyList<int> checkedMusicIds, MusicDifficulty difficulty, MusicSelect.CellViewMode cellViewMode)
+    public void UpdateMusicDataList(List<MusicViewDataBase> musicDataList, IReadOnlyList<int> checkedMusicIds, MusicDifficulty difficulty, MusicSelect.CellViewMode cellViewMode, Dictionary<int, MusicSelectMusicCustomScoreData> musicCustomScoreDataDic)
     {
         // Generated implementations: 1, 24 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
+        UnresolvedCall();
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
@@ -923,9 +977,7 @@ class MusicSelectGridView
 
     B10:
         if (x8 != 0) goto B19;
-
-    B11:
-        return;
+        goto B25;
 
     B12:
         UnresolvedCall();
@@ -942,28 +994,38 @@ class MusicSelectGridView
 
     B16:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B25;
         if (x9 == 0) goto B19;
-        goto B20;
+        goto B24;
 
     B19:
 
-    B20:
+    B24:
         CallIndirect(x9);
+
+    B25:
         return;
     }
 
     public void UpdateMusicDifficulty(MusicDifficulty difficulty)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B26:
-        if (x0 == 0) goto B19;
+    B37:
+        if (x0 == 0) goto B56;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+        goto B4;
+
+    B39:
+        if (x21 == 0) goto B52;
+
+    B40:
+        UI.MusicSelectGridCell.UpdateDifficulty(/* … */);
 
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
@@ -971,32 +1033,65 @@ class MusicSelectGridView
         if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
-        goto B29;
+        goto B41;
 
     B28:
-        if ((w9 & (1UL << 0)) != 0) goto B29;
+        if ((w9 & (1UL << 0)) != 0) goto B41;
 
     B9:
         UnresolvedCall();
 
-    B29:
+    B41:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B18;
-        UI.MusicSelectGridCell.UpdateDifficulty(/* … */);
-        goto B4;
+        if (x0 == 0) goto B39;
+        if (x21 == 0) goto B19;
+        if (x8 == 0) goto B51;
+        if (x8 == 0) goto B46;
+
+    B46:
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B40;
+        if (x8 == 0) goto B53;
+        if (x0 == 0) goto B54;
+        UnresolvedCall();
+        goto B40;
 
     B16:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B17:
+    B50:
         return;
-
-    B18:
-        UnresolvedCall();
 
     B19:
         UnresolvedCall();
+        goto B55;
+
+    B51:
+        UnresolvedCall();
+        goto B55;
+
+    B52:
+        UnresolvedCall();
+        goto B55;
+
+    B53:
+        UnresolvedCall();
+        goto B55;
+
+    B54:
+        UnresolvedCall();
+
+    B55:
+
+    B56:
+        UnresolvedCall();
+        goto B31;
+        goto B31;
+        goto B31;
+        goto B31;
+        goto B31;
+        goto B31;
         goto B31;
         goto B31;
         goto B31;
@@ -1007,7 +1102,7 @@ class MusicSelectGridView
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B17;
+        if (x19 == 0) goto B50;
         UnresolvedCall();
 
     B34:
@@ -1018,13 +1113,13 @@ class MusicSelectGridView
 
     public void UpdateTournamentBadgeActive()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B27:
+    B36:
         if (x0 == 0) goto B21;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
@@ -1034,19 +1129,31 @@ class MusicSelectGridView
         if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
-        goto B30;
+        goto B38;
 
     B29:
-        if ((w9 & (1UL << 0)) != 0) goto B30;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
 
     B9:
         UnresolvedCall();
 
-    B30:
+    B38:
         UnresolvedCall();
         UnresolvedCall();
+        if (x9 == 0) goto B20;
+        if (x8 == 0) goto B20;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B43;
         if (x0 == 0) goto B20;
-        UI.MusicSelectGridCell.UpdateTournamentBadgeActive(/* … */);
+        _ = MusicViewDataBase.MusicId;
+        PreliminaryTournamentUtility.IsSpecifiedMusic(/* … */);
+        goto B44;
+
+    B43:
+
+    B44:
+        if (x19 == 0) goto B20;
+        UnityEngine.GameObject.SetActive(/* … */);
         goto B4;
 
     B18:

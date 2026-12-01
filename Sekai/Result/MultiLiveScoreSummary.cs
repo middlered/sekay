@@ -5,13 +5,13 @@ class MultiLiveScoreSummary
 {
     public MultiLiveScoreSummary()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.Result.ResultScreenBase..ctor);
     }
 
     public void EndGaugeAnimation()
@@ -26,7 +26,7 @@ class MultiLiveScoreSummary
 
     public void PlayEndAnimation()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 12 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -62,11 +62,10 @@ class MultiLiveScoreSummary
 
     public UniTask PlayResultSummaryAnimation(CancellationToken token)
     {
-        // Async MoveNext: 1000 bytes, 58 blocks, 25 conditional branches.
+        // Async MoveNext: 988 bytes, 57 blocks, 24 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
-        // Async call: UnityEngine.Component.get_gameObject x1
-        // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1012 bytes total.
+        // Async call: Sekai.Result.ResultScreenBase.SetActive x1
+        // Generated implementations: 2, 1000 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

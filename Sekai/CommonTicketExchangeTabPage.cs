@@ -138,7 +138,13 @@ class CommonTicketExchangeTabPage
         if (w9 == 0) goto B16;
         if (x8 == 0) goto B15;
         UnresolvedCall();
-        CallConstructor<TicketExchangeCell.ViewData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         return Result();
 
     B15:
@@ -444,7 +450,7 @@ class CommonTicketExchangeTabPage
 
     public void OnInitializedExchangeHeader(HeaderExtensionBase extension)
     {
-        // Generated implementations: 1, 96 bytes total.
+        // Generated implementations: 1, 92 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

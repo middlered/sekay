@@ -98,11 +98,8 @@ class SoundManager
     {
         if (x0 == 0) goto B5;
         SEPlayer.Cleanup3DPlayers(/* … */);
-        if (x19 == 0) goto B5;
         if (x0 == 0) goto B5;
-        CriWare.CriAtomExPlayer.Set3dSource(/* … */);
-        if (x0 == 0) goto B5;
-        TailCall(CriWare.CriAtomExPlayer.Set3dListener);
+        TailCall(Sekai.BGMPlayer.Cleanup3DPlayer);
 
     B5:
         UnresolvedCall();
@@ -124,35 +121,27 @@ class SoundManager
     public IEnumerator DelayCall(float delayTime, Action onFinish)
     {
         // Generated implementations: 6, 332 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<SoundManager.<DelayCall>d__78>(/* … */);
-        if (x20 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     private IEnumerator DelayInitialize()
     {
-        // Generated implementations: 6, 252 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 6, 248 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<SoundManager.<DelayInitialize>d__52>(/* … */);
-        if (x20 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     protected void DestroyPlayerResourcePool(string playerName)
@@ -282,7 +271,7 @@ class SoundManager
     public void FadeValueToBGMAISAC(string cueName, string controlName, float value)
     {
         // Generated implementations: 2, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -295,9 +284,9 @@ class SoundManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B21:
+    B22:
         UnresolvedCall();
-        CallConstructor<SoundManager.<>c__DisplayClass92_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
@@ -365,15 +354,10 @@ class SoundManager
 
     public BGMPlayer.ChannnelInfo GetBGMInfo()
     {
-        if (x9 == 0) goto B4;
-        if (x9 == 0) goto B4;
-        if (w10 == 0) goto B5;
-        return Result();
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.BGMPlayer.GetChannnelInfo);
 
-    B4:
-        UnresolvedCall();
-
-    B5:
+    B8:
         UnresolvedCall();
     }
 
@@ -449,29 +433,19 @@ class SoundManager
 
     public string GetCurrentBGMName()
     {
-        if (x8 == 0) goto B4;
-        if (x8 == 0) goto B4;
-        if (w9 == 0) goto B5;
-        return Result();
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.BGMPlayer.GetBGMName);
 
-    B4:
-        UnresolvedCall();
-
-    B5:
+    B8:
         UnresolvedCall();
     }
 
     public int GetCurrentBGMStack()
     {
-        if (x8 == 0) goto B4;
-        if (x8 == 0) goto B4;
-        if (w9 == 0) goto B5;
-        return Result();
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.BGMPlayer.GetBGMStackCount);
 
-    B4:
-        UnresolvedCall();
-
-    B5:
+    B8:
         UnresolvedCall();
     }
 
@@ -750,17 +724,59 @@ class SoundManager
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<SoundManager.AddPlayerHandler>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w0 == 0) goto B39;
+        // cmp w24, #2
+        if (ArmCondition.NE) goto B41;
+        goto B42;
+
+    B39:
+        // cmp w24, #1
+        if (ArmCondition.NE) goto B41;
+        goto B42;
+
+    B41:
+
+    B42:
         UnresolvedCall();
         CallConstructor<BGMPlayer>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<SoundManager.AddPlayerHandler>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w0 == 0) goto B45;
+        // cmp w25, #2
+        if (ArmCondition.NE) goto B47;
+        goto B48;
+
+    B45:
+        // cmp w25, #1
+        if (ArmCondition.NE) goto B47;
+        goto B48;
+
+    B47:
+
+    B48:
         UnresolvedCall();
         CallConstructor<SEPlayer>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<SoundManager.AddPlayerHandler>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w0 == 0) goto B51;
+        // cmp w22, #2
+        if (ArmCondition.NE) goto B53;
+        goto B54;
+
+    B51:
+        // cmp w22, #1
+        if (ArmCondition.NE) goto B53;
+        goto B54;
+
+    B53:
+
+    B54:
         UnresolvedCall();
         CallConstructor<VoicePlayer>(/* … */);
         UnresolvedCall();
@@ -805,6 +821,15 @@ class SoundManager
         TailCall(CriWare.CriAtomExPlayer.IsFading);
 
     B3:
+        UnresolvedCall();
+    }
+
+    public bool IsIngameBGMFading()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.BGMPlayer.IsIngamePlayerFading);
+
+    B2:
         UnresolvedCall();
     }
 
@@ -877,32 +902,32 @@ class SoundManager
         if (x9 == 0) goto B84;
         // cmp w8, #1
         if (ArmCondition.LT) goto B75;
-        goto B92;
+        goto B110;
 
-    B91:
-        // cmp w20, w8
+    B109:
+        // cmp w23, w8
         if (ArmCondition.GE) goto B75;
 
-    B92:
-        if (x28 == 0) goto B84;
+    B110:
+        if (x20 == 0) goto B84;
         // cmp w8, #1
         if (ArmCondition.EQ) goto B20;
-        if (w8 != 0) goto B53;
+        if (w8 != 0) goto B132;
         if (x19 == 0) goto B84;
         UnresolvedCall();
         CallIndirect(x8);
         if (w8 == 0) goto B49;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B91;
+        if ((w0 & (1UL << 0)) != 0) goto B109;
         goto B50;
 
     B20:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         // cmp w8, #1
-        if (ArmCondition.LT) goto B96;
+        if (ArmCondition.LT) goto B114;
         if (x19 == 0) goto B82;
-        if (x23 == 0) goto B83;
+        if (x24 == 0) goto B83;
 
     B24:
         UnresolvedCall();
@@ -913,15 +938,15 @@ class SoundManager
         _ = UnityEngine.TextAsset.bytes;
         if (x0 == 0) goto B84;
         UnresolvedCall();
-        // cmp w27, w8
+        // cmp w28, w8
         if (ArmCondition.LT) goto B24;
         UnresolvedCall();
-        if (x23 != 0) goto B30;
+        if (x24 != 0) goto B30;
         goto B84;
 
-    B96:
+    B114:
         UnresolvedCall();
-        if (x23 == 0) goto B84;
+        if (x24 == 0) goto B84;
 
     B30:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
@@ -932,18 +957,18 @@ class SoundManager
         if ((w9 & (1UL << 0)) != 0) goto B97;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B36;
-        goto B98;
+        goto B115;
 
     B97:
-        if ((w9 & (1UL << 0)) != 0) goto B98;
+        if ((w9 & (1UL << 0)) != 0) goto B115;
 
     B36:
         UnresolvedCall();
 
-    B98:
+    B115:
         UnresolvedCall();
         UnresolvedCall();
-        if (x25 == 0) goto B64;
+        if (x26 == 0) goto B64;
         _ = UnityEngine.TextAsset.bytes;
         if (x0 == 0) goto B65;
         _ = UnityEngine.TextAsset.bytes;
@@ -956,54 +981,73 @@ class SoundManager
     B41:
         if (x0 == 0) goto B84;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B99;
+        if ((w0 & (1UL << 0)) == 0) goto B116;
         CallIndirect(x9);
 
-    B99:
+    B116:
         UnresolvedCall();
-        CallConstructor<SoundManager.AcbDataMemoryContainer>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        System.Runtime.InteropServices.GCHandle.Alloc(/* … */);
         if (x0 == 0) goto B84;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        if (w0 == 0) goto B48;
+        if (w0 == 0) goto B118;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B104;
+        if (ArmCondition.LT) goto B119;
         System.Array.Clear(/* … */);
-        goto B104;
+        goto B119;
 
-    B48:
-        goto B104;
+    B118:
+
+    B119:
+        if (x0 != 0) goto B123;
+        goto B84;
 
     B49:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B91;
+        if ((w0 & (1UL << 0)) != 0) goto B109;
 
     B50:
         if (x0 == 0) goto B84;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B101;
+        if (w0 == 0) goto B53;
         CallIndirect(x9);
-
-    B101:
-        if (x23 == 0) goto B84;
-        _ = UnityEngine.TextAsset.bytes;
-        UnresolvedCall();
-        CallConstructor<SoundManager.AcbDataMemoryContainer>(/* … */);
-        if (x0 == 0) goto B84;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-
-    B104:
-        if (x0 == 0) goto B84;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B84;
-        _ = SoundManager.AcbDataMemoryContainer.Data;
-        CP.CRI.CriCore<object>.AddCueSheet(/* … */);
 
     B53:
         if (x24 == 0) goto B84;
+        _ = UnityEngine.TextAsset.bytes;
         UnresolvedCall();
-        goto B91;
+        CallConstructor<System.Object>(/* … */);
+        System.Runtime.InteropServices.GCHandle.Alloc(/* … */);
+        if (x0 == 0) goto B84;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        if (x0 == 0) goto B84;
+
+    B123:
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x25 == 0) goto B84;
+        if ((w8 & (1UL << 0)) != 0) goto B126;
+        UnresolvedCall();
+
+    B126:
+        _ = System.Runtime.InteropServices.GCHandle.IsAllocated;
+        if (w0 == 0) goto B130;
+        _ = System.Runtime.InteropServices.GCHandle.Target;
+        if (x0 == 0) goto B130;
+        UnresolvedCall();
+        if (x0 != 0) goto B131;
+        goto B134;
+
+    B130:
+
+    B131:
+        CP.CRI.CriCore<object>.AddCueSheet(/* … */);
+
+    B132:
+        if (x25 == 0) goto B84;
+        UnresolvedCall();
+        goto B109;
 
     B64:
         UnresolvedCall();
@@ -1025,7 +1069,7 @@ class SoundManager
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x25 == 0) goto B41;
+        if (x26 == 0) goto B41;
         UnresolvedCall();
 
     B75:
@@ -1056,6 +1100,9 @@ class SoundManager
     B82:
         UnresolvedCall();
         System.String.Format(/* … */);
+        UnresolvedCall();
+
+    B134:
         UnresolvedCall();
 
     B86:
@@ -1175,7 +1222,7 @@ class SoundManager
     B32:
         if (x23 == 0) goto B74;
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B81;
+        if ((w0 & (1UL << 0)) != 0) goto B98;
         UnresolvedCall();
         CallIndirect(x8);
         if (w8 != 0) goto B36;
@@ -1184,13 +1231,14 @@ class SoundManager
     B36:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B60;
-        _ = SoundManager.IsPlayingBGM;
-        if (w0 == 0) goto B77;
+        if (x0 == 0) goto B74;
+        _ = BGMPlayer.IsPlaying;
+        if (w0 == 0) goto B88;
         SoundManager.StopBGM(/* … */);
 
-    B77:
-        if (x0 == 0) goto B43;
-        SoundManager.AcbDataMemoryContainer.Destroy(/* … */);
+    B88:
+        if (x8 == 0) goto B43;
+        System.Runtime.InteropServices.GCHandle.Free(/* … */);
 
     B43:
         if (w8 != 0) goto B45;
@@ -1201,16 +1249,21 @@ class SoundManager
         if (x24 == 0) goto B74;
         _ = UnityEngine.TextAsset.bytes;
         UnresolvedCall();
-        CallConstructor<SoundManager.AcbDataMemoryContainer>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        System.Runtime.InteropServices.GCHandle.Alloc(/* … */);
         UnresolvedCall();
-        if (x0 == 0) goto B74;
-        _ = SoundManager.AcbDataMemoryContainer.Data;
-        CriWare.CriAtomEx.RegisterAcf(/* … */);
+        if (x24 == 0) goto B74;
+        if ((w8 & (1UL << 0)) != 0) goto B93;
+        UnresolvedCall();
 
-    B81:
-        SoundManager.LoadAcbFromAssetLoader(/* … */);
-        if (w20 != 0) goto B54;
-        goto B68;
+    B93:
+        _ = System.Runtime.InteropServices.GCHandle.IsAllocated;
+        if (w0 == 0) goto B99;
+        _ = System.Runtime.InteropServices.GCHandle.Target;
+        if (x0 == 0) goto B100;
+        UnresolvedCall();
+        if (x0 != 0) goto B100;
+        UnresolvedCall();
 
     B56:
         UnresolvedCall();
@@ -1240,11 +1293,13 @@ class SoundManager
         UnresolvedCall();
 
     B65:
-        if (w8 != 0) goto B83;
+        if (w8 != 0) goto B97;
         UnresolvedCall();
 
-    B83:
+    B97:
         CP.LogUtility.LogError(/* … */);
+
+    B98:
         SoundManager.LoadAcbFromAssetLoader(/* … */);
         if (w20 == 0) goto B68;
 
@@ -1257,6 +1312,14 @@ class SoundManager
 
     B85:
         return Result();
+
+    B99:
+
+    B100:
+        CriWare.CriAtomEx.RegisterAcf(/* … */);
+        SoundManager.LoadAcbFromAssetLoader(/* … */);
+        if (w20 != 0) goto B54;
+        goto B68;
 
     B70:
         UnresolvedCall();
@@ -1277,28 +1340,32 @@ class SoundManager
 
     public void LoadSoundBundleAsync(string bundleName, Action<bool> onFinished, bool unloadAssetLoader = true)
     {
-        SoundManager.LoadSoundBundleAsyncCore(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
     }
 
     public IEnumerator LoadSoundBundleAsyncCore(string bundleName, Action<bool> onFinished, bool unloadAssetLoader = true)
     {
-        // Generated implementations: 6, 2464 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 6, 2724 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<SoundManager.<LoadSoundBundleAsyncCore>d__158>(/* … */);
-        if (x23 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     public bool LoadSoundBundleRefCount(string bundleName, bool unloadAssetLoader = true)
@@ -1373,18 +1440,14 @@ class SoundManager
 
     protected override void OnInitialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<SoundManager.<DelayInitialize>d__52>(/* … */);
-        if (x20 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
-
-    B5:
-        UnresolvedCall();
     }
 
     public void Pause()
@@ -1407,11 +1470,8 @@ class SoundManager
 
     public void PauseIngame(long time)
     {
-        if (x20 == 0) goto B6;
         if (x0 == 0) goto B6;
-        CriWare.CriAtomExPlayer.SetStartTime(/* … */);
-        if (x0 == 0) goto B6;
-        CriWare.CriAtomExPlayer.Pause(/* … */);
+        BGMPlayer.PauseIngame(/* … */);
         if (x8 == 0) goto B6;
         if (x0 == 0) goto B6;
         TailCall(CriWare.CriAtomExPlayer.Pause);
@@ -1431,9 +1491,8 @@ class SoundManager
 
     public void PauseVirtualLive()
     {
-        if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
-        CriWare.CriAtomExPlayer.Pause(/* … */);
+        BGMPlayer.PauseVirtualLive(/* … */);
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         TailCall(CriWare.CriAtomExPlayer.Pause);
@@ -1499,11 +1558,10 @@ class SoundManager
 
     B2:
         if ((w23 & (1UL << 0)) != 0) goto B7;
-        if (x8 == 0) goto B20;
-        if (x8 == 0) goto B20;
-        if (w9 == 0) goto B21;
+        if (x0 == 0) goto B20;
+        BGMPlayer.GetBGMName(/* … */);
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
 
     B7:
         CP.CRI.CriCore<object>.ExistsCueName(/* … */);
@@ -1512,6 +1570,8 @@ class SoundManager
         BGMPlayer.PlayCrossFade(/* … */);
         if (x0 == 0) goto B20;
         CP.CRI.PlaybackManager.Add(/* … */);
+
+    B28:
         return Result();
 
     B11:
@@ -1524,13 +1584,11 @@ class SoundManager
     B14:
         if (w8 == 0) goto B21;
         UnresolvedCall();
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B17:
+    B29:
         CP.LogUtility.LogError(/* … */);
-
-    B19:
         return Result();
 
     B20:
@@ -1554,11 +1612,10 @@ class SoundManager
 
     B2:
         if ((w23 & (1UL << 0)) != 0) goto B7;
-        if (x8 == 0) goto B21;
-        if (x8 == 0) goto B21;
-        if (w9 == 0) goto B22;
+        if (x0 == 0) goto B21;
+        BGMPlayer.GetBGMName(/* … */);
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
 
     B7:
         CP.CRI.CriCore<object>.ExistsCueName(/* … */);
@@ -1581,13 +1638,11 @@ class SoundManager
     B15:
         if (w8 == 0) goto B22;
         UnresolvedCall();
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B31;
         UnresolvedCall();
 
-    B18:
+    B31:
         CP.LogUtility.LogError(/* … */);
-
-    B19:
 
     B26:
         return Result();
@@ -1657,7 +1712,7 @@ class SoundManager
     public uint PlayForIngameFadeBGM(string cueName, float fadeTime, float startTime, Action callback)
     {
         if (x0 == 0) goto B3;
-        CP.CRI.CriCorePlayer.PlayCoreFade(/* … */);
+        BGMPlayer.PlayForIngameFade(/* … */);
         if (x8 == 0) goto B3;
         CP.CRI.PlaybackManager.Add(/* … */);
         return Result();
@@ -1673,7 +1728,7 @@ class SoundManager
 
     B2:
         if (x0 == 0) goto B5;
-        CP.CRI.CriCorePlayer.PlayCore(/* … */);
+        BGMPlayer.PlayForIngame(/* … */);
         if (x8 == 0) goto B5;
         CP.CRI.PlaybackManager.Add(/* … */);
         UnresolvedCall();
@@ -1709,7 +1764,7 @@ class SoundManager
     public void PlayIngameVoiceOneShot(string cueName)
     {
         if (x0 == 0) goto B5;
-        TailCall(Sekai.VoicePlayer.PlayOneShotForIngame);
+        TailCall(CP.CRI.CriCorePlayer.PlayCoreSimple);
 
     B5:
         UnresolvedCall();
@@ -1960,7 +2015,7 @@ class SoundManager
     public uint PlayVRBGM(string cueName, float startTime, Action callback)
     {
         if (x0 == 0) goto B3;
-        CP.CRI.CriCorePlayer.PlayCore(/* … */);
+        BGMPlayer.PlayForVR(/* … */);
         if (x8 == 0) goto B3;
         CP.CRI.PlaybackManager.Add(/* … */);
         return Result();
@@ -2087,7 +2142,7 @@ class SoundManager
         // Async call: Sekai.VoicePlayer.PlayTuple x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1524 bytes total.
+        // Generated implementations: 3, 1544 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -2260,7 +2315,7 @@ class SoundManager
 
     B2:
         if (x0 == 0) goto B5;
-        CP.CRI.CriCorePlayer.PrepareCore(/* … */);
+        BGMPlayer.PrepareForIngame(/* … */);
         if (x8 == 0) goto B5;
         CP.CRI.PlaybackManager.Add(/* … */);
         UnresolvedCall();
@@ -2282,11 +2337,10 @@ class SoundManager
 
     B2:
         if ((w23 & (1UL << 0)) != 0) goto B7;
-        if (x8 == 0) goto B22;
-        if (x8 == 0) goto B22;
-        if (w9 == 0) goto B23;
+        if (x0 == 0) goto B22;
+        BGMPlayer.GetBGMName(/* … */);
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
 
     B7:
         CP.CRI.CriCore<object>.ExistsCueName(/* … */);
@@ -2295,11 +2349,13 @@ class SoundManager
         BGMPlayer.PushPlay(/* … */);
         if (x0 == 0) goto B22;
         CP.CRI.PlaybackManager.Add(/* … */);
-        if (w20 == 0) goto B27;
+        if (w20 == 0) goto B32;
         if (x0 == 0) goto B22;
         BGMPlayer.StartFadeLoop(/* … */);
 
-    B27:
+    B32:
+
+    B33:
         return Result();
 
     B13:
@@ -2312,13 +2368,11 @@ class SoundManager
     B16:
         if (w8 == 0) goto B23;
         UnresolvedCall();
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B34;
         UnresolvedCall();
 
-    B19:
+    B34:
         CP.LogUtility.LogError(/* … */);
-
-    B21:
         return Result();
 
     B22:
@@ -2334,113 +2388,37 @@ class SoundManager
 
     public void Register1BeatEvent(Action callback)
     {
-        if (x20 == 0) goto B9;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
+        if (x0 == 0) goto B12;
+        TailCall(Sekai.BGMPlayer.add_OnTick1Beat);
 
-    B3:
-        goto B5;
-
-    B4:
-        UnresolvedCall();
-        // cmp x0, x21
-        if (ArmCondition.EQ) goto B8;
-
-    B5:
-        System.Delegate.Combine(/* … */);
-        if (x0 == 0) goto B4;
-        // cmp x9, x1
-        if (ArmCondition.EQ) goto B4;
-        UnresolvedCall();
-
-    B8:
-        return;
-
-    B9:
+    B12:
         UnresolvedCall();
     }
 
     public void Register2BeatEvent(Action callback)
     {
-        if (x20 == 0) goto B9;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
+        if (x0 == 0) goto B12;
+        TailCall(Sekai.BGMPlayer.add_OnTick2Beat);
 
-    B3:
-        goto B5;
-
-    B4:
-        UnresolvedCall();
-        // cmp x0, x21
-        if (ArmCondition.EQ) goto B8;
-
-    B5:
-        System.Delegate.Combine(/* … */);
-        if (x0 == 0) goto B4;
-        // cmp x9, x1
-        if (ArmCondition.EQ) goto B4;
-        UnresolvedCall();
-
-    B8:
-        return;
-
-    B9:
+    B12:
         UnresolvedCall();
     }
 
     public void Register4BeatEvent(Action callback)
     {
-        if (x20 == 0) goto B9;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
+        if (x0 == 0) goto B12;
+        TailCall(Sekai.BGMPlayer.add_OnTick4Beat);
 
-    B3:
-        goto B5;
-
-    B4:
-        UnresolvedCall();
-        // cmp x0, x21
-        if (ArmCondition.EQ) goto B8;
-
-    B5:
-        System.Delegate.Combine(/* … */);
-        if (x0 == 0) goto B4;
-        // cmp x9, x1
-        if (ArmCondition.EQ) goto B4;
-        UnresolvedCall();
-
-    B8:
-        return;
-
-    B9:
+    B12:
         UnresolvedCall();
     }
 
     public void Register8BeatEvent(Action callback)
     {
-        if (x20 == 0) goto B9;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
+        if (x0 == 0) goto B12;
+        TailCall(Sekai.BGMPlayer.add_OnTick8Beat);
 
-    B3:
-        goto B5;
-
-    B4:
-        UnresolvedCall();
-        // cmp x0, x21
-        if (ArmCondition.EQ) goto B8;
-
-    B5:
-        System.Delegate.Combine(/* … */);
-        if (x0 == 0) goto B4;
-        // cmp x9, x1
-        if (ArmCondition.EQ) goto B4;
-        UnresolvedCall();
-
-    B8:
-        return;
-
-    B9:
+    B12:
         UnresolvedCall();
     }
 
@@ -2459,8 +2437,8 @@ class SoundManager
         if ((w0 & (1UL << 0)) == 0) goto B8;
         if (x0 == 0) goto B10;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B11;
-        SoundManager.AcbDataMemoryContainer.Destroy(/* … */);
+        if (x8 == 0) goto B11;
+        System.Runtime.InteropServices.GCHandle.Free(/* … */);
         if (x0 == 0) goto B12;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);
 
@@ -2536,6 +2514,15 @@ class SoundManager
         UnresolvedCall();
     }
 
+    public void ResetOutGameBGMStack()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.BGMPlayer.ResetOutGameStackCount);
+
+    B2:
+        UnresolvedCall();
+    }
+
     public void Resume()
     {
         if (x0 == 0) goto B6;
@@ -2556,16 +2543,23 @@ class SoundManager
 
     public void ResumeIngame(long time)
     {
-        if (x20 == 0) goto B6;
         if (x0 == 0) goto B6;
-        CriWare.CriAtomExPlayer.SetStartTime(/* … */);
-        if (x0 == 0) goto B6;
-        CriWare.CriAtomExPlayer.Resume(/* … */);
+        BGMPlayer.ResumeIngame(/* … */);
         if (x8 == 0) goto B6;
         if (x0 == 0) goto B6;
         TailCall(CriWare.CriAtomExPlayer.Resume);
 
     B6:
+        UnresolvedCall();
+    }
+
+    public void ResumeIngameSe()
+    {
+        if (x8 == 0) goto B3;
+        if (x0 == 0) goto B3;
+        TailCall(CriWare.CriAtomExPlayer.Resume);
+
+    B3:
         UnresolvedCall();
     }
 
@@ -2580,9 +2574,8 @@ class SoundManager
 
     public void ResumePreparedPlaybackIngame()
     {
-        if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
-        CriWare.CriAtomExPlayer.Resume(/* … */);
+        BGMPlayer.ResumePreparedPlaybackIngame(/* … */);
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         TailCall(CriWare.CriAtomExPlayer.Resume);
@@ -2593,9 +2586,8 @@ class SoundManager
 
     public void ResumeVirtualLive()
     {
-        if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
-        CriWare.CriAtomExPlayer.Resume(/* … */);
+        BGMPlayer.ResumeVirtualLive(/* … */);
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         TailCall(CriWare.CriAtomExPlayer.Resume);
@@ -2651,15 +2643,10 @@ class SoundManager
 
     public void SetAisacVolumeBGM(float value)
     {
-        if (x19 == 0) goto B4;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
-        UnresolvedCall();
-        UnresolvedCall();
+        if (x0 == 0) goto B10;
+        TailCall(Sekai.BGMPlayer.set_AisacVolume);
 
-    B7:
-        TailCall(CriWare.CriAtomExCategory.SetAisacControl);
-
-    B4:
+    B10:
         UnresolvedCall();
     }
 
@@ -2747,16 +2734,19 @@ class SoundManager
 
     public void SetFirstBGMBlockIndex(int index)
     {
-        if (x8 == 0) goto B5;
-        if (x8 == 0) goto B5;
-        if (w9 == 0) goto B6;
-        if (x0 == 0) goto B5;
-        TailCall(CriWare.CriAtomExPlayer.SetFirstBlockIndex);
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.BGMPlayer.SetFirstBlockIndex);
 
-    B5:
+    B8:
         UnresolvedCall();
+    }
 
-    B6:
+    public void SetIngameBGMFadeInTime(int ms)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.BGMPlayer.SetIngamePlayerFadeInTime);
+
+    B2:
         UnresolvedCall();
     }
 
@@ -2787,12 +2777,8 @@ class SoundManager
         if ((w0 & (1UL << 0)) == 0) goto B9;
         SoundManager.HasChangeBgmAisacValue(/* … */);
         if (w0 == 0) goto B16;
-        if (x8 == 0) goto B17;
-        if (x8 == 0) goto B17;
-        if (w9 == 0) goto B18;
-        if (x19 == 0) goto B17;
-        CriWare.CriAtomExPlayer.SetAisacControl(/* … */);
-        TailCall(CriWare.CriAtomExPlayer.UpdateAll);
+        if (x0 == 0) goto B17;
+        TailCall(Sekai.BGMPlayer.SetValueToBGMAISAC);
 
     B9:
         UnresolvedCall();
@@ -2934,8 +2920,8 @@ class SoundManager
 
     public void StopAll()
     {
-        if (x8 == 0) goto B3;
-        CP.SystemUtility.StopCoroutine(/* … */);
+        if (x0 == 0) goto B3;
+        BGMPlayer.StopFadeLoop(/* … */);
         if (x0 == 0) goto B3;
         TailCall(CP.CRI.PlaybackManager.StopAll);
 
@@ -2945,8 +2931,8 @@ class SoundManager
 
     public void StopBGM(float fadeTime)
     {
-        if (x8 == 0) goto B3;
-        CP.SystemUtility.StopCoroutine(/* … */);
+        if (x0 == 0) goto B3;
+        BGMPlayer.StopFadeLoop(/* … */);
         if (x0 == 0) goto B3;
         TailCall(Sekai.BGMPlayer.StopBgmFadeOut);
 
@@ -2956,8 +2942,8 @@ class SoundManager
 
     public void StopBGM(uint id)
     {
-        if (x8 == 0) goto B3;
-        CP.SystemUtility.StopCoroutine(/* … */);
+        if (x0 == 0) goto B3;
+        BGMPlayer.StopFadeLoop(/* … */);
         if (x0 == 0) goto B3;
         TailCall(CP.CRI.PlaybackManager.Stop);
 
@@ -2978,6 +2964,24 @@ class SoundManager
         UnresolvedCall();
 
     B5:
+        UnresolvedCall();
+    }
+
+    public void StopIngame()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.BGMPlayer.StopIngame);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void StopIngameBGMWithFade(float fadeTimeSec)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.BGMPlayer.StopIngamePlayerWithFade);
+
+    B2:
         UnresolvedCall();
     }
 
@@ -3017,7 +3021,7 @@ class SoundManager
     public void StopVRBGM(float fadeTime)
     {
         if (x0 == 0) goto B5;
-        TailCall(CP.CRI.CriCorePlayer.StopCoreFade);
+        TailCall(Sekai.BGMPlayer.StopBgmFadeOutForVR);
 
     B5:
         UnresolvedCall();
@@ -3204,19 +3208,15 @@ class SoundManager
 
     public void UnloadSoundBundle(string bundleName, float delay)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<SoundManager.<UnloadSoundBundleDelay>d__174>(/* … */);
-        if (x21 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
-
-    B5:
-        UnresolvedCall();
     }
 
     public void UnloadSoundBundleAll()
@@ -3241,7 +3241,9 @@ class SoundManager
 
     B7:
         if (x0 == 0) goto B9;
-        TailCall(System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
+        if (x0 == 0) goto B9;
+        TailCall(Sekai.BGMPlayer.ResetOutGameStackCount);
 
     B9:
         UnresolvedCall();
@@ -3249,20 +3251,16 @@ class SoundManager
 
     private IEnumerator UnloadSoundBundleDelay(string bundleName, float delay)
     {
-        // Generated implementations: 6, 316 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 6, 312 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<SoundManager.<UnloadSoundBundleDelay>d__174>(/* … */);
-        if (x21 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     public void UnloadSoundBundleRefCount(string bundleName)
@@ -3370,113 +3368,37 @@ class SoundManager
 
     public void Unregister1BeatEvent(Action callback)
     {
-        if (x20 == 0) goto B9;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
+        if (x0 == 0) goto B12;
+        TailCall(Sekai.BGMPlayer.remove_OnTick1Beat);
 
-    B3:
-        goto B5;
-
-    B4:
-        UnresolvedCall();
-        // cmp x0, x21
-        if (ArmCondition.EQ) goto B8;
-
-    B5:
-        System.Delegate.Remove(/* … */);
-        if (x0 == 0) goto B4;
-        // cmp x9, x1
-        if (ArmCondition.EQ) goto B4;
-        UnresolvedCall();
-
-    B8:
-        return;
-
-    B9:
+    B12:
         UnresolvedCall();
     }
 
     public void Unregister2BeatEvent(Action callback)
     {
-        if (x20 == 0) goto B9;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
+        if (x0 == 0) goto B12;
+        TailCall(Sekai.BGMPlayer.remove_OnTick2Beat);
 
-    B3:
-        goto B5;
-
-    B4:
-        UnresolvedCall();
-        // cmp x0, x21
-        if (ArmCondition.EQ) goto B8;
-
-    B5:
-        System.Delegate.Remove(/* … */);
-        if (x0 == 0) goto B4;
-        // cmp x9, x1
-        if (ArmCondition.EQ) goto B4;
-        UnresolvedCall();
-
-    B8:
-        return;
-
-    B9:
+    B12:
         UnresolvedCall();
     }
 
     public void Unregister4BeatEvent(Action callback)
     {
-        if (x20 == 0) goto B9;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
+        if (x0 == 0) goto B12;
+        TailCall(Sekai.BGMPlayer.remove_OnTick4Beat);
 
-    B3:
-        goto B5;
-
-    B4:
-        UnresolvedCall();
-        // cmp x0, x21
-        if (ArmCondition.EQ) goto B8;
-
-    B5:
-        System.Delegate.Remove(/* … */);
-        if (x0 == 0) goto B4;
-        // cmp x9, x1
-        if (ArmCondition.EQ) goto B4;
-        UnresolvedCall();
-
-    B8:
-        return;
-
-    B9:
+    B12:
         UnresolvedCall();
     }
 
     public void Unregister8BeatEvent(Action callback)
     {
-        if (x20 == 0) goto B9;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
+        if (x0 == 0) goto B12;
+        TailCall(Sekai.BGMPlayer.remove_OnTick8Beat);
 
-    B3:
-        goto B5;
-
-    B4:
-        UnresolvedCall();
-        // cmp x0, x21
-        if (ArmCondition.EQ) goto B8;
-
-    B5:
-        System.Delegate.Remove(/* … */);
-        if (x0 == 0) goto B4;
-        // cmp x9, x1
-        if (ArmCondition.EQ) goto B4;
-        UnresolvedCall();
-
-    B8:
-        return;
-
-    B9:
+    B12:
         UnresolvedCall();
     }
 
@@ -3491,13 +3413,10 @@ class SoundManager
 
     public void UpdateVirtualLiveAisacBgm(string controlName, float value)
     {
-        if (x19 == 0) goto B4;
-        if (x0 == 0) goto B4;
-        CriWare.CriAtomExPlayer.SetAisacControl(/* … */);
-        if (x0 == 0) goto B4;
-        TailCall(CriWare.CriAtomExPlayer.UpdateAll);
+        if (x0 == 0) goto B6;
+        TailCall(Sekai.BGMPlayer.UpdateVirtualLiveAisac);
 
-    B4:
+    B6:
         UnresolvedCall();
     }
 
@@ -3512,35 +3431,27 @@ class SoundManager
 
     public IEnumerator WaitForLoadSoundBundle(float timeout = 10)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<SoundManager.<WaitForLoadSoundBundle>d__155>(/* … */);
-        if (x20 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     public IEnumerator WaitForLoadSoundBundle(string bundleName, float timeout = 10)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<SoundManager.<WaitForLoadSoundBundle>d__154>(/* … */);
-        if (x21 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     public BGMPlayer get_BGMPlayer()
@@ -3584,6 +3495,12 @@ class SoundManager
         UnresolvedCall();
     }
 
+    public bool get_IsAudioSyncedUnityTimerEnabled()
+    {
+        // cmp x8, #0
+        return Result();
+    }
+
     public bool get_IsInitialized()
     {
         return Result();
@@ -3598,30 +3515,30 @@ class SoundManager
         UnresolvedCall();
     }
 
+    public bool get_IsPausedIngameBGM()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.BGMPlayer.get_IsPausedIngameBGM);
+
+    B2:
+        UnresolvedCall();
+    }
+
     public bool get_IsPlayingBGM()
     {
-        if (x19 == 0) goto B10;
-        if (x8 == 0) goto B10;
-        if (w9 == 0) goto B11;
-        if (x0 == 0) goto B10;
-        CriWare.CriAtomExPlayer.GetStatus(/* … */);
-        // cmp w0, #2
-        if (ArmCondition.NE) goto B6;
-        return Result();
+        if (x0 == 0) goto B13;
+        TailCall(Sekai.BGMPlayer.get_IsPlaying);
 
-    B6:
-        if (x8 == 0) goto B10;
-        // tst w9, #0xfffffffe
-        if (ArmCondition.EQ) goto B11;
-        if (x0 == 0) goto B10;
-        CriWare.CriAtomExPlayer.GetStatus(/* … */);
-        // cmp w0, #2
-        return Result();
-
-    B10:
+    B13:
         UnresolvedCall();
+    }
 
-    B11:
+    public bool get_IsPlayingIngameBGM()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.BGMPlayer.get_IsPlayingIngameBGM);
+
+    B2:
         UnresolvedCall();
     }
 

@@ -137,28 +137,26 @@ class ScreenLayerMusicSelectBase
 
     protected virtual void CreateMusicData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        if (x20 == 0) goto B15;
 
-    B2:
-        if (x20 != 0) goto B4;
+    B12:
+        UnresolvedCall();
+        if (x0 != 0) goto B6;
+        goto B8;
+
+    B14:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x20 != 0) goto B12;
+
+    B15:
         ScreenLayerMusicSelectBase.CreateMusicViewDataBases(/* … */);
         UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B8;
 
-    B4:
-        UnresolvedCall();
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B8;
-        MasterDataManager.GetMasterMusicAllMap(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        MusicSettingDataList.LoadFromStorage(/* … */);
-        UnresolvedCall();
-        if (x0 == 0) goto B8;
+    B6:
         _ = MusicSelectSortFilterData.SortType;
         if (x0 == 0) goto B8;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
@@ -309,7 +307,7 @@ class ScreenLayerMusicSelectBase
 
     protected virtual MusicViewDataBase[] GetFilteredCellDataList(Dictionary<int, MusicViewDataBase> allMusicViewDataBases, MusicSelectSortFilterData sortFilterData, CategoryTabType categoryTabType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -317,74 +315,88 @@ class ScreenLayerMusicSelectBase
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-
-    B2:
-        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B41:
+    B48:
+        CallIndirect(x9);
+        CallIndirect(x9);
+        CallIndirect(x9);
+        if (w8 != 0) goto B50;
+        UnresolvedCall();
+
+    B50:
         MusicUtility.GetMusicIds(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B38;
+        if (x23 == 0) goto B38;
+        if (x20 == 0) goto B63;
         // cmp w8, #1
-        if (x20 == 0) goto B30;
-        if (ArmCondition.LT) goto B35;
+        if (ArmCondition.LT) goto B64;
         goto B9;
 
-    B44:
-        // cmp x26, x8
-        if (ArmCondition.GE) goto B35;
+    B53:
+        // cmp x27, x8
+        if (ArmCondition.GE) goto B64;
 
     B9:
         if (x0 == 0) goto B38;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B44;
+        if (w0 == 0) goto B53;
         if (x0 == 0) goto B38;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         _ = MusicSelectSortFilterData.IsFilteredFreeWord;
-        if (w0 == 0) goto B17;
-        if (x23 == 0) goto B38;
+        if (w0 == 0) goto B55;
+        if (x24 == 0) goto B38;
         if (x0 == 0) goto B38;
         MasterMusicAllModel.ContainsWord(/* … */);
-        if (w0 == 0) goto B44;
+        if (w0 == 0) goto B53;
         _ = MusicSelectSortFilterData.ClearFilterType;
         goto B18;
 
-    B17:
+    B55:
         _ = MusicSelectSortFilterData.ClearFilterType;
-        if (x23 == 0) goto B38;
+        if (x24 == 0) goto B38;
 
     B18:
         MusicViewDataBase.IsTargetClearFilterType(/* … */);
-        if (w0 == 0) goto B44;
+        if (w0 == 0) goto B53;
         _ = MusicSelectSortFilterData.UnCheckedFilterMVTypes;
         MusicViewDataBase.IsTargetMVFilterType(/* … */);
-        if (w0 == 0) goto B44;
+        if (w0 == 0) goto B53;
         _ = MusicSelectSortFilterData.MusicFilterType;
+        // cmp w0, #3
+        if (ArmCondition.EQ) goto B60;
         // cmp w0, #2
         if (ArmCondition.EQ) goto B26;
         // cmp w0, #1
-        if (ArmCondition.NE) goto B28;
+        if (ArmCondition.NE) goto B62;
         if (x0 == 0) goto B38;
         _ = MasterMusicAllModel.Music;
         if (x0 == 0) goto B38;
         _ = MasterMusicModel.IsNewlyWrittenMusic;
-        if ((w0 & (1UL << 0)) == 0) goto B44;
-        goto B28;
+        if ((w0 & (1UL << 0)) == 0) goto B53;
+        goto B62;
 
     B26:
         if (x0 == 0) goto B38;
         _ = MasterMusicAllModel.ExistsAppend;
-        if (w0 == 0) goto B44;
+        if ((w0 & (1UL << 0)) == 0) goto B53;
+        goto B62;
 
-    B28:
-        if (x21 == 0) goto B38;
+    B60:
+        if (x8 == 0) goto B53;
+        _ = MusicViewDataBase.MusicId;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if (w0 == 0) goto B53;
+
+    B62:
+        if (x22 == 0) goto B38;
         UnresolvedCall();
-        goto B44;
+        goto B53;
 
-    B30:
-        if (ArmCondition.LT) goto B35;
+    B63:
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B64;
 
     B32:
         if (x0 == 0) goto B38;
@@ -393,8 +405,8 @@ class ScreenLayerMusicSelectBase
         // cmp x20, x8
         if (ArmCondition.LT) goto B32;
 
-    B35:
-        if (x21 == 0) goto B38;
+    B64:
+        if (x22 == 0) goto B38;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         return Result();
 
@@ -407,6 +419,16 @@ class ScreenLayerMusicSelectBase
     B39:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
+    }
+
+    protected virtual bool GetIsCustomRoom()
+    {
+        return Result();
+    }
+
+    protected virtual Dictionary<int, MusicSelectMusicCustomScoreData> GetMusicCustomScoreDataDic()
+    {
+        return Result();
     }
 
     protected virtual MusicViewDataBase[] GetSortedCellDataList(List<MusicViewDataBase> cellDataList, MusicSelectSortType musicSelectSortType)
@@ -612,6 +634,44 @@ class ScreenLayerMusicSelectBase
         TailCall(System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray);
 
     B60:
+        UnresolvedCall();
+    }
+
+    protected bool HasSelectableCustomMusicScore(int musicId, MusicDifficulty difficulty)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B6;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w0 == 0) goto B6;
+        if (x0 == 0) goto B7;
+        MusicSelectMusicCustomScoreData.HasSelectableCustomMusicScore(/* … */);
+
+    B6:
+        return Result();
+
+    B7:
+        UnresolvedCall();
+    }
+
+    protected bool HasSelectedCustomMusicScore(int musicId, MusicDifficulty difficulty)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B6;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w0 == 0) goto B6;
+        if (x0 == 0) goto B7;
+        MusicSelectMusicCustomScoreData.HasSelectedCustomMusicScore(/* … */);
+
+    B6:
+        return Result();
+
+    B7:
         UnresolvedCall();
     }
 
@@ -1448,7 +1508,7 @@ class ScreenLayerMusicSelectBase
 
     B2:
         // cmp w21, #1
-        if (ArmCondition.LT) goto B7;
+        if (ArmCondition.LT) goto B16;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B8;
         MasterDataManager.GetMasterMusicAll(/* … */);
@@ -1456,10 +1516,22 @@ class ScreenLayerMusicSelectBase
         CallConstructor<MasterMusicAllModel>(/* … */);
         if (x21 == 0) goto B8;
         MasterMusicAllModel.ExistDifficulty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B7;
+        if ((w0 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        if (x0 == 0) goto B6;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w0 == 0) goto B6;
+        if (x0 == 0) goto B8;
+        MusicSelectMusicCustomScoreData.HasSelectedCustomMusicScore(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B16;
+
+    B6:
         MasterMusicAllModel.GetDefaultDifficulty(/* … */);
 
-    B7:
+    B16:
         return;
 
     B8:
@@ -1601,9 +1673,10 @@ class ScreenLayerMusicSelectBase
         UnresolvedCall();
     }
 
-    public void UpdateDifficulty(MusicDifficulty type)
+    public void UpdateDifficulty(MusicDifficulty type, bool forceUpdate = false)
     {
         // cmp w8, w1
+        // ccmp w2, #0, #0, eq
         if (ArmCondition.EQ) goto B5;
         CallIndirect(x9);
         CallIndirect(x9);

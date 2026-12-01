@@ -691,7 +691,7 @@ class LiveMissionView
     public void Initialize(Action<LiveMissionViewData> onClickCell, UnityAction onClickLiveMissionPass, UnityAction onClickColorfulPass, UnityAction onClickAdReward)
     {
         // Generated implementations: 2, 56 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -700,9 +700,9 @@ class LiveMissionView
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<UI.LiveMissionView.<>c__DisplayClass20_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
@@ -879,7 +879,7 @@ class LiveMissionView
         if (ArmCondition.EQ) goto B49;
         // cmp w8, #2
         if (ArmCondition.LS) goto B49;
-        if (ArmCondition.LT) goto B50;
+        if (ArmCondition.LT) goto B52;
         // cmp x10, #8
         if (ArmCondition.HS) goto B37;
         goto B40;
@@ -889,7 +889,7 @@ class LiveMissionView
     B38:
         if (ArmCondition.NE) goto B38;
         // cmp x10, x11
-        if (ArmCondition.EQ) goto B50;
+        if (ArmCondition.EQ) goto B52;
 
     B40:
 
@@ -897,9 +897,16 @@ class LiveMissionView
         // cmp w10, w20
         if (ArmCondition.NE) goto B41;
 
-    B50:
-        if (x0 == 0) goto B48;
-        UI.ListView.SetContentFirstIndex(/* … */);
+    B52:
+        if (x19 == 0) goto B48;
+        UI.ListView.SetContentPosition(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B55;
+        UnresolvedCall();
+
+    B55:
+        if (x20 == 0) goto B48;
+        UI.ListView.SetLoopListView(/* … */);
+        UI.ListView.StartSnap(/* … */);
 
     B47:
         return;

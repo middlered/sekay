@@ -61,7 +61,7 @@ class RankLiveFrontView
 
     private void FadeOut()
     {
-        // Generated implementations: 1, 72 bytes total.
+        // Generated implementations: 1, 244 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

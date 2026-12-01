@@ -23,14 +23,14 @@ class PlayerAvatarView
 
     private UniTask ActivateAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1384 bytes, 86 blocks, 33 conditional branches.
+        // Async MoveNext: 1380 bytes, 86 blocks, 33 conditional branches.
         // Async call: Sekai.Mysekai.PlayerAvatarView.CreatePlayerAvatarAsync x1
         // Async call: UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.AddComponent<object> x1
         // Async call: UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1396 bytes total.
+        // Generated implementations: 2, 1392 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -191,14 +191,13 @@ class PlayerAvatarView
 
     private UniTask CreatePlayerAvatarAsync(AvatarData data, CancellationToken ct)
     {
-        // Async MoveNext: 1732 bytes, 103 blocks, 35 conditional branches.
+        // Async MoveNext: 1988 bytes, 124 blocks, 46 conditional branches.
+        // Async call: Sekai.Avatar.AvatarBase.ChangeMotion x1
         // Async call: Sekai.Avatar.AvatarBase.SetAnimatorCullingMode x1
+        // Async call: Sekai.Avatar.AvatarBase.SetAvatarAlpha x1
         // Async call: Sekai.Avatar.AvatarBase.SetPlayableUpdateMode x1
+        // Async call: Sekai.Avatar.AvatarBase.set_AnimationSpeed x1
         // Async call: Sekai.Core.VirtualLive.AvatarCameraRoot.set_HeightRoot x1
-        // Async call: Sekai.Mysekai.PlayerAvatarView.ChangeMotion x1
-        // Async call: Sekai.Mysekai.PlayerAvatarView.SetAvatarAlpha x1
-        // Async call: Sekai.Mysekai.PlayerAvatarView.UpdateAnimationSpeed x1
-        // Async call: Sekai.Mysekai.PlayerAvatarView.set_Avatar x1
         // Async call: Sekai.Utility.AvatarUtility.CreateMysekaiPlayerAvatarAsync x1
         // Async call: System.Action..ctor x1
         // Async call: System.Delegate.Combine x1
@@ -206,7 +205,8 @@ class PlayerAvatarView
         // Async call: UnityEngine.Behaviour.set_enabled x1
         // Async call: UnityEngine.Collider.set_enabled x1
         // Async call: UnityEngine.LayerMask.NameToLayer x1
-        // Generated implementations: 2, 1744 bytes total.
+        // Async call: UnityEngine.Object.op_Inequality x1
+        // Generated implementations: 2, 2000 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -851,28 +851,25 @@ class PlayerAvatarView
 
     public UniTask SetupAsync(string uuid, MysekaiAudienceAvatarInfo avatarInfo, CancellationToken ct)
     {
-        // Async MoveNext: 1672 bytes, 111 blocks, 39 conditional branches.
+        // Async MoveNext: 2180 bytes, 128 blocks, 48 conditional branches.
         // Async call: Sekai.Avatar.AvatarInfoBase.get_NickName x1
+        // Async call: Sekai.Extensions.TransformExtensions.FindDeep x3
+        // Async call: Sekai.Mysekai.MysekaiCollisionBox2D..ctor x1
         // Async call: Sekai.Mysekai.MysekaiUtility.GetMysekaiAgentTypeId x1
-        // Async call: Sekai.Mysekai.PlayerAvatarView.ActivateAsync x1
         // Async call: Sekai.Mysekai.PlayerAvatarView.CreateHeadTopObject x1
         // Async call: Sekai.Mysekai.PlayerAvatarView.GetArm x1
         // Async call: Sekai.Mysekai.PlayerAvatarView.GetFoot x1
-        // Async call: Sekai.Mysekai.PlayerAvatarView.GetHead x1
-        // Async call: Sekai.Mysekai.PlayerAvatarView.GetHip x1
-        // Async call: Sekai.Mysekai.PlayerAvatarView.GetSpine x1
-        // Async call: Sekai.Mysekai.PlayerAvatarView.SetUpAdditionalCollisionBox x1
         // Async call: System.String.Concat x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.AI.NavMeshAgent.set_agentTypeID x1
         // Async call: UnityEngine.AI.NavMeshAgent.set_height x1
         // Async call: UnityEngine.Component.get_gameObject x3
-        // Async call: UnityEngine.Component.get_transform x1
+        // Async call: UnityEngine.Component.get_transform x4
         // Async call: UnityEngine.GameObject.AddComponent<object> x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Object.set_name x1
         // Async call: UnityEngine.TextMesh.set_text x1
-        // Generated implementations: 2, 1684 bytes total.
+        // Generated implementations: 2, 2192 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -918,7 +915,7 @@ class PlayerAvatarView
 
     public UniTask ShowWarpEffect(bool showsAvatar)
     {
-        // Async MoveNext: 1776 bytes, 105 blocks, 33 conditional branches.
+        // Async MoveNext: 1768 bytes, 105 blocks, 33 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x2
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x2
@@ -933,7 +930,7 @@ class PlayerAvatarView
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.Transform.get_position x1
-        // Generated implementations: 2, 1788 bytes total.
+        // Generated implementations: 2, 1780 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

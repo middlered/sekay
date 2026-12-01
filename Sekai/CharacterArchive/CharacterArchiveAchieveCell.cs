@@ -10,8 +10,8 @@ class CharacterArchiveAchieveCell
 
     private MasterCharacterMissionV2ParameterGroup GetNormalCurrentParamGroup(CharacterArchiveAchieveCell.ViewData viewData, List<MasterCharacterMissionV2ParameterGroup> paramGroup)
     {
-        // Generated implementations: 1, 76 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 68 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -19,9 +19,9 @@ class CharacterArchiveAchieveCell
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterArchive.CharacterArchiveAchieveCell.<>c__DisplayClass38_0>(/* … */);
         if (x21 == 0) goto B10;
         UnresolvedCall();
         if (x8 == 0) goto B10;
@@ -163,8 +163,8 @@ class CharacterArchiveAchieveCell
 
     private void SetupExMission(CharacterArchiveAchieveCell.ViewData viewData, List<MasterCharacterMissionV2ParameterGroup> paramGroups)
     {
-        // Generated implementations: 4, 160 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 152 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -183,9 +183,9 @@ class CharacterArchiveAchieveCell
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B59:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterArchive.CharacterArchiveAchieveCell.<>c__DisplayClass40_0>(/* … */);
         if (x20 == 0) goto B45;
         UnresolvedCall();
         if (x0 == 0) goto B45;

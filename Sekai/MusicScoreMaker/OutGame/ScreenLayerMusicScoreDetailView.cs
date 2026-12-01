@@ -1,0 +1,82 @@
+// Sekai.MusicScoreMaker.OutGame.ScreenLayerMusicScoreDetailView
+namespace Sekai.MusicScoreMaker.OutGame;
+
+class ScreenLayerMusicScoreDetailView
+{
+    public ScreenLayerMusicScoreDetailView()
+    {
+        TailCall(UnityEngine.MonoBehaviour..ctor);
+    }
+
+    public void Dispose()
+    {
+        if (x0 == 0) goto B3;
+        MusicScoreMaker.OutGame.MusicScoreDetailInfoView.Dispose(/* … */);
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.MusicScoreMaker.OutGame.MusicScorePreviewInfoView.Dispose);
+
+    B3:
+        UnresolvedCall();
+    }
+
+    public void InitializeInAnimation()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.MusicScoreMaker.OutGame.MusicScoreDetailInfoView.InitializeInAnimation);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public UniTask PlayInAnimationAsync(CancellationToken ct)
+    {
+        // Async MoveNext: 960 bytes, 60 blocks, 25 conditional branches.
+        // Async call: Sekai.MusicScoreMaker.OutGame.MusicScoreDetailInfoView.PlayInAnimationAsync x1
+        // Generated implementations: 2, 972 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public void Refresh()
+    {
+        if (x0 == 0) goto B3;
+        MusicScoreMaker.OutGame.MusicScoreDetailInfoView.Refresh(/* … */);
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.MusicScoreMaker.OutGame.MusicScorePreviewInfoView.Refresh);
+
+    B3:
+        UnresolvedCall();
+    }
+
+    public void Setup(MusicScoreDetailViewData viewData, Action onFinishRefreshAnimation)
+    {
+        UnresolvedCall();
+        if (x8 == 0) goto B5;
+        if (x0 == 0) goto B5;
+        MusicScoreMaker.OutGame.MusicScoreDetailInfoView.Setup(/* … */);
+        if (x8 == 0) goto B5;
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.MusicScoreMaker.OutGame.MusicScorePreviewInfoView.Setup);
+
+    B5:
+        UnresolvedCall();
+    }
+
+    public void SyncWithMusicPlayback()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.MusicScoreMaker.OutGame.MusicScorePreviewInfoView.SyncWithMusicPlayback);
+
+    B2:
+        UnresolvedCall();
+    }
+
+}

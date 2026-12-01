@@ -5,7 +5,7 @@ class GachaBonusDetailContent
 {
     public GachaBonusDetailContent()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.GachaContentBase..ctor);
     }
 
     public void AnotherColorCallBack(int cardId)

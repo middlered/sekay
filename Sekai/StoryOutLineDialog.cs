@@ -38,55 +38,91 @@ class StoryOutLineDialog
         UnresolvedCall();
     }
 
-    public void Setup(StoryOutLineDialog.ViewData viewData)
+    private bool IsShowPositiveButton()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B23;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B25;
+        // cmp w8, #7
+        if (ArmCondition.NE) goto B5;
+        return Result();
+
+    B5:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B25;
+        // cmp w8, #8
+        if (ArmCondition.NE) goto B8;
+        return Result();
+
+    B8:
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B25;
+        ScreenManager.GetLayerComponent<object>(/* … */);
+        if (x0 == 0) goto B14;
+        if (x8 == 0) goto B15;
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        goto B15;
+
+    B14:
+
+    B15:
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B22;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B23;
+        goto B24;
+
+    B21:
+        return Result();
+
+    B22:
+        if ((w9 & (1UL << 0)) != 0) goto B24;
+
+    B23:
+        UnresolvedCall();
+
+    B24:
+        UnresolvedCall();
+        UnresolvedCall();
+        // cmp w8, #0
+        // ccmp w8, #9, #4, ne
+        return Result();
+
+    B25:
+        UnresolvedCall();
+    }
+
+    public void Setup(StoryOutLineDialog.ViewData viewData)
+    {
+        if (x1 == 0) goto B23;
         if (x0 == 0) goto B23;
         StoryFavorite.StoryFavoriteListCell.Setup(/* … */);
         if (x0 == 0) goto B23;
         StoryFavorite.StoryFavoriteListCell.HideOptions(/* … */);
         if (x0 == 0) goto B23;
         UI.CustomTextMesh.SetText(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B23;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B23;
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B23;
-        ScreenManager.GetLayerComponent<object>(/* … */);
-        // cmp w21, #7
-        if (x0 == 0) goto B16;
-        if (ArmCondition.EQ) goto B20;
-        // cmp w22, #8
-        if (ArmCondition.EQ) goto B20;
-        if (x8 == 0) goto B18;
-        goto B19;
-
-    B16:
-        if (ArmCondition.EQ) goto B20;
-        // cmp w22, #8
-        if (ArmCondition.EQ) goto B20;
-
-    B18:
-
-    B19:
-        System.String.op_Equality(/* … */);
-
-    B20:
         if (x0 == 0) goto B23;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B23;
+        StoryOutLineDialog.IsShowPositiveButton(/* … */);
+        if (x19 == 0) goto B23;
         TailCall(UnityEngine.GameObject.SetActive);
 
     B23:

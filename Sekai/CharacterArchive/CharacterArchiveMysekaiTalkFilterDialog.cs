@@ -130,7 +130,7 @@ class CharacterArchiveMysekaiTalkFilterDialog
     private void ChangeCheckSelectedCharacter(CardList.FilterUnit filterUnit)
     {
         // Generated implementations: 3, 904 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -142,9 +142,9 @@ class CharacterArchiveMysekaiTalkFilterDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B23:
+    B33:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterArchive.CharacterArchiveMysekaiTalkFilterDialog.<>c__DisplayClass13_0>(/* … */);
         CharacterUtility.FilterTypeToUnitType(/* … */);
         if (x21 == 0) goto B22;
         if (x0 == 0) goto B22;
@@ -498,14 +498,14 @@ class CharacterArchiveMysekaiTalkFilterDialog
     public void Setup(CharacterArchiveMysekaiSortFilterData filterData, int ownerCharacterId, Action<CharacterArchiveMysekaiSortFilterData> onClickOK)
     {
         // Generated implementations: 1, 52 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterArchive.CharacterArchiveMysekaiTalkFilterDialog.<>c__DisplayClass8_0>(/* … */);
         if (x23 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -521,7 +521,7 @@ class CharacterArchiveMysekaiTalkFilterDialog
 
     private void SetupCharacterList()
     {
-        // Generated implementations: 7, 760 bytes total.
+        // Generated implementations: 7, 768 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -565,7 +565,7 @@ class CharacterArchiveMysekaiTalkFilterDialog
         // cmp x26, x8
         if (ArmCondition.GE) goto B21;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterArchive.CharacterArchiveMysekaiTalkFilterDialog.<>c__DisplayClass10_0>(/* … */);
         if (x21 == 0) goto B74;
         UnresolvedCall();
         CharacterUtility.FilterTypeToUnitType(/* … */);
@@ -615,16 +615,16 @@ class CharacterArchiveMysekaiTalkFilterDialog
         if (x0 == 0) goto B74;
         // cmp w8, #1
         if (ArmCondition.LT) goto B23;
-        goto B72;
+        goto B85;
 
     B29:
         UIPartsCharacterIconAndCheckBox.set_OnPointerClickAction(/* … */);
         // cmp x20, x8
         if (ArmCondition.GE) goto B23;
 
-    B72:
+    B85:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterArchive.CharacterArchiveMysekaiTalkFilterDialog.<>c__DisplayClass10_1>(/* … */);
         if (x22 == 0) goto B74;
         UnresolvedCall();
         // cmp x20, x8
@@ -639,16 +639,16 @@ class CharacterArchiveMysekaiTalkFilterDialog
         UIPartsCharacterIconAndCheckBox.ApplySerializeFieldSetting(/* … */);
         if (x0 == 0) goto B74;
         // cmp w8, w9
-        if (ArmCondition.NE) goto B73;
+        if (ArmCondition.NE) goto B86;
         UIPartsCharacterIconAndCheckBox.set_Check(/* … */);
         if (x0 == 0) goto B74;
         UIPartsCharacterIconAndCheckBox.SetEnableCheckBox(/* … */);
         if (x0 != 0) goto B29;
         goto B74;
 
-    B73:
+    B86:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterArchive.CharacterArchiveMysekaiTalkFilterDialog.<>c__DisplayClass10_2>(/* … */);
         if (x23 == 0) goto B74;
         UnresolvedCall();
         if (x25 == 0) goto B74;
@@ -667,7 +667,7 @@ class CharacterArchiveMysekaiTalkFilterDialog
         if (x22 == 0) goto B74;
         UIPartsCharacterIconAndCheckBox.set_OnPointerClickAction(/* … */);
         // cmp x20, x8
-        if (ArmCondition.LT) goto B72;
+        if (ArmCondition.LT) goto B85;
         goto B23;
 
     B51:

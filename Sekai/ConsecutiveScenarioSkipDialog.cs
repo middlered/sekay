@@ -5,7 +5,7 @@ class ConsecutiveScenarioSkipDialog
 {
     public ConsecutiveScenarioSkipDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.CommonMultiButtonDialog..ctor);
     }
 
     public override bool get_EnableBlur()

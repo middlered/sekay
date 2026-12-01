@@ -627,6 +627,41 @@ class EasyColorMixer
         return;
     }
 
+    public override void OnPlayableDestroy(Playable playable)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B7;
+        if (w8 == 0) goto B8;
+
+    B2:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B9;
+
+    B3:
+        if (x0 == 0) goto B10;
+        _ = UnityEngine.Component.gameObject;
+        if (w9 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        UnityEngine.Object.Destroy(/* … */);
+        TailCall(Unresolved);
+
+    B7:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B8:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B3;
+
+    B9:
+        return;
+
+    B10:
+        UnresolvedCall();
+    }
+
     public override void ProcessFrame(Playable playable, FrameData info, object playerData)
     {
         if ((w8 & (1UL << 0)) == 0) goto B33;
