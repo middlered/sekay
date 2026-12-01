@@ -24,7 +24,7 @@ class LevelUtility
     public static int GetLvFromTotalExp(string levelType, int totalExp)
     {
         // Generated implementations: 2, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -36,9 +36,9 @@ class LevelUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<LevelUtility.<>c__DisplayClass3_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;

@@ -163,9 +163,30 @@ class MultiLiveRoomMatchingController
         UnresolvedCall();
     }
 
+    private bool OnKickedFromRoom()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B4;
+        goto B6;
+
+    B4:
+        if (x8 == 0) goto B7;
+
+    B6:
+        CallIndirect(x9);
+        return Result();
+
+    B7:
+        return Result();
+    }
+
     public UniTask ReserveRoom(int masterMultiLiveLobbyId, LiveRuleType liveRuleType, Action<string, LiveRuleType> onComplete, Action<ErrorReason> onError, CancellationToken ctx)
     {
-        // Async MoveNext: 1764 bytes, 78 blocks, 26 conditional branches.
+        // Async MoveNext: 1868 bytes, 81 blocks, 27 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.AttachRoomModule x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterConfigToInt x1
@@ -175,8 +196,9 @@ class MultiLiveRoomMatchingController
         // Async call: Sekai.MultiplayCore.ReadyConnection x1
         // Async call: System.Action..ctor x3
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 5, 1956 bytes total.
+        // Generated implementations: 5, 2060 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -238,7 +260,9 @@ class MultiLiveRoomMatchingController
 
     public void SetupFromLive()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -254,9 +278,13 @@ class MultiLiveRoomMatchingController
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B17:
         UnresolvedCall();
         CallConstructor<MultiLive.MatchingRoom>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x21 == 0) goto B10;
         UnresolvedCall();
         if (x0 == 0) goto B10;
         CP.Realtime.MultiplayCore<object>.TakeOverRoomModule(/* … */);
@@ -289,7 +317,7 @@ class MultiLiveRoomMatchingController
 
     public UniTask StartPrivateRoom(MultiLiveRoomMatchingController.PrivateRoomStartOptions options)
     {
-        // Async MoveNext: 2212 bytes, 121 blocks, 40 conditional branches.
+        // Async MoveNext: 2316 bytes, 124 blocks, 41 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.AttachRoomModule x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.CheerfulCarnival.MultiplayControllerBase<object>.CancelCore x1
@@ -300,9 +328,10 @@ class MultiLiveRoomMatchingController
         // Async call: Sekai.MultiplayCore.ReadyConnection x1
         // Async call: System.Action..ctor x3
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 5, 2404 bytes total.
+        // Generated implementations: 5, 2508 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -317,7 +346,7 @@ class MultiLiveRoomMatchingController
 
     public UniTask StartPublicPartyMatching(MasterMultiLiveLobby lobby, Action onComplete, Action<ErrorReason> onError, CancellationToken ctx)
     {
-        // Async MoveNext: 1952 bytes, 96 blocks, 32 conditional branches.
+        // Async MoveNext: 2056 bytes, 99 blocks, 33 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.AttachRoomModule x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.CheerfulCarnival.MultiplayControllerBase<object>.CancelCore x1
@@ -328,9 +357,10 @@ class MultiLiveRoomMatchingController
         // Async call: Sekai.MultiplayCore.ReadyConnection x1
         // Async call: System.Action..ctor x3
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 5, 2144 bytes total.
+        // Generated implementations: 5, 2248 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

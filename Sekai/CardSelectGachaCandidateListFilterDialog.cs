@@ -157,7 +157,7 @@ class CardSelectGachaCandidateListFilterDialog
     private void InitializeFilterCostumeCheckBoxes(CardList.FilterCostumeType[] filterCostumes)
     {
         // Generated implementations: 2, 20 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -165,9 +165,9 @@ class CardSelectGachaCandidateListFilterDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B18:
+    B19:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CardSelectGachaCandidateListFilterDialog.<>c__DisplayClass14_0>(/* … */);
         if (x20 == 0) goto B10;
         if (x8 == 0) goto B10;
         if (x21 == 0) goto B14;

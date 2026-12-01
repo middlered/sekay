@@ -151,13 +151,13 @@ class ArchivePremiumPassClothShopItemData
 
     B35:
         if (ArmCondition.MI) goto B324;
-        if (x25 == 0) goto B359;
+        if (x25 == 0) goto B361;
 
     B38:
 
-    B258:
+    B360:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CrystalShop.Data.ArchivePremiumPassClothShopItemData.<>c__DisplayClass0_0>(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x28 == 0) goto B142;
         UnresolvedCall();
@@ -166,7 +166,7 @@ class ArchivePremiumPassClothShopItemData
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B328;
         // cmp w8, #0
-        if (ArmCondition.GT) goto B258;
+        if (ArmCondition.GT) goto B360;
         goto B45;
 
     B328:
@@ -423,9 +423,9 @@ class ArchivePremiumPassClothShopItemData
 
     B140:
 
-    B359:
+    B361:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CrystalShop.Data.ArchivePremiumPassClothShopItemData.<>c__DisplayClass0_0>(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x20 != 0) goto B253;
 

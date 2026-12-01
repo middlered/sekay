@@ -13,7 +13,8 @@ class GenerateIconShapeData
     {
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B3;
-        _ = CustomProfile.IconShapeContentView.MainAlpha;
+        if (x0 == 0) goto B3;
+        CallIndirect(x9);
         return Result();
 
     B3:

@@ -5,7 +5,7 @@ class VirtualLiveLobbyStamp
 {
     public VirtualLiveLobbyStamp()
     {
-        TailCall(Sekai.Multiplay.VirtualLiveLobbyHUD..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     private void Destroy()
@@ -67,8 +67,11 @@ class VirtualLiveLobbyStamp
         if (x0 == 0) goto B5;
         _ = UnityEngine.Transform.position;
         _ = UnityEngine.Component.transform;
-        Multiplay.VirtualLiveLobbyHUD.LobbyToUIPosition(/* … */);
-        if (x20 == 0) goto B5;
+        if (x0 == 0) goto B5;
+        UnityEngine.Camera.WorldToScreenPoint(/* … */);
+        if (x0 == 0) goto B5;
+        UnityEngine.Camera.ScreenToWorldPoint(/* … */);
+        if (x19 == 0) goto B5;
         TailCall(UnityEngine.Transform.set_position);
 
     B5:
@@ -94,7 +97,7 @@ class VirtualLiveLobbyStamp
         UnresolvedCall();
         if (w8 == 0) goto B12;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B43;
+        if (w0 == 0) goto B44;
 
     B5:
         if ((w8 & (1UL << 0)) != 0) goto B7;
@@ -117,10 +120,11 @@ class VirtualLiveLobbyStamp
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B5;
 
-    B43:
+    B44:
         UnresolvedCall();
         UnresolvedCall();
-        Multiplay.VirtualLiveLobbyHUD.Setup(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         _ = UnityEngine.Component.transform;
         if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();

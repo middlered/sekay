@@ -10,6 +10,49 @@ class MyPlayerStatusHandler
         TailCall(Unresolved);
     }
 
+    public PlayerStatus ResendPlayerStatus()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B11;
+        if (x0 == 0) goto B11;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x21 == 0) goto B11;
+        if (x0 == 0) goto B7;
+        UnresolvedCall();
+        if (x0 == 0) goto B13;
+
+    B7:
+        if (w8 == 0) goto B12;
+        UnresolvedCall();
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        CP.LogUtility.WriteLog(/* … */);
+        MultiLive.MyPlayerStatusHandler.SetPlayerStatus(/* … */);
+        return Result();
+
+    B11:
+        UnresolvedCall();
+
+    B12:
+        UnresolvedCall();
+
+    B13:
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
     private void SetPlayerStatus(PlayerStatus status, bool immediate)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;

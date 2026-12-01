@@ -3395,16 +3395,16 @@ class PlayListWorldsController
 
     private UniTask WaitAndActivateAreaGroup(PlayListWorldCell cell, CancellationToken ct)
     {
-        // Async MoveNext: 1496 bytes, 100 blocks, 38 conditional branches.
+        // Async MoveNext: 1500 bytes, 100 blocks, 38 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.AreaUtility.IsExistAvailableGroupArea x1
         // Async call: Sekai.MasterAreaModel.get_GroupId x1
         // Async call: Sekai.PlayListWorldCell.SetActiveAreaGroup x1
+        // Async call: Sekai.PlayListWorldsController.<>c__DisplayClass63_0..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 3, 1708 bytes total.
+        // Generated implementations: 3, 1712 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

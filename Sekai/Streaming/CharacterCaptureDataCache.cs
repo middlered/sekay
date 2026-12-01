@@ -19,12 +19,19 @@ class CharacterCaptureDataCache
 
     public CharacterCaptureDataCache()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<Streaming.CharacterCaptureData>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        UnresolvedCall();
+        CallConstructor<Streaming.PoseData>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         TailCall(System.Object..ctor);
     }
@@ -101,8 +108,10 @@ class CharacterCaptureDataCache
     B6:
         CP.ExpandableCache<__Il2CppFullySharedGenericType>.GetCache(/* … */);
         if (x20 == 0) goto B9;
+        if (x8 == 0) goto B9;
+        if (x19 == 0) goto B9;
         if (x0 == 0) goto B9;
-        Streaming.CharacterCaptureData.Copy(/* … */);
+        Streaming.PoseData.Copy(/* … */);
         return Result();
 
     B9:

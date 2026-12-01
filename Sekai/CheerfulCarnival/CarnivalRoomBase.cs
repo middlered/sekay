@@ -2384,6 +2384,11 @@ class CarnivalRoomBase
         return Result();
     }
 
+    protected override bool get_WriteMemberLogToFile()
+    {
+        return Result();
+    }
+
     protected void set_EventId(int value)
     {
         return;

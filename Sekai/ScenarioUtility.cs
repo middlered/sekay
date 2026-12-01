@@ -22,16 +22,16 @@ class ScenarioUtility
         return Result();
 
     B7:
-        if (x0 == 0) goto B32;
+        if (x0 == 0) goto B42;
         // cmp w11, w10
-        if (ArmCondition.HS) goto B11;
+        if (ArmCondition.HS) goto B43;
 
-    B32:
+    B42:
         StoryUtility.IsLimitedTimeReleaseEpisode(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B30;
         goto B12;
 
-    B11:
+    B43:
         // cmp x9, x8
         StoryUtility.IsLimitedTimeReleaseEpisode(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B30;

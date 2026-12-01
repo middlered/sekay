@@ -55,17 +55,16 @@ class MultiExpRewardState
 
     protected override UniTaskVoid OnFinishStartAnimationAsync()
     {
-        // Async MoveNext: 1772 bytes, 115 blocks, 44 conditional branches.
+        // Async MoveNext: 1760 bytes, 115 blocks, 44 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
         // Async call: Sekai.Result.ScreenLayerMultiLiveResult.SetActiveMusicScoreReviewButton x1
-        // Async call: Sekai.Result.ScreenLayerMultiLiveResult.get_UsedCustomMusicScore x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveMusicAchievementButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveOverlayButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveProgressButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowBondsRankUpDialog x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowDifficultyUnlockSubWindow x1
         // Async call: Sekai.ScreenLayerLiveResultBase.UpdateProgressButtonText x1
-        // Generated implementations: 2, 1784 bytes total.
+        // Generated implementations: 2, 1772 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

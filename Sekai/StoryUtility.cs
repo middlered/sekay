@@ -364,7 +364,7 @@ class StoryUtility
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B36;
+        if (x19 == 0) goto B16;
         if (x9 == 0) goto B7;
 
     B5:
@@ -389,19 +389,52 @@ class StoryUtility
 
     B13:
         UnresolvedCall();
-        goto B34;
+        goto B38;
 
     B14:
 
-    B34:
+    B38:
         CallIndirect(x8);
-        if (w8 != 0) goto B35;
+        if (w8 == 0) goto B46;
+        if ((w8 & (1UL << 0)) == 0) goto B47;
+
+    B40:
+        if (w8 == 0) goto B48;
+
+    B41:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        System.Int64.Equals(/* … */);
+        if (w0 == 0) goto B44;
+        System.Int64.Equals(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B49;
+        return Result();
+
+    B44:
+        // cmp x21, x20
+        if (ArmCondition.GE) goto B50;
+        return Result();
+
+    B46:
         UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B40;
 
-    B35:
-        TailCall(Sekai.TimeUtility.IsWithinCurrentTime);
+    B47:
+        UnresolvedCall();
+        if (w8 != 0) goto B41;
 
-    B36:
+    B48:
+        UnresolvedCall();
+        goto B41;
+
+    B49:
+        // cmp x8, x21
+        return Result();
+
+    B50:
+        // cmp x8, x21
+        return Result();
+
+    B16:
         UnresolvedCall();
     }
 
@@ -412,12 +445,44 @@ class StoryUtility
 
     B2:
         if (x19 == 0) goto B6;
-        if (w8 == 0) goto B22;
-        TailCall(Sekai.TimeUtility.IsWithinCurrentTime);
+        if (w8 == 0) goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B32;
 
-    B22:
+    B25:
+        if (w8 == 0) goto B33;
+
+    B26:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        System.Int64.Equals(/* … */);
+        if (w0 == 0) goto B29;
+        System.Int64.Equals(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B34;
+        return Result();
+
+    B29:
+        // cmp x19, x20
+        if (ArmCondition.GE) goto B35;
+        return Result();
+
+    B31:
         UnresolvedCall();
-        TailCall(Sekai.TimeUtility.IsWithinCurrentTime);
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+
+    B32:
+        UnresolvedCall();
+        if (w8 != 0) goto B26;
+
+    B33:
+        UnresolvedCall();
+        goto B26;
+
+    B34:
+        // cmp x8, x19
+        return Result();
+
+    B35:
+        // cmp x8, x19
+        return Result();
 
     B6:
         UnresolvedCall();
@@ -433,21 +498,12 @@ class StoryUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B29;
         ReleaseConditionUtility.IsClear(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B36;
-        if (x19 != 0) goto B11;
-        goto B29;
-
-    B36:
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
+        if ((w0 & (1UL << 0)) != 0) goto B8;
+        StoryUtility.IsLimitedTimeReleaseEpisode(/* … */);
+        if (w0 == 0) goto B16;
 
     B8:
         if (x19 == 0) goto B29;
-        if (w8 == 0) goto B44;
-        TimeUtility.IsWithinCurrentTime(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B45;
-
-    B11:
         if (x20 == 0) goto B29;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if (w0 == 0) goto B17;
@@ -462,32 +518,8 @@ class StoryUtility
     B17:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B28;
-        if ((w8 & (1UL << 0)) == 0) goto B46;
-        if (w9 == 0) goto B47;
-
-    B42:
-        TimeUtility.IsWithinCurrentTime(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B26;
-        goto B28;
-
-    B44:
-        UnresolvedCall();
-        TimeUtility.IsWithinCurrentTime(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B11;
-
-    B45:
-        return Result();
-
-    B46:
-        UnresolvedCall();
-        if (w9 != 0) goto B42;
-
-    B47:
-        UnresolvedCall();
-        TimeUtility.IsWithinCurrentTime(/* … */);
+        StoryUtility.IsLimitedTimeReleaseEpisode(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B28;
-
-    B26:
         if (x0 == 0) goto B29;
         _ = UserEpisodeStatus.Status;
         if (w0 == 0) goto B16;

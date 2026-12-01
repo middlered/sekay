@@ -68,10 +68,15 @@ class MotionStreamingCharacterCollaboE
 
     public override int GetBlendShapeCount()
     {
-        if (x0 == 0) goto B8;
-        TailCall(Sekai.Streaming.BlendShapeController.get_BlendShapeCount);
+        if (x19 == 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        UnresolvedCall();
 
-    B8:
+    B12:
+        if (x8 == 0) goto B14;
+        return Result();
+
+    B14:
         UnresolvedCall();
     }
 
@@ -86,10 +91,23 @@ class MotionStreamingCharacterCollaboE
 
     public override float GetBlendShapeWeight(int index)
     {
-        if (x0 == 0) goto B11;
-        TailCall(Sekai.Streaming.BlendShapeController.GetBlendShapeWeight);
+        if (x20 == 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B11:
+    B15:
+        if ((w19 & (1UL << 31)) != 0) goto B19;
+        if (x0 == 0) goto B20;
+        // cmp w8, w19
+        if (ArmCondition.LE) goto B19;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B20;
+
+    B19:
+        return Result();
+
+    B20:
         UnresolvedCall();
     }
 
@@ -162,13 +180,26 @@ class MotionStreamingCharacterCollaboE
     public override void SetBlendShapeWeight(int index, float weight)
     {
         // cmp w8, #1
-        if (ArmCondition.NE) goto B21;
-        if (x0 == 0) goto B12;
+        if (ArmCondition.NE) goto B26;
+        if (x19 == 0) goto B12;
         TailCall(Sekai.Streaming.BlendShapeController.SetOverrideBlendShapeWeight);
 
-    B21:
+    B26:
+        if (x19 == 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B29:
+        if ((w1 & (1UL << 31)) != 0) goto B34;
         if (x0 == 0) goto B12;
-        TailCall(Sekai.Streaming.BlendShapeController.SetBlendShapeWeight);
+        // cmp w8, w1
+        if (ArmCondition.LE) goto B34;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B12;
+
+    B34:
+        return;
 
     B12:
         UnresolvedCall();

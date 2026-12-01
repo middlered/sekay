@@ -46,6 +46,38 @@ class APICoreParam
         return;
     }
 
+    public void NotifyRequestStart()
+    {
+        UnresolvedCall();
+        if (x19 == 0) goto B2;
+        CallIndirect(x8);
+
+    B2:
+        return;
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B9;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w0 == 0) goto B8;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        TailCall(CP.LogUtility.LogException);
+
+    B8:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B9:
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
     public void SetCurrentStatusForce(APIState state)
     {
         return;
@@ -62,6 +94,16 @@ class APICoreParam
     }
 
     public APICoreParam.Method get_CallMethod()
+    {
+        return Result();
+    }
+
+    public bool get_CaptchaFailureNotified()
+    {
+        return Result();
+    }
+
+    public bool get_CaptchaRetried()
     {
         return Result();
     }
@@ -121,6 +163,11 @@ class APICoreParam
         return Result();
     }
 
+    public Action get_OnRequestStart()
+    {
+        return Result();
+    }
+
     public Dictionary<string, string> get_OptionalRequestHeader()
     {
         return Result();
@@ -134,6 +181,16 @@ class APICoreParam
     public APIResult get_Result()
     {
         return Result();
+    }
+
+    protected void set_CaptchaFailureNotified(bool value)
+    {
+        return;
+    }
+
+    protected void set_CaptchaRetried(bool value)
+    {
+        return;
     }
 
     protected void set_ErrorCause(APIState value)
@@ -164,6 +221,11 @@ class APICoreParam
     public void set_ModuleMaintenanceType(APICoreParam.AfterModuleMaintenanceType value)
     {
         return;
+    }
+
+    public void set_OnRequestStart(Action value)
+    {
+        TailCall(Unresolved);
     }
 
     public void set_OptionalRequestHeader(Dictionary<string, string> value)

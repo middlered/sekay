@@ -51,10 +51,10 @@ class DistributeReplayRecorder
         if (x8 == 0) goto B12;
         // cmp w8, w20
         if (ArmCondition.LT) goto B12;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B8:
+    B14:
         Streaming.ReplayFrameDataCache.GetCache(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
@@ -372,36 +372,11 @@ class DistributeReplayRecorder
         System.IO.File.Open(/* … */);
         if (x0 == 0) goto B45;
         Streaming.DistributeReplayRecorder.GetNextFrame(/* … */);
-        if (x0 == 0) goto B24;
+        if (x0 == 0) goto B82;
         Streaming.DistributeReplayRecorder.SaveNextFrame(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B15;
-        UnresolvedCall();
+        Streaming.ReplayFrameDataCache.RestoreCache(/* … */);
 
-    B15:
-        if (w8 != 0) goto B17;
-        UnresolvedCall();
-
-    B17:
-        if ((w8 & (1UL << 0)) != 0) goto B77;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B77:
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B24;
-        if (w8 != 0) goto B22;
-        UnresolvedCall();
-
-    B22:
-        if (x0 == 0) goto B67;
-        CP.ExpandableCache<__Il2CppFullySharedGenericType>.RestoreCache(/* … */);
-
-    B24:
-        goto B26;
-
-    B25:
-
-    B26:
+    B82:
         // cmp w8, #0
         if (ArmCondition.LE) goto B29;
         // cmp w9, #2
@@ -414,33 +389,13 @@ class DistributeReplayRecorder
     B30:
         System.Threading.Thread.Sleep(/* … */);
         Streaming.DistributeReplayRecorder.GetNextFrame(/* … */);
-        if (x0 == 0) goto B25;
+        if (x0 == 0) goto B82;
         Streaming.DistributeReplayRecorder.SaveNextFrame(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B33;
-        UnresolvedCall();
-
-    B33:
-        if (w8 != 0) goto B35;
-        UnresolvedCall();
-
-    B35:
-        if ((w8 & (1UL << 0)) != 0) goto B78;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B78:
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B25;
-        if (w8 != 0) goto B40;
-        UnresolvedCall();
-
-    B40:
-        if (x0 == 0) goto B63;
-        CP.ExpandableCache<__Il2CppFullySharedGenericType>.RestoreCache(/* … */);
-        goto B25;
+        Streaming.ReplayFrameDataCache.RestoreCache(/* … */);
+        goto B82;
 
     B42:
-        if (x0 == 0) goto B66;
+        if (x0 == 0) goto B85;
         CallIndirect(x9);
         if (x22 != 0) goto B46;
         goto B53;
@@ -469,7 +424,7 @@ class DistributeReplayRecorder
         if (x21 != 0) goto B65;
         // cmp w23, #7
         if (ArmCondition.EQ) goto B56;
-        if (w23 != 0) goto B62;
+        if (w23 != 0) goto B84;
 
     B56:
         if (x20 == 0) goto B59;
@@ -483,12 +438,8 @@ class DistributeReplayRecorder
     B61:
         Streaming.DistributeReplayRecorder.set_IsFinised(/* … */);
 
-    B62:
+    B84:
         return;
-
-    B63:
-        UnresolvedCall();
-        goto B68;
 
     B64:
         UnresolvedCall();
@@ -496,15 +447,8 @@ class DistributeReplayRecorder
     B65:
         UnresolvedCall();
 
-    B66:
+    B85:
         UnresolvedCall();
-        goto B68;
-
-    B67:
-        UnresolvedCall();
-
-    B68:
-        goto B72;
         goto B72;
         goto B72;
         goto B72;
@@ -544,14 +488,6 @@ class DistributeReplayRecorder
         Streaming.DistributeReplayRecorder.GetNextFrame(/* … */);
         if (x0 == 0) goto B6;
         Streaming.DistributeReplayRecorder.SaveNextFrame(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
-
-    B3:
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
         Streaming.ReplayFrameDataCache.RestoreCache(/* … */);
 
     B6:
@@ -613,10 +549,10 @@ class DistributeReplayRecorder
     B5:
         _ = System.DateTime.Now;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B9:
+    B10:
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
         UnresolvedCall();
         CallConstructor<Streaming.ArchiveHeader>(/* … */);
@@ -643,9 +579,9 @@ class DistributeReplayRecorder
     private void Update()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B12;
+        if (w8 == 0) goto B14;
 
-    B11:
+    B13:
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
         // cmp w8, #1
         if (ArmCondition.EQ) goto B6;
@@ -655,9 +591,9 @@ class DistributeReplayRecorder
 
     B4:
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B13;
 
-    B12:
+    B14:
         UnresolvedCall();
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
         // cmp w8, #1

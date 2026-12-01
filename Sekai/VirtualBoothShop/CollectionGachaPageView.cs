@@ -10,11 +10,10 @@ class CollectionGachaPageView
 
     private void InstantiateSpinButtons(int count)
     {
-        if (x20 == 0) goto B2;
-        VirtualBoothShop.CollectionBox.CollectionBoxSpinButtonContainer.DestroyAll(/* … */);
-        TailCall(Sekai.VirtualBoothShop.CollectionBox.CollectionBoxSpinButtonContainer.InstantiateSpinButtonCore);
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.VirtualBoothShop.CollectionBox.CollectionBoxSpinButtonContainer.InstantiateSpinButton);
 
-    B2:
+    B5:
         UnresolvedCall();
     }
 
@@ -53,9 +52,8 @@ class CollectionGachaPageView
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         if (x24 == 0) goto B42;
         if (x8 == 0) goto B42;
-        if (x20 == 0) goto B42;
-        VirtualBoothShop.CollectionBox.CollectionBoxSpinButtonContainer.DestroyAll(/* … */);
-        VirtualBoothShop.CollectionBox.CollectionBoxSpinButtonContainer.InstantiateSpinButtonCore(/* … */);
+        if (x0 == 0) goto B42;
+        VirtualBoothShop.CollectionBox.CollectionBoxSpinButtonContainer.InstantiateSpinButton(/* … */);
         if (x8 == 0) goto B42;
 
     B16:

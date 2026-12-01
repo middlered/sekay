@@ -10,16 +10,20 @@ class InventoryPamphletDetailDialog
 
     public IEnumerator Initialize(string assetBundleName)
     {
-        // Generated implementations: 15, 3312 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 15, 3296 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Menu.InventoryPamphletDetailDialog.<Initialize>d__15>(/* … */);
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     protected override void OnCloseExternal()

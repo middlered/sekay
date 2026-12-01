@@ -13,9 +13,9 @@ class GenerateShapeData
     {
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B4;
-        _ = CustomProfile.ColorShapeContentViewBase.MainAlpha;
-        _ = CustomProfile.ColorShapeContentViewBase.OutlineAlpha;
-        _ = CustomProfile.ColorShapeContentViewBase.OutlineSize;
+        if (x0 == 0) goto B4;
+        CallIndirect(x9);
+        if (x8 == 0) goto B4;
         return Result();
 
     B4:

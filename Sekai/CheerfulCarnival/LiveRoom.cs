@@ -121,13 +121,63 @@ class LiveRoom
 
     protected override void OnLeavePlayer(string userId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
+        UnresolvedCall();
+        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B8;
+        UnresolvedCall();
+        if (x0 == 0) goto B21;
+
+    B8:
+        if (w8 == 0) goto B19;
+        UnresolvedCall();
+        if (x19 == 0) goto B11;
+        UnresolvedCall();
+        if (x0 == 0) goto B21;
+
+    B11:
+        // tst w8, #0xfffffffe
+        if (ArmCondition.EQ) goto B19;
+        UnresolvedCall();
+        if (x0 == 0) goto B20;
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
+        UnresolvedCall();
+        if (x0 == 0) goto B15;
+        UnresolvedCall();
+        if (x0 == 0) goto B21;
+
+    B15:
+        // cmp w8, #2
+        if (ArmCondition.LS) goto B19;
+        UnresolvedCall();
+        if (w8 != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        CP.LogUtility.WriteLog(/* … */);
         CheerfulCarnival.LiveRoom.CheckAllLiveReday(/* … */);
         CheerfulCarnival.LiveRoom.UpdateMyTeamOwner(/* … */);
-        TailCall(CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>);
+        CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
+        return;
+
+    B19:
+        UnresolvedCall();
+
+    B20:
+        UnresolvedCall();
+
+    B21:
+        UnresolvedCall();
+        UnresolvedCall();
     }
 
     protected override void OnPlayerPropertyChanged(Player target, HashSet<string> changeProps)

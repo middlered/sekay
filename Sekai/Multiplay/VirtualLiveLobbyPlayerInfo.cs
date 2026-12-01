@@ -5,7 +5,7 @@ class VirtualLiveLobbyPlayerInfo
 {
     public VirtualLiveLobbyPlayerInfo()
     {
-        TailCall(Sekai.Multiplay.VirtualLiveLobbyHUD..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     private void Awake()
@@ -198,7 +198,8 @@ class VirtualLiveLobbyPlayerInfo
         if (x0 == 0) goto B14;
         UnityEngine.GameObject.SetActive(/* … */);
         Multiplay.VirtualLiveLobbyPlayerInfo.Setup(/* … */);
-        Multiplay.VirtualLiveLobbyHUD.Setup(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         if (x20 == 0) goto B15;
         UnresolvedCall();
         if (x8 == 0) goto B16;
@@ -794,7 +795,10 @@ class VirtualLiveLobbyPlayerInfo
         _ = UnityEngine.Transform.position;
         if (x0 == 0) goto B20;
         _ = UnityEngine.Component.transform;
-        Multiplay.VirtualLiveLobbyHUD.LobbyToUIPosition(/* … */);
+        if (x0 == 0) goto B20;
+        UnityEngine.Camera.WorldToScreenPoint(/* … */);
+        if (x0 == 0) goto B20;
+        UnityEngine.Camera.ScreenToWorldPoint(/* … */);
         if (x20 == 0) goto B20;
         UnityEngine.Transform.set_position(/* … */);
         if (x0 == 0) goto B20;

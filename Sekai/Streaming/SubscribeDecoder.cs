@@ -5,7 +5,7 @@ class SubscribeDecoder
 {
     public SubscribeDecoder()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -16,7 +16,7 @@ class SubscribeDecoder
         UnresolvedCall();
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         CallConstructor<CP.Serialize.SerializableValueSet>(/* … */);
         UnresolvedCall();

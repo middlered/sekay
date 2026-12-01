@@ -15,7 +15,7 @@ class ImageLoaderOnServer
 
     public ImageLoaderOnServer(string assetName, IRegisterHandler register)
     {
-        CallConstructor<ImageCache.BaseImageLoader>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         TailCall(Unresolved);
     }
@@ -106,13 +106,17 @@ class ImageLoaderOnServer
 
     public void DownloadImageAsTexture2D(ImageDownloadRequestParameter request)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B49;
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B59;
+        if ((w8 & (1UL << 0)) == 0) goto B60;
 
-    B49:
-        _ = ImageCache.BaseImageLoader.OnMemory;
+    B57:
+        if (w8 == 0) goto B61;
+
+    B58:
+        UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B10;
+
+    B53:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B16;
@@ -120,6 +124,20 @@ class ImageLoaderOnServer
         UnresolvedCall();
         if (x8 == 0) goto B16;
         TailJumpIndirect(x3);
+
+    B59:
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B57;
+
+    B60:
+        UnresolvedCall();
+        if (w8 != 0) goto B58;
+
+    B61:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B53;
 
     B10:
         if (w8 != 0) goto B12;

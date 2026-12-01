@@ -5,12 +5,12 @@ class DeleteCustomMusicScoreBookmarkService
 {
     public DeleteCustomMusicScoreBookmarkService()
     {
-        TailCall(Sekai.Service.ServiceBase..ctor);
+        TailCall(System.Object..ctor);
     }
 
     public UniTask ExecuteAsync(string userCustomMusicScoreId)
     {
-        // Async MoveNext: 1652 bytes, 82 blocks, 29 conditional branches.
+        // Async MoveNext: 1648 bytes, 82 blocks, 29 conditional branches.
         // Async call: CP.API.APIUtility.SetErrorHandlingMessageChangeHandler x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -26,7 +26,7 @@ class DeleteCustomMusicScoreBookmarkService
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.String.Concat x1
-        // Generated implementations: 3, 1684 bytes total.
+        // Generated implementations: 3, 1680 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

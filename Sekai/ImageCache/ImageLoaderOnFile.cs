@@ -5,23 +5,24 @@ class ImageLoaderOnFile
 {
     public ImageLoaderOnFile(string assetName, IRegisterHandler register)
     {
-        CallConstructor<ImageCache.BaseImageLoader>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         TailCall(Unresolved);
     }
 
     public void DownloadImageAsTexture2D(ImageDownloadRequestParameter request)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B26;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B37;
+        if ((w8 & (1UL << 0)) == 0) goto B38;
 
-    B26:
-        _ = ImageCache.BaseImageLoader.OnMemory;
+    B34:
+        if (w8 == 0) goto B39;
+
+    B35:
+        UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B10;
+
+    B4:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B23;
@@ -30,14 +31,38 @@ class ImageLoaderOnFile
         if (x8 == 0) goto B23;
         TailJumpIndirect(x3);
 
+    B37:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B34;
+
+    B38:
+        UnresolvedCall();
+        if (w8 != 0) goto B35;
+
+    B39:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B4;
+
     B10:
-        if (w8 != 0) goto B28;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B28:
+    B40:
         PersistentDataUtility.LoadSpecifiedFile<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B16;
-        ImageCache.ImageCache.ConvertToTex2D(/* … */);
+        if (x22 == 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
+        UnresolvedCall();
+
+    B43:
+        ImageCache.ImageCache.GetSizeOfImage(/* … */);
+        UnresolvedCall();
+        CallConstructor<UnityEngine.Texture2D>(/* … */);
+        UnityEngine.ImageConversion.LoadImage(/* … */);
         goto B17;
 
     B16:
@@ -46,19 +71,21 @@ class ImageLoaderOnFile
         UnresolvedCall();
         if (w8 == 0) goto B20;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B31;
+        if (w0 == 0) goto B45;
 
-    B30:
+    B44:
         ImageCache.ImageLoaderOnFile.OnError(/* … */);
-        return;
+        goto B46;
 
     B20:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B30;
+        if (w0 != 0) goto B44;
 
-    B31:
+    B45:
         ImageCache.ImageLoaderOnFile.OnSuccess(/* … */);
+
+    B46:
         return;
 
     B23:

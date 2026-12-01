@@ -24,14 +24,16 @@ class MultiEventResultState
         ScreenLayerLiveResultBase.SetActiveMusicAchievementButton(/* … */);
         if (x0 == 0) goto B7;
         Result.ScreenLayerMultiLiveResult.SetActiveMusicScoreReviewButton(/* … */);
-        if (x0 == 0) goto B7;
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B21;
+        if (x8 == 0) goto B7;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B25;
         DialogUtility.ShowLiveResultEventMaintenanceDialog(/* … */);
-        if (x0 == 0) goto B7;
+        if (x8 == 0) goto B7;
 
-    B21:
-        Result.ScreenLayerMultiLiveResult.ShowEventBreakTimeGauge(/* … */);
+    B25:
+        if (x9 == 0) goto B7;
+        if (x0 == 0) goto B7;
+        EventBreakTimeController.ShowGaugeWithRefresh(/* … */);
         TailCall(Sekai.Result.State.MultiResultBaseState.OnEnter);
 
     B7:
@@ -46,16 +48,16 @@ class MultiEventResultState
 
     protected override UniTaskVoid OnFinishStartAnimationAsync()
     {
-        // Async MoveNext: 1700 bytes, 111 blocks, 43 conditional branches.
+        // Async MoveNext: 1720 bytes, 113 blocks, 45 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
-        // Async call: Sekai.Result.ScreenLayerMultiLiveResult.SetActiveToEventTopButton x1
-        // Async call: Sekai.Result.ScreenLayerMultiLiveResult.ShowDialogIfEventBreakPointMaxed x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveOverlayButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveProgressButton x1
+        // Async call: Sekai.ScreenLayerLiveResultBase.ShowDialogIfEventBreakPointMaxed x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowInheritLimitStartDialog x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowRewardDialog x1
         // Async call: Sekai.ScreenLayerLiveResultBase.UpdateProgressButtonText x1
-        // Generated implementations: 2, 1712 bytes total.
+        // Async call: Sekai.UI.CustomButton.SetActive x1
+        // Generated implementations: 2, 1732 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -69,7 +71,7 @@ class MultiEventResultState
     protected override void OnNextProgress()
     {
         if (x0 == 0) goto B5;
-        TailCall(Sekai.Result.ScreenLayerMultiLiveResult.OnEventResultEnd);
+        TailCall(Sekai.Result.ScreenLayerMultiLiveResult.CheckPrivateRoom);
 
     B5:
         UnresolvedCall();

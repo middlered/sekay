@@ -5,7 +5,15 @@ class ArchiveAssetbundleFileLoader
 {
     public ArchiveAssetbundleFileLoader()
     {
-        TailCall(Sekai.Streaming.ArchiveFileLoader..ctor);
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B6:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public override IEnumerator LoadFinishPreDataAsync()
@@ -27,7 +35,13 @@ class ArchiveAssetbundleFileLoader
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B33;
+        if (x19 == 0) goto B30;
+        CallIndirect(x9);
+        CallIndirect(x9);
+        if ((x0 & (1UL << 63)) != 0) goto B43;
+        goto B41;
+
+    B47:
         CallIndirect(x9);
         CallIndirect(x9);
         if ((x0 & (1UL << 63)) != 0) goto B43;
@@ -36,35 +50,28 @@ class ArchiveAssetbundleFileLoader
         CallIndirect(x9);
         // cmp x0, x21
         if (ArmCondition.GE) goto B43;
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B48;
         UnresolvedCall();
 
-    B10:
+    B48:
         Streaming.ReplayFrameDataCache.GetCache(/* … */);
-        if (x0 == 0) goto B33;
-        if (x0 == 0) goto B33;
+        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B30;
         ReplayFrameData.Read(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B44;
-        Streaming.ArchiveFileLoader.OnLoadedFrames(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B51;
+        if (x8 != 0) goto B47;
+        Streaming.ReplayFrameDataCache.RestoreCache(/* … */);
         CallIndirect(x9);
         if ((x0 & (1UL << 63)) == 0) goto B41;
 
     B43:
         return Result();
 
-    B44:
-        if ((w8 & (1UL << 0)) != 0) goto B29;
-        UnresolvedCall();
-
-    B29:
-        if (w8 != 0) goto B45;
-        UnresolvedCall();
-
-    B45:
+    B51:
         Streaming.ReplayFrameDataCache.RestoreCache(/* … */);
         return Result();
 
-    B33:
+    B30:
         UnresolvedCall();
     }
 
@@ -233,7 +240,7 @@ class ArchiveAssetbundleFileLoader
 
     public override IEnumerator LoadHeaderAsync()
     {
-        // Generated implementations: 6, 368 bytes total.
+        // Generated implementations: 6, 416 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -247,19 +254,15 @@ class ArchiveAssetbundleFileLoader
     public override IEnumerator LoadPreDataAsync(Action<bool> onFinish)
     {
         // Generated implementations: 7, 772 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<Streaming.ArchiveAssetbundleFileLoader.<LoadPreDataAsync>d__9>(/* … */);
-        if (x21 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     private void OnDestroy()

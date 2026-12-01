@@ -415,17 +415,18 @@ class CrystalShopContent
 
     private UniTask ExecuteBillingShopItemExchangeAPI(ShopBaseItemData.Setting data)
     {
-        // Async MoveNext: 2148 bytes, 118 blocks, 46 conditional branches.
+        // Async MoveNext: 2024 bytes, 116 blocks, 45 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.APIExecutor.get_Instance x1
+        // Async call: Sekai.CrystalShop.CrystalShopContent.ForceLoad x1
         // Async call: Sekai.Purchase.PurchaseManager.ShowSuccessDialog x1
         // Async call: Sekai.PutUserBillingShopItemExchangeAPI..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 2356 bytes total.
+        // Generated implementations: 4, 2232 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1861,7 +1862,6 @@ class CrystalShopContent
         // Async call: Sekai.CrystalShop.CrystalShopContent.HideNetworkIndicatorScreen x11
         // Async call: Sekai.CrystalShop.CrystalShopContent.IsProductUpdate x1
         // Async call: Sekai.CrystalShop.CrystalShopContent.ShowNetworkIndicatorScreen x1
-        // Async call: Sekai.CrystalShop.CrystalShopContent.<>c__DisplayClass70_0..ctor x1
         // Async call: Sekai.CrystalShop.Data.ShopBaseItemData.Setting.get_IsLiveMissionPass x1
         // Async call: Sekai.CrystalShop.Data.ShopBaseItemData.Setting.ExtensionSetting.UpdateUserColorfulPass x1
         // Async call: Sekai.CrystalShop.Data.ShopBaseItemData.Setting.ExtensionSetting.UpdateUserMysekaiColorfulPass x1
@@ -1879,9 +1879,10 @@ class CrystalShopContent
         // Async call: System.Action..ctor x3
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.DateTime.op_GreaterThan x1
+        // Async call: System.Object..ctor x1
         // Async call: System.String.Concat x2
         // Async call: System.String.op_Equality x1
-        // Generated implementations: 6, 7772 bytes total.
+        // Generated implementations: 6, 7324 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1943,15 +1944,15 @@ class CrystalShopContent
     private void PurchaseOnFinish(ShopBaseItemData.Setting data, APICore<EmptyRequest, UserShopItemResponse> apiCore)
     {
         // Generated implementations: 2, 852 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CrystalShop.CrystalShopContent.<>c__DisplayClass72_0>(/* … */);
         if (x21 == 0) goto B5;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1970,12 +1971,12 @@ class CrystalShopContent
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Sekai.CrystalShop.CrystalShopContent.OnShopReReflectCallBack x1
-        // Async call: Sekai.CrystalShop.CrystalShopContent.<>c__DisplayClass33_0..ctor x1
         // Async call: Sekai.Purchase.PurchaseManager.GetReceiptPendingStatus x1
         // Async call: Sekai.Purchase.PurchaseManager.ShowPaymentPendingDialog x1
         // Async call: Sekai.Purchase.PurchaseManager.ShowReReflectDialog x1
         // Async call: System.Action..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
+        // Async call: System.Object..ctor x1
         // Generated implementations: 6, 2772 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();

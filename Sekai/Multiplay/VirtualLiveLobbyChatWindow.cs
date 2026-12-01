@@ -472,8 +472,8 @@ class VirtualLiveLobbyChatWindow
 
     public void OnClickPlayerDetail(string userId)
     {
-        // Generated implementations: 2, 356 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        // Generated implementations: 2, 368 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -484,9 +484,9 @@ class VirtualLiveLobbyChatWindow
         UnresolvedCall();
         UnresolvedCall();
 
-    B18:
+    B22:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Multiplay.VirtualLiveLobbyChatWindow.<>c__DisplayClass44_0>(/* … */);
         if (x19 == 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
@@ -619,8 +619,8 @@ class VirtualLiveLobbyChatWindow
 
     private void SetupButton(string otherUserId, int index)
     {
-        // Generated implementations: 5, 2000 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        // Generated implementations: 5, 2008 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -628,9 +628,9 @@ class VirtualLiveLobbyChatWindow
         UnresolvedCall();
         UnresolvedCall();
 
-    B18:
+    B19:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Multiplay.VirtualLiveLobbyChatWindow.<>c__DisplayClass46_0>(/* … */);
         if (x20 == 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();

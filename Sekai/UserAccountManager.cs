@@ -500,6 +500,34 @@ class UserAccountManager
         UnresolvedCall();
     }
 
+    private APIErrorHandleActionAssign ErrorHandledRegisterUser(UnityWebRequestClient httpInfo, ClientErrorInfomation clientErrorInfo)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x1 == 0) goto B9;
+        if (x8 == 0) goto B9;
+        // cmp w8, #0x1ad
+        if (ArmCondition.NE) goto B8;
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        WordingManager.Get(/* … */);
+        UnresolvedCall();
+        CallConstructor<APIErrorHandleActionAssign>(/* … */);
+        return Result();
+
+    B8:
+        TailCall(Sekai.UserAccountManager.ErrorHandledAuthentication);
+
+    B9:
+        UnresolvedCall();
+    }
+
     public void ExecuteGetUserGameData(Action<bool> onFinished)
     {
         // Generated implementations: 1, 84 bytes total.

@@ -57,17 +57,16 @@ class MultiScoreDetailState
 
     protected override UniTaskVoid OnFinishStartAnimationAsync()
     {
-        // Async MoveNext: 1740 bytes, 121 blocks, 46 conditional branches.
+        // Async MoveNext: 1696 bytes, 116 blocks, 44 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
         // Async call: Sekai.Result.ScreenLayerMultiLiveResult.SetActiveMusicScoreReviewButton x1
-        // Async call: Sekai.Result.ScreenLayerMultiLiveResult.get_UsedCustomMusicScore x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveMusicAchievementButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveOverlayButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveProgressButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveScreenShotButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowNewMusicAchievementsDialog x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowUnlockChallengeLiveDialog x1
-        // Generated implementations: 2, 1752 bytes total.
+        // Generated implementations: 2, 1708 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -80,10 +79,16 @@ class MultiScoreDetailState
 
     protected override void OnNextProgress()
     {
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.Result.ScreenLayerMultiLiveResult.ChangeStateTo);
+        if (x19 == 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
 
-    B5:
+    B3:
+        if (x0 == 0) goto B10;
+        FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo(/* … */);
+        return;
+
+    B10:
         UnresolvedCall();
     }
 

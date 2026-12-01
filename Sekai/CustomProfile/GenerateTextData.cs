@@ -18,14 +18,17 @@ class GenerateTextData
     {
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B6;
-        _ = CustomProfile.TextContentView.Value;
+        _ = CustomProfile.TextContentView.ActivateTextMesh;
+        if (x0 == 0) goto B6;
+        CallIndirect(x9);
         UnresolvedCall();
         _ = CustomProfile.TextContentView.FontId;
-        _ = CustomProfile.TextContentView.Align;
-        _ = CustomProfile.TextContentView.FontSize;
-        _ = CustomProfile.TextContentView.OutlineSize;
-        _ = CustomProfile.TextContentView.FontColorId;
-        _ = CustomProfile.TextContentView.OutlineColorId;
+        _ = CustomProfile.TextContentView.ActivateTextMesh;
+        if (x0 == 0) goto B6;
+        _ = TMPro.TMP_Text.alignment;
+        _ = CustomProfile.TextContentView.ActivateTextMesh;
+        if (x0 == 0) goto B6;
+        if (x8 == 0) goto B6;
         _ = CustomProfile.TextContentView.LineSpacing;
         return Result();
 

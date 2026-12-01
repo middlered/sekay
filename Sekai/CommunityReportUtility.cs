@@ -164,7 +164,7 @@ class CommunityReportUtility
 
     private static APIErrorHandleActionAssign ErrorHandledCommunityReport(UnityWebRequestClient httpInfo, ClientErrorInfomation clientErrorInfo)
     {
-        // Generated implementations: 1, 128 bytes total.
+        // Generated implementations: 1, 236 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -226,8 +226,8 @@ class CommunityReportUtility
 
     public static void ExecuteCustomProfileCommunityReport(long userId, int customProfileId, CommunityReportUtility.CommunityReportType[] communityReportTypeList, Action onFinish)
     {
-        // Generated implementations: 1, 176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        // Generated implementations: 1, 168 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -239,9 +239,9 @@ class CommunityReportUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<CommunityReportUtility.<>c__DisplayClass23_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B9;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -279,8 +279,8 @@ class CommunityReportUtility
 
     public static void ExecuteFriendRequestCommunityReport(long userId, CommunityReportUtility.CommunityReportType[] communityReportTypeList, Action onFinish)
     {
-        // Generated implementations: 1, 176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        // Generated implementations: 1, 168 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -292,9 +292,9 @@ class CommunityReportUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<CommunityReportUtility.<>c__DisplayClass20_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B9;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -331,12 +331,12 @@ class CommunityReportUtility
 
     public static UniTask<bool> ExecuteMysekaiHousingCompetitionReportAsync(long reportedUserId, MysekaiReportCategoryCompetitionData data, CommunityReportUtility.CommunityReportType[] reportTypes, UserMysekaiHousingCompetitionReportPartType[] reportPartTypes)
     {
-        // Async MoveNext: 800 bytes, 34 blocks, 11 conditional branches.
+        // Async MoveNext: 792 bytes, 34 blocks, 11 conditional branches.
         // Async call: Sekai.CommunityReportUtility.AddReportedUserId x1
         // Async call: Sekai.CommunityReportUtility.ShowCommunityReportCompleteDialog x1
         // Async call: Sekai.Mysekai.Service.ReportHousingCompetitionService..ctor x1
         // Async call: Sekai.Mysekai.Service.ReportHousingCompetitionService.ExecuteAsync x1
-        // Generated implementations: 2, 892 bytes total.
+        // Generated implementations: 2, 884 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -358,12 +358,12 @@ class CommunityReportUtility
 
     public static UniTask<bool> ExecuteMysekaiHousingReportAsync(long reportedUserId, CommunityReportUtility.CommunityReportType[] reportTypes, UserMysekaiHousingReportPartType[] reportPartTypes)
     {
-        // Async MoveNext: 792 bytes, 34 blocks, 11 conditional branches.
+        // Async MoveNext: 784 bytes, 34 blocks, 11 conditional branches.
         // Async call: Sekai.CommunityReportUtility.AddReportedUserId x1
         // Async call: Sekai.CommunityReportUtility.ShowCommunityReportCompleteDialog x1
         // Async call: Sekai.Mysekai.Service.ReportHousingService..ctor x1
         // Async call: Sekai.Mysekai.Service.ReportHousingService.ExecuteAsync x1
-        // Generated implementations: 2, 884 bytes total.
+        // Generated implementations: 2, 876 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -385,8 +385,8 @@ class CommunityReportUtility
 
     public static void ExecutePostChekiCommunityReport(string roomId, long userId, long mysekaiOwnerUserId, CommunityReportUtility.CommunityReportType[] communityReportTypeList, UserReportChat[] userReportChats, Action onFinish)
     {
-        // Generated implementations: 1, 176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        // Generated implementations: 1, 168 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -400,9 +400,9 @@ class CommunityReportUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B13:
+    B14:
         UnresolvedCall();
-        CallConstructor<CommunityReportUtility.<>c__DisplayClass27_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B11;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -444,8 +444,8 @@ class CommunityReportUtility
 
     public static void ExecutePostVirtualLiveChatCommunityReport(int virtualLiveScheduleId, int virtualLiveId, string roomId, long userId, VirtualLiveType virtualLiveType, CommunityReportUtility.CommunityReportType[] communityReportTypeList, UserReportVirtualLiveChat[] userReportVirtualLiveChats, Action onFinish)
     {
-        // Generated implementations: 1, 176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        // Generated implementations: 1, 168 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -458,9 +458,9 @@ class CommunityReportUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<CommunityReportUtility.<>c__DisplayClass25_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B9;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -501,8 +501,8 @@ class CommunityReportUtility
 
     public static void ExecutePostVirtualLiveCheerMessageCommunityReport(int virtualLiveScheduleId, int virtualLiveId, string roomId, long userId, VirtualLiveType virtualLiveType, CommunityReportUtility.CommunityReportType[] communityReportTypeList, UserReportVirtualLiveChat userReportVirtualLiveChat, Action onFinish)
     {
-        // Generated implementations: 1, 176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        // Generated implementations: 1, 168 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -515,9 +515,9 @@ class CommunityReportUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<CommunityReportUtility.<>c__DisplayClass26_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B9;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -558,8 +558,8 @@ class CommunityReportUtility
 
     public static void ExecuteProfileCommunityReport(long userId, CommunityReportUtility.CommunityReportType[] communityReportTypeList, Action onFinish, string locationType)
     {
-        // Generated implementations: 1, 176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        // Generated implementations: 1, 168 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -572,9 +572,9 @@ class CommunityReportUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B15:
+    B16:
         UnresolvedCall();
-        CallConstructor<CommunityReportUtility.<>c__DisplayClass24_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B13;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -621,7 +621,7 @@ class CommunityReportUtility
     public static void ExecuteStoryFavoriteCommunityReport(long userId, string storyType, int storyId, CommunityReportUtility.CommunityReportType[] communityReportTypeList, Action onFinish)
     {
         // Generated implementations: 1, 56 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -633,9 +633,9 @@ class CommunityReportUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<CommunityReportUtility.<>c__DisplayClass22_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B9;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -673,8 +673,8 @@ class CommunityReportUtility
 
     public static void ExecuteUserNameCommunityReport(long userId, CommunityReportUtility.CommunityReportType[] communityReportTypeList, Action onFinish, string locationType)
     {
-        // Generated implementations: 1, 176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        // Generated implementations: 1, 168 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -687,9 +687,9 @@ class CommunityReportUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B15:
+    B16:
         UnresolvedCall();
-        CallConstructor<CommunityReportUtility.<>c__DisplayClass21_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B13;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -996,7 +996,7 @@ class CommunityReportUtility
     public static CommunityReportDialog ShowCommunityReportDialog(CommunityReportUtility.CommunityReportCategory[] additionalCategories, Action onCancel)
     {
         // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1012,9 +1012,9 @@ class CommunityReportUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<CommunityReportUtility.<>c__DisplayClass17_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B11;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -1101,7 +1101,7 @@ class CommunityReportUtility
     public static void UpdateReportedUserIdCache()
     {
         // Generated implementations: 1, 736 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1109,9 +1109,9 @@ class CommunityReportUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<CommunityReportUtility.<>c__DisplayClass13_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);

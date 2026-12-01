@@ -10,7 +10,7 @@ class EventResultStory
 
     public IEnumerator Play(bool skip)
     {
-        // Generated implementations: 6, 1432 bytes total.
+        // Generated implementations: 6, 1448 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -24,7 +24,7 @@ class EventResultStory
     public void Setup(EventResultStory.ViewData data)
     {
         // Generated implementations: 1, 24 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B154;
+        if ((w8 & (1UL << 0)) != 0) goto B157;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -45,10 +45,11 @@ class EventResultStory
         UnresolvedCall();
         UnresolvedCall();
 
-    B154:
+    B157:
         UnresolvedCall();
+        if (x8 == 0) goto B132;
         if (x0 == 0) goto B132;
-        EventLiveResult.EventResultCountup.Setup(/* … */);
+        CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -279,8 +280,9 @@ class EventResultStory
 
     B120:
         if (x8 == 0) goto B132;
+        if (x9 == 0) goto B132;
         if (x0 == 0) goto B132;
-        EventLiveResult.EventResultCountup.UpdateNumber(/* … */);
+        CallIndirect(x9);
         UnresolvedCall();
         UnresolvedCall();
         if (x21 == 0) goto B132;

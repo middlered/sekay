@@ -184,6 +184,26 @@ class APICore<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>
         UnresolvedCall();
     }
 
+    public void NotifyCaptchaFailure()
+    {
+        if (x0 == 0) goto B7;
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        return;
+
+    B3:
+        UnresolvedCall();
+        if (x8 == 0) goto B6;
+        UnresolvedCall();
+        if (x8 == 0) goto B7;
+        CallIndirect(x9);
+
+    B6:
+        TailCall(Sekai.APICore<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.CallBackReponse);
+
+    B7:
+        UnresolvedCall();
+    }
+
     public void OverwriteResponse(string url, B response, APIState resultState, HttpResult.Status httpState)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -279,6 +299,46 @@ class APICore<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>
         UnresolvedCall();
         UnresolvedCall();
         TailCall(Unresolved);
+    }
+
+    private bool TryHandleCaptcha()
+    {
+        _ = APIExecutor.Instance;
+        if (x0 == 0) goto B2;
+        APIExecutor.TryHandleCaptcha<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        return Result();
+
+    B2:
+        UnresolvedCall();
+        goto B10;
+        goto B4;
+
+    B4:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B11;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w0 == 0) goto B9;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        CP.LogUtility.LogException(/* … */);
+        return Result();
+
+    B9:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+
+    B11:
+        UnresolvedCall();
+        UnresolvedCall();
     }
 
     public void add_OnAPICallBackReponse(APICore<A, B>.OnAPIEventHandler value)

@@ -78,10 +78,10 @@ class ReceiveMotionAccepter
 
     B11:
         Streaming.ReceiveUtility.UpdateTimeStamp(/* … */);
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B22:
+    B25:
         Streaming.CharacterCaptureDataCache.GetCache(/* … */);
         if (x23 == 0) goto B16;
         Streaming.ThreadSafeCacheQueue<__Il2CppFullySharedGenericType>.Enqueue(/* … */);
@@ -182,41 +182,28 @@ class ReceiveMotionAccepter
 
     B2:
         if (x19 == 0) goto B19;
-        if (w20 == 0) goto B18;
+        if (w20 == 0) goto B24;
 
     B5:
-        if (ArmCondition.MI) goto B18;
+        if (ArmCondition.MI) goto B24;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B19;
         if (x8 == 0) goto B19;
         // cmp x8, x21
         if (ArmCondition.GE) goto B5;
         if (w20 == 0) goto B17;
-        goto B13;
 
-    B11:
-        if (w8 == 0) goto B16;
-        Streaming.CharacterCaptureDataCache.RestoreCache(/* … */);
-        // cmp w24, w27
-        if (ArmCondition.EQ) goto B17;
-
-    B13:
+    B22:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B19;
-        if ((w8 & (1UL << 0)) != 0) goto B11;
-        UnresolvedCall();
-        goto B11;
-
-    B16:
-        UnresolvedCall();
+        if (x0 == 0) goto B19;
         Streaming.CharacterCaptureDataCache.RestoreCache(/* … */);
-        // cmp w24, w27
-        if (ArmCondition.NE) goto B13;
+        // cmp w21, w23
+        if (ArmCondition.NE) goto B22;
 
     B17:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveRange(/* … */);
 
-    B18:
+    B24:
         return;
 
     B19:
@@ -255,7 +242,7 @@ class ReceiveMotionAccepter
 
     private void RestoreCache()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B72;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -270,7 +257,7 @@ class ReceiveMotionAccepter
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B72:
         if (x0 == 0) goto B57;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
@@ -280,15 +267,15 @@ class ReceiveMotionAccepter
         if ((w9 & (1UL << 0)) != 0) goto B68;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
-        goto B10;
+        goto B75;
 
     B68:
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B75;
 
     B9:
         UnresolvedCall();
 
-    B10:
+    B75:
         UnresolvedCall();
         UnresolvedCall();
         if ((w9 & (1UL << 0)) != 0) goto B69;
@@ -305,7 +292,7 @@ class ReceiveMotionAccepter
     B15:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B54;
+        if (x0 == 0) goto B84;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B17:
@@ -314,47 +301,27 @@ class ReceiveMotionAccepter
         if ((w9 & (1UL << 0)) != 0) goto B70;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
-        goto B23;
+        goto B77;
 
     B70:
-        if ((w9 & (1UL << 0)) != 0) goto B23;
+        if ((w9 & (1UL << 0)) != 0) goto B77;
 
     B22:
         UnresolvedCall();
 
-    B23:
+    B77:
         UnresolvedCall();
         UnresolvedCall();
-        if (x22 == 0) goto B38;
-        if ((w8 & (1UL << 0)) != 0) goto B26;
-        UnresolvedCall();
-
-    B26:
-        if (w8 != 0) goto B28;
-        UnresolvedCall();
-
-    B28:
-        if ((w8 & (1UL << 0)) != 0) goto B71;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B71:
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B17;
-        if (w8 != 0) goto B33;
-        UnresolvedCall();
-
-    B33:
         if (x0 == 0) goto B38;
-        CP.ExpandableCache<__Il2CppFullySharedGenericType>.RestoreCache(/* … */);
+        Streaming.CharacterCaptureDataCache.RestoreCache(/* … */);
         goto B17;
 
     B35:
 
-    B36:
+    B79:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x22 == 0) goto B4;
-        goto B55;
+        if (x20 == 0) goto B4;
+        goto B83;
 
     B38:
         UnresolvedCall();
@@ -367,18 +334,18 @@ class ReceiveMotionAccepter
         if (ArmCondition.NE) goto B52;
         UnresolvedCall();
         UnresolvedCall();
-        goto B36;
+        goto B79;
 
     B43:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 != 0) goto B66;
 
-    B44:
-        // cmp w19, #6
-        if (ArmCondition.EQ) goto B46;
-        if (w19 != 0) goto B51;
+    B80:
+        // cmp w21, #6
+        if (ArmCondition.EQ) goto B82;
+        if (w21 != 0) goto B51;
 
-    B46:
+    B82:
         if (x0 == 0) goto B57;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
         if (w8 != 0) goto B49;
@@ -398,11 +365,11 @@ class ReceiveMotionAccepter
         UnresolvedCall();
         goto B64;
 
-    B54:
+    B83:
         UnresolvedCall();
         goto B56;
 
-    B55:
+    B84:
         UnresolvedCall();
 
     B56:
@@ -423,7 +390,7 @@ class ReceiveMotionAccepter
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B44;
+        if (x20 == 0) goto B80;
 
     B66:
         UnresolvedCall();

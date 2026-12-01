@@ -196,7 +196,7 @@ class CollectionBoxSpinButtonContainer
     B11:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x21 != 0) goto B19;
+        if (x21 != 0) goto B26;
         goto B25;
 
     B13:
@@ -206,22 +206,16 @@ class CollectionBoxSpinButtonContainer
 
     B14:
         if (x21 == 0) goto B25;
-        if (x0 == 0) goto B25;
-        _ = UnityEngine.RectTransform.anchoredPosition;
-        if (x0 == 0) goto B25;
-        goto B22;
+        goto B27;
 
     B18:
         CallIndirect(x8);
         if (x21 == 0) goto B25;
 
-    B19:
-        if (x0 == 0) goto B25;
-        _ = UnityEngine.RectTransform.anchoredPosition;
-        if (x0 == 0) goto B25;
+    B26:
 
-    B22:
-        UnityEngine.RectTransform.set_anchoredPosition(/* … */);
+    B27:
+        VirtualBoothShop.CollectionGachaSpinButton.AdjustPosition(/* … */);
         if (x0 == 0) goto B25;
         UnresolvedCall();
         // cmp w23, w19

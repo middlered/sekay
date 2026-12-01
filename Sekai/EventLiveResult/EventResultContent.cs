@@ -179,27 +179,35 @@ class EventResultContent
     private IEnumerator OnDownloadRetry(AssetBundleManager.DownloadInfo info)
     {
         // Generated implementations: 6, 372 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<EventLiveResult.EventResultContent.<OnDownloadRetry>d__35>(/* … */);
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private void OnFinishAutoLiveEndDialog()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<EventLiveResult.EventResultContent.<ShowPostProcessDialogs>d__41>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
+
+    B5:
+        UnresolvedCall();
     }
 
     private void OnFinishRewardDialog()
@@ -380,12 +388,13 @@ class EventResultContent
         if (ArmCondition.GE) goto B8;
 
     B3:
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<EventLiveResult.EventResultContent.<OnDownloadRetry>d__35>(/* … */);
+        if (x21 == 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
@@ -401,6 +410,9 @@ class EventResultContent
 
     B8:
         return;
+
+    B11:
+        UnresolvedCall();
     }
 
     private void OnPreDownloadFinished(AssetBundleManager.DownloadInfo info)
@@ -429,32 +441,40 @@ class EventResultContent
 
     B2:
         UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<EventLiveResult.EventResultContent.<PlayCore>d__40>(/* … */);
+        if (x20 == 0) goto B7;
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
+
+    B7:
+        UnresolvedCall();
     }
 
     private IEnumerator PlayCore()
     {
-        // Generated implementations: 8, 1472 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 8, 1420 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<EventLiveResult.EventResultContent.<PlayCore>d__40>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public void Setup()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B66;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -470,9 +490,9 @@ class EventResultContent
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B66:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<EventLiveResult.EventResultScore.ViewData>(/* … */);
         if (x8 == 0) goto B63;
         if (x20 == 0) goto B63;
         UnresolvedCall();
@@ -606,27 +626,35 @@ class EventResultContent
     private IEnumerator ShowInheritLimitWarningDialog()
     {
         // Generated implementations: 8, 588 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<EventLiveResult.EventResultContent.<ShowInheritLimitWarningDialog>d__43>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private IEnumerator ShowPostProcessDialogs()
     {
-        // Generated implementations: 6, 616 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 548 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<EventLiveResult.EventResultContent.<ShowPostProcessDialogs>d__41>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private bool get_IsBoost()

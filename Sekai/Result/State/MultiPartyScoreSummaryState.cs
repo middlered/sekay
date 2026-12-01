@@ -70,10 +70,16 @@ class MultiPartyScoreSummaryState
 
     protected override void OnNextProgress()
     {
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.Result.ScreenLayerMultiLiveResult.ChangeStateTo);
+        if (x19 == 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
 
-    B5:
+    B3:
+        if (x0 == 0) goto B10;
+        FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo(/* … */);
+        return;
+
+    B10:
         UnresolvedCall();
     }
 

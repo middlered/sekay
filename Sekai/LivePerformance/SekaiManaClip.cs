@@ -435,7 +435,7 @@ class SekaiManaClip
     public void SetupManaMaterial(CriManaMovieMaterial movieMaterial, bool setTargetMeshMaterial, Texture gridTexture, Nullable<Vector2> gridTiling)
     {
         // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B89;
+        if ((w8 & (1UL << 0)) != 0) goto B119;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -446,9 +446,9 @@ class SekaiManaClip
         UnresolvedCall();
         UnresolvedCall();
 
-    B89:
+    B119:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<LivePerformance.SekaiManaClip.<>c__DisplayClass56_0>(/* … */);
         if (x22 == 0) goto B71;
         UnresolvedCall();
         // cmp w8, #0

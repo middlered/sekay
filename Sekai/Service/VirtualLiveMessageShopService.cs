@@ -5,14 +5,14 @@ class VirtualLiveMessageShopService
 {
     public VirtualLiveMessageShopService()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
-        CallConstructor<Service.ServiceBase>(/* … */);
+    B7:
+        CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B5;
         MasterDataManager.GetMasterResourceBoxes(/* … */);
@@ -27,7 +27,7 @@ class VirtualLiveMessageShopService
 
     public UniTask<bool> ExecuteAsyncIfNeeded(int virtualLiveId)
     {
-        // Async MoveNext: 1960 bytes, 125 blocks, 47 conditional branches.
+        // Async MoveNext: 1956 bytes, 125 blocks, 47 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -42,7 +42,7 @@ class VirtualLiveMessageShopService
         // Async call: Sekai.UserDataManager.HasUserPaidVirtualLive x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 2072 bytes total.
+        // Generated implementations: 3, 2068 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

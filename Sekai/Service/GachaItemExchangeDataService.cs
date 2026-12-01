@@ -5,7 +5,7 @@ class GachaItemExchangeDataService
 {
     public GachaItemExchangeDataService()
     {
-        TailCall(Sekai.Service.ServiceBase..ctor);
+        TailCall(System.Object..ctor);
     }
 
     private APIErrorHandleActionAssign ErrorHandledExchange(UnityWebRequestClient httpInfo, ClientErrorInfomation clientErrorInfo)
@@ -38,7 +38,7 @@ class GachaItemExchangeDataService
 
     public UniTask Exchange(UserGachaCeilExchangeRequest request)
     {
-        // Async MoveNext: 1348 bytes, 68 blocks, 26 conditional branches.
+        // Async MoveNext: 1344 bytes, 68 blocks, 26 conditional branches.
         // Async call: CP.API.APIUtility.SetErrorHandlingMessageChangeHandler x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -48,7 +48,7 @@ class GachaItemExchangeDataService
         // Async call: Sekai.PutUserGachaCeilExchangeAPI..ctor x1
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1380 bytes total.
+        // Generated implementations: 3, 1376 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

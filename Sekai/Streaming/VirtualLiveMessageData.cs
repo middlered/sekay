@@ -6,52 +6,43 @@ class VirtualLiveMessageData
     static VirtualLiveMessageData()
     {
         if ((w8 & (1UL << 0)) == 0) goto B8;
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B14;
 
-    B2:
-        if (x8 == 0) goto B10;
+    B12:
+        if (x0 == 0) goto B6;
 
-    B3:
+    B13:
+        _ = Streaming.Signature.Next;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
-        CallConstructor<System.Object>(/* … */);
-        if (w8 != 0) goto B11;
-        UnresolvedCall();
-
-    B11:
-        Streaming.Signature.AddSignature(/* … */);
+        CallConstructor<Streaming.Signature>(/* … */);
         TailCall(Unresolved);
 
     B8:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B12;
 
-    B9:
+    B14:
         UnresolvedCall();
-        if (x8 != 0) goto B3;
+        if (x0 != 0) goto B13;
 
-    B10:
+    B6:
         UnresolvedCall();
     }
 
     public VirtualLiveMessageData(CompressType compress = (CompressType)2)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<CP.ExpandableByteBuffer>(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        return Result();
+        TailCall(Sekai.Streaming.StreamingData..ctor);
     }
 
     public VirtualLiveMessageData CopyFrom(GroupMessagePacketData data)
@@ -76,7 +67,8 @@ class VirtualLiveMessageData
 
     public VirtualLiveMessageData CopyFrom(VirtualLiveMessageData src)
     {
-        if (x1 == 0) goto B5;
+        Streaming.StreamingData.Copy(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
@@ -188,10 +180,10 @@ class VirtualLiveMessageData
 
     public override void Init()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B12:
+    B13:
         Streaming.StreamingData.Init(/* … */);
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B8;

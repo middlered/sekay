@@ -3,7 +3,7 @@ namespace Sekai.Extensions;
 
 class GameObjectExtensions
 {
-    Il2CppObject* Sekai_Extensions_GameObjectExtensions__GetComponentOrAdd_object_ (UnityEngine_GameObject_o* obj, System_Type_o* type, const MethodInfo_4682990* method) // Native signature
+    Il2CppObject* Sekai_Extensions_GameObjectExtensions__GetComponentOrAdd_object_ (UnityEngine_GameObject_o* obj, System_Type_o* type, const MethodInfo_468CC68* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -68,7 +68,7 @@ class GameObjectExtensions
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_Extensions_GameObjectExtensions__GetComponentOrAdd_object_ (UnityEngine_GameObject_o* obj, const MethodInfo_46828B8* method) // Native signature
+    Il2CppObject* Sekai_Extensions_GameObjectExtensions__GetComponentOrAdd_object_ (UnityEngine_GameObject_o* obj, const MethodInfo_468CB90* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();

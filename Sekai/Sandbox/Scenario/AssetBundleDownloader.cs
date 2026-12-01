@@ -15,7 +15,7 @@ class AssetBundleDownloader
 
     private UniTask<bool> DownloadAssetBundleAsync()
     {
-        // Async MoveNext: 1276 bytes, 66 blocks, 23 conditional branches.
+        // Async MoveNext: 1280 bytes, 66 blocks, 23 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.AssetBundleManager.DownloadResourceList x1
@@ -23,7 +23,7 @@ class AssetBundleDownloader
         // Async call: Sekai.AssetBundleManager.DownloadResourceResultHandler..ctor x1
         // Async call: Sekai.Sandbox.Scenario.AssetBundleDownloader.OverwriteEnvironmentSettings x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1376 bytes total.
+        // Generated implementations: 3, 1380 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -44,13 +44,13 @@ class AssetBundleDownloader
 
     public UniTask<bool> DownloadAsync()
     {
-        // Async MoveNext: 1268 bytes, 65 blocks, 22 conditional branches.
+        // Async MoveNext: 1276 bytes, 65 blocks, 22 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.Sandbox.Scenario.AssetBundleDownloader.DownloadAssetBundleAsync x1
         // Async call: Sekai.Sandbox.Scenario.AssetBundleDownloader.LoginAsync x1
         // Async call: Sekai.ScreenManager.ShowLoadingScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x1
-        // Generated implementations: 2, 1360 bytes total.
+        // Generated implementations: 2, 1368 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

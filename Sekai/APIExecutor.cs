@@ -8,6 +8,39 @@ class APIExecutor
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
+    private void ApplyExecutingUi(bool showLoadingIndicator, bool enableExecutingTap)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (w21 == 0) goto B5;
+        if (w8 == 0) goto B6;
+        _ = ScreenManager.ExistsInstance;
+        if (w0 != 0) goto B7;
+
+    B5:
+        TailCall(Sekai.APIExecutor.ExecutingTapEnable);
+
+    B6:
+        UnresolvedCall();
+        _ = ScreenManager.ExistsInstance;
+        if (w0 == 0) goto B5;
+
+    B7:
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B11;
+        ScreenManager.ShowNetworkIndicatorScreen(/* … */);
+        TailCall(Sekai.APIExecutor.ExecutingTapEnable);
+
+    B11:
+        UnresolvedCall();
+    }
+
     private void CallRetry<A, B>(APICore<A, B> apiCore)
     {
         if (x8 != 0) goto B2;
@@ -17,14 +50,14 @@ class APIExecutor
         if (x8 == 0) goto B11;
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
 
     B3:
         UnresolvedCall();
 
-    B4:
+    B15:
         UnresolvedCall();
-        CallConstructor<APIExecutor.<>c__DisplayClass9_0<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        CallConstructor<APIExecutor.<>c__DisplayClass10_0<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x22 == 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
@@ -45,7 +78,7 @@ class APIExecutor
     B11:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B3;
-        goto B4;
+        goto B15;
 
     B13:
         UnresolvedCall();
@@ -85,57 +118,43 @@ class APIExecutor
 
     public APICoreParam Execute<A, B>(IAPICaller<A, B> caller, APICore<A, B>.OnAPIEventHandler onCallBackResponse, Action onInterruption, APICoreParam.AfterErrorDetectionType errorDialogType, APICoreParam.AfterInterruptionType afterInterruptionType, bool showLoadingIndicator = true, bool enableExecutingTap = false, Action onRetry)
     {
-        if (x8 != 0) goto B2;
+        if (x8 != 0) goto B62;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B11;
-
-    B2:
-        if (w23 == 0) goto B12;
-
-    B3:
-        if (w8 == 0) goto B6;
-        _ = ScreenManager.ExistsInstance;
-        if (w0 != 0) goto B7;
-        goto B12;
-
-    B6:
-        UnresolvedCall();
-        _ = ScreenManager.ExistsInstance;
-        if (w0 == 0) goto B12;
-
-    B7:
-        if (w8 != 0) goto B9;
+        if (x8 != 0) goto B62;
         UnresolvedCall();
 
-    B9:
-        _ = ScreenManager.Instance;
+    B62:
+        if ((w8 & (1UL << 0)) != 0) goto B63;
+        UnresolvedCall();
+
+    B63:
+        UnresolvedCall();
+        CallConstructor<APIExecutor.<>c__DisplayClass4_0<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x25 == 0) goto B56;
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B56;
-        ScreenManager.ShowNetworkIndicatorScreen(/* … */);
-        goto B12;
+        if ((w27 & (1UL << 0)) != 0) goto B67;
+        APIExecutor.ApplyExecutingUi(/* … */);
 
-    B11:
-        UnresolvedCall();
-        if (w23 != 0) goto B3;
-
-    B12:
-        APIExecutor.ExecutingTapEnable(/* … */);
+    B67:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B56;
         _ = UserAccountManager.IsLogin;
-        if (w0 == 0) goto B17;
+        if (w0 == 0) goto B69;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B56;
         System.String.IsNullOrEmpty(/* … */);
-        if (w0 == 0) goto B17;
+        if (w0 == 0) goto B69;
         APIExecutor.Recertification(/* … */);
 
-    B17:
+    B69:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B56;
+        if (x21 == 0) goto B56;
         if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
@@ -221,11 +240,19 @@ class APIExecutor
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B56;
         APIManager.GetExecutingAPI(/* … */);
-        if (x0 != 0) goto B59;
+        if (w27 == 0) goto B73;
+        if (x20 == 0) goto B73;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        goto B75;
+
+    B73:
+        if (x20 != 0) goto B75;
         UnresolvedCall();
         CallConstructor<APICoreParam>(/* … */);
 
-    B59:
+    B75:
         return Result();
 
     B56:
@@ -234,44 +261,30 @@ class APIExecutor
 
     public APICoreParam ExecuteFirst<A, B>(IAPICaller<A, B> caller, APICore<A, B>.OnAPIEventHandler onCallBackResponse, Action onInterruption, APICoreParam.AfterErrorDetectionType errorDialogType, APICoreParam.AfterInterruptionType afterInterruptionType, bool showLoadingIndicator = true, bool enableExecutingTap = false)
     {
-        if (x8 != 0) goto B2;
+        if (x8 != 0) goto B57;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B11;
-
-    B2:
-        if (w23 == 0) goto B12;
-
-    B3:
-        if (w8 == 0) goto B6;
-        _ = ScreenManager.ExistsInstance;
-        if (w0 != 0) goto B7;
-        goto B12;
-
-    B6:
-        UnresolvedCall();
-        _ = ScreenManager.ExistsInstance;
-        if (w0 == 0) goto B12;
-
-    B7:
-        if (w8 != 0) goto B9;
+        if (x8 != 0) goto B57;
         UnresolvedCall();
 
-    B9:
-        _ = ScreenManager.Instance;
+    B57:
+        if ((w8 & (1UL << 0)) != 0) goto B58;
+        UnresolvedCall();
+
+    B58:
+        UnresolvedCall();
+        CallConstructor<APIExecutor.<>c__DisplayClass7_0<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x23 == 0) goto B51;
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B51;
-        ScreenManager.ShowNetworkIndicatorScreen(/* … */);
-        goto B12;
+        if ((w22 & (1UL << 0)) != 0) goto B62;
+        APIExecutor.ApplyExecutingUi(/* … */);
 
-    B11:
+    B62:
         UnresolvedCall();
-        if (w23 != 0) goto B3;
-
-    B12:
-        APIExecutor.ExecutingTapEnable(/* … */);
-        UnresolvedCall();
-        if (x20 == 0) goto B51;
+        if (x21 == 0) goto B51;
         if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
@@ -348,20 +361,28 @@ class APIExecutor
 
     B45:
         UnresolvedCall();
-        goto B47;
+        goto B63;
 
     B46:
 
-    B47:
+    B63:
         CallIndirect(x8);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B51;
         APIManager.GetExecutingAPI(/* … */);
-        if (x0 != 0) goto B54;
+        if (w22 == 0) goto B67;
+        if (x20 == 0) goto B67;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        goto B69;
+
+    B67:
+        if (x20 != 0) goto B69;
         UnresolvedCall();
         CallConstructor<APICoreParam>(/* … */);
 
-    B54:
+    B69:
         return Result();
 
     B51:
@@ -415,6 +436,53 @@ class APIExecutor
         UnresolvedCall();
     }
 
+    private void InterruptCaptchaWaiter<A, B>(APICore<A, B> apiCore)
+    {
+        if (x8 != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B7;
+        APICore<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.NotifyCaptchaFailure(/* … */);
+
+    B4:
+        if (x8 == 0) goto B6;
+        TailJumpIndirect(x2);
+
+    B6:
+        return;
+
+    B7:
+        UnresolvedCall();
+        goto B15;
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B16;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w0 == 0) goto B14;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        CP.LogUtility.LogException(/* … */);
+        if (x19 != 0) goto B4;
+        UnresolvedCall();
+
+    B14:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B15:
+        UnresolvedCall();
+
+    B16:
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
     private void OnApiFinished<A, B>(APICore<A, B> apiCore)
     {
         if (x8 != 0) goto B2;
@@ -453,18 +521,19 @@ class APIExecutor
         if (x8 == 0) goto B33;
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B661;
 
     B3:
         UnresolvedCall();
 
-    B4:
+    B661:
         UnresolvedCall();
-        CallConstructor<APIExecutor.<>c__DisplayClass8_0<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x23 == 0) goto B351;
+        CallConstructor<APIExecutor.<>c__DisplayClass9_0<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x24 == 0) goto B351;
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B352;
+        if (x8 == 0) goto B351;
+        if ((w9 & (1UL << 0)) != 0) goto B61;
         if ((w8 & (1UL << 0)) == 0) goto B14;
         if (w8 != 0) goto B9;
         UnresolvedCall();
@@ -477,25 +546,25 @@ class APIExecutor
 
     B12:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B366;
+        if (x0 == 0) goto B356;
         ScreenManager.ReleaseNetworkIndicatorScreen(/* … */);
 
     B14:
         APIExecutor.ExecutingTapEnable(/* … */);
-        if (x8 == 0) goto B353;
+        if (x8 == 0) goto B675;
         // cmp w8, #0x12
         if (ArmCondition.EQ) goto B61;
-        if ((w8 & (1UL << 0)) != 0) goto B537;
+        if ((w8 & (1UL << 0)) != 0) goto B663;
         UnresolvedCall();
 
-    B537:
+    B663:
         UnresolvedCall();
-        CallConstructor<APIExecutor.<>c__DisplayClass8_1<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B354;
+        CallConstructor<APIExecutor.<>c__DisplayClass9_1<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x22 == 0) goto B676;
         UnresolvedCall();
-        if (x8 == 0) goto B355;
-        if (x8 == 0) goto B356;
-        if (x8 == 0) goto B357;
+        if (x8 == 0) goto B677;
+        if (x8 == 0) goto B352;
+        if (x8 == 0) goto B353;
         // cmp w8, #4
         if (ArmCondition.LE) goto B28;
         // cmp w8, #0xb
@@ -512,6 +581,11 @@ class APIExecutor
         System.String.Concat(/* … */);
         goto B543;
 
+    B33:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        goto B661;
+
     B28:
         // cmp w8, #1
         if (ArmCondition.EQ) goto B41;
@@ -524,11 +598,6 @@ class APIExecutor
         WordingManager.Get(/* … */);
         System.String.Concat(/* … */);
         goto B543;
-
-    B33:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B3;
-        goto B4;
 
     B541:
         // cmp w8, #0xa
@@ -572,17 +641,31 @@ class APIExecutor
     B543:
 
     B544:
+        if (x8 == 0) goto B354;
+        if (x8 == 0) goto B355;
+        WafCaptchaUtility.IsCaptchaRequired(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B672;
+        if (x8 == 0) goto B357;
+        if (x8 == 0) goto B359;
+        if (x8 == 0) goto B671;
+        CallIndirect(x9);
+
+    B671:
+        APIExecutor.ShowCaptchaFailure(/* … */);
+        goto B61;
+
+    B672:
         if (x8 == 0) goto B358;
-        if (x0 == 0) goto B359;
+        if (x0 == 0) goto B360;
         _ = APICoreParam.ErrorHandlingMessageChange;
         if (x0 == 0) goto B60;
-        if (x8 == 0) goto B360;
-        if (x0 == 0) goto B361;
+        if (x8 == 0) goto B361;
+        if (x0 == 0) goto B362;
         _ = APICoreParam.ErrorHandlingMessageChange;
-        if (x8 == 0) goto B362;
         if (x8 == 0) goto B363;
-        if (x9 == 0) goto B364;
-        if (x0 == 0) goto B365;
+        if (x8 == 0) goto B364;
+        if (x9 == 0) goto B365;
+        if (x0 == 0) goto B366;
         CallIndirect(x9);
         if (x0 == 0) goto B60;
         System.String.IsNullOrEmpty(/* … */);
@@ -592,13 +675,13 @@ class APIExecutor
 
     B60:
         // cmp w25, #2
-        if (ArmCondition.NE) goto B62;
+        if (ArmCondition.NE) goto B673;
 
     B61:
         return;
 
-    B62:
-        if (x23 == 0) goto B367;
+    B673:
+        if (x20 == 0) goto B367;
         if (x0 == 0) goto B368;
         if (x8 == 0) goto B369;
         // cmp w8, #0x16
@@ -1248,19 +1331,31 @@ class APIExecutor
         goto B61;
 
     B347:
-        if (w8 != 0) goto B660;
+        if (w8 != 0) goto B674;
         UnresolvedCall();
 
-    B660:
+    B674:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B385;
+        if (x20 == 0) goto B385;
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         goto B61;
 
     B351:
         UnresolvedCall();
+
+    B675:
+        UnresolvedCall();
+        goto B534;
+
+    B676:
+        UnresolvedCall();
+        goto B534;
+
+    B677:
+        UnresolvedCall();
+        goto B534;
 
     B352:
         UnresolvedCall();
@@ -1542,6 +1637,10 @@ class APIExecutor
         goto B528;
         goto B528;
         goto B528;
+        goto B528;
+        goto B528;
+        goto B528;
+        goto B528;
 
     B528:
         // cmp w1, #1
@@ -1663,6 +1762,119 @@ class APIExecutor
         TailCall(Unresolved);
     }
 
+    private void ShowCaptchaFailure(CaptchaResult result)
+    {
+        // Generated implementations: 1, 4 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        // cmp w20, #2
+        if (ArmCondition.EQ) goto B6;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B7;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B12;
+        TailCall(Sekai.SceneManager.RequestScene);
+
+    B6:
+        goto B8;
+
+    B7:
+
+    B8:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        DialogUtility.ShowApiError1ButtonDialog(/* … */);
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        WordingManager.Get(/* … */);
+        if (x19 == 0) goto B12;
+        TailCall(Sekai.Common1ButtonDialog.SetMessageBodyText);
+
+    B12:
+        UnresolvedCall();
+    }
+
+    public bool TryHandleCaptcha<A, B>(APICore<A, B> apiCore)
+    {
+        if (x8 != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B19;
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+
+    B3:
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
+        CallConstructor<APIExecutor.<>c__DisplayClass13_0<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x21 == 0) goto B21;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 == 0) goto B8;
+        _ = ScreenManager.ExistsInstance;
+        if (w0 != 0) goto B9;
+
+    B7:
+        return Result();
+
+    B8:
+        UnresolvedCall();
+        _ = ScreenManager.ExistsInstance;
+        if (w0 == 0) goto B7;
+
+    B9:
+        if (x8 == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
+        if (w8 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B21;
+        ScreenManager.ReleaseNetworkIndicatorScreen(/* … */);
+
+    B15:
+        APIExecutor.ExecutingTapEnable(/* … */);
+        if (x8 == 0) goto B21;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (w8 != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        CaptchaCoordinator.Request(/* … */);
+        return Result();
+
+    B19:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        goto B4;
+
+    B21:
+        UnresolvedCall();
+    }
+
     public static APIExecutor get_Instance()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
@@ -1698,5 +1910,5 @@ class APIExecutor
         UnresolvedCall();
     }
 
-    // Generated implementations without a unique parent method: 18.
+    // Generated implementations without a unique parent method: 22.
 }

@@ -110,7 +110,7 @@ class ScreenLayerMultiLiveResult
         // cmp x26, x8
         if (ArmCondition.GE) goto B69;
         UnresolvedCall();
-        CallConstructor<Result.ScreenLayerMultiLiveResult.<>c__DisplayClass67_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x8 == 0) goto B71;
         // cmp x26, x9
         if (ArmCondition.HS) goto B72;
@@ -572,7 +572,7 @@ class ScreenLayerMultiLiveResult
     private UserMultiLiveClearScoreRequest GetSelfUserScoreRequest()
     {
         // Generated implementations: 1, 64 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B102;
+        if ((w8 & (1UL << 0)) != 0) goto B103;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -590,9 +590,9 @@ class ScreenLayerMultiLiveResult
         UnresolvedCall();
         UnresolvedCall();
 
-    B102:
+    B103:
         UnresolvedCall();
-        CallConstructor<Result.ScreenLayerMultiLiveResult.<>c__DisplayClass69_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x8 == 0) goto B75;
         if (x0 == 0) goto B75;
         _ = CP.Realtime.Room.MyPlayer;
@@ -896,11 +896,12 @@ class ScreenLayerMultiLiveResult
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 2452 bytes, 187 blocks, 59 conditional branches.
+        // Async MoveNext: 2540 bytes, 191 blocks, 61 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
         // Async call: Sekai.CheerfulCarnival.MultiplayControllerBase<object>.DestroyObject x1
         // Async call: Sekai.CheerfulCarnival.MultiplayControllerBase<object>.get_InRoom x1
+        // Async call: Sekai.EventBreakTimeController.Initialize x1
         // Async call: Sekai.MultiLive.LiveMultiLiveController.get_Instance x2
         // Async call: Sekai.MultiLive.MatchingRoom.FinishedLive x1
         // Async call: Sekai.MultiLive.MultiLiveRoomBase.GetPrivateRoomNumber x1
@@ -909,13 +910,12 @@ class ScreenLayerMultiLiveResult
         // Async call: Sekai.Multiplay.MultiLiveUtility.UpdateMultiLivePlayStatus x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreReviewButton.SetActive x1
         // Async call: Sekai.MusicUtility.GetUserMusicResult x2
-        // Async call: Sekai.Result.ScreenLayerMultiLiveResult.<>n__0 x1
-        // Async call: Sekai.Result.ScreenLayerMultiLiveResult.SetupEventBreakTimeGauge x1
         // Async call: Sekai.Result.ScreenLayerMultiLiveResult.SetupMatchingController x1
-        // Async call: Sekai.Result.ScreenLayerMultiLiveResult.ShowResultLoadingMessage x1
         // Async call: Sekai.ScreenLayer.ScreenBootDone x2
+        // Async call: Sekai.ScreenLayerLiveResultBase.OnBoot x1
         // Async call: Sekai.ScreenLayerLoading.SetMultiLiveResultText x1
         // Async call: System.Action..ctor x1
+        // Async call: System.Object..ctor x1
         // Async call: System.Random..ctor x1
         // Async call: UnityEngine.Events.UnityAction..ctor x1
         // Async call: UnityEngine.Events.UnityEvent.AddListener x1
@@ -923,7 +923,7 @@ class ScreenLayerMultiLiveResult
         // Async call: UnityEngine.MonoBehaviour.StartCoroutine x1
         // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 2464 bytes total.
+        // Generated implementations: 2, 2552 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B174;
         UnresolvedCall();
 
@@ -1371,10 +1371,10 @@ class ScreenLayerMultiLiveResult
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B166;
         if (x8 == 0) goto B166;
-        if ((w8 & (1UL << 0)) == 0) goto B179;
+        if ((w8 & (1UL << 0)) == 0) goto B308;
         goto B180;
 
-    B179:
+    B308:
 
     B180:
         if (x21 == 0) goto B166;
@@ -1390,13 +1390,13 @@ class ScreenLayerMultiLiveResult
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B166;
         if (x8 == 0) goto B166;
-        if (x8 == 0) goto B233;
+        if (x8 == 0) goto B312;
         if (x9 == 0) goto B225;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        goto B233;
+        goto B312;
 
     B225:
-        if (x8 == 0) goto B233;
+        if (x8 == 0) goto B312;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B166;
         if (x8 == 0) goto B166;
@@ -1410,9 +1410,9 @@ class ScreenLayerMultiLiveResult
 
     B232:
 
-    B233:
+    B312:
         System.Enum.ToString(/* … */);
-        if (x24 == 0) goto B166;
+        if (x27 == 0) goto B166;
         // cmp x8, #0
         UnresolvedCall();
         CallConstructor<Result.MultiLiveMusicInfo.Data>(/* … */);
@@ -1452,18 +1452,18 @@ class ScreenLayerMultiLiveResult
         if ((w9 & (1UL << 0)) != 0) goto B243;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B244;
-        goto B245;
+        goto B315;
 
     B243:
-        if ((w9 & (1UL << 0)) != 0) goto B245;
+        if ((w9 & (1UL << 0)) != 0) goto B315;
 
     B244:
         UnresolvedCall();
 
-    B245:
+    B315:
         UnresolvedCall();
         UnresolvedCall();
-        if (x24 == 0) goto B166;
+        if (x25 == 0) goto B166;
         if (w8 == 0) goto B248;
         Result.ScreenLayerMultiLiveResult.BuildConfirmCellDataList(/* … */);
         UnresolvedCall();
@@ -1477,23 +1477,18 @@ class ScreenLayerMultiLiveResult
         if (x0 == 0) goto B166;
         if (x8 == 0) goto B166;
         if ((w8 & (1UL << 0)) == 0) goto B253;
-        goto B254;
+        goto B317;
 
     B253:
         // cmp x8, #0
 
-    B254:
+    B317:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Result.SoloLiveScoreResult.Data>(/* … */);
         if (x0 == 0) goto B166;
         Result.SoloLiveScoreResult.SetData(/* … */);
-        if (x20 == 0) goto B166;
         if (x0 == 0) goto B166;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B166;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B166;
-        UnityEngine.GameObject.SetActive(/* … */);
+        Result.SoloLiveScoreResult.SetupNormalView(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B166;
@@ -1562,9 +1557,9 @@ class ScreenLayerMultiLiveResult
         CallConstructor<Result.ExpReward.Data>(/* … */);
         if (x0 == 0) goto B166;
         Result.ExpReward.SetData(/* … */);
-        if (x0 == 0) goto B106;
+        if (x0 == 0) goto B326;
         MasterEvent.IsPlayableEvent(/* … */);
-        if (w0 == 0) goto B106;
+        if (w0 == 0) goto B326;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1595,7 +1590,7 @@ class ScreenLayerMultiLiveResult
         if (x0 == 0) goto B166;
         Result.EventResult.SetData(/* … */);
 
-    B106:
+    B326:
         Result.ScreenLayerMultiLiveResult.SetupResultCharacter3D(/* … */);
         CallIndirect(x9);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1608,7 +1603,7 @@ class ScreenLayerMultiLiveResult
         EventUtility.GetMasterEventInSession(/* … */);
         EventUtility.GetEventState(/* … */);
         // cmp w8, #1
-        if (ArmCondition.HI) goto B120;
+        if (ArmCondition.HI) goto B328;
         UnresolvedCall();
         CallConstructor<EventLiveResult.EventResultContent.ViewData>(/* … */);
         if (x23 == 0) goto B166;
@@ -1633,11 +1628,11 @@ class ScreenLayerMultiLiveResult
         if (x0 == 0) goto B166;
         UnresolvedCall();
         UnresolvedCall();
-        goto B120;
+        goto B328;
 
     B119:
 
-    B120:
+    B328:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -2099,7 +2094,7 @@ class ScreenLayerMultiLiveResult
     B18:
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B19;
+        if (w0 != 0) goto B7;
         goto B21;
 
     B5:
@@ -2107,12 +2102,9 @@ class ScreenLayerMultiLiveResult
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B21;
 
-    B19:
-        if (x8 == 0) goto B10;
+    B7:
         if (x0 == 0) goto B10;
-        CallIndirect(x9);
-        Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.ToUniTask(/* … */);
-        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        Result.ResultCharacter3D.DestroyModel(/* … */);
 
     B21:
         TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
@@ -2302,8 +2294,7 @@ class ScreenLayerMultiLiveResult
         if (x0 == 0) goto B31;
         MultiLive.MatchingRoom.GetLiveId(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
+        CallConstructor<Result.ResultCharacter3D.Data>(/* … */);
         if (x0 == 0) goto B31;
         Result.ResultCharacter3D.SetData(/* … */);
         return;
@@ -2335,24 +2326,29 @@ class ScreenLayerMultiLiveResult
         if (x21 == 0) goto B12;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        CallConstructor<Result.State.MultiPartyScoreSummaryState>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         if (x21 == 0) goto B12;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        CallConstructor<Result.State.MultiScoreDetailState>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         if (x21 == 0) goto B12;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        CallConstructor<Result.State.MultiItemRewardState>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         if (x21 == 0) goto B12;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        CallConstructor<Result.State.MultiExpRewardState>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         if (x21 == 0) goto B12;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         if (w20 == 0) goto B11;
         UnresolvedCall();
-        CallConstructor<Result.State.MultiEventResultState>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         if (x20 == 0) goto B12;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
 
@@ -2385,18 +2381,14 @@ class ScreenLayerMultiLiveResult
     private IEnumerator ShowResultLoadingMessage()
     {
         // Generated implementations: 6, 1240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B11:
+    B14:
         UnresolvedCall();
-        CallConstructor<Result.ScreenLayerMultiLiveResult.<ShowResultLoadingMessage>d__100>(/* … */);
-        if (x20 == 0) goto B13;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B13:
-        UnresolvedCall();
     }
 
     public void StampEnd()

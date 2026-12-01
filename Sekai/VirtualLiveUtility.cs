@@ -18,7 +18,7 @@ class VirtualLiveUtility
 
     public static UniTask CheckFinishedPaidVirtualLiveReward()
     {
-        // Async MoveNext: 2508 bytes, 137 blocks, 50 conditional branches.
+        // Async MoveNext: 2512 bytes, 137 blocks, 50 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
@@ -32,7 +32,7 @@ class VirtualLiveUtility
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: System.String.Format x1
-        // Generated implementations: 2, 2520 bytes total.
+        // Generated implementations: 2, 2524 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -45,7 +45,7 @@ class VirtualLiveUtility
 
     public static UniTask CheckFinishedStreamingLiveReward(List<UserVirtualLiveScheduleStatus> finishedSchedules)
     {
-        // Async MoveNext: 3260 bytes, 181 blocks, 70 conditional branches.
+        // Async MoveNext: 3164 bytes, 179 blocks, 69 conditional branches.
         // Async call: CP.LogUtility.LogError x3
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
@@ -53,11 +53,12 @@ class VirtualLiveUtility
         // Async call: Sekai.MasterDataManager.GetMasterVirtualLiveSchedule x1
         // Async call: Sekai.Service.VirtualLiveFinishAPIService..ctor x1
         // Async call: Sekai.Service.VirtualLiveFinishAPIService.ExecuteFinishAPI x1
+        // Async call: Sekai.VirtualLiveUtility.ShowResponseRewardDialog x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: System.String.Format x3
-        // Generated implementations: 2, 3272 bytes total.
+        // Generated implementations: 2, 3176 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -71,7 +72,7 @@ class VirtualLiveUtility
 
     public static UniTask CheckFinishedVirtualLiveReward()
     {
-        // Async MoveNext: 7388 bytes, 418 blocks, 165 conditional branches.
+        // Async MoveNext: 6960 bytes, 412 blocks, 162 conditional branches.
         // Async call: CP.LogUtility.LogError x6
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x3
@@ -87,11 +88,12 @@ class VirtualLiveUtility
         // Async call: Sekai.VirtualLiveUtility.GetFinishedScheduleStatuses x1
         // Async call: Sekai.VirtualLiveUtility.GetNotFinishedArchiveLives x1
         // Async call: Sekai.VirtualLiveUtility.GetNotFinishedPaidLives x1
+        // Async call: Sekai.VirtualLiveUtility.ShowResponseRewardDialog x3
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x2
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x2
         // Async call: System.String.Format x4
-        // Generated implementations: 2, 7400 bytes total.
+        // Generated implementations: 2, 6972 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -111,12 +113,11 @@ class VirtualLiveUtility
         // Async call: Sekai.Common1ButtonDialog.SetMessageBodyText x1
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x2
         // Async call: Sekai.ScreenManager.get_Instance x2
-        // Async call: Sekai.VirtualLiveUtility.<>c__DisplayClass57_0..ctor x1
-        // Async call: Sekai.VirtualLiveUtility.<>c__DisplayClass57_1..ctor x1
         // Async call: Sekai.WordingManager.Get x1
         // Async call: System.Action..ctor x2
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x2
         // Async call: System.String.IsNullOrEmpty x1
         // Generated implementations: 6, 3420 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
@@ -1114,7 +1115,7 @@ class VirtualLiveUtility
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B64;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<VirtualLiveUtility.<>c__DisplayClass27_0>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B127;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B36;
@@ -1500,7 +1501,7 @@ class VirtualLiveUtility
 
     public static Dictionary<int, MasterVirtualLive> GetLatestLiveMap()
     {
-        // Generated implementations: 2, 216 bytes total.
+        // Generated implementations: 2, 148 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -2302,8 +2303,8 @@ class VirtualLiveUtility
 
     public static Dictionary<int, MasterVirtualLive> GetPastLiveMap(int intervalDay, int offset = 0)
     {
-        // Generated implementations: 3, 440 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 280 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2325,9 +2326,9 @@ class VirtualLiveUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B49:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<VirtualLiveUtility.<>c__DisplayClass16_0>(/* … */);
         if (w8 != 0) goto B36;
         UnresolvedCall();
 
@@ -3376,7 +3377,7 @@ class VirtualLiveUtility
         // Async call: System.Action..ctor x3
         // Async call: System.Double.ToString x1
         // Async call: System.Math.Round x1
-        // Generated implementations: 8, 3776 bytes total.
+        // Generated implementations: 8, 3784 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -3674,10 +3675,10 @@ class VirtualLiveUtility
         // Async call: Sekai.HonorRewardSubWindowDialog.Setup x1
         // Async call: Sekai.ScreenManager.ShowSubWindowDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
-        // Async call: Sekai.VirtualLiveUtility.<>c__DisplayClass34_0..ctor x1
         // Async call: Sekai.WordingManager.Get x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
         // Generated implementations: 4, 1568 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
@@ -3810,8 +3811,8 @@ class VirtualLiveUtility
 
     private static void ShowPrivateMemberCountRewardsDialog(VirtualLiveRewardData reward, Action finished)
     {
-        // Generated implementations: 1, 248 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B32;
+        // Generated implementations: 1, 144 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3820,9 +3821,9 @@ class VirtualLiveUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B32:
+    B43:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<VirtualLiveUtility.<>c__DisplayClass60_0>(/* … */);
         if (x22 == 0) goto B23;
         UnresolvedCall();
         if (x19 == 0) goto B23;
@@ -3895,14 +3896,14 @@ class VirtualLiveUtility
         // Async call: Sekai.UIUtility.ShowRewardDialog x2
         // Async call: Sekai.VirtualLiveHomeRewardSubWindowDialog.Setup x1
         // Async call: Sekai.VirtualLiveUtility.ShowHonorRewardDialog x1
-        // Async call: Sekai.VirtualLiveUtility.<>c__DisplayClass33_0..ctor x1
         // Async call: System.Action..ctor x4
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x9
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x4
         // Async call: System.Linq.Enumerable.Concat<__Il2CppFullySharedGenericType> x6
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x3
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x9
-        // Generated implementations: 21, 7856 bytes total.
+        // Async call: System.Object..ctor x1
+        // Generated implementations: 21, 7544 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -3917,16 +3918,16 @@ class VirtualLiveUtility
 
     public static void ShowTutorialStory(Action onFinishPreTransition, Action onFinished, Object obj)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<VirtualLiveUtility.<>c__DisplayClass47_0>(/* … */);
         if (x19 == 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
@@ -3956,7 +3957,7 @@ class VirtualLiveUtility
 
     public static void ShowTutorialStory(Action<bool> onFinished, Object obj)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3966,9 +3967,9 @@ class VirtualLiveUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<VirtualLiveUtility.<>c__DisplayClass48_0>(/* … */);
         if (x19 == 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
@@ -4018,16 +4019,16 @@ class VirtualLiveUtility
     public static bool ShowTutorialStoryFromSelect(Action onFinished, Object obj)
     {
         // Generated implementations: 2, 816 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<VirtualLiveUtility.<>c__DisplayClass46_0>(/* … */);
         if (x19 == 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
@@ -4057,8 +4058,8 @@ class VirtualLiveUtility
 
     private static void ShowVirtualLiveRewardsDialog(VirtualLiveRewardData reward, Action finished)
     {
-        // Generated implementations: 1, 144 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B26;
+        // Generated implementations: 1, 108 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4070,9 +4071,9 @@ class VirtualLiveUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B26:
+    B46:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<VirtualLiveUtility.<>c__DisplayClass59_0>(/* … */);
         if (x19 == 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();

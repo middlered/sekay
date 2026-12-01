@@ -5,28 +5,28 @@ class ModelRenderStudioConfig
 {
     public ModelRenderStudioConfig()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Live.ModelRenderStudioConfig.OrthographicCameraData>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Live.ModelRenderStudioConfig.OrthographicCameraData>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Live.ModelRenderStudioConfig.PerspectiveCameraData>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Live.ModelRenderStudioConfig.PerspectiveCameraData>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Live.ModelRenderStudioConfig.PerspectiveCameraData>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<Live.ModelRenderStudioConfig.PerspectiveCameraData>(/* … */);
         UnresolvedCall();
         TailCall(UnityEngine.ScriptableObject..ctor);
     }

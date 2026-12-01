@@ -5,10 +5,10 @@ class TextCommand
 {
     public TextCommand(TextContentView textContent, GenerateTextData prevTextData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();

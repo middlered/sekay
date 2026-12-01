@@ -116,8 +116,8 @@ class EventUtility
 
     private static void CheckDownloadAndChangeScreen(Object holdObject, List<string> userAssetBundleNames, int eventId = 0)
     {
-        // Generated implementations: 3, 432 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        // Generated implementations: 3, 440 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -125,9 +125,9 @@ class EventUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<EventUtility.<>c__DisplayClass104_0>(/* … */);
         if (x19 == 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
@@ -1604,7 +1604,7 @@ class EventUtility
 
     public static MasterEvent GetDisplayableMasterEvent()
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 40 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1918,13 +1918,13 @@ class EventUtility
         if (w8 == 0) goto B48;
 
     B13:
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B92;
 
     B14:
         UnresolvedCall();
 
-    B15:
-        goto B63;
+    B92:
+        goto B94;
 
     B16:
         if (x22 == 0) goto B69;
@@ -2011,7 +2011,7 @@ class EventUtility
     B48:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B14;
-        goto B15;
+        goto B92;
 
     B50:
         UnresolvedCall();
@@ -2051,9 +2051,8 @@ class EventUtility
         if (x19 == 0) goto B69;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
 
-    B63:
-        UnresolvedCall();
-        UnresolvedCall();
+    B94:
+        CallConstructor<EventUtility.EventBonusTargets>(/* … */);
         return Result();
 
     B64:

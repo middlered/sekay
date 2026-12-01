@@ -5,18 +5,18 @@ class ImageDownloaderManager
 {
     public ImageDownloaderManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<ImageCache.ImageCacheMetaInfos>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         TailCall(CP.SingletonMonoBehaviour<object>..ctor);
     }
@@ -32,23 +32,28 @@ class ImageDownloaderManager
         // cmp w8, #2
         if (ArmCondition.EQ) goto B30;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B10;
-        goto B39;
+        if (ArmCondition.NE) goto B41;
+        goto B45;
 
     B30:
         goto B38;
 
+    B41:
+        if (x22 == 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+
     B10:
         if (x0 == 0) goto B15;
-        ImageCache.ImageCacheMetaInfos.HasCached(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if (w0 == 0) goto B38;
-        goto B39;
+        goto B45;
 
     B38:
 
-    B39:
+    B45:
         UnresolvedCall();
-        CallConstructor<ImageCache.BaseImageLoader>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         return Result();
@@ -59,7 +64,7 @@ class ImageDownloaderManager
 
     public void DeleteExpiredCache(Func<ImageCacheMeta, bool> predict)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B108;
+        if ((w8 & (1UL << 0)) != 0) goto B126;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -72,9 +77,9 @@ class ImageDownloaderManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B108:
+    B126:
         UnresolvedCall();
-        CallConstructor<ImageCache.ImageCacheMetaInfos>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x25 == 0) goto B72;
@@ -82,6 +87,13 @@ class ImageDownloaderManager
         if (x8 == 0) goto B72;
         if (x0 == 0) goto B72;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+        goto B8;
+
+    B128:
+        if (w8 == 0) goto B146;
+
+    B129:
+        PersistentDataUtility.DeleteSpecifiedFile<__Il2CppFullySharedGenericType>(/* … */);
 
     B8:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
@@ -103,48 +115,61 @@ class ImageDownloaderManager
         if ((w9 & (1UL << 0)) != 0) goto B97;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B18;
-        goto B110;
+        goto B130;
 
     B97:
-        if ((w9 & (1UL << 0)) != 0) goto B110;
+        if ((w9 & (1UL << 0)) != 0) goto B130;
 
     B18:
         UnresolvedCall();
 
-    B110:
+    B130:
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B114;
+        if (x22 == 0) goto B135;
         CallIndirect(x8);
-        if ((w8 & (1UL << 0)) == 0) goto B117;
+        if ((w8 & (1UL << 0)) == 0) goto B142;
         UnresolvedCall();
-        CallConstructor<ImageCache.ImageCache>(/* … */);
-        if (x23 == 0) goto B67;
-        if (x24 == 0) goto B66;
+        CallConstructor<System.Object>(/* … */);
+        if (x26 == 0) goto B66;
+        if (x27 == 0) goto B67;
         UnresolvedCall();
         UnresolvedCall();
-        ImageCache.ImageCache.Delete(/* … */);
-        goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B128;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B128;
 
-    B114:
-        if (x23 == 0) goto B65;
+    B135:
+        if (x26 == 0) goto B65;
         ImageCache.ImageCacheMeta.HasExpired(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B118;
+        if ((w0 & (1UL << 0)) == 0) goto B143;
         UnresolvedCall();
-        CallConstructor<ImageCache.ImageCache>(/* … */);
-        if (x24 == 0) goto B69;
+        CallConstructor<System.Object>(/* … */);
+        if (x27 == 0) goto B70;
         UnresolvedCall();
         UnresolvedCall();
-        ImageCache.ImageCache.Delete(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B139;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B139:
+        if (w8 != 0) goto B141;
+        UnresolvedCall();
+
+    B141:
+        PersistentDataUtility.DeleteSpecifiedFile<__Il2CppFullySharedGenericType>(/* … */);
         goto B8;
 
-    B117:
+    B142:
         if ((w9 & (1UL << 0)) != 0) goto B99;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B41;
         goto B42;
 
-    B118:
+    B143:
         if ((w9 & (1UL << 0)) != 0) goto B102;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B50;
@@ -162,20 +187,24 @@ class ImageDownloaderManager
         if ((w9 & (1UL << 0)) != 0) goto B100;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B46;
-        goto B119;
+        goto B144;
 
     B100:
-        if ((w9 & (1UL << 0)) != 0) goto B119;
+        if ((w9 & (1UL << 0)) != 0) goto B144;
 
     B46:
         UnresolvedCall();
 
-    B119:
+    B144:
         UnresolvedCall();
         UnresolvedCall();
-        if (x23 == 0) goto B68;
+        if (x26 == 0) goto B68;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         goto B8;
+
+    B146:
+        UnresolvedCall();
+        goto B129;
 
     B102:
         if ((w9 & (1UL << 0)) != 0) goto B51;
@@ -189,28 +218,37 @@ class ImageDownloaderManager
         if ((w9 & (1UL << 0)) != 0) goto B103;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B55;
-        goto B121;
+        goto B147;
 
     B103:
-        if ((w9 & (1UL << 0)) != 0) goto B121;
+        if ((w9 & (1UL << 0)) != 0) goto B147;
 
     B55:
         UnresolvedCall();
 
-    B121:
+    B147:
         UnresolvedCall();
         UnresolvedCall();
-        if (x23 == 0) goto B70;
+        if (x26 == 0) goto B69;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         goto B8;
 
     B58:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B123:
+    B149:
         UnresolvedCall();
-        if (x0 == 0) goto B72;
-        ImageCache.ImageCacheMetaInfos.Save(/* … */);
+        if (x19 == 0) goto B72;
+        if ((w8 & (1UL << 0)) != 0) goto B152;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B152:
+        if (w8 != 0) goto B154;
+        UnresolvedCall();
+
+    B154:
+        PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
         return;
 
     B65:
@@ -267,7 +305,7 @@ class ImageDownloaderManager
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B123;
+        if (x22 == 0) goto B149;
         UnresolvedCall();
 
     B107:
@@ -409,6 +447,15 @@ class ImageDownloaderManager
     B2:
         if (x0 == 0) goto B50;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+        goto B7;
+
+    B90:
+
+    B91:
+        if (w8 == 0) goto B99;
+
+    B92:
+        PersistentDataUtility.SaveIntoNewDirectory<__Il2CppFullySharedGenericType>(/* … */);
 
     B7:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
@@ -416,34 +463,34 @@ class ImageDownloaderManager
         if ((w9 & (1UL << 0)) != 0) goto B71;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
-        goto B79;
+        goto B93;
 
     B71:
-        if ((w9 & (1UL << 0)) != 0) goto B79;
+        if ((w9 & (1UL << 0)) != 0) goto B93;
 
     B12:
         UnresolvedCall();
 
-    B79:
+    B93:
         UnresolvedCall();
         UnresolvedCall();
         if ((w9 & (1UL << 0)) != 0) goto B72;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
-        goto B80;
+        goto B94;
 
     B72:
-        if ((w9 & (1UL << 0)) != 0) goto B80;
+        if ((w9 & (1UL << 0)) != 0) goto B94;
 
     B17:
         UnresolvedCall();
 
-    B80:
+    B94:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B46;
+        if (x23 == 0) goto B46;
         UnresolvedCall();
         if (w8 != 0) goto B21;
         UnresolvedCall();
@@ -454,24 +501,24 @@ class ImageDownloaderManager
         if (x0 == 0) goto B47;
         ImageCache.ImageCacheMetaInfos.AddCacheMeta(/* … */);
         UnresolvedCall();
-        CallConstructor<ImageCache.ImageCache>(/* … */);
-        if (x20 == 0) goto B45;
+        CallConstructor<System.Object>(/* … */);
+        if (x23 == 0) goto B45;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) != 0) goto B73;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B27;
-        goto B84;
+        goto B98;
 
     B73:
-        if ((w9 & (1UL << 0)) != 0) goto B84;
+        if ((w9 & (1UL << 0)) != 0) goto B98;
 
     B27:
         UnresolvedCall();
 
-    B84:
+    B98:
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B48;
+        if (x25 == 0) goto B48;
         if (x9 == 0) goto B33;
 
     B31:
@@ -481,23 +528,39 @@ class ImageDownloaderManager
 
     B33:
         UnresolvedCall();
-        goto B85;
+        goto B100;
+
+    B99:
+        UnresolvedCall();
+        goto B92;
 
     B35:
 
-    B85:
+    B100:
         CallIndirect(x8);
         UnityEngine.ImageConversion.EncodeToPNG(/* … */);
         UnresolvedCall();
-        ImageCache.ImageCache.Save(/* … */);
-        goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B91;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B90;
 
     B38:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B86:
-        if (x0 == 0) goto B50;
-        ImageCache.ImageCacheMetaInfos.Save(/* … */);
+    B102:
+        if (x19 == 0) goto B50;
+        if ((w8 & (1UL << 0)) != 0) goto B105;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B105:
+        if (w8 != 0) goto B107;
+        UnresolvedCall();
+
+    B107:
+        PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
         return;
 
     B45:
@@ -543,7 +606,7 @@ class ImageDownloaderManager
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B86;
+        if (x21 == 0) goto B102;
         UnresolvedCall();
 
     B77:
@@ -554,21 +617,20 @@ class ImageDownloaderManager
 
     public UniTask SaveCacheAsync(CancellationToken token)
     {
-        // Async MoveNext: 2296 bytes, 130 blocks, 48 conditional branches.
+        // Async MoveNext: 2484 bytes, 138 blocks, 52 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x2
-        // Async call: Sekai.ImageCache.ImageCache..ctor x1
-        // Async call: Sekai.ImageCache.ImageCache.Save x1
         // Async call: Sekai.ImageCache.ImageCacheMetaInfos.AddCacheMeta x1
-        // Async call: Sekai.ImageCache.ImageCacheMetaInfos.Save x1
+        // Async call: Sekai.PersistentDataUtility.Save<__Il2CppFullySharedGenericType> x1
+        // Async call: Sekai.PersistentDataUtility.SaveIntoNewDirectory<__Il2CppFullySharedGenericType> x1
         // Async call: System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: System.DateTime.AddDays x1
         // Async call: System.DateTime.get_Today x1
-        // Async call: System.Object..ctor x1
+        // Async call: System.Object..ctor x2
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x2
         // Async call: UnityEngine.ImageConversion.EncodeToPNG x1
-        // Generated implementations: 2, 2308 bytes total.
+        // Generated implementations: 2, 2496 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

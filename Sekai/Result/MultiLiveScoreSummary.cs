@@ -62,10 +62,11 @@ class MultiLiveScoreSummary
 
     public UniTask PlayResultSummaryAnimation(CancellationToken token)
     {
-        // Async MoveNext: 988 bytes, 57 blocks, 24 conditional branches.
+        // Async MoveNext: 1000 bytes, 58 blocks, 25 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
-        // Async call: Sekai.Result.ResultScreenBase.SetActive x1
-        // Generated implementations: 2, 1000 bytes total.
+        // Async call: UnityEngine.Component.get_gameObject x1
+        // Async call: UnityEngine.GameObject.SetActive x1
+        // Generated implementations: 2, 1012 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -150,7 +151,7 @@ class MultiLiveScoreSummary
         // cmp x28, x8
         if (ArmCondition.GE) goto B33;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Result.MultiLiveScoreSummary.<>c__DisplayClass18_0>(/* … */);
         if (x8 == 0) goto B54;
         if (x8 == 0) goto B54;
         // cmp x28, x9

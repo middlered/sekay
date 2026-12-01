@@ -10,7 +10,7 @@ class CustomMusicScoreReviewService
 
     public UniTask<bool> ExecuteAsync(string userCustomMusicScoreId, bool showLoadingIndicator = false)
     {
-        // Async MoveNext: 1940 bytes, 88 blocks, 27 conditional branches.
+        // Async MoveNext: 1936 bytes, 88 blocks, 27 conditional branches.
         // Async call: CP.API.APIUtility.SetErrorHandlingMessageChangeHandler x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -29,7 +29,7 @@ class CustomMusicScoreReviewService
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.String.Concat x4
-        // Generated implementations: 3, 2052 bytes total.
+        // Generated implementations: 3, 2048 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

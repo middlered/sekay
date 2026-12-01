@@ -5,7 +5,7 @@ class AvatarUtility
 {
     public static Mesh CombineMesh(SkinnedMeshRenderer bodyRenderer, Mesh accessoryMesh, Mesh penlightBodyMesh, Mesh penlightLightMesh, bool accessorySkinning)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B174;
+        if ((w8 & (1UL << 0)) != 0) goto B178;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -79,9 +79,9 @@ class AvatarUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B174:
+    B178:
         UnresolvedCall();
-        CallConstructor<Utility.AvatarUtility.<>c__DisplayClass23_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -142,7 +142,7 @@ class AvatarUtility
         UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B25;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B175;
+        if (w0 != 0) goto B179;
 
     B22:
         if (w8 == 0) goto B62;
@@ -157,9 +157,9 @@ class AvatarUtility
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B22;
 
-    B175:
+    B179:
         UnresolvedCall();
-        CallConstructor<Utility.AvatarUtility.<>c__DisplayClass23_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (w8 == 0) goto B29;
         if (x20 != 0) goto B33;
         goto B30;
@@ -230,7 +230,7 @@ class AvatarUtility
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
         if (w8 == 0) goto B150;
         UnresolvedCall();
-        CallConstructor<Utility.AvatarUtility.<>c__DisplayClass23_2>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = UnityEngine.Mesh.vertices;
         if (w8 == 0) goto B151;
         if (x20 != 0) goto B152;
@@ -281,7 +281,7 @@ class AvatarUtility
     B63:
         if (w8 == 0) goto B66;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B177;
+        if (w0 != 0) goto B181;
         goto B126;
 
     B66:
@@ -289,9 +289,9 @@ class AvatarUtility
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B126;
 
-    B177:
+    B181:
         UnresolvedCall();
-        CallConstructor<Utility.AvatarUtility.<>c__DisplayClass23_3>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (w8 == 0) goto B70;
         if (x19 != 0) goto B74;
         goto B71;
@@ -534,7 +534,7 @@ class AvatarUtility
 
     public static Mesh CombineMesh(SkinnedMeshRenderer bodyRenderer, Mesh accessoryMesh, bool accessorySkinning)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B82;
+        if ((w8 & (1UL << 0)) != 0) goto B85;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -587,9 +587,9 @@ class AvatarUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B82:
+    B85:
         UnresolvedCall();
-        CallConstructor<Utility.AvatarUtility.<>c__DisplayClass22_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -654,7 +654,7 @@ class AvatarUtility
         UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B23;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B83;
+        if (w0 != 0) goto B86;
         goto B59;
 
     B23:
@@ -662,9 +662,9 @@ class AvatarUtility
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B59;
 
-    B83:
+    B86:
         UnresolvedCall();
-        CallConstructor<Utility.AvatarUtility.<>c__DisplayClass22_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (w8 == 0) goto B27;
         if (x19 != 0) goto B31;
         goto B28;
@@ -735,7 +735,7 @@ class AvatarUtility
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
         if (w22 == 0) goto B75;
         UnresolvedCall();
-        CallConstructor<Utility.AvatarUtility.<>c__DisplayClass22_2>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = UnityEngine.Mesh.vertices;
         if (w8 == 0) goto B76;
         if (x19 != 0) goto B79;
@@ -943,7 +943,7 @@ class AvatarUtility
 
     public static UniTask<ValueTuple<Mesh, Material, Transform[]>> CreateAssetAsync(Transform[] defaultBones, Transform accessoryNode, AvatarData data, CancellationToken token)
     {
-        // Async MoveNext: 6372 bytes, 364 blocks, 107 conditional branches.
+        // Async MoveNext: 6368 bytes, 364 blocks, 107 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x2
         // Async call: Sekai.AssetBundleManager.ExistsBundleFile x2
@@ -1010,7 +1010,7 @@ class AvatarUtility
 
     public static UniTask<ValueTuple<Mesh, Material, Transform[]>> CreateAssetAsync(Transform[] defaultBones, Transform accessoryNode, AvatarData data, bool isHasPenlight, CancellationToken token)
     {
-        // Async MoveNext: 6848 bytes, 399 blocks, 114 conditional branches.
+        // Async MoveNext: 6840 bytes, 399 blocks, 114 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x2
         // Async call: Sekai.AssetBundleManager.ExistsBundleFile x2
@@ -1076,7 +1076,7 @@ class AvatarUtility
 
     public static UniTask<AudienceAvatar> CreateAudienceAvatarAsync(AvatarData data, Transform parent, int layer, CancellationToken token)
     {
-        // Async MoveNext: 1932 bytes, 84 blocks, 25 conditional branches.
+        // Async MoveNext: 1924 bytes, 84 blocks, 25 conditional branches.
         // Async call: CP.GameObjectUtility.ChangeLayer x1
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.Avatar.AudienceAvatar.Setup x1
@@ -1092,7 +1092,7 @@ class AvatarUtility
         // Async call: UnityEngine.SkinnedMeshRenderer.get_bones x1
         // Async call: UnityEngine.SkinnedMeshRenderer.set_bones x1
         // Async call: UnityEngine.SkinnedMeshRenderer.set_sharedMesh x1
-        // Generated implementations: 3, 2120 bytes total.
+        // Generated implementations: 3, 2112 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1175,7 +1175,7 @@ class AvatarUtility
 
     public static UniTask<ValueTuple<Mesh, Material, Transform[]>> CreateMysekaiAssetAsync(Transform[] defaultBones, Transform accessoryNode, AvatarData data, CancellationToken token)
     {
-        // Async MoveNext: 3808 bytes, 205 blocks, 60 conditional branches.
+        // Async MoveNext: 3800 bytes, 205 blocks, 60 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.AssetBundleManager.ExistsBundleFile x1
         // Async call: Sekai.AssetBundleNames.GetVirtualLiveAvatarBundleName x1
@@ -1206,7 +1206,7 @@ class AvatarUtility
         // Async call: UnityEngine.SkinnedMeshRenderer.get_rootBone x1
         // Async call: UnityEngine.SkinnedMeshRenderer.get_sharedMesh x1
         // Async call: UnityEngine.Transform.SetParent x1
-        // Generated implementations: 3, 3956 bytes total.
+        // Generated implementations: 3, 3948 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1255,7 +1255,7 @@ class AvatarUtility
 
     private static UniTask<Material> CreateMysekaiMaterialAsync(AvatarData data, Texture accessoryTexture)
     {
-        // Async MoveNext: 2324 bytes, 103 blocks, 34 conditional branches.
+        // Async MoveNext: 2320 bytes, 103 blocks, 34 conditional branches.
         // Async call: Sekai.AssetBundleNames.GetVirtualLiveAvatarSkinBundleName x1
         // Async call: Sekai.AssetBundleUtility.LoadOrDownloadAsset_Old<object> x2
         // Async call: Sekai.Mysekai.MysekaiMaterialBuilder..ctor x1
@@ -1266,7 +1266,7 @@ class AvatarUtility
         // Async call: UnityEngine.Material.SetColor x1
         // Async call: UnityEngine.Material.SetInt x1
         // Async call: UnityEngine.Material.SetTexture x3
-        // Generated implementations: 2, 2416 bytes total.
+        // Generated implementations: 2, 2412 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1288,7 +1288,7 @@ class AvatarUtility
 
     public static UniTask<PlayerAvatar> CreateMysekaiPlayerAvatarAsync(AvatarData data, Transform parent, int layer, string userId, CancellationToken token)
     {
-        // Async MoveNext: 2164 bytes, 108 blocks, 33 conditional branches.
+        // Async MoveNext: 2156 bytes, 108 blocks, 33 conditional branches.
         // Async call: CP.GameObjectUtility.ChangeLayer x1
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.Mysekai.PlayerAvatar.Setup x1
@@ -1306,7 +1306,7 @@ class AvatarUtility
         // Async call: UnityEngine.SkinnedMeshRenderer.get_bones x1
         // Async call: UnityEngine.SkinnedMeshRenderer.set_bones x1
         // Async call: UnityEngine.SkinnedMeshRenderer.set_sharedMesh x1
-        // Generated implementations: 3, 2352 bytes total.
+        // Generated implementations: 3, 2344 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -1400,7 +1400,7 @@ class AvatarUtility
 
     public static UniTask<RenderAudienceAvatar> CreateRenderAudienceAvatarAsync(AvatarData data, Transform parent, int layer, CancellationToken token)
     {
-        // Async MoveNext: 1604 bytes, 82 blocks, 29 conditional branches.
+        // Async MoveNext: 1600 bytes, 82 blocks, 29 conditional branches.
         // Async call: CP.GameObjectUtility.ChangeLayer x1
         // Async call: Sekai.Avatar.RenderAudienceAvatar.Setup x1
         // Async call: Sekai.Avatar.RenderAudienceAvatar.UpdateAvatarAsync x1
@@ -1408,7 +1408,7 @@ class AvatarUtility
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.GameObject.AddComponent<object> x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1696 bytes total.
+        // Generated implementations: 2, 1692 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1458,7 +1458,7 @@ class AvatarUtility
 
     public static UniTask<PlayerAvatarView> DebugCreateAndSetupPlayerAvatarView(string path, Transform transform, CancellationToken ct)
     {
-        // Async MoveNext: 1052 bytes, 54 blocks, 19 conditional branches.
+        // Async MoveNext: 1044 bytes, 54 blocks, 19 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: Sekai.Mysekai.PlayerAvatarView.SetupAsync x1
         // Async call: Sekai.Utility.AvatarUtility.MysekaiDebugCreateAudienceAvatarInfo x1
@@ -1466,7 +1466,7 @@ class AvatarUtility
         // Async call: System.Guid.NewGuid x1
         // Async call: System.Guid.ToString x1
         // Async call: UnityEngine.Resources.Load<object> x1
-        // Generated implementations: 2, 1144 bytes total.
+        // Generated implementations: 2, 1136 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1748,7 +1748,7 @@ class AvatarUtility
     public static void SetupAvatarInfoOnValueChanged(AvatarInfoBase avatarInfo, PlayerAvatarView playerView)
     {
         // Generated implementations: 2, 308 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1761,9 +1761,9 @@ class AvatarUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B17:
+    B18:
         UnresolvedCall();
-        CallConstructor<Utility.AvatarUtility.<>c__DisplayClass15_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B11;
         UnresolvedCall();
         if (x19 == 0) goto B11;
@@ -1866,12 +1866,12 @@ class AvatarUtility
 
     public static UniTask SetupPlayerAvatarView(PlayerAvatarView playerView, MysekaiAudienceAvatarInfo info, CancellationToken ct)
     {
-        // Async MoveNext: 1000 bytes, 60 blocks, 24 conditional branches.
+        // Async MoveNext: 996 bytes, 60 blocks, 24 conditional branches.
         // Async call: Sekai.Mysekai.PlayerAvatarView.SetupAsync x1
         // Async call: Sekai.Utility.AvatarUtility.SetupAvatarInfoOnValueChanged x1
         // Async call: System.Guid.NewGuid x1
         // Async call: System.Guid.ToString x1
-        // Generated implementations: 2, 1012 bytes total.
+        // Generated implementations: 2, 1008 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

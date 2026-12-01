@@ -19,12 +19,20 @@ class MotionCaptureDataCache
 
     public MotionCaptureDataCache()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B6:
+    B8:
         UnresolvedCall();
-        CallConstructor<Streaming.MotionCaptureData>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         TailCall(System.Object..ctor);
     }

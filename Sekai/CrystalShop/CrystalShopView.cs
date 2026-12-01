@@ -41,7 +41,7 @@ class CrystalShopView
         if (x0 == 0) goto B12;
         MasterDataManager.GetMasterAdReward(/* … */);
         UnresolvedCall();
-        CallConstructor<CrystalShop.Data.ShopBaseItemData>(/* … */);
+        CallConstructor<CrystalShop.Data.CrystalShopItemData>(/* … */);
         UnresolvedCall();
         if (x22 == 0) goto B12;
         // cmp w11, w10

@@ -868,17 +868,21 @@ class ActionSetController
 
     public IEnumerator LoadActionSetAndCharactersAsync(Action onError, Dictionary<string, CharacterCacheData> characterCacheMap, HashSet<string> destroyMobNames)
     {
-        // Generated implementations: 10, 5508 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        // Generated implementations: 10, 5520 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ActionSetController.<LoadActionSetAndCharactersAsync>d__31>(/* … */);
+        if (x22 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B8:
+        UnresolvedCall();
     }
 
     private void OnFinishActionSetDetailPlayer(ActionSetDetailPlayer detailPlayer)

@@ -5,7 +5,7 @@ class VirtualLiveSettingSkinPage
 {
     public VirtualLiveSettingSkinPage()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -15,7 +15,7 @@ class VirtualLiveSettingSkinPage
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -28,7 +28,7 @@ class VirtualLiveSettingSkinPage
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.VirtualLiveSettingPageBase..ctor);
     }
 
     private void CreateData()
@@ -83,7 +83,7 @@ class VirtualLiveSettingSkinPage
         if (x24 == 0) goto B36;
         if (ArmCondition.LT) goto B37;
 
-    B117:
+    B170:
         UnresolvedCall();
         CallConstructor<AvatarSkinCell.CostumeViewData>(/* … */);
         if (x21 == 0) goto B110;
@@ -134,11 +134,11 @@ class VirtualLiveSettingSkinPage
         if (x0 == 0) goto B110;
         UnresolvedCall();
         // cmp x25, x8
-        if (ArmCondition.LT) goto B117;
+        if (ArmCondition.LT) goto B170;
         goto B37;
 
     B36:
-        if (ArmCondition.GE) goto B169;
+        if (ArmCondition.GE) goto B210;
 
     B37:
         if (x19 == 0) goto B110;
@@ -159,35 +159,84 @@ class VirtualLiveSettingSkinPage
     B126:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B129;
-        if ((w8 & (1UL << 0)) == 0) goto B47;
-        goto B132;
+        goto B173;
 
     B129:
-        if ((w8 & (1UL << 0)) != 0) goto B131;
+        if ((w8 & (1UL << 0)) != 0) goto B172;
         UnresolvedCall();
 
-    B131:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B132;
-
-    B47:
+    B172:
         UnresolvedCall();
 
-    B132:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x23 == 0) goto B110;
+    B173:
+        AvatarSkinCell.AccessoryViewData.CreateUnset(/* … */);
         if (x22 == 0) goto B110;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B110;
-        if (x25 == 0) goto B110;
+        if (x20 == 0) goto B110;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B139;
+        if (ArmCondition.LT) goto B187;
 
-    B134:
+    B176:
         UnresolvedCall();
         CallConstructor<AvatarSkinCell.AccessoryViewData>(/* … */);
+        if (x22 == 0) goto B110;
+        if ((w9 & (1UL << 0)) != 0) goto B185;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) != 0) goto B180;
+
+    B179:
+        UnresolvedCall();
+
+    B180:
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B182;
+        UnresolvedCall();
+
+    B182:
+        UnresolvedCall();
+        // cmp w21, w23
+        if (x0 == 0) goto B110;
+        UnresolvedCall();
+        // cmp x25, x8
+        if (ArmCondition.LT) goto B176;
+        goto B187;
+
+    B185:
+        if ((w9 & (1UL << 0)) == 0) goto B179;
+        goto B180;
+
+    B187:
+        if (x19 == 0) goto B110;
+        UnresolvedCall();
+        if (w0 == 0) goto B191;
+        // cmp w2, #1
+        if (ArmCondition.LT) goto B192;
+        System.Array.Clear(/* … */);
+        goto B192;
+
+    B191:
+
+    B192:
+        if ((w8 & (1UL << 0)) != 0) goto B194;
+        UnresolvedCall();
+
+    B194:
+        UnresolvedCall();
+        AvatarSkinCell.CoordinateViewData.CreateUnset(/* … */);
+        if (x22 == 0) goto B110;
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B110;
+        if (x20 == 0) goto B110;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B88;
+
+    B199:
+        UnresolvedCall();
+        CallConstructor<AvatarSkinCell.CoordinateViewData>(/* … */);
         if (x22 == 0) goto B110;
         if ((w9 & (1UL << 0)) != 0) goto B136;
         UnresolvedCall();
@@ -211,125 +260,64 @@ class VirtualLiveSettingSkinPage
         // cmp w21, w23
         if (x0 == 0) goto B110;
         UnresolvedCall();
-        // cmp x28, x8
-        if (ArmCondition.LT) goto B134;
-
-    B139:
-        if (x19 == 0) goto B110;
-        UnresolvedCall();
-        if (w0 == 0) goto B143;
-        // cmp w2, #1
-        if (ArmCondition.LT) goto B144;
-        System.Array.Clear(/* … */);
-        goto B144;
-
-    B143:
-
-    B144:
-        if ((w8 & (1UL << 0)) != 0) goto B70;
-        UnresolvedCall();
-
-    B70:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B147;
-        UnresolvedCall();
-
-    B147:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x23 == 0) goto B110;
-        if (x22 == 0) goto B110;
-        UnresolvedCall();
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B110;
-        if (x25 == 0) goto B110;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B88;
-
-    B153:
-        UnresolvedCall();
-        CallConstructor<AvatarSkinCell.CoordinateViewData>(/* … */);
-        if (x22 == 0) goto B110;
-        if ((w9 & (1UL << 0)) != 0) goto B157;
-        UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B158;
-        goto B159;
-
-    B157:
-        if ((w9 & (1UL << 0)) != 0) goto B159;
-
-    B158:
-        UnresolvedCall();
-
-    B159:
-        UnresolvedCall();
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B161;
-        UnresolvedCall();
-
-    B161:
-        UnresolvedCall();
-        // cmp w21, w23
-        if (x0 == 0) goto B110;
-        UnresolvedCall();
-        // cmp x28, x8
-        if (ArmCondition.LT) goto B153;
+        // cmp x25, x8
+        if (ArmCondition.LT) goto B199;
 
     B88:
-        if (w8 != 0) goto B90;
+        if (w8 != 0) goto B201;
         UnresolvedCall();
 
-    B90:
-        if (x23 != 0) goto B166;
-        if (w9 != 0) goto B165;
+    B201:
+        if (x1 != 0) goto B203;
+        if (w9 != 0) goto B202;
         UnresolvedCall();
 
-    B165:
+    B202:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B166:
+    B203:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B168;
+        if (w8 != 0) goto B204;
         UnresolvedCall();
 
-    B168:
-        if (x22 != 0) goto B94;
-        if (w9 != 0) goto B93;
+    B204:
+        if (x1 != 0) goto B206;
+        if (w9 != 0) goto B205;
         UnresolvedCall();
 
-    B93:
+    B205:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B94:
+    B206:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B96;
+        if (w8 != 0) goto B207;
         UnresolvedCall();
 
-    B96:
-        if (x21 != 0) goto B106;
-        if (w9 != 0) goto B99;
+    B207:
+        if (x1 != 0) goto B209;
+        if (w9 != 0) goto B208;
         UnresolvedCall();
 
-    B99:
+    B208:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B106:
+    B209:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         return;
 
-    B169:
+    B210:
         UnresolvedCall();
         CallConstructor<AvatarSkinCell.CostumeViewData>(/* … */);
 
@@ -423,24 +411,11 @@ class VirtualLiveSettingSkinPage
 
     public override string GetName()
     {
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B11;
         TailJumpIndirect(x2);
 
-    B9:
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
-
-    B4:
-        TailCall(Sekai.WordingManager.Get);
-
-    B5:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B4;
-
-    B6:
-        UnresolvedCall();
-        TailCall(Sekai.WordingManager.Get);
+    B11:
+        TailCall(Sekai.VirtualLiveSettingPageBase.GetEmptyName);
     }
 
     public VirtualLiveSettingSkinPage.SkinType GetSkinType()
@@ -535,7 +510,7 @@ class VirtualLiveSettingSkinPage
 
     private void OnClickCell(AvatarSkinCell cell)
     {
-        // Generated implementations: 1, 136 bytes total.
+        // Generated implementations: 1, 132 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -569,7 +544,7 @@ class VirtualLiveSettingSkinPage
         if (x23 == 0) goto B18;
 
     B15:
-        if (x22 != 0) goto B21;
+        if (x22 != 0) goto B26;
         goto B25;
 
     B17:
@@ -586,10 +561,9 @@ class VirtualLiveSettingSkinPage
         UnresolvedCall();
         if (x22 == 0) goto B25;
 
-    B21:
+    B26:
         UI.ListView.OnExcuteAllCell(/* … */);
-        if (x0 == 0) goto B25;
-        UnityEngine.GameObject.SetActive(/* … */);
+        AvatarSkinCell.set_IsSelected(/* … */);
         if (x8 == 0) goto B25;
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 

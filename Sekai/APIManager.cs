@@ -499,6 +499,7 @@ class APIManager
         if (x0 == 0) goto B8;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt(/* … */);
         if (x20 == 0) goto B8;
+        APICoreParam.NotifyRequestStart(/* … */);
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
 
     B7:
@@ -516,8 +517,11 @@ class APIManager
     B2:
         if (x0 == 0) goto B6;
         UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         APIManager.IsExecutingSerialAPI(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
+
+    B4:
         return;
 
     B5:
@@ -535,8 +539,11 @@ class APIManager
     B2:
         if (x0 == 0) goto B6;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Insert(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         APIManager.IsExecutingSerialAPI(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
+
+    B4:
         return;
 
     B5:
@@ -571,12 +578,21 @@ class APIManager
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B4;
-        TailCall(ImprovedLinq.Any<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>);
+        if (x0 == 0) goto B8;
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B8;
+        return Result();
 
-    B4:
+    B8:
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        _ = CaptchaCoordinator.WaitingCount;
+        // cmp w0, #0
         return Result();
     }
 
@@ -584,10 +600,21 @@ class APIManager
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x0 == 0) goto B4;
-        TailCall(System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B12;
+        return Result();
+
+    B12:
+        if (w8 == 0) goto B14;
+        TailCall(Sekai.CaptchaCoordinator.IsWaiting);
+
+    B14:
+        UnresolvedCall();
+        TailCall(Sekai.CaptchaCoordinator.IsWaiting);
 
     B4:
         UnresolvedCall();
@@ -727,11 +754,26 @@ class APIManager
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x19 == 0) goto B10;
         _ = APICoreParam.IsRequireTokenAPI;
         if (w0 == 0) goto B5;
+        if (w8 == 0) goto B15;
+        CaptchaCoordinator.IsWaiting(/* … */);
+        if (w0 == 0) goto B16;
+
+    B14:
+        goto B5;
+
+    B15:
+        UnresolvedCall();
+        CaptchaCoordinator.IsWaiting(/* … */);
+        if (w0 != 0) goto B14;
+
+    B16:
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         APIManager.DequeueSerialExecuteAPI(/* … */);
 
     B5:
@@ -837,13 +879,24 @@ class APIManager
         UnresolvedCall();
     }
 
+    public void ResumeSerialQueue()
+    {
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
+        TailCall(Sekai.APIManager.DequeueSerialExecuteAPI);
+
+    B2:
+        return;
+    }
+
     public UniTask WaitAllAPIFinished(float timeout = 10)
     {
-        // Async MoveNext: 752 bytes, 42 blocks, 16 conditional branches.
+        // Async MoveNext: 788 bytes, 45 blocks, 18 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
+        // Async call: Sekai.CaptchaCoordinator.get_WaitingCount x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Count x1
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 2, 764 bytes total.
+        // Generated implementations: 2, 800 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -857,7 +910,7 @@ class APIManager
 
     public IEnumerator WaitFinishAllAPI(float timeout = 10)
     {
-        // Generated implementations: 6, 356 bytes total.
+        // Generated implementations: 6, 444 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -902,10 +955,19 @@ class APIManager
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x0 == 0) goto B4;
-        TailCall(System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Count);
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
+        if (w8 == 0) goto B8;
+        _ = CaptchaCoordinator.WaitingCount;
+        return Result();
+
+    B8:
+        UnresolvedCall();
+        _ = CaptchaCoordinator.WaitingCount;
+        return Result();
 
     B4:
         UnresolvedCall();
@@ -922,6 +984,11 @@ class APIManager
 
     B4:
         UnresolvedCall();
+    }
+
+    public bool get_IsSerialQueueHeld()
+    {
+        return Result();
     }
 
     public string get_SessionToken()

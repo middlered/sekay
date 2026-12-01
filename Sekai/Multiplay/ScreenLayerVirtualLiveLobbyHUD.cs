@@ -147,7 +147,12 @@ class ScreenLayerVirtualLiveLobbyHUD
         if (x0 == 0) goto B13;
         CallIndirect(x9);
         if (x21 == 0) goto B13;
-        Multiplay.VirtualLiveLobbyIconView.Setup(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B13;
+        UnityEngine.GameObject.SetActive(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        Multiplay.VirtualLiveLobbyIconView.CreateIcon(/* … */);
 
     B12:
         return Result();

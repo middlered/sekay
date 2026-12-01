@@ -115,10 +115,10 @@ class ReceiveStatusAccepter
 
     B2:
         if (x19 == 0) goto B7;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         Streaming.StatusDataCache.GetCache(/* … */);
         if (x20 == 0) goto B8;
         Streaming.ThreadSafeCacheQueue<__Il2CppFullySharedGenericType>.Enqueue(/* … */);
@@ -621,160 +621,58 @@ class ReceiveStatusAccepter
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B79;
+        if (x0 == 0) goto B159;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-        goto B6;
-
-    B116:
-
-    B4:
-        if (w8 == 0) goto B10;
-
-    B5:
-        Streaming.StageStatusCache.RestoreCache(/* … */);
 
     B6:
         System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B125;
         _ = System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.Current;
-        if (x21 == 0) goto B72;
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-        goto B116;
+        if (x0 == 0) goto B158;
+        Streaming.StageStatusCache.RestoreCache(/* … */);
+        goto B6;
 
-    B10:
-        UnresolvedCall();
-        goto B5;
-
-    B11:
+    B125:
         System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B12:
-        if (x0 == 0) goto B79;
+    B126:
+        if (x0 == 0) goto B159;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Clear(/* … */);
-        if (x0 == 0) goto B79;
+        if (x0 == 0) goto B159;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-        goto B17;
-
-    B118:
-
-    B15:
-        if (w8 == 0) goto B21;
-
-    B16:
-        Streaming.CharacterStatusesCache.RestoreCache(/* … */);
 
     B17:
         System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B22;
+        if ((w0 & (1UL << 0)) == 0) goto B130;
         _ = System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.Current;
-        if (x21 == 0) goto B73;
-        if ((w8 & (1UL << 0)) != 0) goto B15;
-        UnresolvedCall();
-        goto B118;
+        if (x0 == 0) goto B73;
+        Streaming.CharacterStatusesCache.RestoreCache(/* … */);
+        goto B17;
 
-    B21:
-        UnresolvedCall();
-        goto B16;
-
-    B22:
+    B130:
         System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B23:
-        if (x0 == 0) goto B79;
+        if (x0 == 0) goto B159;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Clear(/* … */);
-        if (x0 == 0) goto B79;
+        if (x0 == 0) goto B159;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-        goto B29;
-
-    B26:
-
-    B27:
-        if (w8 == 0) goto B33;
-
-    B28:
-        Streaming.CharacterStatusesCache.RestoreCache(/* … */);
 
     B29:
         System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B34;
+        if ((w0 & (1UL << 0)) == 0) goto B134;
         _ = System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.Current;
-        if (x21 == 0) goto B74;
-        if ((w8 & (1UL << 0)) != 0) goto B27;
-        UnresolvedCall();
-        goto B26;
+        if (x0 == 0) goto B74;
+        Streaming.CharacterStatusesCache.RestoreCache(/* … */);
+        goto B29;
 
-    B33:
-        UnresolvedCall();
-        goto B28;
-
-    B34:
+    B134:
         System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B35:
-        if (x0 == 0) goto B79;
+        if (x0 == 0) goto B159;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Clear(/* … */);
-        if (x0 == 0) goto B79;
-        System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-        goto B40;
-
-    B38:
-        if (w8 == 0) goto B44;
-
-    B39:
-        Streaming.ReceiveStatusAccepter.SoundInfoCache.RestoreCache(/* … */);
-
-    B40:
-        System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B45;
-        _ = System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.Current;
-        if (x21 == 0) goto B75;
-        if ((w8 & (1UL << 0)) != 0) goto B38;
-        UnresolvedCall();
-        goto B38;
-
-    B44:
-        UnresolvedCall();
-        goto B39;
-
-    B45:
-        System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-
-    B46:
-        if (x0 == 0) goto B79;
-        System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Clear(/* … */);
-        if (x0 == 0) goto B79;
-        System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-        goto B52;
-
-    B49:
-
-    B50:
-        if (w8 == 0) goto B56;
-
-    B51:
-        Streaming.ReceiveStatusAccepter.MusicAdjustInfoCache.RestoreCache(/* … */);
-
-    B52:
-        System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B57;
-        _ = System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.Current;
-        if (x22 == 0) goto B76;
-        if ((w8 & (1UL << 0)) != 0) goto B50;
-        UnresolvedCall();
-        goto B49;
-
-    B56:
-        UnresolvedCall();
-        goto B51;
-
-    B57:
-        System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-
-    B58:
-        if (x0 == 0) goto B79;
-        System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Clear(/* … */);
-        if (x0 == 0) goto B79;
+        if (x0 == 0) goto B159;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B63;
 
@@ -790,7 +688,7 @@ class ReceiveStatusAccepter
         System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B68;
         _ = System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.Current;
-        if (x21 == 0) goto B77;
+        if (x21 == 0) goto B75;
         if ((w8 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
         goto B120;
@@ -803,13 +701,73 @@ class ReceiveStatusAccepter
         System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B69:
-        if (x0 == 0) goto B79;
+        if (x0 == 0) goto B159;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Clear(/* … */);
-        if (x0 == 0) goto B79;
+        if (x0 == 0) goto B159;
+        System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+        goto B139;
+
+    B137:
+
+    B138:
+        if (w8 == 0) goto B143;
+
+    B51:
+        Streaming.ReceiveStatusAccepter.MusicAdjustInfoCache.RestoreCache(/* … */);
+
+    B139:
+        System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B144;
+        _ = System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.Current;
+        if (x22 == 0) goto B76;
+        if ((w8 & (1UL << 0)) != 0) goto B138;
+        UnresolvedCall();
+        goto B137;
+
+    B143:
+        UnresolvedCall();
+        goto B51;
+
+    B144:
+        System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B145:
+        if (x0 == 0) goto B159;
+        System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Clear(/* … */);
+        if (x0 == 0) goto B159;
+        System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+        goto B150;
+
+    B148:
+        if (w8 == 0) goto B154;
+
+    B149:
+        Streaming.ReceiveStatusAccepter.SoundInfoCache.RestoreCache(/* … */);
+
+    B150:
+        System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B155;
+        _ = System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.Current;
+        if (x21 == 0) goto B77;
+        if ((w8 & (1UL << 0)) != 0) goto B148;
+        UnresolvedCall();
+        goto B148;
+
+    B154:
+        UnresolvedCall();
+        goto B149;
+
+    B155:
+        System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B156:
+        if (x0 == 0) goto B159;
+        System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Clear(/* … */);
+        if (x0 == 0) goto B159;
         Streaming.ThreadSafeCacheQueue<__Il2CppFullySharedGenericType>.RestoreCacheAll(/* … */);
         return;
 
-    B72:
+    B158:
         UnresolvedCall();
         goto B78;
 
@@ -834,20 +792,61 @@ class ReceiveStatusAccepter
 
     B78:
 
-    B79:
+    B159:
         UnresolvedCall();
         goto B91;
-        goto B95;
+        goto B179;
         goto B99;
-        goto B103;
-        goto B107;
-        goto B111;
+        goto B164;
+        goto B169;
+        goto B174;
         goto B91;
-        goto B95;
+        goto B179;
         goto B99;
-        goto B103;
-        goto B107;
-        goto B111;
+        goto B164;
+        goto B169;
+        goto B173;
+
+    B164:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B168;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x20 == 0) goto B35;
+        goto B178;
+
+    B168:
+        UnresolvedCall();
+        goto B115;
+
+    B169:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B172;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x8 == 0) goto B23;
+        UnresolvedCall();
+
+    B172:
+        UnresolvedCall();
+        goto B115;
+
+    B173:
+
+    B174:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B177;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x19 == 0) goto B126;
+        UnresolvedCall();
+
+    B177:
+        UnresolvedCall();
+        goto B115;
 
     B91:
         // cmp w1, #1
@@ -855,21 +854,23 @@ class ReceiveStatusAccepter
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B69;
-        goto B113;
+        if (x20 == 0) goto B156;
+
+    B178:
+        UnresolvedCall();
 
     B94:
         UnresolvedCall();
         goto B115;
 
-    B95:
+    B179:
         // cmp w1, #1
         if (ArmCondition.NE) goto B98;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B58;
-        goto B109;
+        if (x21 == 0) goto B145;
+        goto B113;
 
     B98:
         UnresolvedCall();
@@ -877,52 +878,11 @@ class ReceiveStatusAccepter
 
     B99:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B102;
-        UnresolvedCall();
-        UnresolvedCall();
-        System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B46;
-        goto B109;
-
-    B102:
-        UnresolvedCall();
-        goto B115;
-
-    B103:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B106;
-        UnresolvedCall();
-        UnresolvedCall();
-        System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B35;
-        goto B113;
-
-    B106:
-        UnresolvedCall();
-        goto B115;
-
-    B107:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B110;
-        UnresolvedCall();
-        UnresolvedCall();
-        System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B23;
-
-    B109:
-        UnresolvedCall();
-
-    B110:
-        UnresolvedCall();
-        goto B115;
-
-    B111:
-        // cmp w1, #1
         if (ArmCondition.NE) goto B114;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Queue.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B12;
+        if (x21 == 0) goto B69;
 
     B113:
         UnresolvedCall();
@@ -1092,34 +1052,22 @@ class ReceiveStatusAccepter
 
     B2:
         if (x0 == 0) goto B12;
-        goto B6;
-
-    B4:
-        if (w8 == 0) goto B11;
-        Streaming.StatusDataCache.RestoreCache(/* … */);
-        if (x0 == 0) goto B12;
 
     B6:
         _ = Streaming.ThreadSafeCacheQueue<__Il2CppFullySharedGenericType>.Count;
         // cmp w0, #0
-        if (ArmCondition.LE) goto B13;
+        if (ArmCondition.LE) goto B18;
         if (x0 == 0) goto B12;
         Streaming.ThreadSafeCacheQueue<__Il2CppFullySharedGenericType>.Dequeue(/* … */);
         Streaming.ReceiveStatusAccepter.RetrieveCache(/* … */);
-        if (x21 == 0) goto B12;
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-        goto B4;
-
-    B11:
-        UnresolvedCall();
+        if (x20 == 0) goto B12;
         Streaming.StatusDataCache.RestoreCache(/* … */);
         if (x0 != 0) goto B6;
 
     B12:
         UnresolvedCall();
 
-    B13:
+    B18:
         return;
     }
 
@@ -1175,10 +1123,10 @@ class ReceiveStatusAccepter
 
     B67:
         Streaming.ReceiveUtility.UpdateTimeStamp(/* … */);
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B73;
         UnresolvedCall();
 
-    B19:
+    B73:
         Streaming.StageStatusCache.GetCache(/* … */);
         if (x23 == 0) goto B64;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Enqueue(/* … */);
@@ -1240,10 +1188,10 @@ class ReceiveStatusAccepter
         goto B41;
 
     B45:
-        if (w8 != 0) goto B47;
+        if (w8 != 0) goto B74;
         UnresolvedCall();
 
-    B47:
+    B74:
         Streaming.CharacterStatusesCache.GetCache(/* … */);
         if (x23 == 0) goto B64;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Enqueue(/* … */);
@@ -1274,10 +1222,10 @@ class ReceiveStatusAccepter
         goto B70;
 
     B59:
-        if (w8 != 0) goto B61;
+        if (w8 != 0) goto B75;
         UnresolvedCall();
 
-    B61:
+    B75:
         Streaming.CharacterStatusesCache.GetCache(/* … */);
         if (x23 == 0) goto B64;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Enqueue(/* … */);
@@ -1442,23 +1390,17 @@ class ReceiveStatusAccepter
 
     B2:
         if (x8 == 0) goto B23;
-        if (w8 == 0) goto B24;
+        if (w8 == 0) goto B33;
         if (w8 != 0) goto B26;
         UnresolvedCall();
 
     B26:
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
         if (x0 == 0) goto B23;
-        goto B10;
-
-    B8:
-        if (w8 == 0) goto B22;
-        Streaming.CharacterStatusesCache.RestoreCache(/* … */);
-        if (x0 == 0) goto B23;
 
     B10:
         // cmp w8, #0
-        if (ArmCondition.LE) goto B24;
+        if (ArmCondition.LE) goto B33;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Peek(/* … */);
         if (x8 == 0) goto B23;
         // cmp w2, #1
@@ -1467,26 +1409,20 @@ class ReceiveStatusAccepter
         if (w8 == 0) goto B25;
         if (x8 == 0) goto B23;
         // cmp x20, x8
-        if (ArmCondition.LT) goto B24;
+        if (ArmCondition.LT) goto B33;
         Streaming.ReceiveStatusAccepter.UpdateCharacterStatus(/* … */);
 
     B18:
         if (x0 == 0) goto B23;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Dequeue(/* … */);
-        if (x22 == 0) goto B23;
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
-        goto B8;
-
-    B22:
-        UnresolvedCall();
+        if (x0 == 0) goto B23;
         Streaming.CharacterStatusesCache.RestoreCache(/* … */);
         if (x0 != 0) goto B10;
 
     B23:
         UnresolvedCall();
 
-    B24:
+    B33:
         return;
 
     B25:
@@ -1652,23 +1588,17 @@ class ReceiveStatusAccepter
 
     B2:
         if (x8 == 0) goto B23;
-        if (w8 == 0) goto B24;
+        if (w8 == 0) goto B33;
         if (w8 != 0) goto B26;
         UnresolvedCall();
 
     B26:
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
         if (x0 == 0) goto B23;
-        goto B10;
-
-    B8:
-        if (w8 == 0) goto B22;
-        Streaming.CharacterStatusesCache.RestoreCache(/* … */);
-        if (x0 == 0) goto B23;
 
     B10:
         // cmp w8, #0
-        if (ArmCondition.LE) goto B24;
+        if (ArmCondition.LE) goto B33;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Peek(/* … */);
         if (x8 == 0) goto B23;
         // cmp w2, #1
@@ -1677,26 +1607,20 @@ class ReceiveStatusAccepter
         if (w8 == 0) goto B25;
         if (x8 == 0) goto B23;
         // cmp x20, x8
-        if (ArmCondition.LT) goto B24;
+        if (ArmCondition.LT) goto B33;
         Streaming.ReceiveStatusAccepter.UpdateReservedCharacterStatus(/* … */);
 
     B18:
         if (x0 == 0) goto B23;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Dequeue(/* … */);
-        if (x22 == 0) goto B23;
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
-        goto B8;
-
-    B22:
-        UnresolvedCall();
+        if (x0 == 0) goto B23;
         Streaming.CharacterStatusesCache.RestoreCache(/* … */);
         if (x0 != 0) goto B10;
 
     B23:
         UnresolvedCall();
 
-    B24:
+    B33:
         return;
 
     B25:
@@ -1906,45 +1830,33 @@ class ReceiveStatusAccepter
 
     B2:
         if (x8 == 0) goto B19;
-        if (w8 == 0) goto B20;
+        if (w8 == 0) goto B26;
         if (w8 != 0) goto B21;
         UnresolvedCall();
 
     B21:
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
         if (x0 == 0) goto B19;
-        goto B10;
-
-    B8:
-        if (w8 == 0) goto B18;
-        Streaming.StageStatusCache.RestoreCache(/* … */);
-        if (x0 == 0) goto B19;
 
     B10:
         // cmp w8, #0
-        if (ArmCondition.LE) goto B20;
+        if (ArmCondition.LE) goto B26;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Peek(/* … */);
         if (x8 == 0) goto B19;
         if (x1 == 0) goto B19;
         // cmp x20, x8
-        if (ArmCondition.LT) goto B20;
+        if (ArmCondition.LT) goto B26;
         Streaming.ReceiveStatusAccepter.UpdateStageStatus(/* … */);
         if (x0 == 0) goto B19;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Dequeue(/* … */);
-        if (x22 == 0) goto B19;
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
-        goto B8;
-
-    B18:
-        UnresolvedCall();
+        if (x0 == 0) goto B19;
         Streaming.StageStatusCache.RestoreCache(/* … */);
         if (x0 != 0) goto B10;
 
     B19:
         UnresolvedCall();
 
-    B20:
+    B26:
         return;
     }
 

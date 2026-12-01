@@ -20,14 +20,20 @@ class MusicScoreFactory
         if (x0 == 0) goto B42;
         Live.MusicScore.ResetNote(/* … */);
         if (x8 == 0) goto B20;
-        if (x0 == 0) goto B20;
-        Live.MusicScore.ResetEvent(/* … */);
         if (x8 == 0) goto B20;
-        if (x8 == 0) goto B20;
-        if (w9 != 0) goto B40;
+        if (x9 == 0) goto B49;
+        // cmp w10, #1
+        if (ArmCondition.LT) goto B49;
+
+    B47:
+        if (x11 == 0) goto B20;
+        if (ArmCondition.NE) goto B47;
+
+    B49:
+        if (w8 != 0) goto B51;
         UnresolvedCall();
 
-    B40:
+    B51:
         MusicScoreMaker.Ingame.Models.MusicScoreMakerData.ReapplySetPairNotes(/* … */);
         if (x8 == 0) goto B20;
         return Result();
@@ -264,9 +270,8 @@ class MusicScoreFactory
         if (x23 == 0) goto B39;
         SUS.Converter.Convert(/* … */);
         if (x0 == 0) goto B22;
-        Live.MusicScore.ResetEvent(/* … */);
-        if (w8 != 0) goto B31;
-        goto B30;
+        if (x9 != 0) goto B42;
+        goto B46;
 
     B22:
         UnresolvedCall();
@@ -284,22 +289,37 @@ class MusicScoreFactory
         UnresolvedCall();
 
     B27:
-        if (w8 != 0) goto B29;
+        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B29:
+    B41:
         CP.LogUtility.LogError(/* … */);
-        Live.MusicScore.ResetEvent(/* … */);
-        if (w8 != 0) goto B31;
+        if (x9 == 0) goto B46;
 
-    B30:
+    B42:
+        // cmp w10, #1
+        if (ArmCondition.LT) goto B46;
+
+    B44:
+        if (x11 == 0) goto B39;
+        if (ArmCondition.NE) goto B44;
+
+    B46:
+        if (w8 == 0) goto B49;
+        if (w9 != 0) goto B51;
+        goto B50;
+
+    B49:
+        if (w9 != 0) goto B51;
+
+    B50:
         UnresolvedCall();
 
-    B31:
+    B51:
         MusicScoreMaker.Ingame.Models.MusicScoreMakerData.BuildMergedSkillFeverEvents(/* … */);
         if (x0 == 0) goto B34;
         if (x8 == 0) goto B34;
-        Live.MusicScore.AddEventArray(/* … */);
+        UnresolvedCall();
 
     B34:
         return;

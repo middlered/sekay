@@ -33,13 +33,12 @@ class UIPartsHonorSettingWord
 
     B8:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B13:
+    B15:
         UnresolvedCall();
-        CallConstructor<UIPartsHonorSettingWord.<LoadAsync>d__32>(/* … */);
-        if (x21 == 0) goto B12;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -71,18 +70,14 @@ class UIPartsHonorSettingWord
     private IEnumerator LoadAsync()
     {
         // Generated implementations: 7, 920 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<UIPartsHonorSettingWord.<LoadAsync>d__32>(/* … */);
-        if (x20 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     private void OnClickCell()
@@ -260,13 +255,12 @@ class UIPartsHonorSettingWord
 
     B8:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B22:
+    B24:
         UnresolvedCall();
-        CallConstructor<UIPartsHonorSettingWord.<LoadAsync>d__32>(/* … */);
-        if (x22 == 0) goto B18;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;

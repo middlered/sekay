@@ -98,10 +98,10 @@ class ReceiveSoundAccepter
 
     B9:
         Streaming.ReceiveUtility.UpdateTimeStamp(/* … */);
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B11:
+    B14:
         Streaming.SoundDataCache.GetCache(/* … */);
         if (x20 == 0) goto B13;
         Streaming.ThreadSafeCacheQueue<__Il2CppFullySharedGenericType>.Enqueue(/* … */);
@@ -671,37 +671,25 @@ class ReceiveSoundAccepter
         UnresolvedCall();
 
     B17:
-        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
         if (x0 == 0) goto B16;
         TailCall(Sekai.Streaming.ThreadSafeCacheQueue<__Il2CppFullySharedGenericType>.RestoreCacheAll);
 
-    B5:
-        goto B8;
-
-    B6:
-        if (w8 == 0) goto B14;
-        Streaming.SoundDataCache.RestoreCache(/* … */);
-        if ((w22 & (1UL << 0)) != 0) goto B15;
+    B20:
 
     B8:
         if (x0 == 0) goto B16;
         _ = Streaming.ThreadSafeCacheQueue<__Il2CppFullySharedGenericType>.Count;
         // cmp w0, #0
-        if (ArmCondition.LE) goto B15;
+        if (ArmCondition.LE) goto B23;
         if (x0 == 0) goto B16;
         Streaming.ThreadSafeCacheQueue<__Il2CppFullySharedGenericType>.Dequeue(/* … */);
-        if (x21 == 0) goto B16;
+        if (x20 == 0) goto B16;
         Streaming.ReceiveSoundAccepter.UpdateSound(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B6;
-        UnresolvedCall();
-        goto B6;
-
-    B14:
-        UnresolvedCall();
         Streaming.SoundDataCache.RestoreCache(/* … */);
-        if ((w22 & (1UL << 0)) == 0) goto B8;
+        if ((w21 & (1UL << 0)) == 0) goto B8;
 
-    B15:
+    B23:
         return;
 
     B16:

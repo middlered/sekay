@@ -322,7 +322,7 @@ class TimelineNode
     B6:
         if (x9 == 0) goto B80;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B121;
+        if (ArmCondition.LT) goto B133;
 
     B105:
         Core.MVDataLoader.LoadTimelineAsset(/* … */);
@@ -341,8 +341,7 @@ class TimelineNode
         if (x0 == 0) goto B94;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         UnresolvedCall();
-        if (x0 == 0) goto B94;
-        Live.LiveEffectTimelineManager.Setup(/* … */);
+        if (x8 == 0) goto B94;
 
     B108:
         if (x25 == 0) goto B94;
@@ -459,7 +458,7 @@ class TimelineNode
         if (x24 != 0) goto B96;
         // cmp w26, w8
         if (ArmCondition.LT) goto B105;
-        goto B121;
+        goto B133;
 
     B68:
         UnresolvedCall();
@@ -488,27 +487,32 @@ class TimelineNode
         // cmp w8, #1
         if (ArmCondition.GE) goto B94;
 
-    B121:
+    B133:
         UnresolvedCall();
-        CallConstructor<Live.Model.MusicVideoTimelineModel>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B124;
-        if ((w8 & (1UL << 0)) != 0) goto B84;
+        if ((w8 & (1UL << 0)) != 0) goto B134;
         UnresolvedCall();
 
-    B84:
-        if (x0 == 0) goto B94;
-        Live.Model.MusicVideoModel.RegisterCutInTimelineModel(/* … */);
-        goto B104;
+    B134:
+        if (x8 == 0) goto B94;
+        if (x19 == 0) goto B94;
+        UnresolvedCall();
+        if (x0 == 0) goto B142;
+        // cmp w21, w8
+        if (ArmCondition.HS) goto B95;
+        goto B141;
 
     B124:
-        if ((w8 & (1UL << 0)) != 0) goto B125;
+        if ((w8 & (1UL << 0)) != 0) goto B139;
         UnresolvedCall();
 
-    B125:
-        if (x0 == 0) goto B94;
-        Live.Model.MusicVideoModel.RegisterMainTimelineModel(/* … */);
+    B139:
+        if (x8 == 0) goto B94;
 
-    B104:
+    B141:
+        UnresolvedCall();
         return;
 
     B94:
@@ -518,6 +522,10 @@ class TimelineNode
         UnresolvedCall();
 
     B96:
+        UnresolvedCall();
+
+    B142:
+        UnresolvedCall();
         UnresolvedCall();
 
     B127:
@@ -772,8 +780,12 @@ class TimelineNode
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B7;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B7;
-        TailCall(Sekai.Live.LiveEffectTimelineManager.SetTimelineActive);
+        if (x8 == 0) goto B7;
+        if (w19 == 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B16;
+
+    B16:
+        return;
 
     B7:
         UnresolvedCall();

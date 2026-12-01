@@ -671,8 +671,7 @@ class SekaiManaTrack
 
     public void RequestSeekReset()
     {
-        if (x0 == 0) goto B2;
-        TailCall(Sekai.LivePerformance.SekaiManaMixerBehaviour.RequestSeekReset);
+        if (x8 == 0) goto B2;
 
     B2:
         return;

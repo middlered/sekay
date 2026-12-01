@@ -42,47 +42,59 @@ class Background3DPlayer
     {
         // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
+        if (w8 == 0) goto B32;
 
-    B2:
-        if (x21 == 0) goto B7;
+    B30:
+        if (x1 == 0) goto B7;
 
-    B25:
+    B31:
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B27;
-
-    B26:
-        Live.TimelineNode.OnMusicStart(/* … */);
-
-    B27:
-        if (x0 == 0) goto B17;
-        TailCall(Sekai.Live.CharacterNode.OnMusicStart);
+        if (x8 != 0) goto B34;
+        goto B27;
 
     B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B30;
 
-    B6:
+    B32:
         UnresolvedCall();
-        if (x21 != 0) goto B25;
+        if (x1 != 0) goto B31;
 
     B7:
-        if (w9 != 0) goto B29;
+        if (w9 != 0) goto B33;
         UnresolvedCall();
 
-    B29:
+    B33:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B26;
-        goto B27;
+        if (x8 == 0) goto B27;
+
+    B34:
+        if (x21 == 0) goto B39;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B27;
+
+    B37:
+        if (x20 == 0) goto B39;
+        UnityEngine.Playables.PlayableDirector.set_time(/* … */);
+        UnityEngine.Playables.PlayableDirector.Play(/* … */);
+        // cmp x22, x8
+        if (ArmCondition.LT) goto B37;
+
+    B27:
+        if (x0 == 0) goto B17;
+        TailCall(Sekai.Live.CharacterNode.OnMusicStart);
 
     B17:
         return;
+
+    B39:
+        UnresolvedCall();
     }
 
     public void OnLoad(RuntimeMusicVideoData runtimeMvData, MusicVideoData parentMvData)
@@ -192,28 +204,52 @@ class Background3DPlayer
 
     public void Pause(float time)
     {
-        if (x0 == 0) goto B18;
-        Live.TimelineNode.OnPause(/* … */);
+        if (x8 == 0) goto B18;
+        if (x21 == 0) goto B29;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B18;
+
+    B25:
+        if (x20 == 0) goto B29;
+        UnityEngine.Playables.PlayableDirector.Pause(/* … */);
+        UnityEngine.Playables.PlayableDirector.set_time(/* … */);
+        // cmp x22, x8
+        if (ArmCondition.LT) goto B25;
 
     B18:
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B28;
         TailCall(Sekai.Live.CharacterNode.OnPause);
 
-    B20:
+    B28:
         return;
+
+    B29:
+        UnresolvedCall();
     }
 
     public void Resume(float time)
     {
-        if (x0 == 0) goto B18;
-        Live.TimelineNode.OnResume(/* … */);
+        if (x8 == 0) goto B18;
+        if (x21 == 0) goto B29;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B18;
+
+    B25:
+        if (x20 == 0) goto B29;
+        UnityEngine.Playables.PlayableDirector.Resume(/* … */);
+        UnityEngine.Playables.PlayableDirector.set_time(/* … */);
+        // cmp x22, x8
+        if (ArmCondition.LT) goto B25;
 
     B18:
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B28;
         TailCall(Sekai.Live.CharacterNode.OnResume);
 
-    B20:
+    B28:
         return;
+
+    B29:
+        UnresolvedCall();
     }
 
     public void Retry()
@@ -267,20 +303,29 @@ class Background3DPlayer
 
     B11:
         if (x8 == 0) goto B14;
-        if (w8 == 0) goto B29;
+        if (w8 == 0) goto B31;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B32;
+
+    B14:
+        return;
+
+    B31:
+        UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B14;
 
-    B27:
+    B32:
+        if (x20 == 0) goto B24;
         if (x0 == 0) goto B24;
-        TailCall(Sekai.Live.TimelineNode.OnSetNodeActive);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B24;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x8 == 0) goto B24;
+        if (w19 == 0) goto B38;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
 
-    B29:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B27;
-
-    B14:
+    B38:
         return;
 
     B24:
@@ -306,16 +351,21 @@ class Background3DPlayer
     B2:
         if (w21 == 0) goto B63;
         UnresolvedCall();
-        if (w8 != 0) goto B64;
+        if (w8 != 0) goto B71;
         UnresolvedCall();
 
-    B64:
+    B71:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B65;
+        if (w0 == 0) goto B72;
 
-    B65:
+    B72:
         UnresolvedCall();
-        CallConstructor<Live.TimelineNode>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B74;
+        UnresolvedCall();
+
+    B74:
+        UnresolvedCall();
+        CallConstructor<NodeBase>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Live.CameraNode>(/* … */);

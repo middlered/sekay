@@ -5,12 +5,12 @@ class EventRankingRewardConditionService
 {
     public EventRankingRewardConditionService()
     {
-        TailCall(Sekai.Service.ServiceBase..ctor);
+        TailCall(System.Object..ctor);
     }
 
     public UniTask<UserEventRankingRewardConditionResponse> Execute(int eventId, CancellationToken ct)
     {
-        // Async MoveNext: 1528 bytes, 78 blocks, 27 conditional branches.
+        // Async MoveNext: 1524 bytes, 78 blocks, 27 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -22,7 +22,7 @@ class EventRankingRewardConditionService
         // Async call: Sekai.UserInformationModel.get_UserId x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 4, 1652 bytes total.
+        // Generated implementations: 4, 1648 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

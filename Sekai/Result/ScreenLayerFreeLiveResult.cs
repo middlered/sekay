@@ -63,7 +63,7 @@ class ScreenLayerFreeLiveResult
 
     private UniTaskVoid OnAllStateEnd()
     {
-        // Async MoveNext: 1096 bytes, 65 blocks, 24 conditional branches.
+        // Async MoveNext: 1100 bytes, 65 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.AutoLiveUtility.CheckAndNextLive x1
         // Async call: Sekai.AutoLiveUtility.IsRunningConsecutiveAutoLive x1
@@ -72,7 +72,7 @@ class ScreenLayerFreeLiveResult
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1108 bytes total.
+        // Generated implementations: 2, 1112 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -85,22 +85,22 @@ class ScreenLayerFreeLiveResult
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 3012 bytes, 226 blocks, 69 conditional branches.
+        // Async MoveNext: 2988 bytes, 224 blocks, 68 conditional branches.
         // Async call: CP.API.APIUtility.SetErrorHandlingMessageChangeHandler x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x17
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
         // Async call: Sekai.APICoreParam.ApiErrorHandlingMessageChangeHandler..ctor x2
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x2
         // Async call: Sekai.APIExecutor.get_Instance x2
-        // Async call: Sekai.EventBreakTimeController.Initialize x1
         // Async call: Sekai.Extensions.MusicCategoryExtensions.GetCategoryName x2
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreReviewButton.SetActive x1
         // Async call: Sekai.MusicUtility.GetUserMusicResult x2
         // Async call: Sekai.PreliminaryTournamentUtility.GetPreliminaryTournamentResult x1
         // Async call: Sekai.PutPreliminaryTournamentLiveClearAPI..ctor x1
         // Async call: Sekai.PutUserLiveClearAPI..ctor x1
+        // Async call: Sekai.Result.ScreenLayerFreeLiveResult.<>n__0 x1
+        // Async call: Sekai.Result.ScreenLayerFreeLiveResult.SetupEventBreakTimeGauge x1
         // Async call: Sekai.ResultUtility.GetUnreadPlayedCutInVoiceGroupIds x1
-        // Async call: Sekai.ScreenLayerLiveResultBase.OnBoot x1
         // Async call: Sekai.UserLiveCharacterArchiveVoiceModel..ctor x1
         // Async call: Sekai.UserLiveClearRequest..ctor x1
         // Async call: Sekai.UserPreliminaryTournamentLiveClearRequest..ctor x1
@@ -109,7 +109,7 @@ class ScreenLayerFreeLiveResult
         // Async call: UnityEngine.Events.UnityAction..ctor x2
         // Async call: UnityEngine.Events.UnityEvent.AddListener x2
         // Async call: UnityEngine.Events.UnityEventBase.RemoveAllListeners x2
-        // Generated implementations: 3, 3072 bytes total.
+        // Generated implementations: 3, 3048 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B80;
         UnresolvedCall();
 

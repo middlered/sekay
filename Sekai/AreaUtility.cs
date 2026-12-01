@@ -330,7 +330,7 @@ class AreaUtility
 
     private static List<MasterArea> GetAvailableAreaOf(string areaType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -347,9 +347,9 @@ class AreaUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B34:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AreaUtility.<>c__DisplayClass2_0>(/* … */);
         if (x20 == 0) goto B32;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -438,7 +438,7 @@ class AreaUtility
 
     public static List<MasterArea> GetAvailableAreaOf(string areaType, AreaTimeType areaTimeType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -446,9 +446,9 @@ class AreaUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AreaUtility.<>c__DisplayClass3_0>(/* … */);
         if (x21 == 0) goto B8;
         if (w8 != 0) goto B7;
         UnresolvedCall();
@@ -477,7 +477,7 @@ class AreaUtility
     public static List<MasterArea> GetGroupAreas(int areaId)
     {
         // Generated implementations: 1, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -485,9 +485,9 @@ class AreaUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AreaUtility.<>c__DisplayClass14_0>(/* … */);
         if (x19 == 0) goto B7;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B7;
@@ -628,8 +628,8 @@ class AreaUtility
 
     public static bool IsExistAvailableGroupArea(int areaGroupId, AreaTimeType areaTimeType)
     {
-        // Generated implementations: 2, 180 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 160 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -638,9 +638,9 @@ class AreaUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AreaUtility.<>c__DisplayClass13_0>(/* … */);
         if (x19 == 0) goto B5;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B5;
@@ -661,7 +661,7 @@ class AreaUtility
     public static bool IsExistGroupArea(int areaGroupId)
     {
         // Generated implementations: 3, 164 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -675,9 +675,9 @@ class AreaUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AreaUtility.<>c__DisplayClass12_0>(/* … */);
         if (x19 == 0) goto B18;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B18;

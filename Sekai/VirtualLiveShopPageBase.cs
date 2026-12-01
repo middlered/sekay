@@ -235,7 +235,7 @@ class VirtualLiveShopPageBase
 
     private void OnClickCell(VirtualLiveShopCell cell)
     {
-        // Generated implementations: 1, 132 bytes total.
+        // Generated implementations: 1, 136 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -266,7 +266,7 @@ class VirtualLiveShopPageBase
         if (x23 == 0) goto B17;
 
     B14:
-        if (x22 != 0) goto B26;
+        if (x22 != 0) goto B27;
         goto B23;
 
     B16:
@@ -283,9 +283,10 @@ class VirtualLiveShopPageBase
         UnresolvedCall();
         if (x22 == 0) goto B23;
 
-    B26:
+    B27:
         UI.ListView.OnExcuteAllCell(/* … */);
-        VirtualLiveShopCell.set_IsSelected(/* … */);
+        if (x0 == 0) goto B23;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B23;
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 

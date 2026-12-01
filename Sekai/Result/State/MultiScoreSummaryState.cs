@@ -5,8 +5,7 @@ class MultiScoreSummaryState
 {
     public MultiScoreSummaryState(ScreenLayerMultiLiveResult result)
     {
-        CallConstructor<System.Object>(/* … */);
-        TailCall(Unresolved);
+        TailCall(Sekai.Result.State.MultiResultBaseState..ctor);
     }
 
     public override void OnEnter()
@@ -52,8 +51,7 @@ class MultiScoreSummaryState
         if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;
         Result.MultiLiveScoreSummary.PlayEndAnimation(/* … */);
-        CallIndirect(x9);
-        TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
+        TailCall(Sekai.Result.State.MultiResultBaseState.OnExit);
 
     B9:
         UnresolvedCall();
@@ -61,10 +59,11 @@ class MultiScoreSummaryState
 
     protected override UniTaskVoid OnFinishStartAnimationAsync()
     {
-        // Async MoveNext: 404 bytes, 16 blocks, 5 conditional branches.
+        // Async MoveNext: 300 bytes, 14 blocks, 4 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
+        // Async call: Sekai.Result.State.MultiResultBaseState.OnFinishStartAnimationAsync x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveOverlayButton x1
-        // Generated implementations: 2, 416 bytes total.
+        // Generated implementations: 2, 312 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

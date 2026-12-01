@@ -73,15 +73,15 @@ class ArchiveVirtualLiveRunner
 
     public UniTask Setup(MasterVirtualLive master, VirtualLvePlayMode playMode, Object commandObj)
     {
-        // Async MoveNext: 1392 bytes, 90 blocks, 35 conditional branches.
+        // Async MoveNext: 1624 bytes, 94 blocks, 37 conditional branches.
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.ReleaseNetworkIndicatorScreen x1
         // Async call: Sekai.ScreenManager.ShowNetworkIndicatorScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x4
-        // Async call: Sekai.VirtualLive.VirtualLiveAssetLoader..ctor x1
-        // Async call: Sekai.VirtualLive.VirtualLiveAssetLoader.SetupBootData x1
-        // Generated implementations: 2, 1404 bytes total.
+        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
+        // Generated implementations: 2, 1636 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -139,7 +139,7 @@ class ArchiveVirtualLiveRunner
     B4:
         if (x19 == 0) goto B10;
 
-    B11:
+    B12:
         VirtualLive.VirtualLiveAssetLoader.Download(/* … */);
         TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
 
@@ -155,7 +155,7 @@ class ArchiveVirtualLiveRunner
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
-        if (x19 != 0) goto B11;
+        if (x19 != 0) goto B12;
 
     B10:
         UnresolvedCall();

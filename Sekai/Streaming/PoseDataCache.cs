@@ -18,10 +18,10 @@ class PoseDataCache
 
     public PoseDataCache()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<Streaming.PoseData>(/* … */);
         UnresolvedCall();

@@ -52,7 +52,7 @@ class EventResultScoreBonusCalculator
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B35;
         UnresolvedCall();
-        CallConstructor<EventLiveResult.EventResultScoreBonusCalculator.<>c__DisplayClass2_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B75;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
@@ -203,7 +203,7 @@ class EventResultScoreBonusCalculator
     public float CalcShuffleUnitBonusRate(IEnumerable<MasterCard> masterCards)
     {
         // Generated implementations: 1, 104 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B77;
+        if ((w8 & (1UL << 0)) != 0) goto B78;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -221,9 +221,9 @@ class EventResultScoreBonusCalculator
         UnresolvedCall();
         UnresolvedCall();
 
-    B77:
+    B78:
         UnresolvedCall();
-        CallConstructor<EventLiveResult.EventResultScoreBonusCalculator.<>c__DisplayClass4_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B57;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B63;

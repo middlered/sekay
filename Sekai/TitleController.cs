@@ -3,6 +3,18 @@ namespace Sekai;
 
 class TitleController
 {
+    static TitleController()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     public TitleController()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -69,13 +81,19 @@ class TitleController
 
     private static void Authentication()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B8:
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        TitleController.RegisterCaptchaHooks(/* … */);
         TitleController.ShowWaitingDialog(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
@@ -140,6 +158,40 @@ class TitleController
         TailCall(Sekai.SoundUtility.SetupGlobalSeSettings);
 
     B25:
+        UnresolvedCall();
+    }
+
+    private static void CancelWaitAdjust()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B7;
+        if (w8 == 0) goto B8;
+
+    B2:
+        if (x8 == 0) goto B9;
+
+    B3:
+        if (w9 != 0) goto B5;
+        UnresolvedCall();
+        if (x8 == 0) goto B10;
+
+    B5:
+        System.Threading.CancellationTokenSource.Cancel(/* … */);
+        if (x0 == 0) goto B10;
+        System.Threading.CancellationTokenSource.Dispose(/* … */);
+        TailCall(Unresolved);
+
+    B7:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B8:
+        UnresolvedCall();
+        if (x8 != 0) goto B3;
+
+    B9:
+        return;
+
+    B10:
         UnresolvedCall();
     }
 
@@ -351,18 +403,25 @@ class TitleController
 
     private static void CloseWaitingDialog()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
+        if (w8 == 0) goto B13;
+
+    B11:
         if (w8 == 0) goto B5;
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B14;
 
     B3:
         return;
 
-    B4:
+    B12:
         UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B11;
+
+    B13:
         UnresolvedCall();
         if (w8 != 0) goto B2;
 
@@ -371,12 +430,56 @@ class TitleController
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
 
-    B6:
+    B14:
+        if (w8 != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
         if (x0 == 0) goto B8;
         TailJumpIndirect(x2);
 
     B8:
         UnresolvedCall();
+    }
+
+    private static void DiscardWaitingDialog()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if (w8 == 0) goto B6;
+
+    B2:
+        TitleController.IsWaitingDialogAlive(/* … */);
+        if (w0 != 0) goto B7;
+
+    B3:
+        if (w8 == 0) goto B11;
+
+    B4:
+        TailCall(Unresolved);
+
+    B5:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B6:
+        UnresolvedCall();
+        TitleController.IsWaitingDialogAlive(/* … */);
+        if (w0 == 0) goto B3;
+
+    B7:
+        if (w8 == 0) goto B10;
+        TitleController.CloseWaitingDialog(/* … */);
+        if (w8 != 0) goto B4;
+        goto B11;
+
+    B10:
+        UnresolvedCall();
+        TitleController.CloseWaitingDialog(/* … */);
+        if (w8 != 0) goto B4;
+
+    B11:
+        UnresolvedCall();
+        TailCall(Unresolved);
     }
 
     private static void ExecuteTopicAPI(MasterTopic topic)
@@ -400,11 +503,16 @@ class TitleController
 
     protected override void ExitScene()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B17:
+    B19:
         SceneEntryPoint.ExitScene(/* … */);
+        if (w8 != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
+        TitleController.CancelWaitAdjust(/* … */);
         UnresolvedCall();
         TitleController.Unload(/* … */);
         if (x0 == 0) goto B6;
@@ -449,6 +557,111 @@ class TitleController
 
     B16:
         UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    private static Tweener FadeBgmVolume(float volume)
+    {
+        // Generated implementations: 2, 200 bytes total.
+        if ((w8 & (1UL << 0)) == 0) goto B7;
+        if (w8 == 0) goto B8;
+
+    B2:
+        if (x19 == 0) goto B9;
+
+    B3:
+        if (w8 == 0) goto B12;
+
+    B4:
+        if (x20 == 0) goto B13;
+
+    B5:
+        if (w8 == 0) goto B16;
+
+    B6:
+        DG.Tweening.DOTween.To(/* … */);
+        TailCall(DG.Tweening.TweenSettingsExtensions.SetUpdate<object>);
+
+    B7:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B8:
+        UnresolvedCall();
+        if (x19 != 0) goto B3;
+
+    B9:
+        if (w9 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        UnresolvedCall();
+        CallConstructor<DG.Tweening.Core.DOGetter<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (w8 != 0) goto B4;
+
+    B12:
+        UnresolvedCall();
+        if (x20 != 0) goto B5;
+
+    B13:
+        if (w9 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        UnresolvedCall();
+        CallConstructor<DG.Tweening.Core.DOSetter<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (w8 != 0) goto B6;
+
+    B16:
+        UnresolvedCall();
+        goto B6;
+    }
+
+    private static void FadeOutBgmForCaptcha()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
+        if (w0 == 0) goto B14;
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        Extensions.DoTweenExtention.SafeKill(/* … */);
+        // fcmp s0, #0.0
+        if (ArmCondition.PL) goto B11;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B15;
+        if (x8 == 0) goto B15;
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+
+    B11:
+        if (w8 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        TitleController.FadeBgmVolume(/* … */);
+        TailCall(Unresolved);
+
+    B14:
+        return;
+
+    B15:
         UnresolvedCall();
     }
 
@@ -509,6 +722,51 @@ class TitleController
         UnresolvedCall();
 
     B19:
+        UnresolvedCall();
+    }
+
+    private static bool IsWaitingDialogAlive()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        CP.GameObjectUtility.IsNull<object>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return Result();
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        CP.GameObjectUtility.IsNull<object>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        if (x8 == 0) goto B14;
+        // cmp w9, #4
+        if (ArmCondition.NE) goto B11;
+        return Result();
+
+    B11:
+        if (w9 != 0) goto B13;
+        UnresolvedCall();
+        if (x8 == 0) goto B14;
+
+    B13:
+        // cmp w8, #5
+        return Result();
+
+    B14:
         UnresolvedCall();
     }
 
@@ -666,14 +924,18 @@ class TitleController
 
     public static void Login(Action<bool> onFinished)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B10:
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
@@ -695,7 +957,10 @@ class TitleController
 
     private static void LoginErrorProcess()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
+        if (w8 == 0) goto B11;
+
+    B1:
         TitleController.CloseWaitingDialog(/* … */);
         if (w8 == 0) goto B5;
 
@@ -705,8 +970,13 @@ class TitleController
         if (x19 != 0) goto B6;
         goto B8;
 
-    B4:
+    B10:
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B1;
+
+    B11:
         UnresolvedCall();
         TitleController.CloseWaitingDialog(/* … */);
         if (w8 != 0) goto B2;
@@ -743,6 +1013,141 @@ class TitleController
         TailCall(Sekai.SoundManager.Resume);
 
     B7:
+        UnresolvedCall();
+    }
+
+    private static void OnCaptchaBegin()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        TitleController.FadeOutBgmForCaptcha(/* … */);
+        CP.GameObjectUtility.IsNull<object>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B5:
+        return;
+
+    B6:
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        if (x8 == 0) goto B16;
+        // cmp w9, #3
+        if (ArmCondition.EQ) goto B13;
+        if (w9 != 0) goto B12;
+        UnresolvedCall();
+        if (x8 == 0) goto B16;
+
+    B12:
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B5;
+
+    B13:
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        TitleController.CloseWaitingDialog(/* … */);
+        TailCall(Unresolved);
+
+    B16:
+        UnresolvedCall();
+    }
+
+    private static void OnCaptchaEnd(bool resend)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B6;
+        if (w8 == 0) goto B7;
+
+    B2:
+        TitleController.RestoreBgmAfterCaptcha(/* … */);
+        if ((w19 & (1UL << 0)) == 0) goto B8;
+
+    B3:
+        if (w8 == 0) goto B10;
+        // cmp w9, #1
+        if (ArmCondition.EQ) goto B11;
+        goto B27;
+
+    B6:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B7:
+        UnresolvedCall();
+        TitleController.RestoreBgmAfterCaptcha(/* … */);
+        if ((w19 & (1UL << 0)) != 0) goto B3;
+
+    B8:
+        if (w8 == 0) goto B20;
+        TailCall(Sekai.TitleController.DiscardWaitingDialog);
+
+    B10:
+        UnresolvedCall();
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B27;
+
+    B11:
+        if (w9 == 0) goto B21;
+        TitleController.IsWaitingDialogAlive(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B22;
+
+    B13:
+        if (w8 == 0) goto B25;
+
+    B14:
+        if (w8 == 0) goto B26;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B27;
+
+    B16:
+        if (w8 != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        if (x0 == 0) goto B28;
+        TailCall(Sekai.StartAppWaitingDialog.Show);
+
+    B20:
+        UnresolvedCall();
+        TailCall(Sekai.TitleController.DiscardWaitingDialog);
+
+    B21:
+        UnresolvedCall();
+        TitleController.IsWaitingDialogAlive(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B13;
+
+    B22:
+        if (w8 != 0) goto B24;
+        UnresolvedCall();
+
+    B24:
+        UnresolvedCall();
+        TitleController.ShowWaitingDialog(/* … */);
+        if (w8 != 0) goto B14;
+
+    B25:
+        UnresolvedCall();
+        goto B14;
+
+    B26:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B16;
+
+    B27:
+        return;
+
+    B28:
         UnresolvedCall();
     }
 
@@ -967,43 +1372,63 @@ class TitleController
         UnresolvedCall();
 
     B2:
-        if (w19 == 0) goto B8;
+        if (w19 == 0) goto B19;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B23;
         UserAccountManager.Load(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B23;
         UserAccountManager.Logout(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B23;
         _ = UserAccountManager.Exists;
-        if (w0 == 0) goto B12;
-        TailCall(Sekai.TitleController.Authentication);
+        if (w8 == 0) goto B20;
+        if (w9 != 0) goto B16;
+        UnresolvedCall();
 
-    B8:
+    B16:
+        TitleController.ShowWaitingDialog(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+
+    B19:
         return;
 
-    B12:
-        TitleController.ShowWaitingDialog(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
+    B20:
+        if (w9 != 0) goto B22;
         UnresolvedCall();
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B11;
-        TailCall(Sekai.UserAccountManager.RegisterUser);
 
-    B11:
+    B22:
+        TitleController.ShowWaitingDialog(/* … */);
+        TailCall(Sekai.TitleController.StartRegisterUser);
+
+    B23:
         UnresolvedCall();
     }
 
     private static void OnFinishAuthentication(bool isSuccess, bool needRuleAccept, string removeAssetVersion, UserBanInfo userBanInfo, string[] suiteMasterSplitPath)
     {
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+
+    B3:
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
         TitleController.OnFinishAuthenticationAsync(/* … */);
         TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
     }
 
     private static UniTask OnFinishAuthenticationAsync(bool isSuccess, bool needRuleAccept, string removeAssetVersion, UserBanInfo userBanInfo, string[] suiteMasterSplitPath)
     {
-        // Async MoveNext: 3004 bytes, 147 blocks, 49 conditional branches.
+        // Async MoveNext: 3100 bytes, 158 blocks, 54 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: CP.SystemUtility.DelayCall x1
         // Async call: Sekai.EnvironmentConfig.get_VersionData x1
@@ -1024,7 +1449,7 @@ class TitleController
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 3084 bytes total.
+        // Generated implementations: 3, 3252 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1043,14 +1468,20 @@ class TitleController
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
-        if (w19 == 0) goto B4;
+        if (w19 == 0) goto B6;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         TailCall(CP.API.APIUtility.ExecuteAppInfoAPI);
 
-    B4:
+    B6:
+        if (w8 == 0) goto B7;
+        TailCall(Sekai.TitleController.LoginErrorProcess);
+
+    B7:
+        UnresolvedCall();
         TailCall(Sekai.TitleController.LoginErrorProcess);
     }
 
@@ -1063,9 +1494,10 @@ class TitleController
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
-        if (w19 == 0) goto B7;
+        if (w19 == 0) goto B22;
         if (w8 == 0) goto B8;
         WordingManager.AddMasterWording(/* … */);
         if (w8 == 0) goto B9;
@@ -1075,7 +1507,8 @@ class TitleController
         if (x0 != 0) goto B10;
         goto B16;
 
-    B7:
+    B22:
+        if (w8 == 0) goto B23;
         TailCall(Sekai.TitleController.LoginErrorProcess);
 
     B8:
@@ -1111,6 +1544,10 @@ class TitleController
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
+    B23:
+        UnresolvedCall();
+        TailCall(Sekai.TitleController.LoginErrorProcess);
+
     B16:
         UnresolvedCall();
     }
@@ -1121,33 +1558,53 @@ class TitleController
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
-        if (w20 == 0) goto B4;
+        if (w20 == 0) goto B6;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         TailCall(CP.API.APIUtility.ExecuteAppInfoAPI);
 
-    B4:
+    B6:
+        if (w8 == 0) goto B7;
+        TailCall(Sekai.TitleController.LoginErrorProcess);
+
+    B7:
+        UnresolvedCall();
         TailCall(Sekai.TitleController.LoginErrorProcess);
     }
 
     private static void OnFinishRegisterUser(bool isSucccess)
     {
-        // Generated implementations: 1, 144 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 236 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w19 == 0) goto B5;
+    B17:
+        if (w19 == 0) goto B23;
         AppLovinManager.IsSDKInitialized(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-        TailCall(Sekai.TitleController.Authentication);
+        if (w8 != 0) goto B20;
+        UnresolvedCall();
 
-    B5:
+    B20:
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        return;
+
+    B23:
+        if (w8 == 0) goto B26;
         TailCall(Sekai.TitleController.LoginErrorProcess);
 
     B6:
@@ -1158,8 +1615,12 @@ class TitleController
     B8:
         if (x19 == 0) goto B14;
 
-    B9:
+    B25:
         TailCall(AppLovinManager.StartSDKInitialize);
+
+    B26:
+        UnresolvedCall();
+        TailCall(Sekai.TitleController.LoginErrorProcess);
 
     B10:
         UnresolvedCall();
@@ -1173,7 +1634,7 @@ class TitleController
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
-        if (x19 != 0) goto B9;
+        if (x19 != 0) goto B25;
 
     B14:
         UnresolvedCall();
@@ -1181,18 +1642,32 @@ class TitleController
 
     private static void OnFinishSuiteUser(APICore<EmptyRequest, SuiteUser> apiCore)
     {
-        if (x0 == 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        if (x19 == 0) goto B7;
         // cmp w8, #0x12
         if (ArmCondition.NE) goto B3;
+        if (w8 == 0) goto B16;
         TailCall(Sekai.TitleController.PostProcessLogin);
 
     B3:
         if (x8 == 0) goto B7;
         // cmp w8, #0x16
-        if (ArmCondition.NE) goto B6;
+        if (ArmCondition.NE) goto B14;
         return;
 
-    B6:
+    B14:
+        if (w8 == 0) goto B17;
+        TailCall(Sekai.TitleController.LoginErrorProcess);
+
+    B16:
+        UnresolvedCall();
+        TailCall(Sekai.TitleController.PostProcessLogin);
+
+    B17:
+        UnresolvedCall();
         TailCall(Sekai.TitleController.LoginErrorProcess);
 
     B7:
@@ -1210,11 +1685,12 @@ class TitleController
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x19 == 0) goto B9;
         // cmp w8, #0x12
-        if (ArmCondition.NE) goto B8;
+        if (ArmCondition.NE) goto B16;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         UnresolvedCall();
@@ -1223,6 +1699,10 @@ class TitleController
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;
         UserDataManager.ResetParameter(/* … */);
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
         TitleController.ShowWaitingDialog(/* … */);
         UnresolvedCall();
         CallConstructor<GetSuiteUserAPI>(/* … */);
@@ -1233,7 +1713,12 @@ class TitleController
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         return;
 
-    B8:
+    B16:
+        if (w8 == 0) goto B17;
+        TailCall(Sekai.TitleController.LoginErrorProcess);
+
+    B17:
+        UnresolvedCall();
         TailCall(Sekai.TitleController.LoginErrorProcess);
 
     B9:
@@ -1242,11 +1727,38 @@ class TitleController
 
     private void OnFinishTitleCall()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
+        if (w8 == 0) goto B5;
         return;
+
+    B5:
+        UnresolvedCall();
+        return;
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B12;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w0 == 0) goto B11;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        TailCall(CP.LogUtility.LogException);
+
+    B11:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B12:
+        UnresolvedCall();
+        UnresolvedCall();
     }
 
     private UniTask OnFinishedLogin(bool isSucccess)
@@ -1374,37 +1886,46 @@ class TitleController
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B18;
         Purchase.PurchaseManager.Initialize(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        if (w8 != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
         TitleController.CloseWaitingDialog(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B18;
         if (x8 == 0) goto B8;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B11;
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B18;
         _ = UserTutorial.TutorialStatus;
-        goto B9;
+        goto B15;
 
     B8:
 
-    B9:
+    B15:
         TutorialManager.Initialize(/* … */);
+        if (w8 != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
         TitleController.RefeshUnreadTopic(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B18;
         UserAccountManager.LoginCompleted(/* … */);
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
         return;
 
-    B11:
+    B18:
         UnresolvedCall();
     }
 
     private static void RefeshUnreadTopic()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1454,15 +1975,19 @@ class TitleController
     B17:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B31;
-        if (x19 != 0) goto B21;
+        if (x19 != 0) goto B43;
         goto B32;
 
     B20:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B31;
 
-    B21:
+    B43:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+        goto B22;
+
+    B44:
+        TitleController.ExecuteTopicAPI(/* … */);
 
     B22:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
@@ -1470,19 +1995,20 @@ class TitleController
         if ((w9 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B27;
-        goto B28;
+        goto B45;
 
     B41:
-        if ((w9 & (1UL << 0)) != 0) goto B28;
+        if ((w9 & (1UL << 0)) != 0) goto B45;
 
     B27:
         UnresolvedCall();
 
-    B28:
+    B45:
         UnresolvedCall();
         UnresolvedCall();
-        TitleController.ExecuteTopicAPI(/* … */);
-        goto B22;
+        if (w8 != 0) goto B44;
+        UnresolvedCall();
+        goto B44;
 
     B29:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
@@ -1514,6 +2040,33 @@ class TitleController
         UnresolvedCall();
     }
 
+    private static void RegisterCaptchaHooks()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        TailCall(Unresolved);
+    }
+
     private IEnumerator RemoveUnnecessaryAssetBundles(string removeAssetVersion)
     {
         // Generated implementations: 6, 412 bytes total.
@@ -1525,6 +2078,52 @@ class TitleController
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
+    }
+
+    private static void RestoreBgmAfterCaptcha()
+    {
+        // Generated implementations: 1, 252 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (w8 == 0) goto B5;
+        // fcmp s0, #0.0
+        if (ArmCondition.PL) goto B6;
+        goto B11;
+
+    B5:
+        UnresolvedCall();
+        // fcmp s0, #0.0
+        if (ArmCondition.MI) goto B11;
+
+    B6:
+        _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
+        if (w0 == 0) goto B11;
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        Extensions.DoTweenExtention.SafeKill(/* … */);
+        if (x19 == 0) goto B12;
+        TitleController.FadeBgmVolume(/* … */);
+        UnresolvedCall();
+        CallConstructor<DG.Tweening.TweenCallback>(/* … */);
+        DG.Tweening.TweenSettingsExtensions.OnKill<object>(/* … */);
+        TailCall(Unresolved);
+
+    B11:
+        return;
+
+    B12:
+        UnresolvedCall();
     }
 
     private void SetupTitleBackground()
@@ -1925,36 +2524,45 @@ class TitleController
 
     private static void ShowWaitingDialog(string messageKey)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B2:
+    B20:
+        if (w8 != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        UnresolvedCall();
+        if (w8 == 0) goto B8;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B9;
 
-    B3:
+    B23:
+        if (w8 == 0) goto B31;
+
+    B24:
         if (w8 == 0) goto B13;
 
     B4:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B14;
 
-    B5:
+    B25:
+        if (w8 != 0) goto B27;
+        UnresolvedCall();
+
+    B27:
         if (x0 == 0) goto B17;
         TailCall(Sekai.StartAppWaitingDialog.SetText);
-
-    B7:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
 
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B3;
+        if (w0 == 0) goto B23;
 
     B9:
         if (w8 == 0) goto B15;
@@ -1965,15 +2573,23 @@ class TitleController
         WordingManager.Get(/* … */);
         if (x20 == 0) goto B17;
 
-    B12:
+    B28:
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
+        if (w8 != 0) goto B30;
+        UnresolvedCall();
+
+    B30:
+        UnresolvedCall();
+        if (w8 != 0) goto B24;
+
+    B31:
         UnresolvedCall();
         if (w8 != 0) goto B4;
 
     B13:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B5;
+        if (w0 != 0) goto B25;
 
     B14:
         return;
@@ -1986,7 +2602,7 @@ class TitleController
     B16:
         UnresolvedCall();
         WordingManager.Get(/* … */);
-        if (x20 != 0) goto B12;
+        if (x20 != 0) goto B28;
 
     B17:
         UnresolvedCall();
@@ -2011,6 +2627,10 @@ class TitleController
         if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
         SoundManager.SetupVolume(/* … */);
+        if (w8 != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
         if (x0 == 0) goto B12;
         TitleUIView.InitUILayerAnimation(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B18;
@@ -2031,7 +2651,7 @@ class TitleController
 
     private UniTask StartApplication()
     {
-        // Async MoveNext: 2128 bytes, 131 blocks, 51 conditional branches.
+        // Async MoveNext: 2148 bytes, 134 blocks, 52 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.LogUtility.WriteLog x1
@@ -2043,7 +2663,7 @@ class TitleController
         // Async call: Sekai.SocialManager.GetInheritVerifyToken x1
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 2, 2140 bytes total.
+        // Generated implementations: 2, 2160 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -2057,7 +2677,7 @@ class TitleController
 
     private void StartLoginProcess()
     {
-        // Generated implementations: 3, 696 bytes total.
+        // Generated implementations: 3, 1000 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B17;
         if (x8 == 0) goto B18;
 
@@ -2146,6 +2766,30 @@ class TitleController
         return Result();
     }
 
+    private static void StartRegisterUser()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        TitleController.RegisterCaptchaHooks(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B6;
+        TailCall(Sekai.UserAccountManager.RegisterUser);
+
+    B6:
+        UnresolvedCall();
+    }
+
     private void Unload()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -2219,7 +2863,7 @@ class TitleController
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1280 bytes total.
+        // Generated implementations: 3, 1328 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -2288,11 +2932,20 @@ class TitleController
 
     private static UniTask WaitAdjust()
     {
-        // Async MoveNext: 1112 bytes, 62 blocks, 27 conditional branches.
+        // Async MoveNext: 1792 bytes, 99 blocks, 38 conditional branches.
+        // Async call: CP.LogUtility.LogException x1
+        // Async call: CP.LogUtility.WriteLog x2
+        // Async call: CP.SingletonMonoBehaviour<object>.get_ExistsInstance x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
-        // Async call: Sekai.TitleController.Authentication x1
+        // Async call: Sekai.TitleController.Authentication x2
+        // Async call: Sekai.TitleController.CancelWaitAdjust x2
+        // Async call: Sekai.TitleController.<>c__DisplayClass44_0..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1156 bytes total.
+        // Async call: System.Threading.CancellationTokenSource..ctor x1
+        // Async call: System.Threading.CancellationTokenSource.get_Token x1
+        // Async call: UnityEngine.Time.get_realtimeSinceStartup x1
+        // Generated implementations: 3, 2056 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

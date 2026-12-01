@@ -723,12 +723,14 @@ class PlayListWorldCell
         if (w9 == 0) goto B62;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B63;
-        goto B80;
+
+    B82:
+        return;
 
     B62:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B80;
+        if (w0 == 0) goto B82;
 
     B63:
         if (x0 == 0) goto B38;
@@ -770,25 +772,15 @@ class PlayListWorldCell
         if (ArmCondition.GE) goto B38;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B38;
-        if (x21 == 0) goto B38;
-        if ((w8 & (1UL << 0)) != 0) goto B78;
-        UnresolvedCall();
-
-    B78:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if (x0 == 0) goto B38;
+        WorldMapBalloon.Setup(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         if (x8 == 0) goto B38;
         if (x0 == 0) goto B38;
         _ = MasterAreaModel.IsCollaborationRealityWorld;
-        if (w0 == 0) goto B80;
+        if (w0 == 0) goto B82;
         if (x0 == 0) goto B38;
         WorldMapBalloon.SetupRealityCollaboWorldView(/* … */);
-
-    B80:
         return;
 
     B38:

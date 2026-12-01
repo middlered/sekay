@@ -14,7 +14,7 @@ class ContentHierarchyView
 
     public void Activate(List<ProfileContentViewBase> contents)
     {
-        // Generated implementations: 2, 868 bytes total.
+        // Generated implementations: 2, 892 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -79,10 +79,10 @@ class ContentHierarchyView
     B14:
         if (x8 == 0) goto B36;
         if (x8 == 0) goto B36;
-        if (w8 != 0) goto B45;
+        if (w8 != 0) goto B48;
         UnresolvedCall();
 
-    B45:
+    B48:
         UnityEngine.Object.Instantiate<object>(/* … */);
         if (x0 == 0) goto B36;
         _ = UnityEngine.Component.gameObject;
@@ -96,8 +96,15 @@ class ContentHierarchyView
         CallIndirect(x9);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B36;
+        if ((w8 & (1UL << 0)) != 0) goto B51;
+        UnresolvedCall();
+
+    B51:
         // fcmp s8, s9
-        CustomProfile.ContentHierarchyElementView.Refresh(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -204,8 +211,15 @@ class ContentHierarchyView
         _ = UnityEngine.Object.name;
         CallIndirect(x9);
         if (x22 == 0) goto B18;
-        // fcmp s0, s1
-        CustomProfile.ContentHierarchyElementView.Refresh(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B27;
+        UnresolvedCall();
+
+    B27:
+        // fcmp s8, s0
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
         CustomProfile.ContentHierarchyView.UpdateElementPreviewAt(/* … */);
         if (x8 == 0) goto B18;
         CustomProfile.ContentHierarchyView.UpdateContentCountText(/* … */);
@@ -217,7 +231,7 @@ class ContentHierarchyView
 
     private IEnumerator ApplyPreviewInstanceCoroutine(int elementIndex, ProfileContentViewBase content)
     {
-        // Generated implementations: 6, 1332 bytes total.
+        // Generated implementations: 6, 1376 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -284,27 +298,32 @@ class ContentHierarchyView
         if (x0 == 0) goto B14;
         goto B7;
 
+    B22:
+        UI.CustomTextMesh.SetText(/* … */);
+
     B6:
         if (x0 == 0) goto B14;
 
     B7:
         // cmp w20, w8
-        if (ArmCondition.GE) goto B20;
+        if (ArmCondition.GE) goto B26;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B14;
         // cmp w8, #1
         if (ArmCondition.NE) goto B6;
         if (x0 == 0) goto B14;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x23 == 0) goto B14;
         if (x0 == 0) goto B14;
-        CustomProfile.ContentHierarchyElementView.Deselect(/* … */);
-        goto B6;
-
-    B20:
-        return;
+        UnityEngine.GameObject.SetActive(/* … */);
+        CP.TextUtility.ConvertBreakLineToSpace(/* … */);
+        if (x21 != 0) goto B22;
 
     B14:
         UnresolvedCall();
+
+    B26:
+        return;
     }
 
     public void Inactivate()
@@ -502,8 +521,8 @@ class ContentHierarchyView
 
     private void OnDisable()
     {
-        if (x0 == 0) goto B4;
-        _ = CustomProfile.ContentHierarchySizeHandle.OnChangeSize;
+        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B4;
         if (x0 == 0) goto B4;
         TailCall(UnityEngine.Events.UnityEventBase.RemoveAllListeners);
 
@@ -514,17 +533,17 @@ class ContentHierarchyView
     private void OnEnable()
     {
         // Generated implementations: 1, 16 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
-        if (x0 == 0) goto B20;
-        _ = CustomProfile.ContentHierarchySizeHandle.OnChangeSize;
+    B27:
+        if (x8 == 0) goto B20;
+        if (x8 == 0) goto B20;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x21 == 0) goto B20;
+        if (x20 == 0) goto B20;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         if (w8 == 0) goto B22;
         if ((w8 & (1UL << 0)) == 0) goto B11;
@@ -635,7 +654,9 @@ class ContentHierarchyView
         if (x0 == 0) goto B13;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B13;
-        _ = CustomProfile.ContentHierarchyElementView.AccessIndex;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B13;
+        UnityEngine.Transform.GetSiblingIndex(/* … */);
         // cmp w0, w20
         if (ArmCondition.NE) goto B5;
         if (x0 == 0) goto B13;
@@ -655,28 +676,37 @@ class ContentHierarchyView
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B27;
-        if (w8 == 0) goto B27;
+        if (x0 == 0) goto B36;
+        if (w8 == 0) goto B36;
         goto B7;
+
+    B30:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
 
     B6:
         if (x0 == 0) goto B16;
 
     B7:
         // cmp w22, w8
-        if (ArmCondition.GE) goto B27;
+        if (ArmCondition.GE) goto B36;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B16;
-        _ = CustomProfile.ContentHierarchyElementView.AccessIndex;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B16;
+        UnityEngine.Transform.GetSiblingIndex(/* … */);
         // cmp w0, w20
         if (ArmCondition.NE) goto B6;
         if (x0 == 0) goto B16;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B16;
-        CustomProfile.ContentHierarchyElementView.SetText(/* … */);
-        goto B6;
+        if (x24 == 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
+        UnresolvedCall();
+        goto B30;
 
-    B27:
+    B36:
         return;
 
     B16:
@@ -723,11 +753,11 @@ class ContentHierarchyView
 
     B2:
         if (x0 == 0) goto B29;
-        if (w23 == 0) goto B38;
+        if (w24 == 0) goto B48;
         goto B7;
 
-    B34:
-        CustomProfile.ContentHierarchyElementView.Deselect(/* … */);
+    B41:
+        UI.CustomTextMesh.SetText(/* … */);
 
     B6:
         if (x0 == 0) goto B29;
@@ -737,7 +767,9 @@ class ContentHierarchyView
         if (ArmCondition.GE) goto B22;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B29;
-        _ = CustomProfile.ContentHierarchyElementView.AccessIndex;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B29;
+        UnityEngine.Transform.GetSiblingIndex(/* … */);
         // cmp w8, w20
         if (ArmCondition.NE) goto B14;
         if (x0 == 0) goto B29;
@@ -754,7 +786,11 @@ class ContentHierarchyView
         if (ArmCondition.NE) goto B6;
         if (x0 == 0) goto B29;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 != 0) goto B34;
+        if (x26 == 0) goto B29;
+        if (x0 == 0) goto B29;
+        UnityEngine.GameObject.SetActive(/* … */);
+        CP.TextUtility.ConvertBreakLineToSpace(/* … */);
+        if (x23 != 0) goto B41;
 
     B29:
         UnresolvedCall();
@@ -771,7 +807,7 @@ class ContentHierarchyView
         if (x0 == 0) goto B29;
         UnityEngine.Behaviour.set_enabled(/* … */);
 
-    B38:
+    B48:
         return;
     }
 
@@ -911,8 +947,9 @@ class ContentHierarchyView
         if (ArmCondition.NE) goto B8;
         if (x0 == 0) goto B11;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
-        CustomProfile.ContentHierarchyElementView.ActivatePreviewText(/* … */);
+        UnityEngine.GameObject.SetActive(/* … */);
         return;
 
     B8:
@@ -947,8 +984,12 @@ class ContentHierarchyView
         // cmp w20, w8
         if (ArmCondition.GE) goto B10;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B12;
+        if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
-        _ = CustomProfile.ContentHierarchyElementView.Visible;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B12;
+        _ = UnityEngine.GameObject.activeSelf;
         if ((w0 & (1UL << 0)) != 0) goto B4;
         goto B4;
 
@@ -983,7 +1024,7 @@ class ContentHierarchyView
 
     public void UpdateView(List<ProfileContentViewBase> contents)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B109;
+        if ((w8 & (1UL << 0)) != 0) goto B121;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1011,7 +1052,7 @@ class ContentHierarchyView
         UnresolvedCall();
         UnresolvedCall();
 
-    B109:
+    B121:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B76;
@@ -1020,7 +1061,7 @@ class ContentHierarchyView
 
     B5:
         if (x0 == 0) goto B76;
-        // cmp w8, w23
+        // cmp w8, w24
         if (ArmCondition.GT) goto B14;
         if (x8 == 0) goto B76;
         if (x8 == 0) goto B76;
@@ -1058,15 +1099,22 @@ class ContentHierarchyView
         CallIndirect(x9);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B76;
-        if (x24 == 0) goto B76;
+        if (x25 == 0) goto B76;
+        if ((w8 & (1UL << 0)) != 0) goto B128;
+        UnresolvedCall();
+
+    B128:
         // fcmp s8, s9
-        CustomProfile.ContentHierarchyElementView.Refresh(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         CustomProfile.ContentHierarchyView.UpdateElementPreviewAt(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B76;
         UnityEngine.Object.GetInstanceID(/* … */);
-        if (x21 == 0) goto B76;
+        if (x8 == 0) goto B76;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
         // cmp w22, #0
         if (ArmCondition.GT) goto B5;
@@ -1190,7 +1238,7 @@ class ContentHierarchyView
     B70:
         if (x22 == 0) goto B76;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B118;
+        if (ArmCondition.LT) goto B132;
 
     B73:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -1199,7 +1247,7 @@ class ContentHierarchyView
         // cmp w21, w8
         if (ArmCondition.LT) goto B73;
 
-    B118:
+    B132:
         CustomProfile.ContentHierarchyView.UpdateContentCountText(/* … */);
         CustomProfile.ContentHierarchyView.UpdateHideCount(/* … */);
         return;
@@ -1219,19 +1267,23 @@ class ContentHierarchyView
         UnresolvedCall();
 
     B80:
-        goto B120;
-        goto B120;
-        goto B120;
-        goto B120;
-        goto B120;
-        goto B120;
-        goto B120;
-        goto B120;
-        goto B120;
-        goto B120;
-        goto B120;
+        goto B133;
+        goto B134;
+        goto B134;
+        goto B133;
+        goto B134;
 
-    B120:
+    B133:
+        goto B135;
+        goto B134;
+        goto B134;
+        goto B134;
+        goto B134;
+        goto B134;
+
+    B134:
+
+    B135:
         // cmp w1, #1
         if (ArmCondition.NE) goto B108;
         UnresolvedCall();

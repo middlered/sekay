@@ -52,10 +52,10 @@ class VirtualLiveMessageAccepter
 
     B12:
         if (x21 == 0) goto B17;
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B15:
+    B19:
         Streaming.VirtualLiveMessageDataCache.GetCache(/* … */);
         if (x20 == 0) goto B18;
         Streaming.ThreadSafeCacheQueue<__Il2CppFullySharedGenericType>.Enqueue(/* … */);
@@ -76,10 +76,10 @@ class VirtualLiveMessageAccepter
 
     B2:
         if (x19 == 0) goto B7;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         Streaming.VirtualLiveMessageDataCache.GetCache(/* … */);
         if (x20 == 0) goto B8;
         Streaming.ThreadSafeCacheQueue<__Il2CppFullySharedGenericType>.Enqueue(/* … */);
@@ -190,27 +190,19 @@ class VirtualLiveMessageAccepter
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B12;
+        if (x0 == 0) goto B9;
         _ = Streaming.ThreadSafeCacheQueue<__Il2CppFullySharedGenericType>.Count;
-        if (w0 == 0) goto B11;
-        if (x0 == 0) goto B12;
+        if (w0 == 0) goto B15;
+        if (x0 == 0) goto B9;
         Streaming.ThreadSafeCacheQueue<__Il2CppFullySharedGenericType>.Dequeue(/* … */);
-        if (x20 == 0) goto B12;
+        if (x20 == 0) goto B9;
         Streaming.VirtualLiveMessageAccepter.UpdateVirtualLiveMessag(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
         Streaming.VirtualLiveMessageDataCache.RestoreCache(/* … */);
 
-    B11:
+    B15:
         return;
 
-    B12:
+    B9:
         UnresolvedCall();
     }
 

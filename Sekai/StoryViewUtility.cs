@@ -1164,7 +1164,7 @@ class StoryViewUtility
     B2:
         if (x19 == 0) goto B11;
         _ = MasterCard.ReleaseAtTime;
-        if (w9 == 0) goto B20;
+        if (w9 == 0) goto B22;
         TimeUtility.IsPassedCurrentTime(/* … */);
         if (w0 == 0) goto B18;
 
@@ -1183,7 +1183,7 @@ class StoryViewUtility
     B16:
         return Result();
 
-    B20:
+    B22:
         UnresolvedCall();
         TimeUtility.IsPassedCurrentTime(/* … */);
         if (w0 != 0) goto B5;
@@ -1540,10 +1540,10 @@ class StoryViewUtility
         if (x0 == 0) goto B56;
         MasterDataManager.GetMasterEvent(/* … */);
         if (x0 == 0) goto B58;
-        if (w8 != 0) goto B90;
+        if (w8 != 0) goto B91;
         UnresolvedCall();
 
-    B90:
+    B91:
         TimeUtility.GetCurrentTimestamp(/* … */);
         // cmp x21, x0
         if (ArmCondition.GT) goto B18;
