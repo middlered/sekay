@@ -213,6 +213,20 @@ class MusicItemData
         UnresolvedCall();
     }
 
+    public bool GetIsPlus(MusicDifficulty difficultyType)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B4;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        return Result();
+
+    B4:
+        UnresolvedCall();
+    }
+
     public int GetPlayLevel(MusicDifficulty difficultyType)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -278,7 +292,11 @@ class MusicItemData
 
     private void InitializePlayLevelTable()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -287,12 +305,15 @@ class MusicItemData
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B21:
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B4:
+    B22:
         MusicUtility.MusicDifficultySize(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -301,33 +322,37 @@ class MusicItemData
         MasterDataManager.GetMasterMusicAll(/* … */);
         if (x0 == 0) goto B18;
         if (x8 == 0) goto B18;
-        goto B9;
+        goto B25;
 
-    B8:
+    B24:
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         if (x8 == 0) goto B18;
 
-    B9:
-        // cmp w23, w9
-        if (ArmCondition.GE) goto B17;
-        if (x21 == 0) goto B18;
+    B25:
+        // cmp w24, w9
+        if (ArmCondition.GE) goto B31;
+        if (x22 == 0) goto B18;
         _ = MasterMusicDifficulty.MusicDifficulty;
         if (x0 == 0) goto B18;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if (w8 == 0) goto B15;
         if (x0 == 0) goto B18;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        goto B8;
+        if (x0 == 0) goto B18;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        if (x8 != 0) goto B25;
+        goto B18;
 
     B15:
         if (x0 == 0) goto B18;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B8;
-
-    B17:
-        return;
+        if (x0 != 0) goto B24;
 
     B18:
         UnresolvedCall();
+
+    B31:
+        return;
     }
 
     public bool IsReleased()

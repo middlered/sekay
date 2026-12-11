@@ -68,6 +68,11 @@ class RoomUserBasicInfo
         return Result();
     }
 
+    public bool get_ShouldPlayMemorialAnimation()
+    {
+        return Result();
+    }
+
     public int[] get_SubCardIds()
     {
         return Result();
@@ -166,6 +171,11 @@ class RoomUserBasicInfo
     public void set_MemberCharacterRank(MemberCharacterRank[] value)
     {
         TailCall(Unresolved);
+    }
+
+    public void set_ShouldPlayMemorialAnimation(bool value)
+    {
+        return;
     }
 
     public void set_SubCardIds(int[] value)

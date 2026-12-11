@@ -179,7 +179,14 @@ class RankLiveController
         if (x8 == 0) goto B86;
         if (x8 == 0) goto B86;
         UnresolvedCall();
-        if (x8 == 0) goto B31;
+        if (x8 == 0) goto B96;
+
+    B96:
+        if ((w22 & (1UL << 0)) == 0) goto B30;
+        CardMemorialUtility.ShouldPlayMemorialAnimation(/* … */);
+        goto B31;
+
+    B30:
 
     B31:
         UnresolvedCall();

@@ -274,7 +274,7 @@ class AssetBundleLoader
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_AssetBundleLoader__GetAsyncLoadedResource_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* fileName, const MethodInfo_465C68C* method) // Native signature
+    Il2CppObject* Sekai_AssetBundleLoader__GetAsyncLoadedResource_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* fileName, const MethodInfo_4768B48* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
@@ -302,7 +302,7 @@ class AssetBundleLoader
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_AssetBundleLoader__GetAsyncLoadedResource_object_ (Sekai_AssetBundleLoader_o* __this, const MethodInfo_465C470* method) // Native signature
+    Il2CppObject* Sekai_AssetBundleLoader__GetAsyncLoadedResource_object_ (Sekai_AssetBundleLoader_o* __this, const MethodInfo_476892C* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -723,7 +723,7 @@ class AssetBundleLoader
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_AssetBundleLoader__LoadAssetBundle_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* bundleName, System_String_o* fileName, const MethodInfo_465C930* method) // Native signature
+    Il2CppObject* Sekai_AssetBundleLoader__LoadAssetBundle_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* bundleName, System_String_o* fileName, const MethodInfo_4768DEC* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -757,18 +757,19 @@ class AssetBundleLoader
 
     B2:
         UnresolvedCall();
-        if (x1 == 0) goto B12;
+        if (x1 == 0) goto B14;
         if (x19 == 0) goto B8;
         UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
         UnresolvedCall();
 
-    B12:
+    B14:
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x25 == 0) goto B8;
-        AssetBundleManager.LoadAssetBundleAsync(/* … */);
+        if (x24 == 0) goto B8;
+        AssetBundleManager.LoadAssetBundleAsyncCore(/* … */);
+        UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
         UnresolvedCall();
         if (x19 == 0) goto B8;
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
@@ -894,7 +895,7 @@ class AssetBundleLoader
         UnresolvedCall();
     }
 
-    Cysharp_Threading_Tasks_UniTask_T__o Sekai_AssetBundleLoader__LoadResourceAsync_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* name, System_Threading_CancellationToken_o ct, const MethodInfo_465CCB8* method) // Native signature
+    Cysharp_Threading_Tasks_UniTask_T__o Sekai_AssetBundleLoader__LoadResourceAsync_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* name, System_Threading_CancellationToken_o ct, const MethodInfo_4769174* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
@@ -914,7 +915,7 @@ class AssetBundleLoader
         return Result();
     }
 
-    int32_t Sekai_AssetBundleLoader__LoadResourceAsync_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* name, System_Action_T__o* onFinish, const MethodInfo_465CDBC* method) // Native signature
+    int32_t Sekai_AssetBundleLoader__LoadResourceAsync_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* name, System_Action_T__o* onFinish, const MethodInfo_4769278* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -931,7 +932,7 @@ class AssetBundleLoader
         UnresolvedCall();
     }
 
-    int32_t Sekai_AssetBundleLoader__LoadResourceAsync_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* name, UnityEngine_MonoBehaviour_o* mb, System_Action_T__o* onFinish, const MethodInfo_465CE68* method) // Native signature
+    int32_t Sekai_AssetBundleLoader__LoadResourceAsync_object_ (Sekai_AssetBundleLoader_o* __this, System_String_o* name, UnityEngine_MonoBehaviour_o* mb, System_Action_T__o* onFinish, const MethodInfo_4769324* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();

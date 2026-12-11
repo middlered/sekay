@@ -10,8 +10,9 @@ class PlayListGroupAreaView
 
     public UniTask PlayReleaseAnimationIfNeeded()
     {
-        // Async MoveNext: 1744 bytes, 105 blocks, 44 conditional branches.
-        // Generated implementations: 2, 1756 bytes total.
+        // Async MoveNext: 1520 bytes, 101 blocks, 42 conditional branches.
+        // Async call: Sekai.GroupAreaButton.PlayReleaseAnimationIfNeeded x2
+        // Generated implementations: 2, 1532 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

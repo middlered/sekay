@@ -6,18 +6,18 @@ class AreaObjectWorldTree
     public AreaObjectWorldTree()
     {
         if ((w8 & (1UL << 0)) == 0) goto B3;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B10;
 
-    B7:
-        TailCall(Sekai.AreaObjectBase..ctor);
+    B9:
+        TailCall(UnityEngine.MonoBehaviour..ctor);
 
     B3:
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B9;
 
-    B8:
+    B10:
         UnresolvedCall();
-        TailCall(Sekai.AreaObjectBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public void AdjustPosition(bool isViewToCell = false)
@@ -28,9 +28,7 @@ class AreaObjectWorldTree
     B2:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-
-    B61:
-        return;
+        goto B33;
 
     B4:
         UnresolvedCall();
@@ -40,44 +38,61 @@ class AreaObjectWorldTree
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B61;
+        if ((w0 & (1UL << 0)) != 0) goto B33;
 
     B6:
         UnityEngine.Component.GetComponentInParent<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B61;
-        goto B63;
+        if ((w0 & (1UL << 0)) == 0) goto B75;
+        goto B33;
 
     B9:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B61;
+        if ((w0 & (1UL << 0)) != 0) goto B33;
 
-    B63:
-        if (x20 == 0) goto B34;
-        if (w8 != 0) goto B66;
-        UnresolvedCall();
-
-    B66:
+    B75:
+        if (x21 == 0) goto B34;
+        if (w8 == 0) goto B79;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B61;
-        AreaObjectBase.set_GridData(/* … */);
-        if (w8 != 0) goto B69;
-        UnresolvedCall();
+        if ((w0 & (1UL << 0)) == 0) goto B80;
+        goto B33;
 
-    B69:
+    B79:
+        UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B61;
+        if ((w0 & (1UL << 0)) != 0) goto B33;
+
+    B80:
+        UnresolvedCall();
+        if (x22 == 0) goto B34;
+        if (w8 == 0) goto B84;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B17;
+        goto B33;
+
+    B84:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B33;
+
+    B17:
         if (w8 != 0) goto B19;
         UnresolvedCall();
 
     B19:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B31;
+        if (w0 == 0) goto B89;
         AreaObjectBase.ViewToCalcPosition(/* … */);
-        AreaObjectBase.UpdateCellPosition(/* … */);
-        AreaObjectBase.UpdateViewPosition(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B31;
+        UnresolvedCall();
+
+    B31:
+        if (x8 == 0) goto B34;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B34;
+        UnityEngine.Transform.set_localPosition(/* … */);
         if (x0 == 0) goto B34;
         _ = UnityEngine.Component.transform;
         _ = UnityEngine.Component.transform;
@@ -101,11 +116,26 @@ class AreaObjectWorldTree
         if (x20 == 0) goto B34;
         UnityEngine.Transform.set_localPosition(/* … */);
 
-    B31:
-        if (x8 == 0) goto B34;
-        AreaObjectBase.GetDrawOrder(/* … */);
-        if (x8 == 0) goto B34;
+    B89:
+        if (x9 == 0) goto B34;
+        // cmp w10, #1
+        if (ArmCondition.EQ) goto B94;
+        if (w10 != 0) goto B96;
+        // fcmp s0, s1
+        if (x9 != 0) goto B95;
+        goto B34;
+
+    B94:
+        // fcmp s1, s0
+        if (x9 == 0) goto B34;
+
+    B95:
+
+    B33:
         return;
+
+    B96:
+        if (x9 != 0) goto B95;
 
     B34:
         UnresolvedCall();
@@ -360,10 +390,10 @@ class AreaObjectWorldTree
 
     public void InstantiateObject(WorldTreeCacheData worldTreeCache)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B13:
+    B14:
         AreaObjectBase.Awake(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
@@ -382,7 +412,11 @@ class AreaObjectWorldTree
 
     protected override void OnClickObject()
     {
-        AreaObjectBase.OnClickObject(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B2;
         TailCall(Sekai.AreaObjectWorldTreeView.PlayAnimation);
 
@@ -508,7 +542,7 @@ class AreaObjectWorldTree
 
     protected override void Start()
     {
-        TailCall(Sekai.AreaObjectBase.Start);
+        return;
     }
 
     private void Update()
@@ -518,10 +552,23 @@ class AreaObjectWorldTree
 
     private void UpdateDrawOrder()
     {
-        if (x8 == 0) goto B3;
-        AreaObjectBase.GetDrawOrder(/* … */);
-        if (x8 == 0) goto B3;
+        if (x9 == 0) goto B3;
+        // cmp w10, #1
+        if (ArmCondition.EQ) goto B20;
+        if (w10 != 0) goto B22;
+        // fcmp s0, s1
+        if (x9 != 0) goto B21;
+        goto B3;
+
+    B20:
+        // fcmp s1, s0
+        if (x9 == 0) goto B3;
+
+    B21:
         return;
+
+    B22:
+        if (x9 != 0) goto B21;
 
     B3:
         UnresolvedCall();
@@ -567,10 +614,23 @@ class AreaObjectWorldTree
     B13:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B4;
-        if (x8 == 0) goto B17;
-        AreaObjectBase.GetDrawOrder(/* … */);
-        if (x8 == 0) goto B17;
+        if (x9 == 0) goto B17;
+        // cmp w10, #1
+        if (ArmCondition.EQ) goto B32;
+        if (w10 != 0) goto B33;
+        // fcmp s0, s1
+        if (x9 != 0) goto B16;
+        goto B17;
+
+    B32:
+        // fcmp s1, s0
+        if (x9 == 0) goto B17;
+
+    B16:
         return;
+
+    B33:
+        if (x9 != 0) goto B16;
 
     B17:
         UnresolvedCall();

@@ -78,14 +78,14 @@ class ArchiveEventSelectListView
     public ArchiveEventStoryCell FocusCellByStoryId(IStorySelectCellData cellData)
     {
         // Generated implementations: 1, 316 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<ArchiveEventSelectListView.<>c__DisplayClass54_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B6;
         UnresolvedCall();
         if (x0 == 0) goto B5;
@@ -410,7 +410,8 @@ class ArchiveEventSelectListView
     B20:
         if (x20 == 0) goto B23;
         ArchiveEventStoryCell.UnFocusCell(/* … */);
-        ArchiveEventStoryCell.set_EnableButton(/* … */);
+        if (x0 == 0) goto B23;
+        UnityEngine.UI.Selectable.set_interactable(/* … */);
         return;
 
     B23:
@@ -447,14 +448,14 @@ class ArchiveEventSelectListView
     private void OnSnapStartAction()
     {
         // Generated implementations: 1, 204 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<ArchiveEventSelectListView.<>c__DisplayClass44_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B4;
         UnresolvedCall();
         ArchiveEventSelectListView.LockAllCellsButton(/* … */);
@@ -507,7 +508,7 @@ class ArchiveEventSelectListView
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B7;
+        if ((w0 & (1UL << 0)) == 0) goto B14;
 
     B3:
         return;
@@ -521,9 +522,10 @@ class ArchiveEventSelectListView
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
 
-    B7:
+    B14:
+        if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
-        ArchiveEventStoryCell.set_EnableButton(/* … */);
+        UnityEngine.UI.Selectable.set_interactable(/* … */);
         if (x0 == 0) goto B10;
         ArchiveEventStoryCell.UnFocusCell(/* … */);
         TailCall(Unresolved);
@@ -535,14 +537,14 @@ class ArchiveEventSelectListView
     public void RestartListViewByLastSelectedCell(List<IStorySelectCellData> viewDatas, List<int> hasCheckedList)
     {
         // Generated implementations: 1, 560 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<ArchiveEventSelectListView.<>c__DisplayClass38_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -575,7 +577,7 @@ class ArchiveEventSelectListView
 
     private void UnLockCellsButton()
     {
-        // Generated implementations: 1, 232 bytes total.
+        // Generated implementations: 1, 272 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -656,7 +658,7 @@ class ArchiveEventSelectListView
         // cmp w21, w8
         if (ArmCondition.GE) goto B32;
         UnresolvedCall();
-        CallConstructor<ArchiveEventSelectListView.<>c__DisplayClass51_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x0 == 0) goto B33;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x22 == 0) goto B33;

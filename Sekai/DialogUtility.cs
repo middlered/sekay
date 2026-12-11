@@ -419,7 +419,7 @@ class DialogUtility
 
     private static void ShowMissionRewardDialog(UserCharacterMissionV2Status[] missionV2Statuses, Action onComplete)
     {
-        // Generated implementations: 4, 340 bytes total.
+        // Generated implementations: 4, 336 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 

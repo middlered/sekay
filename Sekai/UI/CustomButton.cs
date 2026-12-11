@@ -41,10 +41,10 @@ class CustomButton
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B6;
         _ = UnityEngine.Transform.localScale;
-        if (w8 == 0) goto B10;
+        if (w8 == 0) goto B12;
         TailCall(Sekai.UI.CustomSelectableDefine.SetDefalutValue);
 
-    B10:
+    B12:
         UnresolvedCall();
         TailCall(Sekai.UI.CustomSelectableDefine.SetDefalutValue);
 
@@ -384,10 +384,10 @@ class CustomButton
     B8:
         // cmp w8, #1
         if (ArmCondition.NE) goto B6;
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B9:
+    B10:
         UI.CustomSelectableDefine.PlaySE(/* … */);
         TailCall(CP.SystemUtility.SafeCallback);
 
@@ -439,12 +439,12 @@ class CustomButton
         if (x0 == 0) goto B20;
         InputManager.ReleaseTouchControl(/* … */);
         // cmp w8, #1
-        if (ArmCondition.NE) goto B29;
+        if (ArmCondition.NE) goto B33;
         if ((w8 & (1UL << 0)) != 0) goto B13;
-        if (w8 != 0) goto B28;
+        if (w8 != 0) goto B32;
         UnresolvedCall();
 
-    B28:
+    B32:
         UI.CustomSelectableDefine.CheckPointerClickAction(/* … */);
         if (w0 == 0) goto B13;
         UnityEngine.UI.Button.OnPointerClick(/* … */);
@@ -454,18 +454,14 @@ class CustomButton
         if (x0 == 0) goto B20;
         TailCall(Sekai.InputManager.CancelLongPressCheck);
 
-    B29:
-        if (w8 == 0) goto B31;
+    B33:
+        if (w8 != 0) goto B35;
+        UnresolvedCall();
+
+    B35:
         UI.CustomSelectableDefine.CheckPointerClickAction(/* … */);
         if (w0 == 0) goto B19;
-
-    B17:
         TailCall(UnityEngine.UI.Button.OnPointerClick);
-
-    B31:
-        UnresolvedCall();
-        UI.CustomSelectableDefine.CheckPointerClickAction(/* … */);
-        if (w0 != 0) goto B17;
 
     B19:
         return;
@@ -958,6 +954,24 @@ class CustomButton
 
     public bool get_EnableLongPress()
     {
+        return Result();
+    }
+
+    public GraphicRaycaster get_GraphicRaycaster()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+
+    B2:
+        return Result();
+
+    B3:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+
+    B4:
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
         return Result();
     }
 

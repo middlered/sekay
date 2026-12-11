@@ -99,7 +99,7 @@ class NPCObjectiveDecider
 
     private NPCObjectivePlan CreateCommonFixtureTalkPlan()
     {
-        // Generated implementations: 2, 324 bytes total.
+        // Generated implementations: 2, 276 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -145,7 +145,7 @@ class NPCObjectiveDecider
 
     public NPCObjectivePlan CreateCommonSomeCharacterTalkPlan(MasterMysekaiCharacterTalk masterTalk)
     {
-        // Generated implementations: 2, 1096 bytes total.
+        // Generated implementations: 2, 1192 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -207,14 +207,14 @@ class NPCObjectiveDecider
         if (x24 == 0) goto B66;
         UnresolvedCall();
 
-    B14:
-        // cmp x28, w8, sxtw
-        if (ArmCondition.GE) goto B26;
+    B75:
+        // cmp x27, w8, sxtw
+        if (ArmCondition.GE) goto B28;
 
     B15:
         if (x9 == 0) goto B66;
         // cmp w25, w9
-        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.EQ) goto B75;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B66;
         Mysekai.AvatarDataStore.FindNPC(/* … */);
@@ -223,24 +223,37 @@ class NPCObjectiveDecider
         Mysekai.NPCTalkReservationUtility.CanReserve(/* … */);
         if (w0 == 0) goto B67;
         if (x25 == 0) goto B66;
-        if (x0 == 0) goto B66;
-        _ = Mysekai.NPCHFSMController.CanBeRecruited;
+        if (x8 == 0) goto B66;
+        if (x9 == 0) goto B21;
+        // cmp w9, #4
+        if (ArmCondition.EQ) goto B82;
+
+    B21:
+        if (x0 == 0) goto B80;
+        CallIndirect(x9);
+        if (w0 == 0) goto B82;
+        goto B83;
+
+    B80:
+        if (x8 == 0) goto B83;
+        if ((w8 & (1UL << 0)) != 0) goto B83;
+
+    B82:
+
+    B83:
         Mysekai.NPCCommonSomeCharacterTalkUtility.CanVerifyReachability(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B12;
-        if (x27 != 0) goto B11;
+        if (x22 != 0) goto B11;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x27 != 0) goto B11;
+        if (x22 != 0) goto B11;
         goto B66;
-
-    B26:
-        goto B28;
 
     B27:
 
     B28:
         if (x24 == 0) goto B66;
-        // cmp w22, w8
+        // cmp w23, w8
         if (ArmCondition.NE) goto B67;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -249,9 +262,9 @@ class NPCObjectiveDecider
         UnresolvedCall();
         if (x0 == 0) goto B66;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
-        if ((w26 & (1UL << 0)) != 0) goto B56;
+        if ((w26 & (1UL << 0)) != 0) goto B90;
         Mysekai.NPCCommonSomeCharacterTalkUtility.IsAllMembersWithinImmediateDistance(/* … */);
-        if (w0 == 0) goto B56;
+        if (w0 == 0) goto B90;
         if (x8 == 0) goto B66;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -306,7 +319,7 @@ class NPCObjectiveDecider
         UnresolvedCall();
         UnresolvedCall();
 
-    B56:
+    B90:
         Mysekai.NPCCommonSomeCharacterTalkUtility.TryDecideGatherPositions(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B67;
 
@@ -362,7 +375,7 @@ class NPCObjectiveDecider
 
     private NPCObjectivePlan CreateFixtureTalkPlan(int talkId, FixtureController fixture)
     {
-        // Generated implementations: 1, 268 bytes total.
+        // Generated implementations: 1, 360 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -441,7 +454,7 @@ class NPCObjectiveDecider
 
     private NPCObjectivePlan CreateGeneralTalkPlan()
     {
-        // Generated implementations: 2, 360 bytes total.
+        // Generated implementations: 2, 312 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -519,7 +532,7 @@ class NPCObjectiveDecider
 
     private NPCObjectivePlan CreateNoneTalkPlanFromTalkData(NPCAvatarAITalkData talkData)
     {
-        // Generated implementations: 2, 428 bytes total.
+        // Generated implementations: 2, 520 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

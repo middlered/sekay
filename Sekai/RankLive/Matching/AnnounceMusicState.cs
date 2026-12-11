@@ -111,13 +111,25 @@ class AnnounceMusicState
         ScreenLayerRankLiveCellPhone.SetUpFinalConfirm(/* … */);
         if (x8 == 0) goto B40;
         if (x9 == 0) goto B40;
+        if (x9 == 0) goto B40;
         if (x0 == 0) goto B40;
-        RankLive.Matching.MatchingView.ShowFinalConfirmationView(/* … */);
+        RankLive.Matching.FinalConfirmationView.ShowAsync(/* … */);
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         if (x8 == 0) goto B40;
         if (x8 == 0) goto B40;
         if (x8 == 0) goto B40;
+        if (x8 == 0) goto B40;
+        if (x22 == 0) goto B40;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B86;
+
+    B84:
         if (x0 == 0) goto B40;
-        RankLive.Matching.FinalConfirmationView.SetInteractiveUiActive(/* … */);
+        UnityEngine.GameObject.SetActive(/* … */);
+        // cmp x23, x8
+        if (ArmCondition.LT) goto B84;
+
+    B86:
         MusicUtility.SafeAddScreenLayerMusicSelectBackground(/* … */);
         if (x8 == 0) goto B40;
         if (x8 == 0) goto B40;
@@ -139,8 +151,11 @@ class AnnounceMusicState
         RankLive.Matching.FinalConfirmationView.set_InteractableOpenStampButton(/* … */);
         if (x8 == 0) goto B10;
         if (x8 == 0) goto B10;
+        if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
-        TailCall(Sekai.RankLive.Matching.MatchingView.HideAnnounceMusicView);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B10;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B10:
         UnresolvedCall();
@@ -150,8 +165,8 @@ class AnnounceMusicState
     {
         if (x8 == 0) goto B4;
         if (x8 == 0) goto B4;
-        if (x0 == 0) goto B4;
-        TailCall(Sekai.RankLive.Matching.MatchingView.UpdateAnnounceMusicView);
+        if (x8 == 0) goto B4;
+        return;
 
     B4:
         UnresolvedCall();

@@ -95,7 +95,7 @@ class CommonWebviewDialog
     {
         if (x0 == 0) goto B2;
         UniWebView.Hide(/* … */);
-        DialogBase.Close(/* … */);
+        CallIndirect(x9);
         return;
 
     B2:
@@ -111,7 +111,7 @@ class CommonWebviewDialog
         UnresolvedCall();
         if (w0 == 0) goto B7;
         UnresolvedCall();
-        TailCall(Sekai.DialogBase.Close);
+        TailJumpIndirect(x2);
 
     B7:
         UnresolvedCall();

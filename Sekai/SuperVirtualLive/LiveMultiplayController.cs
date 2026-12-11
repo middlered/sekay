@@ -5,20 +5,37 @@ class LiveMultiplayController
 {
     public LiveMultiplayController()
     {
-        TailCall(Sekai.SuperVirtualLive.LiveMultiplayControllerBase..ctor);
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        _ = Core.VirtualLive.VirtualLiveConfig.ItemCommitIntervalSec;
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     protected override void Awake()
     {
-        TailCall(Sekai.SuperVirtualLive.LiveMultiplayControllerBase.Awake);
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B6:
+        SuperVirtualLive.MultiplayControllerBase.Awake(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        TailCall(Unresolved);
     }
 
     public override void Destroy(bool deleteStorageCache = true)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
         TailCall(Sekai.SuperVirtualLive.MultiplayControllerBase.Destroy);
     }
@@ -179,7 +196,6 @@ class LiveMultiplayController
         if (w0 == 0) goto B17;
         if (x0 == 0) goto B7;
         SuperVirtualLive.LiveRoomBase.Ready(/* … */);
-        if (w8 == 0) goto B17;
         SuperVirtualLive.LiveMultiplayControllerBase.ConnectGroup(/* … */);
 
     B17:
@@ -191,11 +207,19 @@ class LiveMultiplayController
 
     public bool ReturnVirtualLiveLobby()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B12:
-        SuperVirtualLive.LiveMultiplayControllerBase.DisconnectGroup(/* … */);
+    B14:
+        if (x0 == 0) goto B17;
+        System.Threading.CancellationTokenSource.Cancel(/* … */);
+        if (x0 == 0) goto B17;
+        System.Threading.CancellationTokenSource.Dispose(/* … */);
+
+    B17:
+        UnresolvedCall();
+        if (x0 == 0) goto B11;
+        SuperVirtualLive.LiveGroupBase.Leave(/* … */);
         if (x8 == 0) goto B11;
         // cmp w8, #3
         if (ArmCondition.EQ) goto B9;
@@ -211,7 +235,7 @@ class LiveMultiplayController
 
     public void Setup()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B80;
+        if ((w8 & (1UL << 0)) != 0) goto B87;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -225,9 +249,9 @@ class LiveMultiplayController
         UnresolvedCall();
         UnresolvedCall();
 
-    B80:
+    B87:
         UnresolvedCall();
-        CallConstructor<SuperVirtualLive.LiveRoomBase>(/* … */);
+        CallConstructor<SuperVirtualLive.LiveRoom>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B78;
         CP.Realtime.MultiplayCore<object>.TakeOverRoomModule(/* … */);
@@ -305,7 +329,12 @@ class LiveMultiplayController
         if (ArmCondition.LO) goto B78;
         // cmp x10, x9
         if (ArmCondition.NE) goto B78;
-        SuperVirtualLive.LiveMultiplayControllerBase.AttachRoomLinkItem(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B90;
+        UnresolvedCall();
+
+    B90:
+        if (x0 == 0) goto B78;
+        UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
 
@@ -326,15 +355,15 @@ class LiveMultiplayController
         if (ArmCondition.HS) goto B48;
 
     B47:
-        goto B82;
+        goto B92;
 
     B48:
         // cmp x11, x10
 
-    B82:
+    B92:
         UnresolvedCall();
         CallConstructor<SuperVirtualLive.RoomLinkVirtualItem>(/* … */);
-        if (x26 == 0) goto B78;
+        if (x28 == 0) goto B78;
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
@@ -345,7 +374,12 @@ class LiveMultiplayController
         if (ArmCondition.LO) goto B78;
         // cmp x10, x9
         if (ArmCondition.NE) goto B78;
-        SuperVirtualLive.LiveMultiplayControllerBase.AttachRoomLinkItem(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B95;
+        UnresolvedCall();
+
+    B95:
+        if (x0 == 0) goto B78;
+        UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
 
@@ -366,15 +400,15 @@ class LiveMultiplayController
         if (ArmCondition.HS) goto B67;
 
     B66:
-        goto B84;
+        goto B97;
 
     B67:
         // cmp x11, x10
 
-    B84:
+    B97:
         UnresolvedCall();
         CallConstructor<SuperVirtualLive.RoomLinkMessage>(/* … */);
-        if (x26 == 0) goto B78;
+        if (x28 == 0) goto B78;
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B71;
         UnresolvedCall();
@@ -385,7 +419,12 @@ class LiveMultiplayController
         if (ArmCondition.LO) goto B78;
         // cmp x10, x9
         if (ArmCondition.NE) goto B78;
-        TailCall(Sekai.SuperVirtualLive.LiveMultiplayControllerBase.AttachRoomLinkItem);
+        if ((w8 & (1UL << 0)) != 0) goto B100;
+        UnresolvedCall();
+
+    B100:
+        if (x0 == 0) goto B78;
+        TailCall(Unresolved);
 
     B78:
         UnresolvedCall();
@@ -418,11 +457,30 @@ class LiveMultiplayController
 
     protected override void Update()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B35;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B51;
+        if ((w8 & (1UL << 0)) == 0) goto B52;
 
-    B35:
-        SuperVirtualLive.LiveMultiplayControllerBase.Update(/* … */);
+    B49:
+        if (x0 != 0) goto B53;
+        goto B32;
+
+    B51:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B49;
+
+    B52:
+        UnresolvedCall();
+        if (x0 == 0) goto B32;
+
+    B53:
+        _ = CP.Realtime.MultiplayCore<object>.InRoom;
+        if (w0 == 0) goto B56;
+        _ = UnityEngine.Time.deltaTime;
+        // fcmp s0, #0.0
+        if (ArmCondition.HI) goto B56;
+        SuperVirtualLive.MultiplayControllerBase.SaveConnectData(/* … */);
+
+    B56:
         if (x8 == 0) goto B32;
         // cmp w8, #2
         if (ArmCondition.NE) goto B18;

@@ -455,6 +455,33 @@ class EventRankingCell
         CallConstructor<CardThumbnailViewDataBase>(/* … */);
         if (x22 == 0) goto B86;
         CallIndirect(x9);
+        if ((w8 & (1UL << 0)) != 0) goto B97;
+        if (x0 == 0) goto B103;
+        CardMemorialUtility.CanShowOtherUserMemorialEffect(/* … */);
+        if (x22 != 0) goto B104;
+        goto B86;
+
+    B10:
+        if (x8 == 0) goto B99;
+        if ((w8 & (1UL << 0)) == 0) goto B100;
+
+    B12:
+        if (w8 == 0) goto B101;
+
+    B13:
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+
+    B14:
+        UnresolvedCall();
+
+    B15:
+        if (w8 != 0) goto B96;
+        UnresolvedCall();
+
+    B96:
+        CP.LogUtility.LogError(/* … */);
+
+    B97:
         EventRanking.EventRankingCell.DestroyHonors(/* … */);
         Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
         if (w0 == 0) goto B18;
@@ -464,25 +491,24 @@ class EventRankingCell
         if (w21 != 0) goto B90;
         goto B29;
 
-    B10:
-        if (x8 == 0) goto B78;
-        if ((w8 & (1UL << 0)) == 0) goto B79;
-
-    B12:
-        if (w8 == 0) goto B80;
-
-    B13:
-        if ((w8 & (1UL << 0)) != 0) goto B15;
-
-    B14:
+    B99:
         UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B12;
 
-    B15:
-        if (w8 != 0) goto B89;
+    B100:
         UnresolvedCall();
+        if (w8 != 0) goto B13;
 
-    B89:
-        CP.LogUtility.LogError(/* … */);
+    B101:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        goto B15;
+
+    B103:
+        if (x22 == 0) goto B86;
+
+    B104:
+        UIPartsCardThumbnail.SetMemorialEffect(/* … */);
         EventRanking.EventRankingCell.DestroyHonors(/* … */);
         Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
         if (w0 != 0) goto B8;
@@ -496,11 +522,11 @@ class EventRankingCell
         goto B30;
 
     B21:
-        if (x8 == 0) goto B82;
-        if ((w8 & (1UL << 0)) == 0) goto B83;
+        if (x8 == 0) goto B78;
+        if ((w8 & (1UL << 0)) == 0) goto B79;
 
     B23:
-        if (w8 == 0) goto B84;
+        if (w8 == 0) goto B80;
 
     B24:
         if ((w8 & (1UL << 0)) != 0) goto B26;
@@ -625,26 +651,13 @@ class EventRankingCell
 
     B78:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
 
     B79:
         UnresolvedCall();
-        if (w8 != 0) goto B13;
-
-    B80:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B14;
-        goto B15;
-
-    B82:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B23;
-
-    B83:
-        UnresolvedCall();
         if (w8 != 0) goto B24;
 
-    B84:
+    B80:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B25;
         goto B26;
@@ -693,6 +706,19 @@ class EventRankingCell
         TailCall(Sekai.UIPartsCardThumbnail.SetupTween);
 
     B5:
+        UnresolvedCall();
+    }
+
+    private static bool ShouldShowOtherUserMemorialEffect(UserRanking ranking)
+    {
+        if (x0 == 0) goto B4;
+        if (x8 == 0) goto B3;
+        TailCall(Sekai.CardMemorialUtility.CanShowOtherUserMemorialEffect);
+
+    B3:
+        return Result();
+
+    B4:
         UnresolvedCall();
     }
 

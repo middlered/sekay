@@ -97,10 +97,12 @@ class MusicScoreCreatorTopCreatorInfoView
 
     public void Setup(MusicScoreCreatorInfoData data, Action onClickToProfileButton)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         if (x21 == 0) goto B13;
         Utility.UserDataUtility.GetResolvedDisplayUserName(/* … */);
         if (x22 == 0) goto B13;
@@ -108,6 +110,16 @@ class MusicScoreCreatorTopCreatorInfoView
         if (x1 == 0) goto B7;
         if (x0 == 0) goto B13;
         CallIndirect(x9);
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        if (x22 == 0) goto B13;
+        UIPartsCardThumbnail.SetMemorialEffect(/* … */);
 
     B7:
         if (x8 != 0) goto B10;

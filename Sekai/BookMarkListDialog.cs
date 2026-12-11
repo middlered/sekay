@@ -17,15 +17,10 @@ class BookMarkListDialog
         UnresolvedCall();
     }
 
-    public void Setup(UserStoryEpisodeBookmark[] userStoryEpisodeBookmarkList, StoryType storyType, Action<UserStoryEpisodeBookmark> onDeleteBookMark, Action<UserStoryEpisodeBookmark> onRenameBookMark, Action<UserStoryEpisodeBookmark> onPlayBookMark, Nullable<int> selectTalkId)
+    public void Setup(UserStoryEpisodeBookmark[] userStoryEpisodeBookmarkList, StoryType[] storyTypes, Action<UserStoryEpisodeBookmark> onDeleteBookMark, Action<UserStoryEpisodeBookmark> onRenameBookMark, Action<UserStoryEpisodeBookmark> onPlayBookMark, int selectIndex)
     {
-        // Generated implementations: 6, 1128 bytes total.
+        // Generated implementations: 5, 816 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -45,10 +40,11 @@ class BookMarkListDialog
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
         if (x0 == 0) goto B24;
         UnityEngine.GameObject.SetActive(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B29;
         if (x0 == 0) goto B24;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B24;
@@ -58,21 +54,7 @@ class BookMarkListDialog
         if (x0 == 0) goto B24;
         UnityEngine.Behaviour.set_enabled(/* … */);
 
-    B10:
-        if ((w8 & (1UL << 0)) != 0) goto B25;
-        UnresolvedCall();
-
-    B25:
-        UnresolvedCall();
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B15;
-        System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x23 == 0) goto B24;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
-
-    B15:
+    B29:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
         goto B19;

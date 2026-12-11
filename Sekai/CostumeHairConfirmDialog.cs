@@ -5,7 +5,7 @@ class CostumeHairConfirmDialog
 {
     public CostumeHairConfirmDialog()
     {
-        TailCall(Sekai.Common2ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     public void Setup(int costumeId, bool isHairChange, UnitType selectUnitType)

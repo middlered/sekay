@@ -851,6 +851,7 @@ class OfflineMysekaiRoom
         if (x28 == 0) goto B151;
         System.String.op_Equality(/* … */);
         UnresolvedCall();
+        CardMemorialUtility.ShouldPlayMemorialAnimation(/* … */);
         if (x21 == 0) goto B152;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B349;
@@ -1307,6 +1308,7 @@ class OfflineMysekaiRoom
     B188:
         UnresolvedCall();
         goto B299;
+        goto B293;
         goto B293;
         goto B293;
         goto B293;

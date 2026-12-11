@@ -88,13 +88,7 @@ class UIModelView
         UnresolvedCall();
         Live2D.Live2DModelView<object>.BindModel(/* … */);
         if (x19 == 0) goto B6;
-        if ((w8 & (1UL << 0)) != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
-        UnresolvedCall();
-        CallConstructor<Character2DModel>(/* … */);
-        TailCall(Sekai.Live2D.ScenarioModel.SetLipSyncPowKValue);
+        TailCall(Sekai.Live2D.ScenarioModel.SetCharacterId);
 
     B6:
         UnresolvedCall();

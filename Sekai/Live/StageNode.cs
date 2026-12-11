@@ -106,22 +106,22 @@ class StageNode
         if (x8 == 0) goto B27;
         if (x9 == 0) goto B32;
 
-    B264:
-        // cmp x27, x9
+    B375:
+        // cmp x19, x9
         if (ArmCondition.GE) goto B320;
-        // cmp x27, x9
+        // cmp x19, x9
         if (ArmCondition.GE) goto B320;
         UnresolvedCall();
         CallConstructor<Core.CharacterAdjuster.CharacterAdjustData>(/* … */);
-        if (x28 == 0) goto B266;
+        if (x28 == 0) goto B377;
         UnresolvedCall();
         if (x0 == 0) goto B171;
 
-    B266:
-        // cmp x27, x8
+    B377:
+        // cmp x19, x8
         if (ArmCondition.HS) goto B169;
         UnresolvedCall();
-        if (x8 != 0) goto B264;
+        if (x8 != 0) goto B375;
 
     B27:
         UnresolvedCall();
@@ -143,20 +143,25 @@ class StageNode
         if (ArmCondition.GE) goto B204;
 
     B320:
-        if ((w8 & (1UL << 0)) != 0) goto B322;
+        if ((w8 & (1UL << 0)) != 0) goto B378;
         UnresolvedCall();
 
-    B322:
-        if (x0 == 0) goto B176;
+    B378:
+        if (x21 == 0) goto B176;
         // cmp w9, #1
         if (ArmCondition.NE) goto B334;
-        if ((w8 & (1UL << 0)) != 0) goto B326;
+        if ((w8 & (1UL << 0)) != 0) goto B380;
         UnresolvedCall();
-        if (x0 == 0) goto B197;
+        if (x21 == 0) goto B197;
 
-    B326:
-        Live.Model.MusicVideoModel.GetVLAddonSettings(/* … */);
-        if (x0 == 0) goto B328;
+    B380:
+        if ((w8 & (1UL << 0)) != 0) goto B382;
+        UnresolvedCall();
+
+    B382:
+        if (x0 == 0) goto B185;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (x8 == 0) goto B328;
         if ((w8 & (1UL << 0)) != 0) goto B335;
 
     B328:
@@ -199,16 +204,16 @@ class StageNode
         UnresolvedCall();
 
     B40:
-        if (x9 == 0) goto B185;
-        if (x10 == 0) goto B186;
+        if (x9 == 0) goto B186;
         if (x10 == 0) goto B187;
+        if (x10 == 0) goto B188;
         if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         if (x9 == 0) goto B198;
 
     B41:
-        if (x8 == 0) goto B188;
-        if (x0 == 0) goto B189;
+        if (x8 == 0) goto B189;
+        if (x0 == 0) goto B190;
         _ = UnityEngine.Component.transform;
         Core.StageFactory.LoadHeightFog(/* … */);
         UnresolvedCall();
@@ -240,7 +245,7 @@ class StageNode
         Rendering.PlanarReflectionPass.SetShaderEnableKeyword(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B60;
         _ = Rendering.PlanarReflectionPass.Instance;
-        if (x0 == 0) goto B190;
+        if (x0 == 0) goto B191;
 
     B60:
         _ = Rendering.EffectDistortionManager.Instance;
@@ -253,7 +258,7 @@ class StageNode
 
     B63:
         Core.StageFactory.LoadStageDecorations(/* … */);
-        if (x8 == 0) goto B191;
+        if (x8 == 0) goto B192;
 
     B65:
         UnresolvedCall();
@@ -261,7 +266,7 @@ class StageNode
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B77;
         Core.StageFactory.LoadStageDecorations(/* … */);
-        if (x0 == 0) goto B192;
+        if (x0 == 0) goto B364;
         if ((w8 & (1UL << 0)) == 0) goto B77;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
@@ -473,35 +478,42 @@ class StageNode
         CP.GameObjectUtility.ChangeLayer(/* … */);
 
     B296:
-        if ((w8 & (1UL << 0)) == 0) goto B297;
+        if ((w8 & (1UL << 0)) == 0) goto B384;
         if (w8 != 0) goto B144;
         UnresolvedCall();
 
     B144:
         CP.GameObjectUtility.ChangeLayer(/* … */);
 
-    B297:
+    B384:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         UnresolvedCall();
-        CallConstructor<Live.Model.MusicVideoStageModel>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B301;
-        if ((w8 & (1UL << 0)) != 0) goto B299;
+        if ((w8 & (1UL << 0)) != 0) goto B385;
         UnresolvedCall();
 
-    B299:
-        if (x0 == 0) goto B364;
-        Live.Model.MusicVideoModel.RegisterCutInStageModel(/* … */);
-        goto B157;
+    B385:
+        if (x8 == 0) goto B393;
+        if (x19 == 0) goto B395;
+        UnresolvedCall();
+        if (x0 == 0) goto B396;
+        // cmp w21, w8
+        if (ArmCondition.HS) goto B365;
+        goto B392;
 
     B301:
-        if ((w8 & (1UL << 0)) != 0) goto B148;
+        if ((w8 & (1UL << 0)) != 0) goto B390;
         UnresolvedCall();
 
-    B148:
-        if (x0 == 0) goto B365;
-        Live.Model.MusicVideoModel.RegisterMainStageModel(/* … */);
+    B390:
+        if (x8 == 0) goto B394;
 
-    B157:
+    B392:
+        UnresolvedCall();
         // cmp x9, x8
         if (ArmCondition.NE) goto B182;
         return;
@@ -638,6 +650,23 @@ class StageNode
         goto B308;
 
     B364:
+        UnresolvedCall();
+        goto B308;
+
+    B393:
+        UnresolvedCall();
+        goto B308;
+
+    B394:
+        UnresolvedCall();
+        goto B308;
+
+    B395:
+        UnresolvedCall();
+        goto B308;
+
+    B396:
+        UnresolvedCall();
         UnresolvedCall();
         goto B308;
 

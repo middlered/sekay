@@ -5,7 +5,7 @@ class DeckEditDataService
 {
     public DeckEditDataService()
     {
-        TailCall(System.Object..ctor);
+        TailCall(Sekai.Service.ServiceBase..ctor);
     }
 
     public PutUserDeckAPI CreatePutUserDeckAPI(PutUserDeckRequest userDeckRequest)

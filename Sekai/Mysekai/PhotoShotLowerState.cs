@@ -219,7 +219,8 @@ class PhotoShotLowerState
         // cmp w0, #8
         if (ArmCondition.EQ) goto B9;
         if (x8 == 0) goto B10;
-        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B10;
+        Mysekai.NPCAvatarAIModel.SetPhotoShotMode(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
         Mysekai.GameStateManager.HasContext(/* … */);

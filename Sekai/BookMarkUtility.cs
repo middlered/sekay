@@ -3,19 +3,20 @@ namespace Sekai;
 
 class BookMarkUtility
 {
-    public static void CreateBookMark(string text, int storyEpisodeId, int talkId, BookMarkService service, MonoBehaviour executor, Action<UserStoryEpisodeBookmark> onPlayBookMark, Action<APICore<PostStoryEpisodeBookmarkRequest, PostStoryEpisodeBookmarkResponse>> finished, Action onCancel)
+    public static void CreateBookMark(string text, int storyEpisodeId, int talkId, BookMarkService service, BookMarkService[] listServices, MonoBehaviour executor, Action<UserStoryEpisodeBookmark, BookMarkService> onPlayBookMark, Action<APICore<PostStoryEpisodeBookmarkRequest, PostStoryEpisodeBookmarkResponse>> finished, Action onCancel)
     {
-        // Generated implementations: 1, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        // Generated implementations: 1, 64 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B13:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B8;
+        if (x19 == 0) goto B8;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -24,22 +25,22 @@ class BookMarkUtility
         UnresolvedCall();
         if (x8 == 0) goto B8;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B7;
+        if (w0 == 0) goto B16;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x19 == 0) goto B8;
+        if (x20 == 0) goto B8;
         TailCall(Sekai.BookMarkService.ExecuteGetBookMark);
 
-    B7:
+    B16:
         TailCall(Sekai.BookMarkUtility.ShowCreateBookMarkDialog);
 
     B8:
         UnresolvedCall();
     }
 
-    private static void DeleteBookMark(UserStoryEpisodeBookmark userStoryEpisodeBookmark, BookMarkService bookMarkService, Action<UserStoryEpisodeBookmark> onPlayBookMark, Action onCancel)
+    private static void DeleteBookMark(UserStoryEpisodeBookmark userStoryEpisodeBookmark, BookMarkService bookMarkService, BookMarkService[] bookMarkServices, Action<UserStoryEpisodeBookmark, BookMarkService> onPlayBookMark, Action onCancel)
     {
-        // Generated implementations: 3, 452 bytes total.
+        // Generated implementations: 4, 500 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
@@ -55,6 +56,7 @@ class BookMarkUtility
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B9;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -149,34 +151,34 @@ class BookMarkUtility
         UnresolvedCall();
     }
 
-    private static void OnRenameBookMark(int storyEpisodeId, int talkId, string name, BookmarkNameEditStatusType type, BookMarkService bookMarkService, Action<UserStoryEpisodeBookmark> onPlayBookMark, Action onCancelBookMarkList)
+    private static void OnRenameBookMark(int storyEpisodeId, int talkId, string name, BookmarkNameEditStatusType type, BookMarkService bookMarkService, BookMarkService[] bookMarkServices, Action<UserStoryEpisodeBookmark, BookMarkService> onPlayBookMark, Action onCancelBookMarkList)
     {
         // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B9:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x26 == 0) goto B5;
+        if (x27 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x23 == 0) goto B5;
+        if (x21 == 0) goto B5;
         TailCall(Sekai.BookMarkService.ExecuteRenameBookMark);
 
     B5:
         UnresolvedCall();
     }
 
-    private static void RenameBookMark(UserStoryEpisodeBookmark userStoryEpisodeBookmark, BookMarkService bookMarkService, Action<UserStoryEpisodeBookmark> onPlayBookMark, Action onCancelBookMarkList)
+    private static void RenameBookMark(UserStoryEpisodeBookmark userStoryEpisodeBookmark, BookMarkService bookMarkService, BookMarkService[] bookMarkServices, Action<UserStoryEpisodeBookmark, BookMarkService> onPlayBookMark, Action onCancelBookMarkList)
     {
-        // Generated implementations: 2, 184 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        // Generated implementations: 3, 264 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -188,26 +190,29 @@ class BookMarkUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B14:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B9;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
         if (x19 == 0) goto B9;
-        if (w8 != 0) goto B6;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B9;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B6:
+    B17:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B9;
+        if (x21 == 0) goto B9;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
+        if (x8 == 0) goto B9;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B9;
+        if (x20 == 0) goto B9;
         TailCall(Sekai.BookMarkRenameDialog.Setup);
 
     B9:
@@ -229,22 +234,15 @@ class BookMarkUtility
 
     public static UniTask ShowBookMarkListDialog(BookMarkService bookMarkService, Action<UserStoryEpisodeBookmark> onPlayBookMark, Action onCancel, Nullable<int> selectTalkId)
     {
-        // Async MoveNext: 2012 bytes, 103 blocks, 38 conditional branches.
-        // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
-        // Async call: Sekai.BookMarkListDialog.Setup x1
-        // Async call: Sekai.ScreenManager.Show2ButtonDialog<object> x1
-        // Async call: Sekai.ScreenManager.get_Instance x1
-        // Async call: System.Action..ctor x1
-        // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x2
-        // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
-        // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
+        // Async MoveNext: 1368 bytes, 75 blocks, 30 conditional branches.
+        // Async call: Sekai.BookMarkUtility.ShowBookMarkListDialog x1
+        // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 6, 2116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x1
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -254,7 +252,38 @@ class BookMarkUtility
         return Result();
     }
 
-    private static void ShowCreateBookMarkDialog(string text, int storyEpisodeId, int talkId, BookMarkService service, MonoBehaviour executor, Action<UserStoryEpisodeBookmark> onPlayBookMark, Action<APICore<PostStoryEpisodeBookmarkRequest, PostStoryEpisodeBookmarkResponse>> finished, Action onCancel)
+    public static UniTask ShowBookMarkListDialog(BookMarkService[] bookMarkServices, Action<UserStoryEpisodeBookmark, BookMarkService> onPlayBookMark, Action onCancel, Predicate<UserStoryEpisodeBookmark> isSelectTarget)
+    {
+        // Async MoveNext: 3088 bytes, 149 blocks, 57 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
+        // Async call: Sekai.BookMarkListDialog.Setup x1
+        // Async call: Sekai.ScreenManager.Show2ButtonDialog<object> x1
+        // Async call: Sekai.ScreenManager.get_Instance x1
+        // Async call: System.Action..ctor x1
+        // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x3
+        // Async call: System.Array.FindIndex<__Il2CppFullySharedGenericType> x1
+        // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x4
+        // Async call: System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
+        // Async call: System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x2
+        // Async call: System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
+        // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x3
+        // Async call: System.Object..ctor x1
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private static void ShowCreateBookMarkDialog(string text, int storyEpisodeId, int talkId, BookMarkService service, BookMarkService[] listServices, MonoBehaviour executor, Action<UserStoryEpisodeBookmark, BookMarkService> onPlayBookMark, Action<APICore<PostStoryEpisodeBookmarkRequest, PostStoryEpisodeBookmarkResponse>> finished, Action onCancel)
     {
         // Generated implementations: 4, 300 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B11;
@@ -281,10 +310,11 @@ class BookMarkUtility
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        UnresolvedCall();
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B5:
+    B15:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -318,4 +348,5 @@ class BookMarkUtility
         TailCall(System.String.Concat);
     }
 
+    // Generated implementations without a unique parent method: 16.
 }

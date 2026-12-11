@@ -113,8 +113,10 @@ class NPCTalkReservationUtility
         if (x0 == 0) goto B11;
         _ = Mysekai.NPCAvatarPresenter.ActionModel;
         if (x0 == 0) goto B44;
-        Mysekai.NPCActionModel.ClearTalkReservationIfMatch(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
+        if (x8 == 0) goto B11;
+        // cmp x8, x20
+        if (ArmCondition.NE) goto B11;
+        UnresolvedCall();
         if (x19 == 0) goto B45;
         UnresolvedCall();
         goto B11;
@@ -203,7 +205,7 @@ class NPCTalkReservationUtility
     B5:
         _ = Mysekai.NPCAvatarPresenter.ActionModel;
         if (x0 == 0) goto B7;
-        TailCall(Sekai.Mysekai.NPCActionModel.ConsumeTalkReservation);
+        TailCall(Unresolved);
 
     B7:
         UnresolvedCall();
@@ -395,14 +397,22 @@ class NPCTalkReservationUtility
 
     public static bool TryReserve(NPCAvatarPresenter member, NPCTalkReservation reservation)
     {
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B9;
         _ = Mysekai.NPCAvatarPresenter.ActionModel;
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B9;
         _ = Mysekai.NPCAvatarPresenter.ActionModel;
         if (x0 == 0) goto B5;
-        TailCall(Sekai.Mysekai.NPCActionModel.TrySetTalkReservation);
+        if (x19 == 0) goto B4;
+        if (x8 == 0) goto B10;
+
+    B9:
+        return Result();
 
     B4:
+        return Result();
+
+    B10:
+        UnresolvedCall();
         return Result();
 
     B5:
@@ -419,7 +429,7 @@ class NPCTalkReservationUtility
         UnresolvedCall();
         if (x20 == 0) goto B10;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B12;
         // cmp w8, #1
         if (ArmCondition.EQ) goto B7;
         if (w8 != 0) goto B9;
@@ -428,7 +438,7 @@ class NPCTalkReservationUtility
     B7:
         TailCall(Sekai.Mysekai.NPCMultiFixtureRecruitUtility.TryStartSubFromReservation);
 
-    B8:
+    B12:
         TailCall(Sekai.Mysekai.CommunicationWhileDoingWaitLowerState.TryStartSubFromReservation);
 
     B9:

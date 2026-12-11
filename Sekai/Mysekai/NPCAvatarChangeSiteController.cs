@@ -916,18 +916,24 @@ class NPCAvatarChangeSiteController
     private static void MoveNPC(NPCAvatarChangeSiteData moveCharacterDataList)
     {
         // cmp w20, #1
-        if (ArmCondition.NE) goto B41;
+        if (ArmCondition.NE) goto B48;
         if (x1 == 0) goto B11;
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        if (w0 == 0) goto B41;
+        if (w0 == 0) goto B48;
         if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
         Mysekai.NPCAvatarAIModel.SetSiteChangeObjective(/* … */);
         if (x8 == 0) goto B11;
-        if (x0 == 0) goto B11;
-        TailCall(Sekai.Mysekai.NPCAvatarAIModel.SetCanInterruptTalkData);
+        if (x19 == 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B47;
+        UnresolvedCall();
 
-    B41:
+    B47:
+        UnresolvedCall();
+        CallConstructor<Mysekai.NPCAvatarInterruptData>(/* … */);
+        TailCall(Unresolved);
+
+    B48:
         return;
 
     B11:

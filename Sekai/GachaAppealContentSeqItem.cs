@@ -36,6 +36,19 @@ class GachaAppealContentSeqItem
         return;
     }
 
+    private IEnumerator FinishTimerCoroutine(float duration)
+    {
+        // Generated implementations: 6, 396 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        return Result();
+    }
+
     public virtual void ForceFinish()
     {
         if ((w8 & (1UL << 0)) != 0) goto B14;
@@ -121,10 +134,66 @@ class GachaAppealContentSeqItem
         UnresolvedCall();
     }
 
-    public virtual void Play()
+    public void PauseFinishTimer()
+    {
+        return;
+    }
+
+    public void PauseMovies()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B18;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B18;
+        goto B6;
+
+    B5:
+        // cmp x21, x8
+        if (ArmCondition.GE) goto B18;
+
+    B6:
+        if (w8 == 0) goto B9;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+        goto B10;
+
+    B9:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+
+    B10:
+        if (x19 == 0) goto B19;
+        if (w8 == 0) goto B14;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+        goto B15;
+
+    B14:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+
+    B15:
+        if (x19 == 0) goto B19;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B5;
+        CallIndirect(x9);
+        goto B5;
+
+    B18:
+        return;
+
+    B19:
+        UnresolvedCall();
+    }
+
+    public virtual void Play()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
@@ -139,25 +208,30 @@ class GachaAppealContentSeqItem
         if (ArmCondition.LT) goto B5;
 
     B7:
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B9:
+    B17:
         _ = ScreenManager.Instance;
         CP.SystemUtility.StopCoroutine(/* … */);
-        if (w8 == 0) goto B11;
-        return;
-
-    B11:
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
 
-    B13:
+    B20:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
         _ = ScreenManager.Instance;
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        CP.SystemUtility.DelayCall(/* … */);
-        UnresolvedCall();
+        if (x0 == 0) goto B14;
+        UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
+
+    B23:
         return;
 
     B14:
@@ -209,6 +283,63 @@ class GachaAppealContentSeqItem
         return;
 
     B10:
+        UnresolvedCall();
+    }
+
+    public void ResumeFinishTimer()
+    {
+        return;
+    }
+
+    public void ResumeMovies()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B18;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B18;
+        goto B6;
+
+    B5:
+        // cmp x21, x8
+        if (ArmCondition.GE) goto B18;
+
+    B6:
+        if (w8 == 0) goto B9;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+        goto B10;
+
+    B9:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+
+    B10:
+        if (x19 == 0) goto B19;
+        if (w8 == 0) goto B14;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+        goto B15;
+
+    B14:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+
+    B15:
+        if (x19 == 0) goto B19;
+        // cmp w8, #4
+        if (ArmCondition.NE) goto B5;
+        CallIndirect(x9);
+        goto B5;
+
+    B18:
+        return;
+
+    B19:
         UnresolvedCall();
     }
 

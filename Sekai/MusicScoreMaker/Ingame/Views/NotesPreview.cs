@@ -207,10 +207,10 @@ class NotesPreview
         if (x21 == 0) goto B16;
         MusicScoreMaker.Ingame.Models.MusicScoreMakerData.FindNote(/* … */);
         if (x0 == 0) goto B15;
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B19:
+    B20:
         MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.CalcNoteOperation(/* … */);
         // cmp x8, x22
         if (ArmCondition.LT) goto B10;

@@ -5,10 +5,7 @@ class EntryStandbyLowerState
 {
     public EntryStandbyLowerState(NPCAvatarPresenter presenter, NPCAvatarModel model, NPCUpperStateResult arrivalContext)
     {
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        TailCall(Unresolved);
+        TailCall(Sekai.Mysekai.NPCLowerStateBase..ctor);
     }
 
     protected override void OnEnter()

@@ -26,6 +26,7 @@ class UIPartsHonorImageViewModel
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x8 == 0) goto B14;
@@ -38,13 +39,21 @@ class UIPartsHonorImageViewModel
 
     B7:
         if (x8 == 0) goto B14;
+        System.String.op_Equality(/* … */);
+        if (w0 == 0) goto B19;
+        if (x8 == 0) goto B14;
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
         return Result();
 
     B10:
         Honor.UIPartsHonorImageViewModel.GetHonorRarity(/* … */);
         // cmp w0, #0
+        return Result();
+
+    B19:
+        if (x8 == 0) goto B14;
+        CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B11;
         return Result();
 
     B11:

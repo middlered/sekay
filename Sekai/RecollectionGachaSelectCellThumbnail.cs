@@ -109,6 +109,8 @@ class RecollectionGachaSelectCellThumbnail
         if (x0 == 0) goto B12;
         CallIndirect(x9);
         if (x0 == 0) goto B12;
+        UIPartsCardThumbnail.SetMemorialEffect(/* … */);
+        if (x0 == 0) goto B12;
         UIPartsCardThumbnail.set_Interactable(/* … */);
         RecollectionGachaSelectCellThumbnail.SetCardTypeSymbol(/* … */);
         if (x0 == 0) goto B12;

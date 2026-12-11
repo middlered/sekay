@@ -170,17 +170,18 @@ class AfterEditReactionLowerState
         if (x0 == 0) goto B8;
         _ = Mysekai.NPCAvatarPresenter.ActionModel;
         if (x0 == 0) goto B8;
-        _ = Mysekai.NPCActionModel.IsRotating;
-        if ((w0 & (1UL << 0)) != 0) goto B7;
+        // cmp w8, #0
+        if (ArmCondition.LE) goto B3;
+        return;
+
+    B3:
         if (x0 == 0) goto B8;
         Mysekai.NPCAvatarPresenter.ChangeStateTypeOnly(/* … */);
         Mysekai.NPCTweetUtility.ShowTweet(/* … */);
-        if (x0 == 0) goto B6;
+        if (x0 == 0) goto B10;
         Mysekai.NPCTweetUtility.PlayTweetAnimation(/* … */);
 
-    B6:
-
-    B7:
+    B10:
         return;
 
     B8:

@@ -118,7 +118,7 @@ class PageController
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x22 == 0) goto B11;
-        CharacterArchive.CharacterArchivePageBase.SetOnRenderEnd(/* … */);
+        UnresolvedCall();
         return Result();
 
     B11:
@@ -409,7 +409,7 @@ class PageController
         UI.RenderTextureRenderer.SetNeedRender(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        CharacterArchive.CharacterArchivePageBase.SetOnRenderEnd(/* … */);
+        UnresolvedCall();
         return;
 
     B12:
@@ -640,8 +640,8 @@ class PageController
         UI.RenderTextureRenderer.SetCanvasEnable(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B8;
-        CharacterArchive.CharacterArchivePageBase.SetOnRenderEnd(/* … */);
+        if (x21 == 0) goto B8;
+        UnresolvedCall();
         return;
 
     B8:

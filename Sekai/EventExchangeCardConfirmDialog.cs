@@ -12,7 +12,7 @@ class EventExchangeCardConfirmDialog
     {
         if (x0 == 0) goto B2;
         UIPartsCardHorizontal.Unload(/* … */);
-        TailJumpIndirect(x2);
+        TailCall(Sekai.DialogBase.Close);
 
     B2:
         UnresolvedCall();

@@ -37,6 +37,44 @@ class MusicScoreMakerPublishCompletedDialog
         UnresolvedCall();
     }
 
+    private void FitLevelPlate(RectTransform row)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B12;
+        UIPartsMusicDifficultyPlayLevel.KeepDigitHeight(/* … */);
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(/* … */);
+        UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(/* … */);
+        UnityEngine.UI.LayoutUtility.GetPreferredWidth(/* … */);
+        if (x0 == 0) goto B12;
+        _ = UnityEngine.RectTransform.sizeDelta;
+        if (x0 == 0) goto B12;
+        _ = UnityEngine.RectTransform.anchoredPosition;
+        // fcmp s10, s0
+        if (x21 == 0) goto B12;
+        _ = UnityEngine.RectTransform.sizeDelta;
+        UnityEngine.RectTransform.set_sizeDelta(/* … */);
+        if (x21 == 0) goto B12;
+        _ = UnityEngine.RectTransform.anchoredPosition;
+        UnityEngine.RectTransform.set_anchoredPosition(/* … */);
+        if (x20 == 0) goto B12;
+        _ = UnityEngine.RectTransform.sizeDelta;
+        UnityEngine.RectTransform.set_sizeDelta(/* … */);
+        if (x19 == 0) goto B12;
+        _ = UnityEngine.RectTransform.sizeDelta;
+        UnityEngine.RectTransform.set_sizeDelta(/* … */);
+        TailCall(UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate);
+
+    B12:
+        UnresolvedCall();
+    }
+
     protected override void InitializeAnimation()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -76,6 +114,7 @@ class MusicScoreMakerPublishCompletedDialog
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -97,6 +136,15 @@ class MusicScoreMakerPublishCompletedDialog
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B19;
         UnityEngine.GameObject.SetActive(/* … */);
+        // cmp w22, #0
+        if (x0 == 0) goto B19;
+        _ = UnityEngine.GameObject.transform;
+        if (x0 == 0) goto B27;
+        // cmp x9, x1
+        if (ArmCondition.NE) goto B29;
+
+    B27:
+        MusicScoreMaker.OutGame.Publish.MusicScoreMakerPublishCompletedDialog.FitLevelPlate(/* … */);
         if (x8 == 0) goto B19;
         if (x0 == 0) goto B19;
         UI.CustomTextMesh.SetText(/* … */);
@@ -111,6 +159,9 @@ class MusicScoreMakerPublishCompletedDialog
         TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);
 
     B19:
+        UnresolvedCall();
+
+    B29:
         UnresolvedCall();
     }
 

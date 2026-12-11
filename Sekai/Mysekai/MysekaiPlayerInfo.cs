@@ -456,7 +456,7 @@ class MysekaiPlayerInfo
 
     B28:
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B33;
+        if ((w0 & (1UL << 0)) == 0) goto B154;
         if (x0 == 0) goto B93;
         _ = UnityEngine.Component.gameObject;
         if (w8 != 0) goto B32;
@@ -466,8 +466,8 @@ class MysekaiPlayerInfo
         UnityEngine.Object.Destroy(/* … */);
         UnresolvedCall();
 
-    B33:
-        if (x22 == 0) goto B81;
+    B154:
+        if (x21 == 0) goto B80;
         _ = Mysekai.PlayerAvatarPresenter.UserId;
         CP.TextUtility.StringToLong(/* … */);
         Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
@@ -484,9 +484,9 @@ class MysekaiPlayerInfo
         _ = Avatar.AvatarInfoBase.NickName;
 
     B40:
-        if (x24 == 0) goto B80;
+        if (x24 == 0) goto B158;
         CallIndirect(x9);
-        if (x20 == 0) goto B82;
+        if (x20 == 0) goto B81;
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
         Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
@@ -514,18 +514,22 @@ class MysekaiPlayerInfo
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<CardThumbnailViewDataBase>(/* … */);
-        if (x24 == 0) goto B83;
+        if (x24 == 0) goto B82;
         UnresolvedCall();
         CallConstructor<UserCard>(/* … */);
         UnresolvedCall();
-        if (x0 == 0) goto B84;
+        if (x0 == 0) goto B83;
         UnresolvedCall();
-        if (x0 == 0) goto B80;
+        if (x0 == 0) goto B158;
         // cmp w10, #0
         UnresolvedCall();
-        if (x8 == 0) goto B85;
-        if (x0 == 0) goto B86;
+        if (x8 == 0) goto B84;
+        if (x0 == 0) goto B85;
         CallIndirect(x9);
+        _ = Mysekai.PlayerAvatarPresenter.UserId;
+        CardMemorialUtility.CanShowSyncedMemorialEffect(/* … */);
+        if (x25 == 0) goto B86;
+        UIPartsCardThumbnail.SetMemorialEffect(/* … */);
         if (x0 == 0) goto B87;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B57;
@@ -579,7 +583,7 @@ class MysekaiPlayerInfo
         _ = UnityEngine.RectTransform.sizeDelta;
 
     B73:
-        if (x20 == 0) goto B80;
+        if (x20 == 0) goto B158;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B91;
@@ -593,8 +597,12 @@ class MysekaiPlayerInfo
         // cmp w20, #0
         AtlasImage.set_SpriteName(/* … */);
 
-    B79:
+    B157:
         return;
+
+    B158:
+        UnresolvedCall();
+        goto B151;
 
     B80:
         UnresolvedCall();
@@ -714,6 +722,8 @@ class MysekaiPlayerInfo
         goto B145;
         goto B145;
         goto B145;
+        goto B145;
+        goto B145;
 
     B145:
         // cmp w1, #1
@@ -729,7 +739,7 @@ class MysekaiPlayerInfo
 
     B149:
         CP.LogUtility.LogException(/* … */);
-        goto B79;
+        goto B157;
 
     B150:
         UnresolvedCall();

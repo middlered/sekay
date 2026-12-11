@@ -79,6 +79,105 @@ class MultiLiveResultMemberScoreDetailPlayerCell
         return Result();
     }
 
+    public void PlayMemorialAnimation()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B31;
+        _ = MultiLivePlayerDeckCardView.ShouldPlayMemorialAnimation;
+        if (w0 == 0) goto B26;
+        if (x8 == 0) goto B31;
+        if (w8 == 0) goto B8;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B9;
+        goto B16;
+
+    B8:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B16;
+
+    B9:
+        if (x8 == 0) goto B16;
+        if (x20 == 0) goto B16;
+        if (x0 == 0) goto B31;
+        CriMoviePlayer.Deactivate(/* … */);
+        if (x0 == 0) goto B31;
+        CardMemorialImageCoverMoviePlayer.SetMoviePlayer(/* … */);
+        Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B31;
+        _ = System.Threading.CancellationTokenSource.Token;
+        if (x19 == 0) goto B31;
+        CardMemorialImageCoverMoviePlayer.PlayAsync(/* … */);
+        TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
+
+    B16:
+        if (w9 != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        UnityEngine.Object.op_Inequality(/* … */);
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        // cmp x8, #0
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        // cmp x20, #0
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        System.String.Concat(/* … */);
+        if (x8 == 0) goto B27;
+        if ((w8 & (1UL << 0)) == 0) goto B28;
+
+    B20:
+        if (w8 == 0) goto B29;
+
+    B21:
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+
+    B22:
+        UnresolvedCall();
+
+    B23:
+        if (w8 != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
+        CP.LogUtility.LogError(/* … */);
+
+    B26:
+        return;
+
+    B27:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+
+    B28:
+        UnresolvedCall();
+        if (w8 != 0) goto B21;
+
+    B29:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B22;
+        goto B23;
+
+    B31:
+        UnresolvedCall();
+    }
+
     protected void SetUpFrame(int playerFrameId, List<PlayerFramePartsLayoutItem> partsLayout)
     {
         if ((w8 & (1UL << 0)) != 0) goto B9;
@@ -110,15 +209,16 @@ class MultiLiveResultMemberScoreDetailPlayerCell
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B217:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B80;
+        if (x20 == 0) goto B79;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x23 == 0) goto B81;
+        if (x23 == 0) goto B80;
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
         goto B7;
@@ -127,19 +227,19 @@ class MultiLiveResultMemberScoreDetailPlayerCell
         // cmp x8, #0
 
     B7:
-        if (x0 == 0) goto B82;
+        if (x0 == 0) goto B81;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B83;
+        if (x0 == 0) goto B82;
         MultiLivePlayerCellCommonInfo.Setup(/* … */);
         MultiLiveResultMemberScoreDetailPlayerCell.SetUpFrame(/* … */);
         if ((w22 & (1UL << 0)) == 0) goto B19;
         UnresolvedCall();
         CallConstructor<CardDeckCutOutViewDataBase>(/* … */);
-        if (x0 == 0) goto B99;
+        if (x0 == 0) goto B98;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B101;
+        if (x0 == 0) goto B100;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B103;
+        if (x0 == 0) goto B102;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B31;
         if (x0 == 0) goto B125;
@@ -151,27 +251,27 @@ class MultiLiveResultMemberScoreDetailPlayerCell
 
     B19:
         CardDeckCutOutViewDataBase.CreateEmptyCardData(/* … */);
-        if (x0 == 0) goto B98;
+        if (x0 == 0) goto B97;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B100;
+        if (x0 == 0) goto B99;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B102;
+        if (x0 == 0) goto B101;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B103;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B104;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B105;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B106;
+        if (x0 == 0) goto B107;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B108;
+        if (x0 == 0) goto B109;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B110;
+        if (x0 == 0) goto B111;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B112;
+        if (x0 == 0) goto B113;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B114;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B116;
+        if (x0 == 0) goto B115;
         UnityEngine.GameObject.SetActive(/* … */);
         goto B45;
 
@@ -185,39 +285,46 @@ class MultiLiveResultMemberScoreDetailPlayerCell
     B221:
 
     B222:
-        if (x0 == 0) goto B79;
+        if (x0 == 0) goto B235;
         UnityEngine.GameObject.SetActive(/* … */);
 
     B36:
-        if (x0 == 0) goto B107;
+        if (x0 == 0) goto B106;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B109;
+        if (x0 == 0) goto B108;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B111;
+        if (x0 == 0) goto B110;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B113;
+        if (x0 == 0) goto B112;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B115;
+        if (x0 == 0) goto B114;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B117;
+        if (x0 == 0) goto B116;
         FillNumber.Setup(/* … */);
         if (x8 == 0) goto B78;
-        if (x0 == 0) goto B79;
+        if (x0 == 0) goto B235;
 
     B44:
         FillNumber.SetNumber(/* … */);
 
     B45:
-        if (x0 == 0) goto B84;
+        if (x0 == 0) goto B83;
         MultiLivePlayerDeckCardView.Setup(/* … */);
-        if (x0 == 0) goto B85;
+        if (x8 != 0) goto B234;
+        if (x8 == 0) goto B124;
+        UnresolvedCall();
+        CallConstructor<CardMemorialImageCoverMoviePlayer>(/* … */);
+        UnresolvedCall();
+
+    B234:
+        if (x0 == 0) goto B84;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B86;
+        if (x0 == 0) goto B85;
+        if (x8 == 0) goto B86;
         if (x8 == 0) goto B87;
-        if (x8 == 0) goto B88;
         if ((w22 & (1UL << 0)) == 0) goto B53;
-        if (x8 == 0) goto B118;
+        if (x8 == 0) goto B117;
         System.Int64.Parse(/* … */);
         goto B54;
 
@@ -225,49 +332,49 @@ class MultiLiveResultMemberScoreDetailPlayerCell
 
     B54:
         // cmp x23, x0
+        if (x0 == 0) goto B88;
+        _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B89;
-        _ = UnityEngine.Component.gameObject;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B90;
-        UnityEngine.GameObject.SetActive(/* … */);
+        _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B91;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B92;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B93;
+        if (x0 == 0) goto B92;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B94;
+        if (x0 == 0) goto B93;
         _ = UnityEngine.GameObject.activeSelf;
         if ((w0 & (1UL << 0)) == 0) goto B69;
         FriendUtility.GetApprovalStatusTypeOf(/* … */);
-        if (x0 == 0) goto B97;
+        if (x0 == 0) goto B96;
         FriendButtonForEachStatus.Refresh(/* … */);
         if (w21 != 0) goto B66;
-        if (x8 == 0) goto B97;
-        if (x0 == 0) goto B97;
+        if (x8 == 0) goto B96;
+        if (x0 == 0) goto B96;
         // cmp w8, #0
         FriendButtonForEachStatus.set_Enable(/* … */);
 
     B66:
-        if (x0 == 0) goto B119;
+        if (x0 == 0) goto B118;
         _ = FriendButtonForEachStatus.OnClick;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x21 == 0) goto B120;
+        if (x21 == 0) goto B119;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
 
     B69:
-        if (x0 == 0) goto B95;
+        if (x0 == 0) goto B94;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B96;
+        if (x0 == 0) goto B95;
         _ = UnityEngine.GameObject.activeSelf;
         if ((w0 & (1UL << 0)) == 0) goto B77;
-        if (x8 == 0) goto B121;
-        if (x0 == 0) goto B122;
+        if (x8 == 0) goto B120;
+        if (x0 == 0) goto B121;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
-        if (x8 == 0) goto B123;
+        if (x8 == 0) goto B122;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x20 == 0) goto B124;
+        if (x20 == 0) goto B123;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
 
     B77:
@@ -275,6 +382,10 @@ class MultiLiveResultMemberScoreDetailPlayerCell
 
     B78:
         if (x0 != 0) goto B44;
+
+    B235:
+        UnresolvedCall();
+        goto B214;
 
     B79:
         UnresolvedCall();
@@ -475,6 +586,8 @@ class MultiLiveResultMemberScoreDetailPlayerCell
     B128:
         UnresolvedCall();
         goto B214;
+        goto B192;
+        goto B192;
         goto B192;
         goto B192;
         goto B192;
@@ -801,6 +914,25 @@ class MultiLiveResultMemberScoreDetailPlayerCell
 
     B73:
         UnresolvedCall();
+    }
+
+    public UniTask StopMemorialAnimationAsync()
+    {
+        // Async MoveNext: 1072 bytes, 69 blocks, 29 conditional branches.
+        // Async call: Sekai.CardMemorialImageCoverMoviePlayer.Detach x1
+        // Async call: Sekai.CriMoviePlayer.DisposeAsync x1
+        // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
+        // Async call: UnityEngine.Object.op_Inequality x1
+        // Generated implementations: 2, 1084 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
     }
 
     private void UpdateFriendButtonStatus(FriendUtility.ApprovalStatusType status)

@@ -519,7 +519,7 @@ class FixtureFactory
         // Async MoveNext: 3148 bytes, 173 blocks, 55 conditional branches.
         // Async call: CP.LogUtility.LogError x4
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
-        // Async call: Sekai.AssetBundleManager.CheckNeedsDownload x1
+        // Async call: Sekai.AssetBundleManager.CheckNeedsDownloadWithDependencies x1
         // Async call: Sekai.AssetBundleUtility.LoadOrDownloadAsync x1
         // Async call: Sekai.AssetManager.LoadAssetBundle x1
         // Async call: Sekai.MasterDataManager.GetMasterFixture x1

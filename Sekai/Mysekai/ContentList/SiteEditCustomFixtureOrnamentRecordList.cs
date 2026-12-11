@@ -5,19 +5,15 @@ class SiteEditCustomFixtureOrnamentRecordList
 {
     public SiteEditCustomFixtureOrnamentRecordList()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B7:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.Mysekai.ContentList.SiteEditContentListViewBase..ctor);
     }
 
     private List<MysekaiMusicRecordModel> CreateCellDataList()
@@ -421,7 +417,7 @@ class SiteEditCustomFixtureOrnamentRecordList
     private bool IsValidFilter(MysekaiMusicRecordModel recordModel)
     {
         // Generated implementations: 1, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -429,9 +425,9 @@ class SiteEditCustomFixtureOrnamentRecordList
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<Mysekai.ContentList.SiteEditCustomFixtureOrnamentRecordList.<>c__DisplayClass11_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B10;
         UnresolvedCall();
         if (x0 == 0) goto B10;
@@ -458,14 +454,14 @@ class SiteEditCustomFixtureOrnamentRecordList
 
     public override void OnCreateCell(ListViewItem item, int listIndex)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B11;
+    B16:
+        if (x20 == 0) goto B11;
         // cmp w11, w10
         if (ArmCondition.HS) goto B4;
 
@@ -481,9 +477,9 @@ class SiteEditCustomFixtureOrnamentRecordList
         if (ArmCondition.LE) goto B11;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         Mysekai.ContentList.SiteEditCustomFixtureOrnamentRecordList.SetupCell(/* … */);
-        Mysekai.ContentList.UIPartsItemThumbnailListViewItem.SetClickSe(/* … */);
-        if (x8 == 0) goto B11;
-        CallIndirect(x9);
+        if (x0 == 0) goto B12;
+        UIPartsItemThumbnail.SetSeName(/* … */);
+        Mysekai.ContentList.SiteEditContentListViewBase.OnCreateCell(/* … */);
         return;
 
     B12:
@@ -527,15 +523,15 @@ class SiteEditCustomFixtureOrnamentRecordList
 
     private void SetupCell(UIPartsItemThumbnailListViewItem cell, MysekaiMusicRecordModel recordModel)
     {
-        // Generated implementations: 1, 52 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        // Generated implementations: 1, 84 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B8:
         UnresolvedCall();
-        CallConstructor<Mysekai.ContentList.SiteEditCustomFixtureOrnamentRecordList.<>c__DisplayClass18_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
@@ -665,12 +661,7 @@ class SiteEditCustomFixtureOrnamentRecordList
         if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
         UI.ListView.CreateViewItem(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-        UnresolvedCall();
-
-    B12:
-        if (x20 == 0) goto B14;
-        UI.ListView.SetContentPosition(/* … */);
+        Mysekai.ContentList.SiteEditContentListViewBase.ResetListViewContentPosition(/* … */);
         TailCall(Sekai.Mysekai.ContentList.SiteEditContentListViewBase.SetNothingMessage);
 
     B14:
@@ -679,9 +670,10 @@ class SiteEditCustomFixtureOrnamentRecordList
 
     public override void UpdateView()
     {
-        if (x8 == 0) goto B4;
-        if (x8 == 0) goto B4;
-        if (x8 == 0) goto B4;
+        if (x0 == 0) goto B4;
+        _ = Mysekai.ContentList.ContentListSortDropDown.SortType;
+        if (x0 == 0) goto B4;
+        _ = Mysekai.ContentList.ContentListSortDropDown.SortOrderBy;
         Mysekai.ContentList.SiteEditCustomFixtureOrnamentRecordList.UpdateCellDataList(/* … */);
         if (x0 == 0) goto B4;
         // cmp w8, #7

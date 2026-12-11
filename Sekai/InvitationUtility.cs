@@ -336,6 +336,7 @@ class InvitationUtility
         // cmp w0, #1
         if (ArmCondition.EQ) goto B24;
         if (w0 != 0) goto B25;
+        Multiplay.MultiLiveUtility.GetMultiRoomSelectScreenType(/* … */);
         TailCall(Sekai.Multiplay.MultiLiveUtility.TransitionMatchingRoom);
 
     B20:

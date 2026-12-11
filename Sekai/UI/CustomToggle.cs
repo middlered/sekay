@@ -42,17 +42,17 @@ class CustomToggle
     {
         if ((w8 & (1UL << 0)) == 0) goto B3;
         UnityEngine.UI.Selectable.Awake(/* … */);
-        if (w8 == 0) goto B6;
+        if (w8 == 0) goto B8;
 
-    B5:
+    B7:
         TailCall(Sekai.UI.CustomSelectableDefine.SetDefalutValue);
 
     B3:
         UnresolvedCall();
         UnityEngine.UI.Selectable.Awake(/* … */);
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B7;
 
-    B6:
+    B8:
         UnresolvedCall();
         TailCall(Sekai.UI.CustomSelectableDefine.SetDefalutValue);
     }
@@ -189,7 +189,7 @@ class CustomToggle
     B2:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B14;
-        goto B15;
+        goto B18;
 
     B4:
         UnresolvedCall();
@@ -200,18 +200,23 @@ class CustomToggle
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B15;
+        if (w0 == 0) goto B18;
 
     B14:
         if ((w8 & (1UL << 0)) != 0) goto B13;
 
-    B15:
-        if (w8 != 0) goto B17;
-        UnresolvedCall();
+    B18:
+        if (w8 == 0) goto B21;
+        UI.CustomSelectableDefine.CheckPointerClickAction(/* … */);
+        if (w0 != 0) goto B11;
+        goto B13;
 
-    B17:
+    B21:
+        UnresolvedCall();
         UI.CustomSelectableDefine.CheckPointerClickAction(/* … */);
         if (w0 == 0) goto B13;
+
+    B11:
         UnityEngine.UI.Toggle.OnPointerClick(/* … */);
         if (x8 == 0) goto B13;
         TailJumpIndirect(x2);
@@ -253,7 +258,7 @@ class CustomToggle
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B9;
+        if ((w0 & (1UL << 0)) == 0) goto B11;
 
     B3:
         return;
@@ -267,9 +272,10 @@ class CustomToggle
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
 
-    B9:
-        if (x0 == 0) goto B8;
-        TailCall(Sekai.UI.CustomTextMesh.SetText);
+    B11:
+        if (x20 == 0) goto B8;
+        UITextUtility.ChangeNonBreakingSpace(/* … */);
+        TailJumpIndirect(x3);
 
     B8:
         UnresolvedCall();

@@ -8,7 +8,12 @@ class GachaAppealContentPlayer
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
-    public void Create(AssetBundleLoader assetLoader, GachaAssetMeta meta, MasterGacha master)
+    private void ClearAutoProgressSuspension()
+    {
+        TailCall(Unresolved);
+    }
+
+    public void Create(AssetBundleLoader assetLoader, GachaAssetMeta meta, MasterGacha master, CustomButton memorialButtonPrefab)
     {
         if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
@@ -37,7 +42,7 @@ class GachaAppealContentPlayer
         if (x19 == 0) goto B36;
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B16;
-        if (x21 == 0) goto B36;
+        if (x22 == 0) goto B36;
         UnresolvedCall();
         CallIndirect(x8);
         CP.GameObjectUtility.Instantiate<object>(/* … */);
@@ -71,20 +76,8 @@ class GachaAppealContentPlayer
 
     B16:
         if (x8 == 0) goto B36;
-        if (x21 == 0) goto B21;
-        goto B25;
-
-    B43:
-        System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B45;
-        if (x8 == 0) goto B36;
-
-    B21:
-        // cmp x21, x9
-        if (ArmCondition.LT) goto B43;
-
-    B22:
-        return;
+        if (x22 == 0) goto B54;
+        goto B49;
 
     B23:
         UnresolvedCall();
@@ -92,26 +85,41 @@ class GachaAppealContentPlayer
     B24:
         if (x8 == 0) goto B36;
 
-    B25:
-        // cmp x25, x9
-        if (ArmCondition.GE) goto B22;
+    B49:
+        // cmp x26, x9
+        if (ArmCondition.GE) goto B58;
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B24;
         if (x8 == 0) goto B36;
-        // cmp x25, x9
+        // cmp x26, x9
         if (ArmCondition.HS) goto B37;
         UnresolvedCall();
         CallIndirect(x8);
         if (x8 == 0) goto B36;
-        // cmp x25, x9
+        // cmp x26, x9
         if (ArmCondition.HS) goto B37;
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x24 == 0) goto B36;
+        if (x25 == 0) goto B36;
         UnresolvedCall();
+        GachaAppealContentPlayer.CreateMemorialButton(/* … */);
+        ScreenGachaUniqueContainer.AttachMemorialButton(/* … */);
         if (x0 != 0) goto B23;
         goto B36;
+
+    B54:
+
+    B55:
+        // cmp x21, x9
+        if (ArmCondition.GE) goto B58;
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B45;
+        if (x8 != 0) goto B55;
+        goto B36;
+
+    B58:
+        return;
 
     B45:
         if (x8 == 0) goto B36;
@@ -125,15 +133,58 @@ class GachaAppealContentPlayer
         UnresolvedCall();
     }
 
+    private CustomButton CreateMemorialButton(ScreenGachaUniqueContainer content, CustomButton memorialButtonPrefab)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B8;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B8;
+
+    B6:
+        if (w8 == 0) goto B9;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B10;
+
+    B8:
+        return Result();
+
+    B9:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B8;
+
+    B10:
+        if (x20 == 0) goto B12;
+        _ = UnityEngine.Component.transform;
+        TailCall(CP.GameObjectUtility.Instantiate<object>);
+
+    B12:
+        UnresolvedCall();
+    }
+
     public void Destroy()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
+        UnresolvedCall();
         if (x0 == 0) goto B15;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
@@ -190,25 +241,30 @@ class GachaAppealContentPlayer
     private void OnDestroy()
     {
         UnresolvedCall();
+        UnresolvedCall();
         TailCall(Unresolved);
     }
 
     private void OnFinishContent(ScreenGachaUniqueContainer content)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
+    B36:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
+        TailCall(Unresolved);
+
     B2:
         if (x0 == 0) goto B25;
         if (ArmCondition.LE) goto B8;
         // cmp w8, w10
-        if (ArmCondition.GE) goto B15;
-        if ((w8 & (1UL << 31)) != 0) goto B17;
-        if (x9 != 0) goto B18;
-        goto B19;
+        if (ArmCondition.GE) goto B40;
+        if ((w8 & (1UL << 31)) == 0) goto B42;
+        goto B41;
 
     B8:
         ImprovedLinq.Count<__Il2CppFullySharedGenericType>(/* … */);
@@ -226,30 +282,23 @@ class GachaAppealContentPlayer
     B31:
         return;
 
-    B15:
-        if (x9 != 0) goto B18;
-        goto B19;
+    B40:
 
-    B17:
-        if (x9 == 0) goto B19;
+    B41:
 
-    B18:
+    B42:
+        if (x9 == 0) goto B43;
         CallIndirect(x8);
         if (x0 == 0) goto B25;
 
-    B19:
+    B43:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 == 0) goto B22;
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B31;
-        goto B23;
-
-    B22:
+        if (w8 != 0) goto B20;
         UnresolvedCall();
+
+    B20:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B31;
-
-    B23:
         if (x21 == 0) goto B25;
         _ = UnityEngine.Component.gameObject;
         if (w9 != 0) goto B34;
@@ -272,10 +321,11 @@ class GachaAppealContentPlayer
 
     public void Play()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
+        UnresolvedCall();
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B6;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -347,17 +397,49 @@ class GachaAppealContentPlayer
         ScreenGachaUniqueContainer.set_Alpha(/* … */);
 
     B21:
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B42;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B23:
-        if (x0 == 0) goto B25;
+    B42:
+        if (x0 == 0) goto B43;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B25:
+    B43:
         UnresolvedCall();
         UnresolvedCall();
+        if (x0 == 0) goto B29;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B45:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B53;
+        if ((w9 & (1UL << 0)) != 0) goto B49;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B50;
+        goto B51;
+
+    B49:
+        if ((w9 & (1UL << 0)) != 0) goto B51;
+
+    B50:
+        UnresolvedCall();
+
+    B51:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B55;
+        ScreenGachaUniqueContainer.SetMemorialButtonInteractable(/* … */);
+        goto B45;
+
+    B53:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B54:
         return;
+
+    B55:
+        UnresolvedCall();
+        goto B28;
 
     B26:
         UnresolvedCall();
@@ -374,22 +456,139 @@ class GachaAppealContentPlayer
         goto B35;
         goto B35;
         goto B35;
+        goto B59;
         goto B35;
+        goto B59;
         goto B35;
 
     B35:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B38;
+        if (ArmCondition.NE) goto B58;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B14;
         UnresolvedCall();
 
-    B38:
+    B58:
+        UnresolvedCall();
+        goto B63;
+
+    B59:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B62;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x19 == 0) goto B54;
+        UnresolvedCall();
+
+    B62:
+        UnresolvedCall();
+
+    B63:
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    private void ResumeAllContents()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B16;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B4:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B9;
+        goto B10;
+
+    B8:
+        if ((w9 & (1UL << 0)) != 0) goto B10;
+
+    B9:
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B4;
+        if (x19 == 0) goto B17;
+        ScreenGachaUniqueContainer.ResumePresentation(/* … */);
+        goto B4;
+
+    B15:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B16:
+        return;
+
+    B17:
+        UnresolvedCall();
+        goto B22;
+        goto B22;
+        goto B22;
+        goto B22;
+        goto B22;
+
+    B22:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B25;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x19 == 0) goto B16;
+        UnresolvedCall();
+
+    B25:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    public void ResumeAutoProgress()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
+        GachaAppealContentPlayer.ResumeAllContents(/* … */);
+        UnresolvedCall();
+        if (w8 == 0) goto B6;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B7;
+        goto B10;
+
+    B6:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B10;
+
+    B7:
+        if (x8 == 0) goto B10;
+        // cmp w8, #2
+        if (ArmCondition.LT) goto B10;
+        TailCall(Sekai.GachaAppealContentPlayer.OnFinishContent);
+
+    B10:
+        return;
     }
 
     public void Skip(int progressVector = 1)
@@ -410,13 +609,14 @@ class GachaAppealContentPlayer
 
     public void Stop()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B23:
+        UnresolvedCall();
         if (x0 == 0) goto B16;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
@@ -473,6 +673,84 @@ class GachaAppealContentPlayer
         UnresolvedCall();
     }
 
+    private void SuspendAllContents()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B16;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B4:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B9;
+        goto B10;
+
+    B8:
+        if ((w9 & (1UL << 0)) != 0) goto B10;
+
+    B9:
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B4;
+        if (x19 == 0) goto B17;
+        ScreenGachaUniqueContainer.SuspendPresentation(/* … */);
+        goto B4;
+
+    B15:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B16:
+        return;
+
+    B17:
+        UnresolvedCall();
+        goto B22;
+        goto B22;
+        goto B22;
+        goto B22;
+        goto B22;
+
+    B22:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B25;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x19 == 0) goto B16;
+        UnresolvedCall();
+
+    B25:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    public void SuspendAutoProgress()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B2;
+        return;
+
+    B2:
+        TailCall(Sekai.GachaAppealContentPlayer.SuspendAllContents);
+    }
+
     public void SwitchContent(ScreenGachaUniqueContainer prev, ScreenGachaUniqueContainer next)
     {
         // Generated implementations: 5, 264 bytes total.
@@ -496,14 +774,18 @@ class GachaAppealContentPlayer
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        if (x0 == 0) goto B6;
+        ScreenGachaUniqueContainer.SetMemorialButtonInteractable(/* … */);
+        if (x0 == 0) goto B6;
+        ScreenGachaUniqueContainer.SetMemorialButtonInteractable(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.Core.DOGetter<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.Core.DOSetter<__Il2CppFullySharedGenericType>>(/* … */);
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B5:
+    B10:
         DG.Tweening.DOTween.To(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
@@ -558,6 +840,11 @@ class GachaAppealContentPlayer
         return Result();
     }
 
+    public Action<int> get_OnRequestMemorialAnimation()
+    {
+        return Result();
+    }
+
     public int get_ProgressVector()
     {
         return Result();
@@ -579,6 +866,11 @@ class GachaAppealContentPlayer
     }
 
     public void set_OnChangeContant(Action<int> value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_OnRequestMemorialAnimation(Action<int> value)
     {
         TailCall(Unresolved);
     }

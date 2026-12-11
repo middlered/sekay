@@ -205,7 +205,7 @@ class ScreenLayerMusicScoreMakerCreatedView
     public void SetupCategoryTab(MusicScoreMakerCreatedConfig.CategoryInfo[] categoryInfos, Action<int> onSelectCategory)
     {
         // Generated implementations: 2, 232 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -220,9 +220,9 @@ class ScreenLayerMusicScoreMakerCreatedView
         UnresolvedCall();
         UnresolvedCall();
 
-    B18:
+    B19:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.OutGame.Created.ScreenLayerMusicScoreMakerCreatedView.<>c__DisplayClass8_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B17;
         UnresolvedCall();
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);

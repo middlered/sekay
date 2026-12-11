@@ -824,19 +824,31 @@ class GachaHeaderExtension
 
     public void StopGachaBonusItemSingleGaugeAnimation()
     {
-        if (x0 == 0) goto B10;
-        TailCall(Sekai.GachaBonusItemReceivableSingleGauge.StopAnimation);
+        if (x0 == 0) goto B16;
+        if (x8 == 0) goto B15;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B15;
+        DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B10:
+    B15:
+        TailCall(Unresolved);
+
+    B16:
         UnresolvedCall();
     }
 
     public void StopGachaBonusItemSingleShortGaugeAnimation()
     {
-        if (x0 == 0) goto B10;
-        TailCall(Sekai.GachaBonusItemReceivableSingleGauge.StopAnimation);
+        if (x0 == 0) goto B16;
+        if (x8 == 0) goto B15;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B15;
+        DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B10:
+    B15:
+        TailCall(Unresolved);
+
+    B16:
         UnresolvedCall();
     }
 

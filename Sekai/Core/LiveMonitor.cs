@@ -62,7 +62,7 @@ class LiveMonitor
         // ccmp w8, #2, #4, ne
         if (ArmCondition.NE) goto B5;
 
-    B24:
+    B31:
         return Result();
 
     B5:
@@ -83,7 +83,16 @@ class LiveMonitor
 
     B25:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B24;
+        if ((w0 & (1UL << 0)) != 0) goto B31;
+        // fcmp s0, #0.0
+        if (ArmCondition.LE) goto B35;
+        // fcmp s1, #0.0
+        if (ArmCondition.LE) goto B35;
+        goto B14;
+
+    B35:
+
+    B14:
         if (x19 == 0) goto B22;
         CallIndirect(x9);
         CallIndirect(x9);

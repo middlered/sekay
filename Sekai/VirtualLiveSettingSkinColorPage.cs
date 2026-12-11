@@ -248,7 +248,7 @@ class VirtualLiveSettingSkinColorPage
 
     private void OnClickCell(AvatarSkinColorCell cell)
     {
-        // Generated implementations: 1, 132 bytes total.
+        // Generated implementations: 1, 136 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

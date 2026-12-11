@@ -18,7 +18,7 @@ class MVSaveSettingUtility
         TailCall(Sekai.MVCacheSettingData.AddCache3DMVId);
 
     B7:
-        if (w8 == 0) goto B14;
+        if (w8 == 0) goto B19;
         MusicUtility.ResolveMv2dVariant(/* … */);
         if (x0 == 0) goto B15;
 
@@ -33,7 +33,7 @@ class MVSaveSettingUtility
     B13:
         return;
 
-    B14:
+    B19:
         UnresolvedCall();
         MusicUtility.ResolveMv2dVariant(/* … */);
         if (x0 != 0) goto B9;
@@ -471,10 +471,10 @@ class MVSaveSettingUtility
     B18:
         if (x8 == 0) goto B59;
         if (x9 == 0) goto B61;
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B96;
         UnresolvedCall();
 
-    B22:
+    B96:
         MusicUtility.ResolveMv2dVariant(/* … */);
         if (x8 == 0) goto B60;
         if (x0 == 0) goto B25;

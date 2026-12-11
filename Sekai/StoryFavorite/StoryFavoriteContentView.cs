@@ -231,7 +231,7 @@ class StoryFavoriteContentView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        CallConstructor<StoryFavorite.FriendStoryFavoriteComment>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x22 == 0) goto B26;
         if (x23 == 0) goto B26;

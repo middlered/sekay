@@ -10,7 +10,7 @@ class TitleContent
 
     public void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B53;
+        if ((w8 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -24,7 +24,8 @@ class TitleContent
         UnresolvedCall();
         UnresolvedCall();
 
-    B53:
+    B63:
+        Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
         if (x0 == 0) goto B57;
 
     B4:
@@ -106,16 +107,25 @@ class TitleContent
     B35:
         UnresolvedCall();
         UnresolvedCall();
-        if (x19 == 0) goto B41;
+        if (x19 == 0) goto B40;
+        if (x0 == 0) goto B41;
+        UIMovieTextureBase.IsMoviePreloaded(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B67;
         if (x0 == 0) goto B42;
         CallIndirect(x9);
-        if (x0 == 0) goto B40;
+
+    B67:
+        if (x0 == 0) goto B68;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         goto B29;
 
     B39:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         return;
+
+    B68:
+        UnresolvedCall();
+        goto B43;
 
     B40:
         UnresolvedCall();
@@ -129,6 +139,8 @@ class TitleContent
         UnresolvedCall();
 
     B43:
+        goto B49;
+        goto B49;
         goto B49;
         goto B49;
         goto B49;
@@ -439,20 +451,22 @@ class TitleContent
         UnresolvedCall();
     }
 
-    private UniTask LoadMovie()
+    private UniTask LoadMovie(CancellationToken ct)
     {
-        // Async MoveNext: 2328 bytes, 141 blocks, 55 conditional branches.
+        // Async MoveNext: 2436 bytes, 147 blocks, 57 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 2388 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x2
+        // Generated implementations: 3, 2496 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B3:
+    B5:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -464,8 +478,8 @@ class TitleContent
     {
         // Async MoveNext: 1460 bytes, 97 blocks, 37 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
+        // Async call: Sekai.TitleContent.<>c__DisplayClass20_0..ctor x1
         // Async call: System.Action..ctor x1
-        // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Object.op_Equality x1
         // Generated implementations: 3, 1664 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
@@ -484,11 +498,11 @@ class TitleContent
     {
         // Async MoveNext: 1180 bytes, 68 blocks, 25 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
+        // Async call: Sekai.TitleContent.<>c__DisplayClass19_0..ctor x1
         // Async call: System.Action..ctor x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Async call: System.Object..ctor x1
         // Async call: UnityEngine.UI.RawImage.set_texture x1
         // Generated implementations: 3, 1384 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
@@ -504,16 +518,22 @@ class TitleContent
 
     public UniTask Setup()
     {
-        // Async MoveNext: 1448 bytes, 80 blocks, 31 conditional branches.
+        // Async MoveNext: 1512 bytes, 95 blocks, 35 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
+        // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
         // Async call: Sekai.TitleContent.LoadLive2D x1
+        // Async call: Sekai.TitleContent.LoadMovie x1
+        // Async call: Sekai.TitleContent.PlayMovie x1
         // Async call: Sekai.TitleContent.SetupBackground x1
-        // Generated implementations: 2, 1460 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x2
+        // Async call: System.Threading.CancellationTokenSource..ctor x1
+        // Async call: System.Threading.CancellationTokenSource.get_Token x1
+        // Generated implementations: 2, 1524 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

@@ -337,12 +337,13 @@ class AreaController
         ScreenManager.DisableTapScreen(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B28:
+    B29:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AreaController.<StartAreaChangeTransition>d__203>(/* … */);
+        if (x25 == 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         if (x23 == 0) goto B17;
@@ -752,7 +753,7 @@ class AreaController
         UnresolvedCall();
     }
 
-    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_AreaController__GetResourceCache___Il2CppFullySharedGenericType_ (System_Collections_Generic_Dictionary_int__T__o* map, int32_t id, const MethodInfo_4651014* method) // Native signature
+    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_AreaController__GetResourceCache___Il2CppFullySharedGenericType_ (System_Collections_Generic_Dictionary_int__T__o* map, int32_t id, const MethodInfo_475D4D0* method) // Native signature
     {
         if (x8 == 0) goto B13;
         if ((w9 & (1UL << 0)) != 0) goto B3;
@@ -799,7 +800,7 @@ class AreaController
         UnresolvedCall();
     }
 
-    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_AreaController__GetResourceCache___Il2CppFullySharedGenericType_ (System_Collections_Generic_Dictionary_string__T__o* map, System_String_o* id, const MethodInfo_4651214* method) // Native signature
+    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_AreaController__GetResourceCache___Il2CppFullySharedGenericType_ (System_Collections_Generic_Dictionary_string__T__o* map, System_String_o* id, const MethodInfo_475D6D0* method) // Native signature
     {
         if (x8 == 0) goto B13;
         if ((w9 & (1UL << 0)) != 0) goto B3;
@@ -1167,7 +1168,7 @@ class AreaController
         CP.GameObjectUtility.Instantiate(/* … */);
         if (x0 == 0) goto B92;
         _ = UnityEngine.Object.name;
-        if (x22 == 0) goto B92;
+        if (x21 == 0) goto B92;
         UnityEngine.Object.set_name(/* … */);
         UnresolvedCall();
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
@@ -1200,7 +1201,7 @@ class AreaController
     B21:
         CP.LogUtility.LogError(/* … */);
 
-    B103:
+    B113:
         return;
 
     B23:
@@ -1293,13 +1294,15 @@ class AreaController
         AreaMobEmitter.Initialize(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B92;
+        if (x22 == 0) goto B92;
         UnresolvedCall();
         if (x6 == 0) goto B92;
         if (x0 == 0) goto B92;
         AreaMobEmitter.Setup(/* … */);
-        if (x8 == 0) goto B92;
         if (x0 == 0) goto B92;
+        _ = AreaDataController.DefaultCameraPosition;
+        if (x8 == 0) goto B92;
+        if (x22 == 0) goto B92;
         AreaCamera.Setup(/* … */);
         if (x8 == 0) goto B92;
         if (x0 == 0) goto B92;
@@ -1321,9 +1324,9 @@ class AreaController
         System.GC.Collect(/* … */);
         CP.SystemUtility.SafeCallback(/* … */);
         AreaController.AreaInCameraFocus(/* … */);
-        if (w8 == 0) goto B103;
+        if (w8 == 0) goto B113;
         if (x8 == 0) goto B92;
-        goto B103;
+        goto B113;
 
     B92:
         UnresolvedCall();
@@ -1341,7 +1344,7 @@ class AreaController
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B53;
+        if (x22 == 0) goto B53;
         UnresolvedCall();
 
     B79:
@@ -1567,7 +1570,7 @@ class AreaController
 
     private IEnumerator LoadActionSetAndCharacters(Action onError)
     {
-        // Generated implementations: 6, 292 bytes total.
+        // Generated implementations: 6, 408 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
@@ -1581,7 +1584,7 @@ class AreaController
 
     private IEnumerator LoadActionSetAndCharactersAsync(Action onError)
     {
-        // Generated implementations: 6, 292 bytes total.
+        // Generated implementations: 6, 408 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
@@ -1624,73 +1627,93 @@ class AreaController
     private IEnumerator LoadAreaDecorationAsync(int areaId, Action onError)
     {
         // Generated implementations: 6, 596 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AreaController.<LoadAreaDecorationAsync>d__168>(/* … */);
+        if (x22 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B8:
+        UnresolvedCall();
     }
 
     private IEnumerator LoadAreaItemAsync(int areaId, Action onError)
     {
-        // Generated implementations: 6, 912 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        // Generated implementations: 6, 992 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AreaController.<LoadAreaItemAsync>d__165>(/* … */);
+        if (x22 == 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B10:
+        UnresolvedCall();
     }
 
     private IEnumerator LoadBaseModel(Action onError, string assetBundleName, string cacheModelName)
     {
         // Generated implementations: 6, 988 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AreaController.<LoadBaseModel>d__161>(/* … */);
+        if (x22 == 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B10:
+        UnresolvedCall();
     }
 
     private IEnumerator LoadMobModel(int areaId, Action onError)
     {
         // Generated implementations: 8, 3980 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AreaController.<LoadMobModel>d__162>(/* … */);
+        if (x22 == 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B10:
+        UnresolvedCall();
     }
 
     private IEnumerator LoadWorldTreeAsync(int areaId, Action onError)
     {
-        // Generated implementations: 7, 1508 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        // Generated implementations: 7, 1516 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AreaController.<LoadWorldTreeAsync>d__166>(/* … */);
+        if (x22 == 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B10:
+        UnresolvedCall();
     }
 
     private void LoadWorldTreeEffect(WorldTreeType treeType)
@@ -1849,12 +1872,13 @@ class AreaController
         AreaController.GetAreaChangeTransition(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B47;
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
 
-    B47:
+    B48:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AreaController.<StartAreaChangeTransition>d__203>(/* … */);
+        if (x25 == 0) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         if (x22 == 0) goto B40;
@@ -2493,7 +2517,7 @@ class AreaController
         AreaController.FadeInCharacters(/* … */);
         if (x0 == 0) goto B67;
 
-    B74:
+    B76:
         AreaDataController.ShowIconObjects(/* … */);
         if (x0 == 0) goto B67;
         AreaTalkBalloonController.ShowResume(/* … */);
@@ -2578,7 +2602,7 @@ class AreaController
     B66:
         CP.LogUtility.LogException(/* … */);
         AreaController.FadeInCharacters(/* … */);
-        if (x0 != 0) goto B74;
+        if (x0 != 0) goto B76;
 
     B67:
         UnresolvedCall();
@@ -3050,24 +3074,23 @@ class AreaController
     private void PrepareAreaLoadState(int areaId)
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B12;
 
-    B7:
+    B10:
         AreaUtility.CaptureAreaEvolvedSnapshot(/* … */);
-        if (x19 == 0) goto B6;
+        if (x0 == 0) goto B6;
 
-    B8:
-        UnresolvedCall();
-        return;
+    B11:
+        TailCall(Sekai.AreaDecorationController.InvalidateReleasedDecorations);
 
     B4:
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B10;
 
-    B9:
+    B12:
         UnresolvedCall();
         AreaUtility.CaptureAreaEvolvedSnapshot(/* … */);
-        if (x19 != 0) goto B8;
+        if (x0 != 0) goto B11;
 
     B6:
         UnresolvedCall();
@@ -3135,12 +3158,13 @@ class AreaController
         UnresolvedCall();
 
     B21:
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B30:
+    B31:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AreaController.<StartAreaChangeTransition>d__203>(/* … */);
+        if (x23 == 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 == 0) goto B19;
@@ -3302,9 +3326,9 @@ class AreaController
 
     public void SetupBootArea(AreaTimeType areaTImeType)
     {
-        // Async MoveNext: 660 bytes, 33 blocks, 11 conditional branches.
+        // Async MoveNext: 656 bytes, 33 blocks, 11 conditional branches.
         // Async call: Sekai.AreaFocusSelector.GetBootArea x1
-        // Generated implementations: 2, 672 bytes total.
+        // Generated implementations: 2, 668 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -3636,16 +3660,20 @@ class AreaController
 
     private IEnumerator StartAreaChangeTransition(AreaTransitioner.TransitionType transitionType, Action onFinished, Vector3 uiLocalPosition)
     {
-        // Generated implementations: 6, 564 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        // Generated implementations: 6, 428 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AreaController.<StartAreaChangeTransition>d__203>(/* … */);
+        if (x22 == 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B10:
+        UnresolvedCall();
     }
 
     public void StartWorld()
@@ -3724,15 +3752,19 @@ class AreaController
     private IEnumerator TransitionTextureZoom(Vector3 uiLocalPosition, Action onFinished)
     {
         // Generated implementations: 6, 476 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AreaController.<TransitionTextureZoom>d__205>(/* … */);
+        if (x21 == 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B10:
+        UnresolvedCall();
     }
 
     private void TransitionWithLoadAsset(Vector3 uiLocalPosition, Action onFinished)
@@ -4079,20 +4111,21 @@ class AreaController
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B6;
-        goto B73;
+        goto B76;
 
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B73;
+        if (w0 == 0) goto B76;
 
     B6:
         if (x0 == 0) goto B50;
         CallIndirect(x9);
 
-    B73:
-        if (x0 == 0) goto B50;
-        ActionSetController.UnloadAll(/* … */);
+    B76:
+        if (x20 == 0) goto B50;
+        ActionSetController.CleanPlans(/* … */);
+        ActionSetController.DestroyCurrentPlayer(/* … */);
         if (x0 == 0) goto B23;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         if (x0 == 0) goto B50;

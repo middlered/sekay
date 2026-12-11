@@ -8,6 +8,41 @@ class ScreenLayerDeckEditBase
         TailCall(Sekai.ScreenLayer..ctor);
     }
 
+    protected void ApplyMemorializationPublishBaseTime()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B7;
+        if (w8 == 0) goto B8;
+
+    B2:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B9;
+
+    B3:
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        if (x19 == 0) goto B10;
+        TailCall(Sekai.DeckEditCardSelector.SetMemorializationPublishBaseTime);
+
+    B7:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B8:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B3;
+
+    B9:
+        return;
+
+    B10:
+        UnresolvedCall();
+    }
+
     protected void DisposeCacheLoadAssetBundleMasterCard()
     {
         if (x0 == 0) goto B5;
@@ -87,6 +122,7 @@ class ScreenLayerDeckEditBase
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
+        ScreenLayerDeckEditBase.ApplyMemorializationPublishBaseTime(/* … */);
         TailCall(Sekai.ScreenLayer.ScreenBootDone);
     }
 

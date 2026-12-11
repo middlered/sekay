@@ -18,7 +18,9 @@ class AssetBundleManager
 
     public AssetBundleManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -27,8 +29,11 @@ class AssetBundleManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -37,6 +42,118 @@ class AssetBundleManager
         CallConstructor<System.Collections.Generic.Stack<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         TailCall(CP.SingletonMonoBehaviour<object>..ctor);
+    }
+
+    private bool AbortDownloadingClient(string bundleName)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B13;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w0 == 0) goto B12;
+        UnresolvedCall();
+        if (x0 == 0) goto B13;
+        if (x19 == 0) goto B7;
+        UnresolvedCall();
+        if (x0 == 0) goto B15;
+
+    B7:
+        if (w8 == 0) goto B14;
+        UnresolvedCall();
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        CP.LogUtility.WriteLog(/* … */);
+        if (x0 == 0) goto B13;
+        CP.UnityWebRequestClient.Abort(/* … */);
+
+    B12:
+        return Result();
+
+    B13:
+        UnresolvedCall();
+
+    B14:
+        UnresolvedCall();
+
+    B15:
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    public bool AbortDownloadingRequest(string bundleName, AssetBundleManager.DownloadEventHandler ownerErrorHandler)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        System.Delegate.op_Inequality(/* … */);
+        if (w0 == 0) goto B10;
+        UnresolvedCall();
+        if (x0 == 0) goto B15;
+        if (x20 == 0) goto B6;
+        UnresolvedCall();
+        if (x0 == 0) goto B17;
+
+    B6:
+        if (w8 == 0) goto B16;
+        UnresolvedCall();
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        CP.LogUtility.WriteLog(/* … */);
+        return Result();
+
+    B10:
+        AssetBundleManager.AbortDownloadingClient(/* … */);
+        AssetBundleManager.GetDependencies(/* … */);
+        if (x0 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B14;
+
+    B13:
+        AssetBundleManager.AbortDownloadingClient(/* … */);
+        // cmp x22, x8
+        if (ArmCondition.LT) goto B13;
+
+    B14:
+        return Result();
+
+    B15:
+        UnresolvedCall();
+
+    B16:
+        UnresolvedCall();
+
+    B17:
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    private void AddDownloadInfoWithDependencies(string bundleName)
+    {
+        AssetBundleManager.TryAddDownloadInfo(/* … */);
+        AssetBundleManager.GetDependencies(/* … */);
+        if (x0 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B4;
+
+    B3:
+        AssetBundleManager.TryAddDownloadInfo(/* … */);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B3;
+
+    B4:
+        return;
     }
 
     private bool CheckAllReady(AssetBundleManager.ParallelDownloadContainer[] dlContainers, int myIndex)
@@ -161,6 +278,31 @@ class AssetBundleManager
         UnresolvedCall();
     }
 
+    public bool CheckNeedsDownloadWithDependencies(string bundleName)
+    {
+        AssetBundleManager.CheckNeedsDownload(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B3;
+
+    B2:
+        return Result();
+
+    B3:
+        AssetBundleManager.GetDependencies(/* … */);
+        if (x0 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B9;
+
+    B6:
+        AssetBundleManager.CheckNeedsDownload(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B2;
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B6;
+        goto B2;
+
+    B9:
+        return Result();
+    }
+
     public void CleanUpMemory()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -180,28 +322,36 @@ class AssetBundleManager
         return;
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AssetBundleManager.<CleanUpOldBundlesCore>d__131>(/* … */);
+        if (x21 == 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
+
+    B11:
+        UnresolvedCall();
     }
 
     private IEnumerator CleanUpOldBundlesCore()
     {
         // Generated implementations: 7, 2000 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AssetBundleManager.<CleanUpOldBundlesCore>d__131>(/* … */);
+        if (x20 == 0) goto B9;
         UnresolvedCall();
         return Result();
+
+    B9:
+        UnresolvedCall();
     }
 
     public void CleanUpOldClientAssetBundleInfo()
@@ -1059,18 +1209,22 @@ class AssetBundleManager
 
     private IEnumerator DownloadOne(UnityWebRequestClient www, string bundleName, AssetBundleManager.DownloadEventHandler onError, bool isRetry = false)
     {
-        // Generated implementations: 6, 3028 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        // Generated implementations: 6, 3276 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AssetBundleManager.<DownloadOne>d__112>(/* … */);
+        if (x23 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B9:
+        UnresolvedCall();
     }
 
     public void DownloadResourceList(AssetBundleManager.DownloadResourceResultHandler onFinished)
@@ -1080,36 +1234,32 @@ class AssetBundleManager
 
     B9:
         UnresolvedCall();
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B11:
+    B14:
         _ = EnvironmentConfig.AssetBundleDataVersion;
-        if ((w8 & (1UL << 0)) != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        AssetBundleManager.DownloadResourceListProduction(/* … */);
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
     }
 
     private IEnumerator DownloadResourceListProduction(string version, Action<UnityWebRequestClient> onFinished, bool saveAssetBundleInfo = true)
     {
-        // Generated implementations: 6, 1804 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        // Generated implementations: 6, 1808 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AssetBundleManager.<DownloadResourceListProduction>d__86>(/* … */);
+        if (x23 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B9:
+        UnresolvedCall();
     }
 
     public bool ExistsBundleFile(string bundleName)
@@ -2020,7 +2170,7 @@ class AssetBundleManager
     public List<string> GetClientBundleNameList()
     {
         // Generated implementations: 1, 100 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2029,9 +2179,9 @@ class AssetBundleManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AssetBundleManager.<>c__DisplayClass99_0>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B7;
@@ -2076,8 +2226,8 @@ class AssetBundleManager
 
     private List<string> GetRemoveUnnecessaryAssetBundles(Dictionary<string, AssetBundleElement> bundles)
     {
-        // Generated implementations: 2, 448 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B36;
+        // Generated implementations: 2, 380 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2097,9 +2247,9 @@ class AssetBundleManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B36:
+    B37:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AssetBundleManager.<>c__DisplayClass85_0>(/* … */);
         UnityEngine.Resources.Load<object>(/* … */);
         if (x0 == 0) goto B32;
         _ = UnityEngine.TextAsset.text;
@@ -2179,6 +2329,160 @@ class AssetBundleManager
 
     B34:
         UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    public long GetRequiredDownloadSize(List<string> bundleNames)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B33;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x19 == 0) goto B40;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B5:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B32;
+        if ((w9 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B10;
+        goto B11;
+
+    B9:
+        if ((w9 & (1UL << 0)) != 0) goto B11;
+
+    B10:
+        UnresolvedCall();
+
+    B11:
+        UnresolvedCall();
+        UnresolvedCall();
+        AssetBundleManager.GetRequiredDownloadSizeSingle(/* … */);
+        AssetBundleManager.GetDependencies(/* … */);
+        if (x0 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B5;
+        if (x21 != 0) goto B22;
+
+    B14:
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B16:
+        if (x8 == 0) goto B35;
+        if (x0 == 0) goto B36;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B37;
+        // cmp x28, x8
+        if (ArmCondition.LT) goto B14;
+        goto B5;
+
+    B21:
+        // cmp x28, x8
+        if (ArmCondition.GE) goto B5;
+
+    B22:
+        if ((w8 & (1UL << 0)) != 0) goto B24;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B24:
+        if (x8 == 0) goto B35;
+        if (x0 == 0) goto B36;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w0 == 0) goto B21;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
+        if (w0 == 0) goto B21;
+        AssetBundleManager.CheckNeedsDownload(/* … */);
+        if (w0 == 0) goto B21;
+        if (x8 == 0) goto B38;
+        // cmp x28, x8
+        if (ArmCondition.LT) goto B22;
+        goto B5;
+
+    B32:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        goto B34;
+
+    B33:
+
+    B34:
+        return Result();
+
+    B35:
+        UnresolvedCall();
+        goto B39;
+
+    B36:
+        UnresolvedCall();
+        goto B39;
+
+    B37:
+        UnresolvedCall();
+        goto B39;
+
+    B38:
+        UnresolvedCall();
+
+    B39:
+
+    B40:
+        UnresolvedCall();
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+
+    B46:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B49;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x20 == 0) goto B34;
+        UnresolvedCall();
+
+    B49:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    private long GetRequiredDownloadSizeSingle(string bundleName, HashSet<string> countedBundles)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B11;
+        if (x0 == 0) goto B11;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w0 == 0) goto B10;
+        if (x21 == 0) goto B11;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
+        if (w0 == 0) goto B10;
+        AssetBundleManager.CheckNeedsDownload(/* … */);
+        if (w0 == 0) goto B10;
+        if (x8 == 0) goto B11;
+        return Result();
+
+    B10:
+        return Result();
+
+    B11:
         UnresolvedCall();
     }
 
@@ -2273,6 +2577,26 @@ class AssetBundleManager
     B33:
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    public long GetServerBundleFileSize(string bundleName)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B7;
+        if (x0 == 0) goto B8;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w0 == 0) goto B7;
+        if (x8 == 0) goto B8;
+        return Result();
+
+    B7:
+        return Result();
+
+    B8:
         UnresolvedCall();
     }
 
@@ -2378,13 +2702,7 @@ class AssetBundleManager
 
     public int InitBundleListDownloadInfo(List<string> bundleNames, Action onAssetBundleError)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B192;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B198;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2393,294 +2711,67 @@ class AssetBundleManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B192:
+    B198:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B194;
+        CallConstructor<AssetBundleManager.DownloadInfo>(/* … */);
         UnresolvedCall();
-        UnresolvedCall();
-
-    B194:
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x8 == 0) goto B79;
-        if (x9 == 0) goto B79;
+        if (x8 == 0) goto B69;
+        if (x9 == 0) goto B69;
         System.String.op_Inequality(/* … */);
-        if (w0 == 0) goto B10;
-        if (x8 == 0) goto B79;
-        if (x0 == 0) goto B79;
+        if (w0 == 0) goto B199;
+        if (x8 == 0) goto B69;
+        if (x0 == 0) goto B69;
         UnresolvedCall();
 
-    B10:
-        if (x22 == 0) goto B79;
+    B199:
+        if (x21 == 0) goto B69;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B12:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B63;
+        if ((w0 & (1UL << 0)) == 0) goto B204;
         if ((w9 & (1UL << 0)) != 0) goto B148;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
-        goto B18;
+        goto B201;
 
     B148:
-        if ((w9 & (1UL << 0)) != 0) goto B18;
+        if ((w9 & (1UL << 0)) != 0) goto B201;
 
     B17:
         UnresolvedCall();
 
-    B18:
+    B201:
         UnresolvedCall();
         UnresolvedCall();
-        AssetBundleManager.CheckNeedsDownload(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B12;
-        if (x8 == 0) goto B71;
-        if (x0 == 0) goto B72;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B60;
-        if (x8 == 0) goto B80;
-        if (x0 == 0) goto B82;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B32;
-        if (x8 == 0) goto B93;
-        if (x0 == 0) goto B92;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        if (x21 == 0) goto B91;
-        if (x8 == 0) goto B90;
-        if (x0 == 0) goto B89;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B94;
-
-    B32:
-        if (x8 == 0) goto B83;
-        if (x0 == 0) goto B81;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B84;
-        if (x8 == 0) goto B12;
-        if (x8 == 0) goto B87;
-        if (x0 == 0) goto B86;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B88;
-        if (x8 == 0) goto B85;
-        if (x8 == 0) goto B12;
-        if (x8 == 0) goto B97;
-        if (x0 == 0) goto B98;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B96;
-        if (x28 == 0) goto B95;
+        AssetBundleManager.TryAddDownloadInfo(/* … */);
+        AssetBundleManager.GetDependencies(/* … */);
+        if (x0 == 0) goto B12;
         // cmp w8, #1
         if (ArmCondition.LT) goto B12;
-        goto B49;
 
-    B47:
-
-    B48:
-        // cmp x25, x8
-        if (ArmCondition.GE) goto B12;
-
-    B49:
-        if (x8 == 0) goto B69;
-        if (x0 == 0) goto B70;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B48;
-        AssetBundleManager.CheckNeedsDownload(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B48;
-        if (x8 == 0) goto B75;
-        if (x0 == 0) goto B77;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        if (x27 == 0) goto B76;
-        if (x8 == 0) goto B73;
-        if (x0 == 0) goto B74;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 != 0) goto B47;
-        goto B78;
-
-    B60:
-        System.String.Concat(/* … */);
-        if (w8 != 0) goto B62;
-        UnresolvedCall();
-
-    B62:
-        UnityEngine.Debug.LogError(/* … */);
-        CP.SystemUtility.SafeCallback(/* … */);
+    B203:
+        AssetBundleManager.TryAddDownloadInfo(/* … */);
+        // cmp x27, x8
+        if (ArmCondition.LT) goto B203;
         goto B12;
 
-    B63:
+    B204:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B64:
-        if (x21 == 0) goto B79;
-        if (x0 == 0) goto B79;
+        if (x21 == 0) goto B69;
+        if (x0 == 0) goto B69;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
         AssetBundleManager.SaveClientAssetBundleInfoCore(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B79;
+        if (x0 == 0) goto B69;
         AssetBundleMetaManager.SaveClientAssetBundleMetaMapCore(/* … */);
-        if (x8 == 0) goto B79;
+        if (x8 == 0) goto B69;
         return Result();
 
     B69:
         UnresolvedCall();
-        goto B150;
-
-    B70:
-        UnresolvedCall();
-        goto B150;
-
-    B71:
-        UnresolvedCall();
-        goto B150;
-
-    B72:
-        UnresolvedCall();
-        goto B150;
-
-    B73:
-        UnresolvedCall();
-        goto B150;
-
-    B74:
-        UnresolvedCall();
-        goto B150;
-
-    B75:
-        UnresolvedCall();
-        goto B150;
-
-    B76:
-        UnresolvedCall();
-        goto B150;
-
-    B77:
-        UnresolvedCall();
-        goto B150;
-
-    B78:
-        UnresolvedCall();
-        goto B150;
-
-    B79:
-        UnresolvedCall();
-
-    B80:
-        UnresolvedCall();
-        goto B150;
-
-    B81:
-        UnresolvedCall();
-        goto B150;
-
-    B82:
-        UnresolvedCall();
-        goto B150;
-
-    B83:
-        UnresolvedCall();
-        goto B150;
-
-    B84:
-        UnresolvedCall();
-        goto B150;
-
-    B85:
-        UnresolvedCall();
-        goto B150;
-
-    B86:
-        UnresolvedCall();
-        goto B150;
-
-    B87:
-        UnresolvedCall();
-        goto B150;
-
-    B88:
-        UnresolvedCall();
-        goto B150;
-
-    B89:
-        UnresolvedCall();
-        goto B150;
-
-    B90:
-        UnresolvedCall();
-        goto B150;
-
-    B91:
-        UnresolvedCall();
-        goto B150;
-
-    B92:
-        UnresolvedCall();
-        goto B150;
-
-    B93:
-        UnresolvedCall();
-        goto B150;
-
-    B94:
-        UnresolvedCall();
-        goto B150;
-
-    B95:
-        UnresolvedCall();
-        goto B150;
-
-    B96:
-        UnresolvedCall();
-        goto B150;
-
-    B97:
-        UnresolvedCall();
-        goto B150;
-
-    B98:
-        UnresolvedCall();
-
-    B150:
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
-        goto B144;
         goto B144;
         goto B144;
         goto B144;
@@ -2715,429 +2806,167 @@ class AssetBundleManager
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B143;
+        if (x8 == 0) goto B343;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B318;
+        CallConstructor<AssetBundleManager.DownloadInfo>(/* … */);
         UnresolvedCall();
-        UnresolvedCall();
-
-    B318:
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x8 == 0) goto B214;
-        if (x9 == 0) goto B214;
+        if (x8 == 0) goto B241;
+        if (x9 == 0) goto B241;
         System.String.op_Inequality(/* … */);
         if (w0 == 0) goto B11;
-        if (x8 == 0) goto B214;
-        if (x0 == 0) goto B214;
+        if (x8 == 0) goto B241;
+        if (x0 == 0) goto B241;
         UnresolvedCall();
 
     B11:
-        if (x22 == 0) goto B319;
+        if (x22 == 0) goto B346;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-        goto B14;
+        goto B151;
 
     B13:
         UnityEngine.Debug.LogWarning(/* … */);
 
-    B14:
+    B151:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B144;
-        if ((w9 & (1UL << 0)) != 0) goto B307;
+        if ((w0 & (1UL << 0)) == 0) goto B344;
+        if ((w9 & (1UL << 0)) != 0) goto B312;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B19;
+        if ((w9 & (1UL << 0)) == 0) goto B156;
         goto B20;
 
-    B307:
+    B312:
         if ((w9 & (1UL << 0)) != 0) goto B20;
 
-    B19:
+    B156:
         UnresolvedCall();
 
     B20:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B210;
+        if (x0 == 0) goto B208;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B73;
-        if (x0 == 0) goto B211;
+        if ((w0 & (1UL << 0)) == 0) goto B337;
+        if (x0 == 0) goto B209;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B212;
+        if (x0 == 0) goto B210;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
-    B25:
+    B326:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B69;
-        if ((w9 & (1UL << 0)) != 0) goto B308;
+        if ((w0 & (1UL << 0)) == 0) goto B335;
+        if ((w9 & (1UL << 0)) != 0) goto B330;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B30;
-        goto B31;
+        if ((w9 & (1UL << 0)) == 0) goto B331;
+        goto B332;
 
-    B308:
-        if ((w9 & (1UL << 0)) != 0) goto B31;
+    B330:
+        if ((w9 & (1UL << 0)) != 0) goto B332;
 
-    B30:
+    B331:
         UnresolvedCall();
 
-    B31:
+    B332:
         UnresolvedCall();
         UnresolvedCall();
-        AssetBundleManager.CheckNeedsDownload(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B25;
-        if (x8 == 0) goto B86;
-        if (x0 == 0) goto B87;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B42;
-        if (x8 == 0) goto B92;
-        if (x0 == 0) goto B93;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        if (x22 == 0) goto B95;
-        if (x8 == 0) goto B97;
-        if (x0 == 0) goto B94;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B96;
-
-    B42:
-        if (x8 == 0) goto B84;
-        if (x0 == 0) goto B85;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B83;
-        if (x8 == 0) goto B25;
-        if (x8 == 0) goto B90;
-        if (x0 == 0) goto B89;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B91;
-        if (x8 == 0) goto B88;
-        if (x8 == 0) goto B25;
-        if (x8 == 0) goto B98;
-        if (x0 == 0) goto B101;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B99;
-        if (x22 == 0) goto B100;
+        AssetBundleManager.TryAddDownloadInfo(/* … */);
+        AssetBundleManager.GetDependencies(/* … */);
+        if (x0 == 0) goto B326;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B25;
-        goto B58;
+        if (ArmCondition.LT) goto B326;
 
-    B309:
+    B334:
+        AssetBundleManager.TryAddDownloadInfo(/* … */);
+        // cmp x20, x8
+        if (ArmCondition.LT) goto B334;
+        goto B326;
 
-    B57:
-        // cmp x28, x8
-        if (ArmCondition.GE) goto B25;
+    B335:
 
-    B58:
-        if (x8 == 0) goto B76;
-        if (x0 == 0) goto B77;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B57;
-        AssetBundleManager.CheckNeedsDownload(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B57;
-        if (x8 == 0) goto B81;
-        if (x0 == 0) goto B78;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        if (x26 == 0) goto B79;
-        if (x8 == 0) goto B82;
-        if (x0 == 0) goto B80;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 != 0) goto B309;
-        UnresolvedCall();
-        goto B242;
-
-    B69:
-
-    B70:
+    B336:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x0 != 0) goto B213;
+        if (x0 != 0) goto B214;
         // cmp w23, #5
-        if (ArmCondition.EQ) goto B14;
-        if (w23 != 0) goto B145;
+        if (ArmCondition.EQ) goto B151;
+        if (w23 != 0) goto B345;
 
-    B73:
+    B337:
         System.String.Concat(/* … */);
         if (w8 != 0) goto B13;
         UnresolvedCall();
         goto B13;
+        goto B341;
+        goto B341;
+        goto B341;
 
-    B76:
-        UnresolvedCall();
-        goto B242;
-
-    B77:
-        UnresolvedCall();
-        goto B242;
-
-    B78:
-        UnresolvedCall();
-        goto B242;
-
-    B79:
-        UnresolvedCall();
-        goto B242;
-
-    B80:
-        UnresolvedCall();
-        goto B242;
-
-    B81:
-        UnresolvedCall();
-        goto B242;
-
-    B82:
-        UnresolvedCall();
-        goto B242;
-
-    B83:
-        UnresolvedCall();
-        goto B242;
-
-    B84:
-        UnresolvedCall();
-        goto B242;
-
-    B85:
-        UnresolvedCall();
-        goto B242;
-
-    B86:
-        UnresolvedCall();
-        goto B242;
-
-    B87:
-        UnresolvedCall();
-        goto B242;
-
-    B88:
-        UnresolvedCall();
-        goto B242;
-
-    B89:
-        UnresolvedCall();
-        goto B242;
-
-    B90:
-        UnresolvedCall();
-        goto B242;
-
-    B91:
-        UnresolvedCall();
-        goto B242;
-
-    B92:
-        UnresolvedCall();
-        goto B242;
-
-    B93:
-        UnresolvedCall();
-        goto B242;
-
-    B94:
-        UnresolvedCall();
-        goto B242;
-
-    B95:
-        UnresolvedCall();
-        goto B242;
-
-    B96:
-        UnresolvedCall();
-        goto B242;
-
-    B97:
-        UnresolvedCall();
-        goto B242;
-
-    B98:
-        UnresolvedCall();
-        goto B242;
-
-    B99:
-        UnresolvedCall();
-        goto B242;
-
-    B100:
-        UnresolvedCall();
-        goto B242;
-
-    B101:
-        UnresolvedCall();
-        goto B242;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-        goto B141;
-
-    B141:
-        // cmp w23, #1
-        if (ArmCondition.NE) goto B243;
+    B341:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B363;
         UnresolvedCall();
         UnresolvedCall();
-        goto B70;
+        goto B336;
 
-    B143:
+    B343:
         goto B207;
 
-    B144:
+    B344:
 
-    B145:
+    B345:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x22 != 0) goto B304;
+        if (x22 != 0) goto B367;
 
     B146:
         // cmp w8, #4
         if (ArmCondition.NE) goto B207;
 
-    B319:
-        if (x25 == 0) goto B202;
+    B346:
+        if (x21 == 0) goto B360;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B202;
+        if (ArmCondition.LT) goto B360;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-        goto B151;
 
-    B150:
-        UnityEngine.Debug.LogError(/* … */);
-
-    B151:
+    B349:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B201;
-        if ((w9 & (1UL << 0)) != 0) goto B312;
+        if ((w9 & (1UL << 0)) != 0) goto B353;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B156;
-        goto B157;
+        if ((w9 & (1UL << 0)) == 0) goto B354;
+        goto B355;
 
-    B312:
-        if ((w9 & (1UL << 0)) != 0) goto B157;
+    B353:
+        if ((w9 & (1UL << 0)) != 0) goto B355;
 
-    B156:
+    B354:
         UnresolvedCall();
 
-    B157:
+    B355:
         UnresolvedCall();
         UnresolvedCall();
-        AssetBundleManager.CheckNeedsDownload(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B151;
-        if (x8 == 0) goto B215;
-        if (x0 == 0) goto B216;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B199;
-        if (x8 == 0) goto B223;
-        if (x0 == 0) goto B224;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B171;
-        if (x8 == 0) goto B232;
-        if (x0 == 0) goto B233;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        if (x24 == 0) goto B234;
-        if (x8 == 0) goto B235;
-        if (x0 == 0) goto B236;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B237;
-
-    B171:
-        if (x8 == 0) goto B225;
-        if (x0 == 0) goto B226;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B227;
-        if (x8 == 0) goto B151;
-        if (x8 == 0) goto B228;
-        if (x0 == 0) goto B229;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B230;
-        if (x8 == 0) goto B231;
-        if (x8 == 0) goto B151;
-        if (x8 == 0) goto B238;
-        if (x0 == 0) goto B239;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B240;
-        if (x24 == 0) goto B241;
+        AssetBundleManager.TryAddDownloadInfo(/* … */);
+        AssetBundleManager.GetDependencies(/* … */);
+        if (x0 == 0) goto B349;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B151;
-        goto B188;
+        if (ArmCondition.LT) goto B349;
 
-    B186:
-
-    B187:
-        // cmp x27, x8
-        if (ArmCondition.GE) goto B151;
-
-    B188:
-        if (x8 == 0) goto B208;
-        if (x0 == 0) goto B209;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B187;
-        AssetBundleManager.CheckNeedsDownload(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B187;
-        if (x8 == 0) goto B217;
-        if (x0 == 0) goto B218;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        if (x23 == 0) goto B219;
-        if (x8 == 0) goto B220;
-        if (x0 == 0) goto B221;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 != 0) goto B186;
-        goto B222;
-
-    B199:
-        System.String.Concat(/* … */);
-        if (w8 != 0) goto B150;
-        UnresolvedCall();
-        goto B150;
+    B358:
+        AssetBundleManager.TryAddDownloadInfo(/* … */);
+        // cmp x23, x8
+        if (ArmCondition.LT) goto B358;
+        goto B349;
 
     B201:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B202:
-        if (x21 == 0) goto B214;
-        if (x0 == 0) goto B214;
+    B360:
+        if (x20 == 0) goto B241;
+        if (x0 == 0) goto B241;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
         AssetBundleManager.SaveClientAssetBundleInfoCore(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B214;
+        if (x0 == 0) goto B241;
         AssetBundleMetaManager.SaveClientAssetBundleMetaMapCore(/* … */);
-        if (x8 == 0) goto B214;
+        if (x8 == 0) goto B241;
         goto B207;
 
     B207:
@@ -3145,221 +2974,67 @@ class AssetBundleManager
 
     B208:
         UnresolvedCall();
-        goto B242;
+        goto B362;
 
     B209:
         UnresolvedCall();
-        goto B242;
+        goto B362;
 
     B210:
         UnresolvedCall();
-        goto B242;
-
-    B211:
-        UnresolvedCall();
-        goto B242;
-
-    B212:
-        UnresolvedCall();
-        goto B242;
-
-    B213:
-        UnresolvedCall();
-        goto B242;
+        goto B362;
 
     B214:
         UnresolvedCall();
 
-    B215:
-        UnresolvedCall();
-        goto B242;
-
-    B216:
-        UnresolvedCall();
-        goto B242;
-
-    B217:
-        UnresolvedCall();
-        goto B242;
-
-    B218:
-        UnresolvedCall();
-        goto B242;
-
-    B219:
-        UnresolvedCall();
-        goto B242;
-
-    B220:
-        UnresolvedCall();
-        goto B242;
-
-    B221:
-        UnresolvedCall();
-        goto B242;
-
-    B222:
-        UnresolvedCall();
-        goto B242;
-
-    B223:
-        UnresolvedCall();
-        goto B242;
-
-    B224:
-        UnresolvedCall();
-        goto B242;
-
-    B225:
-        UnresolvedCall();
-        goto B242;
-
-    B226:
-        UnresolvedCall();
-        goto B242;
-
-    B227:
-        UnresolvedCall();
-        goto B242;
-
-    B228:
-        UnresolvedCall();
-        goto B242;
-
-    B229:
-        UnresolvedCall();
-        goto B242;
-
-    B230:
-        UnresolvedCall();
-        goto B242;
-
-    B231:
-        UnresolvedCall();
-        goto B242;
-
-    B232:
-        UnresolvedCall();
-        goto B242;
-
-    B233:
-        UnresolvedCall();
-        goto B242;
-
-    B234:
-        UnresolvedCall();
-        goto B242;
-
-    B235:
-        UnresolvedCall();
-        goto B242;
-
-    B236:
-        UnresolvedCall();
-        goto B242;
-
-    B237:
-        UnresolvedCall();
-        goto B242;
-
-    B238:
-        UnresolvedCall();
-        goto B242;
-
-    B239:
-        UnresolvedCall();
-        goto B242;
-
-    B240:
-        UnresolvedCall();
-        goto B242;
+    B362:
 
     B241:
         UnresolvedCall();
 
-    B242:
-
-    B243:
+    B363:
         UnresolvedCall();
-        goto B302;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B301;
-        goto B301;
-        goto B301;
-        goto B301;
-        goto B301;
-        goto B301;
-        goto B296;
-        goto B296;
-        goto B296;
-        goto B301;
-        goto B301;
-        goto B301;
-        goto B296;
-        goto B296;
-        goto B296;
 
-    B296:
+    B364:
+
+    B365:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B299;
-        UnresolvedCall();
-        UnresolvedCall();
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B202;
-        UnresolvedCall();
-
-    B299:
-        UnresolvedCall();
-        goto B306;
-        goto B301;
-
-    B301:
-
-    B302:
-        // cmp w23, #1
-        if (ArmCondition.NE) goto B305;
+        if (ArmCondition.NE) goto B243;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x22 == 0) goto B146;
 
-    B304:
+    B367:
+        UnresolvedCall();
+
+    B243:
+        UnresolvedCall();
+        goto B306;
+        goto B56;
+        goto B365;
+
+    B56:
+        goto B364;
+        goto B365;
+        goto B365;
+        goto B365;
+        goto B296;
+        goto B365;
+        goto B365;
+        goto B365;
+        goto B296;
+        goto B296;
+        goto B365;
+        goto B365;
+
+    B296:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B305;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x21 == 0) goto B360;
         UnresolvedCall();
 
     B305:
@@ -3526,17 +3201,21 @@ class AssetBundleManager
 
     public IEnumerator IsRequireBundleListDownloadInfo(string[] bundleNames, float delay, int intervalCount, Action<bool> callback)
     {
-        // Generated implementations: 6, 1152 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        // Generated implementations: 6, 1156 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AssetBundleManager.<IsRequireBundleListDownloadInfo>d__91>(/* … */);
+        if (x23 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B9:
+        UnresolvedCall();
     }
 
     public AssetBundleResource LoadAssetBundle(string bundleName, uint readBufferSize = 65536)
@@ -3571,7 +3250,7 @@ class AssetBundleManager
         if (x21 == 0) goto B64;
         if ((w8 & (1UL << 0)) == 0) goto B34;
         UnityEngine.AssetBundle.LoadFromFile(/* … */);
-        goto B82;
+        goto B85;
 
     B11:
         if (x8 == 0) goto B19;
@@ -3632,9 +3311,9 @@ class AssetBundleManager
         CallConstructor<AssetBundleStream>(/* … */);
         UnityEngine.AssetBundle.LoadFromStream(/* … */);
 
-    B82:
+    B85:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AssetBundleResource>(/* … */);
         if (x22 == 0) goto B64;
         UnresolvedCall();
         UnresolvedCall();
@@ -3659,7 +3338,7 @@ class AssetBundleManager
 
     B69:
         CP.LogUtility.LogError(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B83;
+        if ((w8 & (1UL << 0)) != 0) goto B86;
         AssetBundleManager.DeleteBundle(/* … */);
         System.String.Concat(/* … */);
         if (x8 == 0) goto B76;
@@ -3677,7 +3356,7 @@ class AssetBundleManager
     B70:
         CP.LogUtility.LogError(/* … */);
 
-    B83:
+    B86:
         AssetBundleResource.Unload(/* … */);
 
     B52:
@@ -3759,32 +3438,28 @@ class AssetBundleManager
 
     public IEnumerator LoadAssetBundleAsync(string bundleName, Action<AssetBundleResource> onFinished, uint readBufferSize = 65536)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        AssetBundleManager.LoadAssetBundleAsyncCore(/* … */);
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
         return Result();
     }
 
     public IEnumerator LoadAssetBundleAsyncCore(string bundleName, Action<AssetBundleResource> onFinished, uint readBufferSize = 65536)
     {
-        // Generated implementations: 6, 1820 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        // Generated implementations: 6, 1908 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AssetBundleManager.<LoadAssetBundleAsyncCore>d__116>(/* … */);
+        if (x23 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B9:
+        UnresolvedCall();
     }
 
     private void LoadClientAssetBundleInfo()
@@ -4258,17 +3933,21 @@ class AssetBundleManager
 
     private IEnumerator ParallelDownload(AssetBundleManager.ParallelDownloadContainer[] dlContainers, int myIndex, AssetBundleManager.DownloadEventHandler onError)
     {
-        // Generated implementations: 7, 1336 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        // Generated implementations: 7, 1340 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AssetBundleManager.<ParallelDownload>d__104>(/* … */);
+        if (x23 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B9:
+        UnresolvedCall();
     }
 
     private void ParseServerAssetBundleInfo()
@@ -4425,29 +4104,37 @@ class AssetBundleManager
 
     private IEnumerator PollingUpdateClientInfo()
     {
-        // Generated implementations: 6, 356 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        // Generated implementations: 6, 360 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AssetBundleManager.<PollingUpdateClientInfo>d__107>(/* … */);
+        if (x20 == 0) goto B9;
         UnresolvedCall();
         return Result();
+
+    B9:
+        UnresolvedCall();
     }
 
     public IEnumerator RemoveUnnecessaryAssetBundles(string version)
     {
-        // Generated implementations: 7, 1644 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        // Generated implementations: 7, 1556 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AssetBundleManager.<RemoveUnnecessaryAssetBundles>d__84>(/* … */);
+        if (x21 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B9:
+        UnresolvedCall();
     }
 
     public void ReplaceEventHandler(AssetBundleManager.DownloadEventHandler onFinished, AssetBundleManager.DownloadEventHandler onError)
@@ -4610,24 +4297,89 @@ class AssetBundleManager
 
     private IEnumerator StartDownload(AssetBundleManager.DownloadEventHandler onProgress, AssetBundleManager.DownloadEventHandler onFinished, AssetBundleManager.DownloadEventHandler onError)
     {
-        // Generated implementations: 7, 2808 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        // Generated implementations: 7, 2656 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AssetBundleManager.<StartDownload>d__103>(/* … */);
+        if (x22 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B9:
+        UnresolvedCall();
     }
 
     public void StopDownloadCoroutine()
     {
         CP.SystemUtility.StopCoroutine(/* … */);
         TailCall(CP.SystemUtility.StopCoroutine);
+    }
+
+    private bool TryAddDownloadInfo(string bundleName)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B23;
+        if (x0 == 0) goto B23;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B10;
+        if (x8 == 0) goto B23;
+        if (x0 == 0) goto B23;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B17;
+
+    B9:
+        return Result();
+
+    B10:
+        UnresolvedCall();
+        if (x0 == 0) goto B23;
+        if (x19 == 0) goto B13;
+        UnresolvedCall();
+        if (x0 == 0) goto B25;
+
+    B13:
+        if (w8 == 0) goto B24;
+        UnresolvedCall();
+        if (w8 != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        CP.LogUtility.WriteLog(/* … */);
+        return Result();
+
+    B17:
+        AssetBundleManager.CheckNeedsDownload(/* … */);
+        if (w0 == 0) goto B9;
+        if (x8 == 0) goto B23;
+        if (x0 == 0) goto B23;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        if (x8 == 0) goto B23;
+        if (x9 == 0) goto B23;
+        return Result();
+
+    B23:
+        UnresolvedCall();
+
+    B24:
+        UnresolvedCall();
+
+    B25:
+        UnresolvedCall();
+        UnresolvedCall();
     }
 
     public static void XORStream(AssetBundleElement element, FileStream stream)

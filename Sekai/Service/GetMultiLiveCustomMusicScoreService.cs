@@ -5,13 +5,13 @@ class GetMultiLiveCustomMusicScoreService
 {
     public GetMultiLiveCustomMusicScoreService(int musicId, List<string> playerIds)
     {
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Service.ServiceBase>(/* … */);
         TailCall(Unresolved);
     }
 
     public UniTask<UserMultiLivePlayableCustomMusicScoreListResponse> ExecuteAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1616 bytes, 85 blocks, 30 conditional branches.
+        // Async MoveNext: 1620 bytes, 85 blocks, 30 conditional branches.
         // Async call: CP.LogUtility.LogException x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -21,7 +21,7 @@ class GetMultiLiveCustomMusicScoreService
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1728 bytes total.
+        // Generated implementations: 3, 1732 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

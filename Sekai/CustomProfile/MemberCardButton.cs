@@ -10,7 +10,7 @@ class MemberCardButton
 
     private void Awake()
     {
-        // Generated implementations: 1, 112 bytes total.
+        // Generated implementations: 1, 124 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -26,18 +26,18 @@ class MemberCardButton
         UnresolvedCall();
     }
 
-    public void Refresh(UserCard card, bool afterSpecialTraining, bool enable)
+    public void Refresh(UserCard card, bool afterSpecialTraining, bool isMemorial, bool enable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B12:
+    B14:
         UnresolvedCall();
         if (x0 == 0) goto B9;
         UnityEngine.Behaviour.set_enabled(/* … */);
         UnresolvedCall();
         CallConstructor<CardThumbnailViewDataBase>(/* … */);
-        if (x21 == 0) goto B9;
+        if (x22 == 0) goto B9;
         CallIndirect(x9);
         if (x0 == 0) goto B9;
         UIPartsCardThumbnail.SetActiveAttribute(/* … */);
@@ -46,7 +46,9 @@ class MemberCardButton
         if (x0 == 0) goto B9;
         UIPartsCardThumbnail.SetActiveLvParam(/* … */);
         if (x0 == 0) goto B9;
-        TailCall(Sekai.UIPartsCardThumbnail.SetActiveMasterLv);
+        UIPartsCardThumbnail.SetActiveMasterLv(/* … */);
+        if (x0 == 0) goto B9;
+        TailCall(Sekai.UIPartsCardThumbnail.SetMemorialEffect);
 
     B9:
         UnresolvedCall();

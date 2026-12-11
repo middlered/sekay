@@ -5,11 +5,11 @@ class EventRankingDataService
 {
     public EventRankingDataService(int eventId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
-        CallConstructor<System.Object>(/* … */);
+    B5:
+        CallConstructor<Service.ServiceBase>(/* … */);
         UnresolvedCall();
         CallConstructor<GetUserEventRankingBorderAPI>(/* … */);
         TailCall(Unresolved);
@@ -17,7 +17,7 @@ class EventRankingDataService
 
     public UniTask<UserEventRankingResponse> Connect(int eventId, EventRankingAPIType type, CancellationToken ct)
     {
-        // Async MoveNext: 1240 bytes, 59 blocks, 21 conditional branches.
+        // Async MoveNext: 1244 bytes, 59 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -26,7 +26,7 @@ class EventRankingDataService
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 4, 1364 bytes total.
+        // Generated implementations: 4, 1368 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -48,7 +48,7 @@ class EventRankingDataService
 
     public UniTask<UserEventRankingBorderResponse> GetEventRankingBorder(CancellationToken ct)
     {
-        // Async MoveNext: 1188 bytes, 58 blocks, 21 conditional branches.
+        // Async MoveNext: 1192 bytes, 58 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -56,7 +56,7 @@ class EventRankingDataService
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 4, 1312 bytes total.
+        // Generated implementations: 4, 1316 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

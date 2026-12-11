@@ -42,13 +42,13 @@ class SingleFixtureActionLowerState
 
     B10:
         Mysekai.NPCAvatarPresenter.set_LastActionFixture(/* … */);
-        if (x8 == 0) goto B35;
-        if (x20 == 0) goto B35;
-        if (x8 == 0) goto B35;
+        if (x8 == 0) goto B45;
+        if (x21 == 0) goto B45;
+        if (x8 == 0) goto B45;
         UnresolvedCall();
         if (x0 == 0) goto B15;
         _ = Mysekai.NPCAvatarAITalkData.TargetFixture;
-        // cmp x0, x20
+        // cmp x0, x21
         if (ArmCondition.EQ) goto B18;
 
     B15:
@@ -58,39 +58,25 @@ class SingleFixtureActionLowerState
         UnresolvedCall();
 
     B18:
-        if (x8 == 0) goto B35;
+        if (x8 == 0) goto B45;
         if (x8 == 0) goto B36;
-        if (x21 == 0) goto B36;
-        if ((w8 & (1UL << 0)) != 0) goto B23;
-        UnresolvedCall();
-
-    B23:
-        if (x22 == 0) goto B28;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B36;
-        MasterDataManager.GetMasterMysekaiCharacterTalkPreActionByTalkId(/* … */);
-        if (x0 == 0) goto B28;
-        if (x8 != 0) goto B29;
-        goto B36;
-
-    B28:
+        Mysekai.NPCAvatarAIModel.SetTweetId(/* … */);
         if (x8 == 0) goto B36;
-
-    B29:
         if (x0 == 0) goto B36;
         Mysekai.NPCAvatarAIModel.SetAITalkDataDirectly(/* … */);
         if (x8 == 0) goto B36;
         Mysekai.NPCActionPointApproach.GetFixtureLookTarget(/* … */);
-        if (w9 != 0) goto B33;
+        if (w8 != 0) goto B44;
         UnresolvedCall();
 
-    B33:
+    B44:
         Mysekai.MysekaiUtility.GetRotateTime(/* … */);
         if (x0 == 0) goto B36;
         Mysekai.NPCAvatarPresenter.DoLookAtAsync(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
 
-    B35:
+    B45:
         return;
 
     B36:
@@ -121,6 +107,9 @@ class SingleFixtureActionLowerState
         Mysekai.FixtureManager.ReleaseUsingFixture(/* … */);
 
     B11:
+        if (x8 == 0) goto B15;
+        if (x0 == 0) goto B15;
+        Mysekai.NPCAvatarAIModel.SetTweetId(/* … */);
         if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
         Mysekai.NPCAvatarAIModel.ClearAITalkData(/* … */);

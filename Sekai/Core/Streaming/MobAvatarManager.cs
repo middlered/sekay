@@ -347,55 +347,72 @@ class MobAvatarManager
 
     public MobAvatar GetRandomNonStampMobAvatar()
     {
-        // Generated implementations: 2, 164 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B15;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B15:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B13;
-        UnresolvedCall();
+    B18:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B5;
+        if ((w0 & (1UL << 0)) == 0) goto B21;
+
+    B20:
         return Result();
 
-    B5:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B8;
-        if (x20 != 0) goto B12;
-        goto B9;
+    B21:
+        if (x0 == 0) goto B13;
+        goto B24;
 
-    B8:
-        UnresolvedCall();
-        if (x20 != 0) goto B12;
+    B23:
+        if (x0 == 0) goto B13;
 
-    B9:
-        if (w9 != 0) goto B11;
-        UnresolvedCall();
+    B24:
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B30;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B13;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B23;
+        if (w9 != 0) goto B23;
+        if (x0 == 0) goto B13;
+        _ = UnityEngine.Transform.position;
+        // fcmp s0, s1
+        if (ArmCondition.HI) goto B23;
+        goto B23;
 
-    B11:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
+    B30:
+        if (w20 == 0) goto B42;
+        UnityEngine.Random.Range(/* … */);
+        if (x0 == 0) goto B13;
+        goto B34;
 
-    B12:
-        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.First<__Il2CppFullySharedGenericType>(/* … */);
-        return Result();
+    B33:
+        if (x0 == 0) goto B13;
+
+    B34:
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B42;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x22 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B33;
+        if (w8 != 0) goto B33;
+        if (x0 == 0) goto B13;
+        _ = UnityEngine.Transform.position;
+        // fcmp s0, s1
+        if (ArmCondition.HI) goto B33;
+        if (w20 == 0) goto B20;
+        goto B33;
 
     B13:
+        UnresolvedCall();
+
+    B42:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.InvalidOperationException>(/* … */);
+        UnresolvedCall();
         UnresolvedCall();
     }
 
@@ -470,6 +487,26 @@ class MobAvatarManager
         goto B21;
 
     B18:
+        UnresolvedCall();
+    }
+
+    private bool IsNonStampMobAvatarInRange(MobAvatar avatar, float maxSqrRadius)
+    {
+        if (x1 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
+        if (w8 == 0) goto B4;
+
+    B3:
+        return Result();
+
+    B4:
+        if (x0 == 0) goto B6;
+        _ = UnityEngine.Transform.position;
+        // fcmp s0, s8
+        return Result();
+
+    B6:
         UnresolvedCall();
     }
 

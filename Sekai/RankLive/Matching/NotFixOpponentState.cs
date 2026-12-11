@@ -169,14 +169,13 @@ class NotFixOpponentState
 
     private UniTask RecoverToTopState()
     {
-        // Async MoveNext: 1484 bytes, 98 blocks, 39 conditional branches.
+        // Async MoveNext: 1532 bytes, 101 blocks, 41 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
-        // Async call: Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo x2
-        // Async call: Sekai.RankLive.Matching.MatchingState.ChangeTo x1
+        // Async call: Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo x3
         // Async call: Sekai.RankMatchUtility.IsCurrentlyPlayableInSession x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1504 bytes total.
+        // Generated implementations: 3, 1552 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

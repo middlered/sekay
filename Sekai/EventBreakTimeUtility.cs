@@ -317,11 +317,11 @@ class EventBreakTimeUtility
 
     public static bool IsSetEventBreakTimeMaster()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         EventUtility.GetMasterEventInSession(/* … */);
         if (x0 == 0) goto B9;
         if ((w8 & (1UL << 0)) != 0) goto B14;

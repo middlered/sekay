@@ -60,7 +60,7 @@ class FixtureShortageDialog
 
     protected override void OnFinishOpenAnimationCallback()
     {
-        CP.SystemUtility.SafeCallback(/* … */);
+        DialogBase.OnFinishOpenAnimationCallback(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

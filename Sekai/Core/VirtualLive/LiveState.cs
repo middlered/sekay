@@ -19,16 +19,16 @@ class LiveState
 
     public LiveState(LiveData liveData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.VirtualLive.StateBase>(/* … */);
         UnresolvedCall();
         if (x20 == 0) goto B5;
         if (x8 == 0) goto B5;
@@ -3493,7 +3493,7 @@ class LiveState
 
     B18:
         if (x8 == 0) goto B234;
-        // cmp w24, w8
+        // cmp w23, w8
         if (ArmCondition.GE) goto B59;
         UnresolvedCall();
         CallConstructor<UnityEngine.GameObject>(/* … */);
@@ -3501,7 +3501,7 @@ class LiveState
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         if (x8 == 0) goto B234;
         if (x8 == 0) goto B234;
-        // cmp w24, w9
+        // cmp w23, w9
         if (ArmCondition.HS) goto B304;
         if (w8 != 0) goto B26;
         UnresolvedCall();
@@ -3550,7 +3550,7 @@ class LiveState
     B44:
         if (x8 == 0) goto B234;
         if (x8 == 0) goto B234;
-        // cmp w24, w9
+        // cmp w23, w9
         if (ArmCondition.HS) goto B304;
         if (w8 != 0) goto B49;
         UnresolvedCall();
@@ -3592,23 +3592,27 @@ class LiveState
         if (x0 == 0) goto B234;
         CallIndirect(x9);
         if (x8 == 0) goto B234;
-        if (x9 == 0) goto B234;
-        if (x0 == 0) goto B234;
-        if (x9 == 0) goto B262;
+        if (w8 != 0) goto B324;
+        UnresolvedCall();
+
+    B324:
+        VirtualLiveUtility.GetMusicVideoDataId(/* … */);
+        if (x20 == 0) goto B234;
+        if (x9 == 0) goto B326;
 
     B65:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B68;
         if (ArmCondition.NE) goto B65;
 
-    B262:
+    B326:
         UnresolvedCall();
-        goto B263;
+        goto B327;
 
     B68:
 
-    B263:
-        CallIndirect(x9);
+    B327:
+        CallIndirect(x8);
         if (x9 == 0) goto B234;
         if (x8 == 0) goto B234;
         if (x0 == 0) goto B234;
@@ -3618,32 +3622,129 @@ class LiveState
         if (x0 == 0) goto B234;
         CallIndirect(x9);
         System.Linq.Enumerable.OfType<__Il2CppFullySharedGenericType>(/* … */);
-        if (w9 == 0) goto B267;
-        if (x21 != 0) goto B271;
-        goto B268;
+        if (w8 == 0) goto B330;
+        if (x22 != 0) goto B334;
+        goto B331;
 
-    B267:
+    B330:
         UnresolvedCall();
-        if (x21 != 0) goto B271;
+        if (x22 != 0) goto B334;
 
-    B268:
-        if (w10 != 0) goto B270;
+    B331:
+        if (w9 != 0) goto B333;
         UnresolvedCall();
 
-    B270:
+    B333:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B334:
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B337;
+        if (x22 != 0) goto B341;
+        goto B338;
+
+    B337:
+        UnresolvedCall();
+        if (x22 != 0) goto B341;
+
+    B338:
+        if (w9 != 0) goto B340;
+        UnresolvedCall();
+
+    B340:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B341:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (x20 == 0) goto B234;
+        if (x9 == 0) goto B346;
+
+    B344:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B347;
+        if (ArmCondition.NE) goto B344;
+
+    B346:
+        UnresolvedCall();
+        goto B348;
+
+    B347:
+
+    B348:
+        CallIndirect(x8);
+        if (x0 == 0) goto B234;
+        CallIndirect(x9);
+        System.Linq.Enumerable.OfType<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B352;
+        if (x1 != 0) goto B271;
+        goto B353;
+
+    B352:
+        UnresolvedCall();
+        if (x1 != 0) goto B271;
+
+    B353:
+        if (w9 != 0) goto B355;
+        UnresolvedCall();
+
+    B355:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
     B271:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B358;
+        if (x1 != 0) goto B362;
+        goto B359;
+
+    B358:
+        UnresolvedCall();
+        if (x1 != 0) goto B362;
+
+    B359:
+        if (w9 != 0) goto B361;
+        UnresolvedCall();
+
+    B361:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B362:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (x20 == 0) goto B234;
+        if (x9 == 0) goto B367;
+
+    B365:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B368;
+        if (ArmCondition.NE) goto B365;
+
+    B367:
+        UnresolvedCall();
+        goto B369;
+
+    B368:
+
+    B369:
+        CallIndirect(x8);
+        if (x0 == 0) goto B234;
+        CallIndirect(x9);
+        System.Linq.Enumerable.OfType<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B274;
-        if (x21 != 0) goto B89;
+        if (x21 != 0) goto B371;
         goto B275;
 
     B274:
         UnresolvedCall();
-        if (x21 != 0) goto B89;
+        if (x21 != 0) goto B371;
 
     B275:
         if (w9 != 0) goto B276;
@@ -3654,7 +3755,26 @@ class LiveState
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B89:
+    B371:
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B374;
+        if (x21 != 0) goto B378;
+        goto B375;
+
+    B374:
+        UnresolvedCall();
+        if (x21 != 0) goto B378;
+
+    B375:
+        if (w9 != 0) goto B377;
+        UnresolvedCall();
+
+    B377:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B378:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x20 == 0) goto B234;
@@ -3735,12 +3855,12 @@ class LiveState
         CallIndirect(x9);
         System.Linq.Enumerable.OfType<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B278;
-        if (x1 != 0) goto B281;
+        if (x1 != 0) goto B379;
         goto B279;
 
     B278:
         UnresolvedCall();
-        if (x1 != 0) goto B281;
+        if (x1 != 0) goto B379;
 
     B279:
         if (w9 != 0) goto B280;
@@ -3751,123 +3871,7 @@ class LiveState
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B281:
-        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B283;
-        if (x1 != 0) goto B286;
-        goto B284;
-
-    B283:
-        UnresolvedCall();
-        if (x1 != 0) goto B286;
-
-    B284:
-        if (w9 != 0) goto B285;
-        UnresolvedCall();
-
-    B285:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B286:
-        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x20 == 0) goto B234;
-        if (x9 == 0) goto B138;
-
-    B136:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B139;
-        if (ArmCondition.NE) goto B136;
-
-    B138:
-        UnresolvedCall();
-        goto B140;
-
-    B139:
-
-    B140:
-        CallIndirect(x8);
-        if (x0 == 0) goto B234;
-        CallIndirect(x9);
-        System.Linq.Enumerable.OfType<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B288;
-        if (x1 != 0) goto B291;
-        goto B289;
-
-    B288:
-        UnresolvedCall();
-        if (x1 != 0) goto B291;
-
-    B289:
-        if (w9 != 0) goto B290;
-        UnresolvedCall();
-
-    B290:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B291:
-        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B293;
-        if (x1 != 0) goto B296;
-        goto B294;
-
-    B293:
-        UnresolvedCall();
-        if (x1 != 0) goto B296;
-
-    B294:
-        if (w9 != 0) goto B295;
-        UnresolvedCall();
-
-    B295:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B296:
-        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x20 == 0) goto B234;
-        if (x9 == 0) goto B160;
-
-    B158:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B161;
-        if (ArmCondition.NE) goto B158;
-
-    B160:
-        UnresolvedCall();
-        goto B162;
-
-    B161:
-
-    B162:
-        CallIndirect(x8);
-        if (x0 == 0) goto B234;
-        CallIndirect(x9);
-        System.Linq.Enumerable.OfType<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B298;
-        if (x21 != 0) goto B170;
-        goto B299;
-
-    B298:
-        UnresolvedCall();
-        if (x21 != 0) goto B170;
-
-    B299:
-        if (w9 != 0) goto B300;
-        UnresolvedCall();
-
-    B300:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B170:
+    B379:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x20 == 0) goto B234;
@@ -4093,7 +4097,7 @@ class LiveState
 
     public override void PreLoad(int index, LivePerformanceManager manager)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B54;
+        if ((w8 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4104,10 +4108,8 @@ class LiveState
         UnresolvedCall();
         UnresolvedCall();
 
-    B54:
-        UnresolvedCall();
-        if (x20 == 0) goto B41;
-        UnresolvedCall();
+    B58:
+        Core.VirtualLive.StateBase.PreLoad(/* … */);
         if (x8 == 0) goto B41;
         if (x8 == 0) goto B41;
         if (w9 != 0) goto B49;

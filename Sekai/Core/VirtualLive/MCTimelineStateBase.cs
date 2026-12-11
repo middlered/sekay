@@ -5,11 +5,11 @@ class MCTimelineStateBase
 {
     public MCTimelineStateBase(BaseMCTimelineData timelineData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
-        CallConstructor<System.Object>(/* … */);
+    B7:
+        CallConstructor<Core.VirtualLive.StateBase>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B5;
         if (x8 == 0) goto B5;
@@ -225,7 +225,7 @@ class MCTimelineStateBase
 
     public override void PreLoad(int index, LivePerformanceManager manager)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B52;
+        if ((w8 & (1UL << 0)) != 0) goto B65;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -234,10 +234,8 @@ class MCTimelineStateBase
         UnresolvedCall();
         UnresolvedCall();
 
-    B52:
-        UnresolvedCall();
-        if (x19 == 0) goto B38;
-        UnresolvedCall();
+    B65:
+        Core.VirtualLive.StateBase.PreLoad(/* … */);
         if (x8 == 0) goto B38;
         if (x0 == 0) goto B38;
         CallIndirect(x9);

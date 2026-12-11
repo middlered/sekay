@@ -10,13 +10,12 @@ class FloorGridController
 
     public void Dispose()
     {
-        if (x0 == 0) goto B2;
+        if (x0 == 0) goto B3;
         Mysekai.HUD.FloorTileGridController.Dispose(/* … */);
 
-    B2:
-        if (x8 == 0) goto B5;
+    B3:
         if (x0 == 0) goto B5;
-        TailCall(Sekai.Mysekai.HUD.GridLine.Dispose);
+        TailCall(Sekai.Mysekai.HUD.FloorLineGridController.Dispose);
 
     B5:
         return;
@@ -109,9 +108,7 @@ class FloorGridController
 
     B11:
         if (x0 == 0) goto B16;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B16;
-        UnityEngine.GameObject.SetActive(/* … */);
+        Mysekai.HUD.FloorLineGridController.SetHide(/* … */);
         if (w8 != 0) goto B6;
 
     B14:
@@ -156,9 +153,7 @@ class FloorGridController
 
     B11:
         if (x0 == 0) goto B16;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B16;
-        UnityEngine.GameObject.SetActive(/* … */);
+        Mysekai.HUD.FloorLineGridController.SetShow(/* … */);
         if (w8 != 0) goto B6;
 
     B14:
@@ -235,18 +230,14 @@ class FloorGridController
         if (w0 != 0) goto B26;
 
     B33:
-        if (w9 == 0) goto B36;
+        if (w9 == 0) goto B40;
 
-    B34:
+    B39:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B31;
+        if (w0 != 0) goto B41;
 
-    B21:
-        if (x0 == 0) goto B32;
-        _ = UnityEngine.Component.transform;
-        if (x21 == 0) goto B32;
-        if (x0 == 0) goto B32;
-        TailCall(UnityEngine.Transform.set_localPosition);
+    B31:
+        return;
 
     B25:
         UnresolvedCall();
@@ -259,14 +250,19 @@ class FloorGridController
         if (x21 == 0) goto B32;
         if (x0 == 0) goto B32;
         UnityEngine.Transform.set_localPosition(/* … */);
-        if (w9 != 0) goto B34;
+        if (w9 != 0) goto B39;
 
-    B36:
+    B40:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B21;
+        if (w0 == 0) goto B31;
 
-    B31:
+    B41:
+        if (x0 == 0) goto B32;
+        _ = UnityEngine.Component.transform;
+        if (x21 == 0) goto B32;
+        if (x0 == 0) goto B32;
+        UnityEngine.Transform.set_localPosition(/* … */);
         return;
 
     B32:

@@ -26,15 +26,18 @@ class ApplicationLogFile
     public IEnumerable<byte[]> ReadDesc()
     {
         // Generated implementations: 10, 2468 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        _ = System.Environment.CurrentManagedThreadId;
+        CallConstructor<ApplicationLogFile.<ReadDesc>d__3>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public void Write(byte[] data)

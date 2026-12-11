@@ -39,8 +39,8 @@ class ChangeSiteUpperState
         _ = Mysekai.Site.SiteManager.Instance;
         if (x0 == 0) goto B3;
         if (x8 == 0) goto B3;
-        _ = Mysekai.NPCAvatarPresenter.TargetMoveSiteType;
-        // cmp w19, w0
+        if (x8 == 0) goto B3;
+        // cmp w9, w8
         return Result();
 
     B3:
@@ -65,13 +65,11 @@ class ChangeSiteUpperState
 
     private UniTask MoveToDoorCoreAsync()
     {
-        // Async MoveNext: 2356 bytes, 191 blocks, 68 conditional branches.
+        // Async MoveNext: 2404 bytes, 199 blocks, 73 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x3
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ChangeState x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetupMoveNavMesh x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_NavMeshAgent x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_Position x3
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_TargetMoveSiteType x2
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x2
         // Async call: UnityEngine.AI.NavMesh.CalculatePath x1
         // Async call: UnityEngine.AI.NavMesh.SamplePosition x2
@@ -88,8 +86,9 @@ class ChangeSiteUpperState
         // Async call: UnityEngine.AI.NavMeshPath.get_corners x1
         // Async call: UnityEngine.Behaviour.get_isActiveAndEnabled x3
         // Async call: UnityEngine.Object.op_Equality x2
+        // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.Time.get_time x2
-        // Generated implementations: 2, 2368 bytes total.
+        // Generated implementations: 2, 2416 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -116,31 +115,53 @@ class ChangeSiteUpperState
 
     protected override void OnExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B2:
-        if (x0 == 0) goto B12;
-        _ = Mysekai.NPCAvatarPresenter.NavMeshAgent;
+    B14:
+        if (x21 == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
+        if (w8 == 0) goto B20;
+
+    B17:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B21;
+
+    B18:
         if (w8 == 0) goto B6;
+
+    B4:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B7;
-        goto B11;
+        goto B24;
+
+    B19:
+        UnresolvedCall();
+        if (w8 != 0) goto B17;
+
+    B20:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B18;
+
+    B21:
+        if (x8 == 0) goto B12;
+        if (w8 != 0) goto B4;
 
     B6:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B24;
 
     B7:
         if (x19 == 0) goto B12;
         _ = UnityEngine.Behaviour.isActiveAndEnabled;
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B24;
         _ = UnityEngine.AI.NavMeshAgent.isOnNavMesh;
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B24;
         TailCall(UnityEngine.AI.NavMeshAgent.ResetPath);
 
-    B11:
+    B24:
         return;
 
     B12:

@@ -75,11 +75,7 @@ class AreaMobResourceContainer
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B19;
-        UnresolvedCall();
-
-    B19:
-        CallConstructor<ResourcePool<__Il2CppFullySharedGenericType>>(/* … */);
+        CallConstructor<AreaMobPool>(/* … */);
         if (x26 == 0) goto B37;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         if (x0 == 0) goto B37;
@@ -89,7 +85,7 @@ class AreaMobResourceContainer
         if (ArmCondition.LT) goto B32;
         goto B27;
 
-    B45:
+    B48:
         AreaObjectCharacter.DuplicateWalkPathMobSetup(/* … */);
         AreaObjectCharacter.set_Enabled(/* … */);
         CallIndirect(x9);
@@ -109,12 +105,12 @@ class AreaMobResourceContainer
         if (w0 == 0) goto B30;
         ResourcePool<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B37;
-        goto B45;
+        goto B48;
 
     B30:
         if (x24 == 0) goto B37;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        goto B45;
+        goto B48;
 
     B32:
         return;
@@ -207,11 +203,8 @@ class AreaMobResourceContainer
         // cmp w21, w0
         if (ArmCondition.GE) goto B5;
         ResourcePool<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x28 == 0) goto B21;
         if (x0 == 0) goto B21;
-        SpineModel.Unload(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
+        AreaObjectCharacter.Unload(/* … */);
         goto B14;
 
     B18:
@@ -517,7 +510,7 @@ class AreaMobResourceContainer
 
     public AreaObjectCharacter GetResourceRandom(AreaMobResourceContainer.MobType type)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -530,9 +523,9 @@ class AreaMobResourceContainer
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B57:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AreaMobResourceContainer.<>c__DisplayClass14_0>(/* … */);
         if (x20 == 0) goto B25;
         UnresolvedCall();
         if (x0 == 0) goto B26;

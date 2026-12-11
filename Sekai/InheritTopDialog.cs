@@ -24,13 +24,13 @@ class InheritTopDialog
 
     private UniTask<bool> ConfirmStoreAccountLinkageAsync(bool isLinkedStoreAccount, StoreAccountLinkagePlatformType platformType)
     {
-        // Async MoveNext: 1228 bytes, 57 blocks, 21 conditional branches.
+        // Async MoveNext: 1224 bytes, 57 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.InheritTopDialog.ShowLinkageConfirmDialog x1
         // Async call: System.Action..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 5, 1352 bytes total.
+        // Generated implementations: 5, 1348 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -51,15 +51,15 @@ class InheritTopDialog
 
     private UniTask<bool> ConfirmStoreLinkageInherit(PostStoreAccountInheritAPIResponse response)
     {
-        // Async MoveNext: 1360 bytes, 68 blocks, 24 conditional branches.
+        // Async MoveNext: 1356 bytes, 68 blocks, 24 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.InheritConfirmDialog.InheritPlatformSetup x1
-        // Async call: Sekai.InheritTopDialog.<>c__DisplayClass54_0..ctor x1
         // Async call: Sekai.ScreenManager.Show2ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Action..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 5, 1484 bytes total.
+        // Async call: System.Object..ctor x1
+        // Generated implementations: 5, 1480 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -288,9 +288,9 @@ class InheritTopDialog
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.APIExecutor.get_Instance x1
         // Async call: Sekai.GetStoreAccountInheritAPIResult..ctor x1
-        // Async call: Sekai.InheritTopDialog.<>c__DisplayClass60_0..ctor x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
         // Generated implementations: 6, 2888 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -442,17 +442,17 @@ class InheritTopDialog
 
     private UniTask ExecutePlatformLinkageInheritAsync(string idToken, StoreAccountLinkagePlatformType platformType)
     {
-        // Async MoveNext: 1860 bytes, 94 blocks, 32 conditional branches.
+        // Async MoveNext: 1844 bytes, 94 blocks, 32 conditional branches.
         // Async call: AppLovinManager.InheritSuccessProgress x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.InheritLimitData.Delete x1
         // Async call: Sekai.InheritTopDialog.ConfirmStoreLinkageInherit x1
         // Async call: Sekai.InheritTopDialog.ExecuteStoreAccountInherit x1
         // Async call: Sekai.InheritTopDialog.GetStoreLinkageAccount x1
-        // Async call: Sekai.InheritTopDialog.<>c__DisplayClass50_0..ctor x1
         // Async call: Sekai.MVOnlyDeckCacheData.InitMVOnlyDeckCache x1
         // Async call: System.Action..ctor x1
-        // Generated implementations: 3, 1912 bytes total.
+        // Async call: System.Object..ctor x1
+        // Generated implementations: 3, 1896 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -467,7 +467,7 @@ class InheritTopDialog
 
     private UniTask ExecutePlatformLinkageProcessAsync(StoreAccountLinkagePlatformType platformType, string idToken)
     {
-        // Async MoveNext: 1828 bytes, 87 blocks, 29 conditional branches.
+        // Async MoveNext: 1800 bytes, 87 blocks, 29 conditional branches.
         // Async call: Sekai.GetStoreAccountInheritAPI..ctor x1
         // Async call: Sekai.GetStoreAccountInheritAPIResult.get_ExistsLinkedGameData x1
         // Async call: Sekai.InheritTopDialog.ConfirmStoreAccountLinkageAsync x1
@@ -478,7 +478,7 @@ class InheritTopDialog
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.WordingManager.Get x1
         // Async call: System.Action..ctor x1
-        // Generated implementations: 2, 1840 bytes total.
+        // Generated implementations: 2, 1812 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -493,19 +493,19 @@ class InheritTopDialog
 
     private UniTask<PostStoreAccountInheritAPIResult> ExecuteStoreAccountInherit(string idToken, UserRestrictInfo userRestrictInfo, StoreAccountLinkagePlatformType platformType)
     {
-        // Async MoveNext: 1552 bytes, 72 blocks, 24 conditional branches.
+        // Async MoveNext: 1604 bytes, 74 blocks, 25 conditional branches.
         // Async call: CP.API.APIUtility.SetErrorHandlingMessageChangeHandler x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APICoreParam.ApiErrorHandlingMessageChangeHandler..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.APIExecutor.get_Instance x1
-        // Async call: Sekai.InheritTopDialog.CreatePostStoreAccountInheritAPI x1
-        // Async call: Sekai.InheritTopDialog.<>c__DisplayClass55_0..ctor x1
+        // Async call: Sekai.PostStoreAccountInheritAPI..ctor x1
         // Async call: Sekai.PostStoreAccountInheritAPIResult..ctor x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 6, 2800 bytes total.
+        // Async call: System.Object..ctor x1
+        // Generated implementations: 6, 2852 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -714,19 +714,19 @@ class InheritTopDialog
 
     private UniTask<PostStoreAccountInheritAPIResult> GetStoreLinkageAccount(string idToken, StoreAccountLinkagePlatformType platformType)
     {
-        // Async MoveNext: 1488 bytes, 66 blocks, 22 conditional branches.
+        // Async MoveNext: 1540 bytes, 68 blocks, 23 conditional branches.
         // Async call: CP.API.APIUtility.SetErrorHandlingMessageChangeHandler x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APICoreParam.ApiErrorHandlingMessageChangeHandler..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.APIExecutor.get_Instance x1
-        // Async call: Sekai.InheritTopDialog.CreatePostStoreAccountInheritAPI x1
-        // Async call: Sekai.InheritTopDialog.<>c__DisplayClass53_0..ctor x1
+        // Async call: Sekai.PostStoreAccountInheritAPI..ctor x1
         // Async call: Sekai.PostStoreAccountInheritAPIResult..ctor x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 6, 2056 bytes total.
+        // Async call: System.Object..ctor x1
+        // Generated implementations: 6, 2108 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -851,15 +851,15 @@ class InheritTopDialog
     private bool IsLinkedStoreAccount(UserPlatformAccountLinkageModel.ProviderType providerType)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<InheritTopDialog.<>c__DisplayClass70_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B6;
         if (x19 == 0) goto B5;
         UnresolvedCall();
@@ -1804,17 +1804,17 @@ class InheritTopDialog
 
     private void ShowConfirmUnlinkStoreAccountDialog(APICaller<EmptyRequest, AccountUnLinkAPIResponse> api)
     {
-        // Generated implementations: 1, 196 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        // Generated implementations: 1, 192 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<InheritTopDialog.<>c__DisplayClass67_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
@@ -1839,7 +1839,7 @@ class InheritTopDialog
     private void ShowLinkageConfirmDialog(bool isLinkedStoreAccount, StoreAccountLinkagePlatformType platformType, Action onClickOK, Action onClickCancel)
     {
         // Generated implementations: 4, 112 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1850,9 +1850,9 @@ class InheritTopDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B18:
+    B19:
         UnresolvedCall();
-        CallConstructor<InheritTopDialog.<>c__DisplayClass62_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
@@ -1961,12 +1961,12 @@ class InheritTopDialog
     private UniTask SignInPlatformAccount(AccountAuthenticator accountAuthenticator, Action<string> onSucceeded, Action onFailed)
     {
         // Async MoveNext: 1284 bytes, 70 blocks, 27 conditional branches.
-        // Async call: Sekai.InheritTopDialog.<>c__DisplayClass48_0..ctor x1
         // Async call: Sekai.PlatformAuth.AccountAuthenticator.SignInAccountAsync x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

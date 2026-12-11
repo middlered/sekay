@@ -229,8 +229,8 @@ class StampUtility
 
     public static List<int> GetUserFavoriteStampIdList(int tabNum)
     {
-        // Generated implementations: 1, 192 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        // Generated implementations: 1, 172 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -240,9 +240,9 @@ class StampUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B21:
+    B22:
         UnresolvedCall();
-        CallConstructor<StampUtility.<>c__DisplayClass10_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B13;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);

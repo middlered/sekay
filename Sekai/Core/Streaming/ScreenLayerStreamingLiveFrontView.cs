@@ -318,19 +318,17 @@ class ScreenLayerStreamingLiveFrontView
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B30;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x20 == 0) goto B28;
+        if (x0 == 0) goto B28;
         // cmp w11, w10
         if (ArmCondition.LO) goto B28;
-        // cmp x10, x9
-        if (ArmCondition.EQ) goto B29;
+        // cmp x9, x8
+        if (ArmCondition.EQ) goto B35;
 
     B28:
         return;
 
-    B29:
-        CallIndirect(x9);
-        Core.Streaming.StampView.PlaySetupAsPenlightTalk(/* … */);
-        CallIndirect(x9);
+    B35:
+        Core.Streaming.StampView.PlayAsPenlightTalk(/* … */);
         return;
 
     B30:
@@ -422,7 +420,7 @@ class ScreenLayerStreamingLiveFrontView
     private void SetupPenlightTalkButtonEvent(UIBehaviour button, VirtualLiveJoystick joystick, bool isJoystickEvent)
     {
         // Generated implementations: 6, 1048 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -432,9 +430,9 @@ class ScreenLayerStreamingLiveFrontView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Streaming.ScreenLayerStreamingLiveFrontView.<>c__DisplayClass30_0>(/* … */);
         if (x22 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();

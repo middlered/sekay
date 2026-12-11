@@ -29,10 +29,10 @@ class CustomInputField
 
     B2:
         UnityEngine.UI.Selectable.Awake(/* … */);
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B9:
+    B10:
         UI.CustomSelectableDefine.SetDefalutValue(/* … */);
         UnresolvedCall();
         CallConstructor<UnityEngine.UI.InputField.OnValidateInput>(/* … */);
@@ -155,10 +155,10 @@ class CustomInputField
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
         InputManager.ReleaseTouchControl(/* … */);
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B13:
+    B14:
         UI.CustomSelectableDefine.CheckPointerClickAction(/* … */);
         if (w0 == 0) goto B10;
         TailCall(UnityEngine.UI.InputField.OnPointerClick);

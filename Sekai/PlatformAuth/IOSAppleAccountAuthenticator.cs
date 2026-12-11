@@ -5,13 +5,13 @@ class IOSAppleAccountAuthenticator
 {
     public IOSAppleAccountAuthenticator()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         CallConstructor<PlatformAuth.FirebaseAuthenticator>(/* … */);
@@ -232,7 +232,7 @@ class IOSAppleAccountAuthenticator
 
     public UniTask<PlatformAccountAuthResult> SignInAccountAsync()
     {
-        // Async MoveNext: 1956 bytes, 87 blocks, 25 conditional branches.
+        // Async MoveNext: 1964 bytes, 87 blocks, 25 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.PlatformAuth.FirebaseAuthenticator.GetTokenAsync x1
         // Async call: Sekai.PlatformAuth.FirebaseAuthenticator.SignInFirebaseAsync x1
@@ -240,7 +240,7 @@ class IOSAppleAccountAuthenticator
         // Async call: Sekai.PlatformAuth.IOSAppleAccountAuthenticator.GenerateRandomString x1
         // Async call: Sekai.PlatformAuth.IOSAppleAccountAuthenticator.SignInAppleAsync x1
         // Async call: System.String.IsNullOrEmpty x1
-        // Generated implementations: 2, 2048 bytes total.
+        // Generated implementations: 2, 2056 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -291,11 +291,10 @@ class IOSAppleAccountAuthenticator
 
     public void SignOut()
     {
-        if (x8 == 0) goto B3;
-        if (x0 == 0) goto B3;
-        TailCall(Firebase.Auth.FirebaseAuth.SignOut);
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.PlatformAuth.FirebaseAuthenticator.SignOut);
 
-    B3:
+    B5:
         UnresolvedCall();
     }
 

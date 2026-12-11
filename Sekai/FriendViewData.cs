@@ -175,6 +175,27 @@ class FriendViewData
         goto B18;
     }
 
+    public void ApplyOtherUserMemorialEffect()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B6;
+        if (x0 == 0) goto B7;
+        CardMemorialUtility.CanShowOtherUserMemorialEffect(/* … */);
+        goto B7;
+
+    B6:
+
+    B7:
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+
+    B8:
+        return;
+    }
+
     private void SetupLoginStatus(UserLoginStatus userLoginStatus)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -245,6 +266,20 @@ class FriendViewData
         UnresolvedCall();
     }
 
+    private static bool ShouldShowOtherUserMemorialEffect(UserFriend data)
+    {
+        if (x0 == 0) goto B5;
+        if (x8 == 0) goto B4;
+        if (x0 == 0) goto B4;
+        TailCall(Sekai.CardMemorialUtility.CanShowOtherUserMemorialEffect);
+
+    B4:
+        return Result();
+
+    B5:
+        UnresolvedCall();
+    }
+
     public string get_Comment()
     {
         return Result();
@@ -265,6 +300,29 @@ class FriendViewData
         return Result();
     }
 
+    public bool get_IsOtherUserMemorialAnimationEnabled()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if ((w9 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B6;
+        goto B7;
+
+    B5:
+        if ((w9 & (1UL << 0)) != 0) goto B7;
+
+    B6:
+        UnresolvedCall();
+
+    B7:
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     public CardThumbnailViewDataBase get_LeaderCardInfo()
     {
         return Result();
@@ -282,6 +340,20 @@ class FriendViewData
 
     public long get_RegisterDate()
     {
+        return Result();
+    }
+
+    public bool get_ShouldOverrideMemorialEffect()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
         return Result();
     }
 

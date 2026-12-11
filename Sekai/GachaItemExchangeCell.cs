@@ -35,6 +35,7 @@ class GachaItemExchangeCell
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -133,6 +134,12 @@ class GachaItemExchangeCell
         UnresolvedCall();
         if (x0 == 0) goto B93;
         UIPartsThumbnail.Stretch(/* … */);
+        if (x0 == 0) goto B43;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B43;
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B43;
+        UIPartsCardThumbnail.SetMemorialEffect(/* … */);
 
     B43:
         if (x8 == 0) goto B61;

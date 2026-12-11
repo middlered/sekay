@@ -354,12 +354,12 @@ class UIPartsEpisodeCharacterGroup
 
     private UniTask UpdateCharacters(CancellationTokenSource cancellationTokenSource)
     {
-        // Async MoveNext: 1388 bytes, 96 blocks, 39 conditional branches.
+        // Async MoveNext: 1392 bytes, 96 blocks, 39 conditional branches.
         // Async call: CP.SystemUtility.WaitForSeconds x1
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.UIPartsEpisodeCharacterGroup.LoadCharacters x1
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x2
-        // Generated implementations: 2, 1400 bytes total.
+        // Generated implementations: 2, 1404 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

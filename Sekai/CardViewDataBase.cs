@@ -11,7 +11,7 @@ class CardViewDataBase
     public CardViewDataBase(CardViewDataBase src)
     {
         CallConstructor<System.Object>(/* … */);
-        if (x19 == 0) goto B2;
+        if (x20 == 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -21,7 +21,9 @@ class CardViewDataBase
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        return Result();
+        UnresolvedCall();
+        UnresolvedCall();
+        TailCall(Unresolved);
 
     B2:
         UnresolvedCall();
@@ -29,21 +31,22 @@ class CardViewDataBase
 
     public CardViewDataBase(MultiLivePartyMember multiLivePartyMember)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B15:
         CallConstructor<System.Object>(/* … */);
         CardViewDataBase.SetupCardIdData(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B13:
+    B16:
         System.String.op_Equality(/* … */);
-        CallIndirect(x9);
+        CardViewDataBase.OverrideMemorializationFromRemote(/* … */);
+        CallIndirect(x8);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
         if (x20 == 0) goto B7;
@@ -78,13 +81,7 @@ class CardViewDataBase
         CallConstructor<System.Object>(/* … */);
         if (x8 == 0) goto B11;
         CardViewDataBase.SetupCardIdData(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        if (x21 == 0) goto B11;
-        System.String.op_Equality(/* … */);
-        CallIndirect(x9);
+        CardViewDataBase.SetupMultiLivePartyMemberData(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
         if (x20 == 0) goto B9;
@@ -344,6 +341,58 @@ class CardViewDataBase
         UnresolvedCall();
     }
 
+    public void ApplyOtherUserMemorialization(UserCardMemorialization[] memorializations)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        CardMemorialUtility.IsAnimatedFromShared(/* … */);
+        if (w0 == 0) goto B7;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B8;
+        MasterDataManager.GetMasterCardMemorialization(/* … */);
+        UnresolvedCall();
+        CallConstructor<ApiData.UserCardMemorialization>(/* … */);
+        if (x21 == 0) goto B8;
+        if (x20 == 0) goto B8;
+        UnresolvedCall();
+        CallConstructor<UserCardMemorializationModel>(/* … */);
+
+    B7:
+        TailCall(Unresolved);
+
+    B8:
+        UnresolvedCall();
+    }
+
+    public void ApplyOtherUserMemorializationFromMaster()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B7;
+        MasterDataManager.GetMasterCardMemorialization(/* … */);
+        if (x0 == 0) goto B6;
+        UnresolvedCall();
+        CallConstructor<ApiData.UserCardMemorialization>(/* … */);
+        if (x20 == 0) goto B7;
+        UnresolvedCall();
+        CallConstructor<UserCardMemorializationModel>(/* … */);
+
+    B6:
+        TailCall(Unresolved);
+
+    B7:
+        UnresolvedCall();
+    }
+
     public bool ExistsCard()
     {
         // cmp w8, #0
@@ -398,6 +447,65 @@ class CardViewDataBase
         return Result();
 
     B6:
+        UnresolvedCall();
+    }
+
+    private void OverrideMemorializationFromRemote(bool shouldPlayMemorialAnimation, string userId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B9;
+        MasterDataManager.GetMasterCardMemorialization(/* … */);
+        if (x0 == 0) goto B8;
+        CardMemorialUtility.CanPlayMemorialAnimation(/* … */);
+        if (w0 == 0) goto B7;
+        UnresolvedCall();
+        CallConstructor<ApiData.UserCardMemorialization>(/* … */);
+        if (x20 == 0) goto B9;
+        UnresolvedCall();
+        CallConstructor<UserCardMemorializationModel>(/* … */);
+
+    B7:
+        TailCall(Unresolved);
+
+    B8:
+        return;
+
+    B9:
+        UnresolvedCall();
+    }
+
+    public void RefreshMemorialization()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B7;
+        MasterDataManager.GetMasterCardMemorialization(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B5;
+        UnresolvedCall();
+        CallConstructor<UserCardMemorializationModel>(/* … */);
+        goto B6;
+
+    B5:
+
+    B6:
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<CardMemorializationViewData>(/* … */);
+        TailCall(Unresolved);
+
+    B7:
         UnresolvedCall();
     }
 
@@ -486,6 +594,7 @@ class CardViewDataBase
         if (x0 == 0) goto B79;
         MasterDataManager.GetAnother3DMVCutInsByCardId(/* … */);
         UnresolvedCall();
+        CardViewDataBase.RefreshMemorialization(/* … */);
         CallIndirect(x9);
         return;
 
@@ -639,11 +748,12 @@ class CardViewDataBase
 
     private void SetupMultiLivePartyMemberData(MultiLivePartyMember multiLivePartyMember)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         System.String.op_Equality(/* … */);
+        CardViewDataBase.OverrideMemorializationFromRemote(/* … */);
         CallIndirect(x9);
         return;
     }
@@ -656,6 +766,8 @@ class CardViewDataBase
     B2:
         if (x8 == 0) goto B4;
         System.String.op_Equality(/* … */);
+        if (x8 == 0) goto B4;
+        CardViewDataBase.OverrideMemorializationFromRemote(/* … */);
         CallIndirect(x9);
         return;
 
@@ -706,6 +818,7 @@ class CardViewDataBase
         UserDataManager.GetCharacter(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B32;
+        CardViewDataBase.RefreshMemorialization(/* … */);
         if (x8 == 0) goto B49;
 
     B50:
@@ -1027,6 +1140,15 @@ class CardViewDataBase
         return Result();
     }
 
+    public bool get_IsMemorialized()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.UserCardMemorializationModel.get_IsMemorialized);
+
+    B2:
+        return Result();
+    }
+
     public bool get_IsOnlyAfterTraining()
     {
         if (x0 == 0) goto B5;
@@ -1090,8 +1212,22 @@ class CardViewDataBase
         return Result();
     }
 
+    public CardMemorializationViewData get_Memorialization()
+    {
+        return Result();
+    }
+
     public CardUtility.MultiUnitBonusEvaluation get_MultiUnitEval()
     {
+        return Result();
+    }
+
+    public bool get_ShouldPlayMemorialAnimation()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.UserCardMemorializationModel.get_IsAnimated);
+
+    B2:
         return Result();
     }
 
@@ -1240,6 +1376,11 @@ class CardViewDataBase
     }
 
     public void set_MasterSkill(MasterSkill value)
+    {
+        TailCall(Unresolved);
+    }
+
+    private void set_Memorialization(CardMemorializationViewData value)
     {
         TailCall(Unresolved);
     }

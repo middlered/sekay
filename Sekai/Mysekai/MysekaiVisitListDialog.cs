@@ -48,11 +48,12 @@ class MysekaiVisitListDialog
 
     private UniTask OnFinishFriendAPI(APICore<EmptyRequest, SuiteUser> core)
     {
-        // Async MoveNext: 1776 bytes, 111 blocks, 42 conditional branches.
+        // Async MoveNext: 1764 bytes, 116 blocks, 43 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.FixedSizeReuseScroller.Refresh x1
         // Async call: Sekai.FriendUtility.GetValidateFriends x1
         // Async call: Sekai.FriendViewData..ctor x1
+        // Async call: Sekai.FriendViewData.ApplyOtherUserMemorialEffect x1
         // Async call: Sekai.Mysekai.MysekaiVisitListDialog.Sort x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
@@ -61,7 +62,7 @@ class MysekaiVisitListDialog
         // Async call: UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.AddListener x1
         // Async call: UnityEngine.Events.UnityEventBase.RemoveAllListeners x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 3, 2256 bytes total.
+        // Generated implementations: 3, 2244 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

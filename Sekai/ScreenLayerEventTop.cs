@@ -178,13 +178,13 @@ class ScreenLayerEventTop
 
     private void OnClickEventStory()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
-        CallConstructor<ScreenLayer.BootArgBase>(/* … */);
+        CallConstructor<ScreenLayerEventStorySelect.BootData>(/* … */);
         if (x8 == 0) goto B8;
         if (x19 == 0) goto B8;
         if (w8 != 0) goto B6;
@@ -263,6 +263,41 @@ class ScreenLayerEventTop
         if (x0 != 0) goto B3;
 
     B6:
+        UnresolvedCall();
+    }
+
+    private void OnClickPairHonorReward()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B12;
+        ScreenManager.Show1ButtonDialog<object>(/* … */);
+        if (x8 == 0) goto B12;
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        if (x20 == 0) goto B12;
+        WorldBloomPairHonorRewardDialog.Setup(/* … */);
+
+    B11:
+        return;
+
+    B12:
         UnresolvedCall();
     }
 
@@ -529,9 +564,10 @@ class ScreenLayerEventTop
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B12;
+        if (x8 == 0) goto B22;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B18;
@@ -553,9 +589,9 @@ class ScreenLayerEventTop
         ScreenManager.ShowBackground(/* … */);
         if (x0 == 0) goto B18;
         UnityEngine.GameObject.SetActive(/* … */);
-        goto B16;
+        goto B23;
 
-    B12:
+    B22:
         TailCall(Sekai.ScreenLayerEventTop.ShowNotEventInSessionDialog);
 
     B13:
@@ -567,13 +603,29 @@ class ScreenLayerEventTop
     B15:
         Cysharp.Threading.Tasks.UniTask.Void(/* … */);
 
-    B16:
+    B23:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
+        if (x0 == 0) goto B18;
+        _ = UnityEngine.Component.gameObject;
+        if (x8 == 0) goto B18;
+        WorldBloomPairUtility.IsPairEvent(/* … */);
+        if (w0 == 0) goto B27;
+        WorldBloomChapterUtility.IsFinalChapterEvent(/* … */);
+        goto B28;
+
+    B27:
+
+    B28:
+        if (x20 == 0) goto B18;
+        UnityEngine.GameObject.SetActive(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);

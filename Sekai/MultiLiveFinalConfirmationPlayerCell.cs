@@ -8,6 +8,110 @@ class MultiLiveFinalConfirmationPlayerCell
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
+    public void PlayMemorialAnimation()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B23;
+        if (x20 == 0) goto B36;
+        if (x8 == 0) goto B23;
+        if (x0 == 0) goto B23;
+        _ = CardViewDataBase.ShouldPlayMemorialAnimation;
+        if (w0 == 0) goto B23;
+        if (x8 == 0) goto B36;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if (x8 == 0) goto B36;
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B24;
+
+    B13:
+        if (w9 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        UnityEngine.Object.op_Inequality(/* … */);
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        // cmp x8, #0
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        // cmp x20, #0
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        System.String.Concat(/* … */);
+        if (x8 == 0) goto B32;
+        if ((w8 & (1UL << 0)) == 0) goto B33;
+
+    B17:
+        if (w8 == 0) goto B34;
+
+    B18:
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+
+    B19:
+        UnresolvedCall();
+
+    B20:
+        if (w8 != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        CP.LogUtility.LogError(/* … */);
+
+    B23:
+        return;
+
+    B24:
+        if (x8 == 0) goto B13;
+        if (x20 == 0) goto B13;
+        if (x21 == 0) goto B36;
+        DG.Tweening.ShortcutExtensions.DOKill(/* … */);
+        if (x0 == 0) goto B36;
+        CallIndirect(x9);
+        if (x0 == 0) goto B36;
+        CardMemorialImageCoverMoviePlayer.SetMoviePlayer(/* … */);
+        Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B36;
+        _ = System.Threading.CancellationTokenSource.Token;
+        if (x19 == 0) goto B36;
+        CardMemorialImageCoverMoviePlayer.PlayAsync(/* … */);
+        TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
+
+    B32:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+
+    B33:
+        UnresolvedCall();
+        if (w8 != 0) goto B18;
+
+    B34:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B19;
+        goto B20;
+
+    B36:
+        UnresolvedCall();
+    }
+
     public void PlayScreenInTween(float delay)
     {
         // Generated implementations: 1, 76 bytes total.
@@ -127,6 +231,7 @@ class MultiLiveFinalConfirmationPlayerCell
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x20 == 0) goto B21;
@@ -177,6 +282,14 @@ class MultiLiveFinalConfirmationPlayerCell
     B35:
         if (x0 == 0) goto B21;
         MultiLivePlayerDeckCardView.Setup(/* … */);
+        if (x8 == 0) goto B48;
+        return;
+
+    B48:
+        if (x8 == 0) goto B21;
+        UnresolvedCall();
+        CallConstructor<CardMemorialImageCoverMoviePlayer>(/* … */);
+        UnresolvedCall();
         return;
 
     B21:
@@ -280,6 +393,24 @@ class MultiLiveFinalConfirmationPlayerCell
 
     B7:
         UnresolvedCall();
+    }
+
+    public UniTask StopMemorialAnimationAsync()
+    {
+        // Async MoveNext: 1188 bytes, 71 blocks, 30 conditional branches.
+        // Async call: Sekai.CardMemorialImageCoverMoviePlayer.DetachAndRestoreCover x1
+        // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
+        // Async call: UnityEngine.Object.op_Inequality x1
+        // Generated implementations: 2, 1200 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
     }
 
 }

@@ -78,7 +78,7 @@ class MasterMysekaiFixtureGameCharacterGroupPerformanceBonusModel
 
     private void SetFixtureBonusTargetCharacterId()
     {
-        // Generated implementations: 2, 212 bytes total.
+        // Generated implementations: 2, 128 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

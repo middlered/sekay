@@ -11,43 +11,31 @@ class LobbyPlayerHUD
     public void Destroy()
     {
         if ((w8 & (1UL << 0)) == 0) goto B18;
-        if ((w8 & (1UL << 0)) == 0) goto B19;
+        if ((w8 & (1UL << 0)) == 0) goto B26;
 
-    B17:
-        if (x20 != 0) goto B6;
-        goto B20;
+    B23:
+        if (x0 == 0) goto B25;
 
-    B18:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+    B24:
+        SuperVirtualLive.LobbyPlayerHUDManager.UnRegister(/* … */);
 
-    B19:
-        UnresolvedCall();
-        if (x20 == 0) goto B20;
-
-    B6:
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B8:
-        if (x0 == 0) goto B15;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if (w0 == 0) goto B20;
-        if (x0 == 0) goto B15;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
-
-    B20:
+    B25:
         _ = UnityEngine.Component.gameObject;
         if (w9 == 0) goto B22;
         TailCall(UnityEngine.Object.Destroy);
 
+    B18:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+
+    B26:
+        UnresolvedCall();
+        if (x0 != 0) goto B24;
+        goto B25;
+
     B22:
         UnresolvedCall();
         TailCall(UnityEngine.Object.Destroy);
-
-    B15:
-        UnresolvedCall();
     }
 
     public void OnDisable()
@@ -179,29 +167,15 @@ class LobbyPlayerHUD
 
     public void Start()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B14:
-        if (x20 == 0) goto B8;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B6:
-        if (x0 == 0) goto B11;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B9;
+    B15:
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.SuperVirtualLive.LobbyPlayerHUDManager.Register);
 
     B8:
         return;
-
-    B9:
-        if (x0 == 0) goto B11;
-        TailCall(Unresolved);
-
-    B11:
-        UnresolvedCall();
     }
 
     private void UpdateColor()

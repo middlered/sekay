@@ -5,7 +5,7 @@ class CharacterRankExpRewardDialog
 {
     public CharacterRankExpRewardDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.Common1ButtonDialog..ctor);
     }
 
     protected override void CloseAnimation()
@@ -65,8 +65,7 @@ class CharacterRankExpRewardDialog
     {
         // cmp w8, #1
         if (ArmCondition.NE) goto B5;
-        CP.SystemUtility.SafeCallback(/* … */);
-        TailJumpIndirect(x2);
+        TailCall(Sekai.Common1ButtonDialog.OnClickOK);
 
     B5:
         return;

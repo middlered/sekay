@@ -403,16 +403,15 @@ class MusicSelectListCellContentsBase
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if (w0 == 0) goto B74;
         if (x8 == 0) goto B74;
-        // cmp w2, #1
-        if (ArmCondition.GE) goto B76;
-        goto B33;
+        if (x0 != 0) goto B88;
+        goto B55;
 
     B16:
-        if (x8 == 0) goto B47;
-        if ((w8 & (1UL << 0)) == 0) goto B48;
+        if (x8 == 0) goto B83;
+        if ((w8 & (1UL << 0)) == 0) goto B84;
 
     B18:
-        if (w8 == 0) goto B49;
+        if (w8 == 0) goto B85;
 
     B19:
         if ((w8 & (1UL << 0)) != 0) goto B21;
@@ -428,23 +427,17 @@ class MusicSelectListCellContentsBase
         goto B77;
 
     B74:
-        if (x0 == 0) goto B33;
+        if (x0 == 0) goto B87;
         MusicViewDataBase.GetPlayLevel(/* … */);
-        // cmp w2, #1
-        if (ArmCondition.LT) goto B33;
-
-    B76:
-        if (x0 == 0) goto B55;
-        UIPartsMusicDifficultyPlayLevel.Setup(/* … */);
-        if (x0 == 0) goto B55;
-        goto B79;
+        if (x0 != 0) goto B88;
+        goto B55;
 
     B24:
-        if (x8 == 0) goto B51;
-        if ((w8 & (1UL << 0)) == 0) goto B52;
+        if (x8 == 0) goto B47;
+        if ((w8 & (1UL << 0)) == 0) goto B48;
 
     B26:
-        if (w8 == 0) goto B53;
+        if (w8 == 0) goto B49;
 
     B27:
         if ((w8 & (1UL << 0)) != 0) goto B29;
@@ -460,6 +453,31 @@ class MusicSelectListCellContentsBase
 
     B77:
         TailCall(CP.LogUtility.LogError);
+
+    B83:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+
+    B84:
+        UnresolvedCall();
+        if (w8 != 0) goto B19;
+
+    B85:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+        goto B21;
+
+    B87:
+        if (x0 == 0) goto B55;
+
+    B88:
+        UI.MusicSelectCellBase.ViewData.GetIsPlus(/* … */);
+        // cmp w21, #1
+        if (ArmCondition.LT) goto B33;
+        if (x0 == 0) goto B55;
+        UIPartsMusicDifficultyPlayLevel.Setup(/* … */);
+        if (x0 == 0) goto B55;
+        goto B79;
 
     B33:
         UnresolvedCall();
@@ -498,26 +516,13 @@ class MusicSelectListCellContentsBase
 
     B47:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
 
     B48:
         UnresolvedCall();
-        if (w8 != 0) goto B19;
-
-    B49:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B20;
-        goto B21;
-
-    B51:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B26;
-
-    B52:
-        UnresolvedCall();
         if (w8 != 0) goto B27;
 
-    B53:
+    B49:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B28;
         goto B29;

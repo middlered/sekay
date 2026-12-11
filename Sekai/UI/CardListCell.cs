@@ -101,6 +101,17 @@ class CardListCell
         UnresolvedCall();
     }
 
+    public void SetActiveDeckInfoImage(bool active)
+    {
+        if (x0 == 0) goto B3;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B3;
+        TailCall(UnityEngine.GameObject.SetActive);
+
+    B3:
+        UnresolvedCall();
+    }
+
     private void SetActiveInfoView(bool isActive)
     {
         if (w1 == 0) goto B3;
@@ -220,6 +231,56 @@ class CardListCell
         TailCall(Sekai.UIPartsCardThumbnail.SetEnableLongPress);
 
     B5:
+        UnresolvedCall();
+    }
+
+    public void SetMemorialIcons(bool showTermImage, bool showMemorializableImage)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B8;
+        if (w8 == 0) goto B9;
+
+    B2:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B10;
+
+    B3:
+        if (w8 == 0) goto B13;
+
+    B4:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B14;
+
+    B5:
+        if (x0 == 0) goto B15;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B15;
+        TailCall(UnityEngine.GameObject.SetActive);
+
+    B8:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B9:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B3;
+
+    B10:
+        if (x0 == 0) goto B15;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B15;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (w8 != 0) goto B4;
+
+    B13:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B5;
+
+    B14:
+        return;
+
+    B15:
         UnresolvedCall();
     }
 

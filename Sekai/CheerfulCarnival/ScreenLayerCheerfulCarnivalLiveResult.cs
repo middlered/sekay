@@ -45,6 +45,81 @@ class ScreenLayerCheerfulCarnivalLiveResult
         UnresolvedCall();
     }
 
+    private void ChangeToHomeAfterLoadingCover()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B6;
+        goto B24;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B24;
+
+    B6:
+        ScreenManager.GetLoadingScreenHoldingCount(/* … */);
+        // cmp w0, #1
+        if (ArmCondition.LT) goto B11;
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B24;
+        ScreenManager.ReleaseLoadingScreen(/* … */);
+
+    B11:
+        if (w8 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B24;
+        ScreenManager.GetLayerComponent<object>(/* … */);
+        if (w8 == 0) goto B19;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B20;
+
+    B16:
+        if (w8 == 0) goto B22;
+
+    B17:
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B23;
+        goto B24;
+
+    B19:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B16;
+
+    B20:
+        if (x19 == 0) goto B24;
+        ScreenLayerHeader.ShowScreen(/* … */);
+        if (w8 != 0) goto B17;
+
+    B22:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B24;
+
+    B23:
+        TailCall(Sekai.ScreenManager.ChangeUIScreen);
+
+    B24:
+        UnresolvedCall();
+    }
+
     private void CheckRetryLive()
     {
         // Generated implementations: 4, 204 bytes total.
@@ -690,7 +765,13 @@ class ScreenLayerCheerfulCarnivalLiveResult
 
     public override void OnWillExit()
     {
+        if (x0 == 0) goto B3;
+        Result.MultiLivePartyScoreDetail.StopMemorialAnimationsAsync(/* … */);
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
+
+    B3:
+        UnresolvedCall();
     }
 
     public void SetActivePublicRoomOnceAgainButton(bool isActive)
@@ -714,7 +795,7 @@ class ScreenLayerCheerfulCarnivalLiveResult
     private void SetScreenData(PutUserLiveResultResponce result)
     {
         // Generated implementations: 1, 120 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B75;
+        if ((w8 & (1UL << 0)) != 0) goto B94;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -736,8 +817,8 @@ class ScreenLayerCheerfulCarnivalLiveResult
         UnresolvedCall();
         UnresolvedCall();
 
-    B75:
-        if (x20 == 0) goto B74;
+    B94:
+        if (x27 == 0) goto B74;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -768,21 +849,13 @@ class ScreenLayerCheerfulCarnivalLiveResult
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B74;
         if (x8 == 0) goto B74;
-        if (x8 == 0) goto B74;
-        if (x8 == 0) goto B74;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B74;
-        if (x8 == 0) goto B74;
+        if (x19 == 0) goto B74;
         if (x8 == 0) goto B74;
         if (x0 == 0) goto B74;
         _ = MasterMusicDifficulty.MusicDifficulty;
         if (x21 == 0) goto B74;
         if (x8 == 0) goto B74;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B74;
-        if (x8 == 0) goto B74;
-        if (x8 == 0) goto B74;
-        if (x8 == 0) goto B74;
+        if (x9 == 0) goto B74;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B74;
         if (x8 == 0) goto B74;
@@ -801,8 +874,14 @@ class ScreenLayerCheerfulCarnivalLiveResult
         CallConstructor<Result.CheerfulResultTop.Data>(/* … */);
         if (x0 == 0) goto B74;
         Result.CheerfulResultTop.SetData(/* … */);
+        if (x8 == 0) goto B108;
+        goto B109;
+
+    B108:
+
+    B109:
         System.Enum.ToString(/* … */);
-        if (x9 == 0) goto B74;
+        if (x20 == 0) goto B74;
         UnresolvedCall();
         CallConstructor<Result.MultiLiveMusicInfo.Data>(/* … */);
         if (x0 == 0) goto B74;
@@ -854,16 +933,16 @@ class ScreenLayerCheerfulCarnivalLiveResult
         CallConstructor<Result.ExpReward.Data>(/* … */);
         if (x0 == 0) goto B74;
         Result.ExpReward.SetData(/* … */);
-        if (x0 == 0) goto B86;
+        if (x0 == 0) goto B118;
         MasterEvent.IsPlayableEvent(/* … */);
-        if (w0 == 0) goto B86;
+        if (w0 == 0) goto B118;
         if (x8 == 0) goto B74;
         UnresolvedCall();
         CallConstructor<Result.EventResult.Data>(/* … */);
         if (x0 == 0) goto B74;
         Result.EventResult.SetData(/* … */);
 
-    B86:
+    B118:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B74;
         if (x8 == 0) goto B74;
@@ -1173,11 +1252,12 @@ class ScreenLayerCheerfulCarnivalLiveResult
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x0 == 0) goto B5;
         System.Threading.CancellationTokenSource.Cancel(/* … */);
-        if (x0 == 0) goto B40;
+        if (x0 == 0) goto B20;
         System.Threading.CancellationTokenSource.Dispose(/* … */);
         UnresolvedCall();
 
@@ -1192,7 +1272,7 @@ class ScreenLayerCheerfulCarnivalLiveResult
     B8:
         _ = ScreenManager.Instance;
         if (x0 != 0) goto B14;
-        goto B40;
+        goto B20;
 
     B10:
         UnresolvedCall();
@@ -1200,83 +1280,32 @@ class ScreenLayerCheerfulCarnivalLiveResult
         if (w0 == 0) goto B7;
 
     B11:
-        if (x0 == 0) goto B40;
+        if (x0 == 0) goto B20;
         CheerfulCarnival.MultiplayControllerBase<object>.Destroy(/* … */);
         if (w8 != 0) goto B8;
 
     B13:
         UnresolvedCall();
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B40;
+        if (x0 == 0) goto B20;
 
     B14:
         ScreenManager.IsActiveScreen(/* … */);
-        if (w0 == 0) goto B19;
+        if (w0 == 0) goto B43;
         if (w8 != 0) goto B17;
         UnresolvedCall();
 
     B17:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B40;
+        if (x0 == 0) goto B20;
         ScreenManager.RemoveScreen(/* … */);
 
-    B19:
-        if (w8 != 0) goto B21;
+    B43:
         UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        TailCall(Sekai.ScreenLayerLiveResultBase.TransitionToHomeWithLoadingCover);
 
-    B21:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B40;
-        ScreenManager.GetLoadingScreenHoldingCount(/* … */);
-        // cmp w0, #1
-        if (ArmCondition.LT) goto B27;
-        if (w8 != 0) goto B25;
-        UnresolvedCall();
-
-    B25:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B40;
-        ScreenManager.ReleaseLoadingScreen(/* … */);
-
-    B27:
-        if (w8 != 0) goto B29;
-        UnresolvedCall();
-
-    B29:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B40;
-        ScreenManager.GetLayerComponent<object>(/* … */);
-        if (w8 == 0) goto B35;
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B36;
-
-    B32:
-        if (w8 == 0) goto B38;
-
-    B33:
-        _ = ScreenManager.Instance;
-        if (x0 != 0) goto B39;
-        goto B40;
-
-    B35:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B32;
-
-    B36:
-        if (x19 == 0) goto B40;
-        ScreenLayerHeader.ShowScreen(/* … */);
-        if (w8 != 0) goto B33;
-
-    B38:
-        UnresolvedCall();
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B40;
-
-    B39:
-        TailCall(Sekai.ScreenManager.ChangeUIScreen);
-
-    B40:
+    B20:
         UnresolvedCall();
     }
 
@@ -1375,6 +1404,11 @@ class ScreenLayerCheerfulCarnivalLiveResult
     }
 
     public LiveReward get_LiveReward()
+    {
+        return Result();
+    }
+
+    protected override ExpReward get_MemorialMovieExpReward()
     {
         return Result();
     }

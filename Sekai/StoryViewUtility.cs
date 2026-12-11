@@ -549,12 +549,8 @@ class StoryViewUtility
 
     public static int GetCompleteEventStoryCount()
     {
-        // Generated implementations: 2, 168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        // Generated implementations: 2, 288 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B81;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -564,166 +560,66 @@ class StoryViewUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B81:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B72;
         MasterDataManager.GetMasterEventStories(/* … */);
-        if (w8 == 0) goto B11;
-        if (x20 == 0) goto B70;
-
-    B5:
-        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B72;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B53;
+        goto B87;
 
-    B68:
-        if (x9 == 0) goto B69;
-
-    B8:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B73;
-        if (ArmCondition.NE) goto B8;
-
-    B69:
+    B85:
         UnresolvedCall();
-        CallIndirect(x9);
-        if (x0 == 0) goto B54;
-
-    B18:
-
-    B19:
-        if (x9 == 0) goto B23;
-
-    B21:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B24;
-        if (ArmCondition.NE) goto B21;
-
-    B23:
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        goto B25;
 
-    B24:
+    B86:
+        System.Linq.Enumerable.Count<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w25, w8
+        if (ArmCondition.GE) goto B97;
 
-    B25:
-        CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B42;
-        if (x20 == 0) goto B52;
-        if (x9 == 0) goto B31;
-
-    B29:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B32;
-        if (ArmCondition.NE) goto B29;
-
-    B31:
-        UnresolvedCall();
-        goto B33;
-
-    B32:
-
-    B33:
-        CallIndirect(x8);
-        if (w8 == 0) goto B36;
-        if (x21 != 0) goto B40;
+    B87:
+        if (x24 == 0) goto B72;
+        if (w8 == 0) goto B90;
+        if (x22 != 0) goto B92;
         goto B37;
 
-    B36:
+    B90:
         UnresolvedCall();
-        if (x21 != 0) goto B40;
+        if (x22 != 0) goto B92;
 
     B37:
-        if (w9 != 0) goto B77;
+        if (w9 != 0) goto B91;
         UnresolvedCall();
 
-    B77:
+    B91:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B40:
+    B92:
         ImprovedLinq.Count<__Il2CppFullySharedGenericType>(/* … */);
-        if (x20 != 0) goto B19;
+        StoryViewUtility.GetPairStoryEpisodesForCount(/* … */);
+        if (w8 == 0) goto B95;
+        if (x23 != 0) goto B86;
+        goto B96;
 
-    B41:
+    B95:
         UnresolvedCall();
-        goto B53;
+        if (x23 != 0) goto B86;
 
-    B42:
-        if (x21 == 0) goto B50;
-
-    B43:
-        if (x9 == 0) goto B47;
-
-    B45:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B48;
-        if (ArmCondition.NE) goto B45;
-
-    B47:
+    B96:
+        if (w9 != 0) goto B85;
         UnresolvedCall();
-        goto B49;
-
-    B11:
-        UnresolvedCall();
-        if (x20 != 0) goto B5;
-
-    B70:
-        if (w9 != 0) goto B78;
-        UnresolvedCall();
-
-    B78:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B68;
-
-    B72:
-        UnresolvedCall();
-
-    B73:
-        CallIndirect(x9);
-        if (x0 != 0) goto B18;
-
-    B54:
-        goto B41;
-
-    B48:
-
-    B49:
-        CallIndirect(x8);
-
-    B50:
-        if (x20 != 0) goto B55;
-        return Result();
-
-    B52:
-        UnresolvedCall();
+        goto B85;
 
     B53:
 
-    B55:
-        UnresolvedCall();
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
+    B97:
+        return Result();
 
-    B74:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B76;
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x21 != 0) goto B43;
-        goto B50;
-
-    B76:
-        UnresolvedCall();
-        UnresolvedCall();
+    B72:
         UnresolvedCall();
     }
 
@@ -1106,6 +1002,85 @@ class StoryViewUtility
         UnresolvedCall();
     }
 
+    private static IEnumerable<MasterPairStoryEpisode> GetPairStoryEpisodesForCount(int eventStoryId)
+    {
+        // Generated implementations: 1, 116 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B27;
+        MasterDataManager.GetMasterEventStory(/* … */);
+        if (x0 == 0) goto B18;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B27;
+        MasterDataManager.GetMasterEvent(/* … */);
+        if (x0 == 0) goto B18;
+        MasterEvent.IsWorldBloomEvent(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B18;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B27;
+        MasterDataManager.GetMasterPairStoryEpisodesByEventStoryId(/* … */);
+        if (x0 == 0) goto B16;
+        if (w9 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        if (x1 != 0) goto B15;
+        if (w10 != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B15:
+        TailCall(System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>);
+
+    B16:
+        if ((w9 & (1UL << 0)) != 0) goto B18;
+
+    B18:
+        if (x8 == 0) goto B23;
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+
+    B20:
+        if (w8 == 0) goto B25;
+
+    B21:
+        if ((w8 & (1UL << 0)) == 0) goto B26;
+
+    B22:
+        return Result();
+
+    B23:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+
+    B24:
+        UnresolvedCall();
+        if (w8 != 0) goto B21;
+
+    B25:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+
+    B26:
+        UnresolvedCall();
+        return Result();
+
+    B27:
+        UnresolvedCall();
+    }
+
     public static int[] GetPublishedADList(IReadOnlyList<MasterCard> viewDataList)
     {
         // Generated implementations: 2, 136 bytes total.
@@ -1449,6 +1424,7 @@ class StoryViewUtility
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1478,10 +1454,10 @@ class StoryViewUtility
         if (x19 != 0) goto B5;
 
     B86:
-        if (w9 != 0) goto B87;
+        if (w9 != 0) goto B93;
         UnresolvedCall();
 
-    B87:
+    B93:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -1524,36 +1500,38 @@ class StoryViewUtility
 
     B31:
         UnresolvedCall();
-        goto B33;
+        goto B94;
 
     B32:
 
-    B33:
+    B94:
         CallIndirect(x8);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
         ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B57;
-        if (x21 == 0) goto B54;
+        if (x8 == 0) goto B58;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B54;
         MasterDataManager.GetMasterEventStory(/* … */);
         if (x0 == 0) goto B59;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B56;
         MasterDataManager.GetMasterEvent(/* … */);
-        if (x0 == 0) goto B58;
-        if (w8 != 0) goto B91;
+        if (x0 == 0) goto B57;
+        if (w8 != 0) goto B97;
         UnresolvedCall();
 
-    B91:
+    B97:
         TimeUtility.GetCurrentTimestamp(/* … */);
-        // cmp x21, x0
+        // cmp x22, x0
         if (ArmCondition.GT) goto B18;
         if (x20 == 0) goto B61;
+        StoryViewUtility.GetPairStoryEpisodesForCount(/* … */);
+        System.Linq.Enumerable.Count<__Il2CppFullySharedGenericType>(/* … */);
         goto B18;
 
     B43:
         if (x21 == 0) goto B51;
 
-    B44:
+    B99:
         if (x9 == 0) goto B48;
 
     B46:
@@ -1625,13 +1603,15 @@ class StoryViewUtility
         goto B78;
         goto B78;
         goto B78;
+        goto B78;
+        goto B78;
 
     B78:
         // cmp w1, #1
         if (ArmCondition.NE) goto B81;
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 != 0) goto B44;
+        if (x21 != 0) goto B99;
         goto B51;
 
     B81:
@@ -2007,6 +1987,56 @@ class StoryViewUtility
         UnresolvedCall();
     }
 
+    public static bool HasPairStory(int eventId)
+    {
+        // Generated implementations: 1, 116 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B18;
+        MasterDataManager.GetMasterEvent(/* … */);
+        if (x0 == 0) goto B17;
+        MasterEvent.IsWorldBloomEvent(/* … */);
+        if (w0 == 0) goto B17;
+        WorldBloomChapterUtility.IsFinalChapterEvent(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B17;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B18;
+        MasterDataManager.GetMasterEventStoryFromEventId(/* … */);
+        if (x0 == 0) goto B17;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B18;
+        MasterDataManager.GetMasterPairStoryEpisodesByEventStoryId(/* … */);
+        if (x0 == 0) goto B17;
+        if (w9 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        if (x19 != 0) goto B16;
+        if (w10 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B16:
+        TailCall(System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>);
+
+    B17:
+        return Result();
+
+    B18:
+        UnresolvedCall();
+    }
+
     public static bool HasSideStory(int eventId)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -2022,10 +2052,277 @@ class StoryViewUtility
         UnresolvedCall();
     }
 
+    public static bool HasSkippedPairEpisode(int eventStoryId)
+    {
+        // Generated implementations: 1, 168 bytes total.
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        StoryViewUtility.GetPairStoryEpisodesForCount(/* … */);
+        if (w8 == 0) goto B5;
+
+    B2:
+        if (x20 != 0) goto B9;
+        goto B6;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        StoryViewUtility.GetPairStoryEpisodesForCount(/* … */);
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        if (x20 != 0) goto B9;
+
+    B6:
+        if (w9 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B9:
+        TailCall(System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>);
+    }
+
+    public static bool HasUnreadArchivePairEpisode()
+    {
+        // Generated implementations: 1, 128 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B25;
+        MasterDataManager.GetMasterEventStories(/* … */);
+        if (x0 == 0) goto B23;
+        if (w8 == 0) goto B7;
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.GE) goto B8;
+        goto B22;
+
+    B7:
+        UnresolvedCall();
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B22;
+
+    B8:
+        goto B12;
+
+    B9:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B10:
+        System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B24;
+
+    B11:
+        // cmp w25, w8
+        if (ArmCondition.GE) goto B22;
+
+    B12:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x21 == 0) goto B25;
+        if (x0 == 0) goto B25;
+        MasterDataManager.GetMasterEvent(/* … */);
+        if (x0 == 0) goto B11;
+        // cmp x20, x8
+        if (ArmCondition.LT) goto B11;
+        StoryViewUtility.GetPairStoryEpisodesForCount(/* … */);
+        if (w8 == 0) goto B19;
+        if (x22 != 0) goto B10;
+        goto B20;
+
+    B19:
+        UnresolvedCall();
+        if (x22 != 0) goto B10;
+
+    B20:
+        if (w9 != 0) goto B9;
+        UnresolvedCall();
+        goto B9;
+
+    B22:
+
+    B23:
+        return Result();
+
+    B24:
+        goto B23;
+
+    B25:
+        UnresolvedCall();
+    }
+
+    public static bool HasUnreadPairEpisode(int eventStoryId, bool isArchive)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        StoryViewUtility.GetPairStoryEpisodesForCount(/* … */);
+        if (x0 == 0) goto B48;
+        if (x9 == 0) goto B7;
+
+    B5:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.NE) goto B5;
+
+    B7:
+        UnresolvedCall();
+        CallIndirect(x9);
+        if (x0 != 0) goto B10;
+        goto B43;
+
+    B9:
+        CallIndirect(x9);
+        if (x0 == 0) goto B43;
+
+    B10:
+        goto B12;
+
+    B11:
+        if (x20 == 0) goto B43;
+
+    B12:
+        if (x9 == 0) goto B16;
+
+    B14:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.NE) goto B14;
+
+    B16:
+        UnresolvedCall();
+        goto B18;
+
+    B17:
+
+    B18:
+        CallIndirect(x8);
+        if ((w0 & (1UL << 0)) == 0) goto B33;
+        if (x21 == 0) goto B44;
+        if (x9 == 0) goto B24;
+
+    B22:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B25;
+        if (ArmCondition.NE) goto B22;
+
+    B24:
+        UnresolvedCall();
+        goto B26;
+
+    B25:
+
+    B26:
+        CallIndirect(x8);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x21 == 0) goto B45;
+        if (x0 == 0) goto B46;
+        UserDataManager.GetUserPairEpisodeStatus(/* … */);
+        if (x0 == 0) goto B11;
+        _ = UserPairEpisodeStatus.Status;
+        // cmp w0, #0
+        // cmp w0, #3
+        if (ArmCondition.EQ) goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
+        if (x21 != 0) goto B34;
+        goto B41;
+
+    B33:
+        if (x21 == 0) goto B41;
+
+    B34:
+        if (x9 == 0) goto B38;
+
+    B36:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B39;
+        if (ArmCondition.NE) goto B36;
+
+    B38:
+        UnresolvedCall();
+        goto B40;
+
+    B39:
+
+    B40:
+        CallIndirect(x8);
+
+    B41:
+        if (x19 != 0) goto B49;
+        return Result();
+
+    B43:
+        UnresolvedCall();
+        goto B47;
+
+    B44:
+        UnresolvedCall();
+        goto B47;
+
+    B45:
+        UnresolvedCall();
+        goto B47;
+
+    B46:
+        UnresolvedCall();
+
+    B47:
+
+    B48:
+        UnresolvedCall();
+
+    B49:
+        UnresolvedCall();
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+
+    B57:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B60;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x21 != 0) goto B34;
+        goto B41;
+
+    B60:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
     public static bool IsEventStoryComplete(int eventId)
     {
-        // Generated implementations: 1, 144 bytes total.
+        // Generated implementations: 2, 288 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2041,14 +2338,41 @@ class StoryViewUtility
         if (x0 == 0) goto B13;
         MasterDataManager.GetMasterEventStoryEpisodesByEventStoryId(/* … */);
         if (w8 == 0) goto B15;
-        if (x1 != 0) goto B18;
-        goto B16;
+        if (x1 == 0) goto B16;
+
+    B21:
+        System.Linq.Enumerable.All<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 == 0) goto B25;
+
+    B22:
+        StoryViewUtility.GetPairStoryEpisodesForCount(/* … */);
+        if (w8 == 0) goto B26;
+        if (x1 != 0) goto B29;
+        goto B27;
 
     B15:
         UnresolvedCall();
-        if (x1 != 0) goto B18;
+        if (x1 != 0) goto B21;
 
     B16:
+        if (w9 != 0) goto B24;
+        UnresolvedCall();
+
+    B24:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        System.Linq.Enumerable.All<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 != 0) goto B22;
+
+    B25:
+        return Result();
+
+    B26:
+        UnresolvedCall();
+        if (x1 != 0) goto B29;
+
+    B27:
         if (w9 != 0) goto B17;
         UnresolvedCall();
 
@@ -2057,7 +2381,7 @@ class StoryViewUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B18:
+    B29:
         TailCall(System.Linq.Enumerable.All<__Il2CppFullySharedGenericType>);
 
     B13:

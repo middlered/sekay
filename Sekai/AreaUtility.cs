@@ -330,7 +330,7 @@ class AreaUtility
 
     private static List<MasterArea> GetAvailableAreaOf(string areaType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B34;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -347,9 +347,9 @@ class AreaUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B34:
+    B35:
         UnresolvedCall();
-        CallConstructor<AreaUtility.<>c__DisplayClass2_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B32;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -438,7 +438,7 @@ class AreaUtility
 
     public static List<MasterArea> GetAvailableAreaOf(string areaType, AreaTimeType areaTimeType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -446,9 +446,9 @@ class AreaUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
-        CallConstructor<AreaUtility.<>c__DisplayClass3_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B8;
         if (w8 != 0) goto B7;
         UnresolvedCall();
@@ -477,7 +477,7 @@ class AreaUtility
     public static List<MasterArea> GetGroupAreas(int areaId)
     {
         // Generated implementations: 1, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -485,9 +485,9 @@ class AreaUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<AreaUtility.<>c__DisplayClass14_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B7;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B7;
@@ -628,8 +628,8 @@ class AreaUtility
 
     public static bool IsExistAvailableGroupArea(int areaGroupId, AreaTimeType areaTimeType)
     {
-        // Generated implementations: 2, 160 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        // Generated implementations: 2, 180 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -638,9 +638,9 @@ class AreaUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<AreaUtility.<>c__DisplayClass13_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B5;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B5;
@@ -661,7 +661,7 @@ class AreaUtility
     public static bool IsExistGroupArea(int areaGroupId)
     {
         // Generated implementations: 3, 164 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -675,9 +675,9 @@ class AreaUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B20:
         UnresolvedCall();
-        CallConstructor<AreaUtility.<>c__DisplayClass12_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B18;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B18;
@@ -1048,8 +1048,11 @@ class AreaUtility
 
     public static void TransitionMusicShop()
     {
-        // Generated implementations: 1, 88 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 296 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B63;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1062,23 +1065,24 @@ class AreaUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B63:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B28;
+        if (x0 == 0) goto B27;
         MasterDataManager.GetMasterShopMap(/* … */);
-        if (x0 == 0) goto B7;
+        if (x0 == 0) goto B65;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (w8 == 0) goto B9;
-        if (x20 != 0) goto B13;
+        if (w8 == 0) goto B66;
+        if (x21 != 0) goto B67;
         goto B10;
 
-    B7:
-        if (w8 != 0) goto B15;
-        goto B14;
+    B65:
+        goto B68;
 
-    B9:
+    B66:
         UnresolvedCall();
-        if (x20 != 0) goto B13;
+        if (x21 != 0) goto B67;
 
     B10:
         if (w9 != 0) goto B12;
@@ -1089,12 +1093,14 @@ class AreaUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B13:
+    B67:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B15;
 
-    B14:
+    B68:
+        if (x19 == 0) goto B28;
+        UnresolvedCall();
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
     B15:
@@ -1107,24 +1113,34 @@ class AreaUtility
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B31;
         ScreenManager.GetLayerComponent<object>(/* … */);
+        UnresolvedCall();
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B32;
         ScreenManager.GetLayerComponent<object>(/* … */);
-        if (x19 == 0) goto B27;
-        if (x0 == 0) goto B27;
+        if (x21 == 0) goto B77;
+        if (x0 == 0) goto B77;
         if (x8 == 0) goto B33;
-        if (x20 == 0) goto B34;
-        // cmp w8, w21
-        if (ArmCondition.NE) goto B26;
-        ScreenLayerHome.OpenAreaShop(/* … */);
+        if (x9 == 0) goto B34;
+        // cmp w8, w9
+        if (ArmCondition.NE) goto B76;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        Utility.ScreenUtility.RunWhenHomeActiveAsync(/* … */);
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
 
-    B25:
+    B75:
         return;
 
-    B26:
+    B76:
         UnresolvedCall();
-        ScreenLayerHome.ChangeAreaAndFocusShop(/* … */);
-        goto B25;
+        CallConstructor<System.Action>(/* … */);
+        Utility.ScreenUtility.RunWhenHomeActiveAsync(/* … */);
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        goto B75;
+
+    B77:
+        UnresolvedCall();
+        goto B59;
 
     B27:
         UnresolvedCall();
@@ -1175,6 +1191,11 @@ class AreaUtility
         goto B53;
         goto B53;
         goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
+        goto B53;
 
     B53:
         // cmp w1, #1
@@ -1185,10 +1206,10 @@ class AreaUtility
         if (w0 == 0) goto B58;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B57;
+        if (w8 != 0) goto B83;
         UnresolvedCall();
 
-    B57:
+    B83:
         CP.LogUtility.LogException(/* … */);
         return;
 

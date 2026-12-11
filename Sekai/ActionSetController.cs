@@ -22,9 +22,9 @@ class ActionSetController
         UnresolvedCall();
 
     B2:
-        if (x21 == 0) goto B37;
+        if (x21 == 0) goto B41;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B37;
+        if (ArmCondition.LT) goto B41;
         goto B9;
 
     B30:
@@ -37,7 +37,7 @@ class ActionSetController
 
     B8:
         // cmp w25, w8
-        if (ArmCondition.GE) goto B37;
+        if (ArmCondition.GE) goto B41;
 
     B9:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -63,10 +63,10 @@ class ActionSetController
         if (x23 == 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<TimeHourMinute>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<TimeHourMinute>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B20;
         UnresolvedCall();
@@ -80,7 +80,7 @@ class ActionSetController
         UnresolvedCall();
         goto B27;
 
-    B37:
+    B41:
         return;
 
     B20:
@@ -190,22 +190,29 @@ class ActionSetController
     B2:
         if (x0 == 0) goto B12;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B25;
+        if (w0 == 0) goto B9;
         if (x0 == 0) goto B12;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);
         UnresolvedCall();
-        CallConstructor<AreaClock.ClockEventHandler>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w0 == 0) goto B32;
+        // cmp w25, #2
+        if (ArmCondition.NE) goto B32;
+        goto B33;
+
+    B32:
+
+    B33:
         if (x22 == 0) goto B12;
         AreaClock.RemoveTimeEvent(/* … */);
 
-    B25:
-        if (x0 == 0) goto B12;
-        _ = AreaController.IsChangingArea;
-        if ((w0 & (1UL << 0)) != 0) goto B27;
+    B9:
         if (x8 == 0) goto B12;
+        if (w9 != 0) goto B36;
         ActionSetController.PlayPlan(/* … */);
 
-    B27:
+    B36:
         return;
 
     B12:
@@ -868,21 +875,17 @@ class ActionSetController
 
     public IEnumerator LoadActionSetAndCharactersAsync(Action onError, Dictionary<string, CharacterCacheData> characterCacheMap, HashSet<string> destroyMobNames)
     {
-        // Generated implementations: 10, 5520 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        // Generated implementations: 10, 5508 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         UnresolvedCall();
-        CallConstructor<ActionSetController.<LoadActionSetAndCharactersAsync>d__31>(/* … */);
-        if (x22 == 0) goto B8;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         return Result();
-
-    B8:
-        UnresolvedCall();
     }
 
     private void OnFinishActionSetDetailPlayer(ActionSetDetailPlayer detailPlayer)
@@ -1094,7 +1097,7 @@ class ActionSetController
         if (x8 == 0) goto B415;
         // cmp w9, w8
         if (ArmCondition.LT) goto B5;
-        if (x20 == 0) goto B419;
+        if (x20 == 0) goto B418;
         UnresolvedCall();
         if (w8 != 0) goto B26;
         UnresolvedCall();
@@ -1119,7 +1122,7 @@ class ActionSetController
         CP.LogUtility.LogError(/* … */);
 
     B34:
-        if (x8 == 0) goto B418;
+        if (x8 == 0) goto B419;
         if (x0 == 0) goto B417;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
@@ -1178,11 +1181,11 @@ class ActionSetController
         goto B187;
 
     B63:
-        if (x8 == 0) goto B440;
-        if (x0 == 0) goto B437;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B435;
+        if (x8 == 0) goto B436;
         if (x0 == 0) goto B434;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B433;
+        if (x0 == 0) goto B432;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B68:
@@ -1215,12 +1218,12 @@ class ActionSetController
         if (x0 == 0) goto B272;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B271;
-        // fcmp s9, s11
+        // fcmp s12, s10
         if (ArmCondition.LT) goto B96;
         if (x8 == 0) goto B278;
         // cmp w9, #1
         if (ArmCondition.NE) goto B96;
-        // fcmp s9, s11
+        // fcmp s12, s10
         if (ArmCondition.NE) goto B95;
         if (x0 == 0) goto B291;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -1241,7 +1244,7 @@ class ActionSetController
         goto B117;
 
     B99:
-        if (x0 == 0) goto B275;
+        if (x0 == 0) goto B276;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B101:
@@ -1250,22 +1253,21 @@ class ActionSetController
         if ((w9 & (1UL << 0)) != 0) goto B540;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B106;
-        goto B568;
+        goto B586;
 
     B540:
-        if ((w9 & (1UL << 0)) != 0) goto B568;
+        if ((w9 & (1UL << 0)) != 0) goto B586;
 
     B106:
         UnresolvedCall();
 
-    B568:
+    B586:
         UnresolvedCall();
         UnresolvedCall();
-        if (x25 == 0) goto B152;
-        AreaClock.TickToTime(/* … */);
+        if (x8 == 0) goto B152;
         if (x0 == 0) goto B153;
         AreaObjectCharacter.SetCellPosition(/* … */);
-        // fcmp s13, s9
+        // fcmp s12, s0
         if (ArmCondition.LT) goto B112;
         goto B101;
 
@@ -1276,7 +1278,7 @@ class ActionSetController
 
     B113:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x0 != 0) goto B276;
+        if (x0 != 0) goto B275;
         // cmp w26, #0xc
         if (ArmCondition.EQ) goto B68;
         if (w26 != 0) goto B162;
@@ -1291,8 +1293,8 @@ class ActionSetController
         if ((w25 & (1UL << 0)) != 0) goto B68;
 
     B120:
-        if (x8 == 0) goto B256;
-        if (x0 == 0) goto B258;
+        if (x8 == 0) goto B258;
+        if (x0 == 0) goto B257;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B123:
@@ -1301,24 +1303,23 @@ class ActionSetController
         if ((w9 & (1UL << 0)) != 0) goto B541;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B128;
-        goto B571;
+        goto B589;
 
     B541:
-        if ((w9 & (1UL << 0)) != 0) goto B571;
+        if ((w9 & (1UL << 0)) != 0) goto B589;
 
     B128:
         UnresolvedCall();
 
-    B571:
+    B589:
         UnresolvedCall();
         UnresolvedCall();
-        if (x26 == 0) goto B141;
-        AreaClock.TickToTime(/* … */);
+        if (x8 == 0) goto B141;
         if (x0 == 0) goto B142;
         AreaObjectCharacter.SetCellPosition(/* … */);
         if (x0 == 0) goto B140;
         AreaObjectCharacter.UpdateDrawOrder(/* … */);
-        // fcmp s13, s9
+        // fcmp s12, s0
         if (ArmCondition.LT) goto B135;
         goto B123;
 
@@ -1329,7 +1330,7 @@ class ActionSetController
 
     B136:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x0 != 0) goto B257;
+        if (x0 != 0) goto B256;
         // cmp w26, #0x14
         if (ArmCondition.EQ) goto B119;
         if (w26 == 0) goto B119;
@@ -1346,7 +1347,6 @@ class ActionSetController
     B142:
         UnresolvedCall();
         goto B441;
-        goto B542;
         goto B542;
         goto B542;
         goto B542;
@@ -1372,7 +1372,6 @@ class ActionSetController
         goto B543;
         goto B543;
         goto B543;
-        goto B543;
 
     B543:
         // cmp w26, #1
@@ -1385,15 +1384,15 @@ class ActionSetController
 
     B162:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x0 != 0) goto B436;
+        if (x0 != 0) goto B440;
         // cmp w26, #0x19
         if (ArmCondition.EQ) goto B165;
         if (w26 != 0) goto B386;
 
     B165:
-        if (x0 == 0) goto B433;
+        if (x0 == 0) goto B439;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B432;
+        if (x8 == 0) goto B437;
         if (x0 == 0) goto B438;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
@@ -1414,9 +1413,9 @@ class ActionSetController
     B175:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B249;
+        if (x8 == 0) goto B248;
+        if (x9 == 0) goto B249;
         if (x9 == 0) goto B250;
-        if (x9 == 0) goto B248;
         // cmp w10, w9
         if (ArmCondition.GE) goto B181;
         if (x0 == 0) goto B253;
@@ -1432,7 +1431,7 @@ class ActionSetController
 
     B184:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x0 != 0) goto B439;
+        if (x0 != 0) goto B435;
         // cmp w26, #0x1d
         if (ArmCondition.EQ) goto B235;
         if (w26 != 0) goto B386;
@@ -1440,10 +1439,10 @@ class ActionSetController
     B187:
         // cmp w8, #1
         if (ArmCondition.NE) goto B235;
-        if (x0 == 0) goto B429;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B428;
         if (x0 == 0) goto B430;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B431;
+        if (x0 == 0) goto B429;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B192:
@@ -1476,12 +1475,12 @@ class ActionSetController
         if (x0 == 0) goto B268;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B269;
-        // fcmp s8, s11
+        // fcmp s8, s10
         if (ArmCondition.LT) goto B220;
         if (x8 == 0) goto B277;
         // cmp w9, #1
         if (ArmCondition.NE) goto B220;
-        // fcmp s8, s11
+        // fcmp s8, s10
         if (ArmCondition.NE) goto B219;
         if (x0 == 0) goto B280;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -1491,7 +1490,7 @@ class ActionSetController
         if (x0 == 0) goto B283;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B285;
-        // fcmp s9, s0
+        // fcmp s11, s0
         if (ArmCondition.LE) goto B220;
 
     B219:
@@ -1524,7 +1523,7 @@ class ActionSetController
 
     B232:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x0 != 0) goto B431;
+        if (x0 != 0) goto B428;
         // cmp w26, #0x1d
         if (ArmCondition.EQ) goto B235;
         if (w26 != 0) goto B386;
@@ -1535,10 +1534,10 @@ class ActionSetController
         // cmp x8, #0
         if ((w8 & (1UL << 0)) == 0) goto B5;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B427;
-        MasterDataManager.GetMasterActionSet(/* … */);
-        if (x8 == 0) goto B425;
         if (x0 == 0) goto B426;
+        MasterDataManager.GetMasterActionSet(/* … */);
+        if (x8 == 0) goto B427;
+        if (x0 == 0) goto B425;
         AreaObjectCharacterView.SetupStatusIcon(/* … */);
         goto B5;
 
@@ -1835,7 +1834,7 @@ class ActionSetController
 
     B549:
         // cmp w26, #1
-        if (ArmCondition.NE) goto B580;
+        if (ArmCondition.NE) goto B446;
         UnresolvedCall();
         UnresolvedCall();
         goto B184;
@@ -1844,7 +1843,7 @@ class ActionSetController
 
     B550:
         // cmp w26, #1
-        if (ArmCondition.NE) goto B446;
+        if (ArmCondition.NE) goto B595;
         UnresolvedCall();
         UnresolvedCall();
         goto B232;
@@ -2052,6 +2051,10 @@ class ActionSetController
 
     B441:
 
+    B595:
+        UnresolvedCall();
+        goto B558;
+
     B555:
         UnresolvedCall();
 
@@ -2060,7 +2063,7 @@ class ActionSetController
 
     B446:
         UnresolvedCall();
-        goto B558;
+        goto B556;
 
     B557:
         UnresolvedCall();
@@ -2068,10 +2071,13 @@ class ActionSetController
     B558:
         goto B562;
         UnresolvedCall();
-
-    B580:
-        UnresolvedCall();
-        goto B556;
+        goto B559;
+        goto B561;
+        goto B561;
+        goto B561;
+        goto B561;
+        goto B561;
+        goto B561;
         goto B561;
         goto B561;
         goto B561;
@@ -2085,11 +2091,6 @@ class ActionSetController
         goto B561;
         goto B561;
         goto B561;
-        goto B561;
-        goto B561;
-        goto B561;
-        goto B561;
-        goto B559;
         goto B561;
 
     B559:
@@ -2110,10 +2111,8 @@ class ActionSetController
         goto B561;
         goto B561;
         goto B561;
+        goto B561;
         goto B562;
-        goto B561;
-        goto B561;
-        goto B561;
         goto B561;
         goto B561;
         goto B561;
@@ -2175,17 +2174,35 @@ class ActionSetController
     B2:
         if (x0 == 0) goto B8;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B26;
+        if ((w0 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
-        CallConstructor<AreaClock.ClockEventHandler>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w0 == 0) goto B31;
+        // cmp w28, #2
+        if (ArmCondition.NE) goto B31;
+        goto B32;
+
+    B31:
+
+    B32:
         if (x22 == 0) goto B8;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        CallConstructor<AreaClock.ClockEventHandler>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w0 == 0) goto B36;
+        // cmp w21, #2
+        if (ArmCondition.NE) goto B36;
+        goto B37;
+
+    B36:
+
+    B37:
         if (x22 == 0) goto B8;
         AreaClock.AddTimeEvent(/* … */);
 
-    B26:
+    B39:
         return;
 
     B8:

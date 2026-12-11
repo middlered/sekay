@@ -148,7 +148,7 @@ class MysekaiBGMManager
         // Async MoveNext: 844 bytes, 35 blocks, 10 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask<__Il2CppFullySharedGenericType>.SuppressCancellationThrow x1
-        // Async call: Sekai.AssetBundleManager.CheckNeedsDownload x1
+        // Async call: Sekai.AssetBundleManager.CheckNeedsDownloadWithDependencies x1
         // Async call: Sekai.AssetManager.DownloadAssetBundleAsync x1
         // Generated implementations: 2, 936 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;

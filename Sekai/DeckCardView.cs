@@ -8,6 +8,80 @@ class DeckCardView
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
+    private CardMemorialMoviePlayerData CreateMoviePlayerData()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B9;
+        if (x8 == 0) goto B9;
+        _ = CardViewDataBase.IsMemorialized;
+        if (w0 == 0) goto B9;
+        if (x0 == 0) goto B12;
+        _ = CardViewDataBase.ShouldPlayMemorialAnimation;
+        if (w0 == 0) goto B9;
+        if (x8 == 0) goto B12;
+        if ((w9 & (1UL << 0)) == 0) goto B10;
+
+    B9:
+        return Result();
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<CardMemorialMovieDataCreator>(/* … */);
+        if (x20 == 0) goto B12;
+        TailCall(Sekai.CardMemorialMovieDataCreator.Create);
+
+    B12:
+        UnresolvedCall();
+    }
+
+    public void DeactivateInternalMoviePlayer()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (w8 == 0) goto B6;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B7;
+
+    B4:
+        if (x0 == 0) goto B10;
+
+    B5:
+        TailCall(Sekai.CardMemorialImageCoverMoviePlayer.Detach);
+
+    B6:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B4;
+
+    B7:
+        if (x0 == 0) goto B11;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B11;
+        UnityEngine.GameObject.SetActive(/* … */);
+        UnresolvedCall();
+        if (x0 != 0) goto B5;
+
+    B10:
+        return;
+
+    B11:
+        UnresolvedCall();
+    }
+
+    public void DetachMoviePlayer()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.CardMemorialImageCoverMoviePlayer.Detach);
+
+    B2:
+        return;
+    }
+
     private void OnClickCostumeSelect(MasterGameCharacter masterGameCharacter, CostumePartType partType, bool isMVOnlyDeck)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -51,6 +125,108 @@ class DeckCardView
         TailCall(Sekai.ScreenManager.PushUIScreen);
 
     B19:
+        UnresolvedCall();
+    }
+
+    public UniTask PlayMemorialAnimationAsync(CancellationToken ct)
+    {
+        // Async MoveNext: 1284 bytes, 82 blocks, 35 conditional branches.
+        // Async call: CP.LogUtility.LogError x1
+        // Async call: Sekai.CardMemorialImageCoverMoviePlayer.PlayAsync x1
+        // Async call: Sekai.CriMoviePlayer.Activate x1
+        // Async call: UnityEngine.Object.op_Equality x1
+        // Generated implementations: 2, 1296 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public void PlayMemorialMovie(CardMemorialImageCoverMoviePlayer coverPlayer, CancellationToken ct)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x1 == 0) goto B5;
+        if (x19 == 0) goto B6;
+        TailCall(Sekai.CardMemorialImageCoverMoviePlayer.Play);
+
+    B5:
+        return;
+
+    B6:
+        if (x8 == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
+
+    B8:
+        if (w8 == 0) goto B16;
+
+    B9:
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+
+    B10:
+        UnresolvedCall();
+
+    B11:
+        if (w8 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        TailCall(CP.LogUtility.LogError);
+
+    B14:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+
+    B15:
+        UnresolvedCall();
+        if (w8 != 0) goto B9;
+
+    B16:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B10;
+        goto B11;
+    }
+
+    public void RestoreCoverImage()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (x0 == 0) goto B10;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        if (x0 == 0) goto B10;
+        CallIndirect(x9);
+        if (x0 == 0) goto B10;
+        TailJumpIndirect(x2);
+
+    B10:
         UnresolvedCall();
     }
 
@@ -223,20 +399,76 @@ class DeckCardView
         UnresolvedCall();
     }
 
+    private void SetMemorialEffect(bool isActive)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (w19 == 0) goto B13;
+        _ = UnityEngine.Component.transform;
+        if (w8 == 0) goto B10;
+        if (x22 != 0) goto B11;
+        goto B12;
+
+    B10:
+        UnresolvedCall();
+        if (x22 == 0) goto B12;
+
+    B11:
+        // cmp x8, x1
+        if (ArmCondition.NE) goto B16;
+
+    B12:
+        UI.CustomUIParticle.SetCullingRectInChildren(/* … */);
+
+    B13:
+        if (x0 == 0) goto B15;
+        TailCall(UnityEngine.GameObject.SetActive);
+
+    B15:
+        UnresolvedCall();
+
+    B16:
+        UnresolvedCall();
+    }
+
     public override void Setup(CardDeckCutOutViewDataBase data, Action<CardDeckCutOutViewDataBase> onClick, Action<CardDeckCutOutViewDataBase> onLongPress)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B34;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B34:
+    B36:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         DeckCardViewBase.SetView(/* … */);
+        DeckCardView.SetupCardMemorialImageCoverMoviePlayer(/* … */);
+        DeckCardView.CreateMoviePlayerData(/* … */);
+        UnresolvedCall();
+        DeckCardView.SetMemorialEffect(/* … */);
         if (x0 == 0) goto B25;
         CardViewDataBase.ExistsCard(/* … */);
         if (w0 == 0) goto B24;
@@ -258,7 +490,11 @@ class DeckCardView
         if (x8 == 0) goto B25;
         if (x0 == 0) goto B25;
         MasterDataManager.GetMasterGameCharacter(/* … */);
-        TailCall(Unresolved);
+        UnresolvedCall();
+        if (w21 == 0) goto B41;
+        if (x8 == 0) goto B25;
+        CardMemorialUtility.ShouldPlayMemorialAnimation(/* … */);
+        goto B42;
 
     B16:
         UnresolvedCall();
@@ -281,6 +517,11 @@ class DeckCardView
     B24:
         return;
 
+    B41:
+
+    B42:
+        TailCall(Sekai.DeckCardView.SetMemorialEffect);
+
     B25:
         UnresolvedCall();
 
@@ -292,7 +533,7 @@ class DeckCardView
         UnresolvedCall();
     }
 
-    private void SetupCardImage()
+    private bool SetupCardImage()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -312,36 +553,78 @@ class DeckCardView
         AssetBundleNames.GetMemberCutOutName(/* … */);
         if (x20 == 0) goto B20;
         AssetManager.LoadAssetBundle(/* … */);
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B32;
         if (x8 == 0) goto B20;
         if (x0 == 0) goto B23;
         if ((w9 & (1UL << 0)) == 0) goto B26;
 
     B23:
         // cmp w8, #0
-        if (w9 != 0) goto B25;
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B25:
+    B29:
         AssetBundleNames.GetMemberCutoutFileName(/* … */);
-        goto B18;
+        AssetBundleLoader.LoadResourceMultipleSprite(/* … */);
+        if (x21 == 0) goto B20;
+        UnityEngine.UI.Image.set_sprite(/* … */);
+        if (x8 == 0) goto B20;
+        return Result();
 
-    B14:
-        return;
+    B32:
+        return Result();
 
     B26:
-        if (w9 != 0) goto B28;
+        if (w9 != 0) goto B33;
         UnresolvedCall();
 
-    B28:
+    B33:
         AssetBundleNames.GetMemberCutoutFileName(/* … */);
-
-    B18:
         AssetBundleLoader.LoadResourceMultipleSprite(/* … */);
-        if (x19 == 0) goto B20;
-        TailCall(UnityEngine.UI.Image.set_sprite);
+        if (x21 == 0) goto B20;
+        UnityEngine.UI.Image.set_sprite(/* … */);
+        if (x8 == 0) goto B20;
+        if (x8 == 0) goto B20;
+        TailCall(System.String.op_Equality);
 
     B20:
+        UnresolvedCall();
+    }
+
+    private void SetupCardMemorialImageCoverMoviePlayer()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 != 0) goto B11;
+        UnresolvedCall();
+        CallConstructor<CardMemorialImageCoverMoviePlayer>(/* … */);
+        UnresolvedCall();
+        if (w8 == 0) goto B10;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B11;
+
+    B5:
+        if (x0 == 0) goto B12;
+        CardMemorialImageCoverMoviePlayer.SetMoviePlayer(/* … */);
+        if (x0 == 0) goto B12;
+        _ = UnityEngine.UI.Graphic.rectTransform;
+        if (x0 == 0) goto B12;
+        _ = UnityEngine.RectTransform.rect;
+        if (x19 == 0) goto B12;
+        TailCall(Sekai.CardMemorialImageCoverMoviePlayer.SetMovieSize);
+
+    B10:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B5;
+
+    B11:
+        return;
+
+    B12:
         UnresolvedCall();
     }
 
@@ -389,6 +672,90 @@ class DeckCardView
         UnresolvedCall();
     }
 
+    private bool ShouldPlayMemorialMovie()
+    {
+        if (x0 == 0) goto B6;
+        _ = CardViewDataBase.IsMemorialized;
+        if (w0 == 0) goto B6;
+        if (x0 == 0) goto B7;
+        _ = CardViewDataBase.ShouldPlayMemorialAnimation;
+        if (w0 == 0) goto B6;
+        if (x8 == 0) goto B7;
+        return Result();
+
+    B6:
+        return Result();
+
+    B7:
+        UnresolvedCall();
+    }
+
+    private bool ShouldShowMemorialEffect(bool isAfterTrainingIllust)
+    {
+        if (w1 == 0) goto B3;
+        if (x8 == 0) goto B4;
+        TailCall(Sekai.CardMemorialUtility.ShouldPlayMemorialAnimation);
+
+    B3:
+        return Result();
+
+    B4:
+        UnresolvedCall();
+    }
+
+    public UniTask StopMovieAsync()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B4;
+        CardMemorialImageCoverMoviePlayer.StopAsync(/* … */);
+        return Result();
+
+    B4:
+        if (x8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+
+    B6:
+        if (w8 == 0) goto B15;
+
+    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+
+    B8:
+        UnresolvedCall();
+
+    B9:
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        CP.LogUtility.LogError(/* … */);
+        if (w8 == 0) goto B17;
+        return Result();
+
+    B13:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+
+    B14:
+        UnresolvedCall();
+        if (w8 != 0) goto B7;
+
+    B15:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B8;
+        goto B9;
+
+    B17:
+        UnresolvedCall();
+        return Result();
+    }
+
     public void UpdateLvDisplay()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -428,6 +795,11 @@ class DeckCardView
         UnresolvedCall();
     }
 
+    public CustomImage get_CardImage()
+    {
+        return Result();
+    }
+
     public GameObject get_DeckObject()
     {
         return Result();
@@ -438,9 +810,40 @@ class DeckCardView
         return Result();
     }
 
+    public CardMemorialMoviePlayerData get_MoviePlayerData()
+    {
+        return Result();
+    }
+
+    public string get_MoviePlayerKey()
+    {
+        if (x8 == 0) goto B2;
+        System.Int32.ToString(/* … */);
+        return Result();
+
+    B2:
+        return Result();
+    }
+
+    public RectTransform get_MoviePlayerParent()
+    {
+        return Result();
+    }
+
+    public bool get_NeedsMoviePlayback()
+    {
+        // cmp x8, #0
+        return Result();
+    }
+
     public void set_IgnoreUserCardOnInitializeImage(bool value)
     {
         return;
+    }
+
+    private void set_MoviePlayerData(CardMemorialMoviePlayerData value)
+    {
+        TailCall(Unresolved);
     }
 
 }

@@ -5,7 +5,7 @@ class CostumeShopDetailDialog
 {
     public CostumeShopDetailDialog()
     {
-        TailCall(Sekai.Common2ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     private void ClearItems()
@@ -300,7 +300,7 @@ class CostumeShopDetailDialog
     B2:
         if (x20 == 0) goto B13;
         // cmp w8, #0x12
-        if (ArmCondition.EQ) goto B15;
+        if (ArmCondition.EQ) goto B16;
         if (w8 == 0) goto B11;
 
     B5:
@@ -316,8 +316,9 @@ class CostumeShopDetailDialog
         if (x0 == 0) goto B13;
         TailCall(Sekai.ScreenManager.ReleaseNetworkIndicatorScreen);
 
-    B15:
-        Common2ButtonDialog.OnClickOK(/* … */);
+    B16:
+        CP.SystemUtility.SafeCallback(/* … */);
+        CallIndirect(x9);
         if (w8 != 0) goto B5;
 
     B11:

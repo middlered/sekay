@@ -5,11 +5,11 @@ class MusicScorePublishRequestData
 {
     public MusicScorePublishRequestData(int musicId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -58,7 +58,7 @@ class MusicScorePublishRequestData
         return;
     }
 
-    public void ApplyPlayLevel(int playLevel)
+    public void ApplyPlayLevel(int playLevel, bool isPlus)
     {
         return;
     }
@@ -84,6 +84,11 @@ class MusicScorePublishRequestData
     }
 
     public bool get_IsDerivativeAllowed()
+    {
+        return Result();
+    }
+
+    public bool get_IsPlus()
     {
         return Result();
     }
@@ -119,6 +124,11 @@ class MusicScorePublishRequestData
     }
 
     private void set_IsDerivativeAllowed(bool value)
+    {
+        return;
+    }
+
+    private void set_IsPlus(bool value)
     {
         return;
     }

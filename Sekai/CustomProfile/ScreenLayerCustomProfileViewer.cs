@@ -5,26 +5,36 @@ class ScreenLayerCustomProfileViewer
 {
     public ScreenLayerCustomProfileViewer()
     {
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+
+    B3:
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        UnresolvedCall();
         TailCall(Sekai.ScreenLayer..ctor);
     }
 
     private void DestroyAllPageInfoAsync(int waitFramePerDestroyCount)
     {
-        // Async MoveNext: 1640 bytes, 131 blocks, 48 conditional branches.
+        // Async MoveNext: 2580 bytes, 195 blocks, 75 conditional branches.
+        // Async call: CP.LogUtility.LogException x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt x1
-        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x3
+        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x4
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.set_Item x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x5
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.Object.Destroy x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1652 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        // Generated implementations: 2, 2592 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -341,7 +351,7 @@ class ScreenLayerCustomProfileViewer
 
     private IEnumerator OnBuildCoroutine(ProfileCardGroup source)
     {
-        // Generated implementations: 6, 1892 bytes total.
+        // Generated implementations: 6, 1896 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -355,7 +365,7 @@ class ScreenLayerCustomProfileViewer
 
     private IEnumerator OnBuiltCardUnitCoroutine(int index, ProfileCardData profileCard)
     {
-        // Generated implementations: 8, 2560 bytes total.
+        // Generated implementations: 8, 2580 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -382,6 +392,15 @@ class ScreenLayerCustomProfileViewer
 
     protected override void OnExitStart()
     {
+        ScreenLayer.ExitModeManual(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+
+    B3:
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        Cysharp.Threading.Tasks.UniTaskVoid.Forget(/* … */);
         return;
     }
 
@@ -511,10 +530,10 @@ class ScreenLayerCustomProfileViewer
         UnresolvedCall();
         UnresolvedCall();
         if (x8 != 0) goto B46;
-        if ((w8 & (1UL << 0)) != 0) goto B69;
+        if ((w8 & (1UL << 0)) != 0) goto B74;
         UnresolvedCall();
 
-    B69:
+    B74:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -574,7 +593,7 @@ class ScreenLayerCustomProfileViewer
 
     protected override void OnInitComponent()
     {
-        // Generated implementations: 8, 1148 bytes total.
+        // Generated implementations: 8, 1312 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -653,38 +672,269 @@ class ScreenLayerCustomProfileViewer
 
     public override void OnWillExit()
     {
-        if (x8 == 0) goto B19;
-        if (x0 == 0) goto B19;
+        if (x8 == 0) goto B36;
+        if (x0 == 0) goto B38;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
-        if (x8 == 0) goto B19;
-        if (x0 == 0) goto B19;
+        if (x8 == 0) goto B39;
+        if (x0 == 0) goto B40;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
-        if (x8 == 0) goto B19;
-        if (x0 == 0) goto B19;
+        if (x8 == 0) goto B41;
+        if (x0 == 0) goto B42;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
-        if (x8 == 0) goto B19;
-        if (x0 == 0) goto B19;
+        if (x8 == 0) goto B43;
+        if (x0 == 0) goto B44;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
-        if (x8 == 0) goto B19;
-        if (x0 == 0) goto B19;
+        if (x8 == 0) goto B45;
+        if (x0 == 0) goto B46;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
-        if (x8 == 0) goto B19;
-        if (x0 == 0) goto B19;
+        if (x8 == 0) goto B47;
+        if (x0 == 0) goto B48;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
-        if (x8 == 0) goto B19;
-        if (x0 == 0) goto B19;
+        if (x8 == 0) goto B49;
+        if (x0 == 0) goto B50;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
-        if (x8 == 0) goto B19;
-        if (x0 == 0) goto B19;
+        if (x8 == 0) goto B51;
+        if (x0 == 0) goto B52;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B31;
         System.Threading.CancellationTokenSource.Cancel(/* … */);
 
-    B18:
-        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
-
-    B19:
+    B31:
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
+
+    B33:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B34:
+        ScreenLayer.ScreenWillExitDone(/* … */);
+        if (x19 != 0) goto B37;
+        return;
+
+    B36:
+        UnresolvedCall();
+        goto B94;
+
+    B37:
+        UnresolvedCall();
+
+    B38:
+        UnresolvedCall();
+        goto B94;
+
+    B39:
+        UnresolvedCall();
+        goto B94;
+
+    B40:
+        UnresolvedCall();
+        goto B94;
+
+    B41:
+        UnresolvedCall();
+        goto B94;
+
+    B42:
+        UnresolvedCall();
+        goto B94;
+
+    B43:
+        UnresolvedCall();
+        goto B94;
+
+    B44:
+        UnresolvedCall();
+        goto B94;
+
+    B45:
+        UnresolvedCall();
+        goto B94;
+
+    B46:
+        UnresolvedCall();
+        goto B94;
+
+    B47:
+        UnresolvedCall();
+        goto B94;
+
+    B48:
+        UnresolvedCall();
+        goto B94;
+
+    B49:
+        UnresolvedCall();
+        goto B94;
+
+    B50:
+        UnresolvedCall();
+        goto B94;
+
+    B51:
+        UnresolvedCall();
+        goto B94;
+
+    B52:
+        UnresolvedCall();
+        goto B94;
+        // cmp w1, #1
+        if (ArmCondition.EQ) goto B90;
+        goto B98;
+        // cmp w1, #1
+        if (ArmCondition.EQ) goto B90;
+        goto B98;
+        // cmp w1, #1
+        if (ArmCondition.EQ) goto B90;
+        goto B98;
+        // cmp w1, #1
+        if (ArmCondition.EQ) goto B90;
+        goto B98;
+        // cmp w1, #1
+        if (ArmCondition.EQ) goto B90;
+        goto B98;
+        // cmp w1, #1
+        if (ArmCondition.EQ) goto B90;
+        goto B98;
+        // cmp w1, #1
+        if (ArmCondition.EQ) goto B90;
+        goto B98;
+        // cmp w1, #1
+        if (ArmCondition.EQ) goto B90;
+        goto B98;
+        // cmp w1, #1
+        if (ArmCondition.EQ) goto B90;
+        goto B98;
+        // cmp w1, #1
+        if (ArmCondition.EQ) goto B90;
+        goto B98;
+        // cmp w1, #1
+        if (ArmCondition.EQ) goto B90;
+        goto B98;
+        // cmp w1, #1
+        if (ArmCondition.EQ) goto B90;
+        goto B98;
+        // cmp w1, #1
+        if (ArmCondition.EQ) goto B90;
+        goto B98;
+        // cmp w1, #1
+        if (ArmCondition.EQ) goto B90;
+        goto B98;
+        // cmp w1, #1
+        if (ArmCondition.EQ) goto B90;
+        goto B98;
+        // cmp w1, #1
+        if (ArmCondition.EQ) goto B90;
+        goto B98;
+        // cmp w1, #1
+        if (ArmCondition.EQ) goto B90;
+        goto B98;
+        // cmp w1, #1
+        if (ArmCondition.EQ) goto B90;
+        goto B98;
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B98;
+
+    B90:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w0 == 0) goto B93;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B92;
+        UnresolvedCall();
+
+    B92:
+        CP.LogUtility.LogError(/* … */);
+        goto B34;
+
+    B93:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B94:
+        goto B97;
+        goto B97;
+        UnresolvedCall();
+        goto B98;
+
+    B97:
+
+    B98:
+        // cmp w1, w8
+        if (ArmCondition.NE) goto B101;
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B34;
+
+    B101:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    private void PlayPageAnimations(int pageIndex)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w19 & (1UL << 31)) != 0) goto B13;
+        if (x8 == 0) goto B13;
+        // cmp w9, w19
+        if (ArmCondition.LE) goto B13;
+        if (x9 == 0) goto B13;
+
+    B7:
+        // cmp w9, w19
+        if (ArmCondition.LS) goto B14;
+        if (x0 == 0) goto B12;
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B13;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        _ = UnityEngine.MonoBehaviour.destroyCancellationToken;
+        if (x22 == 0) goto B12;
+        CallIndirect(x9);
+        if (x8 != 0) goto B7;
+
+    B12:
+        UnresolvedCall();
+
+    B13:
+        return;
+
+    B14:
+        UnresolvedCall();
+    }
+
+    private UniTask ReleasePageAnimationsAsync()
+    {
+        // Async MoveNext: 1488 bytes, 78 blocks, 28 conditional branches.
+        // Async call: CP.LogUtility.LogError x2
+        // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAny x1
+        // Async call: Sekai.CustomProfile.ScreenLayerCustomProfileViewer.StopPageAnimations x1
+        // Async call: System.String.Format x1
+        // Async call: System.TimeSpan.FromSeconds x1
+        // Generated implementations: 2, 1500 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
     }
 
     private ProfileCardView SafeGetCachedComponentProfileCardView(RectTransform obj)
@@ -866,6 +1116,96 @@ class ScreenLayerCustomProfileViewer
 
     B21:
         UnresolvedCall();
+    }
+
+    private UniTask StopPageAnimations(int pageIndex)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w19 & (1UL << 31)) != 0) goto B16;
+        if (x8 == 0) goto B16;
+        // cmp w9, w19
+        if (ArmCondition.LE) goto B16;
+        if (x8 == 0) goto B16;
+        UnresolvedCall();
+        if (x8 == 0) goto B15;
+        if (x0 == 0) goto B20;
+
+    B9:
+        // cmp w9, w19
+        if (ArmCondition.LS) goto B26;
+        if (x0 == 0) goto B15;
+        // cmp x22, x8
+        if (ArmCondition.GE) goto B23;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B15;
+        CallIndirect(x9);
+        // cmp x22, x8
+        if (ArmCondition.HS) goto B26;
+        UnresolvedCall();
+        if (x8 != 0) goto B9;
+
+    B15:
+        UnresolvedCall();
+
+    B16:
+        if (w8 != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+
+    B19:
+        return Result();
+
+    B20:
+        // cmp w9, w19
+        if (ArmCondition.LS) goto B26;
+        if (x0 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.GE) goto B27;
+
+    B23:
+        if (w8 != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
+        Cysharp.Threading.Tasks.UniTask.WhenAll(/* … */);
+        goto B19;
+
+    B26:
+        UnresolvedCall();
+
+    B27:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B15;
+        CallIndirect(x9);
+        UnresolvedCall();
+    }
+
+    private UniTask SwitchPageAnimationsAsync(int oldPageIndex, int newPageIndex)
+    {
+        // Async MoveNext: 1492 bytes, 101 blocks, 39 conditional branches.
+        // Async call: Sekai.CustomProfile.ScreenLayerCustomProfileViewer.PlayPageAnimations x1
+        // Async call: Sekai.CustomProfile.ScreenLayerCustomProfileViewer.SetVisibilityCardContentOf x1
+        // Async call: Sekai.CustomProfile.ScreenLayerCustomProfileViewer.StopPageAnimations x1
+        // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
+        // Async call: UnityEngine.Behaviour.set_enabled x3
+        // Async call: UnityEngine.MonoBehaviour.get_destroyCancellationToken x1
+        // Generated implementations: 2, 1504 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
     }
 
     private void UpdateComment(string value)
@@ -1055,6 +1395,43 @@ class ScreenLayerCustomProfileViewer
 
     B8:
         UnresolvedCall();
+    }
+
+    private UniTask WaitExitAnimationAsync()
+    {
+        // Async MoveNext: 892 bytes, 44 blocks, 15 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
+        // Async call: System.TimeSpan.FromSeconds x1
+        // Async call: UnityEngine.MonoBehaviour.get_destroyCancellationToken x1
+        // Generated implementations: 2, 904 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private UniTaskVoid WaitReleaseAndExitDoneAsync()
+    {
+        // Async MoveNext: 1532 bytes, 87 blocks, 33 conditional branches.
+        // Async call: CP.LogUtility.LogError x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
+        // Async call: Sekai.ScreenLayer.ScreenExitDone x1
+        // Async call: System.String.Format x1
+        // Generated implementations: 2, 1544 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        return Result();
     }
 
     public bool get_IsBuilding()

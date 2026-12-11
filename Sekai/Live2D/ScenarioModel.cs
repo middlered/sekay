@@ -11,73 +11,51 @@ class ScenarioModel
     public override void ChangeFacial(string motionName)
     {
         // cmp w8, #1
-        if (ArmCondition.NE) goto B7;
+        if (ArmCondition.NE) goto B10;
         Live2D.Live2DModel.RegisterMotion(/* … */);
 
-    B7:
-        Live2D.Live2DModel.GetBlendInTime(/* … */);
-        if (x20 == 0) goto B4;
-        TailCall(CP.PlayableAnimator.ChangeAnimation);
-
-    B4:
-        UnresolvedCall();
+    B10:
+        TailCall(Sekai.Live2D.Live2DModel.ChangeFacial);
     }
 
     public override void ChangeFacial(string motionName, PlayableAnimatorLoopType loopType)
     {
         // cmp w8, #1
-        if (ArmCondition.NE) goto B7;
+        if (ArmCondition.NE) goto B10;
         Live2D.Live2DModel.RegisterMotion(/* … */);
 
-    B7:
-        Live2D.Live2DModel.GetBlendInTime(/* … */);
-        if (x21 == 0) goto B4;
-        TailCall(CP.PlayableAnimator.ChangeAnimation);
-
-    B4:
-        UnresolvedCall();
+    B10:
+        TailCall(Sekai.Live2D.Live2DModel.ChangeFacial);
     }
 
     public override void ChangeFacial(string motionName, float blendTime)
     {
         // cmp w8, #1
-        if (ArmCondition.NE) goto B2;
+        if (ArmCondition.NE) goto B10;
         Live2D.Live2DModel.RegisterMotion(/* … */);
 
-    B2:
-        if (x0 == 0) goto B4;
-        TailCall(CP.PlayableAnimator.ChangeAnimation);
-
-    B4:
-        UnresolvedCall();
+    B10:
+        TailCall(Sekai.Live2D.Live2DModel.ChangeFacial);
     }
 
     public override void ChangeFacial(string motionName, float blendTime, PlayableAnimatorLoopType loopType)
     {
         // cmp w8, #1
-        if (ArmCondition.NE) goto B2;
+        if (ArmCondition.NE) goto B10;
         Live2D.Live2DModel.RegisterMotion(/* … */);
 
-    B2:
-        if (x0 == 0) goto B4;
-        TailCall(CP.PlayableAnimator.ChangeAnimation);
-
-    B4:
-        UnresolvedCall();
+    B10:
+        TailCall(Sekai.Live2D.Live2DModel.ChangeFacial);
     }
 
     public override void ChangeFacialForce(string motionName)
     {
         // cmp w8, #1
-        if (ArmCondition.NE) goto B2;
+        if (ArmCondition.NE) goto B7;
         Live2D.Live2DModel.RegisterMotion(/* … */);
 
-    B2:
-        if (x0 == 0) goto B4;
-        TailCall(CP.PlayableAnimator.ChangeAnimation);
-
-    B4:
-        UnresolvedCall();
+    B7:
+        TailCall(Sekai.Live2D.Live2DModel.ChangeFacialForce);
     }
 
     public override void ChangeMotion(string motionName)
@@ -237,7 +215,7 @@ class ScenarioModel
 
     B19:
         CallIndirect(x9);
-        goto B33;
+        goto B42;
 
     B20:
         if (x0 == 0) goto B30;
@@ -245,21 +223,9 @@ class ScenarioModel
     B22:
         CP.PlayableAnimator.ChangeAnimation(/* … */);
 
-    B33:
-        if (x8 == 0) goto B30;
-        if (w9 == 0) goto B38;
-        // cmp w9, #1
-        if (ArmCondition.EQ) goto B37;
-
-    B36:
-
-    B37:
-        return;
-
-    B38:
-        // cmp w9, #1
-        if (ArmCondition.NE) goto B36;
-        goto B37;
+    B42:
+        if (x0 == 0) goto B30;
+        TailCall(Sekai.Live2D.Live2DEyeBlinkController.Sleep);
 
     B30:
         UnresolvedCall();
@@ -375,13 +341,13 @@ class ScenarioModel
 
     public override void Initialize(CubismModel model)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -423,15 +389,15 @@ class ScenarioModel
         if (x0 == 0) goto B21;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt(/* … */);
         Live2D.ScenarioModel.ChangeMotionCore(/* … */);
-
-    B6:
         return;
 
     B7:
         if (w8 == 0) goto B10;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B6;
-        goto B11;
+        if (w0 != 0) goto B11;
+
+    B6:
+        return;
 
     B10:
         UnresolvedCall();
@@ -450,12 +416,8 @@ class ScenarioModel
         if (x20 == 0) goto B21;
         _ = UnityEngine.Motion.isLooping;
         if ((w0 & (1UL << 0)) != 0) goto B6;
-        if (x8 == 0) goto B21;
-        // cmp w9, #3
-        if (ArmCondition.NE) goto B32;
-
-    B32:
-        return;
+        if (x0 == 0) goto B21;
+        TailCall(Sekai.Live2D.Live2DEyeBlinkController.WakeUp);
 
     B21:
         UnresolvedCall();
@@ -494,9 +456,9 @@ class ScenarioModel
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B20;
         MasterDataManager.GetMasterGameCharacter(/* … */);
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B20;
         // cmp w8, #4
         if (ArmCondition.LE) goto B11;
         // cmp w9, #0xc
@@ -505,14 +467,12 @@ class ScenarioModel
         if (ArmCondition.LS) goto B12;
 
     B7:
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B9:
-        if (x19 != 0) goto B15;
-
-    B10:
-        UnresolvedCall();
+    B16:
+        if (x19 == 0) goto B20;
+        TailCall(Sekai.Live2D.Live2DVoice.SetLipSyncK);
 
     B11:
         // cmp w8, #1
@@ -520,14 +480,15 @@ class ScenarioModel
         if (ArmCondition.NE) goto B7;
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B14:
-        if (x19 == 0) goto B10;
+    B18:
+        if (x19 == 0) goto B20;
+        TailCall(Sekai.Live2D.Live2DVoice.SetLipSyncK);
 
-    B15:
-        return;
+    B20:
+        UnresolvedCall();
     }
 
     private void SetLipSyncPowKValue(Character2DModel character2D)
@@ -549,6 +510,7 @@ class ScenarioModel
 
     B8:
         if (x19 == 0) goto B11;
+        TailCall(Sekai.Live2D.Live2DVoice.SetLipSyncK);
 
     B10:
         return;

@@ -8,8 +8,83 @@ class UserProfileView
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
+    public UniTask DisposeMoviesAsync()
+    {
+        // Async MoveNext: 1160 bytes, 74 blocks, 29 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
+        // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
+        // Generated implementations: 2, 1172 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public void PlayMemorialAnimation()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
+        UnresolvedCall();
+        _ = UnityEngine.MonoBehaviour.destroyCancellationToken;
+        if (x20 == 0) goto B10;
+        if (w8 == 0) goto B11;
+        UnresolvedCall();
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        System.Threading.CancellationTokenSource.CreateLinkedTokenSource(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B10;
+        _ = System.Threading.CancellationTokenSource.Token;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        return;
+
+    B10:
+        UnresolvedCall();
+
+    B11:
+        UnresolvedCall();
+    }
+
+    private UniTask PlayMemorialAnimationInternalAsync(CancellationToken ct)
+    {
+        // Async MoveNext: 1152 bytes, 73 blocks, 29 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
+        // Generated implementations: 2, 1164 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     public void Release()
     {
+        Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
         if (x8 == 0) goto B7;
 
     B2:

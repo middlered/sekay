@@ -165,7 +165,7 @@ class ResourceAdapter
 
     public Nullable<Vector3> CalcItemTargetPosition(Vector3 stageCenterPosition, Vector3 startPosition, Vector3 forward)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B58;
+        if ((w8 & (1UL << 0)) != 0) goto B87;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -173,14 +173,23 @@ class ResourceAdapter
         UnresolvedCall();
         UnresolvedCall();
 
-    B58:
+    B87:
+        if (x0 == 0) goto B92;
+        _ = Core.Streaming.StreamingLiveTargetAreaSet.HasUsableArea;
+        if (w0 == 0) goto B92;
+        if (x0 == 0) goto B103;
+        Core.Streaming.StreamingLiveTargetAreaSet.TrySampleFacing(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B9;
+        goto B100;
+
+    B92:
         if ((w8 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
 
     B60:
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.NE) goto B67;
+        if (ArmCondition.NE) goto B58;
         if ((w9 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B65;
@@ -196,26 +205,26 @@ class ResourceAdapter
         UnresolvedCall();
         UnresolvedCall();
 
-    B67:
-        if ((w8 & (1UL << 0)) != 0) goto B69;
+    B58:
+        if ((w8 & (1UL << 0)) != 0) goto B93;
         UnresolvedCall();
 
-    B69:
+    B93:
         UnresolvedCall();
         // cmp w8, #1
         if (ArmCondition.NE) goto B35;
         if ((w9 & (1UL << 0)) != 0) goto B73;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B74;
-        goto B75;
+        goto B94;
 
     B73:
-        if ((w9 & (1UL << 0)) != 0) goto B75;
+        if ((w9 & (1UL << 0)) != 0) goto B94;
 
     B74:
         UnresolvedCall();
 
-    B75:
+    B94:
         UnresolvedCall();
         UnresolvedCall();
 
@@ -224,10 +233,10 @@ class ResourceAdapter
         UnresolvedCall();
 
     B36:
-        if (w8 != 0) goto B37;
+        if (w8 != 0) goto B95;
         UnresolvedCall();
 
-    B37:
+    B95:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
@@ -236,14 +245,16 @@ class ResourceAdapter
         UnresolvedCall();
         // fcmp s0, s1
         if (ArmCondition.LE) goto B39;
+
+    B9:
         goto B84;
 
     B39:
         // fcmp s0, s1
-        if (ArmCondition.GT) goto B76;
-        if ((w8 & (1UL << 0)) == 0) goto B55;
+        if (ArmCondition.GT) goto B97;
+        if ((w8 & (1UL << 0)) == 0) goto B102;
 
-    B41:
+    B96:
         if (w8 == 0) goto B34;
 
     B13:
@@ -251,11 +262,11 @@ class ResourceAdapter
         if (ArmCondition.LE) goto B44;
         goto B77;
 
-    B76:
-        // fcmp s9, #0.0
+    B97:
+        // fcmp s12, #0.0
         if (ArmCondition.NE) goto B52;
-        if ((w8 & (1UL << 0)) != 0) goto B41;
-        goto B55;
+        if ((w8 & (1UL << 0)) != 0) goto B96;
+        goto B102;
 
     B44:
         if ((w8 & (1UL << 0)) != 0) goto B20;
@@ -280,21 +291,23 @@ class ResourceAdapter
 
     B82:
         UnityEngine.Random.Range(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B47;
+        if ((w8 & (1UL << 0)) != 0) goto B98;
         UnresolvedCall();
 
-    B47:
+    B98:
         UnresolvedCall();
         // fcmp s2, s1
-        if (ArmCondition.HI) goto B51;
+        if (ArmCondition.HI) goto B99;
         UnresolvedCall();
         // fcmp s8, #0.0
         if (ArmCondition.LE) goto B50;
 
     B50:
 
-    B51:
+    B99:
         UnresolvedCall();
+
+    B100:
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B84:
@@ -311,7 +324,7 @@ class ResourceAdapter
     B27:
         // fcmp s0, s1
         if (ArmCondition.LE) goto B53;
-        goto B85;
+        goto B101;
 
     B53:
         if ((w8 & (1UL << 0)) != 0) goto B31;
@@ -319,27 +332,38 @@ class ResourceAdapter
 
     B31:
 
-    B85:
-        // fcmp s9, #0.0
+    B101:
+        // fcmp s12, #0.0
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
         UnityEngine.Quaternion.op_Multiply(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B41;
+        if ((w8 & (1UL << 0)) != 0) goto B96;
 
-    B55:
+    B102:
         UnresolvedCall();
         if (w8 != 0) goto B13;
 
     B34:
         UnresolvedCall();
         goto B13;
+
+    B103:
+        UnresolvedCall();
     }
 
     public Vector3 CalcItemTargetPositionOtherPlayer()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B19:
+    B23:
+        if (x0 == 0) goto B26;
+        Core.Streaming.StreamingLiveTargetAreaSet.TrySample(/* … */);
+        if (w0 == 0) goto B26;
+        return Result();
+
+    B26:
+        if (w8 == 0) goto B20;
         if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B3:
@@ -348,11 +372,6 @@ class ResourceAdapter
     B4:
         if (x8 != 0) goto B10;
         goto B18;
-
-    B6:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B19;
 
     B20:
         UnresolvedCall();
@@ -380,13 +399,14 @@ class ResourceAdapter
         CallIndirect(x8);
         if (x0 == 0) goto B18;
 
-    B16:
+    B27:
         _ = UnityEngine.Transform.position;
-        TailCall(Sekai.Core.Streaming.ResourceAdapter.CalcItemTargetPosition);
+        Core.Streaming.ResourceAdapter.CalcItemTargetPosition(/* … */);
+        return Result();
 
     B17:
         CallIndirect(x8);
-        if (x0 != 0) goto B16;
+        if (x0 != 0) goto B27;
 
     B18:
         UnresolvedCall();
@@ -441,14 +461,8 @@ class ResourceAdapter
 
     B19:
         if (x8 == 0) goto B25;
-        if (x19 == 0) goto B25;
-        if ((w8 & (1UL << 0)) != 0) goto B47;
-        UnresolvedCall();
-
-    B47:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
+        if (x0 == 0) goto B25;
+        TailCall(Sekai.Core.Streaming.StageManager.UnloadUnusedAssets);
 
     B25:
         UnresolvedCall();
@@ -737,6 +751,53 @@ class ResourceAdapter
 
     B16:
         return;
+
+    B17:
+        UnresolvedCall();
+    }
+
+    private Nullable<Vector3> ResolveItemSpawnPosition(MasterVirtualItem virtualItem, Vector3 landingPosition)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B17;
+        _ = MasterVirtualItem.EffectExpressionType;
+        // cmp w0, #1
+        if (ArmCondition.NE) goto B7;
+        if (x0 == 0) goto B15;
+        Core.Streaming.StreamingLiveTargetAreaSet.TrySample(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B15;
+        goto B10;
+
+    B7:
+        if (x0 == 0) goto B11;
+        Core.Streaming.StreamingLiveTargetAreaSet.TrySample(/* … */);
+        if (w0 == 0) goto B11;
+
+    B10:
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        goto B16;
+
+    B11:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        goto B16;
+
+    B15:
+
+    B16:
+        return Result();
 
     B17:
         UnresolvedCall();
@@ -1540,7 +1601,22 @@ class ResourceAdapter
     {
         if (x8 == 0) goto B3;
         if (x0 == 0) goto B3;
-        TailCall(Sekai.Core.Streaming.StageManager.UpdateStageLight);
+        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B3;
+        // fcmp s0, s1
+        // fcmp s0, #0.0
+        if (ArmCondition.LE) goto B11;
+        if (w8 == 0) goto B12;
+        return;
+
+    B11:
+        if ((w8 & (1UL << 0)) == 0) goto B13;
+
+    B12:
+        return;
+
+    B13:
+        TailCall(Sekai.Core.Streaming.StageManager.UnloadUnusedAssets);
 
     B3:
         UnresolvedCall();
@@ -1560,7 +1636,8 @@ class ResourceAdapter
     {
         Core.Streaming.ResourceAdapter.CalcItemTargetPositionOtherPlayer(/* … */);
         if (x8 == 0) goto B3;
-        if (x0 == 0) goto B3;
+        Core.Streaming.ResourceAdapter.ResolveItemSpawnPosition(/* … */);
+        if (x20 == 0) goto B3;
         TailCall(Sekai.Core.Streaming.PlayerActionManager.UseItem);
 
     B3:
@@ -1570,7 +1647,8 @@ class ResourceAdapter
     public void UsePlayerItem(MasterVirtualItem virtualItem, Vector3 source, Vector3 target)
     {
         if (x8 == 0) goto B3;
-        if (x0 == 0) goto B3;
+        Core.Streaming.ResourceAdapter.ResolveItemSpawnPosition(/* … */);
+        if (x20 == 0) goto B3;
         TailCall(Sekai.Core.Streaming.PlayerActionManager.UseItem);
 
     B3:
@@ -1593,14 +1671,15 @@ class ResourceAdapter
     B6:
         Core.Streaming.ResourceAdapter.CalcItemTargetPositionOtherPlayer(/* … */);
         if (x8 == 0) goto B13;
-        if (x0 == 0) goto B13;
+        Core.Streaming.ResourceAdapter.ResolveItemSpawnPosition(/* … */);
+        if (x21 == 0) goto B13;
         TailCall(Sekai.Core.Streaming.PlayerActionManager.UseItem);
 
     B15:
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B16:
+    B24:
         if ((w8 & (1UL << 0)) == 0) goto B5;
         goto B6;
 
@@ -1609,6 +1688,26 @@ class ResourceAdapter
     }
 
     public Nullable<int> get_CurrentMusicIndex()
+    {
+        return Result();
+    }
+
+    public StreamingLiveTargetAreaSet get_ItemFlashSpawnAreas()
+    {
+        return Result();
+    }
+
+    public StreamingLiveTargetAreaSet get_ItemLandingAreas()
+    {
+        return Result();
+    }
+
+    public StreamingLiveTargetAreaSet get_ItemSpawnAreas()
+    {
+        return Result();
+    }
+
+    public Nullable<Vector3> get_ItemSpawnOffsetOverride()
     {
         return Result();
     }
@@ -1626,6 +1725,26 @@ class ResourceAdapter
     public Nullable<int> get_LastMusicIndex()
     {
         return Result();
+    }
+
+    public void set_ItemFlashSpawnAreas(StreamingLiveTargetAreaSet value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_ItemLandingAreas(StreamingLiveTargetAreaSet value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_ItemSpawnAreas(StreamingLiveTargetAreaSet value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_ItemSpawnOffsetOverride(Nullable<Vector3> value)
+    {
+        return;
     }
 
     public void set_ItemTargetOverride(Nullable<Vector3> value)

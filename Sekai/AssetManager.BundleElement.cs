@@ -69,6 +69,11 @@ class AssetManager.BundleElement
         return Result();
     }
 
+    public bool get_IsAbortRequested()
+    {
+        return Result();
+    }
+
     public AssetManager.BundleElementLoadStatus get_LoadStatus()
     {
         return Result();
@@ -107,6 +112,11 @@ class AssetManager.BundleElement
     public void set_FileName(string value)
     {
         TailCall(Unresolved);
+    }
+
+    public void set_IsAbortRequested(bool value)
+    {
+        return;
     }
 
     public void set_LoadStatus(AssetManager.BundleElementLoadStatus value)

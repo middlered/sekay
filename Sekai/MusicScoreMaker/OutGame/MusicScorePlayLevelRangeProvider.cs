@@ -8,15 +8,10 @@ class MusicScorePlayLevelRangeProvider
         TailCall(System.Object..ctor);
     }
 
-    public ValueTuple<int, int> GetPlayLevelRange(MusicDifficulty difficulty)
+    private static MasterCustomMusicScoreDifficultyPlayLevel FindDifficultyEntry(MusicDifficulty difficulty)
     {
         // Generated implementations: 1, 368 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -27,37 +22,56 @@ class MusicScorePlayLevelRangeProvider
     B2:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x19 == 0) goto B27;
-        if (w20 == 0) goto B9;
+        if (x20 == 0) goto B12;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B12;
         MasterDataManager.GetMasterCustomMusicScoreDifficultyPlayLevels(/* … */);
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B11;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B11;
-        goto B12;
+        if ((w9 & (1UL << 0)) == 0) goto B9;
+        goto B10;
+
+    B8:
+        if ((w9 & (1UL << 0)) != 0) goto B10;
 
     B9:
-        MusicScoreMaker.OutGame.MusicScorePlayLevelRangeProvider.GetPlayLevelRangeForAll(/* … */);
-        return Result();
+        UnresolvedCall();
 
     B10:
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        UnresolvedCall();
+        UnresolvedCall();
 
     B11:
-        UnresolvedCall();
+        return Result();
 
     B12:
         UnresolvedCall();
-        UnresolvedCall();
-        if (x8 == 0) goto B14;
-        goto B22;
+    }
 
-    B14:
+    public ValueTuple<int, int> GetPlayLevelRange(MusicDifficulty difficulty)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B30;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B30:
+        if (w19 == 0) goto B32;
+        MusicScoreMaker.OutGame.MusicScorePlayLevelRangeProvider.FindDifficultyEntry(/* … */);
+        if (x0 == 0) goto B33;
+        goto B34;
+
+    B32:
+        MusicScoreMaker.OutGame.MusicScorePlayLevelRangeProvider.GetPlayLevelRangeForAll(/* … */);
+        return Result();
+
+    B33:
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x8 == 0) goto B23;
@@ -79,7 +93,7 @@ class MusicScorePlayLevelRangeProvider
     B21:
         CP.LogUtility.LogError(/* … */);
 
-    B22:
+    B34:
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         return Result();
 
@@ -95,9 +109,6 @@ class MusicScorePlayLevelRangeProvider
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B18;
         goto B19;
-
-    B27:
-        UnresolvedCall();
     }
 
     private ValueTuple<int, int> GetPlayLevelRangeForAll()
@@ -211,6 +222,21 @@ class MusicScorePlayLevelRangeProvider
 
     B34:
         UnresolvedCall();
+    }
+
+    public bool IsPlusAllowed(MusicDifficulty difficulty, int playLevel)
+    {
+        MusicScoreMaker.OutGame.MusicScorePlayLevelRangeProvider.FindDifficultyEntry(/* … */);
+        if (x0 == 0) goto B3;
+        // cmp w8, w19
+        if (ArmCondition.NE) goto B4;
+        return Result();
+
+    B3:
+        return Result();
+
+    B4:
+        return Result();
     }
 
 }

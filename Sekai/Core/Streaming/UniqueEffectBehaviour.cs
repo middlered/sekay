@@ -5,11 +5,17 @@ class UniqueEffectBehaviour
 {
     static UniqueEffectBehaviour()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
+        UnityEngine.Shader.PropertyToID(/* … */);
+        UnityEngine.Shader.PropertyToID(/* … */);
+        UnityEngine.Shader.PropertyToID(/* … */);
         UnityEngine.Shader.PropertyToID(/* … */);
         return Result();
     }
@@ -26,9 +32,6 @@ class UniqueEffectBehaviour
     private void ApplyMaterialProperties(float clipTime, float clipDuration, Nullable<AlphaFadeMode> fadeMode)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -76,7 +79,7 @@ class UniqueEffectBehaviour
 
     B19:
         Core.Streaming.UniqueEffectBehaviour.CalculateAlphaFromTime(/* … */);
-        if (x8 != 0) goto B25;
+        if (x8 != 0) goto B52;
         goto B49;
 
     B21:
@@ -94,8 +97,8 @@ class UniqueEffectBehaviour
         Core.Streaming.UniqueEffectBehaviour.CalculateAlphaFromTime(/* … */);
         if (x8 == 0) goto B49;
 
-    B25:
-        goto B28;
+    B52:
+        goto B53;
 
     B26:
         UnityEngine.Renderer.SetPropertyBlock(/* … */);
@@ -103,8 +106,8 @@ class UniqueEffectBehaviour
     B27:
         if (x8 == 0) goto B49;
 
-    B28:
-        // cmp x28, x9
+    B53:
+        // cmp x27, x9
         if (ArmCondition.GE) goto B16;
         if (w8 == 0) goto B32;
         UnityEngine.Object.op_Equality(/* … */);
@@ -118,12 +121,16 @@ class UniqueEffectBehaviour
 
     B33:
         if (x8 == 0) goto B49;
-        // cmp x28, x9
+        // cmp x27, x9
         if (ArmCondition.HS) goto B50;
         if (x0 == 0) goto B49;
         UnityEngine.Renderer.GetPropertyBlock(/* … */);
         if ((w22 & (1UL << 0)) != 0) goto B41;
-        if (x0 == 0) goto B49;
+        if (w8 != 0) goto B57;
+        UnresolvedCall();
+
+    B57:
+        if (x21 == 0) goto B49;
         UnityEngine.MaterialPropertyBlock.SetFloat(/* … */);
         if (x0 == 0) goto B49;
         UnityEngine.MaterialPropertyBlock.SetFloat(/* … */);
@@ -141,7 +148,7 @@ class UniqueEffectBehaviour
 
     B46:
         if (x8 == 0) goto B49;
-        // cmp x28, x9
+        // cmp x27, x9
         if (ArmCondition.HS) goto B50;
         if (x0 != 0) goto B26;
 

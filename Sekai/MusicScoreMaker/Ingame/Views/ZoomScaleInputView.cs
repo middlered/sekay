@@ -22,19 +22,57 @@ class ZoomScaleInputView
 
     private float ConvertDisplayValueToScale(int displayValue)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B19;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B27;
+        if (w8 == 0) goto B28;
 
-    B19:
-        if (w8 != 0) goto B20;
-        UnresolvedCall();
+    B23:
+        if ((w8 & (1UL << 0)) == 0) goto B29;
 
-    B20:
-        _ = MusicScoreMaker.Ingame.Utilities.MusicScoreMakerSettingsManager.ZoomTimelineScaleMin;
-        _ = MusicScoreMaker.Ingame.Utilities.MusicScoreMakerSettingsManager.ZoomTimelineScaleMax;
+    B24:
+        if (w8 == 0) goto B30;
+
+    B25:
+        if (x8 != 0) goto B31;
+        goto B16;
+
+    B27:
+        UnresolvedCall();
+        if (w8 != 0) goto B23;
+
+    B28:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B24;
+
+    B29:
+        UnresolvedCall();
+        if (w8 != 0) goto B25;
+
+    B30:
+        UnresolvedCall();
+        if (x8 == 0) goto B16;
+
+    B31:
+        if ((w8 & (1UL << 0)) == 0) goto B35;
+        if (w8 == 0) goto B36;
+
+    B33:
+        if (x8 == 0) goto B16;
+
+    B34:
         // fcmp s1, s0
         // fcmp s1, s8
         return Result();
+
+    B35:
+        UnresolvedCall();
+        if (w8 != 0) goto B33;
+
+    B36:
+        UnresolvedCall();
+        if (x8 != 0) goto B34;
+
+    B16:
+        UnresolvedCall();
     }
 
     private int ConvertScaleToDisplayValue(float scale)
@@ -260,22 +298,11 @@ class ZoomScaleInputView
     B2:
         System.Int32.TryParse(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-        if ((w8 & (1UL << 0)) != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
-        if (w8 != 0) goto B12;
-        UnresolvedCall();
-
-    B12:
-        _ = MusicScoreMaker.Ingame.Utilities.MusicScoreMakerSettingsManager.ZoomTimelineScaleMin;
-        _ = MusicScoreMaker.Ingame.Utilities.MusicScoreMakerSettingsManager.ZoomTimelineScaleMax;
+        MusicScoreMaker.Ingame.Views.ZoomScaleInputView.ConvertDisplayValueToScale(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<MusicScoreMaker.Ingame.Events.SetZoomTimelineScaleEvent>(/* … */);
         if (x20 == 0) goto B7;
-        // fcmp s0, s9
-        // fcmp s0, s8
         if (x19 == 0) goto B7;
         MusicScoreMaker.Ingame.Events.MusicScoreMakerEventDispatcher.Publish<object>(/* … */);
         return;
@@ -477,10 +504,10 @@ class ZoomScaleInputView
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w9 == 0) goto B43;
+        if (w9 == 0) goto B53;
 
     B2:
-        if (x0 != 0) goto B44;
+        if (x0 != 0) goto B54;
         goto B42;
 
     B4:
@@ -492,37 +519,70 @@ class ZoomScaleInputView
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (w9 != 0) goto B2;
 
-    B43:
+    B53:
         UnresolvedCall();
-        if (x21 == 0) goto B42;
+        if (x20 == 0) goto B42;
 
-    B44:
+    B54:
         MusicScoreMaker.Ingame.Events.MusicScoreMakerEventDispatcher.PublishFirst<object, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B46;
-        UnresolvedCall();
+        if (w8 == 0) goto B59;
+        if ((w8 & (1UL << 0)) == 0) goto B60;
 
-    B46:
-        _ = MusicScoreMaker.Ingame.Utilities.MusicScoreMakerSettingsManager.ZoomTimelineScaleMin;
-        _ = MusicScoreMaker.Ingame.Utilities.MusicScoreMakerSettingsManager.ZoomTimelineScaleMax;
-        if (w8 == 0) goto B48;
+    B56:
+        if (w8 == 0) goto B61;
+
+    B57:
+        if (x8 != 0) goto B62;
+        goto B42;
+
+    B59:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B56;
+
+    B60:
+        UnresolvedCall();
+        if (w8 != 0) goto B57;
+
+    B61:
+        UnresolvedCall();
+        if (x8 == 0) goto B42;
+
+    B62:
+        if ((w8 & (1UL << 0)) == 0) goto B66;
+        if (w8 == 0) goto B67;
+
+    B64:
+        if (x8 != 0) goto B68;
+        goto B42;
+
+    B66:
+        UnresolvedCall();
+        if (w8 != 0) goto B64;
+
+    B67:
+        UnresolvedCall();
+        if (x8 == 0) goto B42;
+
+    B68:
+        if (w9 == 0) goto B70;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B49;
+        if (w0 != 0) goto B71;
 
     B22:
         if (w9 == 0) goto B33;
 
     B23:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B51;
+        if (w0 != 0) goto B73;
         goto B41;
 
-    B48:
+    B70:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B22;
 
-    B49:
-        // fcmp s10, s9
+    B71:
+        // fcmp s8, s10
         if (ArmCondition.GT) goto B31;
         if (x0 == 0) goto B42;
         _ = UnityEngine.Behaviour.enabled;
@@ -532,7 +592,7 @@ class ZoomScaleInputView
 
     B31:
         if (x0 == 0) goto B42;
-        // fcmp s10, s9
+        // fcmp s8, s10
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (w9 != 0) goto B23;
 
@@ -541,8 +601,8 @@ class ZoomScaleInputView
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B41;
 
-    B51:
-        // fcmp s10, s8
+    B73:
+        // fcmp s8, s9
         if (ArmCondition.MI) goto B39;
         if (x0 == 0) goto B42;
         _ = UnityEngine.Behaviour.enabled;
@@ -552,7 +612,7 @@ class ZoomScaleInputView
 
     B39:
         if (x0 == 0) goto B42;
-        // fcmp s10, s8
+        // fcmp s8, s9
         UnityEngine.Behaviour.set_enabled(/* … */);
 
     B41:

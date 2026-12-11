@@ -166,7 +166,7 @@ class BootAssetUtility
         AssetBundleNames.GetMusicVideoDataBundleName(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B36;
-        AssetBundleManager.CheckNeedsDownload(/* … */);
+        AssetBundleManager.CheckNeedsDownloadWithDependencies(/* … */);
         if (w0 == 0) goto B14;
 
     B7:
@@ -382,25 +382,24 @@ class BootAssetUtility
         if (x0 == 0) goto B160;
         System.Array.Copy(/* … */);
         // cmp w8, #0x1a
-        if (ArmCondition.NE) goto B42;
+        if (ArmCondition.NE) goto B183;
         if (x8 == 0) goto B160;
         BootAssetUtility.CreateMembersMaxCharacter(/* … */);
         goto B117;
 
-    B42:
+    B183:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<BootAssetUtility.<>c__DisplayClass6_0>(/* … */);
         if (x25 == 0) goto B160;
-        _ = ApplicationLocalSettings.DefaultMusicType;
-        if (w8 != 0) goto B45;
+        if (w8 != 0) goto B186;
         UnresolvedCall();
 
-    B45:
+    B186:
         MusicUtility.TryGetMusicVideoCharactersFrom(/* … */);
         if (x8 == 0) goto B160;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B160;
+        if (x26 == 0) goto B160;
         UnresolvedCall();
         if (x0 == 0) goto B160;
         goto B168;
@@ -662,7 +661,7 @@ class BootAssetUtility
     private static void CreateMembersMaxCharacter(LiveCharacterModelData[] newMembers, LiveCharacterModelData[] deckMembers, List<CharacterInfo> originalCharacterInfos)
     {
         // Generated implementations: 7, 456 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B139;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -691,9 +690,9 @@ class BootAssetUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B139:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<BootAssetUtility.<>c__DisplayClass7_0>(/* … */);
         if (x22 == 0) goto B83;
         UnresolvedCall();
         if (w8 == 0) goto B101;
@@ -750,7 +749,7 @@ class BootAssetUtility
         // cmp w24, w8
         if (ArmCondition.GE) goto B131;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<BootAssetUtility.<>c__DisplayClass7_1>(/* … */);
         if (x8 == 0) goto B83;
         // cmp w24, w9
         if (ArmCondition.HS) goto B79;
@@ -858,7 +857,7 @@ class BootAssetUtility
 
     B63:
         // cmp w8, #1
-        if (ArmCondition.GE) goto B137;
+        if (ArmCondition.GE) goto B142;
         if (x20 == 0) goto B83;
         // cmp w8, #1
         if (ArmCondition.LT) goto B69;
@@ -878,7 +877,7 @@ class BootAssetUtility
         // cmp w8, #1
         if (ArmCondition.LT) goto B83;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<BootAssetUtility.<>c__DisplayClass7_1>(/* … */);
         if (x8 == 0) goto B83;
         if (w9 == 0) goto B79;
         if (x8 == 0) goto B83;
@@ -889,9 +888,9 @@ class BootAssetUtility
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
         UnresolvedCall();
 
-    B137:
+    B142:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<BootAssetUtility.<>c__DisplayClass7_1>(/* … */);
         if (x8 == 0) goto B83;
         if (w9 != 0) goto B80;
 
@@ -1204,7 +1203,7 @@ class BootAssetUtility
     public static HashSet<string> GetMusicVideoDownloadAssetBundleNameList(LiveBootDataBase liveBootData, bool isEpisodeMusicVideo = false)
     {
         // Generated implementations: 8, 1188 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B214;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1247,9 +1246,9 @@ class BootAssetUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B214:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<BootAssetUtility.<>c__DisplayClass5_0>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
         if (x22 == 0) goto B172;

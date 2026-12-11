@@ -43,6 +43,8 @@ class MenuSettingData
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -64,10 +66,12 @@ class MenuSettingData
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B5;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
@@ -97,7 +101,7 @@ class MenuSettingData
 
     public Dictionary<MenuSettingData.MenuTransitionType, MenuSettingData.Setting> Initialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B120;
+        if ((w8 & (1UL << 0)) != 0) goto B133;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -112,8 +116,8 @@ class MenuSettingData
         UnresolvedCall();
         UnresolvedCall();
 
-    B120:
-        if (w9 == 0) goto B126;
+    B133:
+        if (w8 == 0) goto B155;
         System.Type.GetTypeFromHandle(/* … */);
         if (w9 == 0) goto B127;
 
@@ -123,11 +127,11 @@ class MenuSettingData
 
     B7:
         System.Array.GetEnumerator(/* … */);
-        if (x0 == 0) goto B68;
+        if (x0 == 0) goto B160;
         goto B10;
 
     B9:
-        if (x22 == 0) goto B68;
+        if (x22 == 0) goto B160;
 
     B10:
         if (x9 == 0) goto B14;
@@ -145,8 +149,8 @@ class MenuSettingData
 
     B16:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B57;
-        if (x22 == 0) goto B70;
+        if ((w0 & (1UL << 0)) == 0) goto B154;
+        if (x22 == 0) goto B68;
         if (x9 == 0) goto B22;
 
     B20:
@@ -162,15 +166,15 @@ class MenuSettingData
 
     B24:
         CallIndirect(x8);
-        if (x0 == 0) goto B71;
+        if (x0 == 0) goto B69;
         // cmp x8, x9
-        if (ArmCondition.NE) goto B69;
+        if (ArmCondition.NE) goto B70;
         UnresolvedCall();
         if (w20 == 0) goto B9;
         // cmp w20, #4
         if (ArmCondition.LE) goto B33;
         // cmp w20, #8
-        if (ArmCondition.LS) goto B46;
+        if (ArmCondition.LS) goto B136;
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
@@ -183,9 +187,9 @@ class MenuSettingData
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        if (x22 == 0) goto B81;
+        if (x22 == 0) goto B83;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B37;
+        goto B139;
 
     B33:
         UnresolvedCall();
@@ -200,34 +204,17 @@ class MenuSettingData
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        if (x22 == 0) goto B80;
+        if (x22 == 0) goto B79;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        goto B139;
 
-    B37:
-        if (x0 == 0) goto B73;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B74;
-        if (x0 == 0) goto B75;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B76;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B72;
+    B136:
         UnresolvedCall();
-        if (x0 == 0) goto B78;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B79;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B77;
-        UnresolvedCall();
-        goto B9;
-
-    B46:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B48;
+        if ((w8 & (1UL << 0)) != 0) goto B138;
         UnresolvedCall();
         UnresolvedCall();
 
-    B48:
+    B138:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
@@ -236,28 +223,71 @@ class MenuSettingData
         UnresolvedCall();
         if (x22 == 0) goto B82;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+
+    B139:
         // cmp w20, #5
+        if (ArmCondition.EQ) goto B144;
+        // cmp w20, #0x11
         if (ArmCondition.NE) goto B37;
         ImprovedLinq.Last<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B123;
+        if ((w9 & (1UL << 0)) != 0) goto B147;
         UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B54;
+        if ((w9 & (1UL << 0)) == 0) goto B148;
+        goto B149;
+
+    B144:
+        ImprovedLinq.Last<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if ((w9 & (1UL << 0)) != 0) goto B151;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B152;
         goto B55;
 
-    B123:
+    B147:
+        if ((w9 & (1UL << 0)) != 0) goto B149;
+
+    B148:
+        UnresolvedCall();
+
+    B149:
+        UnresolvedCall();
+        UnresolvedCall();
+        HomeMemberIllustConstants.HasNewMemorialIllust(/* … */);
+        if (x22 != 0) goto B153;
+        goto B81;
+
+    B151:
         if ((w9 & (1UL << 0)) != 0) goto B55;
 
-    B54:
+    B152:
         UnresolvedCall();
 
     B55:
         UnresolvedCall();
         UnresolvedCall();
         NewsUtility.ExistUnreads(/* … */);
-        if (x22 == 0) goto B83;
-        goto B37;
+        if (x22 == 0) goto B80;
 
-    B57:
+    B153:
+
+    B37:
+        if (x0 == 0) goto B73;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B71;
+        if (x0 == 0) goto B72;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B74;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x22 == 0) goto B77;
+        UnresolvedCall();
+        if (x0 == 0) goto B75;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B76;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x22 == 0) goto B78;
+        UnresolvedCall();
+        goto B9;
+
+    B154:
 
     B58:
         UnresolvedCall();
@@ -273,7 +303,7 @@ class MenuSettingData
         UnresolvedCall();
         goto B129;
 
-    B126:
+    B155:
         UnresolvedCall();
         System.Type.GetTypeFromHandle(/* … */);
         if (w9 != 0) goto B122;
@@ -293,7 +323,18 @@ class MenuSettingData
 
     B66:
         if (x20 != 0) goto B86;
+        // cmp w22, #9
+        if (ArmCondition.EQ) goto B158;
+        if (w22 != 0) goto B159;
+
+    B158:
+
+    B159:
         return Result();
+
+    B160:
+        UnresolvedCall();
+        goto B84;
 
     B68:
         UnresolvedCall();
@@ -362,6 +403,10 @@ class MenuSettingData
 
     B86:
         UnresolvedCall();
+        goto B130;
+        goto B130;
+        goto B130;
+        goto B130;
         goto B130;
         goto B130;
         goto B130;

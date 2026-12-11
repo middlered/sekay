@@ -285,12 +285,12 @@ class HomeUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B26;
         UserDataManager.GetUserMusicVocals(/* … */);
-        if (w9 == 0) goto B24;
+        if (w9 == 0) goto B29;
         MusicUtility.IsOwnedMusicVocal(/* … */);
         if (w0 == 0) goto B13;
         goto B25;
 
-    B24:
+    B29:
         UnresolvedCall();
         MusicUtility.IsOwnedMusicVocal(/* … */);
         if (w0 == 0) goto B13;
@@ -416,13 +416,13 @@ class HomeUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;
         UserDataManager.GetUserMusicVocals(/* … */);
-        if (w9 == 0) goto B8;
+        if (w9 == 0) goto B11;
         TailCall(Sekai.MusicUtility.IsOwnedMusicVocal);
 
     B7:
         return Result();
 
-    B8:
+    B11:
         UnresolvedCall();
         TailCall(Sekai.MusicUtility.IsOwnedMusicVocal);
 

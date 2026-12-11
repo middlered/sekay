@@ -143,15 +143,15 @@ class MultiThumbnailView
 
     public void Setup(MultiLivePartyMember member)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
-        if (w8 != 0) goto B8;
+    B9:
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B8:
+    B10:
         ColorUtility.GetMultiLiveThumbnailPlayerColor(/* … */);
         System.String.op_Equality(/* … */);
         Core.Live.MultiThumbnailView.Setup(/* … */);

@@ -12,6 +12,9 @@ class HomeMissionNoti
     {
         if (x0 == 0) goto B4;
         UnityEngine.Behaviour.set_enabled(/* … */);
+        if (x8 == 0) goto B4;
+        if (x0 == 0) goto B4;
+        CallIndirect(x9);
         if (x0 == 0) goto B4;
         CallIndirect(x9);
         if (x0 == 0) goto B4;
@@ -25,6 +28,9 @@ class HomeMissionNoti
     {
         if (x0 == 0) goto B4;
         UnityEngine.Behaviour.set_enabled(/* … */);
+        if (x8 == 0) goto B4;
+        if (x0 == 0) goto B4;
+        CallIndirect(x9);
         if (x0 == 0) goto B4;
         CallIndirect(x9);
         if (x0 == 0) goto B4;
@@ -43,10 +49,26 @@ class HomeMissionNoti
     {
         if (x1 == 0) goto B3;
         if (x0 == 0) goto B3;
-        // cmp w8, #0
-        TailCall(UnityEngine.Behaviour.set_enabled);
+        // cmp w20, #0
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        if (x8 == 0) goto B3;
+        if (x0 == 0) goto B3;
+        // cmp w20, #0
+        TailJumpIndirect(x3);
 
     B3:
+        UnresolvedCall();
+    }
+
+    private void SetButtonEnabled(bool isEnabled)
+    {
+        if (x0 == 0) goto B4;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        if (x8 == 0) goto B4;
+        if (x0 == 0) goto B4;
+        TailJumpIndirect(x3);
+
+    B4:
         UnresolvedCall();
     }
 
@@ -78,6 +100,9 @@ class HomeMissionNoti
         DG.Tweening.ShortcutExtensions.DOKill(/* … */);
         if (x0 == 0) goto B10;
         UnityEngine.Behaviour.set_enabled(/* … */);
+        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B10;
+        CallIndirect(x9);
         if (x0 == 0) goto B10;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B10;
@@ -103,6 +128,9 @@ class HomeMissionNoti
     B2:
         if (x0 == 0) goto B11;
         UnityEngine.Behaviour.set_enabled(/* … */);
+        if (x8 == 0) goto B11;
+        if (x0 == 0) goto B11;
+        CallIndirect(x9);
         if (x0 == 0) goto B11;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B11;

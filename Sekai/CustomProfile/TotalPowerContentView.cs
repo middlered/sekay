@@ -5,7 +5,7 @@ class TotalPowerContentView
 {
     public TotalPowerContentView()
     {
-        TailCall(Sekai.CustomProfile.ProfileContentViewBase..ctor);
+        TailCall(Sekai.CustomProfile.GeneralContentViewBase..ctor);
     }
 
     private void Awake()

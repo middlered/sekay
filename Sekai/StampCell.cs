@@ -30,41 +30,29 @@ class StampCell
 
     B21:
         UnresolvedCall();
-        if (x8 == 0) goto B30;
+        if (x8 == 0) goto B41;
         if (x0 == 0) goto B18;
         _ = MasterStampModel.IsExist;
-        if (w0 == 0) goto B30;
+        if (w0 == 0) goto B41;
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B18;
         _ = MasterStampModel.AssetBundleName;
-        if (w8 == 0) goto B33;
-        if ((w8 & (1UL << 0)) == 0) goto B34;
+        if (w9 != 0) goto B39;
+        UnresolvedCall();
 
-    B28:
-        System.String.Format(/* … */);
-        if (x8 != 0) goto B10;
-        goto B18;
-
-    B30:
+    B39:
+        AssetBundleNames.GetStampBundleName(/* … */);
+        if (x8 == 0) goto B18;
+        if (x0 == 0) goto B18;
+        _ = MasterStampModel.AssetBundleName;
+        if (x21 == 0) goto B18;
+        UI.UITextureLoader.Load(/* … */);
         if (x0 == 0) goto B18;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B18;
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B33:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B28;
-
-    B34:
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        if (x8 == 0) goto B18;
-
-    B10:
-        if (x0 == 0) goto B18;
-        _ = MasterStampModel.AssetBundleName;
-        if (x21 == 0) goto B18;
-        UI.UITextureLoader.Load(/* … */);
+    B41:
         if (x0 == 0) goto B18;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B18;

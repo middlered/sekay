@@ -5,13 +5,13 @@ class AuthoringToolInformationMessage
 {
     public AuthoringToolInformationMessage()
     {
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Streaming.AuthoringToolMessageBase>(/* … */);
         return Result();
     }
 
     public AuthoringToolInformationMessage(int r, int g, int b, int a)
     {
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Streaming.AuthoringToolMessageBase>(/* … */);
         return Result();
     }
 

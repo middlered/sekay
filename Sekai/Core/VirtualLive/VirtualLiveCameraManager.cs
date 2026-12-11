@@ -175,10 +175,10 @@ class VirtualLiveCameraManager
         UnresolvedCall();
         if (x0 == 0) goto B19;
         Core.Rendering.RenderCameraSettings.UpdateRenderQualityStreaming(/* … */);
-        if (w8 != 0) goto B41;
+        if (w8 != 0) goto B46;
         UnresolvedCall();
 
-    B41:
+    B46:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Core.VirtualLive.GyroCamera>(/* … */);
@@ -188,9 +188,8 @@ class VirtualLiveCameraManager
         if (x20 == 0) goto B19;
         if (x0 == 0) goto B19;
         Core.VirtualLive.GyroCamera.Set(/* … */);
+        if (x2 == 0) goto B19;
         if (x0 == 0) goto B19;
-        Core.VirtualLive.GyroCamera.GetCameraType(/* … */);
-        if (x22 == 0) goto B19;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         if (x0 == 0) goto B19;
         UnresolvedCall();
@@ -240,10 +239,10 @@ class VirtualLiveCameraManager
         UnresolvedCall();
         if (x0 == 0) goto B39;
         VirtualLive.Graphics.VirtualLivePostEffect.Setup(/* … */);
-        if (w8 != 0) goto B69;
+        if (w8 != 0) goto B75;
         UnresolvedCall();
 
-    B69:
+    B75:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Core.VirtualLive.GyroCamera>(/* … */);
@@ -291,21 +290,19 @@ class VirtualLiveCameraManager
         if (x0 == 0) goto B39;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if (w0 == 0) goto B31;
-        if (w8 != 0) goto B70;
+        if (w8 != 0) goto B76;
         UnresolvedCall();
 
-    B70:
-        if (x22 == 0) goto B39;
-        Core.VirtualLive.GyroCamera.InitVirtualMessageCamera(/* … */);
+    B76:
+        if (x23 == 0) goto B39;
 
     B31:
         if (x0 == 0) goto B39;
         UnresolvedCall();
         if (x0 == 0) goto B39;
         Core.VirtualLive.GyroCamera.Set(/* … */);
+        if (x2 == 0) goto B39;
         if (x0 == 0) goto B39;
-        Core.VirtualLive.GyroCamera.GetCameraType(/* … */);
-        if (x22 == 0) goto B39;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         if (x0 == 0) goto B39;
         UnresolvedCall();

@@ -197,81 +197,56 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
 
     private bool IsShowPrivateRoomContent()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B49;
-        if ((w8 & (1UL << 0)) == 0) goto B50;
+        if ((w8 & (1UL << 0)) != 0) goto B63;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B46:
+    B63:
+        _ = SuperVirtualLive.ScreenLayerSuperVirtualLiveLobbyHeader.IsPrivateRoom;
+        if (w0 == 0) goto B66;
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B55;
+        ScreenManager.GetCurrentUIScreenType(/* … */);
+        // cmp w0, #0xca
+        if (ArmCondition.NE) goto B67;
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B55;
+        ScreenManager.GetLayerComponent<object>(/* … */);
         if (w8 == 0) goto B15;
-
-    B47:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B51;
+        if ((w0 & (1UL << 0)) == 0) goto B16;
 
     B12:
 
-    B48:
+    B66:
         return Result();
 
-    B49:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B46;
-
-    B50:
-        UnresolvedCall();
-        if (w8 != 0) goto B47;
+    B67:
+        // cmn w8, #2
+        // cmp w0, #0x59
+        // ccmp w0, w9, #4, ne
+        // cmp w0, #0x5f
+        return Result();
 
     B15:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B12;
 
-    B51:
-        if (x8 == 0) goto B30;
-        if (x0 == 0) goto B48;
-        _ = SuperVirtualLive.RoomBase.MyPlayerIsPurePrivateRoomMember;
-        if (w0 == 0) goto B48;
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B30;
-        ScreenManager.GetCurrentUIScreenType(/* … */);
-        // cmp w0, #0xca
-        if (ArmCondition.NE) goto B57;
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B30;
-        ScreenManager.GetLayerComponent<object>(/* … */);
-        if (w8 != 0) goto B40;
-        UnresolvedCall();
-
-    B40:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B16;
-        return Result();
-
-    B57:
-        // cmp w0, #0x5f
-        if (ArmCondition.LE) goto B59;
-        // cmn w8, #2
-        return Result();
-
-    B59:
-        // cmp w0, #0x59
-        // ccmp w0, w8, #4, ne
-        return Result();
-
     B16:
-        if (x19 == 0) goto B30;
+        if (x19 == 0) goto B55;
         TailCall(Sekai.ScreenLayerCollectionGachaSpinAnimation.IsShowPrivateRoomContent);
 
-    B30:
+    B55:
         UnresolvedCall();
     }
 
@@ -573,7 +548,7 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
         if (x8 == 0) goto B39;
         if (x21 == 0) goto B39;
         if (x8 == 0) goto B39;
-        goto B49;
+        goto B51;
 
     B30:
         if (x8 == 0) goto B39;
@@ -582,7 +557,7 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
         if (x21 == 0) goto B39;
         if (x8 == 0) goto B39;
 
-    B49:
+    B51:
         SuperVirtualLive.RoomBase.GetPrivateRoomNumber(/* … */);
         if (x8 == 0) goto B39;
         if (x8 == 0) goto B39;
@@ -1182,9 +1157,7 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B29;
-
-    B26:
+        if ((w0 & (1UL << 0)) == 0) goto B39;
         goto B11;
 
     B27:
@@ -1194,44 +1167,18 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
     B28:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B26;
+        if ((w0 & (1UL << 0)) != 0) goto B11;
 
-    B29:
-        if (x20 == 0) goto B12;
+    B39:
+        if (x8 == 0) goto B12;
         if (x8 == 0) goto B11;
         if (x8 == 0) goto B12;
         // cmp w8, #3
-        if (ArmCondition.NE) goto B35;
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
-
-    B34:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B24;
-        goto B38;
+        if (ArmCondition.NE) goto B11;
+        _ = SuperVirtualLive.ScreenLayerSuperVirtualLiveLobbyHeader.IsPrivateRoom;
+        return Result();
 
     B11:
-        return Result();
-
-    B35:
-        return Result();
-
-    B4:
-        UnresolvedCall();
-        if (w8 != 0) goto B34;
-
-    B5:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B38;
-
-    B24:
-        if (x8 == 0) goto B12;
-        if (x0 == 0) goto B38;
-        _ = SuperVirtualLive.RoomBase.MyPlayerIsPurePrivateRoomMember;
-        return Result();
-
-    B38:
         return Result();
 
     B12:
@@ -1246,7 +1193,7 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
     B2:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-        goto B27;
+        goto B34;
 
     B4:
         UnresolvedCall();
@@ -1255,14 +1202,25 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B27;
+        if ((w0 & (1UL << 0)) != 0) goto B34;
 
     B6:
         if (x8 == 0) goto B14;
-        if (x0 == 0) goto B27;
-        TailCall(Sekai.SuperVirtualLive.RoomBase.get_MyPlayerIsPurePrivateRoomMember);
+        if (x19 == 0) goto B34;
+        _ = CP.Realtime.Room.MyPlayer;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B27:
+    B32:
+        if (x20 == 0) goto B34;
+        if (x0 == 0) goto B14;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w9, #1
+        // ccmp w8, #1, #0, eq
+        return Result();
+
+    B34:
         return Result();
 
     B14:

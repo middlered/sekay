@@ -10,7 +10,7 @@ class AreaExpUnitCell
 
     private IEnumerator AbsoluteExpCore(Action onFinished)
     {
-        // Generated implementations: 8, 2052 bytes total.
+        // Generated implementations: 8, 2048 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 

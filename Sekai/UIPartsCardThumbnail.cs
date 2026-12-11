@@ -13,36 +13,98 @@ class UIPartsCardThumbnail
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x22 == 0) goto B13;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B5:
-        if (x9 == 0) goto B7;
+    B15:
+        if (x8 == 0) goto B7;
 
     B7:
         if (w8 == 0) goto B10;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B11;
 
-    B9:
-        return;
+    B16:
+        if (x8 != 0) goto B22;
+        goto B19;
 
     B10:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B9;
+        if ((w0 & (1UL << 0)) != 0) goto B16;
 
     B11:
         if (x0 == 0) goto B13;
-        TailCall(UnityEngine.GameObject.SetActive);
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x8 != 0) goto B22;
+
+    B19:
+        if ((w8 & (1UL << 0)) == 0) goto B27;
+        if (w8 == 0) goto B28;
+
+    B21:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B29;
+
+    B22:
+        if (w9 == 0) goto B31;
+
+    B23:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B9;
+
+    B24:
+        _ = UnityEngine.Component.transform;
+        if (w8 == 0) goto B32;
+        if (x19 != 0) goto B33;
+        goto B34;
+
+    B27:
+        UnresolvedCall();
+        if (w8 != 0) goto B21;
+
+    B28:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B22;
+
+    B29:
+        if (x0 == 0) goto B13;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (w9 != 0) goto B23;
+
+    B31:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B24;
+
+    B9:
+        return;
+
+    B32:
+        UnresolvedCall();
+        if (x19 == 0) goto B34;
+
+    B33:
+        // cmp x8, x1
+        if (ArmCondition.NE) goto B35;
+
+    B34:
+        TailCall(Sekai.UI.CustomUIParticle.SetCullingRectInChildren);
 
     B13:
+        UnresolvedCall();
+
+    B35:
         UnresolvedCall();
     }
 
@@ -126,6 +188,52 @@ class UIPartsCardThumbnail
         goto B14;
 
     B21:
+        UnresolvedCall();
+    }
+
+    private void RefreshMemorialEffectScale()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B14;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B14;
+
+    B6:
+        if (x0 == 0) goto B15;
+        _ = UnityEngine.GameObject.activeSelf;
+        if (w0 == 0) goto B14;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B15;
+        // cmp x8, x1
+        if (ArmCondition.NE) goto B16;
+        _ = UnityEngine.RectTransform.rect;
+        // fcmp s8, #0.0
+        if (ArmCondition.LS) goto B14;
+        if (x0 == 0) goto B15;
+        _ = UnityEngine.GameObject.transform;
+        if (x0 == 0) goto B15;
+        TailCall(UnityEngine.Transform.set_localScale);
+
+    B14:
+        return;
+
+    B15:
+        UnresolvedCall();
+
+    B16:
         UnresolvedCall();
     }
 
@@ -233,6 +341,38 @@ class UIPartsCardThumbnail
         UnresolvedCall();
     }
 
+    public void SetMemorialEffect(bool isMemorial)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B9;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B9;
+
+    B6:
+        if (x0 == 0) goto B10;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (w20 == 0) goto B9;
+        TailCall(Sekai.UIPartsCardThumbnail.RefreshMemorialEffectScale);
+
+    B9:
+        return;
+
+    B10:
+        UnresolvedCall();
+    }
+
     public void SetReferenceTween(UIPartsMasterLevel master)
     {
         if (x8 == 0) goto B3;
@@ -291,6 +431,28 @@ class UIPartsCardThumbnail
         if (x19 == 0) goto B23;
         // cmp w0, #0
         CallIndirect(x9);
+        if ((w8 & (1UL << 0)) == 0) goto B30;
+        if (w8 == 0) goto B31;
+
+    B28:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B32;
+        goto B34;
+
+    B30:
+        UnresolvedCall();
+        if (w8 != 0) goto B28;
+
+    B31:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B34;
+
+    B32:
+        if (x0 == 0) goto B23;
+        UnityEngine.GameObject.SetActive(/* … */);
+
+    B34:
         if (x0 == 0) goto B23;
         UIPartsCardInfoView.SetActiveParamText(/* … */);
         if (x0 == 0) goto B23;
@@ -307,11 +469,11 @@ class UIPartsCardThumbnail
     B12:
         if (x21 == 0) goto B23;
         UnityEngine.Transform.set_localPosition(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
-    B15:
-        if (x9 == 0) goto B17;
+    B35:
+        if (x8 == 0) goto B17;
 
     B17:
         if (w8 == 0) goto B20;
@@ -402,6 +564,7 @@ class UIPartsCardThumbnail
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -419,11 +582,24 @@ class UIPartsCardThumbnail
         System.String.Concat(/* … */);
         CallIndirect(x9);
         UIPartsCardThumbnail.SetupParamaters(/* … */);
-        if (x19 == 0) goto B21;
+        if (x22 == 0) goto B21;
         if (x8 == 0) goto B21;
         if (x8 == 0) goto B21;
         if (x0 == 0) goto B21;
-        TailCall(Sekai.UIPartsCardInfoView.RefreshRarity);
+        UIPartsCardInfoView.RefreshRarity(/* … */);
+        System.String.op_Equality(/* … */);
+        if (w0 == 0) goto B32;
+        if (x0 == 0) goto B21;
+        _ = CardViewDataBase.IsMemorialized;
+        if (w0 == 0) goto B32;
+        if (x0 == 0) goto B21;
+        _ = CardViewDataBase.ShouldPlayMemorialAnimation;
+        goto B33;
+
+    B32:
+
+    B33:
+        TailCall(Sekai.UIPartsCardThumbnail.SetMemorialEffect);
 
     B13:
         UnresolvedCall();
@@ -572,6 +748,22 @@ class UIPartsCardThumbnail
         TailCall(Sekai.UIPartsMasterLevel.SetupTween);
 
     B3:
+        UnresolvedCall();
+    }
+
+    protected bool ShouldShowMemorialEffect(bool isAfterTrainingIllust)
+    {
+        if (w1 == 0) goto B5;
+        if (x0 == 0) goto B6;
+        _ = CardViewDataBase.IsMemorialized;
+        if (w0 == 0) goto B5;
+        if (x0 == 0) goto B6;
+        TailCall(Sekai.CardViewDataBase.get_ShouldPlayMemorialAnimation);
+
+    B5:
+        return Result();
+
+    B6:
         UnresolvedCall();
     }
 

@@ -8,6 +8,11 @@ class ChallengeLiveFinalConfirmDeckView
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
+    public void EnableLeaderMemorialAnimation()
+    {
+        return;
+    }
+
     public void OnClickLockedCharacterThumbnail(int index)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -134,6 +139,11 @@ class ChallengeLiveFinalConfirmDeckView
         UnresolvedCall();
     }
 
+    private void OnDestroy()
+    {
+        TailCall(Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose);
+    }
+
     public void Setup(ChallengeLiveFinalConfirmDeckView.DeckData deckData, TotalPowerDataModel totalPowerData)
     {
         // Generated implementations: 8, 652 bytes total.
@@ -184,18 +194,20 @@ class ChallengeLiveFinalConfirmDeckView
         CallConstructor<System.Object>(/* … */);
         if (x24 == 0) goto B206;
         UnresolvedCall();
+        if (x0 == 0) goto B458;
+        DeckCardView.DeactivateInternalMoviePlayer(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         EventUtility.CreateCurrentEventTotalPowerDataModel(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B458;
-        if (x8 == 0) goto B207;
+        if (x0 == 0) goto B207;
+        if (x8 == 0) goto B208;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B470;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B212;
-        if (x8 == 0) goto B213;
+        if (x0 == 0) goto B213;
+        if (x8 == 0) goto B214;
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         System.Array.FindAll<__Il2CppFullySharedGenericType>(/* … */);
@@ -204,9 +216,9 @@ class ChallengeLiveFinalConfirmDeckView
 
     B470:
         CardDeckCutOutViewDataBase.CreateEmptyCardData(/* … */);
-        if (x0 == 0) goto B210;
-        CallIndirect(x9);
         if (x0 == 0) goto B211;
+        CallIndirect(x9);
+        if (x0 == 0) goto B212;
         DeckCardViewBase.set_VisibleLock(/* … */);
         if (x8 == 0) goto B453;
         goto B473;
@@ -259,10 +271,11 @@ class ChallengeLiveFinalConfirmDeckView
 
     B389:
         TotalPowerDataModel.UpdateTotalPower(/* … */);
-        if (x0 == 0) goto B208;
+        if (x0 == 0) goto B209;
         TotalPowerDataModel.CreateTotalPowerViewData(/* … */);
-        if (x19 == 0) goto B209;
+        if (x20 == 0) goto B210;
         DeckTotalPowerView.Setup(/* … */);
+        ChallengeLiveFinalConfirmDeckView.UpdateLeaderMemorialAnimation(/* … */);
 
     B155:
         return;
@@ -289,10 +302,10 @@ class ChallengeLiveFinalConfirmDeckView
 
     B484:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B214;
+        if (x0 == 0) goto B215;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
         ChallengeLiveFinalConfirmDeckView.DeckData.ToDeckViewData(/* … */);
-        if (x0 == 0) goto B215;
+        if (x0 == 0) goto B216;
         DeckView.DeckData.IsEmptyDeck(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B406;
         if (w8 != 0) goto B53;
@@ -325,7 +338,7 @@ class ChallengeLiveFinalConfirmDeckView
 
     B57:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B219;
+        if (x8 == 0) goto B220;
         System.Linq.Enumerable.Take<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x23 == 0) goto B67;
@@ -360,10 +373,10 @@ class ChallengeLiveFinalConfirmDeckView
 
     B71:
         // cmp w8, #0
-        if (ArmCondition.GT) goto B226;
+        if (ArmCondition.GT) goto B520;
 
     B72:
-        if (w8 == 0) goto B216;
+        if (w8 == 0) goto B217;
         if ((w8 & (1UL << 0)) != 0) goto B488;
         UnresolvedCall();
 
@@ -372,25 +385,25 @@ class ChallengeLiveFinalConfirmDeckView
         if ((w8 & (1UL << 0)) == 0) goto B491;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x8 == 0) goto B221;
-        if (w9 == 0) goto B222;
+        if (x8 == 0) goto B222;
+        if (w9 == 0) goto B223;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x24 == 0) goto B223;
+        if (x24 == 0) goto B224;
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
-        if (x1 == 0) goto B224;
-        if (x0 == 0) goto B225;
+        if (x1 == 0) goto B225;
+        if (x0 == 0) goto B226;
         CallIndirect(x9);
         goto B84;
 
     B491:
         CardDeckCutOutViewDataBase.CreateEmptyCardData(/* … */);
-        if (x0 == 0) goto B220;
+        if (x0 == 0) goto B221;
         CallIndirect(x9);
 
     B84:
-        if (x0 == 0) goto B217;
+        if (x0 == 0) goto B218;
         DeckCardViewBase.set_VisibleLock(/* … */);
         if (x8 == 0) goto B170;
         goto B494;
@@ -519,7 +532,7 @@ class ChallengeLiveFinalConfirmDeckView
     B141:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B218;
+        if (x0 == 0) goto B219;
         // cmp w8, #1
         if (ArmCondition.LT) goto B449;
         goto B444;
@@ -840,6 +853,11 @@ class ChallengeLiveFinalConfirmDeckView
     B226:
         UnresolvedCall();
         goto B366;
+
+    B520:
+        UnresolvedCall();
+        goto B366;
+        goto B360;
         goto B360;
         goto B360;
         goto B360;
@@ -1004,6 +1022,103 @@ class ChallengeLiveFinalConfirmDeckView
     B367:
         UnresolvedCall();
         UnresolvedCall();
+    }
+
+    public UniTask StopLeaderMemorialAnimationAsync()
+    {
+        // Async MoveNext: 1524 bytes, 114 blocks, 45 conditional branches.
+        // Async call: Sekai.ChallengeLiveFinalConfirmDeckView.UpdateLeaderMemorialAnimation x1
+        // Async call: Sekai.DeckCardView.DetachMoviePlayer x1
+        // Async call: Sekai.DeckCardView.RestoreCoverImage x1
+        // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
+        // Async call: Sekai.ImageCoverMoviePlayerContainer.ReturnAll x1
+        // Async call: UnityEngine.Object.op_Inequality x2
+        // Generated implementations: 2, 1536 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public void UpdateLeaderMemorialAnimation()
+    {
+        // Generated implementations: 1, 192 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 == 0) goto B7;
+        if (x21 != 0) goto B11;
+        goto B8;
+
+    B7:
+        UnresolvedCall();
+        if (x21 != 0) goto B11;
+
+    B8:
+        if (w9 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B11:
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        return;
+    }
+
+    private UniTask UpdateLeaderMemorialAnimationAsync()
+    {
+        // Async MoveNext: 2680 bytes, 194 blocks, 67 conditional branches.
+        // Async call: CP.LogUtility.LogError x2
+        // Async call: CP.LogUtility.LogException x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
+        // Async call: Sekai.DeckCardView.PlayMemorialMovie x1
+        // Async call: Sekai.DeckCardView.RestoreCoverImage x3
+        // Async call: Sekai.DeckCardView.get_MoviePlayerKey x4
+        // Async call: Sekai.DeckCardView.get_NeedsMoviePlayback x2
+        // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
+        // Async call: Sekai.ImageCoverMoviePlayerContainer.RentCoverPlayer x1
+        // Async call: Sekai.ImageCoverMoviePlayerContainer.ReturnInactive x1
+        // Async call: Sekai.ImageCoverMoviePlayerContainer.Setup x1
+        // Async call: Sekai.ImageCoverMoviePlayerContainer.WaitForPendingDisposesAsync x1
+        // Async call: System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add x1
+        // Async call: System.String.Concat x1
+        // Async call: System.String.op_Equality x1
+        // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
+        // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
+        // Async call: System.Threading.CancellationTokenSource.get_Token x1
+        // Async call: UnityEngine.MonoBehaviour.get_destroyCancellationToken x1
+        // Async call: UnityEngine.Object.op_Equality x3
+        // Async call: UnityEngine.Object.op_Inequality x1
+        // Generated implementations: 2, 2692 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
     }
 
 }

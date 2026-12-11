@@ -5,12 +5,37 @@ class MatchingRoom
 {
     public MatchingRoom()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B10:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         TailCall(Sekai.CheerfulCarnival.CarnivalRoomBase..ctor);
+    }
+
+    private static void AddLeftCount(Dictionary<string, int> counts, string userId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B4;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        return;
+
+    B4:
+        UnresolvedCall();
     }
 
     private void AddMatchmakeCondition()
@@ -623,6 +648,33 @@ class MatchingRoom
         UnresolvedCall();
         UnresolvedCall();
         TailCall(Unresolved);
+    }
+
+    private static bool ConsumeLeftCount(Dictionary<string, int> counts, string userId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B9;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w0 == 0) goto B8;
+        if (ArmCondition.LE) goto B6;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        goto B7;
+
+    B6:
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);
+
+    B7:
+
+    B8:
+        return Result();
+
+    B9:
+        UnresolvedCall();
     }
 
     private IEnumerator CountDownMoveTimeout()
@@ -2369,12 +2421,22 @@ class MatchingRoom
 
     protected void OnAPIErrorExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B39;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
 
-    B39:
-        _ = CheerfulCarnival.MatchingController.Exists;
-        if (w0 == 0) goto B42;
+    B44:
+        if ((w8 & (1UL << 0)) != 0) goto B46;
+        UnresolvedCall();
+
+    B46:
+        if ((w8 & (1UL << 0)) == 0) goto B51;
+        if (w8 == 0) goto B52;
+
+    B48:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B53;
+
+    B49:
         if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
@@ -2382,7 +2444,16 @@ class MatchingRoom
         if (x0 == 0) goto B14;
         TailCall(Sekai.CheerfulCarnival.MultiplayControllerBase<object>.InvokeDisconnectError);
 
-    B42:
+    B51:
+        UnresolvedCall();
+        if (w8 != 0) goto B48;
+
+    B52:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B49;
+
+    B53:
         return;
 
     B14:
@@ -2831,6 +2902,102 @@ class MatchingRoom
         UnresolvedCall();
     }
 
+    private void OnLeaveRoomAnnounce(byte[] payload)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B27;
+        CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
+        System.String.op_Equality(/* … */);
+        System.String.op_Equality(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B32;
+        if (x24 == 0) goto B6;
+        UnresolvedCall();
+        if (x0 == 0) goto B31;
+
+    B6:
+        if (w8 == 0) goto B30;
+        UnresolvedCall();
+        if (x20 == 0) goto B9;
+        UnresolvedCall();
+        if (x0 == 0) goto B31;
+
+    B9:
+        // tst w8, #0xfffffffe
+        if (ArmCondition.EQ) goto B30;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B12;
+        UnresolvedCall();
+        if (x0 == 0) goto B31;
+
+    B12:
+        // cmp w8, #2
+        if (ArmCondition.LS) goto B30;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B15;
+        UnresolvedCall();
+        if (x0 == 0) goto B31;
+
+    B15:
+        // tst w8, #0xfffffffc
+        if (ArmCondition.EQ) goto B30;
+        UnresolvedCall();
+        if (w8 != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        CP.LogUtility.WriteLog(/* … */);
+        if ((w21 & (1UL << 0)) != 0) goto B27;
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B27;
+        CheerfulCarnival.MatchingRoom.ResetAnnouncedLeftStateIfRoomChanged(/* … */);
+        CheerfulCarnival.MatchingRoom.ConsumeLeftCount(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B27;
+        if (x0 == 0) goto B32;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B25:
+        if (x21 == 0) goto B32;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        CP.Realtime.Room.RemoveLeftMember(/* … */);
+
+    B27:
+        return;
+
+    B28:
+        _ = UnityEngine.Time.realtimeSinceStartup;
+        if (x19 == 0) goto B32;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        return;
+
+    B30:
+        UnresolvedCall();
+
+    B31:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B32:
+        UnresolvedCall();
+    }
+
     protected override void OnMatchingMoveOrScaleUp(bool isMoved)
     {
         return;
@@ -2901,6 +3068,107 @@ class MatchingRoom
         return;
 
     B26:
+        UnresolvedCall();
+    }
+
+    protected override void OnMemberLeaveInernal(byte[] msg)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B13;
+        // cmp w8, #0x34
+        if (ArmCondition.LE) goto B14;
+        _ = System.Text.Encoding.UTF8;
+        if (x0 == 0) goto B34;
+        CallIndirect(x9);
+        CheerfulCarnival.MatchingRoom.ResetAnnouncedLeftStateIfRoomChanged(/* … */);
+        CheerfulCarnival.MatchingRoom.ConsumeLeftCount(/* … */);
+        if (w0 == 0) goto B26;
+        UnresolvedCall();
+        if (x0 == 0) goto B34;
+        if (x21 == 0) goto B9;
+        UnresolvedCall();
+        if (x0 == 0) goto B36;
+
+    B9:
+        if (w8 == 0) goto B35;
+        UnresolvedCall();
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        TailCall(CP.LogUtility.WriteLog);
+
+    B13:
+        UnresolvedCall();
+        goto B15;
+
+    B14:
+        UnresolvedCall();
+
+    B15:
+        UnresolvedCall();
+        if (x21 == 0) goto B34;
+        if (x0 == 0) goto B18;
+        UnresolvedCall();
+        if (x0 == 0) goto B36;
+
+    B18:
+        if (w8 == 0) goto B35;
+        UnresolvedCall();
+        if (x0 == 0) goto B34;
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
+        UnresolvedCall();
+        if (x0 == 0) goto B22;
+        UnresolvedCall();
+        if (x0 == 0) goto B36;
+
+    B22:
+        // tst w8, #0xfffffffe
+        if (ArmCondition.EQ) goto B35;
+        UnresolvedCall();
+        if (w8 != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
+        CP.LogUtility.WriteLog(/* … */);
+        return;
+
+    B26:
+        if (x0 == 0) goto B34;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if (w0 == 0) goto B33;
+        System.String.op_Inequality(/* … */);
+        if (w0 == 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B31:
+        if (x22 == 0) goto B34;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+
+    B33:
+        CP.Realtime.Room.OnMemberLeaveInernal(/* … */);
+        return;
+
+    B34:
+        UnresolvedCall();
+
+    B35:
+        UnresolvedCall();
+
+    B36:
+        UnresolvedCall();
         UnresolvedCall();
     }
 
@@ -3093,23 +3361,23 @@ class MatchingRoom
 
     protected override void OnPush(uint ver, uint cmd, byte[] payload, bool reliable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B78;
+        if ((w8 & (1UL << 0)) != 0) goto B81;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B78:
+    B81:
         _ = UnityEngine.Time.realtimeSinceStartup;
-        MultiLive.MultiLiveRoomBase.OnPush(/* … */);
+        CheerfulCarnival.CarnivalRoomBase.OnPush(/* … */);
         // cmp w21, #0xfd2
         if (ArmCondition.HI) goto B6;
         // cmp w21, #0xfa1
+        if (ArmCondition.EQ) goto B103;
+        // cmp w21, #0xfa2
         if (ArmCondition.EQ) goto B22;
         // cmp w21, #0xfd2
         if (ArmCondition.EQ) goto B15;
-
-    B5:
-        return;
+        goto B104;
 
     B6:
         // cmp w21, #0xfd3
@@ -3117,66 +3385,137 @@ class MatchingRoom
         // cmp w21, #0xfe6
         if (ArmCondition.EQ) goto B15;
         // cmp w21, w8
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B104;
         CP.Realtime.Room.ExtractReceivedBuffers(/* … */);
         // cmp w0, #1
-        if (ArmCondition.LT) goto B5;
+        if (ArmCondition.LT) goto B104;
 
     B11:
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B37;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B40;
+        if (x8 == 0) goto B39;
         CheerfulCarnival.MatchingRoom.ReleaseCheerfulPrivateRoom(/* … */);
         // cmp w21, w22
         if (ArmCondition.NE) goto B11;
-        goto B5;
+        goto B104;
 
     B15:
         // cmp w8, #5
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B104;
         CP.Realtime.Room.ExtractReceivedBuffers(/* … */);
         // cmp w0, #1
-        if (ArmCondition.LT) goto B5;
+        if (ArmCondition.LT) goto B104;
 
     B18:
-        if (x0 == 0) goto B37;
+        if (x0 == 0) goto B40;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B38;
+        if (x8 == 0) goto B41;
         CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
         CP.Realtime.Room.ExecuteOnAnnounceMoveRoomHandler(/* … */);
         // cmp w21, w22
         if (ArmCondition.NE) goto B18;
-        goto B5;
+        goto B104;
 
     B22:
         CP.Realtime.Room.ExtractReceivedBuffers(/* … */);
         // cmp w0, #1
-        if (ArmCondition.LT) goto B5;
+        if (ArmCondition.LT) goto B104;
 
-    B24:
+    B85:
         if (x0 == 0) goto B35;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B36;
+        if (x27 == 0) goto B89;
+        CheerfulCarnival.MatchingRoom.OnLeaveRoomAnnounce(/* … */);
+        // cmp w21, w22
+        if (ArmCondition.NE) goto B85;
+        goto B104;
+
+    B89:
+        UnresolvedCall();
+        goto B70;
+        goto B91;
+
+    B91:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B130;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w0 == 0) goto B106;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B107;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B108;
+        CallIndirect(x9);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x27 == 0) goto B109;
+        UnresolvedCall();
+        if (x27 == 0) goto B98;
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        goto B99;
+
+    B98:
+        UnresolvedCall();
+
+    B99:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B101;
+        UnresolvedCall();
+
+    B101:
+        CP.LogUtility.LogError(/* … */);
+        // cmp w21, w22
+        if (ArmCondition.NE) goto B85;
+        goto B104;
+
+    B103:
+        CP.Realtime.Room.ExtractReceivedBuffers(/* … */);
+        // cmp w0, #1
+        if (ArmCondition.LT) goto B104;
+
+    B24:
+        if (x0 == 0) goto B36;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B38;
         CallIndirect(x9);
         // cmp w21, w22
         if (ArmCondition.NE) goto B24;
-        goto B5;
+        goto B104;
 
     B28:
         // cmp w8, #5
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B104;
         CP.Realtime.Room.ExtractReceivedBuffers(/* … */);
         // cmp w0, #1
-        if (ArmCondition.LT) goto B5;
+        if (ArmCondition.LT) goto B104;
 
     B31:
-        if (x0 == 0) goto B41;
+        if (x0 == 0) goto B42;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B42;
+        if (x8 == 0) goto B105;
         CallIndirect(x9);
         // cmp w21, w22
         if (ArmCondition.NE) goto B31;
-        goto B5;
+
+    B104:
+        return;
 
     B35:
         UnresolvedCall();
@@ -3209,29 +3548,74 @@ class MatchingRoom
     B42:
         UnresolvedCall();
         goto B70;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
-        goto B63;
 
-    B63:
-        // cmp w1, #1
+    B105:
+        UnresolvedCall();
+        goto B70;
+
+    B106:
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B70;
+
+    B107:
+        UnresolvedCall();
+        goto B70;
+
+    B108:
+        UnresolvedCall();
+        goto B70;
+
+    B109:
+        UnresolvedCall();
+        goto B70;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B125;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+
+    B125:
+        UnresolvedCall();
+        goto B130;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+        goto B129;
+
+    B129:
+
+    B130:
+        // cmp w8, #1
         if (ArmCondition.NE) goto B72;
         UnresolvedCall();
         UnresolvedCall();
@@ -3245,12 +3629,12 @@ class MatchingRoom
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B68;
+        if (w8 != 0) goto B131;
         UnresolvedCall();
 
-    B68:
+    B131:
         CP.LogUtility.LogError(/* … */);
-        return;
+        goto B104;
 
     B69:
         UnresolvedCall();
@@ -3872,6 +4256,27 @@ class MatchingRoom
     public void ReserveRoom()
     {
         TailCall(Sekai.CheerfulCarnival.MatchingRoom.Create);
+    }
+
+    private void ResetAnnouncedLeftStateIfRoomChanged()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B4;
+        return;
+
+    B4:
+        if (x0 == 0) goto B7;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
+        if (x0 == 0) goto B7;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
+        TailCall(Unresolved);
+
+    B7:
+        UnresolvedCall();
     }
 
     public void ResetVsTeamId()

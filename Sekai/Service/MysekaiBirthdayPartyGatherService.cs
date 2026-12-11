@@ -5,7 +5,7 @@ class MysekaiBirthdayPartyGatherService
 {
     public MysekaiBirthdayPartyGatherService()
     {
-        TailCall(System.Object..ctor);
+        TailCall(Sekai.Service.ServiceBase..ctor);
     }
 
     private UniTask<UserBirthdayPartyGatherResponse> ExecuteAPI(UserBirthdayPartyGatherRequest request, CancellationToken ct)

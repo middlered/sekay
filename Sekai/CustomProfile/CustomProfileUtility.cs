@@ -47,7 +47,7 @@ class CustomProfileUtility
 
     private static UniTask AddUserProfileBondsHonors(List<ValueTuple<ProfileContentViewBase, ObjectData>> buildContents, GetAnotherProfileResponse anotherProfileResponse, List<BondsHonorData> bondsHonors, bool ignoreHideContent, CancellationTokenSource cancelToken)
     {
-        // Async MoveNext: 2556 bytes, 189 blocks, 69 conditional branches.
+        // Async MoveNext: 2560 bytes, 189 blocks, 69 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.InstantiateHonorContent x1
@@ -62,7 +62,7 @@ class CustomProfileUtility
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x3
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 2568 bytes total.
+        // Generated implementations: 2, 2572 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -79,7 +79,7 @@ class CustomProfileUtility
 
     private static Task AddUserProfileHonors(List<ValueTuple<ProfileContentViewBase, ObjectData>> buildContents, GetAnotherProfileResponse anotherProfileResponse, ProfileCardData profileCardData, bool ignoreHideContent, CancellationTokenSource cancelToken)
     {
-        // Async MoveNext: 2508 bytes, 143 blocks, 55 conditional branches.
+        // Async MoveNext: 2512 bytes, 143 blocks, 55 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
@@ -95,7 +95,7 @@ class CustomProfileUtility
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 2652 bytes total.
+        // Generated implementations: 3, 2656 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -249,16 +249,33 @@ class CustomProfileUtility
         UnresolvedCall();
     }
 
+    private static GenerateCardMemberData BuildCardMemberData(UserCard userCard, CardData cardData, bool canPlayMemorialAnimation)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x21 == 0) goto B4;
+        UnresolvedCall();
+        CallConstructor<CustomProfile.GenerateCardMemberData>(/* … */);
+        return Result();
+
+    B4:
+        UnresolvedCall();
+    }
+
     public static UniTask<List<ValueTuple<ProfileContentViewBase, ObjectData>>> BuildCardObjectsAsync(GetAnotherProfileResponse profileData, ProfileCardData profileCardData, DynamicAtlasStudio atlasStudio, List<DynamicAtlasStudio.RendererInfo> refereceDynamicContents, Action<List<DynamicAtlasStudio.RendererInfo>> onCreatedDynamicContent, bool ignoreHideContent, CancellationTokenSource cancelToken, bool showCreatedDynamicContent = true)
     {
-        // Async MoveNext: 15668 bytes, 1129 blocks, 405 conditional branches.
+        // Async MoveNext: 15484 bytes, 1114 blocks, 399 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType> x1
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x6
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x7
+        // Async call: Sekai.CardMemorialUtility.CanShowOtherUserMemorialEffect x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.AddUserProfileBondsHonors x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.AddUserProfileHonors x2
+        // Async call: Sekai.CustomProfile.CustomProfileUtility.BuildCardMemberData x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.BuildIconItemContentViewInternal x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.BuildIconOtherContentViewInternal x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.BuildImageContentViewInternal x4
@@ -269,14 +286,12 @@ class CustomProfileUtility
         // Async call: Sekai.CustomProfile.CustomProfileUtility.GetAllOtherMasterData x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.GetAllStandMemberImageData x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.GetAllStoryBackgroundMasterData x1
-        // Async call: Sekai.CustomProfile.CustomProfileUtility.InstantiateCardMemberContent x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.InstantiateCollectionContent x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.InstantiateGeneralContent x1
+        // Async call: Sekai.CustomProfile.CustomProfileUtility.InstantiateOtherUserCardMemberContent x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.InstantiateShapeContent x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.InstantiateStampContent x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.InstantiateTextContent x1
-        // Async call: Sekai.CustomProfile.CustomProfileUtility.<>c__DisplayClass99_0..ctor x1
-        // Async call: Sekai.CustomProfile.GenerateCardMemberData..ctor x1
         // Async call: Sekai.CustomProfile.GenerateCollectionData..ctor x1
         // Async call: Sekai.CustomProfile.GenerateGeneralData..ctor x1
         // Async call: Sekai.CustomProfile.GenerateShapeData..ctor x1
@@ -292,21 +307,22 @@ class CustomProfileUtility
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Sort x1
-        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x25
+        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x23
         // Async call: System.Comparison<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
         // Async call: System.String.Format x2
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x9
         // Async call: System.Threading.CancellationTokenSource.get_Token x6
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x6
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.Object.Destroy x1
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B8:
         if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
@@ -325,7 +341,7 @@ class CustomProfileUtility
 
     public static UniTask<List<ValueTuple<ProfileContentViewBase, ObjectData>>> BuildCardObjectsAsync(GetUserProfileResponse profileData, ProfileCardData profileCardData, DynamicAtlasStudio atlasStudio, Action<List<DynamicAtlasStudio.RendererInfo>> onCreatedDynamicContent, bool ignoreHideContent, CancellationTokenSource cancelToken, bool showCreatedDynamicContent = true)
     {
-        // Async MoveNext: 768 bytes, 24 blocks, 8 conditional branches.
+        // Async MoveNext: 748 bytes, 25 blocks, 8 conditional branches.
         // Async call: Sekai.CustomProfile.CustomProfileUtility.BuildCardObjectsAsync x1
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
@@ -351,13 +367,14 @@ class CustomProfileUtility
 
     public static UniTask<List<ValueTuple<ProfileContentViewBase, ObjectData>>> BuildCardObjectsAsync(GetUserProfileResponse profileData, ProfileCardData profileCardData, DynamicAtlasStudio atlasStudio, List<DynamicAtlasStudio.RendererInfo> refereceDynamicContents, Action<List<DynamicAtlasStudio.RendererInfo>> onCreatedDynamicContent, bool ignoreHideContent, CancellationTokenSource cancelToken, bool showCreatedDynamicContent = true)
     {
-        // Async MoveNext: 19844 bytes, 1476 blocks, 533 conditional branches.
+        // Async MoveNext: 19740 bytes, 1457 blocks, 526 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType> x1
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x8
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x7
+        // Async call: Sekai.CustomProfile.CustomProfileUtility.BuildCardMemberData x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.BuildIconItemContentViewInternal x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.BuildIconOtherContentViewInternal x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.BuildImageContentViewInternal x4
@@ -375,7 +392,6 @@ class CustomProfileUtility
         // Async call: Sekai.CustomProfile.CustomProfileUtility.InstantiateShapeContent x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.InstantiateStampContent x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.InstantiateTextContent x1
-        // Async call: Sekai.CustomProfile.GenerateCardMemberData..ctor x1
         // Async call: Sekai.CustomProfile.GenerateCollectionData..ctor x1
         // Async call: Sekai.CustomProfile.GenerateGeneralData..ctor x1
         // Async call: Sekai.CustomProfile.GenerateHonorData..ctor x2
@@ -395,7 +411,7 @@ class CustomProfileUtility
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Values x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Sort x1
-        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x38
+        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x36
         // Async call: System.Comparison<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x2
@@ -1299,10 +1315,9 @@ class CustomProfileUtility
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.APIExecutor.get_Instance x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.OpenConnectionErrorDialog x1
-        // Async call: Sekai.CustomProfile.CustomProfileUtility.<>c__DisplayClass141_0..ctor x1
-        // Async call: Sekai.CustomProfile.CustomProfileUtility.<>c__DisplayClass141_1..ctor x1
         // Async call: Sekai.CustomProfile.DeleteUserProfileCardAPI..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
+        // Async call: System.Object..ctor x2
         // Async call: UnityEngine.Application.get_internetReachability x1
         // Generated implementations: 5, 2272 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -1369,7 +1384,7 @@ class CustomProfileUtility
     public static UserMusicResult[] ExcludeLimitedTimeMusic(UserMusicResult[] result)
     {
         // Generated implementations: 2, 292 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1377,9 +1392,9 @@ class CustomProfileUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CustomProfile.CustomProfileUtility.<>c__DisplayClass183_0>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B5;
         MasterDataManager.GetAllMasterLimitedTimeMusics(/* … */);
@@ -1487,16 +1502,16 @@ class CustomProfileUtility
     public static bool ExistProfileOf(int profileId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CustomProfile.CustomProfileUtility.<>c__DisplayClass98_0>(/* … */);
         if (x20 == 0) goto B6;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B6;
@@ -1708,7 +1723,7 @@ class CustomProfileUtility
     public static List<UserCustomProfileResource> GetAllHasResourceUserData(ResourceType type, int profileId)
     {
         // Generated implementations: 3, 240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B44;
+        if ((w8 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1729,9 +1744,9 @@ class CustomProfileUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B44:
+    B46:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CustomProfile.CustomProfileUtility.<>c__DisplayClass146_0>(/* … */);
         if (x21 == 0) goto B37;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B37;
@@ -1740,7 +1755,7 @@ class CustomProfileUtility
         if (x0 == 0) goto B37;
         if (x8 == 0) goto B32;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CustomProfile.CustomProfileUtility.<>c__DisplayClass146_1>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B37;
         UnresolvedCall();
@@ -1886,16 +1901,16 @@ class CustomProfileUtility
         UnresolvedCall();
     }
 
-    public static List<ValueTuple<UserCard, int, bool>> GetAllSelectableUserCards()
+    public static List<SelectableMemberCard> GetAllSelectableUserCards()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         TailCall(Sekai.CustomProfile.CustomProfileUtility.GetSelectableUserCards);
     }
 
@@ -2238,12 +2253,12 @@ class CustomProfileUtility
     public static IEnumerator GetCacheOrDownloadProfileThumbnailTexture(string imagePath, Action<Texture2D> callback)
     {
         // Generated implementations: 7, 2724 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<CustomProfile.CustomProfileUtility.<GetCacheOrDownloadProfileThumbnailTexture>d__170>(/* … */);
+        CallConstructor<CustomProfile.CustomProfileUtility.<GetCacheOrDownloadProfileThumbnailTexture>d__178>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -2256,7 +2271,7 @@ class CustomProfileUtility
     public static ProfileCardData GetCardData(int profileId, int cardId)
     {
         // Generated implementations: 1, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2264,9 +2279,9 @@ class CustomProfileUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CustomProfile.CustomProfileUtility.<>c__DisplayClass94_0>(/* … */);
         if (x21 == 0) goto B8;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B8;
@@ -2288,7 +2303,7 @@ class CustomProfileUtility
 
     public static ProfileCardGroup GetCardGroupData(int profileId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2309,9 +2324,9 @@ class CustomProfileUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B27:
+    B28:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CustomProfile.CustomProfileUtility.<>c__DisplayClass96_0>(/* … */);
         if (x20 == 0) goto B25;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B25;
@@ -2466,7 +2481,7 @@ class CustomProfileUtility
     public static List<UserCustomProfileCardOrder> GetCardOrdersFrom(int profileId)
     {
         // Generated implementations: 2, 76 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2483,9 +2498,9 @@ class CustomProfileUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
+    B26:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CustomProfile.CustomProfileUtility.<>c__DisplayClass95_0>(/* … */);
         if (x20 == 0) goto B24;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B24;
@@ -3002,7 +3017,7 @@ class CustomProfileUtility
     public static MasterTextColor GetMasterColorFromColorCode(string colorCode)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3011,9 +3026,9 @@ class CustomProfileUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B17:
+    B18:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CustomProfile.CustomProfileUtility.<>c__DisplayClass171_0>(/* … */);
         if (x20 == 0) goto B10;
         // cmp w8, #8
         if (ArmCondition.LT) goto B14;
@@ -3123,7 +3138,7 @@ class CustomProfileUtility
     public static string GetProfileName(int profileId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3135,9 +3150,9 @@ class CustomProfileUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CustomProfile.CustomProfileUtility.<>c__DisplayClass99_0>(/* … */);
         if (x19 == 0) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
@@ -3166,10 +3181,12 @@ class CustomProfileUtility
         UnresolvedCall();
     }
 
-    public static List<ValueTuple<UserCard, int, bool>> GetSelectableUserCards(CardRarityFilterType[] filterRarities, List<int> filterCharacterIds, CustomProfileUtility.SortType sortType, SortOrderBy order)
+    public static List<SelectableMemberCard> GetSelectableUserCards(CardRarityFilterType[] filterRarities, List<int> filterCharacterIds, CustomProfileUtility.SortType sortType, SortOrderBy order, CardList.FilterIllustVariant[] filterIllustVariants)
     {
         // Generated implementations: 3, 500 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B58;
+        if ((w8 & (1UL << 0)) != 0) goto B62;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3195,18 +3212,23 @@ class CustomProfileUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B58:
+    B62:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CustomProfile.CustomProfileUtility.<>c__DisplayClass129_0>(/* … */);
+        if (w8 != 0) goto B64;
+        UnresolvedCall();
+
+    B64:
+        CardList.NormalizeFilterIllustVariants(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B53;
-        if (x8 == 0) goto B14;
+        if (x8 == 0) goto B70;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B53;
         if (x8 == 0) goto B53;
-        if (x8 == 0) goto B14;
+        if (x8 == 0) goto B70;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CustomProfile.CustomProfileUtility.<>c__DisplayClass129_1>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B53;
         if (x8 == 0) goto B53;
@@ -3214,17 +3236,117 @@ class CustomProfileUtility
         if (x0 == 0) goto B53;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x26 == 0) goto B53;
-        if (w25 == 0) goto B26;
-        // cmp w25, #1
-        if (ArmCondition.NE) goto B56;
+        if (x27 == 0) goto B53;
+        if (w26 == 0) goto B71;
+        // cmp w26, #1
+        if (ArmCondition.NE) goto B12;
         goto B27;
 
-    B14:
+    B70:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        goto B100;
+
+    B71:
+
+    B27:
+        UnresolvedCall();
+        CallConstructor<System.Comparison<__Il2CppFullySharedGenericType>>(/* … */);
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Sort(/* … */);
+
+    B12:
+        // cmp w25, #1
+        if (ArmCondition.NE) goto B15;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Reverse(/* … */);
 
     B15:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B53;
+        MasterDataManager.GetMasterCardMemorializationMap(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B100;
+        goto B76;
+
+    B74:
+        UnresolvedCall();
+
+    B75:
+        // cmp w26, w8
+        if (ArmCondition.GE) goto B99;
+
+    B76:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (w9 == 0) goto B79;
+        CardUtility.GetMasterCard(/* … */);
+        if (x21 != 0) goto B80;
+        goto B39;
+
+    B79:
+        UnresolvedCall();
+        CardUtility.GetMasterCard(/* … */);
+        if (x21 == 0) goto B39;
+
+    B80:
+        if (x27 == 0) goto B53;
+        System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 == 0) goto B75;
+
+    B39:
+        if (x20 == 0) goto B84;
+        if (x27 == 0) goto B53;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B75;
+        goto B44;
+
+    B84:
+        if (x27 == 0) goto B53;
+
+    B44:
+        _ = MasterCard.IsOnlyAfterTraining;
+        if ((w0 & (1UL << 0)) != 0) goto B47;
+        System.Array.IndexOf<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 31)) != 0) goto B47;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        CallConstructor<CustomProfile.SelectableMemberCard>(/* … */);
+        if (x22 == 0) goto B53;
+        UnresolvedCall();
+
+    B47:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B53;
+        _ = UserCard.DoneSpecialTraining;
+        if (w0 == 0) goto B91;
+        System.Array.IndexOf<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 31)) != 0) goto B91;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        CallConstructor<CustomProfile.SelectableMemberCard>(/* … */);
+        if (x22 == 0) goto B53;
+        UnresolvedCall();
+
+    B91:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B53;
+        if (w8 == 0) goto B95;
+        CustomProfile.CustomProfileUtility.IsMemorialized(/* … */);
+        if (w0 == 0) goto B75;
+        goto B96;
+
+    B95:
+        UnresolvedCall();
+        CustomProfile.CustomProfileUtility.IsMemorialized(/* … */);
+        if (w0 == 0) goto B75;
+
+    B96:
+        System.Array.IndexOf<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 31)) != 0) goto B75;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        CallConstructor<CustomProfile.SelectableMemberCard>(/* … */);
+        if (x22 != 0) goto B74;
+        goto B53;
+
+    B99:
+
+    B100:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B53;
         _ = MasterDataManager.CustomProfileMemberResourceExcludeCards;
@@ -3253,73 +3375,6 @@ class CustomProfileUtility
 
     B25:
         return Result();
-
-    B26:
-
-    B27:
-        UnresolvedCall();
-        CallConstructor<System.Comparison<__Il2CppFullySharedGenericType>>(/* … */);
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Sort(/* … */);
-
-    B56:
-        // cmp w24, #1
-        if (ArmCondition.NE) goto B30;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Reverse(/* … */);
-
-    B30:
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B15;
-        goto B33;
-
-    B57:
-        // cmp w24, w8
-        if (ArmCondition.GE) goto B15;
-
-    B33:
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 == 0) goto B36;
-        CardUtility.GetMasterCard(/* … */);
-        if (x21 != 0) goto B37;
-        goto B39;
-
-    B36:
-        UnresolvedCall();
-        CardUtility.GetMasterCard(/* … */);
-        if (x21 == 0) goto B39;
-
-    B37:
-        if (x25 == 0) goto B53;
-        System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B57;
-
-    B39:
-        if (x20 == 0) goto B43;
-        if (x25 == 0) goto B53;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B57;
-        goto B44;
-
-    B43:
-        if (x25 == 0) goto B53;
-
-    B44:
-        _ = MasterCard.IsOnlyAfterTraining;
-        if ((w0 & (1UL << 0)) != 0) goto B47;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B53;
-        UnresolvedCall();
-
-    B47:
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B53;
-        _ = UserCard.DoneSpecialTraining;
-        if (w0 == 0) goto B57;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B53;
-        UnresolvedCall();
-        goto B57;
 
     B51:
         if (x8 != 0) goto B53;
@@ -3382,19 +3437,19 @@ class CustomProfileUtility
         if ((w9 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B13;
-        goto B72;
+        goto B73;
 
     B63:
-        if ((w9 & (1UL << 0)) != 0) goto B72;
+        if ((w9 & (1UL << 0)) != 0) goto B73;
 
     B13:
         UnresolvedCall();
 
-    B72:
+    B73:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CustomProfile.CustomProfileUtility.<>c__DisplayClass174_0>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x21 == 0) goto B28;
         if (x0 == 0) goto B29;
@@ -3898,6 +3953,19 @@ class CustomProfileUtility
 
     public static CardMemberContentViewBase InstantiateCardMemberContent(GenerateCardMemberData data)
     {
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        if (w8 != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        TailCall(Sekai.CustomProfile.CustomProfileUtility.InstantiateCardMemberContentCore);
+    }
+
+    private static CardMemberContentViewBase InstantiateCardMemberContentCore(GenerateCardMemberData data, bool isOtherUser, UserCardMemorialization[] otherUserMemorializations)
+    {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -3908,37 +3976,49 @@ class CustomProfileUtility
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B11;
+        if (x19 == 0) goto B14;
         UnresolvedCall();
         System.String.Format(/* … */);
         UnityEngine.Resources.Load<object>(/* … */);
-        if (w9 != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
+        if (w9 == 0) goto B7;
         UnityEngine.Object.Instantiate<object>(/* … */);
-        if (x0 == 0) goto B11;
-        CustomProfile.CardMemberContentViewBase.Refresh(/* … */);
-        if (w8 != 0) goto B8;
+        if (w22 == 0) goto B8;
+
+    B5:
+        if (x20 == 0) goto B14;
+        CustomProfile.CardMemberContentViewBase.SetOtherUserMemorializations(/* … */);
+        goto B9;
+
+    B7:
         UnresolvedCall();
+        UnityEngine.Object.Instantiate<object>(/* … */);
+        if (w22 != 0) goto B5;
 
     B8:
+        if (x20 == 0) goto B14;
+
+    B9:
+        CustomProfile.CardMemberContentViewBase.Refresh(/* … */);
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
         CardUtility.GetMasterCard(/* … */);
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B14;
         CharacterUtility.GetMasterGameCharacter(/* … */);
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B14;
         _ = MasterGameCharacter.FullName;
         System.String.Format(/* … */);
         UnityEngine.Object.set_name(/* … */);
         return Result();
 
-    B11:
+    B14:
         UnresolvedCall();
     }
 
     public static ProfileContentViewBase InstantiateCollectionContent(GenerateCollectionData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3950,9 +4030,9 @@ class CustomProfileUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B27:
+    B28:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CustomProfile.CustomProfileUtility.<>c__DisplayClass122_0>(/* … */);
         if (x20 == 0) goto B22;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -4012,7 +4092,7 @@ class CustomProfileUtility
 
     public static ProfileContentViewBase InstantiateCollectionContent(GenerateCollectionData data, MasterResource resource)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B53;
+        if ((w8 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4032,9 +4112,9 @@ class CustomProfileUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B53:
+    B54:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CustomProfile.CustomProfileUtility.<>c__DisplayClass123_0>(/* … */);
         if (x22 == 0) goto B43;
         UnresolvedCall();
         UnresolvedCall();
@@ -4380,6 +4460,19 @@ class CustomProfileUtility
         UnresolvedCall();
     }
 
+    private static CardMemberContentViewBase InstantiateOtherUserCardMemberContent(GenerateCardMemberData data, UserCardMemorialization[] memorializations)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        TailCall(Sekai.CustomProfile.CustomProfileUtility.InstantiateCardMemberContentCore);
+    }
+
     public static ShapeContentView InstantiateShapeContent(GenerateShapeData data)
     {
         if ((w8 & (1UL << 0)) != 0) goto B15;
@@ -4548,6 +4641,34 @@ class CustomProfileUtility
         return Result();
 
     B15:
+        UnresolvedCall();
+    }
+
+    private static bool IsMemorialized(Dictionary<int, MasterCardMemorialization> cardMemorializationMap, int cardId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B5;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        // cmp w0, #0
+        // ccmp x8, #0, #4, ne
+        if (ArmCondition.NE) goto B6;
+
+    B5:
+        return Result();
+
+    B6:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B9;
+        if (x0 == 0) goto B9;
+        UserDataManager.GetUserCardMemorialization(/* … */);
+        // cmp x0, #0
+        return Result();
+
+    B9:
         UnresolvedCall();
     }
 
@@ -4749,7 +4870,7 @@ class CustomProfileUtility
     public static Common2ButtonDialog OpenCleanupDialog(Action<bool> callback)
     {
         // Generated implementations: 1, 108 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4760,9 +4881,9 @@ class CustomProfileUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CustomProfile.CustomProfileUtility.<>c__DisplayClass157_0>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
         if (w8 != 0) goto B8;
@@ -4813,7 +4934,7 @@ class CustomProfileUtility
     public static CustomProfileColorPickerSubWindow OpenColorPicker(Action<Color> onSelectColor, string titleKey, int selectedColorId)
     {
         // Generated implementations: 3, 628 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4835,9 +4956,9 @@ class CustomProfileUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B33:
+    B34:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CustomProfile.CustomProfileUtility.<>c__DisplayClass169_0>(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();
 
@@ -5221,7 +5342,7 @@ class CustomProfileUtility
         UnresolvedCall();
     }
 
-    public static CustomProfileSelectCardTypeDialog OpenSelectMemberCardTypeDialog(int cardId, bool afterSpecialTraining, Action<CardMemberType, bool> onSelected)
+    public static CustomProfileSelectCardTypeDialog OpenSelectMemberCardTypeDialog(int cardId, bool afterSpecialTraining, bool useMemorial, Action<CardMemberType, bool> onSelected)
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
@@ -5448,6 +5569,7 @@ class CustomProfileUtility
     public static void RefreshParams()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5704,7 +5826,26 @@ class CustomProfileUtility
 
     B101:
         MasterDataManager.GetMasterConfigToInt(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B83;
+        if ((w8 & (1UL << 0)) == 0) goto B110;
+        if (w8 == 0) goto B111;
+
+    B108:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B112;
+        goto B85;
+
+    B110:
+        UnresolvedCall();
+        if (w8 != 0) goto B108;
+
+    B111:
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B85;
+
+    B112:
+        MasterDataManager.GetMasterConfigToInt(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B115;
         if (w8 == 0) goto B84;
 
     B79:
@@ -5717,13 +5858,13 @@ class CustomProfileUtility
         UnresolvedCall();
 
     B104:
-        if (w8 != 0) goto B82;
+        if (w8 != 0) goto B114;
         UnresolvedCall();
 
-    B82:
+    B114:
         return;
 
-    B83:
+    B115:
         UnresolvedCall();
         if (w8 != 0) goto B79;
 
@@ -5769,13 +5910,12 @@ class CustomProfileUtility
         // Async call: Sekai.APIExecutor.get_Instance x2
         // Async call: Sekai.CustomProfile.CustomProfileUtility.GetCardGroupData x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.OpenConnectionErrorDialog x1
-        // Async call: Sekai.CustomProfile.CustomProfileUtility.<>c__DisplayClass140_0..ctor x1
-        // Async call: Sekai.CustomProfile.CustomProfileUtility.<>c__DisplayClass140_1..ctor x1
         // Async call: Sekai.CustomProfile.PostUserCreateProfileCardAPI..ctor x1
         // Async call: Sekai.CustomProfile.PutUserUpdateProfileCardAPI..ctor x1
         // Async call: Sekai.CustomProfile.UserSaveCustomProfileCardRequest..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
+        // Async call: System.Object..ctor x2
         // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Application.get_internetReachability x1
         // Generated implementations: 7, 2840 bytes total.
@@ -5806,11 +5946,10 @@ class CustomProfileUtility
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.APIExecutor.get_Instance x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.OpenConnectionErrorDialog x1
-        // Async call: Sekai.CustomProfile.CustomProfileUtility.<>c__DisplayClass144_0..ctor x1
-        // Async call: Sekai.CustomProfile.CustomProfileUtility.<>c__DisplayClass144_1..ctor x1
         // Async call: Sekai.CustomProfile.PutUserUpdateProfileAPI..ctor x1
         // Async call: Sekai.CustomProfile.UserSaveCustomProfileRequest..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
+        // Async call: System.Object..ctor x2
         // Async call: UnityEngine.Application.get_internetReachability x1
         // Generated implementations: 5, 2332 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -5911,11 +6050,10 @@ class CustomProfileUtility
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.APIExecutor.get_Instance x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.OpenConnectionErrorDialog x1
-        // Async call: Sekai.CustomProfile.CustomProfileUtility.<>c__DisplayClass145_0..ctor x1
-        // Async call: Sekai.CustomProfile.CustomProfileUtility.<>c__DisplayClass145_1..ctor x1
         // Async call: Sekai.CustomProfile.PutUserSetProfileAPI..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>..ctor x1
+        // Async call: System.Object..ctor x2
         // Async call: UnityEngine.Application.get_internetReachability x1
         // Generated implementations: 5, 2332 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -5963,7 +6101,7 @@ class CustomProfileUtility
         // cmp x21, x8
         if (ArmCondition.NE) goto B34;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CustomProfile.CustomProfileUtility.<>c__DisplayClass92_0>(/* … */);
         if (x8 == 0) goto B49;
         if (x8 == 0) goto B49;
         if (x21 == 0) goto B49;
@@ -6287,6 +6425,23 @@ class CustomProfileUtility
         return Result();
     }
 
+    public static int get_MaxUseCardMemorializationCount()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return Result();
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return Result();
+    }
+
     public static float get_MinContentSize()
     {
         if ((w8 & (1UL << 0)) == 0) goto B3;
@@ -6558,6 +6713,23 @@ class CustomProfileUtility
     }
 
     private static void set_MaxTextFontSize(float value)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return;
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return;
+    }
+
+    private static void set_MaxUseCardMemorializationCount(int value)
     {
         if ((w8 & (1UL << 0)) == 0) goto B3;
         if (w8 == 0) goto B4;

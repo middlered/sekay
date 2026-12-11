@@ -24,49 +24,55 @@ class UIPartsMusicLevelUnit
         UnresolvedCall();
     }
 
-    public void Setup(MusicDifficulty difficulty, int musicLevel, int cellNum)
+    public void Setup(MusicDifficulty difficulty, int musicLevel, int cellNum, bool isPlus = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w21, #6
+    B18:
+        // cmp w23, #6
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B26;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B26;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x21 == 0) goto B14;
+        if (x23 == 0) goto B26;
         _ = UnityEngine.RectTransform.sizeDelta;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B26;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B26;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B14;
+        if (x24 == 0) goto B26;
         _ = UnityEngine.RectTransform.sizeDelta;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
-        // cmp w20, #6
+        // cmp w22, #6
         if (ArmCondition.NE) goto B10;
         _ = UnityEngine.RectTransform.sizeDelta;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
 
     B10:
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B26;
         UIPartsMusicDifficultyLabel.Setup(/* … */);
-        if (x0 == 0) goto B14;
-        // cmp w20, #6
+        // cmp w22, #6
+        if (x0 == 0) goto B26;
+        // cmp w22, #6
         UnityEngine.GameObject.SetActive(/* … */);
-        System.Int32.ToString(/* … */);
+        if (w8 != 0) goto B24;
+        UnresolvedCall();
+
+    B24:
+        MusicUtility.FormatPlayLevel(/* … */);
         System.String.Concat(/* … */);
-        if (x19 == 0) goto B14;
+        if (x21 == 0) goto B26;
         CallIndirect(x9);
         return;
 
-    B14:
+    B26:
         UnresolvedCall();
     }
 

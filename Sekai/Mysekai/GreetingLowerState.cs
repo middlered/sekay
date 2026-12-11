@@ -5,10 +5,7 @@ class GreetingLowerState
 {
     public GreetingLowerState(NPCAvatarPresenter presenter, NPCAvatarModel model, NPCUpperStateResult arrivalContext)
     {
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        TailCall(Unresolved);
+        TailCall(Sekai.Mysekai.NPCLowerStateBase..ctor);
     }
 
     private bool IsMatchCharacter(MasterMysekaiCharacterTalkTweetGreeting greeting)

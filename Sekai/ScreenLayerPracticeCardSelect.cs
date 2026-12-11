@@ -10,8 +10,10 @@ class ScreenLayerPracticeCardSelect
 
     private void CreateCardData()
     {
-        // Generated implementations: 1, 168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 52 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -20,16 +22,61 @@ class ScreenLayerPracticeCardSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B26:
+        if (x8 == 0) goto B14;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
+        // cmp w20, #4
+        if (ArmCondition.NE) goto B30;
         if (x0 == 0) goto B14;
         if (x8 == 0) goto B14;
-        if (x20 == 0) goto B14;
+        if (x20 == 0) goto B36;
         UnresolvedCall();
+        goto B34;
+
+    B30:
+        if (x0 == 0) goto B14;
+        if (x8 == 0) goto B14;
+        if (x20 == 0) goto B36;
+        UnresolvedCall();
+
+    B34:
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B36;
+        goto B46;
+
+    B36:
+        if (x8 == 0) goto B42;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
+
+    B38:
+        UnresolvedCall();
+        if (w8 != 0) goto B44;
+
+    B39:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B45;
+
+    B40:
+        if (x20 != 0) goto B46;
+        goto B14;
+
+    B42:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B38;
+
+    B43:
+        if (w8 == 0) goto B39;
+
+    B44:
+        if ((w8 & (1UL << 0)) != 0) goto B40;
+
+    B45:
+        UnresolvedCall();
+        if (x20 == 0) goto B14;
+
+    B46:
         UnresolvedCall();
         UnresolvedCall();
         if (x25 == 0) goto B14;
@@ -68,6 +115,84 @@ class ScreenLayerPracticeCardSelect
     private void CreateCellData()
     {
         TailCall(Sekai.ScreenLayerPracticeCardSelect.CreateCardData);
+    }
+
+    private void ExecuteMemorializationAPI(int cardId)
+    {
+        // Generated implementations: 1, 32 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x19 == 0) goto B11;
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B11;
+        MasterDataManager.GetMasterCard(/* … */);
+        if (x0 == 0) goto B6;
+        CardMemorialUtility.HasEnoughStorageForMemorialAnimation(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B10;
+
+    B6:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        UnresolvedCall();
+        CallConstructor<Api.PostUserCardMemorializationApi>(/* … */);
+        _ = APIExecutor.Instance;
+        UnresolvedCall();
+        CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x22 == 0) goto B11;
+        APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        return;
+
+    B10:
+        TailCall(Sekai.CardMemorialUtility.ShowStorageShortageDialog);
+
+    B11:
+        UnresolvedCall();
+    }
+
+    private ScreenLayerPracticeCardSelect.TabCellData[] GetDisplayTabCellDataList()
+    {
+        // Generated implementations: 1, 32 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        CardMemorialUtility.IsPublishedMemorializationFeature(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B4;
+        return Result();
+
+    B4:
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        if (x20 != 0) goto B10;
+        if (w9 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B10:
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        TailCall(System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>);
     }
 
     private void InitializeData()
@@ -270,6 +395,7 @@ class ScreenLayerPracticeCardSelect
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B77:
         if (w9 == 0) goto B92;
@@ -305,7 +431,7 @@ class ScreenLayerPracticeCardSelect
     B16:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B38;
-        if (x20 == 0) goto B51;
+        if (x20 == 0) goto B50;
         if (x9 == 0) goto B22;
 
     B20:
@@ -323,7 +449,7 @@ class ScreenLayerPracticeCardSelect
         CallIndirect(x8);
         if (x0 == 0) goto B52;
         // cmp x8, x9
-        if (ArmCondition.NE) goto B50;
+        if (ArmCondition.NE) goto B51;
         UnresolvedCall();
         if (w8 != 0) goto B28;
         UnresolvedCall();
@@ -343,7 +469,19 @@ class ScreenLayerPracticeCardSelect
         if (ArmCondition.NE) goto B54;
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.GT) goto B86;
+        if (ArmCondition.LE) goto B84;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B104;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B88;
+        // cmp w8, #4
+        if (ArmCondition.NE) goto B80;
+        UnresolvedCall();
+        CallConstructor<CardMemorialSortFilterConfig>(/* … */);
+        UnresolvedCall();
+        goto B80;
+
+    B84:
         if (w8 == 0) goto B34;
         // cmp w8, #1
         if (ArmCondition.NE) goto B80;
@@ -352,11 +490,13 @@ class ScreenLayerPracticeCardSelect
         UnresolvedCall();
         goto B80;
 
-    B86:
-        // cmp w8, #2
-        if (ArmCondition.EQ) goto B89;
-        // cmp w8, #3
-        if (ArmCondition.NE) goto B80;
+    B104:
+        UnresolvedCall();
+        CallConstructor<CardMasterLessonSortFilterConfig>(/* … */);
+        UnresolvedCall();
+        goto B80;
+
+    B88:
         UnresolvedCall();
         CallConstructor<CardSkillPracticeSortFilterConfig>(/* … */);
         UnresolvedCall();
@@ -365,12 +505,6 @@ class ScreenLayerPracticeCardSelect
     B34:
         UnresolvedCall();
         CallConstructor<CardPracticeSortFilterConfig>(/* … */);
-        UnresolvedCall();
-        goto B80;
-
-    B89:
-        UnresolvedCall();
-        CallConstructor<CardMasterLessonSortFilterConfig>(/* … */);
         UnresolvedCall();
         goto B80;
 
@@ -454,6 +588,7 @@ class ScreenLayerPracticeCardSelect
         goto B96;
         goto B96;
         goto B96;
+        goto B96;
 
     B96:
         // cmp w1, #1
@@ -465,6 +600,18 @@ class ScreenLayerPracticeCardSelect
     B98:
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    private bool IsMemorialDisplayTarget(UserCard card)
+    {
+        if (x1 == 0) goto B2;
+        CardMemorialUtility.GetCurrentDisplayState(/* … */);
+        // cmp w0, #1
+        // ccmp w0, #4, #4, ne
+        return Result();
+
+    B2:
         UnresolvedCall();
     }
 
@@ -526,8 +673,20 @@ class ScreenLayerPracticeCardSelect
     B3:
         if (x8 == 0) goto B39;
         // cmp w8, #1
-        if (ArmCondition.GT) goto B48;
-        if (w8 == 0) goto B25;
+        if (ArmCondition.LE) goto B43;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B71;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B6;
+        // cmp w8, #4
+        if (ArmCondition.NE) goto B12;
+        if (x20 == 0) goto B39;
+        ScreenLayerPracticeCardSelect.ShowMemorialMissionListDialog(/* … */);
+        if (x0 != 0) goto B38;
+        goto B39;
+
+    B43:
+        if (w8 == 0) goto B75;
         // cmp w8, #1
         if (ArmCondition.NE) goto B12;
         if (w8 != 0) goto B47;
@@ -543,13 +702,22 @@ class ScreenLayerPracticeCardSelect
         if (x20 == 0) goto B39;
         if (x0 == 0) goto B39;
         SpecialTrainingConfirmDialog.Setup(/* … */);
-        goto B37;
+        if (x0 != 0) goto B38;
+        goto B39;
 
-    B48:
-        // cmp w8, #2
-        if (ArmCondition.EQ) goto B31;
-        // cmp w8, #3
-        if (ArmCondition.NE) goto B12;
+    B71:
+        if (w8 != 0) goto B73;
+        UnresolvedCall();
+
+    B73:
+        _ = ScreenManager.Instance;
+        if (x20 == 0) goto B39;
+        UnresolvedCall();
+        CallConstructor<ScreenLayerMasterLesson.BootArgs>(/* … */);
+        if (x21 == 0) goto B39;
+        goto B78;
+
+    B6:
         if (w8 != 0) goto B53;
         UnresolvedCall();
 
@@ -559,7 +727,23 @@ class ScreenLayerPracticeCardSelect
         UnresolvedCall();
         CallConstructor<ScreenLayerSkillPracticeItemSelect.BootArgs>(/* … */);
         if (x21 == 0) goto B39;
-        goto B62;
+        goto B78;
+
+    B75:
+        if (w8 != 0) goto B77;
+        UnresolvedCall();
+
+    B77:
+        _ = ScreenManager.Instance;
+        if (x20 == 0) goto B39;
+        UnresolvedCall();
+        CallConstructor<ScreenLayer.BootArgBase>(/* … */);
+        if (x21 == 0) goto B39;
+
+    B78:
+        ScreenManager.PushUIScreen(/* … */);
+        if (x0 != 0) goto B38;
+        goto B39;
 
     B12:
         UnresolvedCall();
@@ -574,41 +758,14 @@ class ScreenLayerPracticeCardSelect
     B16:
         if (w8 == 0) goto B40;
         UnresolvedCall();
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B80;
         UnresolvedCall();
 
-    B19:
+    B80:
         CP.LogUtility.LogError(/* … */);
-        goto B37;
-
-    B25:
-        if (w8 != 0) goto B56;
-        UnresolvedCall();
-
-    B56:
-        _ = ScreenManager.Instance;
-        if (x20 == 0) goto B39;
-        UnresolvedCall();
-        CallConstructor<ScreenLayer.BootArgBase>(/* … */);
-        if (x21 == 0) goto B39;
-        goto B62;
-
-    B31:
-        if (w8 != 0) goto B59;
-        UnresolvedCall();
-
-    B59:
-        _ = ScreenManager.Instance;
-        if (x20 == 0) goto B39;
-        UnresolvedCall();
-        CallConstructor<ScreenLayerMasterLesson.BootArgs>(/* … */);
-        if (x21 == 0) goto B39;
-
-    B62:
-        ScreenManager.PushUIScreen(/* … */);
-
-    B37:
         if (x0 == 0) goto B39;
+
+    B38:
         CardList.BackupScrollPosition(/* … */);
         return;
 
@@ -620,6 +777,42 @@ class ScreenLayerPracticeCardSelect
 
     B41:
         UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    private void OnCloseEventPointEarnedDialog()
+    {
+        TailCall(Sekai.ScreenLayerPracticeCardSelect.ShowMemorializationNoti);
+    }
+
+    private void OnCloseMemorializeResultDialog()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B8;
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        _ = ScreenManager.Instance;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x21 == 0) goto B9;
+        ScreenManager.ShowSubWindowDialog<object>(/* … */);
+        if (x0 == 0) goto B9;
+        EventPointEarnedSubWindowDialog.Setup(/* … */);
+        return;
+
+    B8:
+        TailCall(Sekai.ScreenLayerPracticeCardSelect.ShowMemorializationNoti);
+
+    B9:
         UnresolvedCall();
     }
 
@@ -705,10 +898,10 @@ class ScreenLayerPracticeCardSelect
         return;
     }
 
-    private void OnFilterOK(CardList.FilterUnit unit, CardList.FilterAttribute attribute, CardList.FilterEpisode episode, CardList.FilterAnotherCutIn anotherCutIn, CardRarityFilterType[] rarities, SkillFilterType[] skills, CardList.FilterCostumeType[] costumes, CardList.SortKey key, int[] unCheckedCharacterIds)
+    private void OnFilterOK(CardList.FilterUnit unit, CardList.FilterAttribute attribute, CardList.FilterEpisode episode, CardList.FilterAnotherCutIn anotherCutIn, CardRarityFilterType[] rarities, SkillFilterType[] skills, CardList.FilterCostumeType[] costumes, CardList.SortKey key, int[] unCheckedCharacterIds, CardList.FilterMemorial memorial)
     {
         if (x8 == 0) goto B20;
-        // cmp w8, #3
+        // cmp w8, #4
         if (ArmCondition.HI) goto B8;
         UnresolvedCall();
 
@@ -726,6 +919,7 @@ class ScreenLayerPracticeCardSelect
         if (x0 == 0) goto B20;
         UnresolvedCall();
         if (x0 == 0) goto B20;
+        if (x8 == 0) goto B20;
         CallIndirect(x9);
         if (x0 == 0) goto B20;
         CardList.UpdateDialogSetting(/* … */);
@@ -743,6 +937,54 @@ class ScreenLayerPracticeCardSelect
         return;
 
     B2:
+        UnresolvedCall();
+    }
+
+    private void OnFinishMemorialAnimation(int cardId)
+    {
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B12;
+        ScreenLayerPracticeCardSelect.RefreshCardList(/* … */);
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        _ = ScreenManager.Instance;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x22 == 0) goto B12;
+        ScreenManager.ShowSubWindowDialog<object>(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B12;
+        if (x8 == 0) goto B12;
+        if (x21 == 0) goto B11;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x19 == 0) goto B12;
+
+    B10:
+        CardMemorializeResultSubWindowDialog.Setup(/* … */);
+        return;
+
+    B11:
+        if (x19 != 0) goto B10;
+
+    B12:
         UnresolvedCall();
     }
 
@@ -815,9 +1057,12 @@ class ScreenLayerPracticeCardSelect
         return;
     }
 
-    protected override void OnInitComponent()
+    private void OnFinishedMemorializationAPI(APICore<EmptyRequest, UserCardMemorializationResponse> apiCore, int cardId)
     {
+        // Generated implementations: 2, 340 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -827,6 +1072,88 @@ class ScreenLayerPracticeCardSelect
         UnresolvedCall();
 
     B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B20;
+        UnresolvedCall();
+        if (x21 == 0) goto B20;
+        // cmp w8, #0x12
+        if (ArmCondition.NE) goto B13;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B20;
+        if (x22 == 0) goto B20;
+        UserDataManager.UpdateAll(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B20;
+        HomeMemberIllustConstants.AddNewMemorialIllusts(/* … */);
+        HomeMemberIllustConstants.RefreshHeaderMenuBadge(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B20;
+        MasterDataManager.GetMasterCard(/* … */);
+        if (x0 == 0) goto B14;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        CardMemorialUtility.PlayCardMemorialAnimationAsync(/* … */);
+        if (w8 == 0) goto B15;
+        if (x2 != 0) goto B19;
+        goto B16;
+
+    B13:
+        return;
+
+    B14:
+        TailCall(Sekai.ScreenLayerPracticeCardSelect.RefreshCardList);
+
+    B15:
+        UnresolvedCall();
+        if (x2 != 0) goto B19;
+
+    B16:
+        if (w9 != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B19:
+        TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
+
+    B20:
+        UnresolvedCall();
+    }
+
+    protected override void OnInitComponent()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        if (w8 == 0) goto B19;
+
+    B16:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        if (x8 != 0) goto B20;
+        goto B13;
+
+    B18:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B16;
+
+    B19:
+        UnresolvedCall();
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        if (x8 == 0) goto B13;
+
+    B20:
         ScreenLayerPracticeCardSelect.SetTabList(/* … */);
         ScreenLayerPracticeCardSelect.CreateCardData(/* … */);
         ScreenLayerPracticeCardSelect.InitializeData(/* … */);
@@ -924,9 +1251,27 @@ class ScreenLayerPracticeCardSelect
         TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
     }
 
+    private void RefreshCardList()
+    {
+        ScreenLayerPracticeCardSelect.CreateCardData(/* … */);
+        ScreenLayerPracticeCardSelect.InitializeData(/* … */);
+        if (x8 == 0) goto B6;
+        if (x0 == 0) goto B6;
+        _ = SortFilterSettingData.SortOrderBy;
+        if (x8 == 0) goto B6;
+        if (x8 == 0) goto B6;
+        if (x19 == 0) goto B6;
+        CardList.Initialize(/* … */);
+        return;
+
+    B6:
+        UnresolvedCall();
+    }
+
     private void SetTabList()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -980,6 +1325,14 @@ class ScreenLayerPracticeCardSelect
         // tst w8, #0xfffffffc
         if (ArmCondition.EQ) goto B28;
         UnresolvedCall();
+        WordingManager.Get(/* … */);
+        UnresolvedCall();
+        CallConstructor<UI.UIPartsLeftTabListTextCell.TextViewData>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B29;
+        // cmp w8, #4
+        if (ArmCondition.LS) goto B28;
+        UnresolvedCall();
         UnresolvedCall();
         if (w8 != 0) goto B24;
 
@@ -995,7 +1348,8 @@ class ScreenLayerPracticeCardSelect
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B27;
         UnresolvedCall();
-        if (x0 == 0) goto B27;
+        ScreenLayerPracticeCardSelect.GetDisplayTabCellDataList(/* … */);
+        if (x20 == 0) goto B27;
         TailJumpIndirect(x4);
 
     B27:
@@ -1034,9 +1388,72 @@ class ScreenLayerPracticeCardSelect
         UnresolvedCall();
     }
 
+    private void ShowMemorialMissionListDialog(int cardId)
+    {
+        // Generated implementations: 1, 32 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x21 == 0) goto B8;
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<CardDetailMemorialViewData>(/* … */);
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        _ = ScreenManager.Instance;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x22 == 0) goto B8;
+        ScreenManager.Show2ButtonDialog<object>(/* … */);
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.CardMemorialMissionListDialog.Setup);
+
+    B8:
+        UnresolvedCall();
+    }
+
+    private void ShowMemorializationNoti()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B6;
+        goto B8;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B8;
+
+    B6:
+        ScreenManager.GetLayerComponent<object>(/* … */);
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.ScreenLayerInsertNoti.Execute);
+
+    B8:
+        UnresolvedCall();
+    }
+
     private void UpdateCardListType(CardGrowthType tabType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1046,24 +1463,42 @@ class ScreenLayerPracticeCardSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B26:
+    B36:
         // cmp w19, #1
-        if (ArmCondition.GT) goto B29;
-        if (w19 == 0) goto B14;
-        // cmp w19, #1
-        if (ArmCondition.NE) goto B33;
-        if (x8 == 0) goto B21;
-        UnresolvedCall();
-        goto B20;
-
-    B29:
+        if (ArmCondition.LE) goto B27;
         // cmp w19, #2
-        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.EQ) goto B31;
         // cmp w19, #3
+        if (ArmCondition.EQ) goto B41;
+        // cmp w19, #4
+        if (ArmCondition.NE) goto B33;
+        if (x8 == 0) goto B21;
+        TailCall(Unresolved);
+
+    B27:
+        if (w19 == 0) goto B43;
+        // cmp w19, #1
         if (ArmCondition.NE) goto B33;
         if (x8 == 0) goto B21;
         UnresolvedCall();
         goto B20;
+
+    B31:
+        if (x8 == 0) goto B21;
+        UnresolvedCall();
+        goto B20;
+
+    B41:
+        if (x8 == 0) goto B21;
+        UnresolvedCall();
+        goto B20;
+
+    B43:
+        if (x8 == 0) goto B21;
+        UnresolvedCall();
+
+    B20:
+        TailCall(Sekai.TutorialUtility.ShowTutorialSlideByType);
 
     B33:
         UnresolvedCall();
@@ -1084,18 +1519,6 @@ class ScreenLayerPracticeCardSelect
         if (x8 == 0) goto B21;
         UnresolvedCall();
         return;
-
-    B14:
-        if (x8 == 0) goto B21;
-        UnresolvedCall();
-        goto B20;
-
-    B16:
-        if (x8 == 0) goto B21;
-        UnresolvedCall();
-
-    B20:
-        TailCall(Sekai.TutorialUtility.ShowTutorialSlideByType);
 
     B21:
         UnresolvedCall();

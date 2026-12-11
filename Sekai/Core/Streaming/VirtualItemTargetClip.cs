@@ -5,6 +5,24 @@ class VirtualItemTargetClip
 {
     public VirtualItemTargetClip()
     {
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B3:
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
         TailCall(UnityEngine.Playables.PlayableAsset..ctor);
     }
 
@@ -76,7 +94,22 @@ class VirtualItemTargetClip
         UnresolvedCall();
     }
 
+    public List<StreamingLiveTargetArea> get_FlashSpawnAreas()
+    {
+        return Result();
+    }
+
+    public VirtualItemFlashSpawnMode get_FlashSpawnMode()
+    {
+        return Result();
+    }
+
     public float get_HeightOffset()
+    {
+        return Result();
+    }
+
+    public List<StreamingLiveTargetArea> get_LandingAreas()
     {
         return Result();
     }
@@ -87,6 +120,21 @@ class VirtualItemTargetClip
     }
 
     public float get_Radius()
+    {
+        return Result();
+    }
+
+    public List<StreamingLiveTargetArea> get_SpawnAreas()
+    {
+        return Result();
+    }
+
+    public VirtualItemSpawnMode get_SpawnMode()
+    {
+        return Result();
+    }
+
+    public Vector3 get_SpawnOffset()
     {
         return Result();
     }

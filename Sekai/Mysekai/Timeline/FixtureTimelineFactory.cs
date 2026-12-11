@@ -70,14 +70,12 @@ class FixtureTimelineFactory
 
     public static UniTask ImmediateCreateFixtureTimelineForWithoutNPCAsync(string fixtureTimelineAssetBunleName, string fixtureTimelineAssetName, FixtureController fixture, CancellationToken ct, Action onEndCallback)
     {
-        // Async MoveNext: 2428 bytes, 150 blocks, 65 conditional branches.
+        // Async MoveNext: 2600 bytes, 152 blocks, 67 conditional branches.
         // Async call: CP.LogUtility.LogError x1
-        // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController..ctor x1
-        // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController.SetAndPlayTimelineWithoutNPCAsync x1
         // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController.SetupWithoutNPCAsync x1
-        // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController.SkipTrackOffsetSanitize x1
+        // Async call: System.Object..ctor x1
         // Async call: System.String.Concat x1
-        // Generated implementations: 2, 2440 bytes total.
+        // Generated implementations: 2, 2612 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

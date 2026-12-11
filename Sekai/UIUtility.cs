@@ -30,7 +30,7 @@ class UIUtility
     public static Tweener BlinkImage(Graphic image, float interval, int count, float delay, Action onFinished)
     {
         // Generated implementations: 3, 92 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -43,9 +43,9 @@ class UIUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIUtility.<>c__DisplayClass25_0>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
@@ -200,7 +200,7 @@ class UIUtility
     public static Tweener FadeAlpha(Graphic image, float target, float duration, float delay, Action onFinished)
     {
         // Generated implementations: 3, 92 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -212,9 +212,9 @@ class UIUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIUtility.<>c__DisplayClass26_0>(/* … */);
         if (x19 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
@@ -834,7 +834,7 @@ class UIUtility
     public static void ShowDownloadErrorDialog(AssetBundleManager.DownloadInfo downloadInfo, Action onCancel)
     {
         // Generated implementations: 3, 208 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B38;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -852,9 +852,9 @@ class UIUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B38:
+    B39:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIUtility.<>c__DisplayClass35_0>(/* … */);
         if (x21 == 0) goto B30;
         UnresolvedCall();
         if (x8 == 0) goto B30;
@@ -1387,7 +1387,7 @@ class UIUtility
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B154;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIUtility.<>c__DisplayClass23_0>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B216;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B145;
@@ -1568,7 +1568,21 @@ class UIUtility
 
     public static ChainDialogPlayer ShowRewardDialog(UserResource[] userResources, string rewardTitleKey, string rewardBodyText, MasterTopic[] unlockTopics, Action onFinished, int[] pairCharacterIds, DialogBase.OpenSE se = (DialogBase.OpenSE)1, ChainDialogPlayer chainDialogPlayer, bool shouldPlayDialog = true, bool isForceShowInnerText = false, GachaExtraResourceDisplayType displayType = (GachaExtraResourceDisplayType)0)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B1152;
+        if ((w8 & (1UL << 0)) != 0) goto B1310;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1690,7 +1704,9 @@ class UIUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B1152:
+    B1310:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -1714,7 +1730,7 @@ class UIUtility
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         // cmp w20, #1
-        if (ArmCondition.NE) goto B1156;
+        if (ArmCondition.NE) goto B1311;
         if (w8 == 0) goto B1153;
         if (x19 != 0) goto B11;
         goto B8;
@@ -1736,13 +1752,13 @@ class UIUtility
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
 
-    B1156:
+    B1311:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x23 == 0) goto B1180;
+        if (x22 == 0) goto B1338;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B1180;
-        goto B1158;
+        if (ArmCondition.LT) goto B1338;
+        goto B1314;
 
     B15:
         if (w8 == 0) goto B82;
@@ -1750,74 +1766,74 @@ class UIUtility
     B16:
         CP.LogUtility.LogError(/* … */);
 
-    B17:
-        // cmp w27, w8
-        if (ArmCondition.GE) goto B1180;
+    B1313:
+        // cmp w24, w8
+        if (ArmCondition.GE) goto B1338;
 
-    B1158:
-        if (x28 == 0) goto B602;
+    B1314:
+        if (x25 == 0) goto B602;
         <PrivateImplementationDetails>.ComputeStringHash(/* … */);
-        // cmp w0, w8
+        // cmp w0, w26
         if (ArmCondition.HS) goto B26;
         // cmp w0, w8
         if (ArmCondition.HS) goto B32;
         // cmp w0, w8
-        if (ArmCondition.EQ) goto B1166;
+        if (ArmCondition.EQ) goto B1325;
         // cmp w0, w8
-        if (ArmCondition.NE) goto B1169;
+        if (ArmCondition.NE) goto B1327;
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B1169;
+        if ((w0 & (1UL << 0)) == 0) goto B1327;
         if (x0 == 0) goto B675;
         UnresolvedCall();
-        goto B17;
+        goto B1313;
 
     B26:
         // cmp w0, w8
         if (ArmCondition.HI) goto B42;
         if (ArmCondition.EQ) goto B48;
         // cmp w0, w8
-        if (ArmCondition.NE) goto B1169;
+        if (ArmCondition.NE) goto B1327;
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B1169;
-        if (x0 == 0) goto B671;
+        if ((w0 & (1UL << 0)) == 0) goto B1327;
+        if (x20 == 0) goto B671;
         UnresolvedCall();
-        goto B17;
+        goto B1313;
 
     B32:
         // cmp w0, w8
         if (ArmCondition.EQ) goto B51;
         // cmp w0, w8
-        if (ArmCondition.NE) goto B1169;
+        if (ArmCondition.NE) goto B1327;
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B1169;
+        if ((w0 & (1UL << 0)) == 0) goto B1327;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B674;
         MasterDataManager.GetMasterCostume3D(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x24 == 0) goto B673;
+        if (x23 == 0) goto B673;
         if (x0 == 0) goto B672;
         MasterDataManager.GetMasterGameCharacter(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIUtility.<>c__DisplayClass18_0>(/* … */);
         if (w8 == 0) goto B60;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B1175;
-        if (x0 == 0) goto B706;
+        if (ArmCondition.NE) goto B1333;
+        if (x0 == 0) goto B704;
         UnresolvedCall();
-        goto B17;
+        goto B1313;
 
     B42:
         // cmp w0, w8
         if (ArmCondition.EQ) goto B52;
         // cmp w0, w8
-        if (ArmCondition.NE) goto B1169;
+        if (ArmCondition.NE) goto B1327;
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B1169;
+        if ((w0 & (1UL << 0)) == 0) goto B1327;
         if (x0 == 0) goto B669;
         UnresolvedCall();
-        goto B17;
+        goto B1313;
 
-    B1166:
+    B1325:
         System.String.op_Equality(/* … */);
         goto B49;
 
@@ -1825,70 +1841,70 @@ class UIUtility
         System.String.op_Equality(/* … */);
 
     B49:
-        if ((w0 & (1UL << 0)) != 0) goto B17;
-        goto B1169;
+        if ((w0 & (1UL << 0)) != 0) goto B1313;
+        goto B1327;
 
     B51:
         System.String.op_Equality(/* … */);
-        goto B1169;
+        goto B1327;
 
     B52:
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B1169;
+        if ((w0 & (1UL << 0)) == 0) goto B1327;
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiItemModel>(/* … */);
         if (x19 == 0) goto B670;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B65;
+        if (ArmCondition.EQ) goto B61;
         // cmp w8, #2
-        if (ArmCondition.NE) goto B1173;
-        if (x0 == 0) goto B704;
+        if (ArmCondition.NE) goto B1331;
+        if (x0 == 0) goto B702;
         UnresolvedCall();
-        goto B17;
+        goto B1313;
 
-    B1169:
-        if (x25 == 0) goto B613;
+    B1327:
+        if (x27 == 0) goto B613;
         UnresolvedCall();
-        goto B17;
+        goto B1313;
 
     B60:
         // cmp w8, #3
-        if (ArmCondition.NE) goto B70;
-        if (x0 == 0) goto B712;
+        if (ArmCondition.NE) goto B1334;
+        if (x20 == 0) goto B710;
         UnresolvedCall();
-        goto B17;
+        goto B1313;
 
-    B65:
-        if (x0 == 0) goto B705;
+    B61:
+        if (x0 == 0) goto B703;
         UnresolvedCall();
-        goto B17;
+        goto B1313;
 
-    B1173:
-        if (x25 == 0) goto B703;
+    B1331:
+        if (x27 == 0) goto B701;
         UnresolvedCall();
-        goto B17;
+        goto B1313;
 
-    B1175:
+    B1333:
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x8 == 0) goto B76;
         if ((w8 & (1UL << 0)) == 0) goto B77;
         goto B78;
 
-    B70:
-        if (x26 == 0) goto B711;
+    B1334:
+        if (x27 == 0) goto B709;
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x19 == 0) goto B710;
+        if (x19 == 0) goto B708;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B17;
-        if (x0 == 0) goto B722;
+        if ((w0 & (1UL << 0)) != 0) goto B1313;
+        if (x0 == 0) goto B719;
         UnresolvedCall();
-        if (x22 == 0) goto B721;
+        if (x0 == 0) goto B718;
         UnresolvedCall();
-        goto B17;
+        goto B1313;
 
     B76:
         UnresolvedCall();
@@ -1910,34 +1926,34 @@ class UIUtility
         UnresolvedCall();
         goto B16;
 
-    B1180:
-        if (x26 == 0) goto B1244;
+    B1338:
+        if (x26 == 0) goto B1386;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B1244;
-        goto B1303;
+        if (ArmCondition.LT) goto B1386;
+        goto B1340;
 
     B86:
-        if (w8 == 0) goto B180;
+        if (w8 == 0) goto B1372;
 
     B87:
         CP.LogUtility.LogError(/* … */);
 
     B88:
         // cmp w27, w8
-        if (ArmCondition.GE) goto B1244;
+        if (ArmCondition.GE) goto B1386;
 
-    B1303:
+    B1340:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x23 == 0) goto B603;
+        CallConstructor<UIUtility.<>c__DisplayClass18_1>(/* … */);
+        if (x22 == 0) goto B603;
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B95;
         if (w8 != 0) goto B1184;
         UnresolvedCall();
 
     B1184:
-        if (w8 == 0) goto B1191;
-        if (x22 != 0) goto B133;
+        if (w8 == 0) goto B1344;
+        if (x23 != 0) goto B133;
         goto B107;
 
     B95:
@@ -1947,8 +1963,8 @@ class UIUtility
         UnresolvedCall();
 
     B1187:
-        if (w8 == 0) goto B1205;
-        if (x22 != 0) goto B1209;
+        if (w8 == 0) goto B1347;
+        if (x23 != 0) goto B1209;
         goto B1206;
 
     B100:
@@ -1958,13 +1974,13 @@ class UIUtility
         UnresolvedCall();
 
     B1190:
-        if (w8 == 0) goto B1216;
-        if (x22 != 0) goto B146;
+        if (w8 == 0) goto B1349;
+        if (x23 != 0) goto B146;
         goto B143;
 
-    B1191:
+    B1344:
         UnresolvedCall();
-        if (x22 != 0) goto B133;
+        if (x23 != 0) goto B133;
 
     B107:
         if (w9 != 0) goto B1193;
@@ -1978,7 +1994,7 @@ class UIUtility
     B133:
         System.Linq.Enumerable.All<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B88;
-        if (x0 == 0) goto B634;
+        if (x0 == 0) goto B632;
         UnresolvedCall();
         goto B88;
 
@@ -1996,28 +2012,28 @@ class UIUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B689;
         MasterDataManager.GetMasterEventStory(/* … */);
-        if (x0 == 0) goto B171;
+        if (x0 == 0) goto B1363;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B701;
+        if (x0 == 0) goto B700;
         MasterDataManager.GetMasterEvent(/* … */);
-        if (x22 == 0) goto B702;
+        if (x24 == 0) goto B1464;
         UnresolvedCall();
         if (x8 == 0) goto B181;
         _ = MasterReleaseCondition.ReleaseConditionType;
         // cmp w0, #0x15
         if (ArmCondition.NE) goto B201;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x19 == 0) goto B717;
+        CallConstructor<UIUtility.<>c__DisplayClass18_2>(/* … */);
+        if (x23 == 0) goto B713;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) != 0) goto B1232;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B239;
         goto B1233;
 
-    B1205:
+    B1347:
         UnresolvedCall();
-        if (x22 != 0) goto B1209;
+        if (x23 != 0) goto B1209;
 
     B1206:
         if (w9 != 0) goto B1208;
@@ -2037,18 +2053,18 @@ class UIUtility
 
     B1212:
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B88;
+        if ((w0 & (1UL << 0)) == 0) goto B1350;
         if (w8 != 0) goto B1215;
         UnresolvedCall();
 
     B1215:
-        if (w8 == 0) goto B1219;
-        if (x22 != 0) goto B160;
-        goto B157;
+        if (w8 == 0) goto B1356;
+        if (x23 != 0) goto B1360;
+        goto B1357;
 
-    B1216:
+    B1349:
         UnresolvedCall();
-        if (x22 != 0) goto B146;
+        if (x23 != 0) goto B146;
 
     B143:
         if (w9 != 0) goto B1218;
@@ -2066,12 +2082,23 @@ class UIUtility
         UnresolvedCall();
         goto B88;
 
+    B1350:
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B88;
+        if (w8 != 0) goto B1353;
+        UnresolvedCall();
+
+    B1353:
+        if (w8 == 0) goto B1373;
+        if (x23 != 0) goto B160;
+        goto B157;
+
     B149:
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
-        if (x8 == 0) goto B174;
-        if ((w8 & (1UL << 0)) == 0) goto B175;
-        goto B176;
+        if (x8 == 0) goto B1366;
+        if ((w8 & (1UL << 0)) == 0) goto B1367;
+        goto B1368;
 
     B152:
         System.Int32.ToString(/* … */);
@@ -2080,9 +2107,59 @@ class UIUtility
         if ((w8 & (1UL << 0)) == 0) goto B193;
         goto B194;
 
-    B1219:
+    B1356:
         UnresolvedCall();
-        if (x22 != 0) goto B160;
+        if (x23 != 0) goto B1360;
+
+    B1357:
+        if (w9 != 0) goto B1359;
+        UnresolvedCall();
+
+    B1359:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B1360:
+        System.Linq.Enumerable.All<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B88;
+        WorldBloomPairUtility.TryResolveUnlockPairStory(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B88;
+        CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x0 == 0) goto B711;
+        UnresolvedCall();
+        goto B88;
+
+    B1363:
+        System.Int32.ToString(/* … */);
+        System.String.Concat(/* … */);
+        if (x8 == 0) goto B223;
+        if ((w8 & (1UL << 0)) == 0) goto B224;
+        goto B225;
+
+    B1366:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B1368;
+
+    B1367:
+        UnresolvedCall();
+
+    B1368:
+        if (w8 != 0) goto B1370;
+        UnresolvedCall();
+
+    B1370:
+        if ((w8 & (1UL << 0)) != 0) goto B86;
+        UnresolvedCall();
+        goto B86;
+
+    B1372:
+        UnresolvedCall();
+        goto B87;
+
+    B1373:
+        UnresolvedCall();
+        if (x23 != 0) goto B160;
 
     B157:
         if (w9 != 0) goto B1221;
@@ -2100,48 +2177,21 @@ class UIUtility
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B88;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x19 == 0) goto B714;
-        if (x0 == 0) goto B713;
+        if (x19 == 0) goto B721;
+        if (x0 == 0) goto B720;
         MasterDataManager.GetMasterGameCharacterUnit(/* … */);
-        if (x0 == 0) goto B715;
+        if (x0 == 0) goto B722;
         System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B88;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B724;
+        if (x0 == 0) goto B727;
         MasterDataManager.GetMasterGameCharacterUnit(/* … */);
-        if (x0 == 0) goto B723;
+        if (x0 == 0) goto B728;
         System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B88;
-        if (x0 == 0) goto B729;
+        if (x0 == 0) goto B730;
         UnresolvedCall();
         goto B88;
-
-    B171:
-        System.Int32.ToString(/* … */);
-        System.String.Concat(/* … */);
-        if (x8 == 0) goto B223;
-        if ((w8 & (1UL << 0)) == 0) goto B224;
-        goto B225;
-
-    B174:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B176;
-
-    B175:
-        UnresolvedCall();
-
-    B176:
-        if (w8 != 0) goto B178;
-        UnresolvedCall();
-
-    B178:
-        if ((w8 & (1UL << 0)) != 0) goto B86;
-        UnresolvedCall();
-        goto B86;
-
-    B180:
-        UnresolvedCall();
-        goto B87;
 
     B181:
         System.Int32.ToString(/* … */);
@@ -2197,16 +2247,16 @@ class UIUtility
         // cmp w0, #0x17
         if (ArmCondition.NE) goto B232;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B726;
+        if (x0 == 0) goto B723;
         MasterDataManager.GetMasterWorldBloomAll(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B1224;
+        if (w8 != 0) goto B1375;
         UnresolvedCall();
 
-    B1224:
-        if (x22 != 0) goto B1227;
+    B1375:
+        if (x24 != 0) goto B1227;
         if (w9 != 0) goto B1226;
         UnresolvedCall();
 
@@ -2218,8 +2268,8 @@ class UIUtility
     B1227:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B725;
-        if (x9 == 0) goto B727;
+        if (x8 == 0) goto B724;
+        if (x9 == 0) goto B725;
         if (w8 != 0) goto B1229;
         UnresolvedCall();
 
@@ -2254,7 +2304,7 @@ class UIUtility
         _ = MasterReleaseCondition.ReleaseConditionType;
         // cmp w0, #0x16
         if (ArmCondition.NE) goto B262;
-        if (x8 == 0) goto B730;
+        if (x8 == 0) goto B729;
         if (w8 != 0) goto B1230;
         UnresolvedCall();
 
@@ -2275,38 +2325,43 @@ class UIUtility
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B718;
+        if (x0 == 0) goto B716;
         MasterDataManager.GetMasterWorldBloomAll(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B716;
-        if (x8 == 0) goto B719;
-        if (x9 == 0) goto B720;
+        if (x8 == 0) goto B714;
+        if (x8 == 0) goto B717;
+        if (x9 == 0) goto B715;
         if (w8 != 0) goto B246;
         UnresolvedCall();
 
     B246:
-        if ((w8 & (1UL << 0)) != 0) goto B248;
+        if ((w8 & (1UL << 0)) != 0) goto B1380;
         UnresolvedCall();
 
-    B248:
+    B1380:
         if (w8 != 0) goto B1235;
         UnresolvedCall();
 
     B1235:
         TimeUtility.GetCurrentTimestamp(/* … */);
         System.Int64.Equals(/* … */);
-        if (w0 == 0) goto B1238;
+        if (w0 == 0) goto B1382;
         System.Int64.Equals(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B88;
+        if ((w0 & (1UL << 0)) != 0) goto B1383;
         // cmp x8, x19
         if (ArmCondition.GT) goto B88;
         goto B262;
 
-    B1238:
+    B1382:
         // cmp x19, x20
-        if (ArmCondition.LT) goto B88;
+        if (ArmCondition.GE) goto B1384;
+
+    B1383:
+        goto B88;
+
+    B1384:
         // cmp x8, x19
         if (ArmCondition.LE) goto B88;
 
@@ -2315,11 +2370,11 @@ class UIUtility
         UnresolvedCall();
 
     B1240:
-        if (w8 != 0) goto B266;
+        if (w8 != 0) goto B1385;
         UnresolvedCall();
 
-    B266:
-        if (x22 != 0) goto B270;
+    B1385:
+        if (x23 != 0) goto B270;
         if (w9 != 0) goto B1243;
         UnresolvedCall();
 
@@ -2331,12 +2386,19 @@ class UIUtility
     B270:
         System.Linq.Enumerable.All<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B88;
-        if (x0 == 0) goto B728;
+        if (x0 == 0) goto B726;
         UnresolvedCall();
         goto B88;
 
-    B1244:
-        if (x8 != 0) goto B1245;
+    B1386:
+        if (x27 == 0) goto B274;
+        if (w8 == 0) goto B295;
+
+    B1388:
+        if (x19 != 0) goto B285;
+        goto B282;
+
+    B274:
         if (w8 != 0) goto B276;
         UnresolvedCall();
 
@@ -2344,13 +2406,9 @@ class UIUtility
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B683;
         ScreenManager.CreateChainDialogPlayer(/* … */);
+        if (w8 != 0) goto B1388;
 
-    B1245:
-        if (w8 == 0) goto B1247;
-        if (x19 != 0) goto B285;
-        goto B282;
-
-    B1247:
+    B295:
         UnresolvedCall();
         if (x19 != 0) goto B285;
 
@@ -2366,34 +2424,34 @@ class UIUtility
     B285:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B288;
-        if (x22 != 0) goto B292;
+        if (x22 != 0) goto B1393;
         goto B289;
 
     B288:
         UnresolvedCall();
-        if (x22 != 0) goto B292;
+        if (x22 != 0) goto B1393;
 
     B289:
-        if (w9 != 0) goto B1249;
+        if (w9 != 0) goto B1392;
         UnresolvedCall();
 
-    B1249:
+    B1392:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B292:
+    B1393:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Except<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B295;
-        if (x19 != 0) goto B299;
+        if (w8 == 0) goto B1394;
+        if (x19 != 0) goto B1395;
         goto B296;
 
-    B295:
+    B1394:
         UnresolvedCall();
-        if (x19 != 0) goto B299;
+        if (x19 != 0) goto B1395;
 
     B296:
         if (w9 != 0) goto B1251;
@@ -2404,15 +2462,15 @@ class UIUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B299:
+    B1395:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B1253;
-        if (x23 != 0) goto B1256;
+        if (w8 == 0) goto B1397;
+        if (x22 != 0) goto B1398;
         goto B303;
 
-    B1253:
+    B1397:
         UnresolvedCall();
-        if (x23 != 0) goto B1256;
+        if (x22 != 0) goto B1398;
 
     B303:
         if (w9 != 0) goto B1255;
@@ -2423,13 +2481,13 @@ class UIUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B1256:
+    B1398:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Except<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        if (x25 == 0) goto B657;
-        if (x27 == 0) goto B658;
+        if (x8 == 0) goto B657;
+        if (x25 == 0) goto B658;
         if (x0 == 0) goto B659;
         // cmp w8, #6
         if (ArmCondition.GE) goto B329;
@@ -2452,13 +2510,13 @@ class UIUtility
 
     B318:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B1261;
+        if ((w0 & (1UL << 0)) == 0) goto B1401;
         if (w8 != 0) goto B1259;
         UnresolvedCall();
 
     B1259:
         UIUtility.ShowCommonRewardHorizonDialog(/* … */);
-        goto B1261;
+        goto B1401;
 
     B329:
         System.Linq.Enumerable.Concat<__Il2CppFullySharedGenericType>(/* … */);
@@ -2470,7 +2528,7 @@ class UIUtility
     B1260:
         UIUtility.ShowCommonRewardVerticalDialog(/* … */);
 
-    B1261:
+    B1401:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B1262;
         if (w8 != 0) goto B342;
@@ -2493,8 +2551,8 @@ class UIUtility
         // cmp w8, #1
         if (ArmCondition.LT) goto B362;
         // cmp w8, #5
-        if (ArmCondition.LS) goto B1266;
-        if (x24 == 0) goto B684;
+        if (ArmCondition.LS) goto B1405;
+        if (x27 == 0) goto B684;
         ChainDialogPlayer.Chain1ButtonDialog<object>(/* … */);
         if (w8 != 0) goto B353;
         UnresolvedCall();
@@ -2502,12 +2560,12 @@ class UIUtility
     B353:
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B362;
-        if (x22 == 0) goto B707;
+        if (x19 == 0) goto B705;
         CommonRewardVerticalListDialog.Setup(/* … */);
         goto B362;
 
-    B1266:
-        if (x24 == 0) goto B685;
+    B1405:
+        if (x27 == 0) goto B685;
         ChainDialogPlayer.ChainSubWindowDialog<object>(/* … */);
         if (w8 != 0) goto B359;
         UnresolvedCall();
@@ -2516,35 +2574,35 @@ class UIUtility
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B362;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
-        if (x22 == 0) goto B708;
+        if (x19 == 0) goto B706;
         CommonRewardSubWindowDialog.Setup(/* … */);
 
     B362:
         if (x8 == 0) goto B661;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B1270;
-        if (x24 == 0) goto B667;
+        if (ArmCondition.LT) goto B1409;
+        if (x27 == 0) goto B667;
         ChainDialogPlayer.ChainSubWindowDialog<object>(/* … */);
         if (w8 != 0) goto B367;
         UnresolvedCall();
 
     B367:
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B1270;
+        if ((w0 & (1UL << 0)) == 0) goto B1409;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
-        if (x22 == 0) goto B686;
+        if (x19 == 0) goto B686;
         CommonRewardSubWindowDialog.Setup(/* … */);
 
-    B1270:
-        if (x28 == 0) goto B662;
+    B1409:
+        if (x0 == 0) goto B662;
         // cmp w8, #1
         if (ArmCondition.LT) goto B394;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-        if (x24 == 0) goto B389;
+        if (x27 == 0) goto B389;
 
     B374:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B387;
+        if ((w0 & (1UL << 0)) == 0) goto B390;
         if ((w9 & (1UL << 0)) != 0) goto B1272;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B379;
@@ -2575,19 +2633,16 @@ class UIUtility
         HonorRewardSubWindowDialog.Setup(/* … */);
         goto B374;
 
-    B387:
-
-    B388:
-        goto B391;
-
     B389:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if (w0 != 0) goto B691;
 
+    B390:
+
     B391:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x0 != 0) goto B668;
-        // cmp w19, #0x44
+        // cmp w19, #0x46
         if (ArmCondition.EQ) goto B394;
         if (w19 != 0) goto B1300;
 
@@ -2608,7 +2663,7 @@ class UIUtility
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B429;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIUtility.<>c__DisplayClass18_3>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B1274;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B404;
@@ -2634,7 +2689,7 @@ class UIUtility
         if (x0 == 0) goto B612;
         if (x24 == 0) goto B412;
         UnresolvedCall();
-        if (x0 == 0) goto B624;
+        if (x0 == 0) goto B1457;
 
     B412:
         if (w8 == 0) goto B610;
@@ -2653,7 +2708,7 @@ class UIUtility
         goto B399;
 
     B418:
-        if (x8 == 0) goto B625;
+        if (x8 == 0) goto B623;
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
         if (x8 == 0) goto B422;
@@ -2685,7 +2740,7 @@ class UIUtility
     B430:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x0 != 0) goto B677;
-        // cmp w19, #0x47
+        // cmp w19, #0x49
         if (ArmCondition.EQ) goto B1275;
         if (w19 != 0) goto B1300;
 
@@ -2730,9 +2785,9 @@ class UIUtility
         if (x0 == 0) goto B438;
         MasterResourceBox.IsExistDetails(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B438;
-        if (x8 == 0) goto B632;
+        if (x8 == 0) goto B630;
         if (w9 == 0) goto B651;
-        if (x8 == 0) goto B632;
+        if (x8 == 0) goto B630;
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B438;
         System.String.op_Equality(/* … */);
@@ -2770,7 +2825,7 @@ class UIUtility
     B1279:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x19 != 0) goto B681;
-        // cmp w20, #0x4b
+        // cmp w20, #0x4d
         if (ArmCondition.EQ) goto B469;
         if (w20 != 0) goto B1300;
 
@@ -2791,7 +2846,7 @@ class UIUtility
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B498;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIUtility.<>c__DisplayClass18_4>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B1281;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B479;
@@ -2815,14 +2870,14 @@ class UIUtility
         if (x0 == 0) goto B487;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x0 == 0) goto B623;
-        ChainDialogPlayer.ChainSubWindowDialog<object>(/* … */);
         if (x0 == 0) goto B622;
+        ChainDialogPlayer.ChainSubWindowDialog<object>(/* … */);
+        if (x0 == 0) goto B621;
         MusicDifficultyUnlockSubWindowDialog.Setup(/* … */);
         goto B474;
 
     B487:
-        if (x8 == 0) goto B633;
+        if (x8 == 0) goto B631;
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
         if (x8 == 0) goto B491;
@@ -2854,14 +2909,14 @@ class UIUtility
     B1282:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x0 != 0) goto B688;
-        // cmp w19, #0x51
+        // cmp w19, #0x53
         if (ArmCondition.EQ) goto B502;
         if (w19 != 0) goto B1300;
 
     B502:
         if (x8 == 0) goto B679;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B560;
+        if (ArmCondition.LT) goto B1422;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B507;
 
@@ -2875,7 +2930,7 @@ class UIUtility
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B556;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIUtility.<>c__DisplayClass18_5>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B1284;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B512;
@@ -2898,13 +2953,13 @@ class UIUtility
         MasterDataManager.GetMasterEventStoryEpisode(/* … */);
         if (x0 == 0) goto B532;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B629;
+        if (x0 == 0) goto B627;
         MasterDataManager.GetMasterEventStory(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x23 == 0) goto B627;
-        if (x0 == 0) goto B626;
+        if (x23 == 0) goto B625;
+        if (x0 == 0) goto B1461;
         MasterDataManager.GetMasterEvent(/* … */);
-        if (x0 == 0) goto B628;
+        if (x0 == 0) goto B626;
         MasterEvent.IsWorldBloomEvent(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B536;
         WorldBloomChapterUtility.GetChapterEpisodeTitle(/* … */);
@@ -2930,10 +2985,10 @@ class UIUtility
 
     B531:
         WordingManager.GetFormat(/* … */);
-        goto B546;
+        goto B1419;
 
     B532:
-        if (x8 == 0) goto B644;
+        if (x8 == 0) goto B635;
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
         if (x8 == 0) goto B549;
@@ -2965,12 +3020,12 @@ class UIUtility
     B545:
         WordingManager.GetFormat(/* … */);
 
-    B546:
+    B1419:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x0 == 0) goto B631;
+        if (x0 == 0) goto B629;
         ChainDialogPlayer.ChainSubWindowDialog<object>(/* … */);
-        if (x0 == 0) goto B630;
+        if (x0 == 0) goto B628;
         StoryUnlockDialog.Setup(/* … */);
         goto B507;
 
@@ -2998,13 +3053,98 @@ class UIUtility
 
     B1285:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x0 != 0) goto B690;
-        // cmp w19, #0x55
+        if (x0 != 0) goto B1462;
+        // cmp w19, #0x57
+        if (ArmCondition.EQ) goto B1422;
+        if (w19 != 0) goto B1300;
+
+    B1422:
+        if (x8 == 0) goto B687;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B560;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+        goto B1427;
+
+    B1425:
+        if (w8 == 0) goto B1450;
+
+    B1426:
+        CP.LogUtility.LogError(/* … */);
+
+    B1427:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B1451;
+        UnresolvedCall();
+        CallConstructor<UIUtility.<>c__DisplayClass18_6>(/* … */);
+        if ((w9 & (1UL << 0)) != 0) goto B1431;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B1432;
+        goto B1433;
+
+    B1431:
+        if ((w9 & (1UL << 0)) != 0) goto B1433;
+
+    B1432:
+        UnresolvedCall();
+
+    B1433:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x19 == 0) goto B619;
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x0 == 0) goto B620;
+        ChainDialogPlayer.ChainSubWindowDialog<object>(/* … */);
+        if (w8 != 0) goto B1437;
+        UnresolvedCall();
+
+    B1437:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B1442;
+        if (x8 == 0) goto B633;
+        System.Int32.ToString(/* … */);
+        System.String.Concat(/* … */);
+        if (x8 == 0) goto B1444;
+        if ((w8 & (1UL << 0)) == 0) goto B1445;
+        goto B1446;
+
+    B1442:
+        if (x19 == 0) goto B634;
+        StoryUnlockDialog.Setup(/* … */);
+        goto B1427;
+
+    B1444:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B1446;
+
+    B1445:
+        UnresolvedCall();
+
+    B1446:
+        if (w8 != 0) goto B1448;
+        UnresolvedCall();
+
+    B1448:
+        if ((w8 & (1UL << 0)) != 0) goto B1425;
+        UnresolvedCall();
+        goto B1425;
+
+    B1450:
+        UnresolvedCall();
+        goto B1426;
+
+    B1451:
+
+    B1452:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x0 != 0) goto B1463;
+        // cmp w19, #0x5d
         if (ArmCondition.EQ) goto B560;
         if (w19 != 0) goto B1300;
 
     B560:
-        if (x8 == 0) goto B687;
+        if (x8 == 0) goto B690;
         // cmp w8, #1
         if (ArmCondition.LT) goto B594;
         UnresolvedCall();
@@ -3022,7 +3162,7 @@ class UIUtility
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B590;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIUtility.<>c__DisplayClass18_7>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B1290;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B568;
@@ -3037,28 +3177,28 @@ class UIUtility
     B1291:
         UnresolvedCall();
         UnresolvedCall();
-        if (x22 == 0) goto B620;
+        if (x22 == 0) goto B1459;
         UnresolvedCall();
-        if (x8 == 0) goto B621;
-        if (x19 == 0) goto B619;
+        if (x8 == 0) goto B1460;
+        if (x19 == 0) goto B1458;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B1287;
-        if (x24 == 0) goto B638;
+        if (x24 == 0) goto B639;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B643;
-        if (x0 == 0) goto B636;
+        if (x8 == 0) goto B644;
+        if (x0 == 0) goto B637;
         MasterDataManager.GetMasterReleaseCondition(/* … */);
-        if (x0 == 0) goto B641;
+        if (x0 == 0) goto B642;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x0 == 0) goto B640;
+        if (x0 == 0) goto B641;
         ChainDialogPlayer.ChainSubWindowDialog<object>(/* … */);
-        if (x9 == 0) goto B639;
-        if (w8 == 0) goto B637;
+        if (x9 == 0) goto B640;
+        if (w8 == 0) goto B638;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B642;
-        if (x0 == 0) goto B635;
+        if (ArmCondition.EQ) goto B643;
+        if (x0 == 0) goto B636;
         InGameCutInCharacterUnlockDialog.Setup(/* … */);
         goto B563;
 
@@ -3070,14 +3210,14 @@ class UIUtility
 
     B1297:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x0 != 0) goto B700;
-        // cmp w19, #0x5b
+        if (x0 != 0) goto B707;
+        // cmp w19, #0x61
         if (ArmCondition.EQ) goto B594;
         if (w19 != 0) goto B1300;
 
     B594:
         if ((w8 & (1UL << 0)) == 0) goto B1300;
-        if (x24 == 0) goto B709;
+        if (x27 == 0) goto B712;
         ChainDialogPlayer.Play(/* … */);
 
     B1300:
@@ -3179,12 +3319,28 @@ class UIUtility
         UnresolvedCall();
         goto B1150;
 
+    B1457:
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B1150;
+
     B623:
         UnresolvedCall();
         goto B1150;
 
-    B624:
+    B1458:
         UnresolvedCall();
+        goto B1150;
+
+    B1459:
+        UnresolvedCall();
+        goto B1150;
+
+    B1460:
+        UnresolvedCall();
+        goto B1150;
+
+    B1461:
         UnresolvedCall();
         goto B1150;
 
@@ -3448,6 +3604,10 @@ class UIUtility
         UnresolvedCall();
         goto B1150;
 
+    B1462:
+        UnresolvedCall();
+        goto B1150;
+
     B691:
         if ((w8 & (1UL << 0)) != 0) goto B693;
         UnresolvedCall();
@@ -3463,6 +3623,14 @@ class UIUtility
 
     B697:
         WordingManager.Get(/* … */);
+        UnresolvedCall();
+        goto B1150;
+
+    B1463:
+        UnresolvedCall();
+        goto B1150;
+
+    B1464:
         UnresolvedCall();
         goto B1150;
 
@@ -3594,7 +3762,12 @@ class UIUtility
         goto B1131;
         goto B1131;
         goto B1131;
+        goto B1131;
+        goto B1131;
         goto B1092;
+        goto B1131;
+        goto B1131;
+        goto B1131;
         goto B1131;
         goto B1131;
         goto B1131;
@@ -3660,6 +3833,8 @@ class UIUtility
         goto B1131;
         goto B1131;
         goto B1131;
+        goto B1131;
+        goto B929;
         goto B929;
         goto B1131;
         goto B1131;
@@ -3686,9 +3861,13 @@ class UIUtility
         goto B1131;
         goto B1131;
         goto B1131;
+        goto B1131;
+        goto B1131;
         goto B1092;
         goto B929;
         goto B929;
+        goto B929;
+        goto B1131;
         goto B1131;
         goto B1131;
         goto B1131;
@@ -3731,12 +3910,12 @@ class UIUtility
         goto B1131;
         goto B929;
         goto B929;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
+        goto B929;
+        goto B929;
+        goto B929;
+        goto B929;
+        goto B929;
+        goto B929;
         goto B1131;
         goto B1131;
         goto B1131;
@@ -3773,7 +3952,7 @@ class UIUtility
         goto B1131;
 
     B913:
-        goto B1144;
+        goto B1508;
         goto B1131;
         goto B1131;
         goto B1131;
@@ -3785,38 +3964,15 @@ class UIUtility
         goto B929;
         goto B1131;
         goto B1131;
+        goto B929;
+        goto B929;
+        goto B929;
+        goto B929;
         goto B929;
         goto B929;
 
     B929:
-        goto B1144;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1131;
-        goto B1097;
+        goto B1508;
         goto B1131;
         goto B1131;
         goto B1131;
@@ -3840,12 +3996,51 @@ class UIUtility
         goto B1131;
         goto B1131;
         goto B1097;
+        goto B1131;
+        goto B1131;
+        goto B1131;
+        goto B1131;
+        goto B1131;
+        goto B1131;
+        goto B1131;
+        goto B1131;
+        goto B1131;
+        goto B1131;
+        goto B1131;
+        goto B1131;
+        goto B1131;
+        goto B1131;
+        goto B1131;
+        goto B1131;
+        goto B1131;
+        goto B1131;
+        goto B1131;
+        goto B1131;
+        goto B1051;
+        goto B1131;
+        goto B1131;
+        goto B1131;
+        goto B1097;
         goto B1097;
         goto B1065;
         goto B1065;
         goto B1065;
         goto B1065;
         goto B1065;
+        goto B1480;
+        goto B1480;
+        goto B1480;
+        goto B1480;
+        goto B1480;
+        goto B1480;
+        goto B1480;
+        goto B1480;
+        goto B1480;
+        goto B1480;
+        goto B1480;
+        goto B1480;
+        goto B1480;
+        goto B1480;
         goto B1065;
         goto B1065;
         goto B1065;
@@ -3854,26 +4049,17 @@ class UIUtility
         goto B1051;
         goto B1051;
         goto B1051;
-        goto B1051;
-        goto B1051;
-        goto B1051;
-        goto B1051;
-        goto B1051;
-        goto B1051;
-        goto B1051;
-        goto B1051;
-        goto B1051;
         goto B1131;
         goto B1131;
         goto B1131;
         goto B1131;
+        goto B1497;
         goto B1081;
         goto B1081;
         goto B1081;
         goto B1116;
         goto B1116;
         goto B1116;
-        goto B1108;
         goto B1092;
         goto B1092;
         goto B1097;
@@ -3896,6 +4082,14 @@ class UIUtility
         goto B1065;
         goto B1065;
         goto B1065;
+        goto B1497;
+        goto B1480;
+        goto B1480;
+        goto B1480;
+        goto B1480;
+
+    B1480:
+        goto B1498;
         goto B1105;
         goto B1105;
         goto B1105;
@@ -3904,7 +4098,7 @@ class UIUtility
         goto B1081;
         goto B1081;
         goto B1081;
-        goto B1108;
+        goto B1051;
         goto B1051;
         goto B1051;
         goto B1051;
@@ -3913,7 +4107,7 @@ class UIUtility
         goto B1092;
 
     B1051:
-        goto B1109;
+        goto B1493;
         goto B1116;
         goto B1116;
         goto B1116;
@@ -3929,11 +4123,13 @@ class UIUtility
         goto B1065;
 
     B1065:
-        goto B1117;
+        goto B1502;
         goto B1131;
         goto B1131;
         goto B1116;
+        goto B1492;
         goto B1116;
+        goto B1497;
         goto B1105;
         goto B1105;
         goto B1105;
@@ -3947,10 +4143,24 @@ class UIUtility
         goto B1081;
 
     B1081:
-        goto B1134;
+        goto B1506;
         goto B1133;
         goto B1133;
-        goto B1108;
+        goto B1492;
+        goto B1492;
+
+    B1492:
+
+    B1493:
+        // cmp w23, #1
+        if (ArmCondition.NE) goto B1496;
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B1452;
+
+    B1496:
+        UnresolvedCall();
+        goto B1508;
         goto B1092;
         goto B1092;
         goto B1092;
@@ -3960,15 +4170,28 @@ class UIUtility
         goto B1097;
 
     B1092:
-        goto B1122;
+        goto B1503;
         goto B1131;
         goto B1131;
         goto B1131;
         goto B1131;
 
     B1097:
-        goto B1127;
+        goto B1505;
         goto B1126;
+
+    B1497:
+
+    B1498:
+        // cmp w23, #1
+        if (ArmCondition.NE) goto B1501;
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B1297;
+
+    B1501:
+        UnresolvedCall();
+        goto B1508;
         goto B1116;
         goto B1105;
         goto B1105;
@@ -3977,29 +4200,16 @@ class UIUtility
         goto B1105;
 
     B1105:
-        goto B1140;
+        goto B1507;
         goto B1139;
-
-    B1108:
-
-    B1109:
-        // cmp w19, #1
-        if (ArmCondition.NE) goto B1112;
-        UnresolvedCall();
-        UnresolvedCall();
-        goto B1297;
-
-    B1112:
-        UnresolvedCall();
-        goto B1144;
         goto B1139;
         goto B1139;
         goto B1133;
 
     B1116:
 
-    B1117:
-        // cmp w19, #1
+    B1502:
+        // cmp w23, #1
         if (ArmCondition.NE) goto B1120;
         UnresolvedCall();
         UnresolvedCall();
@@ -4007,25 +4217,25 @@ class UIUtility
 
     B1120:
         UnresolvedCall();
-        goto B1144;
+        goto B1508;
 
     B1121:
 
-    B1122:
-        // cmp w19, #1
+    B1503:
+        // cmp w23, #1
         if (ArmCondition.NE) goto B1125;
         UnresolvedCall();
         UnresolvedCall();
-        goto B388;
+        goto B391;
 
     B1125:
         UnresolvedCall();
-        goto B1144;
+        goto B1508;
 
     B1126:
 
-    B1127:
-        // cmp w19, #1
+    B1505:
+        // cmp w23, #1
         if (ArmCondition.NE) goto B1130;
         UnresolvedCall();
         UnresolvedCall();
@@ -4033,16 +4243,16 @@ class UIUtility
 
     B1130:
         UnresolvedCall();
-        goto B1144;
+        goto B1508;
 
     B1131:
-        goto B1144;
+        goto B1508;
         goto B1139;
 
     B1133:
 
-    B1134:
-        // cmp w19, #1
+    B1506:
+        // cmp w23, #1
         if (ArmCondition.NE) goto B1137;
         UnresolvedCall();
         UnresolvedCall();
@@ -4050,13 +4260,13 @@ class UIUtility
 
     B1137:
         UnresolvedCall();
-        goto B1144;
+        goto B1508;
         goto B1139;
 
     B1139:
 
-    B1140:
-        // cmp w19, #1
+    B1507:
+        // cmp w23, #1
         if (ArmCondition.NE) goto B1143;
         UnresolvedCall();
         UnresolvedCall();
@@ -4065,8 +4275,8 @@ class UIUtility
     B1143:
         UnresolvedCall();
 
-    B1144:
-        // cmp w19, #1
+    B1508:
+        // cmp w23, #1
         if (ArmCondition.NE) goto B1151;
         UnresolvedCall();
         UnresolvedCall();
@@ -4575,5 +4785,5 @@ class UIUtility
         return;
     }
 
-    // Generated implementations without a unique parent method: 18.
+    // Generated implementations without a unique parent method: 20.
 }

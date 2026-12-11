@@ -198,7 +198,7 @@ class StreamingLiveMessageBalloon
         UnresolvedCall();
     }
 
-    private void OnPlayerMessageUpdate(Vector3 stageCenterPosition, Vector3 displayPositionOffset)
+    private void OnPlayerMessageUpdate(Vector3 stageCenterPosition, Vector3 displayPositionOffset, bool addTargetHeight, bool placeAtTarget)
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
@@ -206,7 +206,7 @@ class StreamingLiveMessageBalloon
     B2:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-        goto B29;
+        goto B53;
 
     B4:
         UnresolvedCall();
@@ -215,19 +215,19 @@ class StreamingLiveMessageBalloon
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B29;
+        if ((w0 & (1UL << 0)) != 0) goto B53;
 
     B6:
         if (x0 == 0) goto B30;
         _ = UnityEngine.Transform.position;
-        if ((w8 & (1UL << 0)) != 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
 
-    B32:
-        if (w8 != 0) goto B11;
+    B42:
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B11:
+    B43:
         // fcmp s0, s1
         if (ArmCondition.LE) goto B33;
         goto B16;
@@ -241,9 +241,13 @@ class StreamingLiveMessageBalloon
     B16:
         if (x8 == 0) goto B30;
         CallIndirect(x9);
+        if ((w20 & (1UL << 0)) != 0) goto B46;
         // fcmp s0, s1
         // fcmp s0, #0.0
         // fcmp s1, #0.0
+        // cmp w21, #0
+
+    B46:
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B30;
         UnityEngine.Transform.set_position(/* … */);
@@ -270,12 +274,23 @@ class StreamingLiveMessageBalloon
 
     B38:
         if (x0 == 0) goto B30;
+        // fcmp s2, s3
+        // fcmp s2, #0.0
+        // fcmp s3, #0.0
         UnityEngine.Transform.set_localScale(/* … */);
+        if (w20 == 0) goto B51;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B30;
+        _ = UnityEngine.Transform.position;
+
+    B51:
+        // fcmp s0, s1
+        if (ArmCondition.LE) goto B53;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B30;
         UnityEngine.Transform.set_forward(/* … */);
 
-    B29:
+    B53:
         return;
 
     B30:
@@ -308,9 +323,9 @@ class StreamingLiveMessageBalloon
         UnresolvedCall();
     }
 
-    private void PlayTween(Vector3 stageCenterPosition, Vector3 displayPosition, float displaySec, Action onFinished)
+    private void PlayTween(Vector3 stageCenterPosition, Vector3 displayPosition, float displaySec, Action onFinished, bool addTargetHeight = false, bool placeAtTarget = false)
     {
-        // Generated implementations: 2, 236 bytes total.
+        // Generated implementations: 2, 244 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
@@ -480,7 +495,7 @@ class StreamingLiveMessageBalloon
         UnresolvedCall();
     }
 
-    public void SetupAsOtherPlayerMessage(MasterVirtualLiveCheerMessage master, string userName, string userId, VirtualLiveCurrencyType currencyType, int quantity, string message, StreamingLiveBalloonGrid balloonGrid, Transform playerTransform, float worldPositionScale, Vector3 stageCenterPosition, Vector3 displayPositionOffset, float displayDelayTime, Func<float> balloonZoomScaleFunc, Func<float> playerDistanceFunc)
+    public void SetupAsOtherPlayerMessage(MasterVirtualLiveCheerMessage master, string userName, string userId, VirtualLiveCurrencyType currencyType, int quantity, string message, StreamingLiveBalloonGrid balloonGrid, Transform playerTransform, float worldPositionScale, Vector3 stageCenterPosition, Vector3 displayPositionOffset, float displayDelayTime, Func<float> balloonZoomScaleFunc, Func<float> playerDistanceFunc, Nullable<Vector3> overridePosition)
     {
         if (x0 == 0) goto B2;
         _ = System.Threading.CancellationTokenSource.Token;
@@ -491,9 +506,9 @@ class StreamingLiveMessageBalloon
         UnresolvedCall();
     }
 
-    private UniTask SetupAsOtherPlayerMessageAsync(MasterVirtualLiveCheerMessage master, string userName, string userId, VirtualLiveCurrencyType currencyType, int quantity, string message, StreamingLiveBalloonGrid balloonGrid, Transform playerTransform, float worldPositionScale, Vector3 stagePositionOffset, Vector3 displayPositionOffset, float displayDelayTime, Func<float> balloonZoomScaleFunc, Func<float> playerDistanceFunc, CancellationToken ct)
+    private UniTask SetupAsOtherPlayerMessageAsync(MasterVirtualLiveCheerMessage master, string userName, string userId, VirtualLiveCurrencyType currencyType, int quantity, string message, StreamingLiveBalloonGrid balloonGrid, Transform playerTransform, float worldPositionScale, Vector3 stagePositionOffset, Vector3 displayPositionOffset, float displayDelayTime, Func<float> balloonZoomScaleFunc, Func<float> playerDistanceFunc, Nullable<Vector3> overridePosition, CancellationToken ct)
     {
-        // Async MoveNext: 2636 bytes, 193 blocks, 67 conditional branches.
+        // Async MoveNext: 2860 bytes, 205 blocks, 72 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.AssetBundleNames.GetVirtualLiveCheerMessageBalloonBundleName x1
         // Async call: Sekai.AssetBundleUtility.LoadAsset<object> x1
@@ -516,11 +531,11 @@ class StreamingLiveMessageBalloon
         // Async call: UnityEngine.Transform.SetAsLastSibling x1
         // Async call: UnityEngine.UI.Graphic.get_rectTransform x1
         // Async call: UnityEngine.UI.Image.set_sprite x1
-        // Generated implementations: 2, 2648 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        // Generated implementations: 2, 2872 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -537,7 +552,7 @@ class StreamingLiveMessageBalloon
         return Result();
     }
 
-    public void SetupAsPlayerMessage(MasterVirtualLiveCheerMessage master, string userName, VirtualLiveCurrencyType currencyType, int quantity, string message, Transform playerTransform, Vector3 stageCenterPosition, Vector3 displayPositionOffset, Func<float> balloonZoomScaleFunc, Func<float> playerDistanceFunc, Action onFinished)
+    public void SetupAsPlayerMessage(MasterVirtualLiveCheerMessage master, string userName, VirtualLiveCurrencyType currencyType, int quantity, string message, Transform playerTransform, Vector3 stageCenterPosition, Vector3 displayPositionOffset, Func<float> balloonZoomScaleFunc, Func<float> playerDistanceFunc, Action onFinished, bool addTargetHeight = false, bool placeAtTarget = false)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -602,7 +617,7 @@ class StreamingLiveMessageBalloon
         // cmp w24, #0
         // cmp w8, #1
         if (ArmCondition.EQ) goto B36;
-        if (w8 != 0) goto B39;
+        if (w8 != 0) goto B47;
         if (x0 == 0) goto B42;
         goto B38;
 
@@ -623,14 +638,14 @@ class StreamingLiveMessageBalloon
     B38:
         AtlasImage.set_SpriteName(/* … */);
 
-    B39:
+    B47:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         // cmp w8, #3
-        if (ArmCondition.HI) goto B41;
+        if (ArmCondition.HI) goto B48;
 
-    B41:
+    B48:
         Core.Streaming.StreamingLiveMessageBalloon.PlayTween(/* … */);
         return;
 

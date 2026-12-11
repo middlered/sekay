@@ -378,8 +378,8 @@ class VirtualLiveLobbyPlayerInfo
         UnresolvedCall();
 
     B33:
-        if (x20 == 0) goto B81;
-        if (x8 == 0) goto B82;
+        if (x20 == 0) goto B163;
+        if (x8 == 0) goto B80;
         CP.TextUtility.StringToLong(/* … */);
         Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B150;
@@ -409,9 +409,9 @@ class VirtualLiveLobbyPlayerInfo
     B157:
 
     B41:
-        if (x24 == 0) goto B80;
+        if (x24 == 0) goto B162;
         CallIndirect(x9);
-        if (x21 == 0) goto B83;
+        if (x21 == 0) goto B81;
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
         Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
@@ -423,10 +423,10 @@ class VirtualLiveLobbyPlayerInfo
 
     B46:
         // cmp x9, x8
-        goto B50;
+        goto B158;
 
     B47:
-        goto B50;
+        goto B158;
 
     B48:
         // cmp x10, x8
@@ -435,22 +435,26 @@ class VirtualLiveLobbyPlayerInfo
 
     B49:
 
-    B50:
+    B158:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<CardThumbnailViewDataBase>(/* … */);
-        if (x25 == 0) goto B84;
+        if (x24 == 0) goto B82;
         UnresolvedCall();
         CallConstructor<UserCard>(/* … */);
         UnresolvedCall();
-        if (x0 == 0) goto B85;
+        if (x0 == 0) goto B83;
         UnresolvedCall();
-        if (x0 == 0) goto B80;
+        if (x0 == 0) goto B162;
         // cmp w10, #0
         UnresolvedCall();
-        if (x8 == 0) goto B86;
-        if (x0 == 0) goto B87;
+        if (x8 == 0) goto B84;
+        if (x0 == 0) goto B85;
         CallIndirect(x9);
+        if (x8 == 0) goto B86;
+        CardMemorialUtility.CanShowSyncedMemorialEffect(/* … */);
+        if (x25 == 0) goto B87;
+        UIPartsCardThumbnail.SetMemorialEffect(/* … */);
         if (x0 == 0) goto B88;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B58;
@@ -507,6 +511,14 @@ class VirtualLiveLobbyPlayerInfo
 
     B79:
         return;
+
+    B162:
+        UnresolvedCall();
+        goto B138;
+
+    B163:
+        UnresolvedCall();
+        goto B138;
 
     B80:
         UnresolvedCall();
@@ -571,6 +583,8 @@ class VirtualLiveLobbyPlayerInfo
     B95:
         UnresolvedCall();
         goto B138;
+        goto B132;
+        goto B132;
         goto B132;
         goto B132;
         goto B132;

@@ -14,14 +14,14 @@ class NPCAvatarModel
 
     public NPCAvatarModel()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCAvatarAIModel>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -31,8 +31,8 @@ class NPCAvatarModel
 
     public void ChangeNpcAvatarSomeCharacterCommunicationStateType(NPCAvatarSomeCharacterCommunicationStateType type)
     {
-        if (x0 == 0) goto B7;
-        TailCall(Sekai.Mysekai.NPCAvatarAIModel.SetSomeCharacterCommunicationStateType);
+        if (x8 == 0) goto B7;
+        return;
 
     B7:
         UnresolvedCall();
@@ -126,14 +126,25 @@ class NPCAvatarModel
 
     public void ForceUpdateObjective()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+        if (x19 == 0) goto B31;
+        Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner(/* … */);
+        if (w0 == 0) goto B28;
+        if (x0 == 0) goto B29;
+        if ((w8 & (1UL << 0)) == 0) goto B30;
+
+    B28:
         return;
 
-    B22:
-        if (x0 == 0) goto B24;
-        TailCall(Sekai.Mysekai.NPCAvatarAIModel.ForceUpdateObjective);
+    B29:
+        UnresolvedCall();
+        Mysekai.NPCAvatarAIModel.ResetAITalkData(/* … */);
+        TailCall(Sekai.Mysekai.NPCAvatarAIModel.UpdateObjective);
 
-    B24:
+    B30:
+        TailCall(Sekai.Mysekai.NPCHFSMController.ForceInterrupt);
+
+    B31:
         UnresolvedCall();
     }
 
@@ -249,8 +260,8 @@ class NPCAvatarModel
 
     public void ResetMoveRestFlag()
     {
-        if (x0 == 0) goto B7;
-        TailCall(Sekai.Mysekai.NPCAvatarAIModel.SetRecalcucatePathAndMove);
+        if (x8 == 0) goto B7;
+        return;
 
     B7:
         UnresolvedCall();
@@ -283,8 +294,8 @@ class NPCAvatarModel
 
     public void SetPhotoShotMode(bool isPhotoShotMode)
     {
-        if (x0 == 0) goto B7;
-        TailCall(Sekai.Mysekai.NPCAvatarAIModel.SetPhotoShotMode);
+        if (x8 == 0) goto B7;
+        return;
 
     B7:
         UnresolvedCall();
@@ -321,8 +332,8 @@ class NPCAvatarModel
 
     public void Setup(int characterUnitId, float updateInterval, float pauseSeconds, ITalkCharacter talkCharacter, MasterMysekaiCharacterTalkMotion masterMysekaiCharacterTalkMotion, int visitCount)
     {
-        if (x0 == 0) goto B2;
-        Mysekai.NPCAvatarAIModel.Setup(/* … */);
+        if (x22 == 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
         return;
 
@@ -357,8 +368,8 @@ class NPCAvatarModel
 
     public void UpdateCurrentSiteType(MysekaiSiteType siteType)
     {
-        if (x0 == 0) goto B7;
-        TailCall(Sekai.Mysekai.NPCAvatarAIModel.UpdateCurrentSiteType);
+        if (x8 == 0) goto B7;
+        return;
 
     B7:
         UnresolvedCall();

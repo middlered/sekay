@@ -2181,18 +2181,27 @@ class AreaDataController
     B19:
         AreaDataController.RefreshShopIconRelease(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B24;
-        if (x19 == 0) goto B9;
+        if ((w0 & (1UL << 0)) != 0) goto B32;
+        if (x21 == 0) goto B9;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B24;
+        if (ArmCondition.LT) goto B32;
+        goto B29;
 
-    B22:
-        if (x0 == 0) goto B9;
-        AreaIconShop.UpdateReadHistory(/* … */);
-        // cmp w20, w8
-        if (ArmCondition.LT) goto B22;
+    B28:
+        System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w22, w8
+        if (ArmCondition.GE) goto B32;
 
-    B24:
+    B29:
+        if (x20 == 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+        UnresolvedCall();
+        goto B28;
+
+    B32:
         return;
 
     B9:

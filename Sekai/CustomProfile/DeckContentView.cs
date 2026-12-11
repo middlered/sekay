@@ -8,46 +8,108 @@ class DeckContentView
         TailCall(Sekai.CustomProfile.ProfileContentViewBase..ctor);
     }
 
-    public override void Release()
-    {
-        return;
-    }
-
-    public override void Setup(GetAnotherProfileResponse source)
+    public override UniTask PlayAnimation(CancellationToken ct)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B25;
-        if (x8 == 0) goto B25;
-        if (x21 == 0) goto B21;
+        Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
+        _ = UnityEngine.MonoBehaviour.destroyCancellationToken;
+        if (w9 != 0) goto B4;
+        UnresolvedCall();
 
-    B6:
-        // cmp w27, w8
-        if (ArmCondition.GE) goto B22;
+    B4:
+        System.Threading.CancellationTokenSource.CreateLinkedTokenSource(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B8;
+        _ = System.Threading.CancellationTokenSource.Token;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+
+    B8:
+        UnresolvedCall();
+    }
+
+    private UniTask PlayMemorialAnimationAsync(CancellationToken ct)
+    {
+        // Async MoveNext: 1388 bytes, 91 blocks, 35 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
+        // Async call: Sekai.DeckCardView.PlayMemorialAnimationAsync x1
+        // Async call: Sekai.DeckCardView.get_NeedsMoviePlayback x1
+        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
+        // Generated implementations: 2, 1400 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public override void Release()
+    {
+        TailCall(Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose);
+    }
+
+    public override void Setup(GetAnotherProfileResponse source)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        if (x22 == 0) goto B25;
+        if (x21 == 0) goto B25;
         UnresolvedCall();
         CallConstructor<DeckView.DeckData>(/* … */);
+        CardMemorialUtility.CanShowOtherUserMemorialEffect(/* … */);
+        if (w0 == 0) goto B3;
+
+    B3:
         if (x8 == 0) goto B25;
-        // cmp w27, w9
-        if (ArmCondition.HS) goto B23;
-        if (x22 == 0) goto B25;
+        if (x20 == 0) goto B21;
+
+    B31:
+        // cmp w22, w9
+        if (ArmCondition.GE) goto B44;
         if (x9 == 0) goto B25;
-        // cmp w27, w10
+        // cmp w22, w10
+        if (ArmCondition.HS) goto B23;
+        if (x0 == 0) goto B35;
+        CardViewDataBase.ApplyOtherUserMemorialization(/* … */);
+        if (x8 == 0) goto B25;
+
+    B35:
+        // cmp w22, w9
+        if (ArmCondition.HS) goto B23;
+        if (x9 == 0) goto B25;
+        // cmp w22, w10
         if (ArmCondition.HS) goto B23;
         if (x0 == 0) goto B25;
         CallIndirect(x9);
         if (x8 == 0) goto B25;
-        // cmp w27, w9
+        // cmp w22, w9
         if (ArmCondition.HS) goto B23;
         if (x0 == 0) goto B25;
         DeckCardViewBase.UpdateLeaderDisplay(/* … */);
         if (x8 == 0) goto B25;
-        // cmp w27, w9
+        // cmp w22, w9
         if (ArmCondition.HS) goto B23;
         if (x0 == 0) goto B25;
         DeckCardViewBase.set_EnableToutch(/* … */);
-        if (x8 != 0) goto B6;
+        if (x8 != 0) goto B31;
 
     B25:
         UnresolvedCall();
@@ -56,7 +118,7 @@ class DeckContentView
         // cmp w8, #0
         if (ArmCondition.GT) goto B25;
 
-    B22:
+    B44:
         return;
 
     B23:
@@ -191,6 +253,57 @@ class DeckContentView
         UnresolvedCall();
 
     B53:
+        UnresolvedCall();
+    }
+
+    public override UniTask StopAnimation()
+    {
+        Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
+        TailCall(Sekai.CustomProfile.DeckContentView.StopDeckMoviesAsync);
+    }
+
+    private UniTask StopDeckMoviesAsync()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B10;
+        UnresolvedCall();
+        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B11;
+
+    B6:
+        // cmp w22, w9
+        if (ArmCondition.GE) goto B12;
+        if (x0 == 0) goto B10;
+        DeckCardView.StopMovieAsync(/* … */);
+        // cmp w22, w8
+        if (ArmCondition.HS) goto B15;
+        UnresolvedCall();
+        if (x8 != 0) goto B6;
+
+    B10:
+        UnresolvedCall();
+
+    B11:
+        // cmp w9, #1
+        if (ArmCondition.GE) goto B16;
+
+    B12:
+        if (w8 != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        TailCall(Cysharp.Threading.Tasks.UniTask.WhenAll);
+
+    B15:
+        UnresolvedCall();
+
+    B16:
+        if (x0 == 0) goto B10;
+        DeckCardView.StopMovieAsync(/* … */);
         UnresolvedCall();
     }
 

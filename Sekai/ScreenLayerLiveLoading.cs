@@ -14,7 +14,7 @@ class ScreenLayerLiveLoading
 
     public ScreenLayerLiveLoading()
     {
-        TailCall(Sekai.ScreenLayer..ctor);
+        TailCall(Sekai.ScreenLayerLiveLoadingBase..ctor);
     }
 
     private UniTask<bool> DownloadCustomMusicScoreAsync(FreeLiveBootData freeLiveBootData, CancellationToken ct)
@@ -77,12 +77,12 @@ class ScreenLayerLiveLoading
 
     B2:
         _ = TutorialManager.IsTutorial;
-        if (w0 == 0) goto B5;
+        if (w0 == 0) goto B9;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B8;
         TailCall(Sekai.SceneManager.RequestScene);
 
-    B5:
+    B9:
         ScreenLayerLiveLoading.RevertLoadingViewChanges(/* … */);
         ScreenLayerLiveLoadingBase.ReturnScreen(/* … */);
         if (x8 == 0) goto B7;
@@ -127,7 +127,7 @@ class ScreenLayerLiveLoading
 
     B21:
         // cmp w8, #6
-        if (ArmCondition.NE) goto B14;
+        if (ArmCondition.NE) goto B22;
 
     B10:
         if (w8 != 0) goto B12;
@@ -140,7 +140,7 @@ class ScreenLayerLiveLoading
     B13:
         TailJumpIndirect(x2);
 
-    B14:
+    B22:
         ScreenLayerLiveLoadingBase.ReturnScreen(/* … */);
         if (x8 != 0) goto B13;
 
@@ -164,7 +164,7 @@ class ScreenLayerLiveLoading
 
     B2:
         _ = TutorialManager.IsTutorial;
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B7;
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -174,7 +174,7 @@ class ScreenLayerLiveLoading
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
 
-    B6:
+    B7:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         TailCall(Sekai.ScreenLayerLiveLoadingBase.StartTransition);
@@ -305,13 +305,13 @@ class ScreenLayerLiveLoading
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B41;
+        if ((w8 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B41:
+    B54:
         ScreenLayerLiveLoadingBase.OnInitComponent(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();

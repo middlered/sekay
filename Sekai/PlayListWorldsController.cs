@@ -378,7 +378,7 @@ class PlayListWorldsController
 
     public bool CheckExitPlayingReleaseAnimation()
     {
-        // Generated implementations: 1, 80 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -461,28 +461,16 @@ class PlayListWorldsController
         if ((w8 & (1UL << 0)) != 0) goto B84;
         PlayListWorldsController.CheckExitPlayingReleaseAnimation(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B84;
-        if (x20 == 0) goto B188;
+        if (x20 == 0) goto B196;
         PlayListWorldsController.GetLocalPosition(/* … */);
-        if (w8 == 0) goto B169;
-        if (x22 != 0) goto B172;
-        goto B9;
+        if (w8 == 0) goto B193;
+        if (x1 == 0) goto B9;
 
-    B169:
-        UnresolvedCall();
-        if (x22 != 0) goto B172;
-
-    B9:
-        if (w9 != 0) goto B171;
-        UnresolvedCall();
-
-    B171:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B172:
+    B192:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B188;
+        if (x0 == 0) goto B196;
+
+    B152:
         if (x9 == 0) goto B153;
 
     B15:
@@ -492,15 +480,33 @@ class PlayListWorldsController
 
     B153:
         UnresolvedCall();
-        goto B173;
+        goto B197;
+
+    B193:
+        UnresolvedCall();
+        if (x1 != 0) goto B192;
+
+    B9:
+        if (w9 != 0) goto B195;
+        UnresolvedCall();
+
+    B195:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B152;
+
+    B196:
+        UnresolvedCall();
 
     B18:
 
-    B173:
+    B197:
         CallIndirect(x9);
 
-    B174:
-        if (x23 == 0) goto B85;
+    B198:
+        if (x22 == 0) goto B85;
         if (x9 == 0) goto B25;
 
     B23:
@@ -517,7 +523,7 @@ class PlayListWorldsController
     B27:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B75;
-        if (x23 == 0) goto B86;
+        if (x22 == 0) goto B87;
         if (x9 == 0) goto B33;
 
     B31:
@@ -534,43 +540,33 @@ class PlayListWorldsController
     B35:
         CallIndirect(x8);
         if (x0 == 0) goto B88;
-        if (x8 == 0) goto B87;
+        if (x8 == 0) goto B86;
         if ((w9 & (1UL << 0)) == 0) goto B49;
-        if (x26 == 0) goto B93;
-        if ((w8 & (1UL << 0)) != 0) goto B41;
-        UnresolvedCall();
-
-    B41:
         if (x0 == 0) goto B92;
-        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        _ = GroupAreaButton.ImageRectTransform;
         PlayListWorldsController.CheckIntoRect(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B66;
-        if (x8 == 0) goto B187;
-        if (x26 == 0) goto B186;
-        if ((w8 & (1UL << 0)) != 0) goto B47;
-        UnresolvedCall();
-
-    B47:
-        if (x0 == 0) goto B97;
-        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B97;
+        if (x0 == 0) goto B96;
+        _ = GroupAreaButton.ImageRectTransform;
         PlayListWorldsController.CheckIntoRect(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B70;
 
     B49:
-        if (x8 == 0) goto B90;
-        if (x0 == 0) goto B89;
+        if (x8 == 0) goto B89;
+        if (x0 == 0) goto B90;
         _ = MasterAreaModel.IsOutOfRing;
         if ((w0 & (1UL << 0)) == 0) goto B55;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B95;
-        _ = UnityEngine.Transform.parent;
         if (x0 == 0) goto B94;
+        _ = UnityEngine.Transform.parent;
+        if (x0 == 0) goto B95;
         _ = UnityEngine.Transform.localPosition;
         goto B164;
 
     B55:
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B96;
+        if (x0 == 0) goto B93;
         _ = UnityEngine.Transform.localPosition;
 
     B164:
@@ -586,7 +582,7 @@ class PlayListWorldsController
         if (x0 == 0) goto B91;
         _ = UnityEngine.Transform.localScale;
         // fcmp s1, s0
-        if (ArmCondition.PL) goto B174;
+        if (ArmCondition.PL) goto B198;
         if (x8 == 0) goto B75;
         CallIndirect(x9);
         goto B75;
@@ -685,17 +681,6 @@ class PlayListWorldsController
         UnresolvedCall();
         goto B107;
 
-    B186:
-        UnresolvedCall();
-        goto B107;
-
-    B187:
-        UnresolvedCall();
-        goto B107;
-
-    B188:
-        UnresolvedCall();
-
     B101:
         UnresolvedCall();
 
@@ -719,8 +704,6 @@ class PlayListWorldsController
         UnresolvedCall();
 
     B107:
-        goto B144;
-        goto B144;
         goto B144;
         goto B144;
         goto B144;
@@ -3395,16 +3378,16 @@ class PlayListWorldsController
 
     private UniTask WaitAndActivateAreaGroup(PlayListWorldCell cell, CancellationToken ct)
     {
-        // Async MoveNext: 1500 bytes, 100 blocks, 38 conditional branches.
+        // Async MoveNext: 1496 bytes, 100 blocks, 38 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.AreaUtility.IsExistAvailableGroupArea x1
         // Async call: Sekai.MasterAreaModel.get_GroupId x1
         // Async call: Sekai.PlayListWorldCell.SetActiveAreaGroup x1
-        // Async call: Sekai.PlayListWorldsController.<>c__DisplayClass63_0..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 3, 1712 bytes total.
+        // Generated implementations: 3, 1708 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

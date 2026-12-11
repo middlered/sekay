@@ -25,30 +25,67 @@ class FriendInviteController
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         // cmp w8, #1
-        if (ArmCondition.LT) goto B9;
-        if (x20 == 0) goto B10;
+        if (ArmCondition.LT) goto B23;
+        if (x20 == 0) goto B24;
+        goto B16;
 
-    B6:
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        UnresolvedCall();
-        CallConstructor<FriendViewData>(/* … */);
+    B13:
+
+    B14:
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+
+    B15:
         UnresolvedCall();
         // cmp w21, w8
-        if (ArmCondition.LT) goto B6;
-        goto B9;
+        if (ArmCondition.GE) goto B23;
+
+    B16:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        UnresolvedCall();
+        CallConstructor<FriendInviteViewData>(/* … */);
+        if (x23 == 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        if (x8 == 0) goto B15;
+        if (x8 == 0) goto B13;
+        if (x0 == 0) goto B14;
+        CardMemorialUtility.CanShowOtherUserMemorialEffect(/* … */);
+        goto B14;
 
     B8:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
 
-    B9:
+    B23:
         FriendInviteController.Sort(/* … */);
         return Result();
 
-    B10:
+    B24:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
-        CallConstructor<FriendViewData>(/* … */);
+        CallConstructor<FriendInviteViewData>(/* … */);
+        if (x19 == 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
+        UnresolvedCall();
+
+    B27:
+        if (x8 != 0) goto B29;
+
+    B28:
+        UnresolvedCall();
+
+    B29:
+        if (x8 != 0) goto B31;
+        goto B33;
+
+    B31:
+        if (x0 == 0) goto B33;
+        CardMemorialUtility.CanShowOtherUserMemorialEffect(/* … */);
+
+    B33:
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         UnresolvedCall();
     }
 

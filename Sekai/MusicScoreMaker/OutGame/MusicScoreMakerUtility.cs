@@ -51,13 +51,13 @@ class MusicScoreMakerUtility
         UnresolvedCall();
         if (x0 == 0) goto B6;
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B7;
+        if (x0 != 0) goto B23;
 
     B6:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
 
-    B7:
+    B23:
         UnresolvedCall();
         System.Enum.ToString(/* … */);
         UnresolvedCall();
@@ -157,8 +157,7 @@ class MusicScoreMakerUtility
     B20:
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         if (x0 == 0) goto B22;
-        if (x0 == 0) goto B22;
-        TailJumpIndirect(x3);
+        TailCall(Sekai.MusicScoreMaker.OutGame.MusicScoreMakerMusicScoreIdCopyCompleteSubWindowDialog.Setup);
 
     B22:
         UnresolvedCall();
@@ -825,12 +824,11 @@ class MusicScoreMakerUtility
         if (x0 == 0) goto B9;
         if (ArmCondition.LT) goto B10;
 
-    B14:
-        if (x21 == 0) goto B12;
+    B17:
+        if (x24 == 0) goto B12;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        MusicScoreMaker.OutGame.MusicScoreData.SetIsBookmarked(/* … */);
-        // cmp w23, w8
-        if (ArmCondition.LT) goto B14;
+        // cmp w22, w8
+        if (ArmCondition.LT) goto B17;
         goto B10;
 
     B9:
@@ -1032,7 +1030,7 @@ class MusicScoreMakerUtility
         if (ArmCondition.EQ) goto B17;
         // cmp w8, #0xbba
         if (ArmCondition.NE) goto B28;
-        if ((w20 & (1UL << 0)) == 0) goto B44;
+        if ((w20 & (1UL << 0)) == 0) goto B45;
         if (w8 != 0) goto B15;
         UnresolvedCall();
 
@@ -1091,10 +1089,9 @@ class MusicScoreMakerUtility
         if (x0 == 0) goto B43;
         goto B42;
 
-    B44:
+    B45:
         UnresolvedCall();
-        CallConstructor<ScreenLayer.BootArgBase>(/* … */);
-        UnresolvedCall();
+        CallConstructor<MusicScoreMaker.OutGame.Search.ScreenLayerMusicScoreMakerSearchBootArg>(/* … */);
         if (w8 != 0) goto B40;
         UnresolvedCall();
 

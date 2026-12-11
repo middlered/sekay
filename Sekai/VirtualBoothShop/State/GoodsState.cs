@@ -38,12 +38,8 @@ class GoodsState
 
     private List<VirtualShopItemCell.ViewData> CreateViewData()
     {
-        // Generated implementations: 2, 168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        // Generated implementations: 1, 40 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -55,30 +51,9 @@ class GoodsState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        VirtualShopUtility.GetBoothShopsInCurrentVirtualLive(/* … */);
-        if (x0 == 0) goto B16;
-        if (w8 == 0) goto B16;
-        if (w9 == 0) goto B45;
-        if (x19 != 0) goto B49;
-        goto B46;
-
-    B45:
-        UnresolvedCall();
-        if (x19 != 0) goto B49;
-
-    B46:
-        if (w10 != 0) goto B48;
-        UnresolvedCall();
-
-    B48:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B49:
-        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B16;
+    B53:
+        VirtualShopUtility.GetGoodsBoothShopInCurrentVirtualLive(/* … */);
+        if (x0 == 0) goto B55;
         VirtualShopUtility.GetVirtualShopItemsOf(/* … */);
         if (w8 == 0) goto B18;
         if (x20 == 0) goto B19;
@@ -87,10 +62,8 @@ class GoodsState
         if (x19 != 0) goto B22;
         goto B40;
 
-    B16:
-
-    B17:
-        return Result();
+    B55:
+        goto B17;
 
     B18:
         UnresolvedCall();
@@ -152,6 +125,9 @@ class GoodsState
 
     B40:
         UnresolvedCall();
+
+    B17:
+        return Result();
 
     B41:
         UnresolvedCall();

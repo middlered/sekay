@@ -163,14 +163,13 @@ class LobbyCutscenePlayer
 
     public UniTask PlayAsync(LobbyCutscenePlayer.CutsceneType cutsceneType)
     {
-        // Async MoveNext: 1248 bytes, 86 blocks, 34 conditional branches.
+        // Async MoveNext: 1396 bytes, 90 blocks, 36 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.SoundManager.PlaySEOneShot x2
-        // Async call: Sekai.StreamingLive.LobbyCutscene.PlayAsync x1
-        // Async call: Sekai.StreamingLive.LobbyCutscene.get_IsPlaying x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 1260 bytes total.
+        // Async call: UnityEngine.Playables.PlayableDirector.get_state x1
+        // Generated implementations: 2, 1408 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -194,7 +193,7 @@ class LobbyCutscenePlayer
         if (w0 == 0) goto B6;
         if (w8 == 0) goto B7;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B9;
+        if ((w0 & (1UL << 0)) == 0) goto B18;
 
     B6:
         return;
@@ -204,12 +203,17 @@ class LobbyCutscenePlayer
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
 
-    B9:
+    B18:
+        if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
-        _ = StreamingLive.LobbyCutscene.IsPlaying;
-        if ((w0 & (1UL << 0)) != 0) goto B6;
+        _ = UnityEngine.Playables.PlayableDirector.state;
+        // cmp w0, #1
+        if (ArmCondition.EQ) goto B6;
+        if (x19 == 0) goto B15;
         if (x0 == 0) goto B15;
-        StreamingLive.LobbyCutscene.PlayLoop(/* … */);
+        UnityEngine.Playables.PlayableDirector.set_extrapolationMode(/* … */);
+        if (x0 == 0) goto B15;
+        UnityEngine.Playables.PlayableDirector.Play(/* … */);
         return;
 
     B15:
@@ -284,7 +288,7 @@ class LobbyCutscenePlayer
         StreamingLive.LobbyCutscenePlayer.TryLoadGameObject(/* … */);
         if (w0 == 0) goto B46;
         CP.GameObjectUtility.Instantiate<object>(/* … */);
-        if (x21 == 0) goto B47;
+        if (x22 == 0) goto B47;
         _ = UnityEngine.GameObject.transform;
         if (x24 == 0) goto B47;
         StreamingLive.LobbyCutscene.Setup(/* … */);
@@ -297,7 +301,7 @@ class LobbyCutscenePlayer
         if (w0 == 0) goto B46;
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (x26 == 0) goto B47;
+        if (x25 == 0) goto B47;
         StreamingLive.LobbyCutscene.Setup(/* … */);
         if (w8 != 0) goto B16;
         UnresolvedCall();
@@ -308,7 +312,7 @@ class LobbyCutscenePlayer
         if (w0 == 0) goto B19;
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         _ = UnityEngine.GameObject.transform;
-        if (x27 == 0) goto B47;
+        if (x26 == 0) goto B47;
         StreamingLive.LobbyCutscene.Setup(/* … */);
 
     B19:
@@ -340,19 +344,29 @@ class LobbyCutscenePlayer
     B30:
         UnityEngine.GameObject.TryGetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B32;
-        goto B53;
+        goto B61;
 
     B32:
         UnityEngine.GameObject.AddComponent<object>(/* … */);
 
-    B53:
+    B61:
         StreamingLive.LobbyCutscenePlayer.Bind(/* … */);
         StreamingLive.LobbyCutscenePlayer.SetupCloneAvatar(/* … */);
-        StreamingLive.LobbyCutscene.BindInternal(/* … */);
-        StreamingLive.LobbyCutscene.BindInternal(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B63;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B63:
+        StreamingLive.LobbyCutscene.BindTimeline<object>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B65;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B65:
+        StreamingLive.LobbyCutscene.BindTimeline<object>(/* … */);
         if (w8 == 0) goto B40;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B54;
+        if (w0 != 0) goto B66;
         goto B45;
 
     B40:
@@ -360,9 +374,14 @@ class LobbyCutscenePlayer
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B45;
 
-    B54:
-        if (x27 == 0) goto B47;
-        StreamingLive.LobbyCutscene.BindInternal(/* … */);
+    B66:
+        if (x26 == 0) goto B47;
+        if ((w8 & (1UL << 0)) != 0) goto B69;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B69:
+        StreamingLive.LobbyCutscene.BindTimeline<object>(/* … */);
 
     B45:
         StreamingLive.LobbyCutscenePlayer.SetupSe(/* … */);
@@ -484,7 +503,7 @@ class LobbyCutscenePlayer
         if (w0 == 0) goto B6;
         if (w8 == 0) goto B7;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B9;
+        if ((w0 & (1UL << 0)) == 0) goto B17;
 
     B6:
         return;
@@ -494,12 +513,13 @@ class LobbyCutscenePlayer
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
 
-    B9:
+    B17:
+        if (x8 == 0) goto B13;
         if (x0 == 0) goto B13;
-        _ = StreamingLive.LobbyCutscene.IsPlaying;
-        if (w0 == 0) goto B6;
-        if (x0 == 0) goto B13;
-        StreamingLive.LobbyCutscene.Skip(/* … */);
+        _ = UnityEngine.Playables.PlayableDirector.state;
+        // cmp w0, #1
+        if (ArmCondition.NE) goto B6;
+        if (x8 == 0) goto B13;
         return;
 
     B13:
@@ -518,7 +538,7 @@ class LobbyCutscenePlayer
         if (w0 == 0) goto B6;
         if (w8 == 0) goto B7;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B9;
+        if ((w0 & (1UL << 0)) == 0) goto B17;
 
     B6:
         return;
@@ -528,12 +548,15 @@ class LobbyCutscenePlayer
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
 
-    B9:
+    B17:
+        if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
-        _ = StreamingLive.LobbyCutscene.IsPlaying;
-        if (w0 == 0) goto B6;
+        _ = UnityEngine.Playables.PlayableDirector.state;
+        // cmp w0, #1
+        if (ArmCondition.NE) goto B6;
+        if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
-        StreamingLive.LobbyCutscene.Stop(/* … */);
+        UnityEngine.Playables.PlayableDirector.Stop(/* … */);
         return;
 
     B14:

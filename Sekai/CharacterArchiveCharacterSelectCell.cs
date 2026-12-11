@@ -5,7 +5,7 @@ class CharacterArchiveCharacterSelectCell
 {
     public CharacterArchiveCharacterSelectCell()
     {
-        TailCall(Sekai.CharacterSelectCellBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public override void Setup(MasterGameCharacter master, int index)

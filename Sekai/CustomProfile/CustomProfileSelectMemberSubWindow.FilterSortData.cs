@@ -5,18 +5,25 @@ class CustomProfileSelectMemberSubWindow.FilterSortData
 {
     public FilterSortData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         CharacterUtility.GetAllCharacterIds(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         EnumUtility.GetValues<__Il2CppFullySharedGenericStructType>(/* … */);
+        UnresolvedCall();
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        CardList.NormalizeFilterIllustVariants(/* … */);
         UnresolvedCall();
         CharacterUtility.GetAllCharacterIds(/* … */);
         UnresolvedCall();

@@ -5,7 +5,7 @@ class CardState
 {
     public CardState(ScreenLayerCharacterArchive owner, CharacterArchivePageBase targetPage, Action<bool> setActiveInfoButton)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -16,7 +16,7 @@ class CardState
         UnresolvedCall();
         UnresolvedCall();
 
-    B16:
+    B17:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -308,11 +308,11 @@ class CardState
 
     private SortFilterDisplayStatus CreateSortFilterDisplayStatus()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
 
-    B18:
+    B19:
         CallConstructor<CharacterArchive.SortFilterDisplayStatus>(/* … */);
         CharacterArchive.State.BaseCharacterArchivePageState.LoadLocalData(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B4;
@@ -566,13 +566,13 @@ class CardState
 
     private UniTask DisposeAsync()
     {
-        // Async MoveNext: 944 bytes, 56 blocks, 21 conditional branches.
+        // Async MoveNext: 964 bytes, 57 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.CharacterArchive.State.BaseCharacterArchivePageState.DisposeAsset x3
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 956 bytes total.
+        // Generated implementations: 2, 976 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -669,11 +669,13 @@ class CardState
 
     public override void OnExit()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B20;
-        CharacterArchive.State.BaseCharacterArchivePageState.ClearRefreshCoroutine(/* … */);
-        if (w8 == 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B3:
+    B23:
+        CharacterArchive.State.BaseCharacterArchivePageState.OnExit(/* … */);
+        if (w8 == 0) goto B9;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B10;
 
@@ -689,12 +691,6 @@ class CardState
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B11;
         TailCall(Unresolved);
-
-    B20:
-        UnresolvedCall();
-        UnresolvedCall();
-        CharacterArchive.State.BaseCharacterArchivePageState.ClearRefreshCoroutine(/* … */);
-        if (w8 != 0) goto B3;
 
     B9:
         UnresolvedCall();
@@ -791,14 +787,14 @@ class CardState
 
     private void RefreshAllPage()
     {
-        // Generated implementations: 1, 396 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        // Generated implementations: 1, 400 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
+    B26:
         CharacterArchive.State.BaseCharacterArchivePageState.LoadLocalData(/* … */);
         CharacterArchive.State.CardState.CreateShowViewData(/* … */);
         UnresolvedCall();

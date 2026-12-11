@@ -453,6 +453,13 @@ class MusicShopUtility
         // cmp w8, #1
         if (ArmCondition.EQ) goto B206;
         if (w8 != 0) goto B59;
+        if ((w8 & (1UL << 0)) != 0) goto B225;
+        UnresolvedCall();
+
+    B225:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B87;
         UnresolvedCall();
 
@@ -668,6 +675,13 @@ class MusicShopUtility
         goto B134;
 
     B206:
+        if ((w8 & (1UL << 0)) != 0) goto B226;
+        UnresolvedCall();
+
+    B226:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.ThenByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B208;
         UnresolvedCall();
 
@@ -1087,5 +1101,5 @@ class MusicShopUtility
         UnresolvedCall();
     }
 
-    // Generated implementations without a unique parent method: 27.
+    // Generated implementations without a unique parent method: 29.
 }

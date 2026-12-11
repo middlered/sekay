@@ -3,9 +3,9 @@ namespace Sekai.CharacterArchive.Voice;
 
 class VoiceState
 {
-    public VoiceState(ScreenLayerCharacterArchive owner, int pageCharacterId, CharacterArchiveVoicePageContainer voicePageContainer, CharacterArchiveTabController categoryTabController, UIPartsCommonButton oneWordPlayTypeButton, UIPartsCommonButton gachaPlayTypeButton, CharacterArchiveUnitTabController unitTabController, Action<bool> setActiveInfoButton, Action<SortFilterDisplayStatus> onSelectCategoryTab)
+    public VoiceState(ScreenLayerCharacterArchive owner, int pageCharacterId, CharacterArchiveVoicePageContainer voicePageContainer, CharacterArchiveTabController categoryTabController, UIPartsCommonButton oneWordPlayTypeButton, UIPartsCommonButton gachaPlayTypeButton, UIPartsCommonButton cardMemorialPlayTypeButton, CharacterArchiveUnitTabController unitTabController, Action<bool> setActiveInfoButton, Action<SortFilterDisplayStatus> onSelectCategoryTab, long memorializationPublishBaseTime)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B75;
+        if ((w8 & (1UL << 0)) != 0) goto B89;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -23,7 +23,7 @@ class VoiceState
         UnresolvedCall();
         UnresolvedCall();
 
-    B75:
+    B89:
         CallConstructor<CharacterArchive.State.BaseCharacterArchivePageState>(/* … */);
         UnresolvedCall();
         CharacterArchive.Voice.VoiceState.CreatePageControllers(/* … */);
@@ -77,7 +77,7 @@ class VoiceState
 
     B18:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B40;
+        if ((w0 & (1UL << 0)) == 0) goto B90;
         if (x22 == 0) goto B54;
         if (x9 == 0) goto B24;
 
@@ -128,7 +128,7 @@ class VoiceState
         UnresolvedCall();
         goto B10;
 
-    B40:
+    B90:
 
     B41:
         UnresolvedCall();
@@ -163,6 +163,7 @@ class VoiceState
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
         return Result();
 
@@ -192,18 +193,18 @@ class VoiceState
 
     B59:
         UnresolvedCall();
-        goto B84;
-        goto B84;
-        goto B84;
-        goto B84;
-        goto B84;
-        goto B84;
-        goto B84;
-        goto B84;
-        goto B84;
-        goto B84;
+        goto B93;
+        goto B93;
+        goto B93;
+        goto B93;
+        goto B93;
+        goto B93;
+        goto B93;
+        goto B93;
+        goto B93;
+        goto B93;
 
-    B84:
+    B93:
         // cmp w1, #1
         if (ArmCondition.NE) goto B86;
         UnresolvedCall();
@@ -373,7 +374,7 @@ class VoiceState
 
     private IReadOnlyList<MasterCharacterArchiveVoiceModel> CreateMasterCharacterArchiveVoiceModels()
     {
-        // Generated implementations: 2, 320 bytes total.
+        // Generated implementations: 2, 316 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -439,9 +440,10 @@ class VoiceState
         UnresolvedCall();
     }
 
-    private Dictionary<VoiceState.VoiceCategoryTabType, IVoicePageController> CreatePageControllers(CharacterArchiveVoicePageContainer voicePageContainer, UIPartsCommonButton oneWordPlayTypeButton, UIPartsCommonButton gachaPlayTypeButton, int pageCharacterId)
+    private Dictionary<VoiceState.VoiceCategoryTabType, IVoicePageController> CreatePageControllers(CharacterArchiveVoicePageContainer voicePageContainer, UIPartsCommonButton oneWordPlayTypeButton, UIPartsCommonButton gachaPlayTypeButton, UIPartsCommonButton cardMemorialPlayTypeButton, int pageCharacterId)
     {
         if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -457,7 +459,7 @@ class VoiceState
         if (x21 == 0) goto B5;
         UnresolvedCall();
         CallConstructor<CharacterArchive.Voice.Live.LiveCategoryVoicePageController>(/* … */);
-        if (x22 == 0) goto B5;
+        if (x23 == 0) goto B5;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
         CallConstructor<CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageController>(/* … */);
@@ -467,6 +469,9 @@ class VoiceState
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
         CallConstructor<CharacterArchive.State.GachaCategoryVoicePageController>(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        UnresolvedCall();
+        CallConstructor<CharacterArchive.State.CardMemorialCategoryVoicePageController>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         return Result();
 
@@ -579,24 +584,17 @@ class VoiceState
         UnresolvedCall();
         if (x0 == 0) goto B11;
         CharacterArchive.CharacterArchiveUnitTabController.SetEnableTabs(/* … */);
-        if (x8 == 0) goto B17;
+        if (x8 == 0) goto B6;
         CallIndirect(x9);
 
-    B17:
-        if (x8 == 0) goto B11;
-        if (x9 == 0) goto B11;
+    B6:
         if (x0 == 0) goto B11;
+        _ = CharacterArchive.ScreenLayerCharacterArchive.CharacterId;
+        if (x20 == 0) goto B11;
         CharacterArchive.MissionNotice.Setup(/* … */);
         if (x8 == 0) goto B11;
-        if (x20 == 0) goto B11;
-        if ((w8 & (1UL << 0)) != 0) goto B24;
-        UnresolvedCall();
-
-    B24:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if (x0 == 0) goto B11;
+        CharacterArchive.MissionNotice.ShowRoutine(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         CharacterArchive.Voice.VoiceState.SetupCategoryTab(/* … */);
         CharacterArchive.Voice.VoiceState.UpdatePageDisplay(/* … */);
@@ -849,28 +847,50 @@ class VoiceState
     B26:
         if (x0 == 0) goto B35;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x21 == 0) goto B35;
+        if (x9 == 0) goto B56;
+
+    B54:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B61;
+        if (ArmCondition.NE) goto B54;
+
+    B56:
+        UnresolvedCall();
+        CallIndirect(x8);
+        if ((w8 & (1UL << 0)) != 0) goto B58;
+
+    B57:
+        UnresolvedCall();
+
+    B58:
+        if (x0 == 0) goto B35;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x19 == 0) goto B35;
-        if (x9 == 0) goto B44;
+        if (x9 == 0) goto B59;
 
     B30:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B46;
+        if (ArmCondition.EQ) goto B62;
         if (ArmCondition.NE) goto B30;
 
-    B44:
+    B59:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x20 != 0) goto B47;
-        goto B35;
-
-    B46:
-        CallIndirect(x8);
+        CallIndirect(x9);
         if (x20 == 0) goto B35;
 
-    B47:
-        if (x8 == 0) goto B35;
-        UnityEngine.GameObject.SetActive(/* … */);
+    B60:
+        CharacterArchive.ScreenLayerCharacterArchive.SetActiveNoContentsMessage(/* … */);
         return;
+
+    B61:
+        CallIndirect(x8);
+        if ((w8 & (1UL << 0)) == 0) goto B57;
+        goto B58;
+
+    B62:
+        CallIndirect(x9);
+        if (x20 != 0) goto B60;
 
     B35:
         UnresolvedCall();
@@ -878,7 +898,11 @@ class VoiceState
 
     private void SetupCategoryTab()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -888,42 +912,44 @@ class VoiceState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B4:
+    B18:
         WordingManager.Get(/* … */);
-        if (x21 == 0) goto B14;
-        if (w8 == 0) goto B13;
+        if (x20 == 0) goto B13;
         UnresolvedCall();
         WordingManager.Get(/* … */);
-        // tst w8, #0xfffffffe
-        if (ArmCondition.EQ) goto B13;
         UnresolvedCall();
         WordingManager.Get(/* … */);
-        // cmp w8, #2
-        if (ArmCondition.LS) goto B13;
         UnresolvedCall();
         WordingManager.Get(/* … */);
-        // tst w8, #0xfffffffc
-        if (ArmCondition.EQ) goto B13;
         UnresolvedCall();
+        CardMemorialUtility.IsPublishedMemorializationFeature(/* … */);
+        if (w0 == 0) goto B23;
+        if (w8 != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        WordingManager.Get(/* … */);
+        UnresolvedCall();
+
+    B23:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B14;
+        if (x21 == 0) goto B13;
         CharacterArchive.CharacterArchiveTabController.Initialize(/* … */);
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B13;
         CharacterArchive.CharacterArchiveTabController.Show(/* … */);
         CharacterArchive.Voice.VoiceState.ConvertCategoryTabTypeToIndex(/* … */);
-        if (x20 == 0) goto B14;
+        if (x20 == 0) goto B13;
         TailCall(Sekai.CharacterArchive.CharacterArchiveTabController.SelectTab);
 
     B13:
-        UnresolvedCall();
-
-    B14:
         UnresolvedCall();
     }
 

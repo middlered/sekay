@@ -19,12 +19,12 @@ class FloorLineGridController
 
     public void RefreshView(GridBound bound)
     {
-        if (x8 != 0) goto B2;
+        if (x8 != 0) goto B11;
         _ = UnityEngine.Component.transform;
         Mysekai.HUD.GridFactory.CreateGridLine(/* … */);
         UnresolvedCall();
 
-    B2:
+    B11:
         _ = Mysekai.HUD.MysekaiGridManager.Settings;
         Mysekai.ValueObjectConvertExtensions.GetLocation(/* … */);
         Mysekai.ValueObjectConvertExtensions.GetLocation(/* … */);

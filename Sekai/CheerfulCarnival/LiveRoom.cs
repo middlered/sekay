@@ -307,12 +307,14 @@ class LiveRoom
 
     public UniTask Ready()
     {
-        // Async MoveNext: 796 bytes, 50 blocks, 18 conditional branches.
+        // Async MoveNext: 916 bytes, 62 blocks, 21 conditional branches.
+        // Async call: CP.Realtime.Room.IsValid x1
         // Async call: CP.Realtime.Room.RequestTimestamp x2
         // Async call: CP.Realtime.ServerTimestamp.get_IsValid x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.MultiLive.MultiLiveRoomBase.SendPlayerProperty x1
-        // Generated implementations: 2, 808 bytes total.
+        // Async call: UnityEngine.Time.get_realtimeSinceStartup x3
+        // Generated implementations: 2, 928 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

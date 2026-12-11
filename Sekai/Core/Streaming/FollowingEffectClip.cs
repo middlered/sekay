@@ -59,6 +59,11 @@ class FollowingEffectClip
         TailCall(Unresolved);
     }
 
+    public void SetHasFadeOut(bool hasFadeOut)
+    {
+        return;
+    }
+
     public GameObject get_EffectObject()
     {
         return Result();

@@ -148,12 +148,39 @@ class MatchingView
         UnresolvedCall();
     }
 
+    public UniTask HideAsync()
+    {
+        // Async MoveNext: 1664 bytes, 110 blocks, 42 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
+        // Async call: UnityEngine.CanvasGroup.set_alpha x1
+        // Async call: UnityEngine.Component.get_gameObject x4
+        // Async call: UnityEngine.GameObject.SetActive x4
+        // Async call: UnityEngine.Object.op_Inequality x1
+        // Generated implementations: 2, 1676 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     public void HideFinalConfirmationView()
     {
-        if (x0 == 0) goto B3;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B3;
-        TailCall(UnityEngine.GameObject.SetActive);
+        if (x19 == 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        return;
 
     B3:
         UnresolvedCall();
@@ -174,10 +201,17 @@ class MatchingView
 
     public void HideFixOpponentView()
     {
-        if (x0 == 0) goto B3;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B3;
-        TailCall(UnityEngine.GameObject.SetActive);
+        if (x19 == 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        return;
 
     B3:
         UnresolvedCall();
@@ -199,6 +233,35 @@ class MatchingView
         return;
 
     B4:
+        UnresolvedCall();
+    }
+
+    public void Show()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B9;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (w8 == 0) goto B7;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B8;
+
+    B5:
+        if (x0 == 0) goto B9;
+        TailCall(UnityEngine.CanvasGroup.set_alpha);
+
+    B7:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B5;
+
+    B8:
+        return;
+
+    B9:
         UnresolvedCall();
     }
 
@@ -260,21 +323,20 @@ class MatchingView
 
     public UniTask ShowFixOpponentViewAsync(FixOpponentView.PlayerViewData myPlayerData, FixOpponentView.PlayerViewData opponentPlayerData, Action onFinishedAnimation, CancellationToken ctx)
     {
-        // Async MoveNext: 1776 bytes, 109 blocks, 46 conditional branches.
+        // Async MoveNext: 1760 bytes, 106 blocks, 45 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.ClientConfig.RankLive.get_FinalConfirmationTimer x1
         // Async call: Sekai.RankLive.Matching.FixOpponentView.SetupViewAsync x1
+        // Async call: Sekai.RankLive.Matching.FixOpponentView.Show x1
         // Async call: Sekai.UI.CustomTextMesh.SetText x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Int32.ToString x1
-        // Async call: UnityEngine.Component.get_gameObject x1
-        // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.UI.Image.set_fillAmount x1
-        // Generated implementations: 3, 1932 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        // Generated implementations: 3, 1916 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

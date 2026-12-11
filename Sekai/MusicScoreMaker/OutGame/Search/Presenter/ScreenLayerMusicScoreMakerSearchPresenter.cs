@@ -18,9 +18,8 @@ class ScreenLayerMusicScoreMakerSearchPresenter
 
     private UniTask ActivateCategoryAsync(ICategoryPresenter category, Defines.CategoryType categoryType, CancellationToken ct)
     {
-        // Async MoveNext: 1100 bytes, 69 blocks, 29 conditional branches.
-        // Async call: Sekai.MusicScoreMaker.OutGame.Search.Model.ScreenLayerMusicScoreMakerSearchModel.SetCurrentCategory x1
-        // Generated implementations: 2, 1112 bytes total.
+        // Async MoveNext: 1096 bytes, 69 blocks, 29 conditional branches.
+        // Generated implementations: 2, 1108 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -71,16 +70,16 @@ class ScreenLayerMusicScoreMakerSearchPresenter
 
     public UniTask ApplyCategoryWithMusicScoreAsync(string musicScoreId, CancellationToken ct)
     {
-        // Async MoveNext: 2312 bytes, 147 blocks, 58 conditional branches.
+        // Async MoveNext: 2308 bytes, 147 blocks, 58 conditional branches.
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.ContentNavigationData..ctor x2
-        // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.MusicScoreInfoBootData..ctor x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Search.Model.ScreenLayerMusicScoreMakerSearchModel.GetDefaultContentType x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Search.Presenter.ScreenLayerMusicScoreMakerSearchPresenter.ActivateCategoryAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Search.Presenter.ScreenLayerMusicScoreMakerSearchPresenter.CreateAndRegisterCategory x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue x1
         // Async call: System.Exception..ctor x1
+        // Async call: System.Object..ctor x1
         // Async call: System.String.Format x1
-        // Generated implementations: 2, 2324 bytes total.
+        // Generated implementations: 2, 2320 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -332,11 +331,11 @@ class ScreenLayerMusicScoreMakerSearchPresenter
 
     private UniTask<ICategoryPresenter> GetOrCreateCategoryAsync(Defines.CategoryType categoryType, CancellationToken ct)
     {
-        // Async MoveNext: 1200 bytes, 71 blocks, 28 conditional branches.
+        // Async MoveNext: 1196 bytes, 71 blocks, 28 conditional branches.
         // Async call: Sekai.MusicScoreMaker.OutGame.Search.Model.ScreenLayerMusicScoreMakerSearchModel.GetDefaultContentType x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Search.Presenter.ScreenLayerMusicScoreMakerSearchPresenter.CreateAndRegisterCategory x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue x1
-        // Generated implementations: 2, 1292 bytes total.
+        // Generated implementations: 2, 1288 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -619,9 +618,8 @@ class ScreenLayerMusicScoreMakerSearchPresenter
 
     public UniTask PlayInAnimationAsync(bool isFromTop, CancellationToken ct)
     {
-        // Async MoveNext: 964 bytes, 60 blocks, 25 conditional branches.
-        // Async call: Sekai.MusicScoreMaker.OutGame.Search.View.ScreenLayerMusicScoreMakerSearchView.PlayInAnimationAsync x1
-        // Generated implementations: 2, 976 bytes total.
+        // Async MoveNext: 1100 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1112 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -636,12 +634,13 @@ class ScreenLayerMusicScoreMakerSearchPresenter
 
     public UniTask ResumeAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1380 bytes, 86 blocks, 35 conditional branches.
-        // Async call: Sekai.MusicScoreMaker.OutGame.Search.View.ScreenLayerMusicScoreMakerSearchView.Resume x1
+        // Async MoveNext: 1428 bytes, 89 blocks, 38 conditional branches.
+        // Async call: Sekai.MusicScoreMaker.OutGame.Common.ScreenBackground.Initialize x1
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue x1
-        // Generated implementations: 2, 1392 bytes total.
+        // Async call: UnityEngine.CanvasGroup.set_alpha x2
+        // Generated implementations: 2, 1440 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -656,7 +655,7 @@ class ScreenLayerMusicScoreMakerSearchPresenter
 
     public UniTask SetupAsync(ScreenLayerMusicScoreMakerSearchView view, CancellationToken ct)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -669,7 +668,7 @@ class ScreenLayerMusicScoreMakerSearchPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B13:
+    B14:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<MusicScoreMaker.OutGame.Search.Model.ScreenLayerMusicScoreMakerSearchModel>(/* … */);
@@ -708,13 +707,19 @@ class ScreenLayerMusicScoreMakerSearchPresenter
 
     public void SetupCategoryTab()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
+        UnresolvedCall();
+
+    B16:
+        if (x8 == 0) goto B9;
+        if (x21 == 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:
         if (x0 == 0) goto B9;
-        MusicScoreMaker.OutGame.Search.Model.ScreenLayerMusicScoreMakerSearchModel.GetCategoryInfoArray(/* … */);
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B9;
@@ -726,9 +731,8 @@ class ScreenLayerMusicScoreMakerSearchPresenter
 
     public UniTask ShowHeaderAsync(CancellationToken ct)
     {
-        // Async MoveNext: 960 bytes, 60 blocks, 25 conditional branches.
-        // Async call: Sekai.MusicScoreMaker.OutGame.Search.View.ScreenLayerMusicScoreMakerSearchView.ShowHeaderAsync x1
-        // Generated implementations: 2, 972 bytes total.
+        // Async MoveNext: 1096 bytes, 62 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1108 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

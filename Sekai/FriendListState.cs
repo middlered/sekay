@@ -105,26 +105,28 @@ class FriendListState
 
     B2:
         FriendUtility.GetValidateFriends(/* … */);
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B18;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.LT) goto B7;
+        if (ArmCondition.LT) goto B17;
 
-    B12:
+    B14:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         CallConstructor<FriendViewData>(/* … */);
         if (x22 == 0) goto B9;
+        FriendViewData.ApplyOtherUserMemorialEffect(/* … */);
+        if (x0 == 0) goto B9;
         UnresolvedCall();
         // cmp w21, w8
-        if (ArmCondition.LT) goto B12;
+        if (ArmCondition.LT) goto B14;
 
-    B7:
+    B17:
         return;
 
-    B8:
+    B18:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Unresolved);

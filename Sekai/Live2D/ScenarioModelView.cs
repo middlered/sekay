@@ -44,7 +44,7 @@ class ScenarioModelView
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_Live2D_ScenarioModelView__AttachEffect_object_ (Sekai_Live2D_ScenarioModelView_o* __this, int32_t effectType, const MethodInfo_46EAF14* method) // Native signature
+    Il2CppObject* Sekai_Live2D_ScenarioModelView__AttachEffect_object_ (Sekai_Live2D_ScenarioModelView_o* __this, int32_t effectType, const MethodInfo_47F74DC* method) // Native signature
     {
         if (x8 != 0) goto B40;
         UnresolvedCall();
@@ -502,7 +502,13 @@ class ScenarioModelView
         UnresolvedCall();
         Live2D.Live2DModelView<object>.BindModel(/* … */);
         if (x20 == 0) goto B4;
-        Live2D.ScenarioModel.SetCharacterId(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        UnresolvedCall();
+        CallConstructor<Character2DModel>(/* … */);
+        Live2D.ScenarioModel.SetLipSyncPowKValue(/* … */);
         TailCall(Sekai.Live2D.ScenarioModelView.DetachEffectAll);
 
     B4:
@@ -523,7 +529,13 @@ class ScenarioModelView
         UnresolvedCall();
         Live2D.Live2DModelView<object>.BindModel(/* … */);
         if (x20 == 0) goto B4;
-        Live2D.ScenarioModel.SetCharacterId(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        UnresolvedCall();
+        CallConstructor<Character2DModel>(/* … */);
+        Live2D.ScenarioModel.SetLipSyncPowKValue(/* … */);
         TailCall(Sekai.Live2D.ScenarioModelView.DetachEffectAll);
 
     B4:

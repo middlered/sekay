@@ -2344,7 +2344,8 @@ class ScreenGacha
 
     public UniTask Unload()
     {
-        // Async MoveNext: 1028 bytes, 59 blocks, 25 conditional branches.
+        // Async MoveNext: 940 bytes, 57 blocks, 24 conditional branches.
+        // Async call: Sekai.ScreenGacha.Unload x1
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

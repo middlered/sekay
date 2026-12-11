@@ -28,7 +28,15 @@ class MusicScoreFilterData
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B14;
-        MusicScoreMaker.OutGame.MusicScorePlayLevelRangeProvider.GetPlayLevelRange(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B17:
+        MusicScoreMaker.OutGame.MusicScorePlayLevelRangeProvider.GetPlayLevelRangeForAll(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B7:

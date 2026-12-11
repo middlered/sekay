@@ -121,12 +121,12 @@ class ScreenManager
     B25:
         ScreenManager.IsActiveScreen(/* … */);
         if (w0 == 0) goto B11;
-        if ((w8 & (1UL << 0)) != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B28:
+    B29:
         UnresolvedCall();
-        CallConstructor<ScreenManager.<RemoveScreenCore>d__143>(/* … */);
+        CallConstructor<ScreenManager.<RemoveScreenCore>d__144>(/* … */);
         if (x23 == 0) goto B22;
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
@@ -699,12 +699,13 @@ class ScreenManager
         return;
 
     B14:
-        if ((w8 & (1UL << 0)) != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
-    B26:
+    B27:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenManager.<PopUIScreen>d__137>(/* … */);
+        if (x22 == 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
@@ -1865,15 +1866,19 @@ class ScreenManager
     private IEnumerator ExitScreen(ScreenLayerState layer, bool executeOnWillExit, bool isForward = true, bool isClearBootDataOnExitCancel = false)
     {
         // Generated implementations: 6, 688 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenManager.<ExitScreen>d__145>(/* … */);
+        if (x24 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B9:
+        UnresolvedCall();
     }
 
     public void FadeIn(Color color, float delay, float duration, Action onFinish)
@@ -2201,15 +2206,19 @@ class ScreenManager
         return;
 
     B6:
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B18:
+    B19:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenManager.<PopUIScreen>d__137>(/* … */);
+        if (x22 == 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
+
+    B21:
+        UnresolvedCall();
     }
 
     private void ForceUpdateScreenResolution(ScreenConfig.ScreenSize screenSize)
@@ -2266,7 +2275,7 @@ class ScreenManager
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_ScreenManager__GetActiveDialog_object_ (Sekai_ScreenManager_o* __this, int32_t layerType, const MethodInfo_46EB62C* method) // Native signature
+    Il2CppObject* Sekai_ScreenManager__GetActiveDialog_object_ (Sekai_ScreenManager_o* __this, int32_t layerType, const MethodInfo_47F7BF4* method) // Native signature
     {
         if (x8 != 0) goto B15;
         UnresolvedCall();
@@ -2331,7 +2340,7 @@ class ScreenManager
         UnresolvedCall();
     }
 
-    System_Object_array* Sekai_ScreenManager__GetActiveDialogs_object_ (Sekai_ScreenManager_o* __this, int32_t layerType, const MethodInfo_46EB720* method) // Native signature
+    System_Object_array* Sekai_ScreenManager__GetActiveDialogs_object_ (Sekai_ScreenManager_o* __this, int32_t layerType, const MethodInfo_47F7CE8* method) // Native signature
     {
         if (x8 != 0) goto B13;
         UnresolvedCall();
@@ -3001,7 +3010,7 @@ class ScreenManager
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_ScreenManager__InstantiateDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, UnityEngine_Transform_o* parent, const MethodInfo_46EBFA0* method) // Native signature
+    Il2CppObject* Sekai_ScreenManager__InstantiateDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, UnityEngine_Transform_o* parent, const MethodInfo_47F8568* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -3062,7 +3071,7 @@ class ScreenManager
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_ScreenManager__InstantiateDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, int32_t layerType, const MethodInfo_46EBCA4* method) // Native signature
+    Il2CppObject* Sekai_ScreenManager__InstantiateDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, int32_t layerType, const MethodInfo_47F826C* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
@@ -3081,7 +3090,7 @@ class ScreenManager
 
     B4:
         UnresolvedCall();
-        CallConstructor<ScreenManager.<>c__DisplayClass195_0<object>>(/* … */);
+        CallConstructor<ScreenManager.<>c__DisplayClass196_0<object>>(/* … */);
         if (x21 == 0) goto B23;
         UnresolvedCall();
         System.Enum.ToString(/* … */);
@@ -3353,7 +3362,7 @@ class ScreenManager
         UnresolvedCall();
     }
 
-    bool Sekai_ScreenManager__IsActiveDialog_object_ (Sekai_ScreenManager_o* __this, int32_t layerType, const MethodInfo_46EC190* method) // Native signature
+    bool Sekai_ScreenManager__IsActiveDialog_object_ (Sekai_ScreenManager_o* __this, int32_t layerType, const MethodInfo_47F8758* method) // Native signature
     {
         if (x8 != 0) goto B63;
         UnresolvedCall();
@@ -3923,15 +3932,19 @@ class ScreenManager
 
     private IEnumerator PopUIScreen(bool isWaitExitAnimation = true)
     {
-        // Generated implementations: 6, 1604 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        // Generated implementations: 6, 1780 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenManager.<PopUIScreen>d__137>(/* … */);
+        if (x21 == 0) goto B9;
         UnresolvedCall();
         return Result();
+
+    B9:
+        UnresolvedCall();
     }
 
     public void PreloadUIScreen(MenuScreenType screenType)
@@ -3966,12 +3979,13 @@ class ScreenManager
         TailCall(CP.LogUtility.LogError);
 
     B13:
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B23:
+    B24:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenManager.<PreloadUIScreenCore>d__138>(/* … */);
+        if (x21 == 0) goto B20;
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
 
@@ -3994,15 +4008,19 @@ class ScreenManager
 
     private IEnumerator PreloadUIScreenCore(MenuScreenType screenType)
     {
-        // Generated implementations: 6, 672 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        // Generated implementations: 6, 676 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenManager.<PreloadUIScreenCore>d__138>(/* … */);
+        if (x21 == 0) goto B9;
         UnresolvedCall();
         return Result();
+
+    B9:
+        UnresolvedCall();
     }
 
     public void PushScreenStack(MenuScreenType screenType, object screenObject)
@@ -4155,37 +4173,45 @@ class ScreenManager
 
     private IEnumerator PushUIScreenCore(MenuScreenType screenType, ScreenLayer.BootArgBase bootArg, bool isWaitExitAnimation = true)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenManager.<PushUIScreenCore>d__135>(/* … */);
+        if (x23 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B9:
+        UnresolvedCall();
     }
 
     private IEnumerator PushUIScreenCore(MenuScreenType screenType, bool isWaitExitAnimation = true)
     {
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        UnresolvedCall();
+        CallConstructor<ScreenManager.<PushUIScreenCore>d__134>(/* … */);
+        if (x22 == 0) goto B9;
+        UnresolvedCall();
+        return Result();
+
+    B9:
+        UnresolvedCall();
+    }
+
+    public void RebuildScreen(MenuScreenType screenType, Action<ScreenLayer> onFinished, bool isFoward = true, bool isClearBootDataOnExitCancel = false)
+    {
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
     B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        return Result();
-    }
-
-    public void RebuildScreen(MenuScreenType screenType, Action<ScreenLayer> onFinished, bool isFoward = true, bool isClearBootDataOnExitCancel = false)
-    {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
-
-    B3:
-        UnresolvedCall();
-        CallConstructor<ScreenManager.<RebuildUIScreenCore>d__138>(/* … */);
+        CallConstructor<ScreenManager.<RebuildUIScreenCore>d__139>(/* … */);
         if (x24 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
@@ -4197,12 +4223,12 @@ class ScreenManager
 
     public UniTask RebuildScreenAsync(MenuScreenType screenType, Action<ScreenLayer> onFinished, bool isFoward = true, bool isClearBootDataOnExitCancel = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<ScreenManager.<RebuildUIScreenCore>d__138>(/* … */);
+        CallConstructor<ScreenManager.<RebuildUIScreenCore>d__139>(/* … */);
         if (x24 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -4215,12 +4241,12 @@ class ScreenManager
     private IEnumerator RebuildUIScreenCore(MenuScreenType screenType, Action<ScreenLayer> onFinished, bool isFoward = true, bool isClearBootDataOnExitCancel = false)
     {
         // Generated implementations: 6, 872 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<ScreenManager.<RebuildUIScreenCore>d__138>(/* … */);
+        CallConstructor<ScreenManager.<RebuildUIScreenCore>d__139>(/* … */);
         if (x24 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
@@ -4513,12 +4539,12 @@ class ScreenManager
 
     public void RemoveScreen(MenuScreenType screenType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<ScreenManager.<RemoveScreenCore>d__143>(/* … */);
+        CallConstructor<ScreenManager.<RemoveScreenCore>d__144>(/* … */);
         if (x21 == 0) goto B5;
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
@@ -4548,12 +4574,12 @@ class ScreenManager
     private IEnumerator RemoveScreenCore(MenuScreenType screenType, bool isForward = true, bool isClearBootDataOnExitCancel = false)
     {
         // Generated implementations: 6, 764 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<ScreenManager.<RemoveScreenCore>d__143>(/* … */);
+        CallConstructor<ScreenManager.<RemoveScreenCore>d__144>(/* … */);
         if (x23 == 0) goto B5;
         UnresolvedCall();
         return Result();
@@ -5506,7 +5532,7 @@ class ScreenManager
         TailCall(Unresolved);
     }
 
-    Il2CppObject* Sekai_ScreenManager__Show1ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_Action_o* onClickOK, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_46EC514* method) // Native signature
+    Il2CppObject* Sekai_ScreenManager__Show1ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_Action_o* onClickOK, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_47F8ADC* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -5533,7 +5559,7 @@ class ScreenManager
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_ScreenManager__Show1ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_String_o* messageBodyKey, System_String_o* okButtonLabelKey, System_Action_o* onClickOK, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_46EC638* method) // Native signature
+    Il2CppObject* Sekai_ScreenManager__Show1ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_String_o* messageBodyKey, System_String_o* okButtonLabelKey, System_Action_o* onClickOK, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_47F8C00* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -5559,7 +5585,7 @@ class ScreenManager
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_ScreenManager__Show1ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_String_o* titleKey, System_String_o* messageBodyKey, System_String_o* okButtonLabelKey, System_Action_o* onClickOK, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_46EC750* method) // Native signature
+    Il2CppObject* Sekai_ScreenManager__Show1ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_String_o* titleKey, System_String_o* messageBodyKey, System_String_o* okButtonLabelKey, System_Action_o* onClickOK, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_47F8D18* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -5585,7 +5611,7 @@ class ScreenManager
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_ScreenManager__Show2ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_Action_o* onClickOK, System_Action_o* onClickCancel, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_46EC98C* method) // Native signature
+    Il2CppObject* Sekai_ScreenManager__Show2ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_Action_o* onClickOK, System_Action_o* onClickCancel, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_47F8F54* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -5612,7 +5638,7 @@ class ScreenManager
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_ScreenManager__Show2ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_String_o* messageBodyKey, System_String_o* okButtonLabelKey, System_String_o* cancelButtonLabelKey, System_Action_o* onClickOK, System_Action_o* onClickCancel, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_46ECAD0* method) // Native signature
+    Il2CppObject* Sekai_ScreenManager__Show2ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_String_o* messageBodyKey, System_String_o* okButtonLabelKey, System_String_o* cancelButtonLabelKey, System_Action_o* onClickOK, System_Action_o* onClickCancel, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_47F9098* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -5638,7 +5664,7 @@ class ScreenManager
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_ScreenManager__Show2ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_String_o* titleKey, System_String_o* messageBodyKey, System_String_o* okButtonLabelKey, System_String_o* cancelButtonLabelKey, System_Action_o* onClickOK, System_Action_o* onClickCancel, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_46ECC04* method) // Native signature
+    Il2CppObject* Sekai_ScreenManager__Show2ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_String_o* titleKey, System_String_o* messageBodyKey, System_String_o* okButtonLabelKey, System_String_o* cancelButtonLabelKey, System_Action_o* onClickOK, System_Action_o* onClickCancel, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_47F91CC* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -5664,7 +5690,7 @@ class ScreenManager
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_ScreenManager__Show2ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, const MethodInfo_46EC86C* method) // Native signature
+    Il2CppObject* Sekai_ScreenManager__Show2ButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, const MethodInfo_47F8E34* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -6129,7 +6155,7 @@ class ScreenManager
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_ScreenManager__ShowMultiButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_Collections_Generic_Dictionary_string__Action__o* actionDic, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_46ECE38* method) // Native signature
+    Il2CppObject* Sekai_ScreenManager__ShowMultiButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_Collections_Generic_Dictionary_string__Action__o* actionDic, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_47F9400* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -6155,7 +6181,7 @@ class ScreenManager
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_ScreenManager__ShowMultiButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_String_o* messageBodyKey, System_Collections_Generic_Dictionary_string__string__o* labelKeyDic, System_Collections_Generic_Dictionary_string__Action__o* actionDic, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_46ECF40* method) // Native signature
+    Il2CppObject* Sekai_ScreenManager__ShowMultiButtonDialog_object_ (Sekai_ScreenManager_o* __this, int32_t dialogType, System_String_o* messageBodyKey, System_Collections_Generic_Dictionary_string__string__o* labelKeyDic, System_Collections_Generic_Dictionary_string__Action__o* actionDic, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_47F9508* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -6226,7 +6252,7 @@ class ScreenManager
         return;
     }
 
-    public T ShowSubWindowDialog<T>(string messageBody, Action onClose, bool allowCloseExternal = true, DialogType dialogType = (DialogType)243, DisplayLayerType layerType = (DisplayLayerType)4)
+    public T ShowSubWindowDialog<T>(string messageBody, Action onClose, bool allowCloseExternal = true, DialogType dialogType = (DialogType)244, DisplayLayerType layerType = (DisplayLayerType)4)
     {
         if (x8 != 0) goto B13;
         UnresolvedCall();
@@ -6285,7 +6311,7 @@ class ScreenManager
         UnresolvedCall();
     }
 
-    bool Sekai_ScreenManager__TryGetActiveDialog_object_ (Sekai_ScreenManager_o* __this, Il2CppObject** dialog, const MethodInfo_46ED15C* method) // Native signature
+    bool Sekai_ScreenManager__TryGetActiveDialog_object_ (Sekai_ScreenManager_o* __this, Il2CppObject** dialog, const MethodInfo_47F9724* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -6302,7 +6328,7 @@ class ScreenManager
         TailCall(UnityEngine.Object.op_Inequality);
     }
 
-    bool Sekai_ScreenManager__TryGetActiveDialog_object_ (Sekai_ScreenManager_o* __this, int32_t layerType, Il2CppObject** dialog, const MethodInfo_46ED200* method) // Native signature
+    bool Sekai_ScreenManager__TryGetActiveDialog_object_ (Sekai_ScreenManager_o* __this, int32_t layerType, Il2CppObject** dialog, const MethodInfo_47F97C8* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -6317,6 +6343,35 @@ class ScreenManager
 
     B5:
         TailCall(UnityEngine.Object.op_Inequality);
+    }
+
+    private static bool TryGetEnterPreparer(ScreenLayerState next, out IScreenPrepareBeforeEnter preparer)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        if (x20 == 0) goto B5;
+        if (w8 == 0) goto B6;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B7;
+
+    B5:
+        return Result();
+
+    B6:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+
+    B7:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        // cmp x8, #0
+        return Result();
     }
 
     public bool TryGetScreenLayerData(MenuScreenType screenType, out ScreenLayerData screenLayerData)

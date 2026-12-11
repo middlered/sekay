@@ -29,11 +29,10 @@ class GachaRateChoiceMemberContent
 
     protected UniTask CreateContent(CardRarityType rarityType, List<MasterGachaDetail> gachaDetails, int weightSum, float rate)
     {
-        // Async MoveNext: 1112 bytes, 63 blocks, 26 conditional branches.
+        // Async MoveNext: 1248 bytes, 65 blocks, 27 conditional branches.
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x1
-        // Async call: Sekai.GachaMemberRateTopCell.Setup x1
         // Async call: Sekai.GachaRateChoiceMemberContent.GetTargetTopCell x1
-        // Generated implementations: 2, 1124 bytes total.
+        // Generated implementations: 2, 1260 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -219,12 +218,10 @@ class GachaRateChoiceMemberContent
 
     private UniTask CreateRateChoiceNotSelectedContent(CardRarityType rarityType)
     {
-        // Async MoveNext: 3208 bytes, 202 blocks, 75 conditional branches.
+        // Async MoveNext: 3508 bytes, 206 blocks, 77 conditional branches.
         // Async call: CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType> x1
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.GachaMemberRateTopCell.HideLastCellLine x1
-        // Async call: Sekai.GachaMemberRateTopCell.Setup x1
-        // Async call: Sekai.GachaMemberRateTopCell.SetupRateChoiceGacha x1
         // Async call: Sekai.GachaRateChoiceMemberContent.CreateWordCell x1
         // Async call: Sekai.GachaRateChoiceMemberContent.GetTargetTopCell x3
         // Async call: Sekai.GachaUtility.TryGetRarityRateOf x2
@@ -237,7 +234,7 @@ class GachaRateChoiceMemberContent
         // Async call: System.Math.ThrowMinMaxException<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
         // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 5, 3340 bytes total.
+        // Generated implementations: 5, 3640 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -251,16 +248,15 @@ class GachaRateChoiceMemberContent
 
     private UniTask CreateSelectedCardContent(CardRarityType cardRarityType)
     {
-        // Async MoveNext: 1636 bytes, 111 blocks, 44 conditional branches.
+        // Async MoveNext: 1780 bytes, 113 blocks, 45 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType> x1
         // Async call: Sekai.GachaMemberRateTopCell.HideLastCellLine x1
-        // Async call: Sekai.GachaMemberRateTopCell.SetupRateChoiceGacha x1
         // Async call: Sekai.GachaRateChoiceMemberContent.CreateSelectedGachaDetails x1
         // Async call: Sekai.GachaRateChoiceMemberContent.GetTargetTopCell x1
         // Async call: Sekai.GachaUtility.TryGetRarityRateOf x1
         // Async call: System.String.Concat x1
-        // Generated implementations: 2, 1648 bytes total.
+        // Generated implementations: 2, 1792 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -732,11 +728,12 @@ class GachaRateChoiceMemberContent
 
     public UniTask Setup(MasterGacha master)
     {
-        // Async MoveNext: 1188 bytes, 69 blocks, 28 conditional branches.
-        // Async call: Sekai.GachaMemberRateIconAnnotation.Initialize x1
+        // Async MoveNext: 1212 bytes, 70 blocks, 29 conditional branches.
+        // Async call: Sekai.ClientConfig.Gacha.get_ShowsCustomProfileCollectionAnnotation x1
         // Async call: Sekai.GachaRateChoiceMemberContent.CreateRateChoiceGachaWishGroups x1
+        // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1200 bytes total.
+        // Generated implementations: 2, 1224 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

@@ -144,18 +144,20 @@ class ConsecutiveScenarioPlayer
 
     public UniTask Play(StoryType storyType, IMasterStoryEpisode startEpisode, bool isPlayVoice, bool isConsecutive, bool isForceOpenEpisode, Action<int, StoryType> StorySkipCallBack, int bookmarkSeaquenceId = 0)
     {
-        // Async MoveNext: 12588 bytes, 839 blocks, 318 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
+        // Async MoveNext: 14156 bytes, 992 blocks, 383 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x6
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x6
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x2
-        // Async call: Sekai.BookMarkService..ctor x2
-        // Async call: Sekai.BookMarkService.ExecuteGetBookMarkAsync x1
+        // Async call: Sekai.ApiData.MasterPairStoryEpisode.get_IsArchive x1
+        // Async call: Sekai.BookMarkService..ctor x5
+        // Async call: Sekai.BookMarkService.ExecuteGetBookMarkAsync x2
         // Async call: Sekai.ConsecutiveScenarioPlayer.CheckCanReadNextStory x2
         // Async call: Sekai.ConsecutiveScenarioPlayer.ExecuteEpisodeAPI x1
         // Async call: Sekai.ConsecutiveScenarioPlayer.ShowFriendInvitationCampaignMissionReward x1
         // Async call: Sekai.ConsecutiveScenarioPlayer.ShowReadAllEpisodeRewardsDialog x1
         // Async call: Sekai.ConsecutiveScenarioPlayer.ShowWarningLeaveCharacterDialogIfNeeded x1
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x2
+        // Async call: Sekai.MasterDataManager.GetMasterEventStory x1
         // Async call: Sekai.MasterDataManager.GetMasterUnitStory x2
         // Async call: Sekai.MasterDataManager.GetMasterUnitStoryEpisodeGroup x2
         // Async call: Sekai.MasterUnitStoryEpisodeGroup.get_UnitEpisodeCategoryType x1
@@ -171,15 +173,18 @@ class ConsecutiveScenarioPlayer
         // Async call: Sekai.ScreenLayerScenario.EnabledBookMarkButton x1
         // Async call: Sekai.ScreenLayerScenario.GetConsecutivePlayScenarioEnabled x1
         // Async call: Sekai.ScreenLayerScenario.GetIsPlayVoice x1
+        // Async call: Sekai.ScreenLayerScenario.SetListBookMarkServices x1
         // Async call: Sekai.ScreenLayerScenario.UseConsecutivePlayButton x2
         // Async call: Sekai.ScreenLayerScenario.get_IsAllSkip x1
         // Async call: Sekai.ScreenLayerScenario.get_UserStoryEpisodeBookmark x3
+        // Async call: Sekai.ScreenLayerScenario.get_UserStoryEpisodeBookmarkStoryType x1
         // Async call: Sekai.ScreenLayerScenario.set_UserStoryEpisodeBookmark x1
         // Async call: Sekai.ScreenLayerStorySelect.UpdateUnitStoryAndSekaiEpisodeCategoryList x1
         // Async call: Sekai.ScreenManager.GetLayerComponent<object> x2
         // Async call: Sekai.ScreenManager.IsInstantiatedScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x3
         // Async call: Sekai.StoryUtility.IsLimitedTimeReleaseEpisode x1
+        // Async call: Sekai.StoryViewUtility.HasPairStory x1
         // Async call: Sekai.TutorialManager.get_IsTutorial x1
         // Async call: Sekai.UIUtility.ShowRewardDialog x1
         // Async call: Sekai.UserDataManager.GetUnreadTopics x1
@@ -191,7 +196,7 @@ class ConsecutiveScenarioPlayer
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x6
         // Async call: System.Object..ctor x4
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 17, 14160 bytes total.
+        // Generated implementations: 17, 15728 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

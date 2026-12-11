@@ -20,7 +20,7 @@ class StampSettingSortDropdown
 
     public void Setup(StampUtility.StampSortMode defaultSortKey, Action<StampUtility.StampSortMode> onCallback)
     {
-        // Generated implementations: 3, 588 bytes total.
+        // Generated implementations: 3, 592 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

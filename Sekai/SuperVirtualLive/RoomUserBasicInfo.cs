@@ -38,6 +38,11 @@ class RoomUserBasicInfo
         return Result();
     }
 
+    public bool get_ShouldPlayMemorialAnimation()
+    {
+        return Result();
+    }
+
     public RoomUserHonorInfo[] get_SubHonors()
     {
         return Result();
@@ -76,6 +81,11 @@ class RoomUserBasicInfo
     public void set_MainHonor(RoomUserHonorInfo value)
     {
         TailCall(Unresolved);
+    }
+
+    public void set_ShouldPlayMemorialAnimation(bool value)
+    {
+        return;
     }
 
     public void set_SubHonors(RoomUserHonorInfo[] value)

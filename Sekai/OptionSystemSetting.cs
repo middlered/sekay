@@ -39,17 +39,21 @@ class OptionSystemSetting
 
     private UniTask DeleteExtraMusicVocalAssetBundle(MusicCacheNumType musicCacheNumType)
     {
-        // Async MoveNext: 1304 bytes, 84 blocks, 32 conditional branches.
+        // Async MoveNext: 1404 bytes, 85 blocks, 33 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
+        // Async call: Sekai.CacheMusicVocalAssetDeleter.CreateCacheTargetMusicVocalIds x1
+        // Async call: Sekai.CacheMusicVocalAssetDeleter.CreateDeleteTargetMusicVocals x1
         // Async call: Sekai.CacheMusicVocalAssetDeleter.DeleteExtraMusicVocalAssetBundle x1
-        // Async call: Sekai.CacheMusicVocalAssetDeleter.SetCacheNumType x1
-        // Async call: Sekai.CacheMusicVocalAssetDeleter.SetMusicCacheSetting x1
+        // Async call: Sekai.CacheMusicVocalAssetDeleter.GetTotalDeleteAssetBundleSize x1
+        // Async call: Sekai.CacheMusicVocalAssetDeleter.UpdateCachedMusicVocalAssets x1
         // Async call: Sekai.MusicCacheSettingData.SaveToStorage x1
         // Async call: Sekai.MusicCacheSettingDataModel..ctor x1
+        // Async call: Sekai.MusicCacheSettingDataModel.get_CacheNumType x1
+        // Async call: Sekai.MusicCacheSettingDataModel.get_CachedMusicIds x1
         // Async call: Sekai.OptionSystemSetting.HideNetworkIndicator x1
         // Async call: Sekai.OptionSystemSetting.ShowNetworkIndicator x1
         // Async call: Sekai.OptionSystemSetting.UpdateMusicBulkDownloadButton x1
-        // Generated implementations: 2, 1316 bytes total.
+        // Generated implementations: 2, 1416 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -474,7 +478,7 @@ class OptionSystemSetting
         if (x22 == 0) goto B121;
         if (x0 == 0) goto B121;
         MasterDataManager.GetMasterMusicAll(/* … */);
-        OptionSystemSetting.<GetUserMusicMVAssetBundleNameList>g__GetMVBundleNameList|27_0(/* … */);
+        OptionSystemSetting.<GetUserMusicMVAssetBundleNameList>g__GetMVBundleNameList|34_0(/* … */);
         if (x19 == 0) goto B121;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
         goto B12;
@@ -552,7 +556,7 @@ class OptionSystemSetting
         if (x20 == 0) goto B88;
         if (x0 == 0) goto B86;
         MasterDataManager.GetMasterMusicAll(/* … */);
-        OptionSystemSetting.<GetUserMusicMVAssetBundleNameList>g__GetMVBundleNameList|27_0(/* … */);
+        OptionSystemSetting.<GetUserMusicMVAssetBundleNameList>g__GetMVBundleNameList|34_0(/* … */);
         if (x19 == 0) goto B89;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
         goto B43;
@@ -603,7 +607,7 @@ class OptionSystemSetting
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        OptionSystemSetting.<GetUserMusicMVAssetBundleNameList>g__GetMVBundleNameList|27_0(/* … */);
+        OptionSystemSetting.<GetUserMusicMVAssetBundleNameList>g__GetMVBundleNameList|34_0(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
         // cmp x26, x8
         if (ArmCondition.LT) goto B125;
@@ -650,17 +654,17 @@ class OptionSystemSetting
         UnresolvedCall();
 
     B120:
-        if (x19 != 0) goto B95;
+        if (x19 != 0) goto B130;
 
     B121:
         UnresolvedCall();
 
-    B95:
+    B130:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        OptionSystemSetting.<GetUserMusicMVAssetBundleNameList>g__GetMVBundleNameList|27_0(/* … */);
+        OptionSystemSetting.<GetUserMusicMVAssetBundleNameList>g__GetMVBundleNameList|34_0(/* … */);
         UnresolvedCall();
         goto B122;
         goto B105;
@@ -875,7 +879,7 @@ class OptionSystemSetting
 
     private void OnClickMusicBulkDownload()
     {
-        // Generated implementations: 2, 768 bytes total.
+        // Generated implementations: 2, 820 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1015,6 +1019,11 @@ class OptionSystemSetting
         TailCall(Sekai.Utility.DisplayUtility.ActivateFixedScreenOrientation);
     }
 
+    public void SetMemorializationPublishBaseTime(long baseTime)
+    {
+        return;
+    }
+
     public void Setup(ApplicationLocalSettings settings, bool canAssetsSetting)
     {
         if ((w8 & (1UL << 0)) != 0) goto B58;
@@ -1143,6 +1152,16 @@ class OptionSystemSetting
         if (x21 == 0) goto B45;
         UnresolvedCall();
         UI.CustomIndexToggleGroup.InitializeSelectIndex(/* … */);
+        _ = ApplicationLocalSettings.PlayOtherUserMemorialAnimation;
+        if (x21 == 0) goto B45;
+        UnresolvedCall();
+        UI.CustomIndexToggleGroup.InitializeSelectIndex(/* … */);
+        CardMemorialUtility.IsPublishedMemorializationFeature(/* … */);
+        if (x0 == 0) goto B45;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B45;
+        UnityEngine.GameObject.SetActive(/* … */);
+        OptionSystemSetting.UpdateSystemGroupHeight(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B45;
         if (x8 == 0) goto B44;
@@ -1220,7 +1239,7 @@ class OptionSystemSetting
 
     private void ShowMusicSaveNumSettingConfirmDialog(MusicCacheNumType cacheNumType)
     {
-        // Generated implementations: 2, 284 bytes total.
+        // Generated implementations: 2, 332 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
@@ -1279,7 +1298,7 @@ class OptionSystemSetting
 
     private void ShowMusicSaveNumSettingDialog()
     {
-        // Generated implementations: 2, 168 bytes total.
+        // Generated implementations: 2, 276 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
@@ -1370,8 +1389,13 @@ class OptionSystemSetting
         // cmp w0, #0
         if (x0 == 0) goto B10;
         _ = UI.CustomIndexToggleGroup.SelectedIndex;
+        if (x20 == 0) goto B10;
+        // cmp w0, #0
+        if (x0 == 0) goto B10;
+        _ = UI.CustomIndexToggleGroup.SelectedIndex;
         if (x19 == 0) goto B10;
         // cmp w0, #0
+        TailCall(Sekai.ApplicationLocalSettings.set_PlayOtherUserMemorialAnimation);
 
     B9:
         return;
@@ -1427,6 +1451,79 @@ class OptionSystemSetting
         TailCall(Sekai.UI.UIPartsCommonButton.Disable);
 
     B12:
+        UnresolvedCall();
+    }
+
+    private void UpdateSystemGroupHeight(bool isMemorialReleased)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+
+    B3:
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if (x0 == 0) goto B23;
+        _ = UnityEngine.RectTransform.rect;
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+
+    B9:
+        if ((w20 & (1UL << 0)) == 0) goto B14;
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        goto B15;
+
+    B11:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+
+    B12:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        goto B4;
+
+    B14:
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+
+    B15:
+        if (x0 == 0) goto B23;
+        UnityEngine.RectTransform.SetSizeWithCurrentAnchors(/* … */);
+        if (x0 == 0) goto B23;
+        _ = UnityEngine.Transform.parent;
+        if (w9 == 0) goto B20;
+        if (x0 != 0) goto B21;
+        goto B22;
+
+    B20:
+        UnresolvedCall();
+        if (x19 == 0) goto B22;
+
+    B21:
+        // cmp x8, x1
+        if (ArmCondition.NE) goto B24;
+
+    B22:
+        UnityEngine.UI.LayoutRebuilder.MarkLayoutForRebuild(/* … */);
+        return;
+
+    B23:
+        UnresolvedCall();
+
+    B24:
         UnresolvedCall();
     }
 

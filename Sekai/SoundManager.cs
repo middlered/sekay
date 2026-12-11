@@ -254,10 +254,17 @@ class SoundManager
 
     public void FadeStopSE(float fadeTime)
     {
-        if (x0 == 0) goto B8;
-        TailCall(Sekai.SEPlayer.StopFade);
+        if (x19 == 0) goto B13;
+        CriPlayer.GetPlaybackIndex(/* … */);
+        if (x8 == 0) goto B13;
+        // cmp w9, #2
+        if (ArmCondition.LS) goto B14;
+        TailCall(CP.CRI.CriCorePlayer.StopCoreFade);
 
-    B8:
+    B13:
+        UnresolvedCall();
+
+    B14:
         UnresolvedCall();
     }
 
@@ -741,29 +748,29 @@ class SoundManager
         if (w0 == 0) goto B45;
         // cmp w25, #2
         if (ArmCondition.NE) goto B47;
-        goto B56;
+        goto B63;
 
     B45:
         // cmp w25, #1
         if (ArmCondition.NE) goto B47;
-        goto B56;
+        goto B63;
 
     B47:
 
-    B56:
+    B63:
         UnresolvedCall();
         CallConstructor<SEPlayer>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w0 == 0) goto B58;
-        // cmp w23, #2
+        if (w0 == 0) goto B65;
+        // cmp w22, #2
         if (ArmCondition.NE) goto B53;
         goto B54;
 
-    B58:
-        // cmp w23, #1
+    B65:
+        // cmp w22, #1
         if (ArmCondition.NE) goto B53;
         goto B54;
 
@@ -781,12 +788,7 @@ class SoundManager
         UnresolvedCall();
         if (x0 == 0) goto B31;
         UnresolvedCall();
-        if (x0 == 0) goto B31;
-        CriPlayer.SetVolume(/* … */);
-        if (x0 == 0) goto B31;
-        CriPlayer.SetVolume(/* … */);
-        if (x0 == 0) goto B31;
-        CriPlayer.SetVolume(/* … */);
+        SoundManager.SetupVolume(/* … */);
         UnresolvedCall();
         CallConstructor<CriWare.CriAtomExPlayer>(/* … */);
         UnresolvedCall();
@@ -814,10 +816,11 @@ class SoundManager
 
     public bool IsFadingVirtualLiveLoop()
     {
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.SEPlayer.IsFadingVirtualLiveLoop);
+        if (x8 == 0) goto B8;
+        if (x0 == 0) goto B8;
+        TailCall(CriWare.CriAtomExPlayer.IsFading);
 
-    B5:
+    B8:
         UnresolvedCall();
     }
 
@@ -1451,10 +1454,17 @@ class SoundManager
     {
         if (x0 == 0) goto B6;
         BGMPlayer.Pause(/* … */);
+        if (x8 == 0) goto B6;
+        if (x8 == 0) goto B6;
+        // cmp w9, #2
+        if (ArmCondition.LS) goto B16;
         if (x0 == 0) goto B6;
-        TailCall(Sekai.SEPlayer.Pause);
+        TailCall(CriWare.CriAtomExPlayer.Pause);
 
     B6:
+        UnresolvedCall();
+
+    B16:
         UnresolvedCall();
     }
 
@@ -1462,8 +1472,9 @@ class SoundManager
     {
         if (x0 == 0) goto B6;
         BGMPlayer.PauseIngame(/* … */);
+        if (x8 == 0) goto B6;
         if (x0 == 0) goto B6;
-        TailCall(Sekai.SEPlayer.PauseIngame);
+        TailCall(CriWare.CriAtomExPlayer.Pause);
 
     B6:
         UnresolvedCall();
@@ -1482,8 +1493,9 @@ class SoundManager
     {
         if (x0 == 0) goto B5;
         BGMPlayer.PauseVirtualLive(/* … */);
+        if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
-        TailCall(Sekai.SEPlayer.PauseVirtualLive);
+        TailCall(CriWare.CriAtomExPlayer.Pause);
 
     B5:
         UnresolvedCall();
@@ -1657,8 +1669,12 @@ class SoundManager
     B2:
         CP.CRI.CriCore<object>.ExistsCueName(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B10;
+        if (x8 == 0) goto B18;
+        if (x8 == 0) goto B18;
+        // cmp w9, w21
+        if (ArmCondition.LS) goto B19;
         if (x0 == 0) goto B18;
-        SEPlayer.AttachFader(/* … */);
+        CriWare.CriAtomExPlayer.AttachFader(/* … */);
         if (x0 == 0) goto B18;
         SEPlayer.PlayFade(/* … */);
         if (x0 == 0) goto B18;
@@ -1739,7 +1755,7 @@ class SoundManager
     public void PlayIngameSEOneShot(string cueName)
     {
         if (x0 == 0) goto B5;
-        TailCall(Sekai.SEPlayer.PlayOneShotForIngame);
+        TailCall(CP.CRI.CriCorePlayer.PlayCoreSimple);
 
     B5:
         UnresolvedCall();
@@ -1925,9 +1941,16 @@ class SoundManager
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
 
     B14:
-        if (x0 == 0) goto B20;
-        SEPlayer.PlayOneShot(/* … */);
+        if (x0 == 0) goto B44;
+        if (x8 == 0) goto B44;
+        // tst w9, #0xfffffffe
+        if (ArmCondition.EQ) goto B20;
+        CP.CRI.CriCorePlayer.PlayCoreSimple(/* … */);
         return;
+
+    B44:
+        UnresolvedCall();
+        goto B38;
 
     B19:
         UnresolvedCall();
@@ -2052,7 +2075,7 @@ class SoundManager
     public void PlayVirtualLiveSEOneShot(string cueName, float startTime)
     {
         if (x0 == 0) goto B5;
-        TailCall(Sekai.SEPlayer.PlayOneShotForVirtualLive);
+        TailCall(CP.CRI.CriCorePlayer.PlayCoreSimple);
 
     B5:
         UnresolvedCall();
@@ -2119,7 +2142,7 @@ class SoundManager
         // Async call: Sekai.VoicePlayer.PlayTuple x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1524 bytes total.
+        // Generated implementations: 3, 1544 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -2504,10 +2527,17 @@ class SoundManager
     {
         if (x0 == 0) goto B6;
         BGMPlayer.Resume(/* … */);
+        if (x8 == 0) goto B6;
+        if (x8 == 0) goto B6;
+        // cmp w9, #2
+        if (ArmCondition.LS) goto B16;
         if (x0 == 0) goto B6;
-        TailCall(Sekai.SEPlayer.Resume);
+        TailCall(CriWare.CriAtomExPlayer.Resume);
 
     B6:
+        UnresolvedCall();
+
+    B16:
         UnresolvedCall();
     }
 
@@ -2515,8 +2545,9 @@ class SoundManager
     {
         if (x0 == 0) goto B6;
         BGMPlayer.ResumeIngame(/* … */);
+        if (x8 == 0) goto B6;
         if (x0 == 0) goto B6;
-        TailCall(Sekai.SEPlayer.ResumeIngame);
+        TailCall(CriWare.CriAtomExPlayer.Resume);
 
     B6:
         UnresolvedCall();
@@ -2524,10 +2555,11 @@ class SoundManager
 
     public void ResumeIngameSe()
     {
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.SEPlayer.ResumeIngame);
+        if (x8 == 0) goto B8;
+        if (x0 == 0) goto B8;
+        TailCall(CriWare.CriAtomExPlayer.Resume);
 
-    B5:
+    B8:
         UnresolvedCall();
     }
 
@@ -2544,8 +2576,9 @@ class SoundManager
     {
         if (x0 == 0) goto B5;
         BGMPlayer.ResumePreparedPlaybackIngame(/* … */);
+        if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
-        TailCall(Sekai.SEPlayer.ResumePreparedPlaybackIngame);
+        TailCall(CriWare.CriAtomExPlayer.Resume);
 
     B5:
         UnresolvedCall();
@@ -2555,8 +2588,9 @@ class SoundManager
     {
         if (x0 == 0) goto B5;
         BGMPlayer.ResumeVirtualLive(/* … */);
+        if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
-        TailCall(Sekai.SEPlayer.ResumeVirtualLive);
+        TailCall(CriWare.CriAtomExPlayer.Resume);
 
     B5:
         UnresolvedCall();
@@ -2656,12 +2690,40 @@ class SoundManager
 
     public void SetBGMVolume(float volume)
     {
+        if (x20 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B28;
+
+    B23:
+        if (x8 == 0) goto B15;
+        // cmp x21, x9
+        if (ArmCondition.HS) goto B35;
         if (x0 == 0) goto B15;
-        CriPlayer.SetVolume(/* … */);
+        CriWare.CriAtomExPlayer.SetVolume(/* … */);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B23;
+        if (x20 == 0) goto B15;
+
+    B28:
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B34;
+
+    B30:
+        if (x8 == 0) goto B15;
+        // cmp x19, x9
+        if (ArmCondition.HS) goto B35;
         if (x0 == 0) goto B15;
-        TailCall(Sekai.CriPlayer.UpdateAll);
+        CriWare.CriAtomExPlayer.UpdateAll(/* … */);
+        // cmp x19, x8
+        if (ArmCondition.LT) goto B30;
+
+    B34:
+        return;
 
     B15:
+        UnresolvedCall();
+
+    B35:
         UnresolvedCall();
     }
 
@@ -2750,32 +2812,91 @@ class SoundManager
 
     public void SetVirtualLiveSeVolume(float volume)
     {
-        if (x0 == 0) goto B6;
-        TailCall(Sekai.SEPlayer.SetVirtualLivePlayerVolume);
+        if (x19 == 0) goto B10;
+        if (x0 == 0) goto B10;
+        CriWare.CriAtomExPlayer.SetVolume(/* … */);
+        if (x0 == 0) goto B10;
+        TailCall(CriWare.CriAtomExPlayer.SetVolume);
 
-    B6:
+    B10:
         UnresolvedCall();
     }
 
     public void SetVolumeSEPlayer(float volume, float masterVolume)
     {
-        if (x0 == 0) goto B12;
-        TailCall(Sekai.CriPlayer.SetVolume);
+        if (x19 == 0) goto B21;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B20;
 
-    B12:
+    B16:
+        if (x8 == 0) goto B21;
+        // cmp x20, x9
+        if (ArmCondition.HS) goto B22;
+        if (x0 == 0) goto B21;
+        CriWare.CriAtomExPlayer.SetVolume(/* … */);
+        // cmp x20, x8
+        if (ArmCondition.LT) goto B16;
+
+    B20:
+        return;
+
+    B21:
+        UnresolvedCall();
+
+    B22:
         UnresolvedCall();
     }
 
     public void SetupVolume(float master, float bgm, float se, float voice)
     {
+        if (x20 == 0) goto B22;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B35;
+
+    B31:
+        if (x8 == 0) goto B22;
+        // cmp x21, x9
+        if (ArmCondition.HS) goto B50;
         if (x0 == 0) goto B22;
-        CriPlayer.SetVolume(/* … */);
+        CriWare.CriAtomExPlayer.SetVolume(/* … */);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B31;
+
+    B35:
+        if (x20 == 0) goto B22;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B42;
+
+    B38:
+        if (x8 == 0) goto B22;
+        // cmp x21, x9
+        if (ArmCondition.HS) goto B50;
         if (x0 == 0) goto B22;
-        CriPlayer.SetVolume(/* … */);
+        CriWare.CriAtomExPlayer.SetVolume(/* … */);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B38;
+
+    B42:
+        if (x19 == 0) goto B22;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B49;
+
+    B45:
+        if (x8 == 0) goto B22;
+        // cmp x20, x9
+        if (ArmCondition.HS) goto B50;
         if (x0 == 0) goto B22;
-        TailCall(Sekai.CriPlayer.SetVolume);
+        CriWare.CriAtomExPlayer.SetVolume(/* … */);
+        // cmp x20, x8
+        if (ArmCondition.LT) goto B45;
+
+    B49:
+        return;
 
     B22:
+        UnresolvedCall();
+
+    B50:
         UnresolvedCall();
     }
 
@@ -2832,10 +2953,17 @@ class SoundManager
 
     public void StopEnvironmentSE(float fadeTime)
     {
-        if (x0 == 0) goto B8;
-        TailCall(Sekai.SEPlayer.StopFade);
+        if (x19 == 0) goto B13;
+        CriPlayer.GetPlaybackIndex(/* … */);
+        if (x8 == 0) goto B13;
+        // cmp w9, #2
+        if (ArmCondition.LS) goto B14;
+        TailCall(CP.CRI.CriCorePlayer.StopCoreFade);
 
-    B8:
+    B13:
+        UnresolvedCall();
+
+    B14:
         UnresolvedCall();
     }
 
@@ -2902,7 +3030,7 @@ class SoundManager
     public void StopVirtualLiveLoopSE(float fadeOutTime)
     {
         if (x0 == 0) goto B5;
-        TailCall(Sekai.SEPlayer.StopForVirtualLiveLoop);
+        TailCall(CP.CRI.CriCorePlayer.StopCoreFade);
 
     B5:
         UnresolvedCall();

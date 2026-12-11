@@ -151,7 +151,7 @@ class MusicUtility
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B37;
         goto B22;
 
     B4:
@@ -169,7 +169,7 @@ class MusicUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B22;
 
-    B6:
+    B37:
         MasterDataManager.GetMasterMusicTags(/* … */);
         PreliminaryTournamentUtility.GetSpecifiedMusicIds(/* … */);
         if (x22 == 0) goto B22;
@@ -1176,8 +1176,8 @@ class MusicUtility
 
     private static List<int> CreateLimitedMusic(Dictionary<int, MusicViewDataBase> musicViewDataMap, MusicDifficulty difficultyType)
     {
-        // Generated implementations: 2, 148 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 160 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1193,9 +1193,9 @@ class MusicUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicUtility.<>c__DisplayClass111_0>(/* … */);
         if (x21 == 0) goto B16;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -1433,7 +1433,7 @@ class MusicUtility
     private static List<int> CreateSpecialSeasonMusicIds(Dictionary<int, MusicViewDataBase> musicViewDataMap, MusicDifficulty difficultyType, MasterSpecialSeason specialSeason)
     {
         // Generated implementations: 3, 296 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1451,9 +1451,9 @@ class MusicUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B37:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicUtility.<>c__DisplayClass113_0>(/* … */);
         if (x19 == 0) goto B25;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1827,6 +1827,225 @@ class MusicUtility
         UnresolvedCall();
     }
 
+    public static string FormatPlayLevel(int playLevel, bool isPlus, float plusSizeRate = 1)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w20 & (1UL << 0)) == 0) goto B25;
+        // fcmp s8, s0
+        if (ArmCondition.GE) goto B26;
+        if (w8 == 0) goto B34;
+        if ((w8 & (1UL << 0)) == 0) goto B35;
+
+    B6:
+        if (w8 == 0) goto B36;
+
+    B7:
+        _ = System.Globalization.CultureInfo.InvariantCulture;
+        System.Single.ToString(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B9:
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        _ = System.Globalization.CultureInfo.InvariantCulture;
+        System.Single.ToString(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x21 == 0) goto B39;
+        if (x0 == 0) goto B14;
+        UnresolvedCall();
+        if (x0 == 0) goto B38;
+
+    B14:
+        if (w8 == 0) goto B37;
+        UnresolvedCall();
+        if (x22 == 0) goto B17;
+        UnresolvedCall();
+        if (x0 == 0) goto B38;
+
+    B17:
+        // tst w8, #0xfffffffe
+        if (ArmCondition.EQ) goto B37;
+        UnresolvedCall();
+        if (x20 == 0) goto B20;
+        UnresolvedCall();
+        if (x0 == 0) goto B38;
+
+    B20:
+        // cmp w8, #2
+        if (ArmCondition.LS) goto B37;
+        UnresolvedCall();
+        if (x0 == 0) goto B23;
+        UnresolvedCall();
+        if (x0 == 0) goto B38;
+
+    B23:
+        // tst w8, #0xfffffffc
+        if (ArmCondition.EQ) goto B37;
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        goto B33;
+
+    B25:
+        System.Int32.ToString(/* … */);
+        goto B33;
+
+    B26:
+        if (w8 != 0) goto B28;
+        UnresolvedCall();
+
+    B28:
+        if ((w8 & (1UL << 0)) != 0) goto B30;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B30:
+        if (w8 != 0) goto B32;
+        UnresolvedCall();
+
+    B32:
+        _ = System.Globalization.CultureInfo.InvariantCulture;
+        System.Single.ToString(/* … */);
+        UnresolvedCall();
+        System.String.Format(/* … */);
+
+    B33:
+        return Result();
+
+    B34:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+
+    B35:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B7;
+
+    B36:
+        UnresolvedCall();
+        goto B7;
+
+    B37:
+        UnresolvedCall();
+
+    B38:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B39:
+        UnresolvedCall();
+    }
+
+    public static string FormatPlayLevelWithPlusFontSize(int playLevel, bool isPlus, float plusFontSize, float digitFontSize)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w20 & (1UL << 0)) == 0) goto B24;
+        if (w8 == 0) goto B26;
+        if ((w8 & (1UL << 0)) == 0) goto B27;
+
+    B5:
+        if (w8 == 0) goto B28;
+
+    B6:
+        _ = System.Globalization.CultureInfo.InvariantCulture;
+        System.Single.ToString(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B8:
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        _ = System.Globalization.CultureInfo.InvariantCulture;
+        System.Single.ToString(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x21 == 0) goto B31;
+        if (x0 == 0) goto B13;
+        UnresolvedCall();
+        if (x0 == 0) goto B30;
+
+    B13:
+        if (w8 == 0) goto B29;
+        UnresolvedCall();
+        if (x22 == 0) goto B16;
+        UnresolvedCall();
+        if (x0 == 0) goto B30;
+
+    B16:
+        // tst w8, #0xfffffffe
+        if (ArmCondition.EQ) goto B29;
+        UnresolvedCall();
+        if (x20 == 0) goto B19;
+        UnresolvedCall();
+        if (x0 == 0) goto B30;
+
+    B19:
+        // cmp w8, #2
+        if (ArmCondition.LS) goto B29;
+        UnresolvedCall();
+        if (x0 == 0) goto B22;
+        UnresolvedCall();
+        if (x0 == 0) goto B30;
+
+    B22:
+        // tst w8, #0xfffffffc
+        if (ArmCondition.EQ) goto B29;
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        goto B25;
+
+    B24:
+        System.Int32.ToString(/* … */);
+
+    B25:
+        return Result();
+
+    B26:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+
+    B27:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B6;
+
+    B28:
+        UnresolvedCall();
+        goto B6;
+
+    B29:
+        UnresolvedCall();
+
+    B30:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B31:
+        UnresolvedCall();
+    }
+
     public static MusicClearStatus GetBetterClearStatus(int[] clearStatuses)
     {
         if ((w8 & (1UL << 0)) == 0) goto B8;
@@ -1905,7 +2124,7 @@ class MusicUtility
     public static MusicClearStatus GetClearStatus(MasterMusicAllModel musicAllModel, MusicDifficulty musicDifficulty)
     {
         // Generated implementations: 1, 120 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1919,9 +2138,9 @@ class MusicUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B25:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicUtility.<>c__DisplayClass27_0>(/* … */);
         if (x21 == 0) goto B22;
         UnresolvedCall();
         if (x0 == 0) goto B22;
@@ -2217,7 +2436,7 @@ class MusicUtility
     public static MasterMusicVocalModel GetDefaultVocal(MasterMusicAllModel musicAll)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2225,9 +2444,9 @@ class MusicUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicUtility.<>c__DisplayClass62_0>(/* … */);
         if (x19 == 0) goto B9;
         _ = MasterMusicAllModel.Id;
         if (w8 != 0) goto B5;
@@ -2512,7 +2731,7 @@ class MusicUtility
         if (x0 == 0) goto B21;
         MasterDataManager.CheckExistMasterMusicAssetVariant(/* … */);
         if (w0 == 0) goto B27;
-        if (w20 == 0) goto B14;
+        if (w20 == 0) goto B34;
         if (w9 != 0) goto B26;
 
     B25:
@@ -2526,9 +2745,9 @@ class MusicUtility
         if (w9 == 0) goto B30;
         TailCall(Sekai.MusicUtility.GetJacketResourceDefault);
 
-    B14:
+    B34:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicUtility.<>c__DisplayClass66_0>(/* … */);
         _ = MasterMusicAllModel.Id;
         if (w8 != 0) goto B16;
         UnresolvedCall();
@@ -2642,7 +2861,7 @@ class MusicUtility
     public static MasterMusicAll GetMasterMusicAllByMusicDifficultyId(int musicDifficultyId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2654,9 +2873,9 @@ class MusicUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B23:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicUtility.<>c__DisplayClass50_0>(/* … */);
         if (x20 == 0) goto B20;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
@@ -2728,7 +2947,7 @@ class MusicUtility
 
     public static MasterMusicDifficulty GetMasterMusicDifficulty(int musicId, MusicDifficulty musicDifficulty)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2736,9 +2955,9 @@ class MusicUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicUtility.<>c__DisplayClass49_0>(/* … */);
         if (x21 == 0) goto B6;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B6;
@@ -2756,7 +2975,7 @@ class MusicUtility
 
     public static MasterMusicVocalModel GetMasterMusicVocal(MasterMusicAllModel musicAll)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2767,9 +2986,9 @@ class MusicUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B29:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicUtility.<>c__DisplayClass53_0>(/* … */);
         if (x20 == 0) goto B22;
         _ = MasterMusicAllModel.MusicVocals;
         _ = MasterMusicAllModel.Music;
@@ -3541,6 +3760,11 @@ class MusicUtility
 
     B19:
         UnresolvedCall();
+    }
+
+    public static float GetPlusLiftSize(float digitFontSize)
+    {
+        return Result();
     }
 
     public static MasterMusicAssetVariant GetPublishedVocalSpecificVariant(int musicId, int musicVocalId, MusicCategory category)
@@ -5390,15 +5614,15 @@ class MusicUtility
     public static bool HasMusicCategoryOf(MasterMusicAllModel master, MusicCategory category)
     {
         // Generated implementations: 1, 16 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicUtility.<>c__DisplayClass72_0>(/* … */);
         if (x21 == 0) goto B6;
         if (x19 == 0) goto B6;
         _ = MasterMusicAllModel.Music;
@@ -5444,16 +5668,16 @@ class MusicUtility
     public static bool HasSpecifiedMusic(int musicId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicUtility.<>c__DisplayClass97_0>(/* … */);
         if (x20 == 0) goto B6;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B6;
@@ -5530,16 +5754,16 @@ class MusicUtility
     public static bool HaveTags(MasterMusicTag[] masterMusicTags, MasterMusicAllModel masterMusic)
     {
         // Generated implementations: 1, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicUtility.<>c__DisplayClass39_0>(/* … */);
         if (x21 == 0) goto B6;
         UnresolvedCall();
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -5558,16 +5782,16 @@ class MusicUtility
     public static bool IsMyListCategoryType(CategoryTabType type)
     {
         // Generated implementations: 1, 16 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicUtility.<>c__DisplayClass106_0>(/* … */);
         if (x20 == 0) goto B6;
         if (w8 != 0) goto B5;
         UnresolvedCall();
@@ -5721,7 +5945,7 @@ class MusicUtility
     public static bool IsTargetMVFilterType(MasterMusicAllModel musicAll, MusicSelectMVFilterType[] unCheckedFilterMVTypes)
     {
         // Generated implementations: 1, 116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B112;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5738,9 +5962,9 @@ class MusicUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B112:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicUtility.<>c__DisplayClass121_0>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x22 == 0) goto B68;
@@ -6650,7 +6874,9 @@ class MusicUtility
 
     public static void SortMusicItemDataList(string playType, MusicSelectSortType sortKey, MusicDifficulty difficulty, ref List<MusicItemData> result)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B111;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -6676,9 +6902,9 @@ class MusicUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B111:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicUtility.<>c__DisplayClass122_0>(/* … */);
         if (x20 == 0) goto B74;
         UnresolvedCall();
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -6802,7 +7028,7 @@ class MusicUtility
         UnresolvedCall();
 
     B94:
-        if (x1 != 0) goto B96;
+        if (x1 != 0) goto B112;
         if (w9 != 0) goto B95;
         UnresolvedCall();
 
@@ -6811,8 +7037,11 @@ class MusicUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B96:
+    B112:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
@@ -6872,6 +7101,22 @@ class MusicUtility
 
     B74:
         UnresolvedCall();
+    }
+
+    private static string ToTagNumber(float value)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        _ = System.Globalization.CultureInfo.InvariantCulture;
+        System.Single.ToString(/* … */);
+        return Result();
     }
 
     public static bool TryGetMusicVideoCharacterTable(MasterMusicAll music, out Dictionary<DefaultMusicType, List<MasterMusicVideoCharacter>> table)
@@ -7202,5 +7447,5 @@ class MusicUtility
         UnresolvedCall();
     }
 
-    // Generated implementations without a unique parent method: 30.
+    // Generated implementations without a unique parent method: 31.
 }

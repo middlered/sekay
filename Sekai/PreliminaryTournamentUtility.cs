@@ -33,14 +33,14 @@ class PreliminaryTournamentUtility
 
     private static PreliminaryTournamentData CreateData(int tournamentId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B15:
+    B16:
         UnresolvedCall();
-        CallConstructor<PreliminaryTournamentData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x19 == 0) goto B9;

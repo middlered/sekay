@@ -21,7 +21,17 @@ class MovieData
         return Result();
     }
 
+    public MovieMemoryBuffer get_MemoryBuffer()
+    {
+        return Result();
+    }
+
     public void set_FilePathDatas(List<string> value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_MemoryBuffer(MovieMemoryBuffer value)
     {
         TailCall(Unresolved);
     }

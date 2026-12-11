@@ -19,14 +19,23 @@ class MysekaiSecretShopResourcePurchaseConfirmDialog
 
     private void CreateThumbnail(ResourceBoxDetail detail)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 28 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x19 == 0) goto B12;
+        UnresolvedCall();
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
+        UnresolvedCall();
         if (x0 == 0) goto B12;
         _ = UnityEngine.GameObject.transform;
         Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
@@ -39,7 +48,7 @@ class MysekaiSecretShopResourcePurchaseConfirmDialog
 
     B6:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B10;
+        if ((w0 & (1UL << 0)) == 0) goto B17;
 
     B7:
         return;
@@ -53,10 +62,14 @@ class MysekaiSecretShopResourcePurchaseConfirmDialog
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B7;
 
-    B10:
-        if (x19 == 0) goto B12;
+    B17:
+        if (x20 == 0) goto B12;
         UIPartsThumbnail.Stretch(/* … */);
-        TailCall(Sekai.UIPartsItemThumbnail.set_Interactable);
+        UIPartsItemThumbnail.set_Interactable(/* … */);
+        UIPartsItemThumbnail.SetEnableLongPress(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        TailCall(Sekai.UIPartsItemThumbnail.RegisterCallbackOnClickThumbnail);
 
     B12:
         UnresolvedCall();
@@ -232,6 +245,33 @@ class MysekaiSecretShopResourcePurchaseConfirmDialog
         return;
 
     B26:
+        UnresolvedCall();
+    }
+
+    private void ShowItemDetailDialog(UserResource userResource)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        Utility.ResourceBoxUtility.GetResourceDescription(/* … */);
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B4;
+        return;
+
+    B4:
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B9;
+        ScreenManager.Show1ButtonDialog<object>(/* … */);
+        if (x0 == 0) goto B9;
+        TailCall(Sekai.ItemDetailDialog.Setup);
+
+    B9:
         UnresolvedCall();
     }
 

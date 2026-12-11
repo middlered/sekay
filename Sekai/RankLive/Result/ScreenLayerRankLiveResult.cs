@@ -33,6 +33,81 @@ class ScreenLayerRankLiveResult
         UnresolvedCall();
     }
 
+    private void ChangeToHomeAfterLoadingCover()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B6;
+        goto B24;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B24;
+
+    B6:
+        ScreenManager.GetLoadingScreenHoldingCount(/* … */);
+        // cmp w0, #1
+        if (ArmCondition.LT) goto B11;
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B24;
+        ScreenManager.ReleaseLoadingScreen(/* … */);
+
+    B11:
+        if (w8 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B24;
+        ScreenManager.GetLayerComponent<object>(/* … */);
+        if (w8 == 0) goto B19;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B20;
+
+    B16:
+        if (w8 == 0) goto B22;
+
+    B17:
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B23;
+        goto B24;
+
+    B19:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B16;
+
+    B20:
+        if (x19 == 0) goto B24;
+        ScreenLayerHeader.ShowScreen(/* … */);
+        if (w8 != 0) goto B17;
+
+    B22:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B24;
+
+    B23:
+        TailCall(Sekai.ScreenManager.ChangeUIScreen);
+
+    B24:
+        UnresolvedCall();
+    }
+
     private void ExecuteFinishAPI(long userId, int seasonId, string liveId, IngameResultJson myScore, IngameResultJson rivalScore, MusicCategory musicCategory, bool isMirrored)
     {
         // Generated implementations: 1, 292 bytes total.
@@ -319,7 +394,7 @@ class ScreenLayerRankLiveResult
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 4212 bytes, 271 blocks, 102 conditional branches.
+        // Async MoveNext: 4052 bytes, 260 blocks, 99 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.EventBreakTimeController.Initialize x1
         // Async call: Sekai.RankLive.Realtime.LiveRankMatchController.DestroySelf x1
@@ -348,7 +423,7 @@ class ScreenLayerRankLiveResult
         // Async call: UnityEngine.Events.UnityEvent.AddListener x2
         // Async call: UnityEngine.Events.UnityEventBase.RemoveAllListeners x2
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 4, 4656 bytes total.
+        // Generated implementations: 5, 4644 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -971,33 +1046,21 @@ class ScreenLayerRankLiveResult
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B64;
         if (x8 == 0) goto B64;
-        if (x8 == 0) goto B64;
+        if (x23 == 0) goto B64;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B64;
         if (x8 == 0) goto B64;
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B80;
         UnresolvedCall();
 
-    B9:
+    B80:
         Core.Live.ScoreGaugeCalculator.GetScoreRank(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         LiveSettingData.LoadFromStorage(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B64;
-        if (x8 == 0) goto B64;
-        if (x8 == 0) goto B64;
-        if (x8 == 0) goto B64;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B64;
-        if (x8 == 0) goto B64;
         if (x8 == 0) goto B64;
         if (x20 == 0) goto B64;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B64;
-        if (x8 == 0) goto B64;
-        if (x8 == 0) goto B64;
-        if (x8 == 0) goto B64;
         if (x9 == 0) goto B64;
+        if (x10 == 0) goto B64;
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1005,7 +1068,14 @@ class ScreenLayerRankLiveResult
         if (x24 == 0) goto B64;
         MasterDataManager.GetMasterPlayLevelScore(/* … */);
         Core.Live.ScoreGaugeCalculator.Create(/* … */);
+        if (x8 == 0) goto B86;
+        if (x28 != 0) goto B78;
+        goto B64;
+
+    B86:
         if (x28 == 0) goto B64;
+
+    B78:
         UnresolvedCall();
         CallConstructor<Result.SoloLiveMusicInfo.Data>(/* … */);
         if (x0 == 0) goto B64;
@@ -1052,16 +1122,16 @@ class ScreenLayerRankLiveResult
         if (x9 == 0) goto B64;
         // cmp w9, #1
         if (ArmCondition.NE) goto B44;
-        goto B70;
+        goto B89;
 
     B44:
 
-    B70:
+    B89:
         UnresolvedCall();
         CallConstructor<Result.RankLiveScorePanel.Data>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B64;
+        if (x21 == 0) goto B64;
         Result.RankLiveScorePanel.SetData(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B64;
@@ -1432,7 +1502,7 @@ class ScreenLayerRankLiveResult
     B2:
         _ = ScreenManager.Instance;
         if (x0 != 0) goto B6;
-        goto B32;
+        goto B12;
 
     B4:
         UnresolvedCall();
@@ -1443,76 +1513,25 @@ class ScreenLayerRankLiveResult
     B5:
         UnresolvedCall();
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B32;
+        if (x0 == 0) goto B12;
 
     B6:
         ScreenManager.IsActiveScreen(/* … */);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B33;
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
     B9:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B32;
+        if (x0 == 0) goto B12;
         ScreenManager.RemoveScreen(/* … */);
 
-    B11:
-        if (w8 != 0) goto B13;
+    B33:
         UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        TailCall(Sekai.ScreenLayerLiveResultBase.TransitionToHomeWithLoadingCover);
 
-    B13:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B32;
-        ScreenManager.GetLoadingScreenHoldingCount(/* … */);
-        // cmp w0, #1
-        if (ArmCondition.LT) goto B19;
-        if (w8 != 0) goto B17;
-        UnresolvedCall();
-
-    B17:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B32;
-        ScreenManager.ReleaseLoadingScreen(/* … */);
-
-    B19:
-        if (w8 != 0) goto B21;
-        UnresolvedCall();
-
-    B21:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B32;
-        ScreenManager.GetLayerComponent<object>(/* … */);
-        if (w8 == 0) goto B27;
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B28;
-
-    B24:
-        if (w8 == 0) goto B30;
-
-    B25:
-        _ = ScreenManager.Instance;
-        if (x0 != 0) goto B31;
-        goto B32;
-
-    B27:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B24;
-
-    B28:
-        if (x19 == 0) goto B32;
-        ScreenLayerHeader.ShowScreen(/* … */);
-        if (w8 != 0) goto B25;
-
-    B30:
-        UnresolvedCall();
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B32;
-
-    B31:
-        TailCall(Sekai.ScreenManager.ChangeUIScreen);
-
-    B32:
+    B12:
         UnresolvedCall();
     }
 
@@ -1606,6 +1625,11 @@ class ScreenLayerRankLiveResult
     }
 
     public LiveReward get_LiveReward()
+    {
+        return Result();
+    }
+
+    protected override ExpReward get_MemorialMovieExpReward()
     {
         return Result();
     }

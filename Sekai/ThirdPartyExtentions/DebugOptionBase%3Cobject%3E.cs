@@ -172,7 +172,7 @@ class DebugOptionBase<object>
         TailCall(Sekai.ThirdPartyExtentions.DebugOptionBase<object>.InitProperty);
     }
 
-    void Sekai_ThirdPartyExtentions_DebugOptionBase_object___ExportProperty (Sekai_ThirdPartyExtentions_DebugOptionBase_T__o* __this, System_String_o* name, const MethodInfo_48AE238* method) // Native signature
+    void Sekai_ThirdPartyExtentions_DebugOptionBase_object___ExportProperty (Sekai_ThirdPartyExtentions_DebugOptionBase_T__o* __this, System_String_o* name, const MethodInfo_49BACF8* method) // Native signature
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -254,7 +254,7 @@ class DebugOptionBase<object>
         UnresolvedCall();
     }
 
-    void Sekai_ThirdPartyExtentions_DebugOptionBase_object___ExportProperty (Sekai_ThirdPartyExtentions_DebugOptionBase_T__o* __this, const MethodInfo_48AE168* method) // Native signature
+    void Sekai_ThirdPartyExtentions_DebugOptionBase_object___ExportProperty (Sekai_ThirdPartyExtentions_DebugOptionBase_T__o* __this, const MethodInfo_49BAC28* method) // Native signature
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -276,13 +276,13 @@ class DebugOptionBase<object>
         return;
     }
 
-    void Sekai_ThirdPartyExtentions_DebugOptionBase_object___ImportProperty (Sekai_ThirdPartyExtentions_DebugOptionBase_T__o* __this, System_String_o* name, const MethodInfo_48AD800* method) // Native signature
+    void Sekai_ThirdPartyExtentions_DebugOptionBase_object___ImportProperty (Sekai_ThirdPartyExtentions_DebugOptionBase_T__o* __this, System_String_o* name, const MethodInfo_49BA2C0* method) // Native signature
     {
         ThirdPartyExtentions.DebugOptionBase<object>.ImportPropertyValue(/* … */);
         return;
     }
 
-    void Sekai_ThirdPartyExtentions_DebugOptionBase_object___ImportProperty (Sekai_ThirdPartyExtentions_DebugOptionBase_T__o* __this, const MethodInfo_48AD718* method) // Native signature
+    void Sekai_ThirdPartyExtentions_DebugOptionBase_object___ImportProperty (Sekai_ThirdPartyExtentions_DebugOptionBase_T__o* __this, const MethodInfo_49BA1D8* method) // Native signature
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();

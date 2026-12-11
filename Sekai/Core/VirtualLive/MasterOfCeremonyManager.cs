@@ -259,7 +259,7 @@ class MasterOfCeremonyManager
 
     public void SpawnCharacter(CharacterSpawnEvent spawnEvent, List<string> motionKeyList, List<string> facialKeyList, List<string> footMotionKeyList, float offset = 0)
     {
-        // Generated implementations: 1, 96 bytes total.
+        // Generated implementations: 1, 100 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

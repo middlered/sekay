@@ -350,6 +350,7 @@ class MatchingRoom
         if (x20 == 0) goto B169;
         System.String.op_Equality(/* … */);
         UnresolvedCall();
+        CardMemorialUtility.ShouldPlayMemorialAnimation(/* … */);
         if (x21 == 0) goto B170;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B66;
@@ -787,6 +788,7 @@ class MatchingRoom
     B198:
         UnresolvedCall();
         goto B305;
+        goto B299;
         goto B299;
         goto B299;
         goto B299;

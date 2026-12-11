@@ -74,6 +74,8 @@ class CanvasPreview
         if (x0 == 0) goto B26;
         CallIndirect(x9);
         if (x0 == 0) goto B26;
+        UIPartsCardThumbnail.SetMemorialEffect(/* … */);
+        if (x0 == 0) goto B26;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B26;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -267,7 +269,7 @@ class CanvasPreview
 
     private UniTask OnCloseCreateResponseDialog()
     {
-        // Async MoveNext: 1308 bytes, 63 blocks, 20 conditional branches.
+        // Async MoveNext: 1312 bytes, 63 blocks, 20 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
@@ -278,7 +280,7 @@ class CanvasPreview
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1340 bytes total.
+        // Generated implementations: 4, 1344 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

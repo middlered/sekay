@@ -5750,15 +5750,15 @@ class MusicScoreMakerUtility
     public static void RequestTransitionToOutGame(MenuScreenType screenType = (MenuScreenType)3001)
     {
         // Generated implementations: 1, 212 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.<>c__DisplayClass131_0>(/* … */);
         if (x20 == 0) goto B7;
         if (w8 != 0) goto B5;
         UnresolvedCall();

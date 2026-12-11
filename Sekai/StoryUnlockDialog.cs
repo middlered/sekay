@@ -5,13 +5,30 @@ class StoryUnlockDialog
 {
     public StoryUnlockDialog()
     {
-        TailCall(Sekai.SubWindowDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     private void OnDownloadFinish(AssetManager.BundleElement el)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
+        if (w8 == 0) goto B14;
+
+    B11:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B2;
+
+    B12:
+        return;
+
+    B13:
         UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B11;
+
+    B14:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B12;
 
     B2:
         if (x19 == 0) goto B7;
@@ -126,6 +143,96 @@ class StoryUnlockDialog
     }
 
     public void Setup(EventStoryEpisode episode, DialogBase.OpenSE se)
+    {
+        TailCall(Sekai.StoryUnlockDialog.Setup);
+    }
+
+    public void Setup(MasterPairStoryEpisode episode)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x20 == 0) goto B10;
+        if (x0 == 0) goto B11;
+        MasterDataManager.GetMasterEventStory(/* … */);
+        if (x0 == 0) goto B12;
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        AssetBundleNames.GetEventStoryEpisodeImageName(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x22 == 0) goto B13;
+        AssetManager.LoadAssetBundleAndDownload(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B27;
+
+    B9:
+        return;
+
+    B10:
+        UnresolvedCall();
+        goto B29;
+
+    B11:
+        UnresolvedCall();
+        goto B29;
+
+    B12:
+        UnresolvedCall();
+        goto B29;
+
+    B13:
+        UnresolvedCall();
+        goto B29;
+        goto B22;
+        goto B22;
+        goto B22;
+        goto B22;
+        goto B22;
+        goto B22;
+        goto B22;
+        goto B22;
+
+    B22:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B30;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w0 == 0) goto B28;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
+        CP.LogUtility.LogException(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+
+    B27:
+        TailCall(Sekai.DialogBase.Open);
+
+    B28:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B29:
+        UnresolvedCall();
+
+    B30:
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    public void Setup(MasterPairStoryEpisode episode, DialogBase.OpenSE se)
     {
         TailCall(Sekai.StoryUnlockDialog.Setup);
     }

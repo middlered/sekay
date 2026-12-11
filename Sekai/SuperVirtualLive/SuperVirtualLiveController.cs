@@ -51,20 +51,8 @@ class SuperVirtualLiveController
         if (x8 == 0) goto B31;
         // cmp w9, #1
         if (ArmCondition.NE) goto B9;
-        if (x20 == 0) goto B31;
-        if ((w8 & (1UL << 0)) != 0) goto B35;
-        UnresolvedCall();
-
-    B35:
-        SuperVirtualLive.LiveMultiplayControllerBase.DisconnectGroup(/* … */);
-        if (x8 == 0) goto B31;
-        // cmp w8, #3
-        if (ArmCondition.EQ) goto B7;
-        SuperVirtualLive.LiveMultiplayControllerBase.ExecuteCheerPointAPI(/* … */);
-
-    B7:
         if (x0 == 0) goto B31;
-        _ = CP.Realtime.MultiplayCore<object>.InRoom;
+        SuperVirtualLive.LiveMultiplayController.ReturnVirtualLiveLobby(/* … */);
         if (x8 == 0) goto B31;
 
     B9:
@@ -261,7 +249,7 @@ class SuperVirtualLiveController
 
     private UniTask LeavePaidLive()
     {
-        // Async MoveNext: 5112 bytes, 275 blocks, 107 conditional branches.
+        // Async MoveNext: 4764 bytes, 263 blocks, 101 conditional branches.
         // Async call: CP.API.APIUtility.ExecuteGetModuleMaintenance x1
         // Async call: CP.Realtime.MultiplayCore<object>.get_InRoom x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
@@ -271,8 +259,8 @@ class SuperVirtualLiveController
         // Async call: Sekai.Live.ScreenConfig.ResetResolution x1
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x2
         // Async call: Sekai.ScreenManager.get_Instance x2
+        // Async call: Sekai.SuperVirtualLive.ConnectionStorageCache.Delete x3
         // Async call: Sekai.SuperVirtualLive.GyroFrontView.SetFinishCover x2
-        // Async call: Sekai.TemporaryCacheDataUtility.Delete<__Il2CppFullySharedGenericType> x3
         // Async call: Sekai.VirtualLive.MatchingOrganizer..ctor x1
         // Async call: Sekai.VirtualLive.MatchingOrganizer.Destroy x1
         // Async call: Sekai.VirtualLive.MatchingOrganizer.Disconnect x1
@@ -282,7 +270,7 @@ class SuperVirtualLiveController
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x2
         // Async call: UnityEngine.Object.op_Inequality x2
-        // Generated implementations: 9, 6100 bytes total.
+        // Generated implementations: 9, 5752 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -406,7 +394,7 @@ class SuperVirtualLiveController
 
     protected override void OnExit()
     {
-        // Generated implementations: 1, 420 bytes total.
+        // Generated implementations: 1, 424 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -458,49 +446,28 @@ class SuperVirtualLiveController
 
     private void OnInstantiatePlayer(NetworkObject nobj, GameObject gameObject)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B20;
+    B24:
+        if (x21 == 0) goto B20;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x20 == 0) goto B20;
+        if (x21 == 0) goto B20;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B12;
-        if (x24 == 0) goto B20;
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
+        if (ArmCondition.NE) goto B28;
         if (x0 == 0) goto B20;
-        // cmp w11, w10
-        if (ArmCondition.LO) goto B20;
-        // cmp x9, x8
-        if (ArmCondition.NE) goto B20;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        if (x0 == 0) goto B20;
         SuperVirtualLive.LiveRoomBase.ClearLobbyProperty(/* … */);
 
-    B12:
-        if (x24 == 0) goto B20;
-        if ((w8 & (1UL << 0)) != 0) goto B15;
-        UnresolvedCall();
-
-    B15:
-        if (x8 == 0) goto B17;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B19;
-
-    B17:
-        if (x21 == 0) goto B20;
-
-    B18:
+    B28:
+        if (x0 == 0) goto B20;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        if (x19 == 0) goto B20;
         SuperVirtualLive.PlayerManager.OnInstantiatedPlayer(/* … */);
         return;
-
-    B19:
-        // cmp x10, x9
-        if (x21 != 0) goto B18;
 
     B20:
         UnresolvedCall();
@@ -545,7 +512,7 @@ class SuperVirtualLiveController
 
     protected override void OnLoad()
     {
-        // Generated implementations: 12, 2824 bytes total.
+        // Generated implementations: 12, 2620 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -615,25 +582,69 @@ class SuperVirtualLiveController
         if (ArmCondition.GT) goto B135;
         if (w8 == 0) goto B20;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B49;
-        if (x20 == 0) goto B119;
-        if ((w8 & (1UL << 0)) != 0) goto B33;
+        if (ArmCondition.NE) goto B166;
+        if (x0 == 0) goto B119;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
         UnresolvedCall();
-
-    B33:
-        if (x8 == 0) goto B134;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B50;
-
-    B134:
-        goto B51;
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B119;
+        UnresolvedCall();
+        if (x0 == 0) goto B119;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B119;
+        UnresolvedCall();
+        if (x0 == 0) goto B119;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B119;
+        UnresolvedCall();
+        if (x0 == 0) goto B119;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B119;
+        UnresolvedCall();
+        if (x0 == 0) goto B119;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x21 == 0) goto B119;
+        SuperVirtualLive.LiveRoomBase.set_OnReceiveOtherMessageItem(/* … */);
+        if (x0 == 0) goto B119;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B119;
+        UnresolvedCall();
+        if (x0 == 0) goto B119;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x21 == 0) goto B119;
+        SuperVirtualLive.LiveRoomBase.set_OnRecvOtherRoomAction(/* … */);
+        if (x0 == 0) goto B119;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B119;
+        UnresolvedCall();
+        if (x0 == 0) goto B119;
+        SuperVirtualLive.PlayerControllerBase.SendTransformForce(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x20 == 0) goto B119;
+        SuperVirtualLive.MultiplayControllerBase.CheckConnectionStatus(/* … */);
+        TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
 
     B135:
         // cmp w8, #2
         if (ArmCondition.EQ) goto B36;
         // cmp w8, #3
         if (ArmCondition.EQ) goto B139;
-        goto B49;
+        goto B166;
 
     B20:
         UnresolvedCall();
@@ -714,164 +725,8 @@ class SuperVirtualLiveController
         if (x0 == 0) goto B119;
         Core.VirtualLive.LivePerformanceManager.StartLive(/* … */);
 
-    B49:
+    B166:
         return;
-
-    B50:
-        // cmp x10, x9
-
-    B51:
-        UnresolvedCall();
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x26 == 0) goto B119;
-        UnresolvedCall();
-        if (x20 == 0) goto B119;
-        if ((w8 & (1UL << 0)) != 0) goto B55;
-        UnresolvedCall();
-
-    B55:
-        if (x8 == 0) goto B57;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B58;
-
-    B57:
-        goto B59;
-
-    B58:
-        // cmp x10, x9
-
-    B59:
-        UnresolvedCall();
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x26 == 0) goto B119;
-        UnresolvedCall();
-        if (x20 == 0) goto B119;
-        if ((w8 & (1UL << 0)) != 0) goto B63;
-        UnresolvedCall();
-
-    B63:
-        if (x8 == 0) goto B65;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B66;
-
-    B65:
-        goto B120;
-
-    B66:
-        // cmp x10, x9
-
-    B120:
-        UnresolvedCall();
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B119;
-        UnresolvedCall();
-        if (x20 == 0) goto B119;
-        if ((w8 & (1UL << 0)) != 0) goto B71;
-        UnresolvedCall();
-
-    B71:
-        if (x8 == 0) goto B73;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B74;
-
-    B73:
-        goto B121;
-
-    B74:
-        // cmp x10, x9
-
-    B121:
-        UnresolvedCall();
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B119;
-        UnresolvedCall();
-        if (x20 == 0) goto B119;
-        if ((w8 & (1UL << 0)) != 0) goto B79;
-        UnresolvedCall();
-
-    B79:
-        if (x8 == 0) goto B81;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B82;
-
-    B81:
-        goto B122;
-
-    B82:
-        // cmp x10, x9
-
-    B122:
-        UnresolvedCall();
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B119;
-        SuperVirtualLive.LiveRoomBase.set_OnReceiveOtherMessageItem(/* … */);
-        if (x20 == 0) goto B119;
-        if ((w8 & (1UL << 0)) != 0) goto B89;
-        UnresolvedCall();
-
-    B89:
-        if (x8 == 0) goto B91;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B92;
-
-    B91:
-        goto B124;
-
-    B92:
-        // cmp x10, x9
-
-    B124:
-        UnresolvedCall();
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B119;
-        UnresolvedCall();
-        if (x20 == 0) goto B119;
-        if ((w8 & (1UL << 0)) != 0) goto B97;
-        UnresolvedCall();
-
-    B97:
-        if (x8 == 0) goto B99;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B100;
-
-    B99:
-        goto B125;
-
-    B100:
-        // cmp x10, x9
-
-    B125:
-        UnresolvedCall();
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B119;
-        SuperVirtualLive.LiveRoomBase.set_OnRecvOtherRoomAction(/* … */);
-        if (x20 == 0) goto B119;
-        if ((w8 & (1UL << 0)) != 0) goto B109;
-        UnresolvedCall();
-
-    B109:
-        if (x8 == 0) goto B111;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B112;
-
-    B111:
-        goto B113;
-
-    B112:
-        // cmp x10, x9
-
-    B113:
-        UnresolvedCall();
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B119;
-        UnresolvedCall();
-        if (x0 == 0) goto B119;
-        SuperVirtualLive.PlayerControllerBase.SendTransformForce(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B119;
-        SuperVirtualLive.MultiplayControllerBase.CheckConnectionStatus(/* … */);
-        TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
 
     B119:
         UnresolvedCall();
@@ -965,40 +820,26 @@ class SuperVirtualLiveController
 
     private void OnRejoinCompleted()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
-        if (x21 == 0) goto B19;
         if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
         UnresolvedCall();
 
     B5:
         if (x0 == 0) goto B19;
-        // cmp w11, w10
-        if (ArmCondition.LO) goto B19;
-        // cmp x9, x8
-        if (ArmCondition.NE) goto B19;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        if (x0 == 0) goto B19;
         _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B19;
         if (x0 == 0) goto B19;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         // cmp w8, #3
-        if (ArmCondition.EQ) goto B18;
-        if (x19 == 0) goto B19;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
+        if (ArmCondition.EQ) goto B26;
         if (x0 == 0) goto B19;
-        // cmp w11, w10
-        if (ArmCondition.LO) goto B19;
-        // cmp x9, x8
-        if (ArmCondition.NE) goto B19;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        if (x0 == 0) goto B19;
         SuperVirtualLive.RoomBase.ChangePlace(/* … */);
 
-    B18:
+    B26:
         return;
 
     B19:
@@ -1215,26 +1056,22 @@ class SuperVirtualLiveController
         if (x8 == 0) goto B96;
         // cmp w8, #1
         if (ArmCondition.NE) goto B24;
-        if (x21 == 0) goto B96;
-        if ((w8 & (1UL << 0)) != 0) goto B104;
-        UnresolvedCall();
-
-    B104:
-        if (x10 == 0) goto B96;
-        // cmp w12, w9
-        if (ArmCondition.LO) goto B96;
-        // cmp x11, x8
-        if (ArmCondition.NE) goto B96;
-        if (x11 == 0) goto B114;
-        if (x10 == 0) goto B96;
-        if (x10 == 0) goto B96;
-        // cmp w12, w9
-        if (ArmCondition.LO) goto B96;
-        // cmp x9, x8
-        if (ArmCondition.NE) goto B96;
+        if (x0 == 0) goto B96;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        if (x0 == 0) goto B96;
+        if (x8 == 0) goto B131;
+        if (x0 == 0) goto B96;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        if (x0 == 0) goto B96;
         if (x8 == 0) goto B96;
-        if ((w8 & (1UL << 0)) == 0) goto B27;
-        if (x8 != 0) goto B113;
+        if (x0 == 0) goto B96;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        if (x0 == 0) goto B96;
+        if ((w8 & (1UL << 0)) == 0) goto B127;
+        if (x0 == 0) goto B96;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        if (x0 == 0) goto B96;
+        if (x8 != 0) goto B129;
         goto B96;
 
     B24:
@@ -1245,109 +1082,56 @@ class SuperVirtualLiveController
         if (x0 != 0) goto B90;
         goto B92;
 
-    B27:
+    B127:
+        if (x0 == 0) goto B96;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        if (x0 == 0) goto B96;
         if (x8 == 0) goto B96;
 
-    B113:
-        if (x0 == 0) goto B96;
+    B129:
+        if (x20 == 0) goto B96;
         Core.VirtualLive.VirtualLiveLogManager.SendLog(/* … */);
 
-    B114:
-        if (x10 == 0) goto B96;
+    B131:
+        if (x8 == 0) goto B96;
         if (x0 == 0) goto B96;
         _ = CP.Realtime.MultiplayCore<object>.InRoom;
         if (w0 == 0) goto B40;
-        if (x22 == 0) goto B96;
-        if ((w8 & (1UL << 0)) != 0) goto B36;
-        UnresolvedCall();
-
-    B36:
         if (x0 == 0) goto B96;
-        // cmp w11, w10
-        if (ArmCondition.LO) goto B96;
-        // cmp x9, x8
-        if (ArmCondition.NE) goto B96;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        if (x0 == 0) goto B96;
         SuperVirtualLive.RoomBase.ChangePlace(/* … */);
 
     B40:
         if (x0 == 0) goto B96;
         SuperVirtualLive.PlayerManager.FinalizeLive(/* … */);
-        if (x22 == 0) goto B96;
-        if ((w8 & (1UL << 0)) != 0) goto B44;
-        UnresolvedCall();
-
-    B44:
-        if (x8 == 0) goto B96;
-        // cmp w12, w11
-        if (ArmCondition.LO) goto B96;
-        // cmp x10, x9
-        if (ArmCondition.NE) goto B96;
-        UnresolvedCall();
-        if (x22 == 0) goto B96;
-        if ((w8 & (1UL << 0)) != 0) goto B50;
-        UnresolvedCall();
-
-    B50:
-        if (x8 == 0) goto B96;
-        // cmp w12, w11
-        if (ArmCondition.LO) goto B96;
-        // cmp x10, x9
-        if (ArmCondition.NE) goto B96;
-        UnresolvedCall();
-        if (x22 == 0) goto B96;
-        if ((w8 & (1UL << 0)) != 0) goto B56;
-        UnresolvedCall();
-
-    B56:
-        if (x8 == 0) goto B96;
-        // cmp w12, w11
-        if (ArmCondition.LO) goto B96;
-        // cmp x10, x9
-        if (ArmCondition.NE) goto B96;
-        UnresolvedCall();
-        if (x22 == 0) goto B96;
-        if ((w8 & (1UL << 0)) != 0) goto B62;
-        UnresolvedCall();
-
-    B62:
-        if (x8 == 0) goto B96;
-        // cmp w12, w11
-        if (ArmCondition.LO) goto B96;
-        // cmp x10, x9
-        if (ArmCondition.NE) goto B96;
-        UnresolvedCall();
-        if (x22 == 0) goto B96;
-        if ((w8 & (1UL << 0)) != 0) goto B71;
-        UnresolvedCall();
-
-    B71:
         if (x0 == 0) goto B96;
-        // cmp w11, w10
-        if (ArmCondition.LO) goto B96;
-        // cmp x9, x8
-        if (ArmCondition.NE) goto B96;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        if (x0 == 0) goto B96;
+        UnresolvedCall();
+        if (x0 == 0) goto B96;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        if (x0 == 0) goto B96;
+        UnresolvedCall();
+        if (x0 == 0) goto B96;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        if (x0 == 0) goto B96;
+        UnresolvedCall();
+        if (x0 == 0) goto B96;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        if (x0 == 0) goto B96;
+        UnresolvedCall();
+        if (x0 == 0) goto B96;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        if (x0 == 0) goto B96;
         SuperVirtualLive.LiveRoomBase.set_OnReceiveOtherMessageItem(/* … */);
-        if (x22 == 0) goto B96;
-        if ((w8 & (1UL << 0)) != 0) goto B76;
-        UnresolvedCall();
-
-    B76:
-        if (x8 == 0) goto B96;
-        // cmp w12, w11
-        if (ArmCondition.LO) goto B96;
-        // cmp x10, x9
-        if (ArmCondition.NE) goto B96;
-        UnresolvedCall();
-        if (x22 == 0) goto B96;
-        if ((w8 & (1UL << 0)) != 0) goto B102;
-        UnresolvedCall();
-
-    B102:
         if (x0 == 0) goto B96;
-        // cmp w11, w10
-        if (ArmCondition.LO) goto B96;
-        // cmp x9, x8
-        if (ArmCondition.NE) goto B96;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        if (x0 == 0) goto B96;
+        UnresolvedCall();
+        if (x0 == 0) goto B96;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        if (x0 == 0) goto B96;
         SuperVirtualLive.LiveRoomBase.set_OnRecvOtherRoomAction(/* … */);
         if (x0 == 0) goto B92;
 
@@ -1472,37 +1256,14 @@ class SuperVirtualLiveController
         if (ArmCondition.NE) goto B21;
         if (x0 == 0) goto B213;
         SuperVirtualLive.PlayerManager.InitializeLive(/* … */);
-        _ = SuperVirtualLive.LobbyMultiplayController.Exsits;
-        if (w0 == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B239;
         _ = SuperVirtualLive.LobbyMultiplayController.Instance;
-        if (x0 == 0) goto B213;
-        CallIndirect(x9);
+        if (w9 == 0) goto B240;
 
-    B12:
-        SuperVirtualLive.LiveMultiplayController.GetOrCreateInstance(/* … */);
-        UnresolvedCall();
-        CallIndirect(x9);
-        if (x0 == 0) goto B213;
-        SuperVirtualLive.LiveMultiplayController.Setup(/* … */);
-        if (x22 == 0) goto B213;
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B213;
-        UnresolvedCall();
-        if (x22 == 0) goto B213;
-        if ((w8 & (1UL << 0)) != 0) goto B18;
-        UnresolvedCall();
-
-    B18:
-        if (x8 == 0) goto B20;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B39;
-
-    B20:
-        goto B40;
+    B237:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B241;
+        goto B243;
 
     B21:
         _ = UnityEngine.Time.realtimeSinceStartup;
@@ -1515,7 +1276,7 @@ class SuperVirtualLiveController
         // cmp w8, #3
         if (ArmCondition.EQ) goto B32;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B194;
+        if (ArmCondition.EQ) goto B278;
         if (w8 != 0) goto B33;
         UnresolvedCall();
         CallConstructor<Core.VirtualLive.SoloPlayController>(/* … */);
@@ -1555,233 +1316,106 @@ class SuperVirtualLiveController
         UnresolvedCall();
         goto B6;
 
-    B39:
-        // cmp x10, x9
+    B239:
+        UnresolvedCall();
+        _ = SuperVirtualLive.LobbyMultiplayController.Instance;
+        if (w9 != 0) goto B237;
 
-    B40:
+    B240:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B243;
+
+    B241:
+        _ = SuperVirtualLive.LobbyMultiplayController.Instance;
+        if (x0 == 0) goto B213;
+        CallIndirect(x9);
+
+    B243:
+        SuperVirtualLive.LiveMultiplayController.GetOrCreateInstance(/* … */);
+        UnresolvedCall();
+        CallIndirect(x9);
+        if (x0 == 0) goto B213;
+        SuperVirtualLive.LiveMultiplayController.Setup(/* … */);
+        if (x22 == 0) goto B213;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x22 == 0) goto B213;
+        UnresolvedCall();
+        if (x0 == 0) goto B213;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x26 == 0) goto B213;
-        UnresolvedCall();
         if (x22 == 0) goto B213;
-        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
-
-    B44:
-        if (x8 == 0) goto B46;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B47;
-
-    B46:
-        goto B48;
-
-    B47:
-        // cmp x10, x9
-
-    B48:
+        if (x0 == 0) goto B213;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x26 == 0) goto B213;
-        UnresolvedCall();
         if (x22 == 0) goto B213;
-        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
-
-    B52:
-        if (x8 == 0) goto B54;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B55;
-
-    B54:
-        goto B56;
-
-    B55:
-        // cmp x10, x9
-
-    B56:
+        if (x0 == 0) goto B213;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x26 == 0) goto B213;
-        UnresolvedCall();
         if (x22 == 0) goto B213;
-        if ((w8 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
-
-    B60:
-        if (x8 == 0) goto B62;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B63;
-
-    B62:
-        goto B64;
-
-    B63:
-        // cmp x10, x9
-
-    B64:
+        if (x0 == 0) goto B213;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x28 == 0) goto B213;
-        UnresolvedCall();
         if (x22 == 0) goto B213;
-        if ((w8 & (1UL << 0)) != 0) goto B68;
         UnresolvedCall();
-
-    B68:
-        if (x8 == 0) goto B70;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B71;
-
-    B70:
-        goto B72;
-
-    B71:
-        // cmp x10, x9
-
-    B72:
+        if (x0 == 0) goto B213;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x28 == 0) goto B213;
-        UnresolvedCall();
         if (x22 == 0) goto B213;
-        if ((w8 & (1UL << 0)) != 0) goto B76;
         UnresolvedCall();
-
-    B76:
-        if (x8 == 0) goto B78;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B79;
-
-    B78:
-        goto B80;
-
-    B79:
-        // cmp x10, x9
-
-    B80:
+        if (x0 == 0) goto B213;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x26 == 0) goto B213;
-        UnresolvedCall();
         if (x22 == 0) goto B213;
-        if ((w8 & (1UL << 0)) != 0) goto B84;
         UnresolvedCall();
-
-    B84:
-        if (x8 == 0) goto B86;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B87;
-
-    B86:
-        goto B88;
-
-    B87:
-        // cmp x10, x9
-
-    B88:
+        if (x0 == 0) goto B213;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x28 == 0) goto B213;
-        UnresolvedCall();
         if (x22 == 0) goto B213;
-        if ((w8 & (1UL << 0)) != 0) goto B92;
         UnresolvedCall();
-
-    B92:
-        if (x8 == 0) goto B94;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B95;
-
-    B94:
-        goto B96;
-
-    B95:
-        // cmp x10, x9
-
-    B96:
+        if (x0 == 0) goto B213;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x28 == 0) goto B213;
-        UnresolvedCall();
         if (x22 == 0) goto B213;
-        if ((w8 & (1UL << 0)) != 0) goto B100;
         UnresolvedCall();
-
-    B100:
-        if (x8 == 0) goto B102;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B103;
-
-    B102:
-        goto B104;
-
-    B103:
-        // cmp x10, x9
-
-    B104:
+        if (x0 == 0) goto B213;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x26 == 0) goto B213;
-        UnresolvedCall();
         if (x22 == 0) goto B213;
-        if ((w8 & (1UL << 0)) != 0) goto B108;
         UnresolvedCall();
-
-    B108:
-        if (x8 == 0) goto B110;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B111;
-
-    B110:
-        goto B112;
-
-    B111:
-        // cmp x10, x9
-
-    B112:
+        if (x0 == 0) goto B213;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x23 == 0) goto B213;
-        UnresolvedCall();
         if (x22 == 0) goto B213;
-        if ((w8 & (1UL << 0)) != 0) goto B116;
         UnresolvedCall();
-
-    B116:
-        if (x8 == 0) goto B118;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B119;
-
-    B118:
-        goto B120;
-
-    B119:
-        // cmp x10, x9
-
-    B120:
+        if (x0 == 0) goto B213;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x23 == 0) goto B213;
+        if (x22 == 0) goto B213;
         UnresolvedCall();
+        if (x0 == 0) goto B213;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B213;
-        if ((w8 & (1UL << 0)) != 0) goto B124;
-        UnresolvedCall();
-
-    B124:
-        if (x8 == 0) goto B126;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B127;
-
-    B126:
-        goto B128;
-
-    B127:
-        // cmp x10, x9
-
-    B128:
-        UnresolvedCall();
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x23 == 0) goto B213;
         UnresolvedCall();
 
     B130:
@@ -1927,10 +1561,10 @@ class SuperVirtualLiveController
         Core.VirtualLive.VirtualLiveLogManager.Setup(/* … */);
         if (x0 == 0) goto B213;
         LoginStatusKeeper.Run(/* … */);
-        if (w8 != 0) goto B226;
+        if (w8 != 0) goto B276;
         UnresolvedCall();
 
-    B226:
+    B276:
         SekaiCharacterReflectionOffSettings.Clear(/* … */);
         LiveTransitioner.SafeFinish(/* … */);
         if (w9 == 0) goto B224;
@@ -1972,34 +1606,41 @@ class SuperVirtualLiveController
     B193:
         return;
 
-    B194:
+    B278:
         SuperVirtualLive.ConnectionStorageCache.LoadFromStorage(/* … */);
         _ = StreamingLive.LobbyMultiplayController.Exsits;
-        if (w0 == 0) goto B197;
+        if (w0 == 0) goto B279;
         _ = StreamingLive.LobbyMultiplayController.Instance;
         if (x0 == 0) goto B213;
         CallIndirect(x9);
 
-    B197:
-        _ = SuperVirtualLive.LobbyMultiplayController.Exsits;
-        if (w0 == 0) goto B200;
+    B279:
+        if ((w8 & (1UL << 0)) == 0) goto B283;
+        _ = SuperVirtualLive.LobbyMultiplayController.Instance;
+        if (w9 == 0) goto B284;
+
+    B281:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B285;
+        goto B286;
+
+    B283:
+        UnresolvedCall();
+        _ = SuperVirtualLive.LobbyMultiplayController.Instance;
+        if (w9 != 0) goto B281;
+
+    B284:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B286;
+
+    B285:
         _ = SuperVirtualLive.LobbyMultiplayController.Instance;
         if (x0 == 0) goto B213;
         CallIndirect(x9);
 
-    B200:
-        if ((w8 & (1UL << 0)) != 0) goto B202;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B202:
-        if (w8 != 0) goto B225;
-        UnresolvedCall();
-
-    B225:
-        TemporaryCacheDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
-        UnresolvedCall();
+    B286:
+        SuperVirtualLive.ConnectionStorageCache.SaveToStorage(/* … */);
         if (w8 == 0) goto B207;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B208;
@@ -2096,19 +1737,12 @@ class SuperVirtualLiveController
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
 
-    B3:
-        if (x19 == 0) goto B19;
-        if ((w8 & (1UL << 0)) != 0) goto B20;
-        UnresolvedCall();
-
     B20:
         if (x0 == 0) goto B19;
-        // cmp w11, w10
-        if (ArmCondition.LO) goto B19;
-        // cmp x9, x8
-        if (ArmCondition.NE) goto B19;
+        _ = SuperVirtualLive.LiveMultiplayController.Room;
+        if (x0 == 0) goto B19;
         _ = SuperVirtualLive.LiveRoomBase.LiveElapsedTime;
-        if (w9 != 0) goto B15;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
     B15:
@@ -2122,7 +1756,7 @@ class SuperVirtualLiveController
     B17:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B3;
+        if ((w0 & (1UL << 0)) != 0) goto B20;
 
     B18:
         _ = UnityEngine.Time.realtimeSinceStartup;
@@ -2159,20 +1793,10 @@ class SuperVirtualLiveController
 
     public override LiveRoomBase get_MultiplayRoomBase()
     {
-        if (x19 == 0) goto B5;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
+        if (x0 == 0) goto B9;
+        TailCall(Sekai.SuperVirtualLive.LiveMultiplayController.get_Room);
 
-    B3:
-        if (x8 == 0) goto B5;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B6;
-
-    B5:
-        return Result();
-
-    B6:
-        // cmp x10, x9
+    B9:
         return Result();
     }
 

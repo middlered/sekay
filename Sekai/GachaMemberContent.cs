@@ -87,7 +87,7 @@ class GachaMemberContent
 
     protected UniTask Create(CardRarityType rarity, GachaMemberContent.ContentType contentType, float rarityRate)
     {
-        // Async MoveNext: 4516 bytes, 277 blocks, 103 conditional branches.
+        // Async MoveNext: 4544 bytes, 277 blocks, 103 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x2
@@ -110,7 +110,7 @@ class GachaMemberContent
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.Object.set_name x1
-        // Generated implementations: 4, 4612 bytes total.
+        // Generated implementations: 4, 4640 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -736,11 +736,10 @@ class GachaMemberContent
 
     public UniTask Setup(MasterGacha master)
     {
-        // Async MoveNext: 2120 bytes, 138 blocks, 61 conditional branches.
-        // Async call: Sekai.ClientConfig.Gacha.get_ShowsCustomProfileCollectionAnnotation x1
-        // Async call: UnityEngine.GameObject.SetActive x1
+        // Async MoveNext: 2096 bytes, 137 blocks, 60 conditional branches.
+        // Async call: Sekai.GachaMemberRateIconAnnotation.Initialize x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 2132 bytes total.
+        // Generated implementations: 2, 2108 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

@@ -15,8 +15,18 @@ class UIPartsCommonBalloon
 
     protected virtual void AdjustSize(RectOffset padding)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
+
+    B25:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
+        if (x0 == 0) goto B24;
+        CallIndirect(x9);
+        if (x0 == 0) goto B24;
+        CallIndirect(x9);
+        if (x0 == 0) goto B24;
+        TMPro.TMP_Text.set_enableWordWrapping(/* … */);
 
     B2:
         UnityEngine.Canvas.ForceUpdateCanvases(/* … */);

@@ -367,7 +367,7 @@ class ScreenLayerPracticeItemSelectBase
         if (x8 == 0) goto B17;
         if (x8 == 0) goto B25;
         if (x0 == 0) goto B39;
-        UIPartsCardSmallStill.Setup(/* … */);
+        CardThumbnailArea.Setup(/* … */);
         if (x0 == 0) goto B39;
         UI.CardUnitInfo.Setup(/* … */);
         ScreenLayerPracticeItemSelectBase.UpdateNoneItemDisplay(/* … */);
@@ -624,7 +624,7 @@ class ScreenLayerPracticeItemSelectBase
         // cmp w8, #1
         if (ArmCondition.NE) goto B7;
         if (x0 == 0) goto B5;
-        TailCall(Sekai.UIPartsCardSmallStill.Unload);
+        TailCall(Sekai.CardThumbnailArea.Unload);
 
     B7:
         return;
@@ -832,7 +832,15 @@ class ScreenLayerPracticeItemSelectBase
 
     public override void OnWillExit()
     {
-        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+
+    B3:
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        Cysharp.Threading.Tasks.UniTaskVoid.Forget(/* … */);
+        return;
     }
 
     protected virtual void SetButtonCallback()
@@ -900,6 +908,22 @@ class ScreenLayerPracticeItemSelectBase
     B15:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         TailCall(System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>);
+    }
+
+    private UniTaskVoid StopMovieAndExitAsync()
+    {
+        // Async MoveNext: 1056 bytes, 68 blocks, 29 conditional branches.
+        // Async call: Sekai.CardThumbnailArea.StopMovieAsync x1
+        // Async call: Sekai.ScreenLayer.ScreenWillExitDone x1
+        // Generated implementations: 2, 1068 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        return Result();
     }
 
     protected virtual void UpdateDisplay()

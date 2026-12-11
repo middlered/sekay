@@ -207,6 +207,8 @@ class LiveMultiplayController
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x0 == 0) goto B12;
@@ -233,6 +235,10 @@ class LiveMultiplayController
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<MultiLive.MultiLiveRoomBase>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x22 == 0) goto B12;
         UnresolvedCall();
         if (x0 == 0) goto B12;
         CP.Realtime.MultiplayCore<object>.TakeOverRoomModule(/* … */);

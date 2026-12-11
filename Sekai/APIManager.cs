@@ -581,19 +581,40 @@ class APIManager
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B11;
         ImprovedLinq.Any<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B8;
+        if ((w0 & (1UL << 0)) == 0) goto B11;
         return Result();
 
-    B8:
-        if (w8 != 0) goto B10;
+    B11:
+        if (w8 == 0) goto B16;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
+
+    B13:
+        if (w8 == 0) goto B18;
+
+    B14:
+        if (x8 == 0) goto B9;
+
+    B15:
+        // cmp w8, #0
+        return Result();
+
+    B16:
         UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B13;
 
-    B10:
-        _ = CaptchaCoordinator.WaitingCount;
-        // cmp w0, #0
-        return Result();
+    B17:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B14;
+
+    B18:
+        UnresolvedCall();
+        if (x8 != 0) goto B15;
+
+    B9:
+        UnresolvedCall();
     }
 
     public bool IsExecutingAPI(string apiId)
@@ -609,10 +630,10 @@ class APIManager
         return Result();
 
     B12:
-        if (w8 == 0) goto B14;
+        if (w8 == 0) goto B16;
         TailCall(Sekai.CaptchaCoordinator.IsWaiting);
 
-    B14:
+    B16:
         UnresolvedCall();
         TailCall(Sekai.CaptchaCoordinator.IsWaiting);
 
@@ -891,12 +912,11 @@ class APIManager
 
     public UniTask WaitAllAPIFinished(float timeout = 10)
     {
-        // Async MoveNext: 788 bytes, 45 blocks, 18 conditional branches.
+        // Async MoveNext: 712 bytes, 39 blocks, 15 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
-        // Async call: Sekai.CaptchaCoordinator.get_WaitingCount x1
-        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Count x1
+        // Async call: Sekai.APIManager.get_ExecuteAPICount x1
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 2, 800 bytes total.
+        // Generated implementations: 2, 724 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -910,7 +930,7 @@ class APIManager
 
     public IEnumerator WaitFinishAllAPI(float timeout = 10)
     {
-        // Generated implementations: 6, 444 bytes total.
+        // Generated implementations: 6, 304 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -960,14 +980,30 @@ class APIManager
     B2:
         if (x0 == 0) goto B4;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
-        if (w8 == 0) goto B8;
-        _ = CaptchaCoordinator.WaitingCount;
+        if (w8 == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
+
+    B11:
+        if (w8 == 0) goto B16;
+
+    B12:
+        if (x8 == 0) goto B4;
+
+    B13:
         return Result();
 
-    B8:
+    B14:
         UnresolvedCall();
-        _ = CaptchaCoordinator.WaitingCount;
-        return Result();
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+
+    B15:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B12;
+
+    B16:
+        UnresolvedCall();
+        if (x8 != 0) goto B13;
 
     B4:
         UnresolvedCall();

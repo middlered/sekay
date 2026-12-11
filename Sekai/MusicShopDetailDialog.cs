@@ -133,7 +133,7 @@ class MusicShopDetailDialog
 
     B25:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B45;
+        if ((w0 & (1UL << 0)) == 0) goto B146;
         if (x20 == 0) goto B102;
         if (x9 == 0) goto B31;
 
@@ -150,14 +150,14 @@ class MusicShopDetailDialog
 
     B33:
         CallIndirect(x8);
-        if (x0 == 0) goto B103;
+        if (x0 == 0) goto B104;
         _ = UnityEngine.Component.transform;
         CP.GameObjectUtility.Instantiate<object>(/* … */);
-        if (x22 == 0) goto B101;
+        if (x20 == 0) goto B101;
         _ = MasterMusicDifficultyModel.PlayLevel;
         if (x0 == 0) goto B106;
         _ = MasterMusicAllModel.MusicDifficulties;
-        if (x0 == 0) goto B104;
+        if (x0 == 0) goto B103;
         if (x9 == 0) goto B136;
 
     B39:
@@ -167,17 +167,17 @@ class MusicShopDetailDialog
 
     B136:
         UnresolvedCall();
-        goto B137;
+        goto B144;
 
     B42:
 
-    B137:
+    B144:
         CallIndirect(x9);
-        if (x20 == 0) goto B105;
+        if (x21 == 0) goto B105;
         UIPartsMusicLevelUnit.Setup(/* … */);
         goto B18;
 
-    B45:
+    B146:
         if (x21 == 0) goto B53;
 
     B46:
@@ -248,18 +248,19 @@ class MusicShopDetailDialog
     B73:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B75;
-        goto B76;
-
-    B75:
-
-    B76:
+        if (x8 == 0) goto B148;
         PaletteUtility.GetColorCode(/* … */);
         if (x23 == 0) goto B80;
+
+    B77:
         if (x8 == 0) goto B108;
         // cmp w22, w23
         if (ArmCondition.LT) goto B88;
         goto B89;
+
+    B148:
+        PaletteUtility.GetColorCode(/* … */);
+        if (x23 != 0) goto B77;
 
     B80:
         if (x8 == 0) goto B96;
@@ -356,21 +357,22 @@ class MusicShopDetailDialog
 
     B109:
         UnresolvedCall();
-        goto B140;
-        goto B140;
-        goto B140;
-        goto B140;
-        goto B140;
-        goto B140;
-        goto B140;
-        goto B140;
-        goto B140;
-        goto B140;
-        goto B140;
-        goto B140;
-        goto B140;
+        goto B150;
+        goto B150;
+        goto B150;
+        goto B150;
+        goto B150;
+        goto B150;
+        goto B150;
+        goto B150;
+        goto B150;
+        goto B150;
+        goto B150;
+        goto B150;
+        goto B150;
+        goto B150;
 
-    B140:
+    B150:
         // cmp w1, #1
         if (ArmCondition.NE) goto B142;
         UnresolvedCall();

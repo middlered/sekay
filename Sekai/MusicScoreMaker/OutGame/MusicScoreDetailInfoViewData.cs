@@ -13,9 +13,9 @@ class MusicScoreDetailInfoViewData
     {
         if (x1 == 0) goto B2;
         UnresolvedCall();
-        MusicScoreMaker.OutGame.MusicScoreData.GetDisplayAuthorName(/* … */);
+        Utility.UserDataUtility.GetDisplayUserName(/* … */);
         MusicScoreMaker.OutGame.MusicScoreDetailInfoViewData.GetTagNames(/* … */);
-        _ = MusicScoreMaker.OutGame.MusicScoreData.HasBaseMusicScore;
+        System.String.IsNullOrEmpty(/* … */);
         MusicScoreMaker.OutGame.MusicScoreDetailInfoViewData.Apply(/* … */);
         return;
 
@@ -23,7 +23,7 @@ class MusicScoreDetailInfoViewData
         TailCall(Sekai.MusicScoreMaker.OutGame.MusicScoreDetailInfoViewData.ApplyEmpty);
     }
 
-    public void Apply(string musicScoreId, long authorId, string musicScoreTitle, MusicDifficulty musicScoreDifficulty, MusicClearStatus clearStatus, int musicScoreLevel, string musicScoreCreator, int playCount, float fullComboRate, string[] tagNames, string musicScoreComment, bool showBaseMusicScoreMarker, bool showDerivativeAllowedMarker, bool isOfficial)
+    public void Apply(string musicScoreId, long authorId, string musicScoreTitle, MusicDifficulty musicScoreDifficulty, MusicClearStatus clearStatus, int musicScoreLevel, string musicScoreCreator, int playCount, float fullComboRate, string[] tagNames, string musicScoreComment, bool showBaseMusicScoreMarker, bool showDerivativeAllowedMarker, bool isOfficial, bool isPlus = false)
     {
         UnresolvedCall();
         UnresolvedCall();
@@ -88,12 +88,12 @@ class MusicScoreDetailInfoViewData
         if (w8 == 0) goto B10;
 
     B5:
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
 
     B6:
         UnresolvedCall();
 
-    B7:
+    B12:
         MusicScoreMaker.OutGame.MusicScoreDetailInfoViewData.Apply(/* … */);
         return;
 
@@ -108,7 +108,7 @@ class MusicScoreDetailInfoViewData
     B10:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        goto B7;
+        goto B12;
     }
 
     private string[] GetTagNames(int[] tagIdArray, bool isOfficial)
@@ -307,6 +307,11 @@ class MusicScoreDetailInfoViewData
         return Result();
     }
 
+    public bool get_IsPlus()
+    {
+        return Result();
+    }
+
     public int get_PlayCount()
     {
         return Result();
@@ -402,6 +407,11 @@ class MusicScoreDetailInfoViewData
     }
 
     private void set_FullComboRate(float value)
+    {
+        return;
+    }
+
+    private void set_IsPlus(bool value)
     {
         return;
     }

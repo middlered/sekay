@@ -5,7 +5,7 @@ class ScreenLayerCharacterArchiveCharacterSelect
 {
     public ScreenLayerCharacterArchiveCharacterSelect()
     {
-        TailCall(Sekai.ScreenLayerCharacterSelectBase..ctor);
+        TailCall(Sekai.ScreenLayer..ctor);
     }
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
@@ -109,7 +109,7 @@ class ScreenLayerCharacterArchiveCharacterSelect
 
     protected override void OnExitStart()
     {
-        TailCall(Sekai.ScreenLayerCharacterSelectBase.OnExitStart);
+        return;
     }
 
     protected override void OnExited()
@@ -156,17 +156,48 @@ class ScreenLayerCharacterArchiveCharacterSelect
 
     protected override void OnScreenStart()
     {
-        TailCall(Sekai.ScreenLayerCharacterSelectBase.OnScreenStart);
+        return;
     }
 
     protected override void OnSelectedTab(UIPartsLeftTabListCellBase.ViewData tab)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B22;
 
-    B14:
-        ScreenLayerCharacterSelectBase.OnSelectedTab(/* … */);
+    B17:
+        if (x19 == 0) goto B23;
+
+    B18:
+        // cmp w11, w9
+        if (ArmCondition.HS) goto B24;
+        // cmp w11, w9
+        if (ArmCondition.LO) goto B25;
+
+    B20:
+        // cmp x9, x8
+        goto B26;
+
+    B21:
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+
+    B22:
+        UnresolvedCall();
+        if (x19 != 0) goto B18;
+
+    B23:
+        goto B26;
+
+    B24:
+        // cmp x10, x8
+        // cmp w11, w9
+        if (ArmCondition.HS) goto B20;
+
+    B25:
+
+    B26:
+        UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         TailJumpIndirect(x4);

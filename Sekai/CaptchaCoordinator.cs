@@ -535,7 +535,9 @@ class CaptchaCoordinator
         if (w0 == 0) goto B5;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B6;
-        APIManager.ResumeSerialQueue(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
+        APIManager.DequeueSerialExecuteAPI(/* … */);
 
     B5:
         return;

@@ -70,7 +70,7 @@ class SekaiManaBlackoutTrack
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
         System.Linq.Enumerable.OfType<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x20 != 0) goto B23;
+        if (x20 != 0) goto B25;
 
     B16:
         UnresolvedCall();
@@ -100,8 +100,11 @@ class SekaiManaBlackoutTrack
         UnresolvedCall();
         if (x20 == 0) goto B16;
 
-    B23:
-        LivePerformance.SekaiManaBlackoutMixerBehaviour.Setup(/* … */);
+    B25:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        LivePerformance.SekaiManaBlackoutMixerBehaviour.ResolveMovieMaterialPlayers(/* … */);
         if (w9 != 0) goto B19;
 
     B24:

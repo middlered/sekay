@@ -430,9 +430,9 @@ class SelectedObjectEditUIView
     private void OnMoveInputClick(PointerEventData eventData)
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B13;
+        if (w8 == 0) goto B15;
 
-    B12:
+    B14:
         MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.GetMusicScoreMakerData(/* … */);
         if (x0 != 0) goto B6;
 
@@ -446,9 +446,9 @@ class SelectedObjectEditUIView
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B14;
 
-    B13:
+    B15:
         UnresolvedCall();
         MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.GetMusicScoreMakerData(/* … */);
         if (x0 == 0) goto B3;
@@ -514,9 +514,9 @@ class SelectedObjectEditUIView
     private void OnMoveInputPointerDown(PointerEventData eventData)
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B19;
+        if (w8 == 0) goto B21;
 
-    B18:
+    B20:
         MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.GetMusicScoreMakerData(/* … */);
         if (x0 != 0) goto B6;
 
@@ -527,9 +527,9 @@ class SelectedObjectEditUIView
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B20;
 
-    B19:
+    B21:
         UnresolvedCall();
         MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.GetMusicScoreMakerData(/* … */);
         if (x0 == 0) goto B3;

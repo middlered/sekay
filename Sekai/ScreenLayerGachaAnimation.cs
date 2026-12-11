@@ -1062,7 +1062,7 @@ class ScreenLayerGachaAnimation
 
     protected override void OnFinishStartAnimation()
     {
-        // Async MoveNext: 1204 bytes, 69 blocks, 26 conditional branches.
+        // Async MoveNext: 1208 bytes, 69 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.ScreenLayerGachaAnimation.NextState x1
         // Async call: Sekai.ScreenManager.WhiteIn x1
@@ -1070,7 +1070,7 @@ class ScreenLayerGachaAnimation
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Events.UnityAction..ctor x2
         // Async call: UnityEngine.Events.UnityEvent.AddListener x2
-        // Generated implementations: 3, 1356 bytes total.
+        // Generated implementations: 3, 1360 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1117,7 +1117,7 @@ class ScreenLayerGachaAnimation
         if (x0 == 0) goto B21;
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (x0 == 0) goto B16;
-        UnresolvedCall();
+        ScreenLayerGachaResult.SetData(/* … */);
 
     B16:
         return;
@@ -1138,7 +1138,7 @@ class ScreenLayerGachaAnimation
 
     protected override void OnInitComponent()
     {
-        // Async MoveNext: 568 bytes, 33 blocks, 11 conditional branches.
+        // Async MoveNext: 580 bytes, 33 blocks, 11 conditional branches.
         // Async call: Sekai.ScreenLayerGachaAnimation.Load x1
         // Async call: Sekai.ScreenLayerGachaAnimation.OnFinished x1
         // Async call: Sekai.ScreenLayerGachaAnimation.UpdateRenderTarget x1
@@ -1146,7 +1146,7 @@ class ScreenLayerGachaAnimation
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: SekaiCharacterReflectionOffSettings.Clear x1
         // Async call: UnityEngine.Debug.LogError x1
-        // Generated implementations: 2, 580 bytes total.
+        // Generated implementations: 2, 592 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

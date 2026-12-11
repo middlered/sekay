@@ -344,7 +344,7 @@ class ScreenLayerTournamentFinalConfirmation
         // cmp x28, x8
         if (ArmCondition.GE) goto B44;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerTournamentFinalConfirmation.<>c__DisplayClass74_0>(/* … */);
         _ = ScreenLayerDeckEditBase.DeckListData;
         if (x0 == 0) goto B57;
         if (x8 == 0) goto B57;
@@ -654,6 +654,7 @@ class ScreenLayerTournamentFinalConfirmation
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
+        ScreenLayerDeckEditBase.ApplyMemorializationPublishBaseTime(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
@@ -685,6 +686,7 @@ class ScreenLayerTournamentFinalConfirmation
         if (x0 == 0) goto B13;
         if (x0 == 0) goto B13;
         MusicViewDataBase.SetMasterMusicVocal(/* … */);
+        ScreenLayerTournamentFinalConfirmation.DataShip.SetMusicVocalId(/* … */);
         MusicSettingDataList.LoadFromStorage(/* … */);
         if (x0 == 0) goto B13;
         MusicSettingDataList.GetOrCreateSettingData(/* … */);

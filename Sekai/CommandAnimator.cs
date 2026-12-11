@@ -44,27 +44,35 @@ class CommandAnimator
     private IEnumerator AutoStop(float time)
     {
         // Generated implementations: 6, 428 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CommandAnimator.<AutoStop>d__30>(/* … */);
+        if (x20 == 0) goto B8;
         UnresolvedCall();
         return Result();
+
+    B8:
+        UnresolvedCall();
     }
 
     private IEnumerator AutoStopCurrent()
     {
         // Generated implementations: 6, 604 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CommandAnimator.<AutoStopCurrent>d__29>(/* … */);
+        if (x20 == 0) goto B8;
         UnresolvedCall();
         return Result();
+
+    B8:
+        UnresolvedCall();
     }
 
     protected virtual void Awake()
@@ -973,7 +981,7 @@ class CommandAnimator
         if ((w0 & (1UL << 0)) != 0) goto B12;
         if (x19 == 0) goto B15;
         ColorFader.Set(/* … */);
-        ColorFader.Stop(/* … */);
+        CP.SystemUtility.StopCoroutine(/* … */);
 
     B12:
         return;
@@ -1133,7 +1141,7 @@ class CommandAnimator
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B12;
         if (x19 == 0) goto B15;
-        ColorFader.Stop(/* … */);
+        CP.SystemUtility.StopCoroutine(/* … */);
 
     B12:
         return;
@@ -1521,21 +1529,26 @@ class CommandAnimator
     B6:
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B3;
-        if (x0 == 0) goto B13;
+        if (x0 == 0) goto B32;
         UnityEngine.Animator.GetCurrentAnimatorStateInfo(/* … */);
         _ = UnityEngine.AnimatorStateInfo.length;
-        if ((w8 & (1UL << 0)) != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
-    B29:
+    B30:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CommandAnimator.<AutoStopCurrent>d__29>(/* … */);
+        if (x20 == 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
 
     B3:
         return;
+
+    B32:
+        UnresolvedCall();
+        goto B26;
 
     B13:
         UnresolvedCall();
@@ -1668,14 +1681,15 @@ class CommandAnimator
         _ = UnityEngine.AnimationClip.length;
 
     B35:
-        if ((w8 & (1UL << 0)) != 0) goto B81;
+        if ((w8 & (1UL << 0)) != 0) goto B82;
 
     B36:
         UnresolvedCall();
 
-    B81:
+    B82:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CommandAnimator.<WaitAllStop>d__34>(/* … */);
+        if (x20 == 0) goto B84;
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
         return;
@@ -1687,6 +1701,9 @@ class CommandAnimator
     B40:
         UnresolvedCall();
         goto B79;
+
+    B84:
+        UnresolvedCall();
 
     B42:
         UnresolvedCall();
@@ -1754,7 +1771,7 @@ class CommandAnimator
     B76:
         CP.LogUtility.LogException(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B36;
-        goto B81;
+        goto B82;
 
     B78:
         UnresolvedCall();
@@ -1770,15 +1787,19 @@ class CommandAnimator
 
     private IEnumerator WaitAllStop()
     {
-        // Generated implementations: 6, 520 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        // Generated implementations: 6, 524 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CommandAnimator.<WaitAllStop>d__34>(/* … */);
+        if (x20 == 0) goto B8;
         UnresolvedCall();
         return Result();
+
+    B8:
+        UnresolvedCall();
     }
 
     public CommandAnimator.State get_CurrentState()

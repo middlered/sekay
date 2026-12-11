@@ -446,12 +446,10 @@ class LobbyControllerBase
 
     public UniTask<bool> Initialize()
     {
-        // Async MoveNext: 9716 bytes, 587 blocks, 195 conditional branches.
+        // Async MoveNext: 9580 bytes, 581 blocks, 191 conditional branches.
         // Async call: CP.FramerateUtility.SetFrameRate x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.Realtime.MultiplayCore<object>.get_InRoom x1
-        // Async call: CP.Realtime.Room.get_MyPlayer x1
-        // Async call: CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType> x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x9
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -490,6 +488,7 @@ class LobbyControllerBase
         // Async call: Sekai.SuperVirtualLive.PlayerManager.InitializeLobby x1
         // Async call: Sekai.SuperVirtualLive.PlayerManager.SetupLobbyPlayerController x1
         // Async call: Sekai.SuperVirtualLive.RoomBase.ChangePlace x1
+        // Async call: Sekai.SuperVirtualLive.RoomBase.get_MyPlayerIsPurePrivateRoomMember x1
         // Async call: Sekai.SuperVirtualLive.ScreenLayerSuperVirtualLiveLobby.Setup x1
         // Async call: Sekai.SuperVirtualLive.ScreenLayerSuperVirtualLiveLobbyHeader.Setup x1
         // Async call: Sekai.TimeUtility.IsPassedCurrentTime x1
@@ -509,7 +508,7 @@ class LobbyControllerBase
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.Transform.get_position x1
         // Async call: UnityEngine.Transform.set_position x1
-        // Generated implementations: 5, 10124 bytes total.
+        // Generated implementations: 5, 9988 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -922,8 +921,15 @@ class LobbyControllerBase
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B30;
         SoundManager.CleanupVirtualLive3DPlayers(/* … */);
-        if (x0 == 0) goto B30;
-        SuperVirtualLive.LobbyFieldController.OnExit(/* … */);
+        if (x20 == 0) goto B30;
+        if (x0 == 0) goto B54;
+        CallIndirect(x9);
+
+    B54:
+        if (x0 == 0) goto B56;
+        Multiplay.LobbyFactory.UnloadSvlLobby(/* … */);
+
+    B56:
         if (w9 == 0) goto B40;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B25;
@@ -1011,33 +1017,18 @@ class LobbyControllerBase
 
     B2:
         // cmp w20, #1
-        if (ArmCondition.EQ) goto B63;
+        if (ArmCondition.EQ) goto B71;
         if (w20 != 0) goto B9;
         if (x8 == 0) goto B19;
         if (x21 == 0) goto B19;
         _ = CP.Realtime.Room.MyPlayer;
-        if ((w8 & (1UL << 0)) != 0) goto B59;
-        UnresolvedCall();
-        UnresolvedCall();
+        SuperVirtualLive.RoomBase.IsPurePrivateRoomMember(/* … */);
+        if (x22 == 0) goto B19;
+        goto B9;
 
-    B59:
-        if (x22 == 0) goto B65;
-        if (x0 == 0) goto B19;
-        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
-        // cmp w9, #1
-        // ccmp w8, #1, #0, eq
-        if (x23 != 0) goto B66;
-        goto B19;
-
-    B63:
+    B71:
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B9;
-        return;
-
-    B65:
-        if (x23 == 0) goto B19;
-
-    B66:
+        if (ArmCondition.NE) goto B73;
 
     B9:
         if (x21 == 0) goto B19;
@@ -1052,7 +1043,9 @@ class LobbyControllerBase
         if (x1 == 0) goto B19;
         if (x0 == 0) goto B19;
         Service.VirtualLiveLogDataService.SendLog(/* … */);
-        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
+
+    B73:
         return;
 
     B19:

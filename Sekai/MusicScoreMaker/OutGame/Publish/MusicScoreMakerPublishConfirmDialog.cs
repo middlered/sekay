@@ -44,15 +44,13 @@ class MusicScoreMakerPublishConfirmDialog
 
     private void OnDerivativeAllowedChanged(int index)
     {
-        if (x8 == 0) goto B6;
         if (x0 == 0) goto B6;
         // cmp w1, #1
-        MusicScoreMaker.OutGame.MusicScorePublishRequestData.ApplyIsDerivativeAllowed(/* … */);
+        MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmModel.ApplyDerivativeAllowed(/* … */);
         if (x8 == 0) goto B6;
         if (x8 == 0) goto B6;
-        if (x9 == 0) goto B6;
         if (x0 == 0) goto B6;
-        TailCall(Sekai.UI.CustomIndexToggleGroup.SetSelectedIndexWithoutNotify);
+        TailCall(Sekai.MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmView.RefreshDerivativeAllowed);
 
     B6:
         UnresolvedCall();
@@ -72,9 +70,8 @@ class MusicScoreMakerPublishConfirmDialog
     {
         if (x8 == 0) goto B5;
         if (x8 == 0) goto B5;
-        if (x9 == 0) goto B5;
         if (x0 == 0) goto B5;
-        TailCall(TMPro.TMP_InputField.SetTextWithoutNotify);
+        TailCall(Sekai.MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmView.RefreshDescription);
 
     B5:
         UnresolvedCall();
@@ -83,21 +80,19 @@ class MusicScoreMakerPublishConfirmDialog
     private void OnEndEditDescriptionSuccess(string description)
     {
         NGWordChecker.CheckNGWords(/* … */);
-        if (w0 == 0) goto B17;
+        if (w0 == 0) goto B20;
         NGWordChecker.ShowNGWordSubWindow(/* … */);
-        goto B4;
+        goto B22;
 
-    B17:
+    B20:
+        if (x0 == 0) goto B11;
+        MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmModel.ApplyDescription(/* … */);
+
+    B22:
+        if (x8 == 0) goto B11;
         if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
-        MusicScoreMaker.OutGame.MusicScorePublishRequestData.ApplyDescription(/* … */);
-
-    B4:
-        if (x8 == 0) goto B11;
-        if (x8 == 0) goto B11;
-        if (x9 == 0) goto B11;
-        if (x0 == 0) goto B11;
-        TMPro.TMP_InputField.SetTextWithoutNotify(/* … */);
+        MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmView.RefreshDescription(/* … */);
         if (x0 == 0) goto B11;
         MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmModel.IsAllowedToPublish(/* … */);
         if (x19 == 0) goto B11;
@@ -111,9 +106,8 @@ class MusicScoreMakerPublishConfirmDialog
     {
         if (x8 == 0) goto B5;
         if (x8 == 0) goto B5;
-        if (x9 == 0) goto B5;
         if (x0 == 0) goto B5;
-        TailCall(TMPro.TMP_InputField.SetTextWithoutNotify);
+        TailCall(Sekai.MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmView.RefreshTitle);
 
     B5:
         UnresolvedCall();
@@ -122,21 +116,19 @@ class MusicScoreMakerPublishConfirmDialog
     private void OnEndEditTitleSuccess(string title)
     {
         NGWordChecker.CheckNGWords(/* … */);
-        if (w0 == 0) goto B17;
+        if (w0 == 0) goto B20;
         NGWordChecker.ShowNGWordSubWindow(/* … */);
-        goto B4;
+        goto B22;
 
-    B17:
+    B20:
+        if (x0 == 0) goto B11;
+        MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmModel.ApplyTitle(/* … */);
+
+    B22:
+        if (x8 == 0) goto B11;
         if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
-        MusicScoreMaker.OutGame.MusicScorePublishRequestData.ApplyTitle(/* … */);
-
-    B4:
-        if (x8 == 0) goto B11;
-        if (x8 == 0) goto B11;
-        if (x9 == 0) goto B11;
-        if (x0 == 0) goto B11;
-        TMPro.TMP_InputField.SetTextWithoutNotify(/* … */);
+        MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmView.RefreshTitle(/* … */);
         if (x0 == 0) goto B11;
         MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmModel.IsAllowedToPublish(/* … */);
         if (x19 == 0) goto B11;
@@ -160,9 +152,8 @@ class MusicScoreMakerPublishConfirmDialog
         if (x0 == 0) goto B7;
         MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmModel.RemoveTag(/* … */);
         if (x8 == 0) goto B7;
-        if (x9 == 0) goto B7;
         if (x0 == 0) goto B7;
-        MusicScoreMaker.OutGame.Publish.MusicScorePublishTagView.RefreshTags(/* … */);
+        MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmView.RefreshTags(/* … */);
         if (x0 == 0) goto B7;
         MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmModel.IsAllowedToPublish(/* … */);
         if (x19 == 0) goto B7;
@@ -196,9 +187,8 @@ class MusicScoreMakerPublishConfirmDialog
         if (x0 == 0) goto B7;
         MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmModel.ApplySelectedTags(/* … */);
         if (x8 == 0) goto B7;
-        if (x9 == 0) goto B7;
         if (x0 == 0) goto B7;
-        MusicScoreMaker.OutGame.Publish.MusicScorePublishTagView.RefreshTags(/* … */);
+        MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmView.RefreshTags(/* … */);
         if (x0 == 0) goto B7;
         MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmModel.IsAllowedToPublish(/* … */);
         if (x19 == 0) goto B7;
@@ -212,9 +202,8 @@ class MusicScoreMakerPublishConfirmDialog
     {
         if (x8 == 0) goto B5;
         if (x8 == 0) goto B5;
-        if (x9 == 0) goto B5;
         if (x0 == 0) goto B5;
-        TailCall(Sekai.UI.CustomIndexToggleGroup.SetSelectedIndexWithoutNotify);
+        TailCall(Sekai.MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmView.RefreshDerivativeAllowed);
 
     B5:
         UnresolvedCall();
@@ -224,9 +213,8 @@ class MusicScoreMakerPublishConfirmDialog
     {
         if (x8 == 0) goto B5;
         if (x8 == 0) goto B5;
-        if (x9 == 0) goto B5;
         if (x0 == 0) goto B5;
-        TailCall(TMPro.TMP_InputField.SetTextWithoutNotify);
+        TailCall(Sekai.MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmView.RefreshDescription);
 
     B5:
         UnresolvedCall();
@@ -256,7 +244,7 @@ class MusicScoreMakerPublishConfirmDialog
 
     private void RefreshPlayLevel()
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 108 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -266,11 +254,11 @@ class MusicScoreMakerPublishConfirmDialog
 
     B2:
         if (x8 == 0) goto B12;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B5:
-        if (x20 != 0) goto B9;
+    B13:
+        if (x21 != 0) goto B14;
         if (w9 != 0) goto B8;
         UnresolvedCall();
 
@@ -279,12 +267,11 @@ class MusicScoreMakerPublishConfirmDialog
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B9:
+    B14:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        if (x22 == 0) goto B12;
-        if (x0 == 0) goto B12;
-        TailCall(Sekai.UI.CustomDropdown.Refresh);
+        if (x19 == 0) goto B12;
+        TailCall(Sekai.MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmView.RefreshPlayLevel);
 
     B12:
         UnresolvedCall();
@@ -304,9 +291,8 @@ class MusicScoreMakerPublishConfirmDialog
     private void RefreshTags()
     {
         if (x8 == 0) goto B4;
-        if (x9 == 0) goto B4;
         if (x0 == 0) goto B4;
-        TailCall(Sekai.MusicScoreMaker.OutGame.Publish.MusicScorePublishTagView.RefreshTags);
+        TailCall(Sekai.MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmView.RefreshTags);
 
     B4:
         UnresolvedCall();
@@ -316,9 +302,8 @@ class MusicScoreMakerPublishConfirmDialog
     {
         if (x8 == 0) goto B5;
         if (x8 == 0) goto B5;
-        if (x9 == 0) goto B5;
         if (x0 == 0) goto B5;
-        TailCall(TMPro.TMP_InputField.SetTextWithoutNotify);
+        TailCall(Sekai.MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmView.RefreshTitle);
 
     B5:
         UnresolvedCall();
@@ -326,7 +311,7 @@ class MusicScoreMakerPublishConfirmDialog
 
     private void Setup(MusicScoreMakerData musicScoreData, bool hasBaseMusicScore, MusicDifficulty recommendedDifficulty, Action<MusicScorePublishRequestData> onRequestSubmitCallback)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -342,7 +327,7 @@ class MusicScoreMakerPublishConfirmDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B32:
+    B34:
         UnresolvedCall();
         CallConstructor<MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmModel>(/* … */);
         UnresolvedCall();
@@ -373,14 +358,12 @@ class MusicScoreMakerPublishConfirmDialog
         MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmView.RefreshMusicScoreInfo(/* … */);
         if (x8 == 0) goto B27;
         if (x8 == 0) goto B27;
-        if (x9 == 0) goto B27;
         if (x0 == 0) goto B27;
-        TMPro.TMP_InputField.SetTextWithoutNotify(/* … */);
+        MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmView.RefreshTitle(/* … */);
         if (x8 == 0) goto B27;
         if (x8 == 0) goto B27;
-        if (x9 == 0) goto B27;
         if (x0 == 0) goto B27;
-        TMPro.TMP_InputField.SetTextWithoutNotify(/* … */);
+        MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmView.RefreshDescription(/* … */);
         if (x0 == 0) goto B27;
         MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmModel.IsAllowedToPublish(/* … */);
         if (x20 == 0) goto B27;
@@ -391,14 +374,12 @@ class MusicScoreMakerPublishConfirmDialog
         MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmView.RefreshDifficulty(/* … */);
         MusicScoreMaker.OutGame.Publish.MusicScoreMakerPublishConfirmDialog.RefreshPlayLevel(/* … */);
         if (x8 == 0) goto B27;
-        if (x9 == 0) goto B27;
         if (x0 == 0) goto B27;
-        MusicScoreMaker.OutGame.Publish.MusicScorePublishTagView.RefreshTags(/* … */);
+        MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmView.RefreshTags(/* … */);
         if (x8 == 0) goto B27;
         if (x8 == 0) goto B27;
-        if (x9 == 0) goto B27;
         if (x0 == 0) goto B27;
-        TailCall(Sekai.UI.CustomIndexToggleGroup.SetSelectedIndexWithoutNotify);
+        TailCall(Sekai.MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmView.RefreshDerivativeAllowed);
 
     B27:
         UnresolvedCall();

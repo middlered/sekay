@@ -5,22 +5,17 @@ class ScreenLayerMusicScoreMakerMyMusicScoreForCreateModel
 {
     public ScreenLayerMusicScoreMakerMyMusicScoreForCreateModel()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B11:
         CallConstructor<System.Object>(/* … */);
         UnityEngine.Resources.Load<object>(/* … */);
         UnresolvedCall();
-        if (x20 == 0) goto B5;
-        if ((w8 & (1UL << 0)) != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
         if (x0 == 0) goto B5;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
+        MusicScoreMaker.OutGame.Create.MyMusicScoreForCreateConfig.GetCategoryInfoArray(/* … */);
         UnresolvedCall();
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B5;

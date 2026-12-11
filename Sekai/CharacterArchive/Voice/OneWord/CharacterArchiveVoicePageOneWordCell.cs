@@ -54,28 +54,10 @@ class CharacterArchiveVoicePageOneWordCell
         if (x8 == 0) goto B13;
         if (x0 == 0) goto B13;
         _ = MasterCharacterArchiveVoiceModel.GameCharacterId;
-        if (x21 == 0) goto B13;
         if (x20 == 0) goto B13;
-        if ((w8 & (1UL << 0)) == 0) goto B25;
-        if (w8 == 0) goto B26;
-
-    B23:
-        ColorUtility.GetCharacterColor(/* … */);
-        if (x23 == 0) goto B13;
-
-    B24:
-        CallIndirect(x9);
-        CharacterArchive.Voice.CharacterArchiveVoiceCellCommonBackground.InitializeUnitIcon(/* … */);
+        if (x21 == 0) goto B13;
+        CharacterArchive.Voice.CharacterArchiveVoiceCellCommonBackground.Initialize(/* … */);
         TailCall(Sekai.CharacterArchive.Voice.OneWord.CharacterArchiveVoicePageOneWordCell.SetupView);
-
-    B25:
-        UnresolvedCall();
-        if (w8 != 0) goto B23;
-
-    B26:
-        UnresolvedCall();
-        ColorUtility.GetCharacterColor(/* … */);
-        if (x23 != 0) goto B24;
 
     B13:
         UnresolvedCall();

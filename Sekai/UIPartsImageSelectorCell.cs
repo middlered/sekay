@@ -29,25 +29,18 @@ class UIPartsImageSelectorCell
     public UIPartsImageSelectorCell()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B8;
 
-    B2:
-        if ((w8 & (1UL << 0)) == 0) goto B6;
-
-    B3:
-        TailCall(Sekai.UI.UIPartsSelectorCellBase<object>..ctor);
+    B7:
+        TailCall(Sekai.UIPartsSelectorCell..ctor);
 
     B4:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B7;
 
-    B5:
+    B8:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-
-    B6:
-        UnresolvedCall();
-        TailCall(Sekai.UI.UIPartsSelectorCellBase<object>..ctor);
+        TailCall(Sekai.UIPartsSelectorCell..ctor);
     }
 
     protected override Color GetIconColor(bool isSelected)

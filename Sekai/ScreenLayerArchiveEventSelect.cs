@@ -1257,7 +1257,7 @@ class ScreenLayerArchiveEventSelect
 
     private bool IsBookmarkedStory(IStorySelectCellData viewData)
     {
-        // Generated implementations: 1, 376 bytes total.
+        // Generated implementations: 1, 660 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1459,12 +1459,12 @@ class ScreenLayerArchiveEventSelect
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B51;
-        // cmp w20, #4
-        if (ArmCondition.EQ) goto B14;
-        if (w20 != 0) goto B20;
+        // cmp w19, #4
+        if (ArmCondition.EQ) goto B56;
+        if (w19 != 0) goto B20;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x19 == 0) goto B51;
+        if (x20 == 0) goto B51;
         // cmp w11, w10
         if (ArmCondition.LO) goto B51;
         // cmp x9, x8
@@ -1473,7 +1473,7 @@ class ScreenLayerArchiveEventSelect
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x20 == 0) goto B51;
+        if (x19 == 0) goto B51;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B51;
@@ -1483,14 +1483,14 @@ class ScreenLayerArchiveEventSelect
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B23;
-        if (x20 != 0) goto B27;
+        if (x20 != 0) goto B58;
         goto B24;
 
-    B14:
+    B56:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B51;
-        if (x19 == 0) goto B21;
+        if (x21 == 0) goto B51;
+        if (x20 == 0) goto B21;
         // cmp w11, w9
         if (ArmCondition.HS) goto B28;
         // cmp w11, w9
@@ -1512,7 +1512,7 @@ class ScreenLayerArchiveEventSelect
 
     B23:
         UnresolvedCall();
-        if (x20 != 0) goto B27;
+        if (x20 != 0) goto B58;
 
     B24:
         if (w9 != 0) goto B26;
@@ -1523,8 +1523,8 @@ class ScreenLayerArchiveEventSelect
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B27:
-        goto B42;
+    B58:
+        TailCall(System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>);
 
     B28:
         // cmp x10, x8
@@ -1548,11 +1548,11 @@ class ScreenLayerArchiveEventSelect
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B37;
+        if (w8 != 0) goto B59;
         UnresolvedCall();
 
-    B37:
-        if (x20 != 0) goto B41;
+    B59:
+        if (x21 != 0) goto B60;
         if (w9 != 0) goto B40;
         UnresolvedCall();
 
@@ -1561,18 +1561,18 @@ class ScreenLayerArchiveEventSelect
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B41:
-
-    B42:
-        TailCall(System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>);
+    B60:
+        System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B65;
+        return Result();
 
     B43:
         if (x8 == 0) goto B51;
-        if (w8 != 0) goto B46;
+        if (w8 != 0) goto B62;
         UnresolvedCall();
 
-    B46:
-        if (x20 != 0) goto B50;
+    B62:
+        if (x21 != 0) goto B63;
         if (w9 != 0) goto B49;
         UnresolvedCall();
 
@@ -1581,8 +1581,14 @@ class ScreenLayerArchiveEventSelect
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B50:
-        TailCall(ImprovedLinq.Any<__Il2CppFullySharedGenericType>);
+    B63:
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B65;
+        return Result();
+
+    B65:
+        if (x8 == 0) goto B51;
+        TailCall(Sekai.StoryViewUtility.HasSkippedPairEpisode);
 
     B51:
         UnresolvedCall();
@@ -1652,21 +1658,15 @@ class ScreenLayerArchiveEventSelect
         _ = EventStoryEpisode.StoryType;
         // cmp w0, #5
         if (ArmCondition.NE) goto B33;
-        if (w8 != 0) goto B43;
-        UnresolvedCall();
+        if (w8 == 0) goto B57;
+        if (x1 == 0) goto B19;
 
-    B43:
-        if (x1 != 0) goto B45;
-        if (w9 != 0) goto B44;
-        UnresolvedCall();
+    B55:
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B59;
 
-    B44:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B45:
-        TailCall(ImprovedLinq.Any<__Il2CppFullySharedGenericType>);
+    B56:
+        goto B40;
 
     B23:
         CallIndirect(x8);
@@ -1729,6 +1729,24 @@ class ScreenLayerArchiveEventSelect
 
     B40:
         return Result();
+
+    B57:
+        UnresolvedCall();
+        if (x1 != 0) goto B55;
+
+    B19:
+        if (w9 != 0) goto B58;
+        UnresolvedCall();
+
+    B58:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B56;
+
+    B59:
+        TailCall(Sekai.StoryViewUtility.HasUnreadPairEpisode);
 
     B41:
         UnresolvedCall();

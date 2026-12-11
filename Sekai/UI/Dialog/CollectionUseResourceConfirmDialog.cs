@@ -200,58 +200,43 @@ class CollectionUseResourceConfirmDialog
         UIPartsUseResourceAmount.Setup(/* … */);
         if (x0 == 0) goto B39;
         _ = UnityEngine.Component.gameObject;
-        _ = UI.Dialog.CollectionUseResourceConfirmDialog.ViewData.IsSufficient;
-        if (x22 == 0) goto B39;
+        if (x0 == 0) goto B39;
+        // cmp w8, w9
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B39;
         UI.CustomTextMesh.SetText(/* … */);
-        _ = UI.Dialog.CollectionUseResourceConfirmDialog.ViewData.IsSufficient;
+        // cmp w8, w9
         if (x0 == 0) goto B39;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B11;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B12;
-        goto B49;
+        goto B67;
 
     B11:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B49;
+        if (w0 == 0) goto B67;
 
     B12:
         if (x23 == 0) goto B39;
         UI.UIPartsCommonButton.SetImage(/* … */);
 
-    B49:
-        _ = UI.Dialog.CollectionUseResourceConfirmDialog.ViewData.IsSufficient;
+    B67:
         if (x0 == 0) goto B39;
-        // cmp w8, #0
+        // cmp w8, w9
         UI.CustomTextMesh.SetText(/* … */);
         if (x0 == 0) goto B39;
         UI.CustomTextMesh.SetText(/* … */);
-        _ = UI.Dialog.CollectionUseResourceConfirmDialog.ViewData.IsSufficient;
-        // cmp w0, #0
+        // cmp w8, w9
         UnresolvedCall();
-        if (x21 == 0) goto B52;
+        if (x21 == 0) goto B70;
         CallIndirect(x8);
 
-    B52:
-        if (x8 == 0) goto B20;
-        _ = UI.Dialog.CollectionUseResourceConfirmDialog.ViewData.IsSufficient;
-        if (w0 == 0) goto B20;
-        UI.Dialog.CollectionUseResourceConfirmDialog.SetBalloon(/* … */);
-        if (x0 == 0) goto B39;
-        _ = UnityEngine.GameObject.transform;
-        if (x0 == 0) goto B39;
-        // cmp x9, x8
-        if (ArmCondition.NE) goto B39;
-        _ = UnityEngine.RectTransform.sizeDelta;
-        if (w8 != 0) goto B59;
-        UnresolvedCall();
-
-    B59:
-        UnityEngine.RectTransform.set_sizeDelta(/* … */);
-        goto B61;
+    B70:
+        if (x1 == 0) goto B20;
+        // cmp w8, w9
+        if (ArmCondition.LE) goto B74;
 
     B20:
         if (x0 == 0) goto B39;
@@ -270,12 +255,28 @@ class CollectionUseResourceConfirmDialog
         if (x0 == 0) goto B39;
         _ = UnityEngine.RectTransform.anchoredPosition;
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
+        if (x0 != 0) goto B80;
+        goto B39;
 
-    B61:
+    B74:
+        UI.Dialog.CollectionUseResourceConfirmDialog.SetBalloon(/* … */);
         if (x0 == 0) goto B39;
+        _ = UnityEngine.GameObject.transform;
+        if (x0 == 0) goto B39;
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B39;
+        _ = UnityEngine.RectTransform.sizeDelta;
+        if (w8 != 0) goto B79;
+        UnresolvedCall();
+
+    B79:
+        UnityEngine.RectTransform.set_sizeDelta(/* … */);
+        if (x0 == 0) goto B39;
+
+    B80:
         _ = UnityEngine.Component.gameObject;
-        _ = UI.Dialog.CollectionUseResourceConfirmDialog.ViewData.IsSufficient;
-        if (x21 == 0) goto B39;
+        if (x0 == 0) goto B39;
+        // cmp w8, w9
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B39;
         UnresolvedCall();

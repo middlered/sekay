@@ -23,9 +23,14 @@ class CardListFilterDialog
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         DialogBase.Awake(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B7;
+        UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B7;
@@ -616,6 +621,9 @@ class CardListFilterDialog
         if (x0 == 0) goto B17;
         UI.CustomIndexToggleGroup.SetSelectedIndexWithoutNotify(/* … */);
         if (x8 == 0) goto B17;
+        if (x0 == 0) goto B17;
+        UI.CustomIndexToggleGroup.SetSelectedIndexWithoutNotify(/* … */);
+        if (x8 == 0) goto B17;
         if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
@@ -625,7 +633,14 @@ class CardListFilterDialog
         if (x8 == 0) goto B17;
         if (x0 == 0) goto B17;
         // cmp w8, #0
-        TailCall(UnityEngine.GameObject.SetActive);
+        UnityEngine.GameObject.SetActive(/* … */);
+        CardMemorialUtility.IsPublishedMemorializationFeature(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B24;
+        if (x0 == 0) goto B17;
+        UnityEngine.GameObject.SetActive(/* … */);
+
+    B24:
+        TailJumpIndirect(x2);
 
     B17:
         UnresolvedCall();
@@ -805,6 +820,15 @@ class CardListFilterDialog
         UnresolvedCall();
     }
 
+    private void OnFilterMemorialSelectedIndexChanged(int index)
+    {
+        if (x8 == 0) goto B2;
+        return;
+
+    B2:
+        UnresolvedCall();
+    }
+
     private SkillFilterType[] OnFilterSkillSelectedIndexChanged(int index)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -906,6 +930,16 @@ class CardListFilterDialog
     B20:
         UnresolvedCall();
         UnresolvedCall();
+    }
+
+    protected virtual void RefreshExtraFilterView()
+    {
+        return;
+    }
+
+    protected virtual void ResetExtraFilter()
+    {
+        return;
     }
 
     private void SelectAll()
@@ -1014,6 +1048,7 @@ class CardListFilterDialog
     B35:
         UnresolvedCall();
         if (x8 == 0) goto B37;
+        CallIndirect(x9);
         TailCall(Sekai.CardListFilterDialog.UpdateList);
 
     B37:
@@ -1168,6 +1203,11 @@ class CardListFilterDialog
         UnresolvedCall();
     }
 
+    public void SetMemorializationPublishBaseTime(long baseTime)
+    {
+        return;
+    }
+
     private void SetRarityFilterType()
     {
         // Generated implementations: 1, 16 bytes total.
@@ -1205,9 +1245,9 @@ class CardListFilterDialog
         UnresolvedCall();
     }
 
-    public void Setup(CardList.FilterUnit filterUnit, CardList.FilterAttribute filterAttribute, CardList.FilterEpisode filterEpisode, CardList.FilterAnotherCutIn filterAnotherCutIn, CardRarityFilterType[] filterRarity, SkillFilterType[] filterSkill, CardList.FilterCostumeType[] costumes, bool isUseFilterCostume, CardList.SortKey sortKey, int[] unCheckedCharacterIds, CardListFilterDialog.ViewData viewData)
+    public void Setup(CardList.FilterUnit filterUnit, CardList.FilterAttribute filterAttribute, CardList.FilterEpisode filterEpisode, CardList.FilterAnotherCutIn filterAnotherCutIn, CardRarityFilterType[] filterRarity, SkillFilterType[] filterSkill, CardList.FilterCostumeType[] costumes, bool isUseFilterCostume, CardList.SortKey sortKey, int[] unCheckedCharacterIds, CardList.FilterMemorial filterMemorial, CardListFilterDialog.ViewData viewData)
     {
-        // Async MoveNext: 1136 bytes, 75 blocks, 23 conditional branches.
+        // Async MoveNext: 1144 bytes, 75 blocks, 23 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.CardListFilterDialog.InitializeComponent x1
         // Async call: Sekai.CharacterFilterContent.ApplySerializeFieldSettings x1
@@ -1217,11 +1257,11 @@ class CardListFilterDialog
         // Async call: UnityEngine.Events.UnityEvent.AddListener x2
         // Async call: UnityEngine.Events.UnityEventBase.RemoveAllListeners x2
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1148 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        // Generated implementations: 2, 1156 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -1983,6 +2023,13 @@ class CardListFilterDialog
         if (x8 == 0) goto B3;
         if (x0 == 0) goto B3;
         // cmp w8, #0
+        UnityEngine.GameObject.SetActive(/* … */);
+        CardMemorialUtility.IsPublishedMemorializationFeature(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B1;
+        return;
+
+    B1:
+        if (x0 == 0) goto B3;
         TailCall(UnityEngine.GameObject.SetActive);
 
     B3:
@@ -1993,6 +2040,7 @@ class CardListFilterDialog
     {
         // Generated implementations: 7, 760 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2030,6 +2078,8 @@ class CardListFilterDialog
         UnresolvedCall();
         if (x0 == 0) goto B76;
         UnresolvedCall();
+        if (x0 == 0) goto B76;
+        UnresolvedCall();
         if (x8 == 0) goto B76;
         if (x0 == 0) goto B76;
         UI.CustomIndexToggleGroup.SetSelectedIndexWithoutNotify(/* … */);
@@ -2039,6 +2089,9 @@ class CardListFilterDialog
         if (x8 == 0) goto B76;
         Extensions.CardListExtensions.GetDisplayIndex(/* … */);
         if (x20 == 0) goto B76;
+        UI.CustomIndexToggleGroup.SetSelectedIndexWithoutNotify(/* … */);
+        if (x8 == 0) goto B76;
+        if (x0 == 0) goto B76;
         UI.CustomIndexToggleGroup.SetSelectedIndexWithoutNotify(/* … */);
         if (x8 == 0) goto B76;
         if (x0 == 0) goto B76;
@@ -2102,7 +2155,7 @@ class CardListFilterDialog
         CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B76;
         UnresolvedCall();
-        // cmp x27, x8
+        // cmp x28, x8
         if (ArmCondition.HS) goto B74;
         UnresolvedCall();
         UnresolvedCall();
@@ -2128,7 +2181,7 @@ class CardListFilterDialog
         CallConstructor<System.Action>(/* … */);
         if (x22 == 0) goto B76;
         UIPartsCharacterIconAndCheckBox.set_OnPointerClickAction(/* … */);
-        // cmp x27, x8
+        // cmp x28, x8
         if (ArmCondition.LT) goto B38;
         goto B32;
 
@@ -2196,6 +2249,11 @@ class CardListFilterDialog
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B76;
         UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B76;
+        UnresolvedCall();
+        CallIndirect(x9);
         return;
 
     B74:

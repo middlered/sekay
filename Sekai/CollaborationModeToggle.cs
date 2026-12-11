@@ -98,7 +98,7 @@ class CollaborationModeToggle
         // Async call: CP.LogUtility.LogError x6
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
-        // Async call: Sekai.AssetBundleManager.CheckNeedsDownload x1
+        // Async call: Sekai.AssetBundleManager.CheckNeedsDownloadWithDependencies x1
         // Async call: Sekai.AssetManager.DownloadAssetBundle x1
         // Async call: Sekai.AssetManager.LoadAssetBundle x1
         // Async call: Sekai.CollaborationModeToggleResourceLoadResult..ctor x1

@@ -8,6 +8,23 @@ class ScreenLayerPlayerFrameColorSetting
         TailCall(Sekai.ScreenLayer..ctor);
     }
 
+    private UniTask ExitDoneAsync()
+    {
+        // Async MoveNext: 1460 bytes, 86 blocks, 35 conditional branches.
+        // Async call: CP.LogUtility.LogException x1
+        // Async call: Sekai.ScreenLayer.ScreenWillExitDone x1
+        // Generated implementations: 2, 1472 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -96,7 +113,17 @@ class ScreenLayerPlayerFrameColorSetting
 
     protected override void OnInitComponent()
     {
+        if (x19 == 0) goto B6;
+        if (x8 == 0) goto B6;
+        ScreenLayerPlayerFrameColorSettingView.ShouldPlayMemorialMovie(/* … */);
+        if (w0 == 0) goto B5;
+        TailCall(Sekai.ScreenLayerPlayerFrameColorSettingView.PlayMemorialMovie);
+
+    B5:
         return;
+
+    B6:
+        UnresolvedCall();
     }
 
     protected override void OnScreenStart()
@@ -106,7 +133,7 @@ class ScreenLayerPlayerFrameColorSetting
 
     public override void OnWillExit()
     {
-        // Generated implementations: 2, 24 bytes total.
+        // Generated implementations: 3, 552 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

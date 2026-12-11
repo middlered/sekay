@@ -23,6 +23,48 @@ class GraphicExtensions
         UnresolvedCall();
     }
 
+    public static void SetTintInChildren(Graphic target, Color tint)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B13;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B13;
+
+    B6:
+        if (x19 == 0) goto B14;
+        UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B13;
+
+    B10:
+        if (x0 == 0) goto B14;
+        _ = UnityEngine.UI.Graphic.canvasRenderer;
+        if (x0 == 0) goto B14;
+        UnityEngine.CanvasRenderer.SetColor(/* … */);
+        // cmp w20, w8
+        if (ArmCondition.LT) goto B10;
+
+    B13:
+        return;
+
+    B14:
+        UnresolvedCall();
+    }
+
     public static void ShowDisable<T>(T self, bool isOn, bool rebuildIfExists = false, bool forceEnable = false)
     {
         if (x8 != 0) goto B3;

@@ -195,7 +195,7 @@ class GachaUtility
 
     public static bool CanSpinColorfulPassOrDailyFreeGacha(MasterGacha master)
     {
-        // Generated implementations: 2, 88 bytes total.
+        // Generated implementations: 2, 96 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -250,7 +250,7 @@ class GachaUtility
     public static MasterGachaBehavior CheckReSpinGachaBehavior(MasterGacha masterGacha, MasterGachaBehavior spinMasterGachaBehavior)
     {
         // Generated implementations: 3, 160 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B76;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -267,9 +267,9 @@ class GachaUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B76:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<GachaUtility.<>c__DisplayClass17_0>(/* … */);
         if (x21 == 0) goto B54;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -602,8 +602,8 @@ class GachaUtility
 
     public static APICoreParam ExecuteSpinSelectedCardAPI(int gachaId, MasterGachaBehavior behavior, bool isPaidFirstUse, APICore<A, B>.OnAPIEventHandler onFinished)
     {
-        // Generated implementations: 2, 152 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 24 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -616,9 +616,9 @@ class GachaUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B38:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<GachaUtility.<>c__DisplayClass23_0>(/* … */);
         UnresolvedCall();
         CallConstructor<UserGachaRequest>(/* … */);
         if (x22 == 0) goto B32;
@@ -928,7 +928,7 @@ class GachaUtility
     public static int GetHaveGachaResourceQuantity(ResourceType resourceType, int resourceId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -936,9 +936,9 @@ class GachaUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<GachaUtility.<>c__DisplayClass10_0>(/* … */);
         if (x20 == 0) goto B21;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B21;
@@ -1074,7 +1074,7 @@ class GachaUtility
     public static MasterGachaCeilExchange GetMasterGachaCeilExchangeByCeilItemId(int masterCeilItemId)
     {
         // Generated implementations: 2, 224 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1086,9 +1086,9 @@ class GachaUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<GachaUtility.<>c__DisplayClass21_0>(/* … */);
         if (x19 == 0) goto B12;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
@@ -1161,7 +1161,7 @@ class GachaUtility
     public static MasterGachaBonusItemReceivableRewardGroup GetNextGachaBonusSelectReward(MasterGacha master, GachaBonusRewardType targetType)
     {
         // Generated implementations: 3, 352 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1175,9 +1175,9 @@ class GachaUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B25:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<GachaUtility.<>c__DisplayClass62_0>(/* … */);
         if (x19 == 0) goto B17;
         UnresolvedCall();
         if (x0 == 0) goto B17;
@@ -1458,7 +1458,7 @@ class GachaUtility
     public static float GetPredictedGachaBonusPoint(MasterGacha masterGacha, MasterGachaBehavior behavior, bool isPaidFirstUse)
     {
         // Generated implementations: 3, 116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B72;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1478,9 +1478,9 @@ class GachaUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B72:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<GachaUtility.<>c__DisplayClass58_0>(/* … */);
         if (x22 == 0) goto B55;
         UnresolvedCall();
         if (x20 == 0) goto B55;
@@ -1626,7 +1626,7 @@ class GachaUtility
     public static int GetRarityTotalWeight(MasterGacha gacha, CardRarityType rarity, bool useFixedBonusWeight)
     {
         // Generated implementations: 2, 172 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1636,9 +1636,9 @@ class GachaUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<GachaUtility.<>c__DisplayClass49_0>(/* … */);
         if (x19 == 0) goto B13;
         UnresolvedCall();
         if (x8 == 0) goto B12;
@@ -2017,15 +2017,15 @@ class GachaUtility
         if (x22 == 0) goto B31;
         // cmp w8, #1
         if (ArmCondition.LT) goto B4;
-        goto B23;
+        goto B36;
 
     B22:
         // cmp w23, w8
         if (ArmCondition.GE) goto B4;
 
-    B23:
+    B36:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<GachaUtility.<>c__DisplayClass19_0>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x21 == 0) goto B31;
         if (x0 == 0) goto B31;
@@ -2156,8 +2156,8 @@ class GachaUtility
 
     public static void ShowGachaBonusRewardItemSelectDialog(MasterGacha masterGacha, MasterGachaBehavior masterBehavor, Action<bool, bool, MasterGachaBehavior> onClickOK)
     {
-        // Generated implementations: 2, 116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 124 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2169,9 +2169,9 @@ class GachaUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<GachaUtility.<>c__DisplayClass12_0>(/* … */);
         if (x19 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
@@ -2341,8 +2341,8 @@ class GachaUtility
 
     public static UseCurrencyDialog ShowUseCurrencyDialog(MasterGacha masterGacha, MasterGachaBehavior masterBehavor, Action<bool, bool, MasterGachaBehavior> onClickOK)
     {
-        // Generated implementations: 2, 300 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 304 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2350,9 +2350,9 @@ class GachaUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<GachaUtility.<>c__DisplayClass11_0>(/* … */);
         if (x19 == 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
@@ -2362,7 +2362,7 @@ class GachaUtility
         GachaUtility.EnableGachaBonusReward(/* … */);
         if (w0 == 0) goto B9;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<GachaUtility.<>c__DisplayClass11_1>(/* … */);
         if (x20 == 0) goto B16;
         UnresolvedCall();
         if (x8 == 0) goto B16;
@@ -2379,7 +2379,7 @@ class GachaUtility
         GachaUtility.EnableGachaBonusReward(/* … */);
         if (w0 == 0) goto B15;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<GachaUtility.<>c__DisplayClass11_2>(/* … */);
         if (x20 == 0) goto B16;
         UnresolvedCall();
         if (x8 == 0) goto B16;
@@ -2403,15 +2403,15 @@ class GachaUtility
     public static void TransitionSpinAnimation(UserGachaResponse response, MasterGacha masterGacha, MasterGachaBehavior behavior)
     {
         // Generated implementations: 1, 340 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<GachaUtility.<>c__DisplayClass15_0>(/* … */);
         if (x19 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
@@ -2525,7 +2525,7 @@ class GachaUtility
     public static bool TryGetPriorityPaidJewelGachaBehavior(MasterGacha masterGacha, MasterGachaBehavior gachaBehavior, out MasterGachaBehavior priorityPaidBehavior)
     {
         // Generated implementations: 2, 92 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2539,9 +2539,9 @@ class GachaUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B64:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<GachaUtility.<>c__DisplayClass47_0>(/* … */);
         if (x22 == 0) goto B52;
         UnresolvedCall();
         UnresolvedCall();
@@ -2669,7 +2669,7 @@ class GachaUtility
     public static bool TryGetRarityRateOf(MasterGacha gacha, CardRarityType rarity, out float rate, LotteryType lotteryType = (LotteryType)4)
     {
         // Generated implementations: 3, 144 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2684,9 +2684,9 @@ class GachaUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<GachaUtility.<>c__DisplayClass48_0>(/* … */);
         if (x23 == 0) goto B20;
         if (x20 == 0) goto B20;
         UnresolvedCall();

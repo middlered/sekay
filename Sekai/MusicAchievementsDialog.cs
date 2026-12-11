@@ -43,14 +43,12 @@ class MusicAchievementsDialog
 
     public UniTask AddNewAchievements(int musicId, UserMusicAchievement[] newAchievements, UserMusicAchievement[] allAchievements, MusicDifficulty diff = (MusicDifficulty)1)
     {
-        // Async MoveNext: 7764 bytes, 506 blocks, 176 conditional branches.
+        // Async MoveNext: 7760 bytes, 506 blocks, 176 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x4
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x4
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x4
         // Async call: Sekai.MusicAchievementsCell.PlayAnimation x4
         // Async call: Sekai.MusicAchievementsDialog.SetUp x1
-        // Async call: Sekai.MusicAchievementsDialog.<>c__DisplayClass16_0..ctor x1
-        // Async call: Sekai.MusicAchievementsDialog.<>c__DisplayClass16_1..ctor x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x2
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x4
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x4
@@ -60,12 +58,12 @@ class MusicAchievementsDialog
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x8
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x4
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x2
-        // Async call: System.Object..ctor x2
+        // Async call: System.Object..ctor x4
         // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x8
         // Async call: System.TimeSpan.FromSeconds x4
-        // Generated implementations: 8, 8808 bytes total.
+        // Generated implementations: 8, 8804 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

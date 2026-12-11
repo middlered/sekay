@@ -104,11 +104,13 @@ class ExpReward
 
     public UniTask PlayEndAnimation(CancellationToken token)
     {
-        // Async MoveNext: 476 bytes, 25 blocks, 10 conditional branches.
-        // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
+        // Async MoveNext: 612 bytes, 27 blocks, 10 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x2
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
+        // Async call: Sekai.Result.ExpReward.StopMemorialMoviesAsync x1
+        // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Behaviour.set_enabled x1
-        // Generated implementations: 2, 488 bytes total.
+        // Generated implementations: 2, 624 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -123,16 +125,17 @@ class ExpReward
 
     public UniTask PlayStartAnimation(CancellationToken token)
     {
-        // Async MoveNext: 1844 bytes, 97 blocks, 36 conditional branches.
+        // Async MoveNext: 1860 bytes, 98 blocks, 36 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Cysharp.Threading.Tasks.UniTask<__Il2CppFullySharedGenericType>.op_Implicit x1
         // Async call: Sekai.Extensions.AnimatorExtensions.GetAnimationClipLength x1
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
+        // Async call: Sekai.Result.DeckCardExpCell.PlayMemorialMovie x1
         // Async call: Sekai.Result.ResultScreenBase.SetActive x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1856 bytes total.
+        // Generated implementations: 2, 1872 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -504,6 +507,92 @@ class ExpReward
 
     B19:
         UnresolvedCall();
+    }
+
+    private UniTask StopMemorialMoviesAsync()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = Result.ExpReward.DeckCardExpCells;
+        if (x0 == 0) goto B14;
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B9;
+        if (x19 == 0) goto B13;
+
+    B6:
+        if (x0 == 0) goto B14;
+        Result.DeckCardExpCell.StopMemorialMovieAsync(/* … */);
+        // cmp w23, w8
+        if (ArmCondition.HS) goto B12;
+        UnresolvedCall();
+        // cmp w23, w8
+        if (ArmCondition.LT) goto B6;
+
+    B9:
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        TailCall(Cysharp.Threading.Tasks.UniTask.WhenAll);
+
+    B12:
+        UnresolvedCall();
+
+    B13:
+        if (x0 != 0) goto B15;
+
+    B14:
+        UnresolvedCall();
+
+    B15:
+        Result.DeckCardExpCell.StopMemorialMovieAsync(/* … */);
+        UnresolvedCall();
+    }
+
+    public DeckCardExpCell[] get_DeckCardExpCells()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (x0 == 0) goto B4;
+
+    B2:
+        return Result();
+
+    B3:
+        UnresolvedCall();
+        if (x0 != 0) goto B2;
+
+    B4:
+        if (x8 == 0) goto B10;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
+
+    B6:
+        if (w8 == 0) goto B12;
+
+    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+
+    B8:
+        UnresolvedCall();
+
+    B9:
+        return Result();
+
+    B10:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+
+    B11:
+        UnresolvedCall();
+        if (w8 != 0) goto B7;
+
+    B12:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B8;
+        goto B9;
     }
 
 }

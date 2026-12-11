@@ -10,16 +10,31 @@ class ScreenLayerSerialCodeStampRallyPresenter
 
     public void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B23:
-        if (x0 == 0) goto B12;
-        ScreenLayerSerialCodeStampRallyModel.CancelTask(/* … */);
+    B26:
+        if (x21 == 0) goto B12;
+        if (x0 == 0) goto B29;
+        System.Threading.CancellationTokenSource.Cancel(/* … */);
+        if (x21 == 0) goto B22;
+
+    B29:
+        if ((w8 & (1UL << 0)) != 0) goto B31;
+        UnresolvedCall();
+
+    B31:
+        if (x0 == 0) goto B35;
+        CallIndirect(x9);
+        // cmp w0, #2
+        if (ArmCondition.NE) goto B35;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B22;
-        ScreenLayerSerialCodeStampRallyModel.Dispose(/* … */);
+        AssetManager.Dispose(/* … */);
+
+    B35:
         UnresolvedCall();
 
     B12:
@@ -54,13 +69,10 @@ class ScreenLayerSerialCodeStampRallyPresenter
 
     public UniTask ExecuteReceiveProcess()
     {
-        // Async MoveNext: 4804 bytes, 321 blocks, 129 conditional branches.
+        // Async MoveNext: 4876 bytes, 331 blocks, 137 conditional branches.
         // Async call: CP.LogUtility.WriteLog x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: DG.Tweening.ShortcutExtensions46.DOFade x1
-        // Async call: Sekai.ScreenLayerSerialCodeStampRallyModel.get_CancellationToken x6
-        // Async call: Sekai.ScreenLayerSerialCodeStampRallyModel.get_HasReceivedActionSet x1
-        // Async call: Sekai.ScreenLayerSerialCodeStampRallyModel.get_HasReceivedCostume3D x1
         // Async call: Sekai.ScreenLayerSerialCodeStampRallyPresenter.ShowInitializeErrorDialog x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.SerialCodeCampaignUtility.ShowActionSetReleaseDialog x1
@@ -70,7 +82,8 @@ class ScreenLayerSerialCodeStampRallyPresenter
         // Async call: System.Action..ctor x1
         // Async call: System.Delegate.Combine x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 4844 bytes total.
+        // Async call: System.Threading.CancellationTokenSource.get_Token x6
+        // Generated implementations: 3, 4940 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -112,11 +125,10 @@ class ScreenLayerSerialCodeStampRallyPresenter
 
     private UniTask PrepareSerialCodeThumbnailsAsync()
     {
-        // Async MoveNext: 1060 bytes, 77 blocks, 31 conditional branches.
-        // Async call: Sekai.ScreenLayerSerialCodeStampRallyModel.ExecuteReceiveAPI x1
+        // Async MoveNext: 1176 bytes, 79 blocks, 32 conditional branches.
         // Async call: Sekai.ScreenLayerSerialCodeStampRallyView.CreateSerialCodeThumbnails x1
         // Async call: Sekai.ScreenLayerSerialCodeStampRallyView.ShowReceivedEffect x1
-        // Generated implementations: 2, 1072 bytes total.
+        // Generated implementations: 2, 1188 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -130,10 +142,9 @@ class ScreenLayerSerialCodeStampRallyPresenter
 
     private UniTask PrepareTextureAsync()
     {
-        // Async MoveNext: 1008 bytes, 69 blocks, 28 conditional branches.
-        // Async call: Sekai.ScreenLayerSerialCodeStampRallyModel.DownloadAssetBundle x1
+        // Async MoveNext: 1124 bytes, 71 blocks, 29 conditional branches.
         // Async call: Sekai.ScreenLayerSerialCodeStampRallyView.SetTexture x1
-        // Generated implementations: 2, 1020 bytes total.
+        // Generated implementations: 2, 1136 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

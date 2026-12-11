@@ -170,7 +170,7 @@ class UserDeckModel
 
     public bool IsContainsCharacter(MasterCharacter2D masterCharacter2D)
     {
-        // Generated implementations: 1, 556 bytes total.
+        // Generated implementations: 1, 440 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

@@ -2422,7 +2422,7 @@ class StreamingLiveController
 
     protected override void PreExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B89;
+        if ((w8 & (1UL << 0)) != 0) goto B112;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2430,7 +2430,7 @@ class StreamingLiveController
         UnresolvedCall();
         UnresolvedCall();
 
-    B89:
+    B112:
         Core.Streaming.StreamingLiveController.StopMovieDriversForExit(/* … */);
         if (x8 == 0) goto B1;
         if (x0 == 0) goto B1;
@@ -2936,9 +2936,8 @@ class StreamingLiveController
     B22:
         if (w8 == 0) goto B83;
 
-    B87:
+    B137:
         Core.Rendering.RenderConfig.ApplySekaiRP(/* … */);
-        WaterEyePresetLoader.LoadPresetTable(/* … */);
         Core.Live.LiveAssetBundleUtility.Setup(/* … */);
         Core.Streaming.StreamingLiveController.SetupCamera(/* … */);
         _ = UnityEngine.Component.transform;
@@ -3006,23 +3005,23 @@ class StreamingLiveController
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B85;
+        if (x23 == 0) goto B85;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B85;
+        if (x23 == 0) goto B85;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B85;
+        if (x23 == 0) goto B85;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B85;
+        if (x23 == 0) goto B85;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B85;
+        if (x22 == 0) goto B85;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -3102,7 +3101,7 @@ class StreamingLiveController
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         // cmp w8, #1
-        if (ArmCondition.NE) goto B69;
+        if (ArmCondition.NE) goto B145;
         if (w8 != 0) goto B132;
         UnresolvedCall();
 
@@ -3119,13 +3118,15 @@ class StreamingLiveController
         UnresolvedCall();
 
     B66:
-        if (x19 == 0) goto B69;
+        if (x19 == 0) goto B145;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B69;
+        if (ArmCondition.LO) goto B145;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B84;
+        if (ArmCondition.NE) goto B145;
+        Core.Streaming.ScreenLayerStreamingLiveFrontView.SetVisibleActionButton(/* … */);
+        ScreenLayerVirtualLiveFrontView.SetActiveActionSelector(/* … */);
 
-    B69:
+    B145:
         return;
 
     B70:
@@ -3152,11 +3153,11 @@ class StreamingLiveController
 
     B108:
         CP.LogUtility.LogError(/* … */);
-        if (w8 != 0) goto B87;
+        if (w8 != 0) goto B137;
 
     B83:
         UnresolvedCall();
-        goto B87;
+        goto B137;
 
     B109:
         UnresolvedCall();
@@ -3170,11 +3171,6 @@ class StreamingLiveController
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B79;
         goto B80;
-
-    B84:
-        Core.Streaming.ScreenLayerStreamingLiveFrontView.SetVisibleActionButton(/* … */);
-        ScreenLayerVirtualLiveFrontView.SetActiveActionSelector(/* … */);
-        return;
 
     B85:
         UnresolvedCall();
@@ -4002,6 +3998,11 @@ class StreamingLiveController
         return Result();
     }
 
+    public bool get_IsExitStarted()
+    {
+        return Result();
+    }
+
     public bool get_IsPenlightTalking()
     {
         // cmp w8, #0
@@ -4217,6 +4218,11 @@ class StreamingLiveController
     }
 
     private void set_IsArchive(bool value)
+    {
+        return;
+    }
+
+    private void set_IsExitStarted(bool value)
     {
         return;
     }

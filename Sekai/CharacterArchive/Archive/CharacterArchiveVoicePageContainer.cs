@@ -8,6 +8,11 @@ class CharacterArchiveVoicePageContainer
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
+    public CardMemorialCategoryVoicePageView get_CardMemorialPageView()
+    {
+        return Result();
+    }
+
     public GachaCategoryVoicePageView get_GachaPageView()
     {
         return Result();

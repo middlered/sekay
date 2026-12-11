@@ -5,18 +5,18 @@ class MusicMyListSelectContent
 {
     public MusicMyListSelectContent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.BaseMusicSelectContent..ctor);
     }
 
     protected override Dictionary<int, MusicViewDataBase> CreateAllMusicViewDataBases()
@@ -56,22 +56,18 @@ class MusicMyListSelectContent
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B4;
         MasterDataManager.GetMasterMusicAllMap(/* … */);
-        if (x22 != 0) goto B16;
-        CallIndirect(x9);
+        _ = BaseMusicSelectContent._allMusicViewDataBases;
+        if (w9 != 0) goto B21;
         UnresolvedCall();
 
-    B16:
-        if (w8 != 0) goto B17;
-        UnresolvedCall();
-
-    B17:
+    B21:
         MusicUtility.CreateMyListCellDataList(/* … */);
         UnresolvedCall();
         TailCall(Sekai.MusicMyListSelectContent.FilteringPreviewListIfNeeded);
 
-    B18:
+    B4:
         UnresolvedCall();
     }
 
@@ -190,10 +186,8 @@ class MusicMyListSelectContent
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B30;
         MasterDataManager.GetMasterMusicAllMap(/* … */);
-        if (x23 == 0) goto B38;
+        _ = BaseMusicSelectContent._allMusicViewDataBases;
         if (x8 == 0) goto B26;
-
-    B8:
         if ((w8 & (1UL << 0)) == 0) goto B27;
 
     B9:
@@ -242,11 +236,6 @@ class MusicMyListSelectContent
     B25:
         return;
 
-    B38:
-        CallIndirect(x9);
-        UnresolvedCall();
-        if (x8 != 0) goto B8;
-
     B26:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B9;
@@ -266,10 +255,7 @@ class MusicMyListSelectContent
 
     protected override void UpdateSelectedDataDisplay(MusicItemData data)
     {
-        if (x8 == 0) goto B9;
-        CallIndirect(x9);
-
-    B9:
+        BaseMusicSelectContent.PlayBgm(/* … */);
         if (x8 == 0) goto B2;
         TailJumpIndirect(x3);
 

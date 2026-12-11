@@ -109,15 +109,15 @@ class NPCAvatarAIModel
     private void ForceInterruptNoneTalkFixtureAction(MasterMysekaiCharacterTalkNoTalkMysekaiFixtureAction actionData)
     {
         // Generated implementations: 1, 148 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B35:
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCAvatarAIModel.<>c__DisplayClass136_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B16;
         UnresolvedCall();
         if (x19 == 0) goto B31;
@@ -127,12 +127,23 @@ class NPCAvatarAIModel
         _ = Mysekai.NPCAvatarAITalkData.TargetFixture;
         if (x0 == 0) goto B31;
         if (x0 == 0) goto B16;
-        _ = Mysekai.NPCAvatarPresenter.LastActionFixture;
-        // cmp x21, x0
+        if (x8 == 0) goto B39;
+        if (x8 == 0) goto B39;
+        // cmp x21, x8
         if (ArmCondition.EQ) goto B31;
-        if (x0 == 0) goto B16;
+
+    B39:
+        if (x2 == 0) goto B42;
+        // cmp x8, #0
+        Mysekai.NPCAvatarPresenter.CanReachAssignedActionPoint(/* … */);
+        if (w0 != 0) goto B8;
+        goto B31;
+
+    B42:
         Mysekai.NPCAvatarPresenter.CanReachAssignedActionPoint(/* … */);
         if (w0 == 0) goto B31;
+
+    B8:
         if (x0 == 0) goto B16;
         Mysekai.NPCAvatarPresenter.GetActionPointPositionFromTalkData(/* … */);
         UnresolvedCall();
@@ -144,8 +155,8 @@ class NPCAvatarAIModel
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x24 == 0) goto B17;
         Mysekai.NPCHFSMController.ForceInterruptWithUpperState(/* … */);
-        if (x0 == 0) goto B16;
-        _ = Mysekai.NPCAvatarPresenter.ActionModel;
+        if (x8 == 0) goto B16;
+        if (x8 == 0) goto B31;
         if (x0 == 0) goto B31;
         TailCall(Sekai.Mysekai.NPCActionModel.SetSkipNextRest);
 
@@ -273,7 +284,7 @@ class NPCAvatarAIModel
 
     public void ForceUpdateAlreadyReadTalkFixtureTalk()
     {
-        // Generated implementations: 1, 124 bytes total.
+        // Generated implementations: 1, 128 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
@@ -451,7 +462,7 @@ class NPCAvatarAIModel
         if (x0 == 0) goto B57;
         MasterDataManager.GetMasterMysekaiCharacterTalk(/* … */);
         if (x0 == 0) goto B27;
-        Mysekai.NPCAvatarPresenter.GetAIModelForCreateTalk(/* … */);
+        if (x8 == 0) goto B57;
         Mysekai.NPCAvatarAITalkDataFactory.CreateGeneralTalkData(/* … */);
         if (x0 == 0) goto B36;
         if ((w8 & (1UL << 0)) != 0) goto B13;
@@ -478,11 +489,11 @@ class NPCAvatarAIModel
         UnresolvedCall();
 
     B24:
-        if (w8 != 0) goto B70;
+        if (w8 != 0) goto B80;
         UnresolvedCall();
 
-    B70:
-        goto B73;
+    B80:
+        goto B83;
 
     B27:
         UnresolvedCall();
@@ -523,12 +534,12 @@ class NPCAvatarAIModel
         UnresolvedCall();
 
     B41:
-        if (w8 != 0) goto B72;
+        if (w8 != 0) goto B82;
         UnresolvedCall();
 
-    B72:
+    B82:
 
-    B73:
+    B83:
         TailCall(CP.LogUtility.LogError);
 
     B45:
@@ -615,7 +626,7 @@ class NPCAvatarAIModel
         if (w0 == 0) goto B8;
         if (x20 == 0) goto B9;
         Mysekai.NPCAvatarAITalkDataFactory.CreateAITalkDataByTalkId(/* … */);
-        if (x0 != 0) goto B10;
+        if (x0 != 0) goto B16;
         goto B15;
 
     B8:
@@ -624,10 +635,10 @@ class NPCAvatarAIModel
     B9:
         if (x0 == 0) goto B15;
 
-    B10:
+    B16:
         Mysekai.NPCAvatarPresenter.GetActionPointPositionFromTalkData(/* … */);
-        if (x0 == 0) goto B15;
-        _ = Mysekai.NPCAvatarPresenter.ActionModel;
+        if (x25 == 0) goto B15;
+        if (x8 == 0) goto B13;
         if (x0 == 0) goto B13;
         Mysekai.NPCActionModel.SetPendingTalkData(/* … */);
 
@@ -729,7 +740,7 @@ class NPCAvatarAIModel
     B7:
         if (x20 == 0) goto B9;
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCLowerStateBase>(/* … */);
+        CallConstructor<Mysekai.PhotoShotLowerState>(/* … */);
         TailCall(Sekai.Mysekai.NPCHFSMController.ForceTransitionToLower);
 
     B9:
@@ -774,7 +785,7 @@ class NPCAvatarAIModel
     public bool ForceUpdateReadTalkFixtureTalk(MasterMysekaiCharacterTalk masterTalk)
     {
         // Generated implementations: 7, 592 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B47;
+        if ((w8 & (1UL << 0)) != 0) goto B76;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -799,15 +810,15 @@ class NPCAvatarAIModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B47:
+    B76:
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCAvatarAIModel.<>c__DisplayClass134_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B55;
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCAvatarAIModel.<>c__DisplayClass134_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B27;
         UnresolvedCall();
         if (x8 == 0) goto B27;
@@ -950,7 +961,7 @@ class NPCAvatarAIModel
     public void ForceUpdateSomeCharacterActionFixtureObjective(NPCAvatarAITalkData talkData)
     {
         // Generated implementations: 4, 300 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B102;
+        if ((w8 & (1UL << 0)) != 0) goto B114;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -976,9 +987,9 @@ class NPCAvatarAIModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B102:
+    B114:
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCAvatarAIModel.<>c__DisplayClass116_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B54;
         UnresolvedCall();
         UnresolvedCall();
@@ -1269,20 +1280,15 @@ class NPCAvatarAIModel
 
     B17:
         if (x8 == 0) goto B26;
-        if (x0 == 0) goto B10;
-        _ = Mysekai.NPCAvatarPresenter.CurrentStateType;
-        // cmp w0, #0x14
-        if (ArmCondition.EQ) goto B22;
-        if (x0 == 0) goto B10;
-        _ = Mysekai.NPCAvatarPresenter.CurrentStateType;
-        // cmp w0, #7
-        if (ArmCondition.NE) goto B24;
-
-    B22:
-        if (x0 == 0) goto B10;
+        if (x23 == 0) goto B10;
+        if (x8 == 0) goto B33;
+        if (x8 == 0) goto B33;
+        // cmp w8, #0x14
+        // ccmp w8, #7, #4, ne
+        if (ArmCondition.NE) goto B33;
         Mysekai.NPCAvatarPresenter.ChangeState(/* … */);
 
-    B24:
+    B33:
         UnresolvedCall();
         CallConstructor<Mysekai.NPCLowerStateBase>(/* … */);
         UnresolvedCall();
@@ -1317,7 +1323,7 @@ class NPCAvatarAIModel
 
     public void ForceUpdateYetReadTalkFixtureTalk()
     {
-        // Generated implementations: 2, 156 bytes total.
+        // Generated implementations: 2, 160 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         UnresolvedCall();
@@ -2005,19 +2011,17 @@ class NPCAvatarAIModel
 
     private bool ShouldNormalizeToIdleBeforeTutorialWait()
     {
-        if (x0 == 0) goto B5;
-        _ = Mysekai.NPCAvatarPresenter.CurrentStateType;
-        // cmp w0, #0x14
-        if (ArmCondition.NE) goto B3;
+        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B10;
+        if (x8 == 0) goto B10;
+        // cmp w8, #0x14
+        // ccmp w8, #7, #4, ne
         return Result();
 
-    B3:
-        if (x0 == 0) goto B5;
-        _ = Mysekai.NPCAvatarPresenter.CurrentStateType;
-        // cmp w0, #7
+    B10:
         return Result();
 
-    B5:
+    B11:
         UnresolvedCall();
     }
 
@@ -2093,7 +2097,7 @@ class NPCAvatarAIModel
 
     private void UpdateObjective(MysekaiUniqueID fixtureUID)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B62;
+        if ((w8 & (1UL << 0)) != 0) goto B65;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2115,9 +2119,9 @@ class NPCAvatarAIModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B62:
+    B65:
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCAvatarAIModel.<>c__DisplayClass101_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B42;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;

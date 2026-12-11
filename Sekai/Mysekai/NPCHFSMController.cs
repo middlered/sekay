@@ -254,7 +254,7 @@ class NPCHFSMController
         CallConstructor<Mysekai.RestLowerState>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B12;
-        Mysekai.NPCLowerStateBase.Enter(/* … */);
+        CallIndirect(x9);
         UnresolvedCall();
         System.String.Format(/* … */);
         return;
@@ -266,14 +266,14 @@ class NPCHFSMController
     private void ExitCurrentStates()
     {
         if (x0 == 0) goto B3;
-        Mysekai.NPCUpperStateBase.Exit(/* … */);
+        CallIndirect(x9);
 
     B2:
         UnresolvedCall();
 
     B3:
         if (x0 == 0) goto B6;
-        Mysekai.NPCLowerStateBase.Exit(/* … */);
+        CallIndirect(x9);
 
     B5:
         TailCall(Unresolved);
@@ -429,7 +429,7 @@ class NPCHFSMController
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x0 == 0) goto B12;
-        Mysekai.NPCUpperStateBase.Enter(/* … */);
+        CallIndirect(x9);
 
     B11:
         return;
@@ -472,7 +472,7 @@ class NPCHFSMController
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B8;
-        Mysekai.NPCLowerStateBase.Enter(/* … */);
+        CallIndirect(x9);
         return;
 
     B8:
@@ -758,7 +758,7 @@ class NPCHFSMController
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x0 == 0) goto B15;
-        Mysekai.NPCUpperStateBase.Enter(/* … */);
+        CallIndirect(x9);
         return;
 
     B15:
@@ -829,7 +829,7 @@ class NPCHFSMController
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x0 == 0) goto B27;
-        Mysekai.NPCUpperStateBase.Enter(/* … */);
+        CallIndirect(x9);
         return;
 
     B23:
@@ -1081,16 +1081,17 @@ class NPCHFSMController
 
     private void UpdateLowerPhase()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x0 == 0) goto B9;
-        Mysekai.NPCLowerStateBase.Update(/* … */);
-        if (x0 == 0) goto B9;
+    B12:
+        if (x21 == 0) goto B15;
+        _ = UnityEngine.Time.deltaTime;
+        CallIndirect(x9);
+        if (x0 == 0) goto B15;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B9;
+        if (ArmCondition.NE) goto B15;
         System.Object.GetType(/* … */);
         if (x0 == 0) goto B10;
         CallIndirect(x9);
@@ -1098,11 +1099,11 @@ class NPCHFSMController
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x0 == 0) goto B10;
-        Mysekai.NPCLowerStateBase.Exit(/* … */);
+        CallIndirect(x9);
         UnresolvedCall();
         Mysekai.NPCHFSMController.EnterRestOrDecideNext(/* … */);
 
-    B9:
+    B15:
         return;
 
     B10:
@@ -1111,24 +1112,25 @@ class NPCHFSMController
 
     private void UpdateRestPhase()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x0 == 0) goto B7;
-        Mysekai.NPCLowerStateBase.Update(/* … */);
-        if (x8 == 0) goto B7;
+    B10:
+        if (x21 == 0) goto B13;
+        _ = UnityEngine.Time.deltaTime;
+        CallIndirect(x9);
+        if (x8 == 0) goto B13;
         // cmp w9, #1
-        if (ArmCondition.NE) goto B7;
+        if (ArmCondition.NE) goto B13;
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x0 == 0) goto B8;
-        Mysekai.NPCLowerStateBase.Exit(/* … */);
+        CallIndirect(x9);
         UnresolvedCall();
         Mysekai.NPCHFSMController.DecideAndTransitionToNext(/* … */);
 
-    B7:
+    B13:
         return;
 
     B8:
@@ -1137,7 +1139,7 @@ class NPCHFSMController
 
     private void UpdateUpperPhase()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1147,12 +1149,13 @@ class NPCHFSMController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x0 == 0) goto B44;
-        Mysekai.NPCUpperStateBase.Update(/* … */);
-        if (x0 == 0) goto B44;
+    B49:
+        if (x20 == 0) goto B53;
+        _ = UnityEngine.Time.deltaTime;
+        CallIndirect(x9);
+        if (x0 == 0) goto B53;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B44;
+        if (ArmCondition.NE) goto B53;
         CallIndirect(x9);
         UnresolvedCall();
         if (x0 == 0) goto B45;
@@ -1197,7 +1200,7 @@ class NPCHFSMController
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x0 == 0) goto B45;
-        Mysekai.NPCUpperStateBase.Exit(/* … */);
+        CallIndirect(x9);
         UnresolvedCall();
         // cmp w8, #1
         if (ArmCondition.NE) goto B26;
@@ -1222,7 +1225,7 @@ class NPCHFSMController
 
     B31:
         Mysekai.NPCHFSMController.EnterRestOrDecideNext(/* … */);
-        goto B44;
+        goto B53;
 
     B32:
         if ((w8 & (1UL << 0)) != 0) goto B34;
@@ -1258,9 +1261,9 @@ class NPCHFSMController
         System.String.Concat(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B45;
-        Mysekai.NPCLowerStateBase.Enter(/* … */);
+        CallIndirect(x9);
 
-    B44:
+    B53:
         return;
 
     B45:

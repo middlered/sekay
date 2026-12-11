@@ -8,6 +8,29 @@ class RankMatchScoreDetailPlayerView
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
+    private CardMemorialMoviePlayerData CreateMoviePlayerData(int cardId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B7;
+        MasterDataManager.GetMasterCard(/* … */);
+        if (x0 == 0) goto B6;
+        UnresolvedCall();
+        CallConstructor<CardMemorialMovieDataCreator>(/* … */);
+        if (x20 == 0) goto B7;
+        TailCall(Sekai.CardMemorialMovieDataCreator.Create);
+
+    B6:
+        return Result();
+
+    B7:
+        UnresolvedCall();
+    }
+
     private int GetHonorMissionProgress(UserProfileHonor userProfileHonor, UserHonorMission[] userHonorMissions)
     {
         // Generated implementations: 1, 60 bytes total.
@@ -93,6 +116,45 @@ class RankMatchScoreDetailPlayerView
 
     B15:
         UnresolvedCall();
+    }
+
+    public UniTask PlayMemorialAnimationAsync(int cardId, bool shouldPlayMemorialAnimation, CancellationToken ct)
+    {
+        // Async MoveNext: 1272 bytes, 83 blocks, 34 conditional branches.
+        // Async call: Sekai.CardMemorialImageCoverMoviePlayer..ctor x1
+        // Async call: Sekai.CardMemorialImageCoverMoviePlayer.PlayAsync x1
+        // Async call: Sekai.CardMemorialImageCoverMoviePlayer.SetMoviePlayer x1
+        // Async call: Sekai.CriMoviePlayer.Deactivate x1
+        // Async call: Sekai.MultiLivePlayerCellCommonInfo.get_CardRawImage x1
+        // Async call: Sekai.RankMatchScoreDetailPlayerView.CreateMoviePlayerData x1
+        // Async call: UnityEngine.Object.op_Equality x2
+        // Generated implementations: 2, 1284 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public UniTask StopMemorialAnimationAsync()
+    {
+        // Async MoveNext: 984 bytes, 62 blocks, 26 conditional branches.
+        // Async call: Sekai.CardMemorialImageCoverMoviePlayer.StopAsync x1
+        // Generated implementations: 2, 996 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
     }
 
 }

@@ -5,10 +5,7 @@ class HighPriorityFixtureReactionLowerState
 {
     public HighPriorityFixtureReactionLowerState(NPCAvatarPresenter presenter, NPCAvatarModel model, NPCUpperStateResult arrivalContext, MasterMysekaiCharacterTalk talk, FixtureController targetFixture, Nullable<Vector3> actionPointPos)
     {
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<Mysekai.NPCLowerStateBase>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         return Result();
@@ -130,11 +127,11 @@ class HighPriorityFixtureReactionLowerState
         if (x20 == 0) goto B17;
         _ = Mysekai.NPCAvatarPresenter.ActionModel;
         if (x0 == 0) goto B8;
-        goto B9;
+        goto B18;
 
     B8:
 
-    B9:
+    B18:
         Mysekai.NPCMultiFixtureRecruitUtility.TryRecruitForPendingTalk(/* … */);
         if (x23 != 0) goto B13;
         if (x8 == 0) goto B12;

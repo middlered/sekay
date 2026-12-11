@@ -13,7 +13,7 @@ class ScreenLayerFriendInvite
         // Async MoveNext: 1856 bytes, 114 blocks, 40 conditional branches.
         // Async call: CP.GameObjectUtility.IsNull<object> x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
-        // Async call: Sekai.AssetBundleManager.CheckNeedsDownload x1
+        // Async call: Sekai.AssetBundleManager.CheckNeedsDownloadWithDependencies x1
         // Async call: Sekai.AssetBundleNames.GetFriendInvitationCampaignPath x1
         // Async call: Sekai.AssetBundleUtility.LoadOrDownloadAsync x1
         // Async call: Sekai.MasterDataManager.GetMasterFriendInvitationCampaignInSession x1

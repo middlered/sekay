@@ -11,16 +11,24 @@ class SearchOpponentState
 
     private void JoinRoom()
     {
-        // Generated implementations: 1, 264 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        // Generated implementations: 1, 288 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
 
-    B16:
+    B19:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B6;
-        TailCall(Sekai.RankLive.Matching.MatchingState.SafeRejoinRoom);
+        if (x19 == 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B22:
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        TailCall(Sekai.RankLive.Matching.MatchingState.LeaveRoom);
 
     B6:
         UnresolvedCall();
@@ -33,18 +41,7 @@ class SearchOpponentState
 
     public void OnDissolution()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B9;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B9:
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B11;
-        TailCall(Sekai.RankLive.Matching.MatchingState.SafeRejoinRoom);
-
-    B11:
-        UnresolvedCall();
+        TailCall(Sekai.RankLive.Matching.SearchOpponentState.JoinRoom);
     }
 
     public void OnEnter()
@@ -61,36 +58,28 @@ class SearchOpponentState
     B2:
         if (x0 == 0) goto B37;
         UnresolvedCall();
-        if (x0 == 0) goto B61;
+        if (x0 == 0) goto B70;
         _ = System.Threading.CancellationTokenSource.IsCancellationRequested;
-        if ((w0 & (1UL << 0)) != 0) goto B61;
+        if ((w0 & (1UL << 0)) != 0) goto B70;
         if (x0 == 0) goto B37;
         System.Threading.CancellationTokenSource.Cancel(/* … */);
         if (x0 == 0) goto B37;
         System.Threading.CancellationTokenSource.Dispose(/* … */);
 
-    B61:
+    B70:
         UnresolvedCall();
         CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
         UnresolvedCall();
-        if (x0 == 0) goto B37;
-        _ = RankLive.Matching.MatchingState.MatchingView;
+        if (x8 == 0) goto B37;
+        if (x8 == 0) goto B37;
         if (x0 == 0) goto B37;
         _ = System.Threading.CancellationTokenSource.Token;
-        if (x21 == 0) goto B37;
-        RankLive.Matching.MatchingView.ShowSearchView(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B66;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B66:
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
         if (x20 == 0) goto B37;
-        RankLive.Matching.MatchingState.SafeRejoinRoom(/* … */);
-        if (x0 == 0) goto B37;
-        _ = RankLive.Matching.MatchingState.MatchingView;
-        if (x0 == 0) goto B37;
+        RankLive.Matching.MatchingView.ShowSearchView(/* … */);
+        RankLive.Matching.SearchOpponentState.JoinRoom(/* … */);
+        if (x8 == 0) goto B37;
+        if (x8 == 0) goto B37;
+        if (x8 == 0) goto B37;
         if (x8 == 0) goto B37;
         if (x8 == 0) goto B37;
         UnresolvedCall();
@@ -142,31 +131,31 @@ class SearchOpponentState
 
     public void OnExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
 
-    B33:
-        if (x0 == 0) goto B18;
-        _ = RankLive.Matching.MatchingState.MatchingView;
-        if (x0 == 0) goto B18;
+    B39:
+        if (x8 == 0) goto B18;
+        if (x8 == 0) goto B18;
+        if (x8 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B18;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
-        if (x0 == 0) goto B35;
+        if (x0 == 0) goto B42;
         _ = System.Threading.CancellationTokenSource.IsCancellationRequested;
-        if ((w0 & (1UL << 0)) != 0) goto B35;
+        if ((w0 & (1UL << 0)) != 0) goto B42;
         if (x0 == 0) goto B18;
         System.Threading.CancellationTokenSource.Cancel(/* … */);
         if (x0 == 0) goto B18;
         System.Threading.CancellationTokenSource.Dispose(/* … */);
 
-    B35:
+    B42:
         UnresolvedCall();
         CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
         UnresolvedCall();
-        if (x0 == 0) goto B18;
-        _ = RankLive.Matching.MatchingState.MatchingView;
+        if (x8 == 0) goto B18;
+        if (x8 == 0) goto B18;
         if (x0 == 0) goto B18;
         _ = System.Threading.CancellationTokenSource.Token;
         if (x19 == 0) goto B18;
@@ -178,8 +167,8 @@ class SearchOpponentState
 
     public void OnUpdate()
     {
-        if (x0 == 0) goto B5;
-        _ = RankLive.Matching.MatchingState.MatchingView;
+        if (x8 == 0) goto B5;
+        if (x8 == 0) goto B5;
         _ = UnityEngine.Time.deltaTime;
         if (x19 == 0) goto B5;
         if (x0 == 0) goto B5;

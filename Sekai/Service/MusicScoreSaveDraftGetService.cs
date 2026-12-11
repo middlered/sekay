@@ -5,12 +5,12 @@ class MusicScoreSaveDraftGetService
 {
     public MusicScoreSaveDraftGetService()
     {
-        TailCall(System.Object..ctor);
+        TailCall(Sekai.Service.ServiceBase..ctor);
     }
 
     public UniTask<UserCustomMusicScoreDraftListResponse> ExecuteAsync()
     {
-        // Async MoveNext: 1500 bytes, 76 blocks, 26 conditional branches.
+        // Async MoveNext: 1504 bytes, 76 blocks, 26 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -22,7 +22,7 @@ class MusicScoreSaveDraftGetService
         // Async call: Sekai.UserInformationModel.get_UserId x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1612 bytes total.
+        // Generated implementations: 3, 1616 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

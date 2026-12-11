@@ -3,9 +3,14 @@ namespace Sekai.Result;
 
 class UIPartsMusicInfo.ViewData
 {
-    public ViewData(int musicId, ScoreRank rank, MusicDifficulty difficulty, bool usedCustomMusicScore = false, Nullable<int> overridePlayLevel)
+    public ViewData(int musicId, ScoreRank rank, MusicDifficulty difficulty, bool usedCustomMusicScore = false, Nullable<int> overridePlayLevel, bool isPlus = false)
     {
         CallConstructor<System.Object>(/* … */);
+        return Result();
+    }
+
+    public bool get_IsPlus()
+    {
         return Result();
     }
 

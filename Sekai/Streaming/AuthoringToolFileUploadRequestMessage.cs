@@ -5,7 +5,7 @@ class AuthoringToolFileUploadRequestMessage
 {
     public AuthoringToolFileUploadRequestMessage()
     {
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Streaming.AuthoringToolMessageBase>(/* … */);
         return Result();
     }
 

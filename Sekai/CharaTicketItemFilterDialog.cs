@@ -5,7 +5,7 @@ class CharaTicketItemFilterDialog
 {
     public CharaTicketItemFilterDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.Common2ButtonDialog..ctor);
     }
 
     private void InitializeFilteringToggleGroup()
@@ -132,7 +132,7 @@ class CharaTicketItemFilterDialog
     private void SetupFilterCostume(CardList.FilterCostumeType[] filterCostumes)
     {
         // Generated implementations: 2, 20 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -140,9 +140,9 @@ class CharaTicketItemFilterDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharaTicketItemFilterDialog.<>c__DisplayClass11_0>(/* … */);
         if (x21 == 0) goto B14;
         if (x8 == 0) goto B14;
         goto B7;

@@ -11,13 +11,13 @@ class GetUserVirtualLiveChannelAPI
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B8:
+    B9:
         CallConstructor<APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<UserVirtualLiveChannelRequest>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B6;
         return Result();

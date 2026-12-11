@@ -85,6 +85,8 @@ class ReceiveFriendInviteListItem
         if (x1 == 0) goto B7;
         if (x0 == 0) goto B15;
         CallIndirect(x9);
+        if (x0 == 0) goto B15;
+        UIPartsCardThumbnail.SetMemorialEffect(/* … */);
 
     B7:
         if (x0 == 0) goto B15;

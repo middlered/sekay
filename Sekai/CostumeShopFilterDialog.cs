@@ -5,7 +5,7 @@ class CostumeShopFilterDialog
 {
     public CostumeShopFilterDialog()
     {
-        TailCall(Sekai.Common2ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     public void Initialize(int currentIndex, Action<int> onClickOK)

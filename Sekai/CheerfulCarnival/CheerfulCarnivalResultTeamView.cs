@@ -123,12 +123,12 @@ class CheerfulCarnivalResultTeamView
 
     B35:
         if (x8 == 0) goto B26;
-        if (w9 != 0) goto B53;
+        if (w9 != 0) goto B56;
 
     B37:
         UnresolvedCall();
 
-    B53:
+    B56:
         CheerfulCarnival.CheerfulCarnivalResultTeamView.LoadCardImage(/* … */);
         UnresolvedCall();
     }

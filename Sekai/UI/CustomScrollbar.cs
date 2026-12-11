@@ -23,17 +23,17 @@ class CustomScrollbar
     {
         if ((w8 & (1UL << 0)) == 0) goto B3;
         UnityEngine.UI.Selectable.Awake(/* … */);
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B10;
 
-    B7:
+    B9:
         TailCall(Sekai.UI.CustomSelectableDefine.SetDefalutValue);
 
     B3:
         UnresolvedCall();
         UnityEngine.UI.Selectable.Awake(/* … */);
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B9;
 
-    B8:
+    B10:
         UnresolvedCall();
         TailCall(Sekai.UI.CustomSelectableDefine.SetDefalutValue);
     }

@@ -37,13 +37,12 @@ class VirtualLiveTutorialView
 
     private UniTask PlayPages(CancellationToken token, int startIndex = 0)
     {
-        // Async MoveNext: 1272 bytes, 79 blocks, 30 conditional branches.
+        // Async MoveNext: 1404 bytes, 81 blocks, 31 conditional branches.
         // Async call: DG.Tweening.ShortcutExtensions46.DOFade x2
         // Async call: DG.Tweening.TweenCallback..ctor x1
         // Async call: DG.Tweening.TweenSettingsExtensions.OnComplete<object> x1
-        // Async call: Sekai.Core.VirtualLive.Tutorial.VirtualLiveTutorialPageView.PlayPage x1
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x1
-        // Generated implementations: 3, 1316 bytes total.
+        // Generated implementations: 3, 1448 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -91,7 +90,9 @@ class VirtualLiveTutorialView
 
     B6:
         if (x0 == 0) goto B10;
-        Core.VirtualLive.Tutorial.VirtualLiveTutorialPageView.Setup(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B10;
+        UnityEngine.GameObject.SetActive(/* … */);
         // cmp w20, w8
         if (ArmCondition.LT) goto B6;
 

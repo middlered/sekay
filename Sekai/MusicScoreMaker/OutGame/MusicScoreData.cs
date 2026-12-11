@@ -3,12 +3,12 @@ namespace Sekai.MusicScoreMaker.OutGame;
 
 class MusicScoreData
 {
-    public MusicScoreData(string id, long authorId, string authorName, int musicId, int playLevel, MusicDifficulty difficulty, string title, string musicScorePath, float previewStartTimeSec, string description, int[] tagIdArray, int reviewCount, int playCount, float fullComboRate, bool isBookmarked, bool isReviewed, bool isReviewAllowed, MusicClearStatus clearStatus, string baseMusicScoreId, bool isDerivativeAllowed, long publishedAt, bool isOfficial)
+    public MusicScoreData(string id, long authorId, string authorName, int musicId, int playLevel, MusicDifficulty difficulty, string title, string musicScorePath, float previewStartTimeSec, string description, int[] tagIdArray, int reviewCount, int playCount, float fullComboRate, bool isBookmarked, bool isReviewed, bool isReviewAllowed, MusicClearStatus clearStatus, string baseMusicScoreId, bool isDerivativeAllowed, long publishedAt, bool isOfficial, bool isPlus = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -104,6 +104,11 @@ class MusicScoreData
     }
 
     public bool get_IsOfficial()
+    {
+        return Result();
+    }
+
+    public bool get_IsPlus()
     {
         return Result();
     }

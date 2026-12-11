@@ -73,6 +73,12 @@ class ApplicationLocalSettings
         if (x8 == 0) goto B39;
         ApplicationLocalSettings.CreateCardSortFilterSettingData(/* … */);
         UnresolvedCall();
+        if (x8 == 0) goto B39;
+        ApplicationLocalSettings.CreateCardSortFilterSettingData(/* … */);
+        UnresolvedCall();
+        ApplicationLocalSettings.CreateCardSortFilterSettingData(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B39;
         ApplicationLocalSettings.SetupCharacterCostumeFilterSettingData(/* … */);
         UnresolvedCall();
         ApplicationLocalSettings.SetupMysekaiFixtureShopFilterSettingData(/* … */);
@@ -124,9 +130,9 @@ class ApplicationLocalSettings
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B36;
-        if ((w8 & (1UL << 0)) == 0) goto B74;
+        if ((w8 & (1UL << 0)) == 0) goto B83;
 
-    B67:
+    B80:
         if (w8 == 0) goto B38;
 
     B26:
@@ -141,12 +147,12 @@ class ApplicationLocalSettings
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x8 != 0) goto B68;
+        if (x8 != 0) goto B81;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B68:
+    B81:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -187,11 +193,11 @@ class ApplicationLocalSettings
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B73;
+        if ((w8 & (1UL << 0)) != 0) goto B82;
         UnresolvedCall();
         UnresolvedCall();
 
-    B73:
+    B82:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -218,6 +224,9 @@ class ApplicationLocalSettings
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
         return Result();
 
     B33:
@@ -234,9 +243,9 @@ class ApplicationLocalSettings
 
     B36:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B67;
+        if ((w8 & (1UL << 0)) != 0) goto B80;
 
-    B74:
+    B83:
         UnresolvedCall();
         if (w8 != 0) goto B26;
 
@@ -487,31 +496,37 @@ class ApplicationLocalSettings
         if ((w8 & (1UL << 0)) == 0) goto B150;
         if (x8 == 0) goto B30;
 
-    B2:
+    B1:
         if (x8 == 0) goto B31;
 
-    B3:
+    B2:
         if (x8 == 0) goto B32;
 
-    B4:
+    B3:
         if (x8 == 0) goto B33;
 
-    B5:
+    B4:
         if (x8 == 0) goto B35;
 
-    B6:
+    B5:
         if (x8 == 0) goto B37;
 
-    B7:
+    B6:
         if (x8 == 0) goto B39;
+
+    B7:
+        if (x8 == 0) goto B176;
 
     B8:
         if (x8 == 0) goto B41;
 
     B111:
-        if (x8 == 0) goto B114;
+        if (x8 == 0) goto B178;
 
     B9:
+        if (x8 == 0) goto B114;
+
+    B174:
         if (x8 == 0) goto B115;
 
     B10:
@@ -527,9 +542,9 @@ class ApplicationLocalSettings
         if (x8 == 0) goto B55;
 
     B14:
-        if (x8 == 0) goto B56;
+        if (x8 == 0) goto B180;
 
-    B15:
+    B175:
         if (x8 == 0) goto B57;
 
     B16:
@@ -598,42 +613,48 @@ class ApplicationLocalSettings
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 != 0) goto B2;
+        if (x8 != 0) goto B1;
 
     B30:
         ApplicationLocalSettings.CreateCardSortFilterSettingData(/* … */);
         UnresolvedCall();
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B2;
 
     B31:
         ApplicationLocalSettings.CreateCardSortFilterSettingData(/* … */);
         UnresolvedCall();
-        if (x8 != 0) goto B4;
+        if (x8 != 0) goto B3;
 
     B32:
         ApplicationLocalSettings.SetupSupportDeckEditSortFilterSettingData(/* … */);
         UnresolvedCall();
-        if (x8 != 0) goto B5;
+        if (x8 != 0) goto B4;
 
     B33:
         ApplicationLocalSettings.CreateCardSortFilterSettingData(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B110;
-        if (x8 != 0) goto B6;
+        if (x8 != 0) goto B5;
 
     B35:
         ApplicationLocalSettings.CreateCardSortFilterSettingData(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B110;
-        if (x8 != 0) goto B7;
+        if (x8 != 0) goto B6;
 
     B37:
         ApplicationLocalSettings.CreateCardSortFilterSettingData(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B110;
-        if (x8 != 0) goto B8;
+        if (x8 != 0) goto B7;
 
     B39:
+        ApplicationLocalSettings.CreateCardSortFilterSettingData(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B110;
+        if (x8 != 0) goto B8;
+
+    B176:
         ApplicationLocalSettings.CreateCardSortFilterSettingData(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B110;
@@ -643,6 +664,12 @@ class ApplicationLocalSettings
         ApplicationLocalSettings.CreateCardSortFilterSettingData(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B9;
+
+    B178:
+        ApplicationLocalSettings.CreateCardSortFilterSettingData(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B110;
+        if (x8 != 0) goto B174;
 
     B114:
         ApplicationLocalSettings.SetupCharacterCostumeFilterSettingData(/* … */);
@@ -690,9 +717,9 @@ class ApplicationLocalSettings
     B55:
         ApplicationLocalSettings.SetupMusicSelectSortFilterSettingData(/* … */);
         UnresolvedCall();
-        if (x8 != 0) goto B15;
+        if (x8 != 0) goto B175;
 
-    B56:
+    B180:
         ApplicationLocalSettings.SetupMusicSelectSortFilterSettingData(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B16;
@@ -800,10 +827,10 @@ class ApplicationLocalSettings
         if (x8 == 0) goto B143;
 
     B82:
-        if (x8 == 0) goto B164;
+        if (x8 == 0) goto B181;
 
     B155:
-        if (x20 != 0) goto B83;
+        if (x20 != 0) goto B182;
         goto B165;
 
     B91:
@@ -862,11 +889,11 @@ class ApplicationLocalSettings
         UnresolvedCall();
         if (x8 != 0) goto B155;
 
-    B164:
+    B181:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x20 != 0) goto B83;
+        if (x20 != 0) goto B182;
 
     B165:
         UnresolvedCall();
@@ -882,27 +909,30 @@ class ApplicationLocalSettings
         UnresolvedCall();
         if (x20 == 0) goto B110;
 
-    B83:
+    B182:
         if (x8 == 0) goto B130;
         if (x8 == 0) goto B146;
 
-    B85:
+    B84:
         if (x8 == 0) goto B104;
 
-    B86:
+    B85:
         if (x8 == 0) goto B133;
 
-    B87:
+    B86:
         if (x8 == 0) goto B106;
 
-    B88:
+    B87:
         if (x8 == 0) goto B170;
 
-    B89:
+    B88:
         if (x8 == 0) goto B108;
 
-    B140:
+    B89:
         if (x8 == 0) goto B171;
+
+    B140:
+        if (x8 == 0) goto B183;
 
     B168:
         if (x8 == 0) goto B172;
@@ -914,45 +944,51 @@ class ApplicationLocalSettings
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x8 != 0) goto B85;
+        if (x8 != 0) goto B84;
 
     B146:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x8 != 0) goto B86;
+        if (x8 != 0) goto B85;
 
     B104:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x8 != 0) goto B87;
+        if (x8 != 0) goto B86;
 
     B133:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x8 != 0) goto B88;
+        if (x8 != 0) goto B87;
 
     B106:
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiPlayerRankUpData>(/* … */);
         UnresolvedCall();
-        if (x8 != 0) goto B89;
+        if (x8 != 0) goto B88;
 
     B170:
         UnresolvedCall();
         CallConstructor<CollectionGachaSortFilterSettingData>(/* … */);
         UnresolvedCall();
-        if (x8 != 0) goto B140;
+        if (x8 != 0) goto B89;
 
     B108:
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData>(/* … */);
         UnresolvedCall();
-        if (x8 != 0) goto B168;
+        if (x8 != 0) goto B140;
 
     B171:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (x8 != 0) goto B168;
+
+    B183:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -1383,6 +1419,11 @@ class ApplicationLocalSettings
         return Result();
     }
 
+    public SortFilterSettingData get_CardMemorialSortFilterConfig()
+    {
+        return Result();
+    }
+
     public SortFilterSettingData get_CardPracticeSortFilterConfig()
     {
         return Result();
@@ -1409,6 +1450,11 @@ class ApplicationLocalSettings
     }
 
     public Dictionary<int, CharaTicketItemFilterDialog.SettingData> get_CharaTicketItemFilterConfig()
+    {
+        return Result();
+    }
+
+    public int get_CharacterArchivesCardMemorialPlayMode()
     {
         return Result();
     }
@@ -1503,6 +1549,21 @@ class ApplicationLocalSettings
         return Result();
     }
 
+    public int get_HomeMemberIllustLastDisplaySlotNo()
+    {
+        return Result();
+    }
+
+    public List<int> get_HomeMemberIllustNewMemorialIllustKeys()
+    {
+        return Result();
+    }
+
+    public SortFilterSettingData get_HomeMemberIllustSortFilterConfig()
+    {
+        return Result();
+    }
+
     public bool get_IsAdditionalVoice()
     {
         return Result();
@@ -1529,6 +1590,11 @@ class ApplicationLocalSettings
     }
 
     public bool get_IsHideCheerfulCarnivalAnnounce()
+    {
+        return Result();
+    }
+
+    public bool get_IsHomeMemberIllustDefaultDisplay()
     {
         return Result();
     }
@@ -1684,6 +1750,40 @@ class ApplicationLocalSettings
 
     public bool get_NotifyLiveBonusMax()
     {
+        return Result();
+    }
+
+    public bool get_PlayOtherUserMemorialAnimation()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
+        if ((w9 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B10;
+        goto B11;
+
+    B8:
+        return Result();
+
+    B9:
+        if ((w9 & (1UL << 0)) != 0) goto B11;
+
+    B10:
+        UnresolvedCall();
+
+    B11:
+        UnresolvedCall();
+        UnresolvedCall();
         return Result();
     }
 
@@ -2347,6 +2447,11 @@ class ApplicationLocalSettings
         TailCall(Unresolved);
     }
 
+    public void set_CardMemorialSortFilterConfig(SortFilterSettingData value)
+    {
+        TailCall(Unresolved);
+    }
+
     public void set_CardPracticeSortFilterConfig(SortFilterSettingData value)
     {
         TailCall(Unresolved);
@@ -2375,6 +2480,11 @@ class ApplicationLocalSettings
     public void set_CharaTicketItemFilterConfig(Dictionary<int, CharaTicketItemFilterDialog.SettingData> value)
     {
         TailCall(Unresolved);
+    }
+
+    public void set_CharacterArchivesCardMemorialPlayMode(int value)
+    {
+        return;
     }
 
     public void set_CharacterArchivesGachaPlayMode(int value)
@@ -2457,6 +2567,21 @@ class ApplicationLocalSettings
         return;
     }
 
+    public void set_HomeMemberIllustLastDisplaySlotNo(int value)
+    {
+        return;
+    }
+
+    public void set_HomeMemberIllustNewMemorialIllustKeys(List<int> value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_HomeMemberIllustSortFilterConfig(SortFilterSettingData value)
+    {
+        TailCall(Unresolved);
+    }
+
     public void set_IsAdditionalVoice(bool value)
     {
         return;
@@ -2483,6 +2608,11 @@ class ApplicationLocalSettings
     }
 
     public void set_IsHideCheerfulCarnivalAnnounce(bool value)
+    {
+        return;
+    }
+
+    public void set_IsHomeMemberIllustDefaultDisplay(bool value)
     {
         return;
     }
@@ -2624,6 +2754,16 @@ class ApplicationLocalSettings
 
     public void set_NotifyLiveBonusMax(bool value)
     {
+        return;
+    }
+
+    public void set_PlayOtherUserMemorialAnimation(bool value)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         return;
     }
 

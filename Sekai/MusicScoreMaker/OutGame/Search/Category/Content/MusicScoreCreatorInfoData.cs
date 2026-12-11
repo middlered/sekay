@@ -11,15 +11,24 @@ class MusicScoreCreatorInfoData
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B16;
         UnresolvedCall();
-        if (x23 == 0) goto B5;
+        if (x24 == 0) goto B5;
         UnresolvedCall();
         CallConstructor<CardThumbnailViewDataBase>(/* … */);
         UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B16;
+        if (x8 == 0) goto B16;
+        // cmp x8, x23
+        if (ArmCondition.EQ) goto B5;
+        CardMemorialUtility.CanShowOtherUserMemorialEffect(/* … */);
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
     B5:
         if (x8 == 0) goto B17;
@@ -92,6 +101,11 @@ class MusicScoreCreatorInfoData
     }
 
     public HonorInfo[] get_HonorInfos()
+    {
+        return Result();
+    }
+
+    public Nullable<bool> get_IsOtherUserMemorialAnimationEnabled()
     {
         return Result();
     }

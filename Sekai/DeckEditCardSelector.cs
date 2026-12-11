@@ -79,6 +79,36 @@ class DeckEditCardSelector
         return;
     }
 
+    private bool IsShowingCardSelectDialog()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return Result();
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (x8 == 0) goto B8;
+        // cmp w8, #3
+        return Result();
+
+    B8:
+        UnresolvedCall();
+    }
+
     private void OnCloseSelectDialog()
     {
         if ((w8 & (1UL << 0)) != 0) goto B5;
@@ -99,9 +129,30 @@ class DeckEditCardSelector
 
     private void OnUpdateUserCard()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B116;
+        if ((w8 & (1UL << 0)) == 0) goto B117;
+
+    B113:
+        if (w8 == 0) goto B118;
+
+    B114:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B2;
+        goto B61;
+
+    B116:
         UnresolvedCall();
         UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B113;
+
+    B117:
+        UnresolvedCall();
+        if (w8 != 0) goto B114;
+
+    B118:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B61;
 
     B2:
         if (x8 == 0) goto B68;
@@ -234,88 +285,88 @@ class DeckEditCardSelector
 
     B62:
         UnresolvedCall();
-        goto B110;
+        goto B121;
 
     B63:
         UnresolvedCall();
-        goto B110;
+        goto B121;
 
     B64:
         UnresolvedCall();
-        goto B110;
+        goto B121;
 
     B65:
         UnresolvedCall();
-        goto B110;
+        goto B121;
 
     B66:
         UnresolvedCall();
-        goto B110;
+        goto B121;
 
     B67:
         UnresolvedCall();
-        goto B110;
+        goto B121;
 
     B68:
         UnresolvedCall();
 
     B69:
         UnresolvedCall();
-        goto B110;
+        goto B121;
 
     B70:
         UnresolvedCall();
-        goto B110;
+        goto B121;
 
     B71:
         UnresolvedCall();
-        goto B110;
+        goto B121;
 
     B72:
         UnresolvedCall();
-        goto B110;
+        goto B121;
 
     B73:
         UnresolvedCall();
-        goto B110;
+        goto B121;
 
     B74:
         UnresolvedCall();
-        goto B110;
+        goto B121;
 
     B75:
         UnresolvedCall();
-        goto B110;
+        goto B121;
 
     B76:
         UnresolvedCall();
-        goto B110;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
-        goto B107;
+        goto B121;
+        goto B119;
+        goto B119;
+        goto B119;
+        goto B119;
+        goto B119;
+        goto B119;
+        goto B119;
+        goto B119;
+        goto B119;
+        goto B119;
+        goto B119;
+        goto B119;
+        goto B119;
+        goto B119;
+        goto B119;
+        goto B119;
+        goto B119;
+        goto B119;
+        goto B119;
+        goto B119;
+        goto B119;
+        goto B119;
 
-    B107:
+    B119:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B109;
+        if (ArmCondition.NE) goto B122;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -328,15 +379,14 @@ class DeckEditCardSelector
     B103:
         TailCall(CP.LogUtility.LogException);
 
-    B109:
-        UnresolvedCall();
-
     B104:
         UnresolvedCall();
         UnresolvedCall();
 
-    B110:
+    B121:
         UnresolvedCall();
+
+    B122:
         UnresolvedCall();
         UnresolvedCall();
     }
@@ -378,6 +428,47 @@ class DeckEditCardSelector
         TailCall(Sekai.DeckEditCardSelectDialog.SetupContinue);
 
     B12:
+        UnresolvedCall();
+    }
+
+    public void RefreshMemorializationIcons()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B9;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B9;
+
+    B6:
+        if (x0 == 0) goto B10;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B9;
+        TailCall(Sekai.DeckEditCardSelectDialog.RefreshMemorializationIcons);
+
+    B9:
+        return;
+
+    B10:
+        UnresolvedCall();
+    }
+
+    public void SetMemorializationPublishBaseTime(long baseTime)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.DeckEditCardSelectDialog.SetMemorializationPublishBaseTime);
+
+    B2:
         UnresolvedCall();
     }
 

@@ -439,55 +439,85 @@ class UIPartsHonorImage
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-
-    B2:
-        if (x0 == 0) goto B74;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B74;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x23 == 0) goto B74;
-        System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B26;
-        if (x0 == 0) goto B74;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B74;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B74;
-        if (x20 == 0) goto B36;
-        Honor.UIPartsHonorImageViewModel.GetHonorRarity(/* … */);
-        if (w9 != 0) goto B69;
         UnresolvedCall();
 
-    B69:
+    B2:
+        if (x0 == 0) goto B89;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B89;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x23 == 0) goto B89;
+        System.String.op_Equality(/* … */);
+        if (w0 == 0) goto B26;
+        if (x0 == 0) goto B89;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B89;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B89;
+        if (x20 == 0) goto B36;
+        Honor.UIPartsHonorImageViewModel.GetHonorRarity(/* … */);
+        if (w9 != 0) goto B77;
+        UnresolvedCall();
+
+    B77:
         HonorUtility.GetUniqueLevelTextureName(/* … */);
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 == 0) goto B74;
-        UIPartsUniqueHonorLevel.SetTexture(/* … */);
-        if (x0 == 0) goto B74;
-        UIPartsUniqueHonorLevel.SetValue(/* … */);
-        if (x0 == 0) goto B74;
+        if (x21 == 0) goto B89;
+        if (x22 == 0) goto B89;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B84;
+
+    B81:
+        if (x0 == 0) goto B89;
+        UnityEngine.UI.RawImage.set_texture(/* … */);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B81;
+        if (x21 == 0) goto B89;
+
+    B84:
+        if (x8 == 0) goto B89;
+
+    B86:
+        // cmp x20, x9
+        if (ArmCondition.GE) goto B91;
+        if (x0 == 0) goto B89;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B74;
-        TailCall(UnityEngine.GameObject.SetActive);
+        if (x0 == 0) goto B89;
+        // cmp x20, x22
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x8 != 0) goto B86;
+
+    B89:
+        UnresolvedCall();
 
     B26:
         _ = MasterHonor.ExistsLevels;
         if ((w0 & (1UL << 0)) == 0) goto B29;
         if (x24 == 0) goto B45;
         System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B29;
+        System.String.op_Equality(/* … */);
         if (w0 == 0) goto B45;
 
     B29:
-        if (x0 == 0) goto B74;
+        if (x0 == 0) goto B89;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B74;
+        if (x0 == 0) goto B89;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B74;
-        goto B55;
+        if (x0 == 0) goto B89;
+
+    B55:
+        TailCall(Sekai.Honor.UIPartsLiveMasterHonorLevel.SetActive);
+
+    B91:
+        if (x0 == 0) goto B89;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B89;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B36:
-        if (x8 == 0) goto B74;
+        if (x8 == 0) goto B89;
         System.String.Concat(/* … */);
         if (x8 == 0) goto B60;
         if ((w8 & (1UL << 0)) == 0) goto B61;
@@ -502,42 +532,32 @@ class UIPartsHonorImage
         UnresolvedCall();
 
     B42:
-        if (w8 != 0) goto B73;
+        if (w8 != 0) goto B94;
         UnresolvedCall();
 
-    B73:
+    B94:
         TailCall(CP.LogUtility.LogError);
 
     B45:
         MasterHonor.IsLiveMasterHonor(/* … */);
         if (w8 == 0) goto B56;
-        if (x0 == 0) goto B74;
+        if (x0 == 0) goto B89;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B74;
+        if (x0 == 0) goto B89;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x22 == 0) goto B74;
+        if (x22 == 0) goto B89;
         CallIndirect(x9);
         if (w0 == 0) goto B52;
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 == 0) goto B74;
+        if (x0 == 0) goto B89;
         Honor.UIPartsLiveMasterHonorLevel.SetScrollTexture(/* … */);
 
     B52:
-        if (x0 == 0) goto B74;
+        if (x0 == 0) goto B89;
         Honor.UIPartsLiveMasterHonorLevel.Setup(/* … */);
-        if (x0 == 0) goto B74;
-
-    B55:
-        TailCall(Sekai.Honor.UIPartsLiveMasterHonorLevel.SetActive);
-
-    B56:
-        if (x0 == 0) goto B74;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B74;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B74;
-        TailCall(Sekai.UIPartsHonorLevel.SetValue);
+        if (x0 == 0) goto B89;
+        goto B55;
 
     B60:
         UnresolvedCall();
@@ -552,8 +572,13 @@ class UIPartsHonorImage
         if ((w8 & (1UL << 0)) == 0) goto B41;
         goto B42;
 
-    B74:
-        UnresolvedCall();
+    B56:
+        if (x0 == 0) goto B89;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B89;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B89;
+        TailCall(Sekai.UIPartsHonorLevel.SetValue);
     }
 
     public bool get_Enabled()

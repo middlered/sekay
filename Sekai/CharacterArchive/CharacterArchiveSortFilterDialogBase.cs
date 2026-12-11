@@ -69,14 +69,14 @@ class CharacterArchiveSortFilterDialogBase
 
     public void Setup(CharacterArchiveSortFilterData setting, int ownerCharacterId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B30:
+    B31:
         UnresolvedCall();
-        CallConstructor<CharacterArchive.CharacterArchiveSortFilterData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B28;
         if (x1 != 0) goto B10;
         if (x8 == 0) goto B20;

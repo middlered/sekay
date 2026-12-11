@@ -806,6 +806,16 @@ class ScreenLayerOtherProfileBase
         UnresolvedCall();
     }
 
+    protected override void OnFinishStartAnimation()
+    {
+        ScreenLayer.OnFinishStartAnimation(/* … */);
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.UserProfileView.PlayMemorialAnimation);
+
+    B2:
+        UnresolvedCall();
+    }
+
     private void OnFinishUserProfileAPI(APICore<EmptyRequest, GetAnotherProfileResponse> apiCore)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -996,40 +1006,41 @@ class ScreenLayerOtherProfileBase
 
     public override void OnWillExit()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        return;
+    }
+
+    private UniTask OnWillExitAsync()
+    {
+        // Async MoveNext: 1888 bytes, 114 blocks, 44 conditional branches.
+        // Async call: CP.LogUtility.LogError x2
+        // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAny x1
+        // Async call: Sekai.ScreenLayer.ScreenWillExitDone x1
+        // Async call: Sekai.ScreenManager.IsActiveScreen x1
+        // Async call: Sekai.ScreenManager.RemoveScreen x1
+        // Async call: Sekai.ScreenManager.get_Instance x2
+        // Async call: Sekai.UserProfileView.DisposeMoviesAsync x1
+        // Async call: System.String.Format x1
+        // Async call: System.TimeSpan.FromSeconds x1
+        // Generated implementations: 2, 1900 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
 
     B2:
-        _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
-        goto B12;
-
-    B4:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B5:
         UnresolvedCall();
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B12;
-
-    B6:
-        ScreenManager.IsActiveScreen(/* … */);
-        if (w0 == 0) goto B11;
-        if (w8 != 0) goto B9;
         UnresolvedCall();
-
-    B9:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B12;
-        ScreenManager.RemoveScreen(/* … */);
-
-    B11:
-        CallIndirect(x9);
-        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
-
-    B12:
         UnresolvedCall();
+        return Result();
     }
 
     public void SetActiveFillCover(bool isShow)

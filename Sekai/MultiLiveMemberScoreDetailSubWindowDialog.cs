@@ -8,10 +8,62 @@ class MultiLiveMemberScoreDetailSubWindowDialog
         TailCall(Sekai.SubWindowDialog..ctor);
     }
 
+    protected override void CloseProcess()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+
+    B3:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+
+    B4:
+        return;
+    }
+
+    private UniTask CloseProcessAsync()
+    {
+        // Async MoveNext: 1500 bytes, 84 blocks, 34 conditional branches.
+        // Async call: CP.LogUtility.LogError x1
+        // Async call: System.String.Format x1
+        // Generated implementations: 2, 1512 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public void PlayMemorialAnimations()
+    {
+        if (x8 == 0) goto B5;
+
+    B2:
+        // cmp w20, w9
+        if (ArmCondition.GE) goto B6;
+        if (x0 == 0) goto B5;
+        MultiLiveMemberScoreDetailDialogPlayerCell.PlayMemorialAnimation(/* … */);
+        if (x8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+
+    B6:
+        return;
+    }
+
     public void Setup(MultiLivePartyInfo partyInfo, List<UserMultiLiveClearScoreResponse> scores)
     {
         // Generated implementations: 1, 20 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B112;
+        if ((w8 & (1UL << 0)) != 0) goto B129;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -24,9 +76,9 @@ class MultiLiveMemberScoreDetailSubWindowDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B112:
+    B129:
         if (x8 == 0) goto B50;
-        if (x27 == 0) goto B51;
+        if (x26 == 0) goto B51;
         if (x9 == 0) goto B52;
         // cmp w8, w9
         if (ArmCondition.NE) goto B27;
@@ -73,13 +125,13 @@ class MultiLiveMemberScoreDetailSubWindowDialog
 
     B22:
         if (x8 == 0) goto B49;
-        // cmp w24, w9
+        // cmp w10, w9
         if (ArmCondition.HS) goto B46;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B48;
         _ = UserMultiLiveClearScoreResponse.ClearType;
-        if (x25 == 0) goto B47;
+        if (x9 == 0) goto B47;
         // cmp w0, #1
         MultiLiveMemberScoreDetailDialogPlayerCell.Setup(/* … */);
         goto B100;
@@ -257,6 +309,26 @@ class MultiLiveMemberScoreDetailSubWindowDialog
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+    }
+
+    private UniTask StopMemorialAnimationsAsync()
+    {
+        // Async MoveNext: 1680 bytes, 94 blocks, 36 conditional branches.
+        // Async call: CP.LogUtility.LogError x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAny x1
+        // Async call: System.TimeSpan.FromSeconds x1
+        // Generated implementations: 2, 1692 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
     }
 
     public override bool get_EnableBlur()

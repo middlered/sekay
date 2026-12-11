@@ -35,7 +35,7 @@ class ScreenLayerRankLiveRecord
 
     protected override void OnInitComponent()
     {
-        // Async MoveNext: 2844 bytes, 222 blocks, 75 conditional branches.
+        // Async MoveNext: 2840 bytes, 223 blocks, 76 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.FixedSizeReuseScroller.Refresh x1
         // Async call: Sekai.MasterDataManager.GetMasterRankMatchClass x1
@@ -43,7 +43,6 @@ class ScreenLayerRankLiveRecord
         // Async call: Sekai.OutGameController.PlayBgm x1
         // Async call: Sekai.RankLive.RankIconView.Refresh x1
         // Async call: Sekai.RankLive.RankIconView.RefreshNotFixed x2
-        // Async call: Sekai.RankLive.RankIconView.SetLoopEffect x1
         // Async call: Sekai.RankLive.UIPartsRankLiveSeasonLogo.Refresh x1
         // Async call: Sekai.RankMatchUtility.GetMasterRankMatchGrade x1
         // Async call: Sekai.RankMatchUtility.GetMasterRankMatchSeasonLast x1
@@ -58,8 +57,8 @@ class ScreenLayerRankLiveRecord
         // Async call: UnityEngine.Component.get_gameObject x9
         // Async call: UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.AddListener x1
-        // Async call: UnityEngine.GameObject.SetActive x11
-        // Generated implementations: 3, 3204 bytes total.
+        // Async call: UnityEngine.GameObject.SetActive x12
+        // Generated implementations: 3, 3196 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

@@ -5,10 +5,7 @@ class ImmediatelyTimelineLowerState
 {
     public ImmediatelyTimelineLowerState(NPCAvatarPresenter presenter, NPCAvatarModel model, NPCUpperStateResult arrivalContext, string timelineAssetBundleName, string timelineAssetName, MysekaiUniqueID fixtureUId, NPCAvatarPresenter mainCharacter, ICollection<NPCAvatarPresenter> npcAvatarPresenters, List<FixtureNpcActionLocateData> fixtureNpcActionLocateDataList)
     {
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<Mysekai.NPCLowerStateBase>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

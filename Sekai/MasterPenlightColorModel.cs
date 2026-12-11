@@ -37,14 +37,14 @@ class MasterPenlightColorModel
 
     public static MasterPenlightColorModel CreateDummyModel(int id, string colorCode, UnitType unitType = (UnitType)0)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MasterPenlightColor>(/* … */);
         if (x20 == 0) goto B4;
         UnresolvedCall();
         System.Enum.ToString(/* … */);
@@ -79,47 +79,43 @@ class MasterPenlightColorModel
 
     B5:
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B27;
+        if ((w0 & (1UL << 0)) == 0) goto B46;
 
-    B26:
+    B45:
         return Result();
 
-    B27:
-        if (x19 == 0) goto B16;
-        if ((w8 & (1UL << 0)) != 0) goto B30;
-        UnresolvedCall();
-
-    B30:
-        CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType>(/* … */);
-        // cmp w8, #3
-        if (ArmCondition.GT) goto B35;
-        // cmp w8, #1
-        if (ArmCondition.EQ) goto B39;
-        // cmp w8, #2
-        if (ArmCondition.EQ) goto B41;
-        // cmp w8, #3
-        if (ArmCondition.NE) goto B26;
+    B46:
+        if (x0 == 0) goto B16;
+        _ = MasterPenlightColor.UnitType;
+        // cmp w0, #3
+        if (ArmCondition.GT) goto B52;
+        // cmp w0, #1
+        if (ArmCondition.EQ) goto B56;
+        // cmp w0, #2
+        if (ArmCondition.EQ) goto B58;
+        // cmp w0, #3
+        if (ArmCondition.NE) goto B45;
         return Result();
 
-    B35:
-        // cmp w8, #4
-        if (ArmCondition.EQ) goto B40;
-        // cmp w8, #5
-        if (ArmCondition.EQ) goto B42;
-        // cmp w8, #6
-        if (ArmCondition.NE) goto B26;
+    B52:
+        // cmp w0, #4
+        if (ArmCondition.EQ) goto B57;
+        // cmp w0, #5
+        if (ArmCondition.EQ) goto B59;
+        // cmp w0, #6
+        if (ArmCondition.NE) goto B45;
         return Result();
 
-    B39:
+    B56:
         return Result();
 
-    B40:
+    B57:
         return Result();
 
-    B41:
+    B58:
         return Result();
 
-    B42:
+    B59:
         return Result();
 
     B16:

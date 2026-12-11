@@ -5,13 +5,13 @@ class MysekaiHousingCompetitionSubmitService
 {
     public MysekaiHousingCompetitionSubmitService(SubmitRequestData submitRequestData)
     {
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Service.ServiceBase>(/* … */);
         TailCall(Unresolved);
     }
 
     public UniTask<SubmitRequestResultType> ExecuteAsync()
     {
-        // Async MoveNext: 2192 bytes, 122 blocks, 40 conditional branches.
+        // Async MoveNext: 2196 bytes, 122 blocks, 40 conditional branches.
         // Async call: CP.API.APIUtility.SetErrorHandlingMessageChangeHandler x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
@@ -30,7 +30,7 @@ class MysekaiHousingCompetitionSubmitService
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.String.op_Equality x2
-        // Generated implementations: 3, 2304 bytes total.
+        // Generated implementations: 3, 2308 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

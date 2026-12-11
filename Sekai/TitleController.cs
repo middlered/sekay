@@ -2755,7 +2755,7 @@ class TitleController
 
     private IEnumerator StartProcess()
     {
-        // Generated implementations: 14, 5928 bytes total.
+        // Generated implementations: 14, 6004 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
@@ -2932,7 +2932,7 @@ class TitleController
 
     private static UniTask WaitAdjust()
     {
-        // Async MoveNext: 1792 bytes, 99 blocks, 38 conditional branches.
+        // Async MoveNext: 1776 bytes, 99 blocks, 38 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.LogUtility.WriteLog x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_ExistsInstance x1
@@ -2940,12 +2940,12 @@ class TitleController
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.TitleController.Authentication x2
         // Async call: Sekai.TitleController.CancelWaitAdjust x2
-        // Async call: Sekai.TitleController.<>c__DisplayClass44_0..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Time.get_realtimeSinceStartup x1
-        // Generated implementations: 3, 2056 bytes total.
+        // Generated implementations: 3, 2040 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

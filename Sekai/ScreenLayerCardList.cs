@@ -64,6 +64,70 @@ class ScreenLayerCardList
         UnresolvedCall();
     }
 
+    private bool IsAnyMemorialDisplayStateOutdated()
+    {
+        if (x8 == 0) goto B7;
+
+    B2:
+        // cmp w20, w9
+        if (ArmCondition.GE) goto B8;
+        if (x0 == 0) goto B6;
+        _ = CardList.CellData.IsDisplayStateOutdated;
+        if ((w0 & (1UL << 0)) != 0) goto B9;
+        if (x8 != 0) goto B2;
+
+    B6:
+        UnresolvedCall();
+
+    B7:
+
+    B8:
+        return Result();
+
+    B9:
+        return Result();
+    }
+
+    private bool IsCellDataUpToDate()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B13;
+        if (x8 == 0) goto B13;
+        // cmp x21, x8
+        if (ArmCondition.NE) goto B14;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B13;
+        // cmp x21, x8
+        if (ArmCondition.NE) goto B16;
+        if (x8 == 0) goto B17;
+
+    B9:
+        // cmp x20, x9
+        if (ArmCondition.GE) goto B15;
+        if (x0 == 0) goto B13;
+        _ = CardList.CellData.IsDisplayStateOutdated;
+        if ((w0 & (1UL << 0)) != 0) goto B16;
+        if (x8 != 0) goto B9;
+
+    B13:
+        UnresolvedCall();
+
+    B14:
+
+    B15:
+        return Result();
+
+    B16:
+        return Result();
+
+    B17:
+        return Result();
+    }
+
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -168,7 +232,7 @@ class ScreenLayerCardList
         return;
     }
 
-    private void OnFilterOK(CardList.FilterUnit unit, CardList.FilterAttribute attribute, CardList.FilterEpisode episode, CardList.FilterAnotherCutIn anotherCutIn, CardRarityFilterType[] rarities, SkillFilterType[] skills, CardList.FilterCostumeType[] costumes, CardList.SortKey key, int[] unCheckedCharacterIds)
+    private void OnFilterOK(CardList.FilterUnit unit, CardList.FilterAttribute attribute, CardList.FilterEpisode episode, CardList.FilterAnotherCutIn anotherCutIn, CardRarityFilterType[] rarities, SkillFilterType[] skills, CardList.FilterCostumeType[] costumes, CardList.SortKey key, int[] unCheckedCharacterIds, CardList.FilterMemorial memorial)
     {
         if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
@@ -183,6 +247,7 @@ class ScreenLayerCardList
         if (x0 == 0) goto B12;
         UnresolvedCall();
         if (x0 == 0) goto B12;
+        if (x8 == 0) goto B12;
         CallIndirect(x9);
         if (x0 == 0) goto B12;
         CardList.UpdateDialogSetting(/* … */);
@@ -210,24 +275,36 @@ class ScreenLayerCardList
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B28;
+        if (w8 == 0) goto B29;
 
-    B2:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B23;
-        if (x8 == 0) goto B23;
-        // cmp x20, x8
-        if (ArmCondition.NE) goto B6;
+    B26:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        if (x21 != 0) goto B30;
+        goto B23;
+
+    B28:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B26;
+
+    B29:
+        UnresolvedCall();
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        if (x21 == 0) goto B23;
+
+    B30:
+        ScreenLayerCardList.IsCellDataUpToDate(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
         return;
 
     B6:
@@ -269,6 +346,8 @@ class ScreenLayerCardList
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B23;
         if (x8 == 0) goto B23;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B23;
         TailCall(Sekai.ScreenLayerCardList.SetCallback);
 
     B23:

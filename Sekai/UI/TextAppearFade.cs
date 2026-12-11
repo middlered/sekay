@@ -103,13 +103,13 @@ class TextAppearFade
 
     public UniTask Play(CancellationTokenSource cancellationTokenSource)
     {
-        // Async MoveNext: 1436 bytes, 86 blocks, 33 conditional branches.
+        // Async MoveNext: 1424 bytes, 86 blocks, 33 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.UI.TextAppearFade.ChangeColor x2
         // Async call: Sekai.UI.TextAppearFade.HideAll x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 2, 1448 bytes total.
+        // Generated implementations: 2, 1436 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

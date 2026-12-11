@@ -10,17 +10,17 @@ class ReceiveStatusAccepter
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         TimeUtil.SecToTicks(/* … */);
         return Result();
     }
 
     public ReceiveStatusAccepter()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -37,7 +37,7 @@ class ReceiveStatusAccepter
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -335,9 +335,12 @@ class ReceiveStatusAccepter
         return;
     }
 
-    private void AdjustMusic(ReceiveStatusAccepter.MusicAdjustInfo info)
+    private void AdjustMusic(ReceiveStatusAccepter.MusicAdjustInfo info, bool judgeSmallDrift)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -345,8 +348,8 @@ class ReceiveStatusAccepter
 
     B2:
         if (x20 == 0) goto B62;
-        if (x8 == 0) goto B10;
-        if (x21 == 0) goto B10;
+        if (x8 == 0) goto B70;
+        if (x22 == 0) goto B95;
         if (x9 == 0) goto B9;
 
     B7:
@@ -357,35 +360,39 @@ class ReceiveStatusAccepter
     B9:
         UnresolvedCall();
         CallIndirect(x8);
-        if (w0 != 0) goto B12;
+        if (w0 != 0) goto B71;
+        goto B95;
+
+    B70:
+        if ((w21 & (1UL << 0)) != 0) goto B95;
 
     B10:
         return;
 
     B11:
         CallIndirect(x8);
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B95;
 
-    B12:
-        if (x21 == 0) goto B62;
-        if (x9 == 0) goto B17;
+    B71:
+        if (x22 == 0) goto B62;
+        if (x9 == 0) goto B72;
 
     B15:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B19;
         if (ArmCondition.NE) goto B15;
 
-    B17:
+    B72:
         UnresolvedCall();
         CallIndirect(x8);
         // fcmp d0, #0.0
-        if (ArmCondition.LS) goto B10;
-        goto B20;
+        if (ArmCondition.HI) goto B20;
+        goto B95;
 
     B19:
         CallIndirect(x8);
         // fcmp d0, #0.0
-        if (ArmCondition.LS) goto B10;
+        if (ArmCondition.LS) goto B95;
 
     B20:
         if (w8 != 0) goto B65;
@@ -393,12 +400,12 @@ class ReceiveStatusAccepter
 
     B65:
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B73;
         UnresolvedCall();
 
-    B24:
+    B73:
         TimeUtil.TicksToSec(/* … */);
-        if (x21 == 0) goto B62;
+        if (x22 == 0) goto B62;
         if (x9 == 0) goto B29;
 
     B27:
@@ -418,90 +425,102 @@ class ReceiveStatusAccepter
         if (ArmCondition.EQ) goto B33;
         _ = UnityEngine.Time.frameCount;
         // cmp w0, w8
-        if (ArmCondition.GT) goto B36;
+        if (ArmCondition.LE) goto B33;
+        if (x8 != 0) goto B36;
+        goto B10;
 
     B33:
-        if (w8 != 0) goto B35;
+        if (w8 != 0) goto B77;
         UnresolvedCall();
 
-    B35:
-        // fcmp s8, s0
-        if (ArmCondition.LE) goto B10;
+    B77:
+        // fcmp s9, s0
+        if (ArmCondition.LE) goto B80;
+        if (x8 == 0) goto B10;
 
     B36:
         if (x20 == 0) goto B62;
-        if (x9 == 0) goto B41;
+        if (x9 == 0) goto B79;
 
     B39:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B43;
+        if (ArmCondition.EQ) goto B85;
         if (ArmCondition.NE) goto B39;
 
-    B41:
+    B79:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x20 != 0) goto B44;
-        goto B62;
+        goto B86;
 
-    B43:
+    B80:
+        if (w21 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B95;
+        // fcmp d0, #0.0
+        if (ArmCondition.LS) goto B95;
+        Streaming.ReceiveStatusAccepter.UpdateSmallDrift(/* … */);
+        if (w0 == 0) goto B10;
+        if (x8 != 0) goto B36;
+        goto B10;
+
+    B85:
+
+    B86:
         CallIndirect(x8);
         if (x20 == 0) goto B62;
-
-    B44:
-        if (x9 == 0) goto B48;
+        if (x9 == 0) goto B87;
 
     B46:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B50;
+        if (ArmCondition.EQ) goto B88;
         if (ArmCondition.NE) goto B46;
 
-    B48:
+    B87:
         UnresolvedCall();
-        CallIndirect(x8);
-        if (x20 != 0) goto B51;
-        goto B62;
+        goto B89;
 
-    B50:
+    B88:
+
+    B89:
         CallIndirect(x8);
         if (x20 == 0) goto B62;
-
-    B51:
-        if (x9 == 0) goto B55;
+        if (x9 == 0) goto B90;
 
     B53:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B61;
+        if (ArmCondition.EQ) goto B91;
         if (ArmCondition.NE) goto B53;
 
-    B55:
+    B90:
         UnresolvedCall();
+        goto B92;
+
+    B91:
+
+    B92:
         CallIndirect(x8);
         if (x20 == 0) goto B62;
-
-    B56:
         if (x9 == 0) goto B60;
 
     B58:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B63;
+        if (ArmCondition.EQ) goto B93;
         if (ArmCondition.NE) goto B58;
 
     B60:
         UnresolvedCall();
-        goto B64;
+        goto B94;
 
-    B61:
+    B93:
+
+    B94:
         CallIndirect(x8);
-        if (x20 != 0) goto B56;
+        _ = UnityEngine.Time.realtimeSinceStartup;
+
+    B95:
+        return;
 
     B62:
         UnresolvedCall();
-
-    B63:
-
-    B64:
-        CallIndirect(x8);
-        return;
     }
 
     protected virtual void AdjustMusic()
@@ -513,47 +532,63 @@ class ReceiveStatusAccepter
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B19;
-        if (w8 == 0) goto B20;
+        if (x8 == 0) goto B40;
+        if (w8 == 0) goto B39;
         if (w8 != 0) goto B21;
         UnresolvedCall();
 
     B21:
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
-        if (x0 == 0) goto B19;
-        goto B10;
+        if (x0 == 0) goto B40;
+        goto B26;
 
     B8:
-        if (w8 == 0) goto B18;
-        Streaming.ReceiveStatusAccepter.MusicAdjustInfoCache.RestoreCache(/* … */);
-        if (x0 == 0) goto B19;
+        if (w8 == 0) goto B33;
 
-    B10:
+    B24:
+        Streaming.ReceiveStatusAccepter.MusicAdjustInfoCache.RestoreCache(/* … */);
+
+    B25:
+        if (x0 == 0) goto B40;
+
+    B26:
         // cmp w8, #0
-        if (ArmCondition.LE) goto B20;
+        if (ArmCondition.LE) goto B34;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Peek(/* … */);
-        if (x8 == 0) goto B19;
-        if (x1 == 0) goto B19;
-        // cmp x20, x8
-        if (ArmCondition.LT) goto B20;
-        Streaming.ReceiveStatusAccepter.AdjustMusic(/* … */);
-        if (x0 == 0) goto B19;
+        if (x27 == 0) goto B40;
+        if (x8 == 0) goto B40;
+        // cmp x22, x8
+        if (ArmCondition.LT) goto B34;
+        if (x0 == 0) goto B40;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Dequeue(/* … */);
-        if (x22 == 0) goto B19;
+        if (x21 == 0) goto B25;
+        Streaming.ReceiveStatusAccepter.AdjustMusic(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         goto B8;
 
-    B18:
+    B33:
         UnresolvedCall();
+        goto B24;
+
+    B34:
+        if (x21 == 0) goto B39;
+        Streaming.ReceiveStatusAccepter.AdjustMusic(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B37;
+        UnresolvedCall();
+
+    B37:
+        if (w8 != 0) goto B38;
+        UnresolvedCall();
+
+    B38:
         Streaming.ReceiveStatusAccepter.MusicAdjustInfoCache.RestoreCache(/* … */);
-        if (x0 != 0) goto B10;
 
-    B19:
-        UnresolvedCall();
-
-    B20:
+    B39:
         return;
+
+    B40:
+        UnresolvedCall();
     }
 
     private float CalcMusicStartTime(ReceiveStatusAccepter.SoundInfo info, long ticks)
@@ -940,14 +975,14 @@ class ReceiveStatusAccepter
 
     B13:
         UnresolvedCall();
-        goto B16;
+        goto B18;
 
     B14:
         TailJumpIndirect(x2);
 
     B15:
 
-    B16:
+    B18:
         CallIndirect(x8);
         _ = UnityEngine.Time.frameCount;
 
@@ -989,7 +1024,7 @@ class ReceiveStatusAccepter
 
     private IEnumerator PlayMusicCoroutine(ReceiveStatusAccepter.SoundInfo info, long ticks, bool preLoadFlag = true)
     {
-        // Generated implementations: 6, 704 bytes total.
+        // Generated implementations: 6, 716 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1042,6 +1077,11 @@ class ReceiveStatusAccepter
 
     B6:
         UnresolvedCall();
+    }
+
+    private void ResetSmallDrift()
+    {
+        return;
     }
 
     private void RetrieveCache()
@@ -1691,6 +1731,60 @@ class ReceiveStatusAccepter
         UnresolvedCall();
     }
 
+    private bool UpdateSmallDrift(double diff)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        // fcmp s0, #0.0
+        if (ArmCondition.HI) goto B6;
+
+    B5:
+        return Result();
+
+    B6:
+        _ = UnityEngine.Time.realtimeSinceStartup;
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        // fcmp s1, s0
+        if (ArmCondition.MI) goto B5;
+        // fcmp d8, #0.0
+        // cmp w9, w10
+        if (ArmCondition.EQ) goto B11;
+        _ = UnityEngine.Time.realtimeSinceStartup;
+
+    B11:
+        _ = UnityEngine.Time.frameCount;
+        // cmp w21, w0
+        if (ArmCondition.NE) goto B14;
+        // cmp w8, #3
+        if (ArmCondition.GE) goto B15;
+
+    B13:
+        return Result();
+
+    B14:
+        _ = UnityEngine.Time.frameCount;
+        // cmp w8, #3
+        if (ArmCondition.LT) goto B13;
+
+    B15:
+        _ = UnityEngine.Time.realtimeSinceStartup;
+        if (w8 != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        // fcmp s1, s0
+        return Result();
+    }
+
     private void UpdateSound(Queue<ReceiveStatusAccepter.SoundInfoCache> queue, long playTime, ref ReceiveStatusAccepter.SoundInfo latestInfo)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -2292,6 +2386,11 @@ class ReceiveStatusAccepter
         return Result();
     }
 
+    public bool get_EnableSmallDriftAdjust()
+    {
+        return Result();
+    }
+
     public bool get_IsMuteCharacterStatus()
     {
         return Result();
@@ -2305,6 +2404,11 @@ class ReceiveStatusAccepter
     private void set_AccepterName(string value)
     {
         TailCall(Unresolved);
+    }
+
+    public void set_EnableSmallDriftAdjust(bool value)
+    {
+        return;
     }
 
     public void set_IsMuteCharacterStatus(bool value)

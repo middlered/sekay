@@ -110,31 +110,34 @@ class AnotherVocalArchiveLockSubWindowDialog
 
     private void SetTransitionTypeAreaShop(MenuScreenType type, int areaId, int shopId, object commonValue)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
-
-    B2:
-        _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
-        goto B9;
-
-    B4:
+        // Generated implementations: 1, 48 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B5:
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B12:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x19 == 0) goto B9;
+        UnresolvedCall();
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B9;
-
-    B6:
         ScreenManager.ChangeUIScreen(/* … */);
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B9;
         ScreenManager.GetLayerComponent<object>(/* … */);
-        if (x0 == 0) goto B9;
-        TailCall(Sekai.ScreenLayerHome.ChangeAreaAndFocusShop);
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        Utility.ScreenUtility.RunWhenHomeActiveAsync(/* … */);
+        TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
 
     B9:
         UnresolvedCall();

@@ -5,20 +5,20 @@ class LightColorOverrideData
 {
     public LightColorOverrideData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         CallConstructor<UnityEngine.Gradient>(/* … */);
         UnresolvedCall();
-        TailCall(Sekai.Core.Streaming.LightOverrideData..ctor);
+        TailCall(System.Object..ctor);
     }
 
     public void DeepCopy(LightColorOverrideData data)
     {
-        Core.Streaming.LightOverrideData.DeepCopy(/* … */);
-        if (x19 == 0) goto B2;
+        if (x1 == 0) goto B2;
+        UnresolvedCall();
         Core.Streaming.LightColorOverrideData.DeepCopyGradient(/* … */);
         UnresolvedCall();
         return;

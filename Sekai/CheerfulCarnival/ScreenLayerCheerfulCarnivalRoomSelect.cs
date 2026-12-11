@@ -858,7 +858,7 @@ class ScreenLayerCheerfulCarnivalRoomSelect
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B17;
         goto B16;
 
     B4:
@@ -874,14 +874,32 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B16;
 
-    B6:
+    B17:
         ScreenManager.GetPrevUIScreenType(/* … */);
+        // cmp w0, #0x26
+        if (ArmCondition.LE) goto B19;
+        // cmp w0, #0x78
+        if (ArmCondition.EQ) goto B9;
         // cmp w0, #0x79
         if (ArmCondition.EQ) goto B10;
-        // cmp w0, #0x78
-        if (ArmCondition.EQ) goto B14;
+
+    B13:
+        TailCall(Sekai.ScreenLayer.StartAnimationDone);
+
+    B19:
         // cmp w0, #4
+        if (ArmCondition.EQ) goto B14;
+        // cmp w0, #0x26
         if (ArmCondition.NE) goto B13;
+
+    B10:
+        if (x0 == 0) goto B16;
+        UnityEngine.Animator.Play(/* … */);
+        if (x0 == 0) goto B16;
+        UnityEngine.Animator.Update(/* … */);
+        TailCall(Sekai.ScreenLayer.StartAnimationDone);
+
+    B9:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         goto B15;
@@ -892,15 +910,6 @@ class ScreenLayerCheerfulCarnivalRoomSelect
 
     B15:
         TailCall(Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalRoomSelect.PlayStateAnimation);
-
-    B10:
-        if (x0 == 0) goto B16;
-        UnityEngine.Animator.Play(/* … */);
-        if (x0 == 0) goto B16;
-        UnityEngine.Animator.Update(/* … */);
-
-    B13:
-        TailCall(Sekai.ScreenLayer.StartAnimationDone);
 
     B16:
         UnresolvedCall();

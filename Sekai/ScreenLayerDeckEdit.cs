@@ -5,39 +5,123 @@ class ScreenLayerDeckEdit
 {
     public ScreenLayerDeckEdit()
     {
-        TailCall(Sekai.ScreenLayerDeckEditBase..ctor);
+        TailCall(Sekai.ScreenLayer..ctor);
+    }
+
+    private HashSet<string> CollectActiveMovieCardKeys(DeckCardView[] cardViews)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x19 == 0) goto B30;
+        // cmp w8, #1
+        if (x20 == 0) goto B18;
+        if (ArmCondition.LT) goto B31;
+        goto B8;
+
+    B6:
+        _ = DeckCardView.MoviePlayerKey;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
+
+    B7:
+        // cmp x23, x8
+        if (ArmCondition.GE) goto B31;
+
+    B8:
+        if (w8 == 0) goto B11;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B7;
+        goto B12;
+
+    B11:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B7;
+
+    B12:
+        // cmp x23, x8
+        if (ArmCondition.HS) goto B32;
+        if (x0 == 0) goto B30;
+        _ = DeckCardView.NeedsMoviePlayback;
+        if (w0 == 0) goto B7;
+        // cmp x23, x8
+        if (ArmCondition.HS) goto B32;
+        if (x0 != 0) goto B6;
+        goto B30;
+
+    B18:
+        if (ArmCondition.LT) goto B31;
+        goto B21;
+
+    B20:
+        // cmp x23, x8
+        if (ArmCondition.GE) goto B31;
+
+    B21:
+        if (w8 == 0) goto B24;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B20;
+        goto B25;
+
+    B24:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B20;
+
+    B25:
+        // cmp x23, x8
+        if (ArmCondition.HS) goto B32;
+        if (x0 == 0) goto B30;
+        _ = DeckCardView.NeedsMoviePlayback;
+        if (w0 == 0) goto B20;
+        // cmp w23, w8
+        if (ArmCondition.HS) goto B32;
+        if (x0 != 0) goto B33;
+
+    B30:
+        UnresolvedCall();
+
+    B31:
+        return Result();
+
+    B32:
+        UnresolvedCall();
+
+    B33:
+        _ = DeckCardView.MoviePlayerKey;
+        UnresolvedCall();
     }
 
     protected override void CreateData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
-    B17:
-        _ = ScreenLayerDeckEditBase.DeckListData;
-        if (x0 == 0) goto B14;
+    B2:
+        if (x8 == 0) goto B14;
+        if (x8 == 0) goto B14;
         if (x8 == 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
-        _ = ScreenLayerDeckEditBase.DeckListData;
-        if (x0 == 0) goto B14;
+        if (x8 == 0) goto B14;
 
     B7:
         if (x8 == 0) goto B14;
-        // cmp w20, w8
+        if (x8 == 0) goto B14;
+        // cmp w21, w9
         if (ArmCondition.GE) goto B15;
-        _ = ScreenLayerDeckEditBase.DeckListData;
-        if (x0 == 0) goto B14;
         if (x8 == 0) goto B14;
-        // cmp w20, w9
-        if (ArmCondition.HS) goto B16;
-        if (x8 == 0) goto B14;
-        if (x22 == 0) goto B14;
-        // cmp w20, w9
+        if (x9 == 0) goto B14;
+        // cmp w21, w10
         if (ArmCondition.HS) goto B16;
         UnresolvedCall();
-        _ = ScreenLayerDeckEditBase.DeckListData;
-        if (x0 != 0) goto B7;
+        if (x8 != 0) goto B7;
 
     B14:
         UnresolvedCall();
@@ -77,10 +161,82 @@ class ScreenLayerDeckEdit
         UnresolvedCall();
     }
 
+    private void DeactivateInternalMoviePlayers()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B20;
+        if (w9 == 0) goto B6;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B7;
+        goto B19;
+
+    B6:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B19;
+
+    B7:
+        if (x8 == 0) goto B20;
+        if (x0 == 0) goto B20;
+        DeckListView.GetDeckCardViews(/* … */);
+        if (x0 == 0) goto B20;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B19;
+        goto B13;
+
+    B12:
+        // cmp x22, x8
+        if (ArmCondition.GE) goto B19;
+
+    B13:
+        if (w8 == 0) goto B16;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B12;
+        goto B17;
+
+    B16:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B12;
+
+    B17:
+        if (x20 == 0) goto B20;
+        DeckCardView.DeactivateInternalMoviePlayer(/* … */);
+        goto B12;
+
+    B19:
+        return;
+
+    B20:
+        UnresolvedCall();
+    }
+
+    private UniTask ExitAfterStopMemorialAnimationsAsync()
+    {
+        // Async MoveNext: 1376 bytes, 81 blocks, 33 conditional branches.
+        // Async call: CP.LogUtility.LogException x1
+        // Async call: Sekai.DeckListEditController.ResetState x1
+        // Async call: Sekai.ScreenLayer.ScreenWillExitDone x1
+        // Async call: Sekai.ScreenLayerDeckEdit.StopMemorialAnimationsAsync x1
+        // Generated implementations: 2, 1388 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     protected virtual IDeckEditCardSelectViewModel GetSupportCardSelectViewModel(CardDeckCutOutViewDataBase data)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -91,21 +247,19 @@ class ScreenLayerDeckEdit
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B18:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B10;
+        if (x20 == 0) goto B10;
         UnresolvedCall();
         if (x8 == 0) goto B10;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        _ = ScreenLayerDeckEditBase.DeckListData;
-        if (x0 == 0) goto B10;
-        _ = ScreenLayerDeckEditBase.DeckListData;
-        if (x0 == 0) goto B10;
-        if (x20 == 0) goto B10;
-        // cmp w8, w9
+        if (x8 == 0) goto B10;
+        if (x9 == 0) goto B10;
+        if (x8 == 0) goto B10;
+        // cmp w9, w10
         if (ArmCondition.HS) goto B11;
         UnresolvedCall();
         CallConstructor<SupportDeckEditCardSelectViewModel>(/* … */);
@@ -141,12 +295,16 @@ class ScreenLayerDeckEdit
 
     private void MoveMainDeck(PointerGestureData gestureData)
     {
-        _ = ScreenLayerDeckEditBase.IsMemberSwapMode;
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if (x0 == 0) goto B10;
+        _ = DeckListEditController.IsMemberSwapMode;
+        if ((w0 & (1UL << 0)) == 0) goto B9;
         return;
 
-    B6:
+    B9:
         TailCall(Sekai.ScreenLayerDeckEditBase.OnFlick);
+
+    B10:
+        UnresolvedCall();
     }
 
     private void MoveSupportDeck(PointerGestureData gestureData)
@@ -189,12 +347,12 @@ class ScreenLayerDeckEdit
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
-        if (x19 == 0) goto B4;
+    B18:
+        if (x20 == 0) goto B4;
         // cmp x9, x8
         if (ArmCondition.EQ) goto B7;
 
@@ -221,14 +379,15 @@ class ScreenLayerDeckEdit
         MasterEvent.IsWorldBloomEvent(/* … */);
         if (w0 == 0) goto B11;
         ScreenLayerDeckEdit.SetupSupportDeckData(/* … */);
-        goto B17;
+        goto B19;
 
     B11:
         if (x0 == 0) goto B13;
         DeckListEditController.ClearSupportDeckData(/* … */);
 
-    B17:
-        TailCall(Sekai.ScreenLayerDeckEditBase.OnBoot);
+    B19:
+        ScreenLayerDeckEditBase.ApplyMemorializationPublishBaseTime(/* … */);
+        TailCall(Sekai.ScreenLayer.ScreenBootDone);
 
     B13:
         UnresolvedCall();
@@ -246,7 +405,7 @@ class ScreenLayerDeckEdit
 
     private void OnClickMainDeckSetting()
     {
-        // Generated implementations: 2, 136 bytes total.
+        // Generated implementations: 2, 240 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -265,7 +424,12 @@ class ScreenLayerDeckEdit
         if (x0 == 0) goto B27;
         SupportDeckData.IsEmptyDeck(/* … */);
         if (w0 == 0) goto B24;
-        ScreenLayerDeckEdit.OnMainDeckSetting(/* … */);
+        if (x8 == 0) goto B27;
+        if (x0 == 0) goto B27;
+        if (x8 == 0) goto B27;
+        DeckListView.SetMainDeck(/* … */);
+        ScreenLayerDeckEdit.UpdateMainDeckSettingButton(/* … */);
+        ScreenLayerDeckEdit.UpdateResetButton(/* … */);
         if (x0 == 0) goto B27;
         DeckListEditController.ResetSupportDeckData(/* … */);
         if (x0 == 0) goto B27;
@@ -278,7 +442,12 @@ class ScreenLayerDeckEdit
         if (x0 == 0) goto B27;
         DeckListEditController.IsValidCurrentDeck(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B21;
-        TailCall(Sekai.ScreenLayerDeckEdit.OnMainDeckSetting);
+        if (x8 == 0) goto B27;
+        if (x0 == 0) goto B27;
+        if (x8 == 0) goto B27;
+        DeckListView.SetMainDeck(/* … */);
+        ScreenLayerDeckEdit.UpdateMainDeckSettingButton(/* … */);
+        TailCall(Sekai.ScreenLayerDeckEdit.UpdateResetButton);
 
     B21:
         UnresolvedCall();
@@ -331,18 +500,17 @@ class ScreenLayerDeckEdit
 
     B2:
         NGWordChecker.CheckNGWords(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B17;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         TailCall(Sekai.NGWordChecker.ShowNGWordSubWindow);
 
-    B13:
-        _ = ScreenLayerDeckEditBase.DeckListData;
-        if (x0 == 0) goto B11;
-        _ = ScreenLayerDeckEditBase.DeckListView;
-        if (x0 == 0) goto B11;
-        if (x21 == 0) goto B11;
-        // cmp w8, w9
+    B17:
+        if (x8 == 0) goto B11;
+        if (x10 == 0) goto B11;
+        if (x9 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        // cmp w9, w10
         if (ArmCondition.HS) goto B12;
         if (x0 == 0) goto B11;
         UnresolvedCall();
@@ -366,48 +534,84 @@ class ScreenLayerDeckEdit
 
     protected override void OnEventSetDeck()
     {
+        // Generated implementations: 1, 192 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B6:
         ScreenLayerDeckEdit.UpdateMainDeckSettingButton(/* … */);
         ScreenLayerDeckEdit.UpdateResetButton(/* … */);
         ScreenLayerDeckEdit.UpdateNameEditInputFieldText(/* … */);
         ScreenLayerDeckEdit.UpdateTotalPowerView(/* … */);
-        if (x8 == 0) goto B2;
-        TailCall(Sekai.ScreenLayerDeckEdit.SetupEventBonusView);
+        if (x8 == 0) goto B8;
+        ScreenLayerDeckEdit.SetupEventBonusView(/* … */);
 
-    B2:
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 == 0) goto B13;
+        if (x21 != 0) goto B17;
+        goto B14;
+
+    B13:
+        UnresolvedCall();
+        if (x21 != 0) goto B17;
+
+    B14:
+        if (w9 != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B17:
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         return;
     }
 
     protected override void OnExited()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B18:
+        ScreenLayerDeckEdit.StopMemorialAnimationsAsync(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         ScreenLayer.OnExited(/* … */);
-        if (w8 == 0) goto B13;
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
 
     B11:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B10;
-
-    B6:
         ScreenManager.GetNextUIScreenType(/* … */);
         // cmp w0, #9
-        if (ArmCondition.NE) goto B9;
-        TailCall(Sekai.ScreenLayerDeckEditBase.DisposeCacheLoadAssetBundleMasterCard);
+        if (ArmCondition.NE) goto B22;
+        if (x0 == 0) goto B10;
+        TailCall(Sekai.DeckListEditController.DisposeCacheLoadAssetBundleMasterCard);
 
-    B4:
-        UnresolvedCall();
-        ScreenLayer.OnExited(/* … */);
-        if (w8 != 0) goto B11;
-
-    B13:
-        UnresolvedCall();
-        _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
+    B22:
+        return;
 
     B10:
         UnresolvedCall();
-
-    B9:
-        return;
     }
 
     protected override void OnFlick(PointerGestureData gestureData)
@@ -415,8 +619,9 @@ class ScreenLayerDeckEdit
         // cmp w8, #1
         if (ArmCondition.EQ) goto B11;
         if (w8 != 0) goto B4;
-        _ = ScreenLayerDeckEditBase.IsMemberSwapMode;
-        if ((w0 & (1UL << 0)) == 0) goto B13;
+        if (x0 == 0) goto B17;
+        _ = DeckListEditController.IsMemberSwapMode;
+        if ((w0 & (1UL << 0)) == 0) goto B16;
 
     B4:
         return;
@@ -424,27 +629,29 @@ class ScreenLayerDeckEdit
     B11:
         TailCall(Sekai.ScreenLayerDeckEdit.MoveSupportDeck);
 
-    B13:
+    B16:
         TailCall(Sekai.ScreenLayerDeckEditBase.OnFlick);
+
+    B17:
+        UnresolvedCall();
     }
 
     protected override void OnInitComponent()
     {
-        ScreenLayerDeckEditBase.OnInitComponent(/* … */);
+        CallIndirect(x9);
+        UnresolvedCall();
+        // cmp w8, #0
+        CallIndirect(x8);
         ScreenLayerDeckEdit.SetupSupportDeck(/* … */);
+        ScreenLayerDeckEdit.DeactivateInternalMoviePlayers(/* … */);
         TailCall(Sekai.ScreenLayerDeckEdit.SetupDeckView);
     }
 
     private void OnMainDeckSetting()
     {
-        _ = ScreenLayerDeckEditBase.DeckListData;
-        _ = ScreenLayerDeckEditBase.DeckListView;
+        if (x8 == 0) goto B4;
         if (x0 == 0) goto B4;
-        if (x20 == 0) goto B4;
-        _ = ScreenLayerDeckEditBase.DeckListView;
-        _ = ScreenLayerDeckEditBase.DeckListData;
-        if (x0 == 0) goto B4;
-        if (x20 == 0) goto B4;
+        if (x8 == 0) goto B4;
         DeckListView.SetMainDeck(/* … */);
         ScreenLayerDeckEdit.UpdateMainDeckSettingButton(/* … */);
         TailCall(Sekai.ScreenLayerDeckEdit.UpdateResetButton);
@@ -455,26 +662,23 @@ class ScreenLayerDeckEdit
 
     private void OnResetMainDeck()
     {
-        _ = ScreenLayerDeckEditBase.DeckListData;
-        if (x0 == 0) goto B11;
-        _ = ScreenLayerDeckEditBase.DeckListView;
-        if (x0 == 0) goto B11;
-        _ = ScreenLayerDeckEditBase.DeckListView;
-        if (x0 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        if (x9 == 0) goto B11;
+        if (x8 == 0) goto B11;
         DeckView.DeckData.CreateEmptyDeckData(/* … */);
-        if (x21 == 0) goto B11;
-        if (x0 == 0) goto B18;
+        if (x22 == 0) goto B11;
+        if (x0 == 0) goto B26;
         UnresolvedCall();
         if (x0 == 0) goto B13;
 
-    B18:
-        // cmp w22, w8
+    B26:
+        // cmp w8, w9
         if (ArmCondition.HS) goto B12;
         UnresolvedCall();
         DeckCardOrderLocalSettings.LoadFromStorage(/* … */);
-        _ = ScreenLayerDeckEditBase.DeckListView;
+        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
-        if (x20 == 0) goto B11;
         DeckCardOrderLocalSettings.RemoveDeckCardOrder(/* … */);
         TailJumpIndirect(x2);
 
@@ -582,38 +786,40 @@ class ScreenLayerDeckEdit
 
     public override void OnWillExit()
     {
-        // Generated implementations: 2, 180 bytes total.
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        // Generated implementations: 2, 184 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B2:
-        _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
-        goto B19;
+    B25:
+        ScreenLayer.ScreenWillExitDone(/* … */);
+        if (w8 != 0) goto B27;
+        UnresolvedCall();
 
-    B4:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B5:
-        UnresolvedCall();
+    B27:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B19;
-
-    B6:
         ScreenManager.GetNextUIScreenType(/* … */);
         // cmp w0, #0xc
-        if (ArmCondition.NE) goto B22;
+        if (ArmCondition.NE) goto B31;
         if (x0 == 0) goto B19;
         DeckEditWorldBloomInitialModel.SetShouldSupportDeckCreateFlag(/* … */);
-        TailCall(Sekai.ScreenLayerDeckEditBase.OnWillExit);
+        if ((w8 & (1UL << 0)) != 0) goto B30;
+        UnresolvedCall();
 
-    B22:
-        _ = ScreenLayerDeckEditBase.DeckListData;
+    B30:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        return;
+
+    B31:
+        if (x8 == 0) goto B19;
         if (x0 == 0) goto B19;
         DeckListView.DeckListData.DisabledSaveDeck(/* … */);
         if (w0 == 0) goto B16;
@@ -628,10 +834,10 @@ class ScreenLayerDeckEdit
         TailCall(Sekai.DeckUtility.ShowNotSavedDeckDialog);
 
     B16:
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
 
-    B20:
+    B33:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
@@ -642,17 +848,235 @@ class ScreenLayerDeckEdit
         UnresolvedCall();
     }
 
-    private UniTaskVoid SaveDeckWithExit()
+    private void PlayMovies(DeckCardView[] cardViews, CardMemorialImageCoverMoviePlayer[] players, CancellationToken ct)
     {
-        // Async MoveNext: 664 bytes, 31 blocks, 10 conditional branches.
-        // Async call: Sekai.DeckEditWorldBloomInitialModel.SetShouldSupportDeckCreateFlag x1
-        // Async call: Sekai.ScreenLayerDeckEdit.<>n__0 x1
-        // Async call: Sekai.ScreenLayerDeckEditBase.ExecuteEditAPI x1
-        // Generated implementations: 2, 676 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
 
-    B3:
+    B2:
+        if (x20 == 0) goto B38;
+        // cmp w8, #1
+        if (x21 == 0) goto B35;
+        if (ArmCondition.LT) goto B36;
+        goto B8;
+
+    B6:
+        DeckCardView.RestoreCoverImage(/* … */);
+
+    B7:
+        // cmp x24, x8
+        if (ArmCondition.GE) goto B36;
+
+    B8:
+        // cmp x24, x8
+        if (x1 == 0) goto B12;
+        if (ArmCondition.HS) goto B37;
+        if (x0 == 0) goto B38;
+        DeckCardView.PlayMemorialMovie(/* … */);
+        goto B7;
+
+    B12:
+        if (ArmCondition.HS) goto B37;
+        if (w8 == 0) goto B16;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B7;
+        goto B17;
+
+    B16:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B7;
+
+    B17:
+        // cmp x24, x8
+        if (ArmCondition.HS) goto B37;
+        if (x0 == 0) goto B38;
+        _ = DeckCardView.NeedsMoviePlayback;
+        if (w0 == 0) goto B7;
+        // cmp x24, x8
+        if (ArmCondition.HS) goto B37;
+        if (x0 == 0) goto B38;
+        _ = DeckCardView.MoviePlayerKey;
+        System.String.Concat(/* … */);
+        if (x8 == 0) goto B30;
+        if ((w8 & (1UL << 0)) == 0) goto B31;
+
+    B24:
+        if (w8 == 0) goto B32;
+
+    B25:
+        if ((w8 & (1UL << 0)) == 0) goto B33;
+
+    B26:
+        if (w8 == 0) goto B34;
+
+    B27:
+        CP.LogUtility.LogError(/* … */);
+        // cmp x24, x8
+        if (ArmCondition.HS) goto B37;
+        if (x0 != 0) goto B6;
+        goto B38;
+
+    B30:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B24;
+
+    B31:
+        UnresolvedCall();
+        if (w8 != 0) goto B25;
+
+    B32:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+
+    B33:
+        UnresolvedCall();
+        if (w8 != 0) goto B27;
+
+    B34:
+        UnresolvedCall();
+        goto B27;
+
+    B35:
+        if (ArmCondition.GE) goto B38;
+
+    B36:
+        return;
+
+    B37:
+        UnresolvedCall();
+
+    B38:
+        UnresolvedCall();
+    }
+
+    private CardMemorialImageCoverMoviePlayer[] RentCoverPlayers(DeckCardView[] cardViews)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B25;
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B24;
+        goto B8;
+
+    B5:
+        // cmp x24, x8
+        if (ArmCondition.HS) goto B26;
+        UnresolvedCall();
+
+    B7:
+        // cmp x24, x8
+        if (ArmCondition.GE) goto B24;
+
+    B8:
+        if (w8 == 0) goto B11;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B7;
+        goto B12;
+
+    B11:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B7;
+
+    B12:
+        // cmp x24, x8
+        if (ArmCondition.HS) goto B26;
+        if (x0 == 0) goto B25;
+        _ = DeckCardView.NeedsMoviePlayback;
+        if (w0 == 0) goto B7;
+        // cmp x24, x8
+        if (ArmCondition.HS) goto B26;
+        if (x0 == 0) goto B25;
+        _ = DeckCardView.MoviePlayerKey;
+        // cmp x24, x8
+        if (ArmCondition.HS) goto B26;
+        if (x8 == 0) goto B25;
+        if (x23 == 0) goto B25;
+        ImageCoverMoviePlayerContainer.RentCoverPlayer(/* … */);
+        if (x21 == 0) goto B25;
+        if (x0 == 0) goto B5;
+        UnresolvedCall();
+        if (x0 != 0) goto B5;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B24:
+        return Result();
+
+    B25:
+        UnresolvedCall();
+
+    B26:
+        UnresolvedCall();
+    }
+
+    private void RestoreCoverImagesForNonMovieCards(DeckCardView[] cardViews)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B17;
+        goto B7;
+
+    B5:
+        DeckCardView.RestoreCoverImage(/* … */);
+
+    B6:
+        // cmp x21, x8
+        if (ArmCondition.GE) goto B17;
+
+    B7:
+        if (w8 == 0) goto B10;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
+        goto B11;
+
+    B10:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
+
+    B11:
+        // cmp x21, x8
+        if (ArmCondition.HS) goto B18;
+        if (x0 == 0) goto B16;
+        _ = DeckCardView.NeedsMoviePlayback;
+        if ((w0 & (1UL << 0)) != 0) goto B6;
+        // cmp x21, x8
+        if (ArmCondition.HS) goto B18;
+        if (x0 != 0) goto B5;
+
+    B16:
+        UnresolvedCall();
+
+    B17:
+        return;
+
+    B18:
+        UnresolvedCall();
+    }
+
+    private UniTaskVoid SaveDeckWithExit()
+    {
+        // Async MoveNext: 1324 bytes, 70 blocks, 26 conditional branches.
+        // Async call: Sekai.DeckEditWorldBloomInitialModel.SetShouldSupportDeckCreateFlag x1
+        // Async call: Sekai.ScreenLayerDeckEditBase.ExecuteEditAPI x1
+        // Generated implementations: 2, 1336 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
@@ -661,7 +1085,7 @@ class ScreenLayerDeckEdit
 
     protected override void SetCallback()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -672,7 +1096,7 @@ class ScreenLayerDeckEdit
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         ScreenLayerDeckEditBase.SetCallback(/* … */);
         if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;
@@ -703,9 +1127,13 @@ class ScreenLayerDeckEdit
 
     protected override void SetInteractive(bool interactive)
     {
-        ScreenLayerDeckEditBase.SetInteractive(/* … */);
+        if (x0 == 0) goto B6;
+        DeckListEditController.SetInteractive(/* … */);
         ScreenLayerDeckEdit.UpdateMainDeckSettingButton(/* … */);
         TailCall(Sekai.ScreenLayerDeckEdit.UpdateResetButton);
+
+    B6:
+        UnresolvedCall();
     }
 
     private void SetSupportDeckEditCardSelect(CardDeckCutOutViewDataBase data)
@@ -739,7 +1167,8 @@ class ScreenLayerDeckEdit
 
     private void SetupDefaultDeckEditView()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        // Generated implementations: 1, 192 bytes total.
+        if ((w8 & (1UL << 0)) == 0) goto B14;
         if (w8 == 0) goto B5;
 
     B2:
@@ -747,7 +1176,10 @@ class ScreenLayerDeckEdit
         if (w0 != 0) goto B6;
         goto B9;
 
-    B4:
+    B14:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         if (w8 != 0) goto B2;
 
@@ -768,7 +1200,35 @@ class ScreenLayerDeckEdit
         ScreenLayerDeckEdit.UpdateMainDeckSettingButton(/* … */);
         ScreenLayerDeckEdit.UpdateResetButton(/* … */);
         ScreenLayerDeckEdit.SetupEventBonusView(/* … */);
-        TailCall(Sekai.ScreenLayerDeckEdit.UpdateTotalPowerView);
+        ScreenLayerDeckEdit.UpdateTotalPowerView(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 == 0) goto B20;
+        if (x2 != 0) goto B24;
+        goto B21;
+
+    B20:
+        UnresolvedCall();
+        if (x2 != 0) goto B24;
+
+    B21:
+        if (w9 != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B24:
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        return;
 
     B11:
         UnresolvedCall();
@@ -897,21 +1357,25 @@ class ScreenLayerDeckEdit
 
     private void SetupSupportDeckEditView()
     {
+        // Generated implementations: 1, 192 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
 
     B2:
         EventUtility.GetDisplayableMasterEvent(/* … */);
         UnresolvedCall();
-        if (x0 == 0) goto B7;
+        if (x0 == 0) goto B17;
         MasterEvent.IsWorldBloomEvent(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B7;
+        if ((w0 & (1UL << 0)) == 0) goto B17;
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B9;
         goto B12;
 
-    B7:
+    B17:
         ScreenLayerDeckEdit.SetupDefaultDeckEditView(/* … */);
         TailCall(Sekai.ScreenLayerDeckEdit.ShowExpiredSupportDeckEditDialog);
 
@@ -933,7 +1397,35 @@ class ScreenLayerDeckEdit
         DeckListEditController.SetupView(/* … */);
         ScreenLayerDeckEdit.UpdateMainDeckSettingButton(/* … */);
         ScreenLayerDeckEdit.UpdateResetButton(/* … */);
-        TailCall(Sekai.ScreenLayerDeckEdit.SetupEventBonusView);
+        ScreenLayerDeckEdit.SetupEventBonusView(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+        UnresolvedCall();
+
+    B20:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 == 0) goto B23;
+        if (x2 != 0) goto B27;
+        goto B24;
+
+    B23:
+        UnresolvedCall();
+        if (x2 != 0) goto B27;
+
+    B24:
+        if (w9 != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B27:
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        return;
 
     B14:
         UnresolvedCall();
@@ -941,12 +1433,20 @@ class ScreenLayerDeckEdit
 
     protected override void SetupView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
-        ScreenLayerDeckEditBase.SetupView(/* … */);
+    B12:
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        ScreenLayerDeckEditBase.Setup(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B7;
+        UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B7;
@@ -1121,6 +1621,89 @@ class ScreenLayerDeckEdit
         UnresolvedCall();
     }
 
+    private void StopMemorialAnimations()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        ScreenLayerDeckEdit.StopMemorialAnimationsAsync(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
+    }
+
+    private UniTask StopMemorialAnimationsAsync()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B5;
+        System.Threading.CancellationTokenSource.Cancel(/* … */);
+        if (x0 == 0) goto B5;
+        System.Threading.CancellationTokenSource.Dispose(/* … */);
+
+    B5:
+        UnresolvedCall();
+        if (x8 == 0) goto B26;
+        if (w8 == 0) goto B9;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B10;
+        goto B18;
+
+    B9:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B18;
+
+    B10:
+        if (x8 == 0) goto B26;
+        if (x0 == 0) goto B26;
+        DeckListView.GetDeckCardViews(/* … */);
+        if (x0 == 0) goto B26;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B18;
+        goto B16;
+
+    B15:
+        // cmp x23, w8, sxtw
+        if (ArmCondition.GE) goto B18;
+
+    B16:
+        if (x21 == 0) goto B15;
+        DeckCardView.DetachMoviePlayer(/* … */);
+        DeckCardView.RestoreCoverImage(/* … */);
+        goto B15;
+
+    B18:
+        if (w8 == 0) goto B22;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B23;
+
+    B20:
+        if (x0 == 0) goto B26;
+        ImageCoverMoviePlayerContainer.ReturnAll(/* … */);
+        return Result();
+
+    B22:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B20;
+
+    B23:
+        if (w8 != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
+        return Result();
+
+    B26:
+        UnresolvedCall();
+    }
+
     private void UpdateButton()
     {
         ScreenLayerDeckEdit.UpdateMainDeckSettingButton(/* … */);
@@ -1129,29 +1712,25 @@ class ScreenLayerDeckEdit
 
     private void UpdateMainDeckResetButton()
     {
-        _ = ScreenLayerDeckEditBase.DeckListView;
-        if (x0 == 0) goto B16;
-        _ = ScreenLayerDeckEditBase.DeckListData;
-        if (x0 == 0) goto B16;
-        // cmp w20, w8
+        if (x8 == 0) goto B16;
+        if (x10 == 0) goto B16;
+        if (x9 == 0) goto B16;
+        // cmp w8, w10
         if (ArmCondition.EQ) goto B8;
-        _ = ScreenLayerDeckEditBase.DeckListData;
-        if (x0 == 0) goto B16;
-        _ = ScreenLayerDeckEditBase.DeckListView;
-        if (x0 == 0) goto B16;
-        if (x20 == 0) goto B16;
-        // cmp w8, w9
+        if (x9 == 0) goto B16;
+        // cmp w8, w10
         if (ArmCondition.HS) goto B17;
         if (x0 == 0) goto B16;
         DeckView.DeckData.IsEmptyDeck(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B25;
+        if ((w0 & (1UL << 0)) == 0) goto B32;
 
     B8:
         if (x0 != 0) goto B12;
         goto B16;
 
-    B25:
-        _ = ScreenLayerDeckEditBase.IsMemberSwapMode;
+    B32:
+        if (x0 == 0) goto B16;
+        _ = DeckListEditController.IsMemberSwapMode;
         if (x0 == 0) goto B16;
 
     B12:
@@ -1173,21 +1752,16 @@ class ScreenLayerDeckEdit
 
     private void UpdateMainDeckSettingButton()
     {
-        _ = ScreenLayerDeckEditBase.DeckListView;
-        if (x0 == 0) goto B14;
-        _ = ScreenLayerDeckEditBase.DeckListData;
-        if (x0 == 0) goto B14;
-        // cmp w20, w8
-        if (ArmCondition.NE) goto B19;
+        if (x8 == 0) goto B14;
+        if (x10 == 0) goto B14;
+        if (x9 == 0) goto B14;
+        // cmp w8, w10
+        if (ArmCondition.NE) goto B27;
         goto B9;
 
-    B19:
-        _ = ScreenLayerDeckEditBase.DeckListData;
-        if (x0 == 0) goto B14;
-        _ = ScreenLayerDeckEditBase.DeckListView;
-        if (x0 == 0) goto B14;
-        if (x20 == 0) goto B14;
-        // cmp w8, w9
+    B27:
+        if (x9 == 0) goto B14;
+        // cmp w8, w10
         if (ArmCondition.HS) goto B15;
         if (x0 == 0) goto B14;
         DeckView.DeckData.IsEnoughMemberDeck(/* … */);
@@ -1210,17 +1784,48 @@ class ScreenLayerDeckEdit
         UnresolvedCall();
     }
 
+    private UniTask UpdateMemorialAnimations()
+    {
+        // Async MoveNext: 1828 bytes, 124 blocks, 46 conditional branches.
+        // Async call: CP.LogUtility.LogException x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
+        // Async call: Sekai.DeckCardView.RestoreCoverImage x1
+        // Async call: Sekai.DeckCardView.get_NeedsMoviePlayback x1
+        // Async call: Sekai.DeckListView.GetDeckCardViews x1
+        // Async call: Sekai.ImageCoverMoviePlayerContainer.ReturnInactive x1
+        // Async call: Sekai.ImageCoverMoviePlayerContainer.Setup x1
+        // Async call: Sekai.ImageCoverMoviePlayerContainer.WaitForPendingDisposesAsync x1
+        // Async call: Sekai.ScreenLayerDeckEdit.CollectActiveMovieCardKeys x1
+        // Async call: Sekai.ScreenLayerDeckEdit.PlayMovies x1
+        // Async call: Sekai.ScreenLayerDeckEdit.RentCoverPlayers x1
+        // Async call: Sekai.ScreenLayerDeckEdit.RestoreCoverImagesForNonMovieCards x1
+        // Async call: System.Threading.CancellationTokenSource..ctor x1
+        // Async call: System.Threading.CancellationTokenSource.Cancel x1
+        // Async call: System.Threading.CancellationTokenSource.Dispose x1
+        // Async call: System.Threading.CancellationTokenSource.get_Token x1
+        // Async call: UnityEngine.Object.op_Equality x3
+        // Generated implementations: 2, 1840 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     private void UpdateNameEditInputFieldText()
     {
-        _ = ScreenLayerDeckEditBase.DeckListData;
-        if (x0 == 0) goto B8;
-        _ = ScreenLayerDeckEditBase.DeckListView;
-        if (x0 == 0) goto B8;
-        if (x21 == 0) goto B8;
-        // cmp w8, w9
+        if (x8 == 0) goto B8;
+        if (x10 == 0) goto B8;
+        if (x9 == 0) goto B8;
+        if (x8 == 0) goto B8;
+        // cmp w9, w10
         if (ArmCondition.HS) goto B9;
         if (x8 == 0) goto B8;
-        if (x19 == 0) goto B8;
+        if (x0 == 0) goto B8;
         TailCall(TMPro.TMP_InputField.set_text);
 
     B8:
@@ -1278,14 +1883,14 @@ class ScreenLayerDeckEdit
     private void UpdateTotalPowerView()
     {
         if (x0 == 0) goto B7;
-        if (w8 == 0) goto B9;
+        if (w9 == 0) goto B12;
         return;
 
-    B9:
+    B12:
         _ = DeckListEditController.CurrentDeckData;
-        if (x20 == 0) goto B7;
+        if (x19 == 0) goto B7;
         TotalPowerDataModel.UpdateDeckData(/* … */);
-        _ = ScreenLayerDeckEditBase.DeckListView;
+        if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
         TailCall(Sekai.DeckListView.SetTotalPower);
 
@@ -1295,12 +1900,63 @@ class ScreenLayerDeckEdit
 
     protected override void UpdateView()
     {
+        // Generated implementations: 1, 192 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B6:
         ScreenLayerDeckEditBase.UpdateView(/* … */);
         if (x0 == 0) goto B2;
         DeckListEditController.UpdateSupportDeckView(/* … */);
         ScreenLayerDeckEdit.UpdateMainDeckSettingButton(/* … */);
         ScreenLayerDeckEdit.UpdateResetButton(/* … */);
-        TailCall(Sekai.ScreenLayerDeckEdit.UpdateNameEditInputFieldText);
+        ScreenLayerDeckEdit.UpdateNameEditInputFieldText(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 == 0) goto B12;
+        if (x22 != 0) goto B16;
+        goto B13;
+
+    B12:
+        UnresolvedCall();
+        if (x22 != 0) goto B16;
+
+    B13:
+        if (w9 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B16:
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        if (w8 == 0) goto B19;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B20;
+        goto B22;
+
+    B19:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B22;
+
+    B20:
+        if (x0 == 0) goto B2;
+        DeckEditCardSelector.RefreshMemorializationIcons(/* … */);
+
+    B22:
+        return;
 
     B2:
         UnresolvedCall();

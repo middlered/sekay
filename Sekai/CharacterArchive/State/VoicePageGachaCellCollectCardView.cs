@@ -46,6 +46,8 @@ class VoicePageGachaCellCollectCardView
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x22 == 0) goto B25;
         CallIndirect(x9);
+        if (x0 == 0) goto B25;
+        UIPartsCardThumbnail.SetMemorialEffect(/* … */);
         if (x8 == 0) goto B25;
         if (x0 == 0) goto B25;
         UIPartsCardInfoView.SetActiveAttribute(/* … */);

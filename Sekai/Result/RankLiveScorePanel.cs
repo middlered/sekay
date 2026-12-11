@@ -10,11 +10,12 @@ class RankLiveScorePanel
 
     public UniTask PlayEndAnimation()
     {
-        // Async MoveNext: 1004 bytes, 61 blocks, 26 conditional branches.
+        // Async MoveNext: 1268 bytes, 73 blocks, 30 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1016 bytes total.
+        // Generated implementations: 2, 1280 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -26,10 +27,34 @@ class RankLiveScorePanel
         return Result();
     }
 
+    private UniTask PlayMoviesAsync(CancellationToken externalCt)
+    {
+        // Async MoveNext: 1600 bytes, 96 blocks, 36 conditional branches.
+        // Async call: CP.LogUtility.LogError x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
+        // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
+        // Async call: Sekai.RankMatchScoreDetailPlayerView.PlayMemorialAnimationAsync x2
+        // Async call: System.String.Format x1
+        // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
+        // Async call: System.Threading.CancellationTokenSource.get_Token x1
+        // Async call: UnityEngine.MonoBehaviour.get_destroyCancellationToken x1
+        // Generated implementations: 2, 1612 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     public void SetData(RankLiveScorePanel.Data data, Action<long> onClickOtherProfile)
     {
         // Generated implementations: 1, 72 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -39,10 +64,10 @@ class RankLiveScorePanel
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B17;
+        if (x21 == 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B17;
@@ -73,6 +98,10 @@ class RankLiveScorePanel
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
+        if (x8 == 0) goto B17;
+        CardMemorialUtility.CanPlayMemorialAnimation(/* … */);
+        if (x8 == 0) goto B17;
+        CardMemorialUtility.CanPlayMemorialAnimation(/* … */);
         return;
 
     B17:
@@ -92,12 +121,12 @@ class RankLiveScorePanel
 
     public UniTask Show(CancellationToken token)
     {
-        // Async MoveNext: 572 bytes, 25 blocks, 10 conditional branches.
-        // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
+        // Async MoveNext: 736 bytes, 29 blocks, 11 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x2
         // Async call: Sekai.Result.RankLiveScorePanel.UpdateLateFastResult x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 584 bytes total.
+        // Generated implementations: 2, 748 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -123,6 +152,26 @@ class RankLiveScorePanel
 
     B4:
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private UniTask StopMemorialAnimationsAsync()
+    {
+        // Async MoveNext: 1388 bytes, 83 blocks, 32 conditional branches.
+        // Async call: CP.LogUtility.LogError x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
+        // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
+        // Async call: Sekai.RankMatchScoreDetailPlayerView.StopMemorialAnimationAsync x2
+        // Async call: System.String.Format x1
+        // Generated implementations: 2, 1400 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

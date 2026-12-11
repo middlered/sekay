@@ -8,6 +8,38 @@ class MultiLivePlayerDeckCardView
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
+    private CardMemorialMoviePlayerData CreateMoviePlayerData()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B7;
+        if (x8 == 0) goto B7;
+        _ = CardViewDataBase.IsMemorialized;
+        if (w0 == 0) goto B7;
+        if (x8 == 0) goto B8;
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        TailCall(Sekai.CardMemorialMovieDataCreator.Create);
+
+    B7:
+        return Result();
+
+    B8:
+        UnresolvedCall();
+    }
+
+    private bool HasMemorialMovie()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.CardViewDataBase.get_IsMemorialized);
+
+    B2:
+        return Result();
+    }
+
     private void OnFinishLoadAssetBundle(AssetManager.BundleElement element)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -175,7 +207,7 @@ class MultiLivePlayerDeckCardView
         UnityEngine.GameObject.SetActive(/* … */);
 
     B11:
-        if (w25 == 0) goto B32;
+        if (w25 == 0) goto B52;
         if (x8 == 0) goto B42;
         if (x8 == 0) goto B34;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -220,7 +252,9 @@ class MultiLivePlayerDeckCardView
         if (x0 == 0) goto B42;
         UIPartsCardInfoView.SetActiveMasterLv(/* … */);
 
-    B32:
+    B52:
+        MultiLivePlayerDeckCardView.CreateMoviePlayerData(/* … */);
+        UnresolvedCall();
 
     B33:
         return;
@@ -255,6 +289,29 @@ class MultiLivePlayerDeckCardView
         UnresolvedCall();
     }
 
+    private bool ShouldPlayMemorialMovie()
+    {
+        if (x8 == 0) goto B5;
+        if (x8 == 0) goto B5;
+        _ = CardViewDataBase.ShouldPlayMemorialAnimation;
+        if (w0 == 0) goto B6;
+        if (x8 == 0) goto B7;
+
+    B5:
+        return Result();
+
+    B6:
+        return Result();
+
+    B7:
+        UnresolvedCall();
+    }
+
+    public CustomImage get_CardImage()
+    {
+        return Result();
+    }
+
     public RectTransform get_CardTransform()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -271,6 +328,34 @@ class MultiLivePlayerDeckCardView
 
     B6:
         UnresolvedCall();
+    }
+
+    public CardMemorialMoviePlayerData get_MoviePlayerData()
+    {
+        return Result();
+    }
+
+    public bool get_ShouldPlayMemorialAnimation()
+    {
+        if (x8 == 0) goto B5;
+        if (x8 == 0) goto B5;
+        _ = CardViewDataBase.ShouldPlayMemorialAnimation;
+        if (w0 == 0) goto B6;
+        if (x8 == 0) goto B7;
+
+    B5:
+        return Result();
+
+    B6:
+        return Result();
+
+    B7:
+        UnresolvedCall();
+    }
+
+    private void set_MoviePlayerData(CardMemorialMoviePlayerData value)
+    {
+        TailCall(Unresolved);
     }
 
 }

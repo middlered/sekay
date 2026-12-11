@@ -317,7 +317,7 @@ class MultiLiveRoomMatchingController
 
     public UniTask StartPrivateRoom(MultiLiveRoomMatchingController.PrivateRoomStartOptions options)
     {
-        // Async MoveNext: 2316 bytes, 124 blocks, 41 conditional branches.
+        // Async MoveNext: 2352 bytes, 127 blocks, 42 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.AttachRoomModule x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.CheerfulCarnival.MultiplayControllerBase<object>.CancelCore x1
@@ -331,7 +331,7 @@ class MultiLiveRoomMatchingController
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 5, 2508 bytes total.
+        // Generated implementations: 5, 2544 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

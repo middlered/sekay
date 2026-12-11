@@ -212,7 +212,7 @@ class PlayerManager
     B2:
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B91;
+        if (w0 != 0) goto B93;
         goto B64;
 
     B5:
@@ -220,9 +220,9 @@ class PlayerManager
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B64;
 
-    B91:
+    B93:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<SuperVirtualLive.PlayerManager.<>c__DisplayClass56_0>(/* … */);
         UnityEngine.Resources.Load<object>(/* … */);
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         if (x23 == 0) goto B65;
@@ -805,16 +805,15 @@ class PlayerManager
 
     public void FinishJumpTime()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B44;
+        if ((w8 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B44:
-        if (x0 == 0) goto B18;
-        SuperVirtualLive.LivePlayerController.FinishJumpTime(/* … */);
+    B46:
+        if (x8 == 0) goto B18;
         if (x0 == 0) goto B18;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         if (x0 == 0) goto B18;
@@ -826,19 +825,19 @@ class PlayerManager
         if ((w9 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
-        goto B39;
+        goto B48;
 
     B30:
-        if ((w9 & (1UL << 0)) != 0) goto B39;
+        if ((w9 & (1UL << 0)) != 0) goto B48;
 
     B11:
         UnresolvedCall();
 
-    B39:
+    B48:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B17;
-        if (x8 == 0) goto B17;
+        if (x0 == 0) goto B17;
+        SuperVirtualLive.PlayerView.FinishJumpMode(/* … */);
         goto B6;
 
     B15:
@@ -1628,7 +1627,7 @@ class PlayerManager
 
     public void OnInstantiatedPlayer(RoomBase room, PlayerView playerView, NetworkView networkView)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B72;
+        if ((w8 & (1UL << 0)) != 0) goto B73;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1685,9 +1684,9 @@ class PlayerManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B72:
+    B73:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<SuperVirtualLive.PlayerManager.<>c__DisplayClass60_0>(/* … */);
         if (x25 == 0) goto B46;
         UnresolvedCall();
         if (x0 == 0) goto B46;
@@ -1896,7 +1895,7 @@ class PlayerManager
         if (x0 == 0) goto B36;
         Multiplay.ScreenLayerVirtualLiveLobbyHUD.SetupPlayerName(/* … */);
         UnresolvedCall();
-        goto B55;
+        goto B57;
 
     B46:
         UnresolvedCall();
@@ -1909,7 +1908,7 @@ class PlayerManager
         if (x0 == 0) goto B36;
         UnityEngine.GameObject.SetActive(/* … */);
 
-    B55:
+    B57:
         SuperVirtualLive.PlayerView.ActivateGestureHandler(/* … */);
         if (x8 == 0) goto B36;
         if (x0 == 0) goto B36;
@@ -2003,12 +2002,12 @@ class PlayerManager
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B7;
-        goto B15;
+        goto B16;
 
     B6:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B15;
+        if (w0 == 0) goto B16;
 
     B7:
         if (x0 == 0) goto B13;
@@ -2016,7 +2015,7 @@ class PlayerManager
         if (x0 == 0) goto B13;
         UnityEngine.GameObject.SetActive(/* … */);
 
-    B15:
+    B16:
         SuperVirtualLive.PlayerView.ActivateGestureHandler(/* … */);
         if (x8 == 0) goto B13;
         if (x0 == 0) goto B13;
@@ -3033,18 +3032,26 @@ class PlayerManager
 
     public LivePlayerController SetupLivePlayerController(SuperVirtualLiveBaseController controller)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
 
-    B31:
+    B35:
         UnresolvedCall();
-        CallConstructor<SuperVirtualLive.LivePlayerController>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B37;
+        UnresolvedCall();
+
+    B37:
+        UnresolvedCall();
+        CallConstructor<UnityEngine.AI.NavMeshPath>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B9;
         CallIndirect(x9);
         if (x19 == 0) goto B9;
         CallIndirect(x9);
-        if (x21 == 0) goto B9;
+        if (x20 == 0) goto B9;
         SuperVirtualLive.PlayerControllerBase.BindUpdateProperty(/* … */);
         if (x0 == 0) goto B9;
         SuperVirtualLive.PlayerControllerBase.InitializeStatus(/* … */);
@@ -3056,10 +3063,10 @@ class PlayerManager
 
     public LobbyPlayerController SetupLobbyPlayerController(LobbyControllerBase controller)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B16:
+    B18:
         UnresolvedCall();
         CallConstructor<SuperVirtualLive.LobbyPlayerController>(/* … */);
         UnresolvedCall();
@@ -3067,7 +3074,7 @@ class PlayerManager
         CallIndirect(x9);
         if (x19 == 0) goto B7;
         _ = SuperVirtualLive.LobbyControllerBase.LobbyRoomBase;
-        if (x20 == 0) goto B7;
+        if (x21 == 0) goto B7;
         SuperVirtualLive.PlayerControllerBase.BindUpdateProperty(/* … */);
         if (x0 == 0) goto B7;
         SuperVirtualLive.PlayerControllerBase.InitializeStatus(/* … */);
@@ -3111,16 +3118,15 @@ class PlayerManager
 
     public void StartJumpTime(JumpEvent jumpEvent)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B3:
-        if (x0 == 0) goto B19;
-        SuperVirtualLive.LivePlayerController.StartJumpTime(/* … */);
+    B42:
+        if (x8 == 0) goto B19;
         if (x0 == 0) goto B19;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         if (x0 == 0) goto B19;
@@ -3202,16 +3208,15 @@ class PlayerManager
 
     public void StartJumpTime(JumpTimeBehaviour.EventData jumpEvent)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B3:
-        if (x0 == 0) goto B19;
-        SuperVirtualLive.LivePlayerController.StartJumpTime(/* … */);
+    B42:
+        if (x8 == 0) goto B19;
         if (x0 == 0) goto B19;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         if (x0 == 0) goto B19;
@@ -3293,16 +3298,15 @@ class PlayerManager
 
     public void StartJumpTime(float maxHeight, float powerMin, float powerMax, float gravity, bool isInfinite)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x0 == 0) goto B20;
-        SuperVirtualLive.LivePlayerController.StartJumpTime(/* … */);
+    B30:
+        if (x8 == 0) goto B20;
         if (x0 == 0) goto B20;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         if (x0 == 0) goto B20;
@@ -3540,37 +3544,32 @@ class PlayerManager
     B38:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B56;
-        if (x0 == 0) goto B57;
+        if (x20 == 0) goto B58;
+        if (x0 == 0) goto B59;
         _ = UnityEngine.Transform.position;
         if (w8 != 0) goto B90;
         UnresolvedCall();
 
     B90:
-        if (x8 == 0) goto B107;
+        if (x8 == 0) goto B56;
         if ((w8 & (1UL << 0)) == 0) goto B45;
         UnityEngine.GeometryUtility.TestPlanesAABB(/* … */);
-        goto B101;
+        goto B109;
 
     B45:
 
-    B101:
+    B109:
         SuperVirtualLive.PlayerView.SetVisible(/* … */);
         SuperVirtualLive.PlayerView.UpdateView(/* … */);
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B104;
-        if (x0 == 0) goto B59;
-        Avatar.AudienceAvatar.UpdatePlayableAnimatorLevel(/* … */);
-
-    B104:
+        SuperVirtualLive.PlayerView.UpdatePlayableAnimationLevel(/* … */);
         SuperVirtualLive.PlayerView.UpdateFloat(/* … */);
-        if (x8 == 0) goto B58;
-        if ((w8 & (1UL << 0)) == 0) goto B106;
+        if (x8 == 0) goto B57;
+        if ((w8 & (1UL << 0)) == 0) goto B111;
         SuperVirtualLive.PlayerView.ChenckBenchDuplicate(/* … */);
         SuperVirtualLive.PlayerView.ChenckSwingDuplicate(/* … */);
         goto B32;
 
-    B106:
+    B111:
         SuperVirtualLive.PlayerManager.SetAlphaByCameraDistance(/* … */);
         SuperVirtualLive.PlayerView.UpdateArea(/* … */);
         goto B32;
@@ -3580,10 +3579,6 @@ class PlayerManager
 
     B96:
         return;
-
-    B107:
-        UnresolvedCall();
-        goto B60;
 
     B56:
         UnresolvedCall();
@@ -3604,7 +3599,6 @@ class PlayerManager
 
     B61:
         UnresolvedCall();
-        goto B97;
         goto B97;
         goto B97;
         goto B97;
@@ -3654,7 +3648,7 @@ class PlayerManager
 
     B4:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B129;
+        if ((w0 & (1UL << 0)) == 0) goto B145;
         goto B141;
 
     B6:
@@ -3666,11 +3660,11 @@ class PlayerManager
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B141;
 
-    B129:
-        if (w8 != 0) goto B131;
+    B145:
+        if (w9 != 0) goto B147;
         UnresolvedCall();
 
-    B131:
+    B147:
         UnityEngine.Object.op_Inequality(/* … */);
         if (x0 == 0) goto B12;
         CallIndirect(x9);
@@ -3752,12 +3746,12 @@ class PlayerManager
     B45:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B142;
-        if (x8 == 0) goto B66;
+        if (x20 == 0) goto B66;
+        if (x8 == 0) goto B67;
         CP.TextUtility.StringToLong(/* … */);
         Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B39;
-        if (x0 == 0) goto B67;
+        if (x0 == 0) goto B68;
         _ = UnityEngine.Transform.position;
         if (w8 != 0) goto B114;
         UnresolvedCall();
@@ -3766,22 +3760,20 @@ class PlayerManager
         if (x8 == 0) goto B69;
         if ((w8 & (1UL << 0)) == 0) goto B54;
         UnityEngine.GeometryUtility.TestPlanesAABB(/* … */);
-        goto B134;
+        goto B148;
 
     B54:
 
-    B134:
+    B148:
         SuperVirtualLive.PlayerView.UpdateView(/* … */);
         SuperVirtualLive.PlayerView.UpdateFloat(/* … */);
-        if (x0 == 0) goto B70;
-        _ = UnityEngine.Transform.position;
-        UnityEngine.AI.NavMesh.SamplePosition(/* … */);
-        if (x8 == 0) goto B68;
-        if ((w8 & (1UL << 0)) == 0) goto B138;
+        SuperVirtualLive.PlayerView.IsPositionOnNavMesh(/* … */);
+        if (x8 == 0) goto B70;
+        if ((w8 & (1UL << 0)) == 0) goto B150;
         SuperVirtualLive.PlayerView.SetVisible(/* … */);
         SuperVirtualLive.PlayerView.ChenckBenchDuplicate(/* … */);
         SuperVirtualLive.PlayerView.ChenckSwingDuplicate(/* … */);
-        if ((w22 & (1UL << 0)) != 0) goto B133;
+        if ((w21 & (1UL << 0)) != 0) goto B133;
         _ = UnityEngine.Time.deltaTime;
         // fcmp s0, s12
         if (ArmCondition.LT) goto B39;
@@ -3789,14 +3781,14 @@ class PlayerManager
         UnityEngine.AI.NavMeshAgent.Warp(/* … */);
         goto B133;
 
-    B138:
+    B150:
         SuperVirtualLive.PlayerManager.SetStreamingLiveAlphaByCameraDistance(/* … */);
         SuperVirtualLive.PlayerView.UpdateArea(/* … */);
-        if ((w22 & (1UL << 0)) == 0) goto B140;
+        if ((w21 & (1UL << 0)) == 0) goto B152;
         SuperVirtualLive.PlayerView.SetVisible(/* … */);
         goto B39;
 
-    B140:
+    B152:
         SuperVirtualLive.PlayerView.SetVisible(/* … */);
         goto B39;
 
@@ -3805,10 +3797,6 @@ class PlayerManager
 
     B141:
         return;
-
-    B142:
-        UnresolvedCall();
-        goto B123;
 
     B66:
         UnresolvedCall();
@@ -3837,7 +3825,6 @@ class PlayerManager
         UnresolvedCall();
 
     B123:
-        goto B124;
         goto B124;
         goto B124;
         goto B124;

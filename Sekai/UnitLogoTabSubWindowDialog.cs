@@ -196,38 +196,44 @@ class UnitLogoTabSubWindowDialog
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x9 == 0) goto B84;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B88;
+        if (ArmCondition.LT) goto B126;
 
     B5:
         if (x10 == 0) goto B84;
         if (x10 == 0) goto B84;
         if (ArmCondition.NE) goto B5;
 
-    B88:
+    B126:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B79;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         System.Enum.ToString(/* … */);
         if (x21 == 0) goto B84;
         UserDataManager.GetArchiveEventEpisodeIdByStatus(/* … */);
-        if (x10 == 0) goto B84;
+        if (x21 == 0) goto B84;
         if (x9 == 0) goto B70;
         // cmp w8, #1
         if (ArmCondition.LT) goto B72;
+        goto B131;
 
-    B93:
-        if (x24 == 0) goto B84;
+    B130:
+        // cmp w24, w8
+        if (ArmCondition.GE) goto B159;
+
+    B131:
+        if (x20 == 0) goto B84;
         // cmp w22, #7
         if (ArmCondition.EQ) goto B98;
         if (w22 != 0) goto B99;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B84;
         MasterDataManager.GetMasterEventStoryIdsByUnitRelation(/* … */);
-        goto B101;
+        goto B132;
 
     B98:
 
@@ -236,16 +242,12 @@ class UnitLogoTabSubWindowDialog
         if (x0 == 0) goto B84;
         MasterDataManager.GetMasterEventStoryIdsByUnit(/* … */);
 
-    B101:
+    B132:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-        goto B19;
-
-    B18:
-        if (ArmCondition.GE) goto B50;
 
     B19:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B107;
+        if ((w0 & (1UL << 0)) == 0) goto B147;
         if ((w9 & (1UL << 0)) != 0) goto B102;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B24;
@@ -261,38 +263,64 @@ class UnitLogoTabSubWindowDialog
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x20 == 0) goto B47;
-        if (x0 == 0) goto B48;
+        if (x20 == 0) goto B46;
+        if (x0 == 0) goto B47;
         MasterDataManager.GetMasterEventStory(/* … */);
-        if (x0 == 0) goto B45;
-        if (x22 == 0) goto B46;
+        if (x0 == 0) goto B151;
+        if (x22 == 0) goto B45;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        if (x26 == 0) goto B49;
+        if (x26 == 0) goto B48;
+        if (x9 == 0) goto B137;
         // cmp w8, #1
-        if (x21 == 0) goto B18;
-        if (ArmCondition.LT) goto B19;
+        if (ArmCondition.LT) goto B138;
 
     B34:
         if (x8 == 0) goto B51;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B38;
-        // cmp w20, w8
+        if ((w0 & (1UL << 0)) == 0) goto B145;
+        // cmp w24, w8
         if (ArmCondition.LT) goto B34;
-        goto B19;
+        goto B138;
 
-    B38:
+    B137:
+        // cmp w8, #1
+        if (ArmCondition.GE) goto B50;
+
+    B138:
+        if (x8 == 0) goto B49;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+
+    B140:
+        if (w8 != 0) goto B142;
+        UnresolvedCall();
+
+    B142:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        // cmp x0, x8
+        StoryViewUtility.HasUnreadPairEpisode(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B19;
         if (x8 == 0) goto B52;
         goto B19;
 
-    B107:
+    B145:
+        if (x8 == 0) goto B53;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+        goto B140;
 
-    B108:
+    B147:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x22 != 0) goto B80;
-        // cmp w9, w8
-        if (ArmCondition.LT) goto B93;
-        goto B116;
+
+    B148:
+        // cmp w20, #0x11
+        if (ArmCondition.EQ) goto B130;
+        if (w20 == 0) goto B130;
+        goto B79;
+
+    B151:
+        UnresolvedCall();
+        goto B123;
 
     B45:
         UnresolvedCall();
@@ -315,7 +343,7 @@ class UnitLogoTabSubWindowDialog
         goto B123;
 
     B50:
-        if (x8 != 0) goto B53;
+        if (x8 != 0) goto B152;
 
     B51:
         UnresolvedCall();
@@ -328,10 +356,21 @@ class UnitLogoTabSubWindowDialog
     B53:
         UnresolvedCall();
         goto B123;
+
+    B152:
+        UnresolvedCall();
+        goto B123;
+        goto B114;
+        goto B68;
+        goto B114;
         goto B68;
         goto B68;
         goto B68;
-        goto B68;
+        goto B114;
+        goto B114;
+        goto B114;
+
+    B114:
         goto B68;
         goto B68;
         goto B68;
@@ -347,7 +386,11 @@ class UnitLogoTabSubWindowDialog
         if (ArmCondition.NE) goto B124;
         UnresolvedCall();
         UnresolvedCall();
-        goto B108;
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x22 == 0) goto B148;
+
+    B80:
+        UnresolvedCall();
 
     B70:
         // cmp w8, #1
@@ -356,8 +399,8 @@ class UnitLogoTabSubWindowDialog
 
     B72:
 
-    B116:
-        if (x10 == 0) goto B84;
+    B159:
+        if (x21 == 0) goto B84;
 
     B74:
         if (w8 == 0) goto B81;
@@ -368,9 +411,6 @@ class UnitLogoTabSubWindowDialog
 
     B79:
         return;
-
-    B80:
-        UnresolvedCall();
 
     B81:
         UnresolvedCall();

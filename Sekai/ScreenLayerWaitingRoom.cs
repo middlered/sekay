@@ -241,7 +241,7 @@ class ScreenLayerWaitingRoom
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerWaitingRoom.MaterialData>(/* … */);
         if (x20 == 0) goto B13;
         if (x0 == 0) goto B13;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
@@ -251,7 +251,7 @@ class ScreenLayerWaitingRoom
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerWaitingRoom.MaterialData>(/* … */);
         if (x20 == 0) goto B13;
         if (x0 == 0) goto B13;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
@@ -327,7 +327,7 @@ class ScreenLayerWaitingRoom
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerWaitingRoom.<>c__DisplayClass23_0>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
@@ -422,8 +422,8 @@ class ScreenLayerWaitingRoom
 
     private void OnClickDecide()
     {
-        // Generated implementations: 2, 56 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 60 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -443,9 +443,9 @@ class ScreenLayerWaitingRoom
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B43:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerWaitingRoom.<>c__DisplayClass22_0>(/* … */);
         if (x20 == 0) goto B31;
         UnresolvedCall();
         if (x8 == 0) goto B31;
@@ -816,22 +816,37 @@ class ScreenLayerWaitingRoom
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B25;
+        if (w8 == 0) goto B26;
 
-    B2:
+    B23:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        if (x21 != 0) goto B27;
+        goto B14;
+
+    B25:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B23;
+
+    B26:
+        UnresolvedCall();
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        if (x21 == 0) goto B14;
+
+    B27:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -867,7 +882,7 @@ class ScreenLayerWaitingRoom
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B14;
 
-    B19:
+    B28:
         ScreenManager.ShowBackground(/* … */);
         TailCall(Sekai.ScreenLayerWaitingRoom.Init);
 
@@ -880,7 +895,7 @@ class ScreenLayerWaitingRoom
     B20:
         UnresolvedCall();
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B19;
+        if (x0 != 0) goto B28;
 
     B14:
         UnresolvedCall();
@@ -1027,7 +1042,7 @@ class ScreenLayerWaitingRoom
     private void UpdateGetMaterial(CardRarityType rarity, int num)
     {
         // Generated implementations: 2, 84 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1044,9 +1059,9 @@ class ScreenLayerWaitingRoom
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B47:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerWaitingRoom.<>c__DisplayClass27_0>(/* … */);
         if (x22 == 0) goto B46;
         if (w20 == 0) goto B41;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1097,7 +1112,7 @@ class ScreenLayerWaitingRoom
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerWaitingRoom.MaterialData>(/* … */);
         if (x22 == 0) goto B46;
         if (x0 == 0) goto B46;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
@@ -1231,9 +1246,9 @@ class ScreenLayerWaitingRoom
         // cmp w8, #1
         if (ArmCondition.LT) goto B51;
 
-    B28:
+    B72:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerWaitingRoom.<>c__DisplayClass26_0>(/* … */);
         // cmp w28, w8
         if (ArmCondition.HS) goto B57;
         if (x21 == 0) goto B56;
@@ -1244,7 +1259,7 @@ class ScreenLayerWaitingRoom
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerWaitingRoom.MaterialData>(/* … */);
         if (x8 == 0) goto B56;
         if (x22 == 0) goto B56;
         if (x23 == 0) goto B36;
@@ -1263,7 +1278,7 @@ class ScreenLayerWaitingRoom
         if (x22 == 0) goto B56;
         CallIndirect(x9);
         // cmp w9, w8
-        if (ArmCondition.LT) goto B28;
+        if (ArmCondition.LT) goto B72;
         goto B51;
 
     B42:

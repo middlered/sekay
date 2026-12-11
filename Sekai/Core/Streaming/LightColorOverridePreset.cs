@@ -45,33 +45,42 @@ class LightColorOverridePreset
 
     B10:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B51;
+        if ((w0 & (1UL << 0)) == 0) goto B60;
         if ((w9 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
-        goto B49;
+        goto B56;
 
     B42:
-        if ((w9 & (1UL << 0)) != 0) goto B49;
+        if ((w9 & (1UL << 0)) != 0) goto B56;
 
     B15:
         UnresolvedCall();
 
-    B49:
+    B56:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<Core.Streaming.LightColorOverrideData>(/* … */);
-        if (x20 == 0) goto B23;
-        Core.Streaming.LightColorOverrideData.DeepCopy(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B58;
+        UnresolvedCall();
+
+    B58:
+        UnresolvedCall();
+        CallConstructor<UnityEngine.Gradient>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x27 == 0) goto B23;
+        UnresolvedCall();
+        Core.Streaming.LightColorOverrideData.DeepCopyGradient(/* … */);
+        UnresolvedCall();
         if (x0 == 0) goto B24;
         UnresolvedCall();
         goto B10;
 
-    B51:
+    B60:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B52:
+    B61:
         return;
 
     B23:
@@ -98,7 +107,7 @@ class LightColorOverridePreset
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B52;
+        if (x19 == 0) goto B61;
         UnresolvedCall();
 
     B46:

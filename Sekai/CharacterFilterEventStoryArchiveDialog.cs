@@ -5,7 +5,7 @@ class CharacterFilterEventStoryArchiveDialog
 {
     public CharacterFilterEventStoryArchiveDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.Common2ButtonDialog..ctor);
     }
 
     public ScreenLayerArchiveEventSelect.EventStoryReadStatusFilterType GetCurrentSelectEventStoryReadStatusFilterType()

@@ -147,15 +147,15 @@ class MultiLivePlayerCellCommonInfo
 
     private void LoadCardImage(MultiLivePartyMember data)
     {
-        // Async MoveNext: 912 bytes, 45 blocks, 14 conditional branches.
+        // Async MoveNext: 924 bytes, 45 blocks, 14 conditional branches.
         // Async call: Sekai.AssetBundleNames.GetMemberCutOutName x1
         // Async call: Sekai.CardUtility.GetMasterCard x1
         // Async call: Sekai.UI.UITextureLoader.LoadAsync x1
         // Async call: UnityEngine.Object.op_Equality x1
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -498,7 +498,7 @@ class MultiLivePlayerCellCommonInfo
         Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
         MultiLivePlayerCellCommonInfo.SetupBlockedUserView(/* … */);
-        goto B43;
+        goto B45;
 
     B10:
         if (x0 == 0) goto B19;
@@ -510,7 +510,7 @@ class MultiLivePlayerCellCommonInfo
         CallIndirect(x9);
         MultiLivePlayerCellCommonInfo.LoadHonors(/* … */);
 
-    B43:
+    B45:
         MultiLivePlayerCellCommonInfo.LoadCardImage(/* … */);
 
     B15:
@@ -821,6 +821,29 @@ class MultiLivePlayerCellCommonInfo
 
     B49:
         UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    public CustomRawImage get_CardRawImage()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B8;
+        _ = UI.UITextureLoader.RawImage;
+        if (x0 == 0) goto B6;
+        // cmp w11, w10
+        if (ArmCondition.HS) goto B7;
+
+    B6:
+        return Result();
+
+    B7:
+        // cmp x9, x8
+        return Result();
+
+    B8:
         UnresolvedCall();
     }
 

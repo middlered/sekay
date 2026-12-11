@@ -41,6 +41,15 @@ class DeckListView
         TailCall(Sekai.DeckListView.ChangeDeck);
     }
 
+    public DeckCardView[] GetDeckCardViews()
+    {
+        if (x8 == 0) goto B2;
+        return Result();
+
+    B2:
+        UnresolvedCall();
+    }
+
     private int GetStartTabIndexByLivePlayMode(Nullable<LivePlayMode> livePlayMode)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;

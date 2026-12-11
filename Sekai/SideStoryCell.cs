@@ -228,7 +228,7 @@ class SideStoryCell
 
     private UniTask OnExitStartScenarioCore()
     {
-        // Async MoveNext: 2632 bytes, 173 blocks, 65 conditional branches.
+        // Async MoveNext: 2636 bytes, 173 blocks, 65 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Sekai.CardThumbnailViewDataBase..ctor x1
@@ -250,7 +250,7 @@ class SideStoryCell
         // Async call: Sekai.UserDataManager.GetCard x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
-        // Generated implementations: 4, 2816 bytes total.
+        // Generated implementations: 4, 2820 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -739,6 +739,8 @@ class SideStoryCell
         if (x21 == 0) goto B58;
         CallIndirect(x9);
         if (x0 == 0) goto B58;
+        UIPartsCardThumbnail.SetMemorialEffect(/* … */);
+        if (x0 == 0) goto B58;
         UIPartsThumbnail.set_VisibleInnerText(/* … */);
         if (x0 == 0) goto B58;
         UIPartsCardThumbnail.set_VisibleNew(/* … */);
@@ -811,6 +813,8 @@ class SideStoryCell
         UnresolvedCall();
         if (x0 == 0) goto B58;
         CallIndirect(x9);
+        if (x0 == 0) goto B58;
+        UIPartsCardThumbnail.SetMemorialEffect(/* … */);
         if (x0 == 0) goto B58;
         UIPartsThumbnail.set_VisibleInnerText(/* … */);
         if (x0 == 0) goto B58;

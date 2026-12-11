@@ -5,7 +5,7 @@ class CharaTicketExchangeConfirmDialog
 {
     public CharaTicketExchangeConfirmDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.Common2ButtonDialog..ctor);
     }
 
     public override void Close()

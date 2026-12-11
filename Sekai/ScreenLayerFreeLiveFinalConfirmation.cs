@@ -22,15 +22,23 @@ class ScreenLayerFreeLiveFinalConfirmation
 
     private void CancelChangeUIScreen()
     {
-        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
+        ScreenLayer.ScreenWillExitDone(/* … */);
+        if (x19 == 0) goto B3;
+        ScreenLayerFreeLiveFinalConfirmation.GetDeckCardViewsOrEmpty(/* … */);
+        TailCall(Sekai.DeckMemorialMoviePlaybackController.Update);
+
+    B3:
+        return;
     }
 
     private void CancelLive()
     {
+        if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
-        ScreenLayerFreeLiveCellPhone.StopAllEffect(/* … */);
+        SoloLiveTransitionEffectContent.StopAllEffect(/* … */);
+        if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
-        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.PlayButtonEffect);
+        TailCall(Sekai.SoloLiveTransitionEffectContent.PlayButtonEffect);
 
     B5:
         UnresolvedCall();
@@ -91,10 +99,12 @@ class ScreenLayerFreeLiveFinalConfirmation
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B35;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
+        if (x8 == 0) goto B35;
         if (x0 == 0) goto B35;
-        ScreenLayerFreeLiveCellPhone.StopAllEffect(/* … */);
+        SoloLiveTransitionEffectContent.StopAllEffect(/* … */);
+        if (x8 == 0) goto B35;
         if (x0 == 0) goto B35;
-        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.PlayButtonEffect);
+        TailCall(Sekai.SoloLiveTransitionEffectContent.PlayButtonEffect);
 
     B27:
         if (w8 != 0) goto B29;
@@ -265,10 +275,127 @@ class ScreenLayerFreeLiveFinalConfirmation
         return Result();
     }
 
+    private void ExecuteWillExit()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        ScreenLayerDeckEditBase.OnWillExit(/* … */);
+        if (w8 == 0) goto B5;
+
+    B2:
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B6;
+        goto B15;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        ScreenLayerDeckEditBase.OnWillExit(/* … */);
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B15;
+
+    B6:
+        ScreenManager.GetNextUIScreenType(/* … */);
+        // cmp w0, #0x59
+        if (ArmCondition.EQ) goto B8;
+        // cmp w0, #0xf
+        if (ArmCondition.NE) goto B13;
+
+    B8:
+        ScreenLayer.ScreenWillExitDone(/* … */);
+        _ = ScreenLayerDeckEditBase.DeckListData;
+        if (x0 == 0) goto B15;
+        DeckListView.DeckListData.DisabledSaveDeck(/* … */);
+        if (w0 == 0) goto B14;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        TailCall(Sekai.DeckUtility.ShowNotSavedDeckDialog);
+
+    B13:
+        return;
+
+    B14:
+        TailCall(Sekai.ScreenLayerFreeLiveFinalConfirmation.StartChangeUIScreen);
+
+    B15:
+        UnresolvedCall();
+    }
+
     private Color GetConsecutiveAutoLiveSpriteColor(bool isConsecutiveAutoLive)
     {
         // cmp w1, #0
         TailCall(Sekai.PaletteUtility.GetColor);
+    }
+
+    private IReadOnlyList<DeckCardView> GetDeckCardViewsOrEmpty()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B5;
+        _ = ScreenLayerDeckEditBase.DeckListView;
+        if (w9 == 0) goto B6;
+
+    B2:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B7;
+
+    B3:
+        _ = ScreenLayerDeckEditBase.DeckListView;
+        if (x0 == 0) goto B16;
+        TailCall(Sekai.DeckListView.GetDeckCardViews);
+
+    B5:
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = ScreenLayerDeckEditBase.DeckListView;
+        if (w9 != 0) goto B2;
+
+    B6:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B7:
+        if (x8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
+
+    B9:
+        if (w8 == 0) goto B14;
+
+    B10:
+        if ((w8 & (1UL << 0)) == 0) goto B15;
+
+    B11:
+        return Result();
+
+    B12:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+
+    B13:
+        UnresolvedCall();
+        if (w8 != 0) goto B10;
+
+    B14:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+
+    B15:
+        UnresolvedCall();
+        return Result();
+
+    B16:
+        UnresolvedCall();
     }
 
     private LiveSettingData.LiveModeType GetLiveMode()
@@ -553,8 +680,9 @@ class ScreenLayerFreeLiveFinalConfirmation
         ScreenLayerFreeLiveCellPhone.MusicSelectData.Update(/* … */);
         if (x0 == 0) goto B27;
         ScreenLayerFreeLiveCellPhone.Setup(/* … */);
+        if (x8 == 0) goto B27;
         if (x0 == 0) goto B27;
-        ScreenLayerFreeLiveCellPhone.PlayButtonEffect(/* … */);
+        SoloLiveTransitionEffectContent.PlayButtonEffect(/* … */);
         AutoLiveUtility.IsCreatedConsecutiveAutoLiveData(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B4;
 
@@ -685,14 +813,22 @@ class ScreenLayerFreeLiveFinalConfirmation
     private void OnClickCancelNotSavedDeckDialog()
     {
         // cmp w8, #1
-        if (ArmCondition.NE) goto B10;
+        if (ArmCondition.NE) goto B20;
+        if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
-        ScreenLayerFreeLiveCellPhone.StopAllEffect(/* … */);
+        SoloLiveTransitionEffectContent.StopAllEffect(/* … */);
+        if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
-        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.PlayButtonEffect);
+        TailCall(Sekai.SoloLiveTransitionEffectContent.PlayButtonEffect);
 
-    B10:
-        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
+    B20:
+        ScreenLayer.ScreenWillExitDone(/* … */);
+        if (x20 == 0) goto B22;
+        ScreenLayerFreeLiveFinalConfirmation.GetDeckCardViewsOrEmpty(/* … */);
+        TailCall(Sekai.DeckMemorialMoviePlaybackController.Update);
+
+    B22:
+        return;
 
     B7:
         UnresolvedCall();
@@ -861,14 +997,16 @@ class ScreenLayerFreeLiveFinalConfirmation
 
     private void OnConfirmedToDeckEdit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B11:
+    B14:
+        if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
-        ScreenLayerFreeLiveCellPhone.StopAllEffect(/* … */);
+        SoloLiveTransitionEffectContent.StopAllEffect(/* … */);
+        if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
-        ScreenLayerFreeLiveCellPhone.PlayButtonEffect(/* … */);
+        SoloLiveTransitionEffectContent.PlayButtonEffect(/* … */);
         if (w8 != 0) goto B8;
         UnresolvedCall();
 
@@ -883,10 +1021,12 @@ class ScreenLayerFreeLiveFinalConfirmation
 
     private void OnDownloadError()
     {
+        if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
-        ScreenLayerFreeLiveCellPhone.StopAllEffect(/* … */);
+        SoloLiveTransitionEffectContent.StopAllEffect(/* … */);
+        if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
-        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.PlayButtonEffect);
+        TailCall(Sekai.SoloLiveTransitionEffectContent.PlayButtonEffect);
 
     B5:
         UnresolvedCall();
@@ -894,7 +1034,13 @@ class ScreenLayerFreeLiveFinalConfirmation
 
     protected override void OnEventSetDeck()
     {
-        TailCall(Sekai.ScreenLayerFreeLiveFinalConfirmation.UpdateFormation);
+        ScreenLayerFreeLiveFinalConfirmation.UpdateFormation(/* … */);
+        if (x19 == 0) goto B3;
+        ScreenLayerFreeLiveFinalConfirmation.GetDeckCardViewsOrEmpty(/* … */);
+        TailCall(Sekai.DeckMemorialMoviePlaybackController.Update);
+
+    B3:
+        return;
     }
 
     protected override void OnExitScene()
@@ -947,8 +1093,36 @@ class ScreenLayerFreeLiveFinalConfirmation
 
     protected override void OnExited()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 192 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B34:
+        if (x20 == 0) goto B2;
+        ScreenLayerFreeLiveFinalConfirmation.GetDeckCardViewsOrEmpty(/* … */);
+        DeckMemorialMoviePlaybackController.StopAsync(/* … */);
+        if (w8 == 0) goto B38;
+        if (x22 != 0) goto B42;
+        goto B39;
+
+    B38:
+        UnresolvedCall();
+        if (x22 != 0) goto B42;
+
+    B39:
+        if (w9 != 0) goto B41;
+        UnresolvedCall();
+
+    B41:
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B42:
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
 
     B2:
         ScreenLayer.OnExited(/* … */);
@@ -1107,10 +1281,12 @@ class ScreenLayerFreeLiveFinalConfirmation
         if (x8 == 0) goto B75;
         MusicCollaborationUtility.IsCollaborationMusicOutOfTermError(/* … */);
         if (w0 == 0) goto B113;
+        if (x8 == 0) goto B75;
         if (x0 == 0) goto B75;
-        ScreenLayerFreeLiveCellPhone.StopAllEffect(/* … */);
+        SoloLiveTransitionEffectContent.StopAllEffect(/* … */);
+        if (x8 == 0) goto B75;
         if (x0 == 0) goto B75;
-        ScreenLayerFreeLiveCellPhone.PlayButtonEffect(/* … */);
+        SoloLiveTransitionEffectContent.PlayButtonEffect(/* … */);
         AutoLiveUtility.RemoveConsecutiveAutoLiveData(/* … */);
         AutoLiveUtility.RemoveConsecutiveAutoLiveFrontScreen(/* … */);
         if (w8 != 0) goto B87;
@@ -1519,14 +1695,16 @@ class ScreenLayerFreeLiveFinalConfirmation
         if (x1 == 0) goto B9;
         if (x8 == 0) goto B9;
         // cmp w8, #0x12
-        if (ArmCondition.NE) goto B13;
+        if (ArmCondition.NE) goto B16;
         TailCall(Sekai.ScreenLayerFreeLiveFinalConfirmation.StartLive);
 
-    B13:
+    B16:
+        if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;
-        ScreenLayerFreeLiveCellPhone.StopAllEffect(/* … */);
+        SoloLiveTransitionEffectContent.StopAllEffect(/* … */);
+        if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;
-        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.PlayButtonEffect);
+        TailCall(Sekai.SoloLiveTransitionEffectContent.PlayButtonEffect);
 
     B9:
         UnresolvedCall();
@@ -1534,7 +1712,14 @@ class ScreenLayerFreeLiveFinalConfirmation
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B66;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B99;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1551,7 +1736,17 @@ class ScreenLayerFreeLiveFinalConfirmation
         UnresolvedCall();
         UnresolvedCall();
 
-    B66:
+    B99:
+        if (x0 != 0) goto B101;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        CallConstructor<DeckMemorialMoviePlaybackController>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B58;
+
+    B101:
+        DeckMemorialMoviePlaybackController.ResetState(/* … */);
         CallIndirect(x9);
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B68;
@@ -1626,23 +1821,26 @@ class ScreenLayerFreeLiveFinalConfirmation
         ScreenManager.GetLayerComponent<object>(/* … */);
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.NE) goto B91;
-        if (x0 == 0) goto B58;
-        ScreenLayerFreeLiveCellPhone.SuppressAwakeStopEffect(/* … */);
+        if (ArmCondition.NE) goto B106;
+        if (x21 == 0) goto B58;
+        if (x8 == 0) goto B58;
 
-    B91:
+    B106:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B58;
-        ScreenLayerFreeLiveCellPhone.set_OnClickStart(/* … */);
+        if (x21 == 0) goto B58;
+        if (x0 == 0) goto B58;
+        UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B58;
-        ScreenLayerFreeLiveCellPhone.set_OnClickSetting(/* … */);
+        if (x21 == 0) goto B58;
+        if (x0 == 0) goto B58;
+        UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B58;
-        ScreenLayerFreeLiveCellPhone.set_OnClickChangeVocal(/* … */);
+        if (x21 == 0) goto B58;
+        if (x0 == 0) goto B58;
+        UnresolvedCall();
         if (x0 == 0) goto B84;
         System.Collections.Generic.CollectionExtensions.GetValueOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -1659,10 +1857,12 @@ class ScreenLayerFreeLiveFinalConfirmation
         UnresolvedCall();
         if (x0 == 0) goto B58;
         ScreenLayerFreeLiveCellPhone.Setup(/* … */);
+        if (x8 == 0) goto B58;
         if (x0 == 0) goto B58;
-        ScreenLayerFreeLiveCellPhone.StopAllEffect(/* … */);
+        SoloLiveTransitionEffectContent.StopAllEffect(/* … */);
+        if (x8 == 0) goto B58;
         if (x0 == 0) goto B58;
-        ScreenLayerFreeLiveCellPhone.PlayButtonEffect(/* … */);
+        SoloLiveTransitionEffectContent.PlayButtonEffect(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -1697,7 +1897,16 @@ class ScreenLayerFreeLiveFinalConfirmation
         CallConstructor<System.Action>(/* … */);
         if (x20 == 0) goto B58;
         UnresolvedCall();
+        if (w9 == 0) goto B120;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B121;
+
+    B119:
+        ScreenLayerFreeLiveFinalConfirmation.GetDeckCardViewsOrEmpty(/* … */);
+        DeckMemorialMoviePlaybackController.DeactivateInternalMoviePlayers(/* … */);
         if (w8 == 0) goto B55;
+
+    B50:
         if (w8 != 0) goto B52;
         UnresolvedCall();
 
@@ -1709,6 +1918,34 @@ class ScreenLayerFreeLiveFinalConfirmation
         if (ArmCondition.EQ) goto B56;
         goto B88;
 
+    B120:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B119;
+
+    B121:
+        if (x8 == 0) goto B129;
+        if ((w8 & (1UL << 0)) == 0) goto B130;
+
+    B123:
+        if (w8 == 0) goto B131;
+
+    B124:
+        if ((w8 & (1UL << 0)) != 0) goto B126;
+
+    B125:
+        UnresolvedCall();
+
+    B126:
+        if (w8 != 0) goto B128;
+        UnresolvedCall();
+
+    B128:
+        CP.LogUtility.LogError(/* … */);
+        ScreenLayerFreeLiveFinalConfirmation.GetDeckCardViewsOrEmpty(/* … */);
+        DeckMemorialMoviePlaybackController.DeactivateInternalMoviePlayers(/* … */);
+        if (w8 != 0) goto B50;
+
     B55:
 
     B56:
@@ -1716,6 +1953,19 @@ class ScreenLayerFreeLiveFinalConfirmation
     B88:
         CallIndirect(x8);
         return;
+
+    B129:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B123;
+
+    B130:
+        UnresolvedCall();
+        if (w8 != 0) goto B124;
+
+    B131:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B125;
+        goto B126;
 
     B58:
         UnresolvedCall();
@@ -1753,60 +2003,66 @@ class ScreenLayerFreeLiveFinalConfirmation
 
     public override void OnWillExit()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        ScreenLayerDeckEditBase.OnWillExit(/* … */);
-        if (w8 == 0) goto B5;
+        // Generated implementations: 1, 136 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B18:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B20;
+        if (w8 == 0) goto B29;
+
+    B20:
+        ScreenLayer.ScreenWillExitDone(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 == 0) goto B24;
+        if (x21 != 0) goto B28;
+        goto B25;
+
+    B24:
+        UnresolvedCall();
+        if (x21 != 0) goto B28;
+
+    B25:
+        if (w9 != 0) goto B27;
+        UnresolvedCall();
+
+    B27:
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B28:
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+
+    B29:
+        return;
+    }
+
+    private UniTask OnWillExitAsync()
+    {
+        // Async MoveNext: 1152 bytes, 68 blocks, 28 conditional branches.
+        // Async call: Sekai.DeckMemorialMoviePlaybackController.StopWithTimeoutAsync x1
+        // Async call: Sekai.ScreenLayerFreeLiveFinalConfirmation.GetDeckCardViewsOrEmpty x1
+        // Generated implementations: 2, 1164 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
 
     B2:
-        _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
-        goto B15;
-
-    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
-        ScreenLayerDeckEditBase.OnWillExit(/* … */);
-        if (w8 != 0) goto B2;
-
-    B5:
-        UnresolvedCall();
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B15;
-
-    B6:
-        ScreenManager.GetNextUIScreenType(/* … */);
-        // cmp w0, #0x59
-        if (ArmCondition.EQ) goto B8;
-        // cmp w0, #0xf
-        if (ArmCondition.NE) goto B13;
-
-    B8:
-        ScreenLayer.ScreenWillExitDone(/* … */);
-        _ = ScreenLayerDeckEditBase.DeckListData;
-        if (x0 == 0) goto B15;
-        DeckListView.DeckListData.DisabledSaveDeck(/* … */);
-        if (w0 == 0) goto B14;
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if (w8 != 0) goto B12;
-        UnresolvedCall();
-
-    B12:
-        TailCall(Sekai.DeckUtility.ShowNotSavedDeckDialog);
-
-    B13:
-        return;
-
-    B14:
-        TailCall(Sekai.ScreenLayerFreeLiveFinalConfirmation.StartChangeUIScreen);
-
-    B15:
-        UnresolvedCall();
+        return Result();
     }
 
     protected override void PreOpenHeader()
@@ -2363,16 +2619,15 @@ class ScreenLayerFreeLiveFinalConfirmation
 
     private void TransitionLiveLoading()
     {
-        // Async MoveNext: 1172 bytes, 74 blocks, 27 conditional branches.
+        // Async MoveNext: 1304 bytes, 76 blocks, 28 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
-        // Async call: Sekai.ScreenLayerFreeLiveCellPhone.PlayTransitionEffect x1
         // Async call: Sekai.ScreenManager.AddScreen x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x4
         // Async call: System.Action..ctor x1
-        // Generated implementations: 2, 1184 bytes total.
+        // Generated implementations: 2, 1316 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -2643,13 +2898,24 @@ class ScreenLayerFreeLiveFinalConfirmation
         UnresolvedCall();
     }
 
+    private void UpdateMemorialAnimations()
+    {
+        if (x19 == 0) goto B2;
+        ScreenLayerFreeLiveFinalConfirmation.GetDeckCardViewsOrEmpty(/* … */);
+        TailCall(Sekai.DeckMemorialMoviePlaybackController.Update);
+
+    B2:
+        return;
+    }
+
     protected virtual void UpdateSelectedDataDisplay()
     {
         ScreenLayerFreeLiveFinalConfirmation.SetupVocalBgm(/* … */);
         if (x0 == 0) goto B4;
         ScreenLayerFreeLiveCellPhone.Setup(/* … */);
+        if (x8 == 0) goto B4;
         if (x0 == 0) goto B4;
-        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.PlayButtonEffect);
+        TailCall(Sekai.SoloLiveTransitionEffectContent.PlayButtonEffect);
 
     B4:
         UnresolvedCall();
@@ -2683,6 +2949,17 @@ class ScreenLayerFreeLiveFinalConfirmation
 
     B11:
         UnresolvedCall();
+    }
+
+    private bool get_IsMemorialMovieUpdateSuppressed()
+    {
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
+        // cmp w8, #2
+        return Result();
+
+    B2:
+        return Result();
     }
 
     private bool get_IsUseCustomScore()

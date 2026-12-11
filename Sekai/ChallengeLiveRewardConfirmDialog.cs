@@ -5,15 +5,7 @@ class ChallengeLiveRewardConfirmDialog
 {
     public ChallengeLiveRewardConfirmDialog()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B6:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.CommonPhaseRewardDetailDialog..ctor);
     }
 
     private void CreateListReachedBonus(bool isForce)
@@ -192,10 +184,10 @@ class ChallengeLiveRewardConfirmDialog
     B62:
         if (x20 != 0) goto B80;
         // cmp w22, #0xb
-        if (ArmCondition.EQ) goto B137;
+        if (ArmCondition.EQ) goto B138;
         if (w22 != 0) goto B66;
 
-    B137:
+    B138:
         CommonPhaseRewardDetailDialog.SetFocusCell(/* … */);
 
     B66:

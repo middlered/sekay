@@ -13,7 +13,7 @@ class CardList.CellData
         if (x20 == 0) goto B5;
         if (x8 == 0) goto B5;
         UnresolvedCall();
-        CallConstructor<CardThumbnailViewDataBase>(/* … */);
+        CallConstructor<CardViewDataBase>(/* … */);
         UnresolvedCall();
         return Result();
 
@@ -31,7 +31,7 @@ class CardList.CellData
 
     public CellData(UserCard userCard)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B91;
+        if ((w8 & (1UL << 0)) != 0) goto B92;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -44,10 +44,10 @@ class CardList.CellData
         UnresolvedCall();
         UnresolvedCall();
 
-    B91:
+    B92:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        CallConstructor<CardThumbnailViewDataBase>(/* … */);
+        CallConstructor<CardViewDataBase>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B75;
         if (x9 == 0) goto B15;
@@ -199,6 +199,186 @@ class CardList.CellData
         UnresolvedCall();
     }
 
+    public bool IsAnotherCutInMatch(CardList.FilterAnotherCutIn filterAnotherCutIn)
+    {
+        if (w1 == 0) goto B8;
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B7;
+        System.Linq.Enumerable.Count<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w0, #0
+
+    B7:
+        return Result();
+
+    B8:
+        return Result();
+
+    B9:
+        return Result();
+
+    B10:
+        UnresolvedCall();
+    }
+
+    public bool IsAttributeMatch(CardList.FilterAttribute filterAttribute)
+    {
+        if (w1 == 0) goto B3;
+        if (x8 == 0) goto B4;
+        // cmp w8, w1
+        return Result();
+
+    B3:
+        return Result();
+
+    B4:
+        UnresolvedCall();
+    }
+
+    public bool IsCharacterMatch(int[] unCheckedCharacterIds)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B4;
+        return Result();
+
+    B4:
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        if (x0 == 0) goto B11;
+        MasterDataManager.GetMasterGameCharacter(/* … */);
+        if (x0 == 0) goto B11;
+        System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
+        return Result();
+
+    B11:
+        UnresolvedCall();
+    }
+
+    public bool IsEpisodeMatch(CardList.CellData.EpisodeState[] filteredEpisodeStates)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B4;
+        return Result();
+
+    B4:
+        System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 == 0) goto B6;
+        return Result();
+
+    B6:
+        return Result();
+    }
+
+    public bool IsRarityMatch(CardRarityFilterType[] unCheckedFilterRarityTypes)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B4;
+        return Result();
+
+    B4:
+        System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
+        return Result();
+    }
+
+    public bool IsSkillMatch(SkillFilterType[] unCheckedFilterSkillTypes)
+    {
+        // Generated implementations: 1, 108 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x21 == 0) goto B6;
+        UnresolvedCall();
+        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B5;
+        return Result();
+
+    B5:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        return Result();
+
+    B6:
+        UnresolvedCall();
+    }
+
+    public static bool IsSpecialTrainingDisplayTarget(UserCard userCard)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x19 == 0) goto B7;
+        if (x0 == 0) goto B7;
+        MasterDataManager.GetMasterCard(/* … */);
+        if (x0 == 0) goto B6;
+        _ = MasterCard.IsOnlyAfterTraining;
+
+    B6:
+        return Result();
+
+    B7:
+        UnresolvedCall();
+    }
+
+    public bool IsUnitMatch(CardList.FilterUnit filterUnit)
+    {
+        if (w1 == 0) goto B3;
+        _ = CardList.CellData.Unit;
+        // cmp w0, w19
+        if (ArmCondition.NE) goto B4;
+        return Result();
+
+    B3:
+        return Result();
+
+    B4:
+        _ = CardList.CellData.SubUnit;
+        // cmp w0, w19
+        return Result();
+    }
+
+    public void Refresh()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.CardViewDataBase.RefreshMemorialization);
+
+    B2:
+        UnresolvedCall();
+    }
+
     public long get_CreatedAtDate()
     {
         return Result();
@@ -243,6 +423,16 @@ class CardList.CellData
         TailCall(Sekai.CardUtility.IsCardLvMax);
 
     B7:
+        UnresolvedCall();
+    }
+
+    public bool get_IsDisplayStateOutdated()
+    {
+        if (x8 == 0) goto B3;
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.CardMemorializationViewData.get_IsDisplayStateOutdated);
+
+    B3:
         UnresolvedCall();
     }
 

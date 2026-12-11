@@ -8,21 +8,6 @@ class RankUpCommonTitle
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
-    private void Awake()
-    {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B4;
-        Extensions.AnimatorExtensions.PlayAsync(/* … */);
-        TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
-
-    B4:
-        return;
-    }
-
     public UniTask PlayAnimation(CancellationToken token)
     {
         // Async MoveNext: 972 bytes, 57 blocks, 24 conditional branches.
@@ -38,6 +23,21 @@ class RankUpCommonTitle
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+    }
+
+    private void Start()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
+        Extensions.AnimatorExtensions.PlayAsync(/* … */);
+        TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
+
+    B4:
+        return;
     }
 
 }

@@ -1234,9 +1234,33 @@ class ScreenLayerHeader
         UnresolvedCall();
     }
 
+    public void RefreshMenuBadge()
+    {
+        NewsUtility.ExistUnreads(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B2;
+        goto B3;
+
+    B2:
+        HomeMemberIllustConstants.HasNewMemorialIllust(/* … */);
+
+    B3:
+        if (x19 == 0) goto B5;
+        TailCall(UnityEngine.GameObject.SetActive);
+
+    B5:
+        UnresolvedCall();
+    }
+
     public void RefreshUnreadNewsNoti()
     {
         NewsUtility.ExistUnreads(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B5;
+        goto B6;
+
+    B5:
+        HomeMemberIllustConstants.HasNewMemorialIllust(/* … */);
+
+    B6:
         if (x19 == 0) goto B2;
         TailCall(UnityEngine.GameObject.SetActive);
 
@@ -1429,6 +1453,16 @@ class ScreenLayerHeader
 
     B13:
         UnresolvedCall();
+    }
+
+    private static bool ShouldShowMenuBadge()
+    {
+        NewsUtility.ExistUnreads(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B2;
+        return Result();
+
+    B2:
+        TailCall(Sekai.HomeMemberIllustConstants.HasNewMemorialIllust);
     }
 
     public void ShowAppealBalloon()
@@ -1996,6 +2030,13 @@ class ScreenLayerHeader
         if (x20 == 0) goto B12;
         UI.CustomTextMesh.SetText(/* … */);
         NewsUtility.ExistUnreads(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B15;
+        goto B16;
+
+    B15:
+        HomeMemberIllustConstants.HasNewMemorialIllust(/* … */);
+
+    B16:
         if (x19 == 0) goto B12;
         UnityEngine.GameObject.SetActive(/* … */);
         return;

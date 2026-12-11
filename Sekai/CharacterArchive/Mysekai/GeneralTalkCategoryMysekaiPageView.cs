@@ -172,16 +172,20 @@ class GeneralTalkCategoryMysekaiPageView
 
     public IEnumerator UpdateCellsAsync(IReadOnlyList<GeneralTalkCategoryMysekaiPageCellData> viewDataList, int index, Action<int, int> pageAction)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterArchive.Mysekai.GeneralTalkCategoryMysekaiPageView.<UpdateCellsAsync>d__7>(/* … */);
+        if (x23 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     // Generated implementations without a unique parent method: 12.

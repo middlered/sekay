@@ -26,7 +26,7 @@ class ApprovalPendingFriendList.ViewData
     B6:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B39;
+        if (x8 == 0) goto B53;
         if (x22 == 0) goto B40;
         UnresolvedCall();
         CallConstructor<CardThumbnailViewDataBase>(/* … */);
@@ -34,10 +34,14 @@ class ApprovalPendingFriendList.ViewData
         if (x8 != 0) goto B12;
         goto B25;
 
-    B39:
+    B53:
         UnresolvedCall();
         UnresolvedCall();
-        goto B49;
+        UnresolvedCall();
+        if (x8 != 0) goto B56;
+
+    B54:
+        goto B58;
 
     B40:
         UnresolvedCall();
@@ -88,7 +92,7 @@ class ApprovalPendingFriendList.ViewData
         if ((w0 & (1UL << 0)) == 0) goto B30;
         UnresolvedCall();
         CallConstructor<PlayerFrameModel>(/* … */);
-        goto B52;
+        goto B55;
 
     B30:
         if (x8 == 0) goto B25;
@@ -97,10 +101,16 @@ class ApprovalPendingFriendList.ViewData
         UnresolvedCall();
         CallConstructor<PlayerFrameModel>(/* … */);
 
-    B52:
+    B55:
+        UnresolvedCall();
+        if (x8 == 0) goto B54;
 
-    B49:
-        TailCall(Unresolved);
+    B56:
+        if (x0 == 0) goto B58;
+        CardMemorialUtility.CanShowOtherUserMemorialEffect(/* … */);
+
+    B58:
+        return Result();
 
     B36:
         UnresolvedCall();
@@ -126,6 +136,11 @@ class ApprovalPendingFriendList.ViewData
     }
 
     public HonorInfo[] get_HonorInfoes()
+    {
+        return Result();
+    }
+
+    public bool get_IsOtherUserMemorialAnimationEnabled()
     {
         return Result();
     }

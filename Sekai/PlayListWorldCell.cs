@@ -128,16 +128,17 @@ class PlayListWorldCell
 
     private UniTask SetActiveAreaGroupAsync(bool isActive, CancellationToken ct)
     {
-        // Async MoveNext: 2104 bytes, 134 blocks, 55 conditional branches.
+        // Async MoveNext: 1928 bytes, 129 blocks, 51 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x2
+        // Async call: Sekai.PlayListGroupAreaView.PlayReleaseAnimationIfNeeded x1
+        // Async call: Sekai.PlayListGroupAreaView.SetActiveAreaGroup x2
         // Async call: UnityEngine.Animator.GetNextAnimatorStateInfo x1
         // Async call: UnityEngine.Animator.Play x1
         // Async call: UnityEngine.AnimatorStateInfo.IsName x1
-        // Async call: UnityEngine.Component.get_gameObject x3
-        // Async call: UnityEngine.GameObject.SetActive x2
+        // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.get_activeInHierarchy x1
-        // Generated implementations: 2, 2116 bytes total.
+        // Generated implementations: 2, 1940 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -507,7 +508,7 @@ class PlayListWorldCell
         if (x0 == 0) goto B70;
         _ = UnityEngine.Transform.childCount;
         // cmp w0, #0
-        if (ArmCondition.GT) goto B53;
+        if (ArmCondition.GT) goto B106;
         UnresolvedCall();
         CallIndirect(x8);
         if (w9 != 0) goto B82;
@@ -516,27 +517,25 @@ class PlayListWorldCell
     B82:
         UnityEngine.Object.Instantiate<object>(/* … */);
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B53;
+        if (w0 == 0) goto B106;
         if (x21 == 0) goto B70;
         UnityEngine.GameObject.GetComponentInChildren<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        goto B53;
+        goto B106;
 
     B104:
         if (x0 == 0) goto B70;
         _ = MasterAreaModel.IsOutOfRing;
-        if (w0 == 0) goto B53;
+        if (w0 == 0) goto B106;
         if ((w8 & (1UL << 0)) != 0) goto B36;
         goto B37;
 
-    B53:
+    B106:
         PlayListWorldCell.SetupBalloon(/* … */);
         PlayListWorldCell.SetUpShopIcons(/* … */);
         UnityEngine.Random.Range(/* … */);
-        if (x21 == 0) goto B70;
-        _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B70;
-        UnityEngine.GameObject.SetActive(/* … */);
+        PlayListGroupAreaView.SetActiveAreaGroup(/* … */);
         if (x0 == 0) goto B70;
         _ = MasterAreaModel.HasSubArea;
         if (w0 == 0) goto B69;
@@ -552,15 +551,12 @@ class PlayListWorldCell
         if (x8 == 0) goto B70;
         if (x0 == 0) goto B70;
         _ = MasterAreaModel.Id;
-        if (x23 == 0) goto B70;
+        if (x24 == 0) goto B70;
         if (x8 == 0) goto B70;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x25 == 0) goto B70;
-        if (x0 == 0) goto B70;
-        GroupAreaButton.Setup(/* … */);
-        if (x0 == 0) goto B70;
-        GroupAreaButton.Setup(/* … */);
+        if (x21 == 0) goto B70;
+        PlayListGroupAreaView.Setup(/* … */);
 
     B69:
         return;
@@ -723,14 +719,12 @@ class PlayListWorldCell
         if (w9 == 0) goto B62;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B63;
-
-    B82:
-        return;
+        goto B95;
 
     B62:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B82;
+        if (w0 == 0) goto B95;
 
     B63:
         if (x0 == 0) goto B38;
@@ -772,15 +766,25 @@ class PlayListWorldCell
         if (ArmCondition.GE) goto B38;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B38;
-        if (x0 == 0) goto B38;
-        WorldMapBalloon.Setup(/* … */);
+        if (x21 == 0) goto B38;
+        if ((w8 & (1UL << 0)) != 0) goto B93;
+        UnresolvedCall();
+
+    B93:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         if (x8 == 0) goto B38;
         if (x0 == 0) goto B38;
         _ = MasterAreaModel.IsCollaborationRealityWorld;
-        if (w0 == 0) goto B82;
+        if (w0 == 0) goto B95;
         if (x0 == 0) goto B38;
         WorldMapBalloon.SetupRealityCollaboWorldView(/* … */);
+
+    B95:
         return;
 
     B38:
@@ -1044,16 +1048,10 @@ class PlayListWorldCell
 
     public bool get_IsPlayingReleaseAnimation()
     {
-        if (x8 == 0) goto B6;
-        if (x9 == 0) goto B6;
-        if ((w9 & (1UL << 0)) == 0) goto B4;
-        return Result();
+        if (x0 == 0) goto B12;
+        TailCall(Sekai.PlayListGroupAreaView.get_IsPlayingReleaseAnimation);
 
-    B4:
-        if (x8 == 0) goto B6;
-        return Result();
-
-    B6:
+    B12:
         UnresolvedCall();
     }
 

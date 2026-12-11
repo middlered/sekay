@@ -105,7 +105,7 @@ class UIPartsSpineCharacterViewer
         UnresolvedCall();
         if (w8 == 0) goto B26;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B27;
+        if (w0 == 0) goto B40;
 
     B15:
         if (x8 == 0) goto B34;
@@ -143,9 +143,9 @@ class UIPartsSpineCharacterViewer
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B15;
 
-    B27:
+    B40:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIPartsSpineCharacterViewer.LoadElement>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B39;
@@ -341,7 +341,7 @@ class UIPartsSpineCharacterViewer
         // ccmp w8, #4, #4, ne
         if (ArmCondition.NE) goto B8;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIPartsSpineCharacterViewer.LoadElement>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B9;
         TailCall(Unresolved);

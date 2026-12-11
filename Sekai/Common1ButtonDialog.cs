@@ -24,11 +24,11 @@ class Common1ButtonDialog
 
     B7:
         UnresolvedCall();
-        goto B12;
+        goto B13;
 
     B8:
 
-    B12:
+    B13:
         CallIndirect(x8);
         TailCall(Sekai.DialogBase.ChangeWindowSize);
 
@@ -127,7 +127,9 @@ class Common1ButtonDialog
 
     public void Initialize(string messageBodyKey, string okButtonLabelKey, Action onClickOK, DialogSize dialogSize = (DialogSize)3, bool allowCloseExternal = true)
     {
-        DialogBase.Initialize(/* … */);
+        DialogBase.SetupDialogSize(/* … */);
+        DialogBase.SetActiveBackground(/* … */);
+        DialogBase.SetCloseExternal(/* … */);
         TailCall(Sekai.Common1ButtonDialog.Initialize);
     }
 
@@ -145,7 +147,6 @@ class Common1ButtonDialog
 
     protected override void OnCloseExternal()
     {
-        DialogBase.OnCloseExternal(/* … */);
         TailJumpIndirect(x2);
     }
 
@@ -311,37 +312,41 @@ class Common1ButtonDialog
 
     public string get_TitleKey()
     {
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.DialogHeader.get_TitleKey);
+        if (x8 == 0) goto B9;
+        if (x8 == 0) goto B9;
+        return Result();
 
-    B5:
+    B9:
         UnresolvedCall();
     }
 
     public string get_TitleText()
     {
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.DialogHeader.get_TitleText);
+        if (x8 == 0) goto B8;
+        if (x0 == 0) goto B8;
+        TailJumpIndirect(x2);
 
-    B5:
+    B8:
         UnresolvedCall();
     }
 
     public void set_TitleKey(string value)
     {
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.DialogHeader.set_TitleKey);
+        if (x8 == 0) goto B8;
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.UI.CustomText.SetWordingText);
 
-    B5:
+    B8:
         UnresolvedCall();
     }
 
     public void set_TitleText(string value)
     {
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.DialogHeader.set_TitleText);
+        if (x8 == 0) goto B8;
+        if (x0 == 0) goto B8;
+        TailJumpIndirect(x3);
 
-    B5:
+    B8:
         UnresolvedCall();
     }
 

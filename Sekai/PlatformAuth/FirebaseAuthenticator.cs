@@ -52,12 +52,13 @@ class FirebaseAuthenticator
 
     public UniTask<FirebaseGetTokenResult> GetTokenAsync()
     {
-        // Async MoveNext: 1364 bytes, 60 blocks, 17 conditional branches.
+        // Async MoveNext: 1312 bytes, 60 blocks, 17 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: Firebase.Auth.FirebaseAuth.get_CurrentUser x1
         // Async call: Firebase.Auth.FirebaseUser.TokenAsync x1
+        // Async call: Sekai.PlatformAuth.FirebaseGetTokenResult..ctor x3
         // Async call: System.String.Concat x2
-        // Generated implementations: 2, 1456 bytes total.
+        // Generated implementations: 2, 1404 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

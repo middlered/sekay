@@ -45,37 +45,61 @@ class MenuDialog
     public void Setup()
     {
         // Generated implementations: 1, 196 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
+        if (w8 != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
+        TimeUtility.GetCurrentTimestamp(/* … */);
         UnresolvedCall();
         CallConstructor<MenuSettingData>(/* … */);
-        if (x20 == 0) goto B14;
+        if (x21 == 0) goto B14;
         MenuSettingData.Initialize(/* … */);
-        if (x23 == 0) goto B14;
+        if (x24 == 0) goto B14;
         // cmp w8, #1
         if (x0 == 0) goto B11;
-        if (ArmCondition.LT) goto B12;
+        if (ArmCondition.LT) goto B25;
 
-    B7:
-        if (x26 == 0) goto B14;
+    B23:
+        if (x27 == 0) goto B14;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x0 == 0) goto B14;
         MenuDialogCell.Setup(/* … */);
-        // cmp w25, w8
-        if (ArmCondition.LT) goto B7;
-        goto B12;
+        // cmp w26, w8
+        if (ArmCondition.LT) goto B23;
+        goto B25;
 
     B11:
         if (ArmCondition.GE) goto B13;
 
-    B12:
+    B25:
+        if (w8 == 0) goto B28;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B29;
+        goto B31;
+
+    B28:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B31;
+
+    B29:
+        HomeMemberIllustConstants.IsHomeMemberIllustPublished(/* … */);
+        if (x19 == 0) goto B14;
+        CardMemorialUnpublishedLayout.Apply(/* … */);
+
+    B31:
+        HomeMemberIllustConstants.RefreshHeaderMenuBadge(/* … */);
         return;
 
     B13:

@@ -120,8 +120,8 @@ class UIPartsNumericSelector
 
     private void SetupButton(int i, float variationValue)
     {
-        // Generated implementations: 2, 552 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 376 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -132,9 +132,9 @@ class UIPartsNumericSelector
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B31:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIPartsNumericSelector.<>c__DisplayClass17_0>(/* … */);
         if (x21 == 0) goto B28;
         UnresolvedCall();
         if (x8 == 0) goto B28;

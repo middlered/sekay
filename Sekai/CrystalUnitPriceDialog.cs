@@ -5,7 +5,7 @@ class CrystalUnitPriceDialog
 {
     public CrystalUnitPriceDialog()
     {
-        TailCall(Sekai.Common1ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     public void Setup()

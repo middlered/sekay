@@ -209,7 +209,7 @@ class NPCMultiFixtureRecruitUtility
         if (x0 == 0) goto B42;
         _ = Mysekai.NPCAvatarPresenter.ActionModel;
         if (x0 == 0) goto B38;
-        Mysekai.NPCActionModel.SetPendingRecruitedSubCharacters(/* … */);
+        UnresolvedCall();
 
     B38:
         if (x0 == 0) goto B42;
@@ -217,7 +217,7 @@ class NPCMultiFixtureRecruitUtility
         if (x0 == 0) goto B41;
         UnresolvedCall();
         CallConstructor<Mysekai.NPCTalkReservationPlan>(/* … */);
-        Mysekai.NPCActionModel.SetPendingReservationPlan(/* … */);
+        UnresolvedCall();
 
     B41:
         return;
@@ -238,17 +238,30 @@ class NPCMultiFixtureRecruitUtility
 
     B2:
         if (x19 == 0) goto B20;
-        if (x0 == 0) goto B8;
-        if (x8 == 0) goto B20;
-        if (x8 == 0) goto B20;
-        if ((w8 & (1UL << 0)) == 0) goto B9;
+        if (x8 == 0) goto B15;
+        if (x9 == 0) goto B20;
+        if (x9 == 0) goto B20;
+        if ((w9 & (1UL << 0)) == 0) goto B25;
 
     B8:
         return Result();
 
-    B9:
-        _ = Mysekai.NPCHFSMController.CanBeRecruited;
+    B25:
+        if (x9 == 0) goto B3;
+        // cmp w9, #4
+        if (ArmCondition.EQ) goto B15;
+
+    B3:
+        if (x0 == 0) goto B5;
+        CallIndirect(x9);
         if (w0 == 0) goto B8;
+        goto B10;
+
+    B5:
+        if (x8 == 0) goto B10;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
+
+    B10:
         if (x20 == 0) goto B20;
         _ = Mysekai.NPCAvatarAITalkData.TargetFixture;
         Mysekai.NPCAvatarPresenter.CanReachAssignedActionPoint(/* … */);
@@ -258,6 +271,8 @@ class NPCMultiFixtureRecruitUtility
         if (x8 == 0) goto B16;
         // cmp x8, x20
         if (ArmCondition.EQ) goto B16;
+
+    B15:
         return Result();
 
     B16:
@@ -286,12 +301,12 @@ class NPCMultiFixtureRecruitUtility
     B2:
         if (x20 == 0) goto B10;
         _ = Mysekai.NPCAvatarAITalkData.TargetFixture;
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B14;
         _ = Mysekai.NPCAvatarAITalkData.TargetFixture;
         if (x0 == 0) goto B11;
         _ = Mysekai.FixtureController.LocatedSiteType;
         Mysekai.NPCTalkReservationUtility.CanReserve(/* … */);
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B14;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -299,12 +314,19 @@ class NPCMultiFixtureRecruitUtility
         _ = UnityEngine.Time.time;
         if (x19 == 0) goto B10;
         _ = Mysekai.NPCAvatarPresenter.ActionModel;
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B14;
         _ = Mysekai.NPCAvatarPresenter.ActionModel;
         if (x0 == 0) goto B11;
-        TailCall(Sekai.Mysekai.NPCActionModel.TrySetTalkReservation);
+        if (x8 == 0) goto B15;
+
+    B14:
+        return Result();
 
     B10:
+        return Result();
+
+    B15:
+        UnresolvedCall();
         return Result();
 
     B11:

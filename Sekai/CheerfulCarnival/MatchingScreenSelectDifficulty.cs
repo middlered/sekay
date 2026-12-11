@@ -143,7 +143,7 @@ class MatchingScreenSelectDifficulty
 
     public void In()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B58;
         if (w8 == 0) goto B5;
 
     B2:
@@ -151,7 +151,8 @@ class MatchingScreenSelectDifficulty
         if ((w0 & (1UL << 0)) == 0) goto B6;
         goto B26;
 
-    B4:
+    B58:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -257,6 +258,10 @@ class MatchingScreenSelectDifficulty
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B42;
         UnityEngine.GameObject.SetActive(/* … */);
+        if (w8 != 0) goto B62;
+        UnresolvedCall();
+
+    B62:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Multiplay.MultiLiveUtility.StartCountDown(/* … */);

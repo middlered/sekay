@@ -8,13 +8,18 @@ class CardMemberContentViewBase
         TailCall(Sekai.CustomProfile.ProfileContentViewBase..ctor);
     }
 
-    public void Refresh(UserCard userCard, CardMemberType type, bool useAfterSpecialTraining, bool showDetail)
+    public void Refresh(UserCard userCard, CardMemberType type, bool useAfterSpecialTraining, bool showDetail, bool useMemorial)
     {
         if (x1 == 0) goto B5;
-        TailJumpIndirect(x6);
+        TailJumpIndirect(x7);
 
     B5:
         UnresolvedCall();
+    }
+
+    public void SetOtherUserMemorializations(UserCardMemorialization[] memorializations)
+    {
+        TailCall(Unresolved);
     }
 
     public override float get_Alpha()
@@ -45,6 +50,16 @@ class CardMemberContentViewBase
         UnresolvedCall();
     }
 
+    protected bool get_IsOtherUserCard()
+    {
+        return Result();
+    }
+
+    protected UserCardMemorialization[] get_OtherUserMemorializations()
+    {
+        return Result();
+    }
+
     public bool get_ShowDetail()
     {
         return Result();
@@ -56,6 +71,11 @@ class CardMemberContentViewBase
     }
 
     public bool get_UseAfterSpecialTraining()
+    {
+        return Result();
+    }
+
+    public bool get_UseMemorial()
     {
         return Result();
     }
@@ -88,12 +108,27 @@ class CardMemberContentViewBase
         UnresolvedCall();
     }
 
+    private void set_IsOtherUserCard(bool value)
+    {
+        return;
+    }
+
+    private void set_OtherUserMemorializations(UserCardMemorialization[] value)
+    {
+        TailCall(Unresolved);
+    }
+
     private void set_ShowDetail(bool value)
     {
         return;
     }
 
     private void set_UseAfterSpecialTraining(bool value)
+    {
+        return;
+    }
+
+    private void set_UseMemorial(bool value)
     {
         return;
     }

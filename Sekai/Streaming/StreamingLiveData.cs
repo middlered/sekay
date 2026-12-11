@@ -108,10 +108,10 @@ class StreamingLiveData
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x19 == 0) goto B10;
 
-    B11:
+    B12:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
         UnresolvedCall();
-        CallConstructor<Streaming.StreamingLiveData.StageDecorationDataComparer>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         System.Linq.Enumerable.Distinct<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>);
 
@@ -128,7 +128,7 @@ class StreamingLiveData
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x19 != 0) goto B11;
+        if (x19 != 0) goto B12;
 
     B10:
         UnresolvedCall();

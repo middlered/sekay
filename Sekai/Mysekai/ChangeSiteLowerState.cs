@@ -179,10 +179,11 @@ class ChangeSiteLowerState
 
     private UniTask HomeSiteExitAsync(CancellationToken ct)
     {
-        // Async MoveNext: 3160 bytes, 193 blocks, 71 conditional branches.
+        // Async MoveNext: 3028 bytes, 191 blocks, 70 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCancel x1
+        // Async call: Sekai.Mysekai.ChangeSiteLowerState.DelayOpenDoorAsync x1
         // Async call: Sekai.Mysekai.FixtureManager.GetHouseView x1
         // Async call: Sekai.Mysekai.MysekaiUtility.GetRotateTime x1
         // Async call: Sekai.Mysekai.NPCAvatarModel.GetMoveSpeed x1
@@ -197,7 +198,7 @@ class ChangeSiteLowerState
         // Async call: UnityEngine.Transform.get_eulerAngles x1
         // Async call: UnityEngine.Transform.get_forward x1
         // Async call: UnityEngine.Transform.get_position x1
-        // Generated implementations: 2, 3172 bytes total.
+        // Generated implementations: 2, 3040 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -247,12 +248,13 @@ class ChangeSiteLowerState
 
     private UniTask OnEntrySiteAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1192 bytes, 77 blocks, 31 conditional branches.
+        // Async MoveNext: 1064 bytes, 75 blocks, 30 conditional branches.
+        // Async call: Sekai.Mysekai.ChangeSiteLowerState.ShowTweetAsync x1
         // Async call: Sekai.Mysekai.NPCActionModel.SetSkipNextRest x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ResetFacial x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_ActionModel x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_CurrentStateType x1
-        // Generated implementations: 2, 1204 bytes total.
+        // Generated implementations: 2, 1076 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -351,9 +353,11 @@ class ChangeSiteLowerState
 
     private UniTaskVoid PerformChangeSiteAsync()
     {
-        // Async MoveNext: 2588 bytes, 174 blocks, 68 conditional branches.
+        // Async MoveNext: 2324 bytes, 170 blocks, 66 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.Mysekai.AvatarDataStore.FindPlayer x1
+        // Async call: Sekai.Mysekai.ChangeSiteLowerState.FloorEnterAsync x1
+        // Async call: Sekai.Mysekai.ChangeSiteLowerState.HomeSiteEnterAsync x1
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner x1
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.get_Room x1
         // Async call: Sekai.Mysekai.NPCAvatarModel.SetSiteChangingFlag x2
@@ -362,7 +366,7 @@ class ChangeSiteLowerState
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_TargetMoveSiteType x2
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
-        // Generated implementations: 2, 2600 bytes total.
+        // Generated implementations: 2, 2336 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -378,10 +382,10 @@ class ChangeSiteLowerState
         // Async MoveNext: 1200 bytes, 68 blocks, 26 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
+        // Async call: Sekai.Mysekai.ChangeSiteLowerState.<>c__DisplayClass23_0..ctor x1
         // Async call: Sekai.SoundManager.GetPlayback x1
         // Async call: Sekai.SoundManager.PlaySE x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Generated implementations: 3, 1336 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -414,7 +418,7 @@ class ChangeSiteLowerState
 
     private UniTask ShowTweetAsync(CancellationToken ct)
     {
-        // Async MoveNext: 3732 bytes, 236 blocks, 89 conditional branches.
+        // Async MoveNext: 3744 bytes, 236 blocks, 89 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x6
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x1
@@ -425,6 +429,7 @@ class ChangeSiteLowerState
         // Async call: Sekai.Mysekai.AvatarDataStore.FindPlayer x1
         // Async call: Sekai.Mysekai.ChangeSiteLowerState.CanShowEntryReaction x1
         // Async call: Sekai.Mysekai.ChangeSiteLowerState.HideTweet x1
+        // Async call: Sekai.Mysekai.ChangeSiteLowerState.<>c__DisplayClass25_0..ctor x1
         // Async call: Sekai.Mysekai.EventDispatcher.Publish x1
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.get_Room x1
         // Async call: Sekai.Mysekai.MysekaiUtility.GetRotateTime x1
@@ -441,9 +446,8 @@ class ChangeSiteLowerState
         // Async call: System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
-        // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Transform.get_position x2
-        // Generated implementations: 4, 3888 bytes total.
+        // Generated implementations: 4, 3900 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -479,10 +483,10 @@ class ChangeSiteLowerState
         // Async MoveNext: 1248 bytes, 64 blocks, 25 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
+        // Async call: Sekai.Mysekai.ChangeSiteLowerState.<>c__DisplayClass20_0..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
-        // Async call: System.Object..ctor x1
         // Generated implementations: 5, 1724 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -502,9 +506,9 @@ class ChangeSiteLowerState
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.AvatarDataStore.FindPlayer x1
+        // Async call: Sekai.Mysekai.ChangeSiteLowerState.<>c__DisplayClass19_0..ctor x1
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.get_Room x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Generated implementations: 3, 1596 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();

@@ -3,7 +3,7 @@ namespace Sekai.Live.RankLive;
 
 class RankLivePlayerInfoPayload
 {
-    public RankLivePlayerInfoPayload(long userId, string userName, int cardId, bool doneSpecialTraining, int consecutiveWinCount, int tier, int masterLv, int cardLv, bool isPlacement)
+    public RankLivePlayerInfoPayload(long userId, string userName, int cardId, bool doneSpecialTraining, int consecutiveWinCount, int tier, int masterLv, int cardLv, bool isPlacement, bool shouldPlayMemorialAnimation = false)
     {
         UnresolvedCall();
         return Result();

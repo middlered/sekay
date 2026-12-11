@@ -5,13 +5,13 @@ class MusicScorePublishedDeleteService
 {
     public MusicScorePublishedDeleteService(string userCustomMusicScoreId)
     {
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Service.ServiceBase>(/* … */);
         TailCall(Unresolved);
     }
 
     public UniTask<bool> ExecuteAsync()
     {
-        // Async MoveNext: 1516 bytes, 76 blocks, 26 conditional branches.
+        // Async MoveNext: 1520 bytes, 76 blocks, 26 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -23,7 +23,7 @@ class MusicScorePublishedDeleteService
         // Async call: Sekai.UserInformationModel.get_UserId x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1628 bytes total.
+        // Generated implementations: 3, 1632 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

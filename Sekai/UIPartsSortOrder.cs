@@ -69,6 +69,37 @@ class UIPartsSortOrder
         return;
     }
 
+    public void SetEnabled(bool enabled)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (x0 == 0) goto B9;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        if (x0 == 0) goto B9;
+        TailCall(UnityEngine.UI.Selectable.set_interactable);
+
+    B9:
+        UnresolvedCall();
+    }
+
     public void SetIntractable(bool interactable)
     {
         if (x0 == 0) goto B5;

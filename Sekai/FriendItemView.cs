@@ -46,18 +46,15 @@ class FriendItemView
     B10:
         if (x0 == 0) goto B102;
         UnityEngine.UI.Selectable.set_interactable(/* … */);
-        if (w9 == 0) goto B105;
+        if (w8 == 0) goto B121;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B17;
 
     B13:
         if (x1 != 0) goto B19;
+        goto B136;
 
-    B14:
-        if (x8 != 0) goto B23;
-        goto B21;
-
-    B105:
+    B121:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B13;
@@ -65,14 +62,45 @@ class FriendItemView
     B17:
         if (x0 == 0) goto B102;
         UI.CustomTextMesh.SetText(/* … */);
-        if (x1 == 0) goto B14;
+        if (x1 == 0) goto B136;
 
     B19:
         if (x0 == 0) goto B102;
         CallIndirect(x9);
-        if (x8 != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B124;
+        UnresolvedCall();
 
-    B21:
+    B124:
+        if ((w8 & (1UL << 0)) != 0) goto B126;
+        UnresolvedCall();
+
+    B126:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B136;
+        if ((w8 & (1UL << 0)) != 0) goto B129;
+        UnresolvedCall();
+
+    B129:
+        if ((w9 & (1UL << 0)) != 0) goto B132;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B133;
+        goto B134;
+
+    B132:
+        if ((w9 & (1UL << 0)) != 0) goto B134;
+
+    B133:
+        UnresolvedCall();
+
+    B134:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x21 == 0) goto B102;
+        UIPartsCardThumbnail.SetMemorialEffect(/* … */);
+
+    B136:
+        if (x8 != 0) goto B23;
         if (x8 == 0) goto B102;
         UnresolvedCall();
         UnresolvedCall();

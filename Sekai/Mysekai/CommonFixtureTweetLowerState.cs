@@ -5,10 +5,7 @@ class CommonFixtureTweetLowerState
 {
     public CommonFixtureTweetLowerState(NPCAvatarPresenter presenter, NPCAvatarModel model, NPCUpperStateResult arrivalContext, MasterMysekaiCharacterTalk preLotteriedTalk)
     {
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<Mysekai.NPCLowerStateBase>(/* … */);
         TailCall(Unresolved);
     }
 

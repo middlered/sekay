@@ -32,7 +32,7 @@ class ReceiveFriendInviteViewData
     B6:
         UnresolvedCall();
         _ = UserInvitation.InvitationType;
-        if (x8 == 0) goto B46;
+        if (x8 == 0) goto B67;
         if (x22 == 0) goto B47;
         UnresolvedCall();
         CallConstructor<CardThumbnailViewDataBase>(/* … */);
@@ -40,8 +40,12 @@ class ReceiveFriendInviteViewData
         if (x8 != 0) goto B13;
         goto B42;
 
-    B46:
-        goto B51;
+    B67:
+        UnresolvedCall();
+        if (x8 != 0) goto B70;
+
+    B68:
+        goto B72;
 
     B47:
         UnresolvedCall();
@@ -52,7 +56,7 @@ class ReceiveFriendInviteViewData
         if ((w0 & (1UL << 0)) == 0) goto B16;
         UnresolvedCall();
         CallConstructor<PlayerFrameModel>(/* … */);
-        goto B50;
+        goto B69;
 
     B16:
         if (x8 == 0) goto B42;
@@ -61,10 +65,15 @@ class ReceiveFriendInviteViewData
         UnresolvedCall();
         CallConstructor<PlayerFrameModel>(/* … */);
 
-    B50:
-
-    B51:
+    B69:
         UnresolvedCall();
+        if (x8 == 0) goto B68;
+
+    B70:
+        if (x0 == 0) goto B72;
+        CardMemorialUtility.CanShowOtherUserMemorialEffect(/* … */);
+
+    B72:
         // cmp w8, #1
         if (ArmCondition.GT) goto B56;
         if (w8 == 0) goto B31;
@@ -152,6 +161,11 @@ class ReceiveFriendInviteViewData
     }
 
     public long get_InvitedAt()
+    {
+        return Result();
+    }
+
+    public bool get_IsOtherUserMemorialAnimationEnabled()
     {
         return Result();
     }

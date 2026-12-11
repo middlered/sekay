@@ -5,11 +5,11 @@ class MusicShopSortFilterData
 {
     public MusicShopSortFilterData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
         CallConstructor<MusicShop.FilteredData>(/* … */);
         UnresolvedCall();
@@ -96,8 +96,9 @@ class MusicShopSortFilterData
     public void Setup(MusicShopSortFilterData.FilterType type)
     {
         MusicShop.MusicShopSortFilterData.Load(/* … */);
+        if (x8 == 0) goto B3;
         if (x0 == 0) goto B3;
-        TailCall(Sekai.MusicShop.FilteredData.Setup);
+        TailCall(Sekai.MusicShop.VocalTypeFilteredData.Setup);
 
     B3:
         UnresolvedCall();

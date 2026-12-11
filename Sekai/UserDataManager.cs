@@ -5,7 +5,7 @@ class UserDataManager
 {
     public UserDataManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -18,7 +18,7 @@ class UserDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<UserInformationModel>(/* … */);
         UnresolvedCall();
@@ -277,16 +277,16 @@ class UserDataManager
     public bool CheckUnreadArchiveEventStory()
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B13:
+    B14:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass446_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass454_0>(/* … */);
         System.Enum.ToString(/* … */);
         if (x20 == 0) goto B9;
         UnresolvedCall();
@@ -316,7 +316,7 @@ class UserDataManager
     public bool CheckUnreadUnitStory()
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -325,9 +325,9 @@ class UserDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass445_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass453_0>(/* … */);
         System.Enum.ToString(/* … */);
         if (x20 == 0) goto B5;
         UnresolvedCall();
@@ -1730,7 +1730,7 @@ class UserDataManager
     public UserChallengeLiveSoloStage GetChallengeLiveSoloStage(int characterId, int stage)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1740,9 +1740,9 @@ class UserDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B27:
+    B28:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass502_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass510_0>(/* … */);
         if (x21 == 0) goto B10;
         if (x0 == 0) goto B7;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
@@ -1853,15 +1853,15 @@ class UserDataManager
     public UserCharacterCostume3D GetCharacterCostume3D(int characterId, UnitType targetUnit)
     {
         // Generated implementations: 1, 92 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass450_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass458_0>(/* … */);
         if (x22 == 0) goto B6;
         if (x19 == 0) goto B5;
         UnresolvedCall();
@@ -1921,7 +1921,7 @@ class UserDataManager
     public UserCharacterMissionV2[] GetCharacterMissionByCharacterId(int characterId)
     {
         // Generated implementations: 1, 296 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B81;
+        if ((w8 & (1UL << 0)) != 0) goto B82;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1937,9 +1937,9 @@ class UserDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B81:
+    B82:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass474_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass482_0>(/* … */);
         if (x21 == 0) goto B57;
         if (x8 == 0) goto B12;
         UnresolvedCall();
@@ -3136,16 +3136,16 @@ class UserDataManager
     public UserMusicAchievement[] GetMusicAchievementsOf(int musicId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass434_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass442_0>(/* … */);
         if (x21 == 0) goto B6;
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
@@ -3161,16 +3161,16 @@ class UserDataManager
     public UserMusicMyList GetMusicMyListData(int listId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass705_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass715_0>(/* … */);
         if (x21 == 0) goto B6;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
@@ -3216,7 +3216,7 @@ class UserDataManager
     public int GetMysekaiBlueprintLendCraftCount(int mysekaiBlueprintTermId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3224,9 +3224,9 @@ class UserDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass921_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass940_0>(/* … */);
         if (x21 == 0) goto B13;
         if (x19 == 0) goto B9;
         UnresolvedCall();
@@ -3285,15 +3285,15 @@ class UserDataManager
     public UserMysekaiHousingCompetition GetMysekaiHousingCompetition(int mysekaiHousingCompetitionId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass980_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass999_0>(/* … */);
         if (x21 == 0) goto B6;
         if (x19 == 0) goto B5;
         UnresolvedCall();
@@ -3581,7 +3581,7 @@ class UserDataManager
         // cmp w21, w8
         if (ArmCondition.GE) goto B26;
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass942_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass961_0>(/* … */);
         if (x0 == 0) goto B28;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x23 == 0) goto B28;
@@ -3784,16 +3784,16 @@ class UserDataManager
 
     public MasterTopic[] GetUnreadTopics(string topicType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass455_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass463_0>(/* … */);
         if (x21 == 0) goto B6;
         UnresolvedCall();
         UserDataManager.GetUnreadTopics(/* … */);
@@ -3897,16 +3897,16 @@ class UserDataManager
     public UserAdReward GetUserAdReward(int id)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass690_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass700_0>(/* … */);
         if (x21 == 0) goto B6;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
@@ -3930,16 +3930,16 @@ class UserDataManager
     public UserBirthdayParty GetUserBirthdayParty(int birthdayPartyId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass724_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass734_0>(/* … */);
         if (x21 == 0) goto B6;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
@@ -3958,15 +3958,15 @@ class UserDataManager
     public UserBoostGranted GetUserBoostGranteds(int boostPresentId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass518_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass526_0>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -4001,6 +4001,62 @@ class UserDataManager
         UnresolvedCall();
     }
 
+    public UserCardMemorialization GetUserCardMemorialization(int cardMemorializationId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B6;
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
+        if (w0 == 0) goto B7;
+        if (x0 == 0) goto B8;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+
+    B6:
+        return Result();
+
+    B7:
+        return Result();
+
+    B8:
+        UnresolvedCall();
+    }
+
+    public IReadOnlyDictionary<int, UserCardMemorialization> GetUserCardMemorializationMap()
+    {
+        return Result();
+    }
+
+    public UserCardMemorializationMission GetUserCardMemorializationMission(int memorializationMissionId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B6;
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
+        if (w0 == 0) goto B7;
+        if (x0 == 0) goto B8;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+
+    B6:
+        return Result();
+
+    B7:
+        return Result();
+
+    B8:
+        UnresolvedCall();
+    }
+
+    public IReadOnlyDictionary<int, UserCardMemorializationMission> GetUserCardMemorializationMissionMap()
+    {
+        return Result();
+    }
+
     public List<UserCategorizedGachaWish> GetUserCategorizedGachaWishList()
     {
         return Result();
@@ -4009,7 +4065,7 @@ class UserDataManager
     public UserCharacterLiveUsageCount GetUserCharacterLiveUsageCount(int characterId, CharacterLiveUsageType characterLiveUsageType)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4018,9 +4074,9 @@ class UserDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B20:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass516_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass524_0>(/* … */);
         if (x20 == 0) goto B12;
         if (x0 == 0) goto B17;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
@@ -4179,16 +4235,16 @@ class UserDataManager
     public UserEventArchiveCompleteReadReward GetUserEventArchiveCompleteReadRewardByEventStoryId(int eventStoryId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass725_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass735_0>(/* … */);
         if (x21 == 0) goto B6;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
@@ -4334,15 +4390,15 @@ class UserDataManager
     public UserGachaSelectCharacter GetUserGachaSelectCharacterByGachaId(int gachaId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass666_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass676_0>(/* … */);
         if (x21 == 0) goto B6;
         if (x19 == 0) goto B5;
         UnresolvedCall();
@@ -4370,16 +4426,16 @@ class UserDataManager
     public UserGiftGachaWish GetUserGiftGachaWishByGachaId(int gachaId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass698_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass708_0>(/* … */);
         if (x21 == 0) goto B6;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
@@ -4393,6 +4449,33 @@ class UserDataManager
 
     B6:
         UnresolvedCall();
+    }
+
+    public UserHomeCard GetUserHomeCard(int slotNo)
+    {
+        if (x9 == 0) goto B7;
+        if (x8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B7;
+
+    B4:
+        if (x0 == 0) goto B9;
+        // cmp w10, w1
+        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.NE) goto B4;
+
+    B7:
+
+    B8:
+        return Result();
+
+    B9:
+        UnresolvedCall();
+    }
+
+    public IReadOnlyList<UserHomeCard> GetUserHomeCards()
+    {
+        return Result();
     }
 
     public UserLoginBonus[] GetUserLoginBonus()
@@ -4710,15 +4793,15 @@ class UserDataManager
     public UserMysekaiGate GetUserMysekaiGateById(int mysekaiGateId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass959_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass978_0>(/* … */);
         if (x21 == 0) goto B6;
         if (x19 == 0) goto B5;
         UnresolvedCall();
@@ -4736,16 +4819,16 @@ class UserDataManager
     public UserMysekaiGateCharacter[] GetUserMysekaiGateCharacter(int mysekaiGateId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass960_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass979_0>(/* … */);
         if (x21 == 0) goto B6;
         if (x19 == 0) goto B5;
         UnresolvedCall();
@@ -4763,15 +4846,15 @@ class UserDataManager
     public UserMysekaiPhoto GetUserMysekaiPhoto(int seq)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass971_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass990_0>(/* … */);
         if (x21 == 0) goto B6;
         if (x19 == 0) goto B5;
         UnresolvedCall();
@@ -4810,15 +4893,15 @@ class UserDataManager
     public UserMysekaiSiteHousingLayout GetUserMysekaiSiteHousingLayouts(int mysekaiSiteId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass954_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass973_0>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -4855,15 +4938,15 @@ class UserDataManager
     public UserPaidVirtualLiveStatus GetUserPaidVirtualLiveStatus(int paidVirtualLiveId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass707_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass717_0>(/* … */);
         if (x21 == 0) goto B6;
         if (x19 == 0) goto B5;
         UnresolvedCall();
@@ -4878,18 +4961,41 @@ class UserDataManager
         UnresolvedCall();
     }
 
+    public UserPairEpisodeStatus GetUserPairEpisodeStatus(int id)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B6;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if (w0 == 0) goto B7;
+        if (x0 == 0) goto B8;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+
+    B6:
+        return Result();
+
+    B7:
+        return Result();
+
+    B8:
+        UnresolvedCall();
+    }
+
     public UserPanelMission GetUserPanelMission(int panelMissionId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass738_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass757_0>(/* … */);
         if (x21 == 0) goto B7;
         if (x19 == 0) goto B6;
         if (x8 == 0) goto B6;
@@ -4912,15 +5018,15 @@ class UserDataManager
 
     public UserPlayerFrame GetUserPlayerFrame(PlayerFrameAttachStatus frameAttachStatus)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass736_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass755_0>(/* … */);
         if (x21 == 0) goto B7;
         if (x19 == 0) goto B6;
         if (x8 == 0) goto B6;
@@ -4938,15 +5044,15 @@ class UserDataManager
 
     public UserPlayerFrame GetUserPlayerFrame(int frameId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass735_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass754_0>(/* … */);
         if (x21 == 0) goto B7;
         if (x19 == 0) goto B6;
         if (x8 == 0) goto B6;
@@ -4975,16 +5081,16 @@ class UserDataManager
     public UserRateChoiceGachaWish[] GetUserRateChoiceGachaWishes(int gachaId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass746_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass765_0>(/* … */);
         if (x21 == 0) goto B6;
         if (x19 == 0) goto B5;
         UnresolvedCall();
@@ -5240,15 +5346,15 @@ class UserDataManager
     public UserVirtualLiveTransitionItem GetUserVirtualLiveTransitionItem(int virtualLiveTransitionItemId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass740_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass759_0>(/* … */);
         if (x21 == 0) goto B6;
         if (x19 == 0) goto B5;
         UnresolvedCall();
@@ -5271,16 +5377,16 @@ class UserDataManager
     public UserWorldBloom GetUserWorldBloomByEventIdAndCharacterId(int eventId, int gameCharacterId)
     {
         // Generated implementations: 1, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass727_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass737_0>(/* … */);
         if (x22 == 0) goto B6;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
@@ -5299,16 +5405,16 @@ class UserDataManager
     public UserVirtualLiveBeginnerScheduleStatus[] GetVirtualLiveBeginnerScheduleStatus(int beginnerScheduleId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass510_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass518_0>(/* … */);
         if (x21 == 0) goto B6;
         if (x19 == 0) goto B5;
         UnresolvedCall();
@@ -5421,15 +5527,15 @@ class UserDataManager
     public bool HasMysekaiBlueprint(int mysekaiBlueprintId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass951_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass970_0>(/* … */);
         if (x21 == 0) goto B6;
         if (x19 == 0) goto B5;
         UnresolvedCall();
@@ -5529,15 +5635,15 @@ class UserDataManager
     public bool HasMysekaiMusicRecord(int mysekaiMusicRecordId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass935_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass954_0>(/* … */);
         if (x21 == 0) goto B6;
         if (x19 == 0) goto B5;
         UnresolvedCall();
@@ -5563,15 +5669,15 @@ class UserDataManager
     public bool HasUserMysekaiReleaseElement(MysekaiReleaseElementType mysekaiReleaseElementType)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass975_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass994_0>(/* … */);
         if (x21 == 0) goto B6;
         if (x19 == 0) goto B5;
         UnresolvedCall();
@@ -5602,15 +5708,15 @@ class UserDataManager
     public bool IsActionedSystemFixture(int systemFixtureId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass977_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass996_0>(/* … */);
         if (x21 == 0) goto B7;
         if (x19 == 0) goto B6;
         if (x8 == 0) goto B6;
@@ -5748,15 +5854,15 @@ class UserDataManager
     public bool IsUnprocessedOrder(string productId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass523_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass531_0>(/* … */);
         if (x21 == 0) goto B7;
         UnresolvedCall();
         if (x19 == 0) goto B6;
@@ -5965,12 +6071,12 @@ class UserDataManager
     private IEnumerator RegisterMissionTagFixtures(int targetTagId)
     {
         // Generated implementations: 7, 1668 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<RegisterMissionTagFixtures>d__969>(/* … */);
+        CallConstructor<UserDataManager.<RegisterMissionTagFixtures>d__988>(/* … */);
         if (x21 == 0) goto B9;
         UnresolvedCall();
         return Result();
@@ -6018,12 +6124,12 @@ class UserDataManager
     private IEnumerator RegisterPutMissionTagFixtures(int targetTagId, int siteId)
     {
         // Generated implementations: 6, 644 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<RegisterPutMissionTagFixtures>d__970>(/* … */);
+        CallConstructor<UserDataManager.<RegisterPutMissionTagFixtures>d__989>(/* … */);
         if (x22 == 0) goto B9;
         UnresolvedCall();
         return Result();
@@ -6273,15 +6379,15 @@ class UserDataManager
     public void RemoveCustomMusicScoreBookmark(string userCustomMusicScoreId)
     {
         // Generated implementations: 1, 44 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass719_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass729_0>(/* … */);
         if (x21 == 0) goto B7;
         UnresolvedCall();
         if (x8 == 0) goto B6;
@@ -6300,15 +6406,15 @@ class UserDataManager
     public void RemoveCustomMusicScorePublished(string userCustomMusicScoreId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass718_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass728_0>(/* … */);
         if (x21 == 0) goto B6;
         UnresolvedCall();
         if (x19 == 0) goto B5;
@@ -6399,7 +6505,7 @@ class UserDataManager
     public void SetCustomMusicScoreBookmarkReviewed(string userCustomMusicScoreId)
     {
         // Generated implementations: 2, 88 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -6408,9 +6514,9 @@ class UserDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B16:
+    B17:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass720_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass730_0>(/* … */);
         if (x20 == 0) goto B14;
         UnresolvedCall();
         if (x8 == 0) goto B13;
@@ -6860,16 +6966,17 @@ class UserDataManager
         UnresolvedCall();
 
     B106:
-        if (x22 == 0) goto B340;
+        if (x22 == 0) goto B362;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B340:
+    B362:
         UserDataManager.UpdateEvent(/* … */);
         UserDataManager.UpdateEventItem(/* … */);
         UserDataManager.UpdateEvenExchange(/* … */);
         UserDataManager.UpdateEvenEpisodeStatus(/* … */);
+        UserDataManager.UpdatePairEpisodeStatus(/* … */);
         UserDataManager.UpdateArchiveEventEpisodeStatus(/* … */);
         if (x1 == 0) goto B342;
         UnresolvedCall();
@@ -7184,12 +7291,18 @@ class UserDataManager
 
     B361:
         UserDataManager.UpdateUserVirtualLiveTotalCheerPointRewards(/* … */);
-        if (x1 == 0) goto B243;
+        if (x1 == 0) goto B363;
         UnresolvedCall();
 
-    B243:
-        if (x1 == 0) goto B245;
+    B363:
+        if (x1 == 0) goto B364;
         UnresolvedCall();
+        UnresolvedCall();
+
+    B364:
+        UserDataManager.UpdateUserCardMemorialization(/* … */);
+        UserDataManager.UpdateUserCardMemorializationMission(/* … */);
+        if (x1 == 0) goto B245;
         UnresolvedCall();
 
     B245:
@@ -8458,7 +8571,7 @@ class UserDataManager
     private void UpdateCustomMusicScoreBookmarkPlayResult(string customMusicScoreId, string playResult)
     {
         // Generated implementations: 2, 88 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -8468,9 +8581,9 @@ class UserDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B31:
+    B32:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass723_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass733_0>(/* … */);
         if (x22 == 0) goto B29;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -8567,16 +8680,16 @@ class UserDataManager
     private void UpdateCustomMusicScoreUserPlayResult(string customMusicScoreId, string playResult)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B15:
+    B16:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass722_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass732_0>(/* … */);
         if (x22 == 0) goto B13;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -8988,7 +9101,7 @@ class UserDataManager
     public void UpdateGachaBonusPoint(UserGachaBonusPoint updateData)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -8998,9 +9111,9 @@ class UserDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B17:
+    B18:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass550_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass559_0>(/* … */);
         if (x22 == 0) goto B13;
         UnresolvedCall();
         if (x8 == 0) goto B10;
@@ -9541,7 +9654,7 @@ class UserDataManager
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B281;
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass963_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass982_0>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B299;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
@@ -9596,12 +9709,12 @@ class UserDataManager
         if (ArmCondition.NE) goto B6;
 
     B18:
-        if ((w8 & (1UL << 0)) != 0) goto B408;
+        if ((w8 & (1UL << 0)) != 0) goto B411;
         UnresolvedCall();
 
-    B408:
+    B411:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<RegisterPutMissionTagFixtures>d__970>(/* … */);
+        CallConstructor<UserDataManager.<RegisterPutMissionTagFixtures>d__989>(/* … */);
         if (x22 == 0) goto B123;
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
@@ -9770,12 +9883,12 @@ class UserDataManager
 
     B109:
         if (x8 == 0) goto B126;
-        if ((w8 & (1UL << 0)) != 0) goto B409;
+        if ((w8 & (1UL << 0)) != 0) goto B412;
         UnresolvedCall();
 
-    B409:
+    B412:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<RegisterMissionTagFixtures>d__969>(/* … */);
+        CallConstructor<UserDataManager.<RegisterMissionTagFixtures>d__988>(/* … */);
         if (x22 == 0) goto B125;
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
@@ -10650,6 +10763,35 @@ class UserDataManager
         UnresolvedCall();
     }
 
+    public void UpdatePairEpisodeStatus(UserPairEpisodeStatus[] updateData)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B8;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B8;
+
+    B5:
+        if (x2 == 0) goto B9;
+        if (x0 == 0) goto B9;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        // cmp w21, w8
+        if (ArmCondition.LT) goto B5;
+
+    B8:
+        return;
+
+    B9:
+        UnresolvedCall();
+    }
+
     private void UpdatePanelMission(UserPanelMission[] updateData)
     {
         if (x1 == 0) goto B2;
@@ -11121,7 +11263,7 @@ class UserDataManager
     public void UpdateUserAdReward(UserAdReward updateData)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -11131,9 +11273,9 @@ class UserDataManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B26:
+    B27:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass689_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass699_0>(/* … */);
         if (x22 == 0) goto B22;
         UnresolvedCall();
         if (x8 == 0) goto B18;
@@ -11310,6 +11452,66 @@ class UserDataManager
 
     B2:
         return;
+    }
+
+    private void UpdateUserCardMemorialization(UserCardMemorialization[] updateData)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B9;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B8;
+
+    B5:
+        if (x2 == 0) goto B10;
+        if (x0 == 0) goto B10;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        // cmp w22, w8
+        if (ArmCondition.LT) goto B5;
+
+    B8:
+
+    B9:
+        return;
+
+    B10:
+        UnresolvedCall();
+    }
+
+    private void UpdateUserCardMemorializationMission(UserCardMemorializationMission[] updateData)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B8;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B8;
+
+    B5:
+        if (x2 == 0) goto B9;
+        if (x0 == 0) goto B9;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        // cmp w21, w8
+        if (ArmCondition.LT) goto B5;
+
+    B8:
+        return;
+
+    B9:
+        UnresolvedCall();
     }
 
     private void UpdateUserCategorizedGachaWish(UserCategorizedGachaWish[] updateData)
@@ -11641,6 +11843,15 @@ class UserDataManager
         TailCall(Unresolved);
 
     B4:
+        return;
+    }
+
+    private void UpdateUserHomeCard(UserHomeCard[] updateData)
+    {
+        if (x1 == 0) goto B2;
+        TailCall(Unresolved);
+
+    B2:
         return;
     }
 
@@ -11987,9 +12198,9 @@ class UserDataManager
         // cmp w8, #1
         if (ArmCondition.LT) goto B10;
 
-    B16:
+    B17:
         UnresolvedCall();
-        CallConstructor<UserDataManager.<>c__DisplayClass659_0>(/* … */);
+        CallConstructor<UserDataManager.<>c__DisplayClass669_0>(/* … */);
         // cmp x24, x8
         if (ArmCondition.HS) goto B12;
         if (x22 == 0) goto B11;
@@ -12001,7 +12212,7 @@ class UserDataManager
         if (x21 == 0) goto B11;
         UnresolvedCall();
         // cmp x24, x8
-        if (ArmCondition.LT) goto B16;
+        if (ArmCondition.LT) goto B17;
 
     B10:
         return;
@@ -12636,6 +12847,11 @@ class UserDataManager
     }
 
     public UserCardList get_CardList()
+    {
+        return Result();
+    }
+
+    public ulong get_CardMemorializationVersion()
     {
         return Result();
     }
@@ -13437,6 +13653,11 @@ class UserDataManager
     public void set_CardList(UserCardList value)
     {
         TailCall(Unresolved);
+    }
+
+    private void set_CardMemorializationVersion(ulong value)
+    {
+        return;
     }
 
     public void set_ChallengeLiveBootData(ChallengeLiveBootData value)

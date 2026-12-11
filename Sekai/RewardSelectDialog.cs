@@ -19,10 +19,8 @@ class RewardSelectDialog
 
     protected void SetupSetting(bool isItemSelectMode, int cellCount, DialogSize dialogSize = (DialogSize)1)
     {
-        if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
-        // cmp w8, #0
-        DialogSizeFitter.Setup(/* … */);
+        DialogSetting.SetSize(/* … */);
         if (x0 == 0) goto B10;
         // cmp w21, #0
         UnityEngine.UI.GridLayoutGroup.set_cellSize(/* … */);

@@ -739,7 +739,7 @@ class MusicSelectGridCell
         if (x8 == 0) goto B31;
         MusicViewDataBase.ExistsDifficulty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B52;
-        if (x22 == 0) goto B65;
+        if (x22 == 0) goto B71;
         if ((w8 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
 
@@ -750,13 +750,13 @@ class MusicSelectGridCell
         if (x8 != 0) goto B52;
 
     B7:
-        if (x8 == 0) goto B65;
-        if (x8 == 0) goto B65;
-        if (x0 == 0) goto B65;
+        if (x8 == 0) goto B71;
+        if (x8 == 0) goto B71;
+        if (x0 == 0) goto B71;
         MasterMusicAllModel.GetDefaultDifficulty(/* … */);
 
     B52:
-        if (x22 == 0) goto B65;
+        if (x22 == 0) goto B71;
         if ((w8 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
 
@@ -765,8 +765,8 @@ class MusicSelectGridCell
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if (w0 == 0) goto B61;
         if (x8 == 0) goto B61;
-        if (x0 != 0) goto B62;
-        goto B65;
+        if (x0 != 0) goto B69;
+        goto B71;
 
     B15:
         if (x8 == 0) goto B27;
@@ -791,7 +791,7 @@ class MusicSelectGridCell
         TailCall(CP.LogUtility.LogError);
 
     B25:
-        if (x0 == 0) goto B65;
+        if (x0 == 0) goto B71;
         TailJumpIndirect(x2);
 
     B27:
@@ -808,15 +808,10 @@ class MusicSelectGridCell
         goto B20;
 
     B61:
-        if (x0 == 0) goto B64;
+        if (x0 == 0) goto B68;
         MusicViewDataBase.GetPlayLevel(/* … */);
-        if (x0 == 0) goto B65;
-
-    B62:
-        UIPartsMusicDifficultyPlayLevel.Setup(/* … */);
-
-    B63:
-        return;
+        if (x0 != 0) goto B69;
+        goto B71;
 
     B31:
         if (x8 == 0) goto B39;
@@ -838,11 +833,16 @@ class MusicSelectGridCell
     B38:
         goto B59;
 
-    B64:
-        if (x0 != 0) goto B62;
+    B68:
+        if (x0 == 0) goto B71;
 
-    B65:
-        UnresolvedCall();
+    B69:
+        UI.MusicSelectCellBase.ViewData.GetIsPlus(/* … */);
+        if (x0 == 0) goto B71;
+        UIPartsMusicDifficultyPlayLevel.Setup(/* … */);
+
+    B63:
+        return;
 
     B39:
         UnresolvedCall();
@@ -856,6 +856,9 @@ class MusicSelectGridCell
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B35;
         goto B36;
+
+    B71:
+        UnresolvedCall();
     }
 
     public void UpdateTournamentBadgeActive()

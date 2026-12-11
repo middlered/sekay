@@ -433,8 +433,10 @@ class ScreenLayerMusicSelectBase
 
     protected virtual MusicViewDataBase[] GetSortedCellDataList(List<MusicViewDataBase> cellDataList, MusicSelectSortType musicSelectSortType)
     {
-        // Generated implementations: 15, 592 bytes total.
+        // Generated implementations: 16, 628 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B61;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -468,7 +470,7 @@ class ScreenLayerMusicSelectBase
         // cmp w21, #2
         if (ArmCondition.EQ) goto B4;
         // cmp w21, #3
-        if (ArmCondition.EQ) goto B43;
+        if (ArmCondition.EQ) goto B103;
         // cmp w21, #4
         if (ArmCondition.NE) goto B58;
         UnresolvedCall();
@@ -564,10 +566,13 @@ class ScreenLayerMusicSelectBase
     B42:
         goto B88;
 
-    B43:
+    B103:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);

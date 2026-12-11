@@ -49,10 +49,9 @@ class MoveToPositionUpperState
 
     private UniTask MoveToPositionCoreAsync()
     {
-        // Async MoveNext: 2112 bytes, 171 blocks, 59 conditional branches.
+        // Async MoveNext: 2176 bytes, 180 blocks, 63 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x3
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.StartNavMeshWalk x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_NavMeshAgent x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_Position x5
         // Async call: UnityEngine.AI.NavMeshAgent.get_hasPath x1
         // Async call: UnityEngine.AI.NavMeshAgent.get_isOnNavMesh x1
@@ -62,8 +61,9 @@ class MoveToPositionUpperState
         // Async call: UnityEngine.AI.NavMeshAgent.get_stoppingDistance x2
         // Async call: UnityEngine.Behaviour.get_isActiveAndEnabled x3
         // Async call: UnityEngine.Object.op_Equality x2
+        // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.Time.get_time x2
-        // Generated implementations: 2, 2124 bytes total.
+        // Generated implementations: 2, 2188 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -96,38 +96,60 @@ class MoveToPositionUpperState
 
     B2:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B19;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B7;
+        if (ArmCondition.EQ) goto B21;
 
-    B4:
-        if (x0 == 0) goto B17;
-        _ = Mysekai.NPCAvatarPresenter.ActionModel;
-        if (x0 == 0) goto B7;
+    B19:
+        if (x8 == 0) goto B17;
+        if (x8 == 0) goto B21;
+        if (x0 == 0) goto B21;
         Mysekai.NPCActionModel.DissolvePendingRecruitedSubCharacters(/* … */);
 
-    B7:
-        if (x0 == 0) goto B17;
-        _ = Mysekai.NPCAvatarPresenter.NavMeshAgent;
+    B21:
+        if (x21 == 0) goto B17;
+        if ((w8 & (1UL << 0)) == 0) goto B26;
+        if (w8 == 0) goto B27;
+
+    B24:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B28;
+
+    B25:
         if (w8 == 0) goto B11;
+
+    B9:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B12;
-        goto B16;
+        goto B31;
+
+    B26:
+        UnresolvedCall();
+        if (w8 != 0) goto B24;
+
+    B27:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B25;
+
+    B28:
+        if (x8 == 0) goto B17;
+        if (w8 != 0) goto B9;
 
     B11:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B16;
+        if (w0 == 0) goto B31;
 
     B12:
         if (x19 == 0) goto B17;
         _ = UnityEngine.Behaviour.isActiveAndEnabled;
-        if (w0 == 0) goto B16;
+        if (w0 == 0) goto B31;
         _ = UnityEngine.AI.NavMeshAgent.isOnNavMesh;
-        if (w0 == 0) goto B16;
+        if (w0 == 0) goto B31;
         TailCall(UnityEngine.AI.NavMeshAgent.ResetPath);
 
-    B16:
+    B31:
         return;
 
     B17:

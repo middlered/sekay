@@ -342,23 +342,12 @@ class DistributeReplayRecorder
 
     private void SaveFrameThread()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B86;
         UnresolvedCall();
 
-    B2:
+    B86:
         if (x8 == 0) goto B64;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B5:
-        if (w8 != 0) goto B7;
-        UnresolvedCall();
-
-    B7:
-        System.IO.Path.Combine(/* … */);
-        UnityEngine.JsonUtility.ToJson(/* … */);
-        System.IO.File.WriteAllText(/* … */);
+        Streaming.DistributeReplayRecorder.SaveHeader(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
@@ -469,6 +458,7 @@ class DistributeReplayRecorder
 
     private void SaveHeader()
     {
+        if (x8 == 0) goto B6;
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -481,6 +471,9 @@ class DistributeReplayRecorder
         System.IO.Path.Combine(/* … */);
         UnityEngine.JsonUtility.ToJson(/* … */);
         TailCall(System.IO.File.WriteAllText);
+
+    B6:
+        return;
     }
 
     private int SaveNextFrame(FileStream file)
@@ -540,6 +533,7 @@ class DistributeReplayRecorder
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x20 == 0) goto B8;
@@ -549,18 +543,78 @@ class DistributeReplayRecorder
     B5:
         _ = System.DateTime.Now;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B10:
+    B12:
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
         UnresolvedCall();
         CallConstructor<Streaming.ArchiveHeader>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B8;
+        UnresolvedCall();
+        if (x0 == 0) goto B21;
+        System.Array.Clone(/* … */);
+        if (x20 == 0) goto B8;
+        if (x0 == 0) goto B22;
+        UnresolvedCall();
+        if (x0 == 0) goto B38;
+        UnresolvedCall();
+        if (x0 == 0) goto B38;
+        UnresolvedCall();
+        if (x0 != 0) goto B23;
+
+    B19:
+        if (x20 != 0) goto B30;
+        goto B8;
+
+    B21:
+        if (x20 == 0) goto B8;
+
+    B22:
+        UnresolvedCall();
+        if (x0 == 0) goto B19;
+
+    B23:
+        System.Array.Clone(/* … */);
+        if (x20 == 0) goto B8;
+        if (x0 == 0) goto B30;
+        UnresolvedCall();
+        if (x0 == 0) goto B38;
+        UnresolvedCall();
+        if (x0 == 0) goto B38;
+        UnresolvedCall();
+        if (x0 != 0) goto B31;
+
+    B28:
+        if (x20 != 0) goto B36;
+        goto B8;
+
+    B30:
+        UnresolvedCall();
+        if (x0 == 0) goto B28;
+
+    B31:
+        System.Array.Clone(/* … */);
+        if (x20 == 0) goto B8;
+        if (x0 == 0) goto B36;
+        UnresolvedCall();
+        if (x0 == 0) goto B38;
+        UnresolvedCall();
+        if (x0 == 0) goto B38;
+        goto B37;
+
+    B36:
+
+    B37:
         UnresolvedCall();
         Streaming.DistributeReplayRecorder.BeginSession(/* … */);
         return Result();
 
     B8:
+        UnresolvedCall();
+
+    B38:
         UnresolvedCall();
     }
 
@@ -700,7 +754,27 @@ class DistributeReplayRecorder
         return Result();
     }
 
+    public string[] get_MusicCueAssetNames()
+    {
+        return Result();
+    }
+
+    public string[] get_StageDecorationAssetNames()
+    {
+        return Result();
+    }
+
+    public string get_StreamingLiveDataName()
+    {
+        return Result();
+    }
+
     public string get_TargetName()
+    {
+        return Result();
+    }
+
+    public string[] get_TimelineAssetNames()
     {
         return Result();
     }
@@ -767,7 +841,27 @@ class DistributeReplayRecorder
         return;
     }
 
+    public void set_MusicCueAssetNames(string[] value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_StageDecorationAssetNames(string[] value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_StreamingLiveDataName(string value)
+    {
+        TailCall(Unresolved);
+    }
+
     public void set_TargetName(string value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_TimelineAssetNames(string[] value)
     {
         TailCall(Unresolved);
     }

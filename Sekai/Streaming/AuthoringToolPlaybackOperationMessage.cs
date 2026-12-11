@@ -5,7 +5,7 @@ class AuthoringToolPlaybackOperationMessage
 {
     public AuthoringToolPlaybackOperationMessage()
     {
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Streaming.AuthoringToolMessageBase>(/* … */);
         return Result();
     }
 

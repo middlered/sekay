@@ -1693,7 +1693,7 @@ class ScreenLayerStampMission
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
-        // Async call: Sekai.AssetBundleManager.CheckNeedsDownload x1
+        // Async call: Sekai.AssetBundleManager.CheckNeedsDownloadWithDependencies x1
         // Async call: Sekai.AssetManager.DownloadAssetBundle x1
         // Async call: Sekai.MasterDataManager.GetMasterRuleSlideByType x1
         // Async call: Sekai.TutorialUtility.ShowTutorialSlide x1

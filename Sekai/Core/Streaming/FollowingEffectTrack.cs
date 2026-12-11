@@ -108,7 +108,7 @@ class FollowingEffectTrack
 
     B3:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B8;
+        if (w0 != 0) goto B98;
         goto B11;
 
     B5:
@@ -147,11 +147,11 @@ class FollowingEffectTrack
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B11;
 
-    B8:
-        if (w8 != 0) goto B10;
+    B98:
+        if (w8 != 0) goto B99;
         UnresolvedCall();
 
-    B10:
+    B99:
         UnityEngine.Object.FindObjectOfType<object>(/* … */);
         UnresolvedCall();
 
@@ -183,14 +183,14 @@ class FollowingEffectTrack
     B19:
         UnresolvedCall();
         CallIndirect(x9);
-        if (x0 != 0) goto B22;
+        if (x0 != 0) goto B100;
         goto B72;
 
     B21:
         CallIndirect(x9);
         if (x0 == 0) goto B72;
 
-    B22:
+    B100:
         goto B24;
 
     B23:
@@ -213,7 +213,7 @@ class FollowingEffectTrack
     B30:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B60;
-        if (x25 == 0) goto B74;
+        if (x25 == 0) goto B75;
         if (x9 == 0) goto B36;
 
     B34:
@@ -233,7 +233,7 @@ class FollowingEffectTrack
         CallConstructor<System.Object>(/* … */);
         if (x26 == 0) goto B73;
         UnresolvedCall();
-        if (x25 == 0) goto B75;
+        if (x25 == 0) goto B74;
         if (x8 == 0) goto B42;
         // cmp w12, w11
         if (ArmCondition.HS) goto B44;
@@ -259,7 +259,7 @@ class FollowingEffectTrack
         // cmp w8, #1
         if (ArmCondition.EQ) goto B56;
         // cmp w8, #2
-        if (ArmCondition.NE) goto B59;
+        if (ArmCondition.NE) goto B102;
         Core.Streaming.FollowingEffectTrack.ResolveBoneFollowTarget(/* … */);
         goto B58;
 
@@ -267,7 +267,7 @@ class FollowingEffectTrack
         // cmp w8, #3
         if (ArmCondition.EQ) goto B57;
         // cmp w8, #4
-        if (ArmCondition.NE) goto B59;
+        if (ArmCondition.NE) goto B102;
         Core.Streaming.FollowingEffectTrack.ResolveMusicItemFollowTarget(/* … */);
         goto B58;
 
@@ -280,11 +280,13 @@ class FollowingEffectTrack
 
     B58:
 
-    B59:
+    B102:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
         Core.Streaming.FollowingEffectTrack.RenameClipDisplayName(/* … */);
+        _ = UnityEngine.Timeline.TimelineClip.mixOutDuration;
+        // fcmp d0, #0.0
         Core.Streaming.FollowingEffectTrack.CreateEffectObject(/* … */);
         goto B23;
 
@@ -344,6 +346,7 @@ class FollowingEffectTrack
 
     B79:
         UnresolvedCall();
+        goto B94;
         goto B94;
         goto B94;
         goto B94;

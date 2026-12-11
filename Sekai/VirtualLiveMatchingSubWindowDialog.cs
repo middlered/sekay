@@ -5,19 +5,19 @@ class VirtualLiveMatchingSubWindowDialog
 {
     public VirtualLiveMatchingSubWindowDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.SubWindowDialog..ctor);
     }
 
     protected override void CloseProcess()
     {
-        if (x8 == 0) goto B14;
+        if (x8 == 0) goto B18;
         VirtualLive.MatchingOrganizer.CancelMatching(/* … */);
-        if (w8 == 0) goto B15;
+        if (w8 == 0) goto B19;
 
-    B14:
-        TailJumpIndirect(x2);
+    B18:
+        TailCall(Sekai.SubWindowDialog.CloseProcess);
 
-    B15:
+    B19:
         return;
     }
 

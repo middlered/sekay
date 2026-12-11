@@ -106,30 +106,30 @@ class MusicScorePreview
         MusicScoreMaker.Ingame.Models.MusicScoreNoteBase.FindNextNote(/* … */);
         if (x26 == 0) goto B20;
         if (x0 == 0) goto B20;
-        if (w8 != 0) goto B154;
+        if (w8 != 0) goto B162;
         UnresolvedCall();
 
-    B154:
+    B162:
         MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.CalcSkipNoteLane(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B156;
+        if ((w8 & (1UL << 0)) == 0) goto B164;
         goto B38;
 
     B34:
-        if (w8 != 0) goto B155;
+        if (w8 != 0) goto B163;
         UnresolvedCall();
 
-    B155:
+    B163:
         MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.CalcNoteOperation(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B38;
 
-    B156:
+    B164:
         UnresolvedCall();
 
     B38:
-        if (w8 != 0) goto B157;
+        if (w8 != 0) goto B165;
         UnresolvedCall();
 
-    B157:
+    B165:
         MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.CalcPreviewPositionYFromTicks(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
@@ -386,19 +386,13 @@ class MusicScorePreview
 
     public void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B27:
+    B32:
         MusicScoreMaker.Ingame.Views.MusicScorePreview.DisposeEventDispatcher(/* … */);
-        if (x20 == 0) goto B18;
-        if (x0 == 0) goto B30;
-        MusicScoreMaker.Ingame.Views.NotePreviewPool.Dispose(/* … */);
-        UnresolvedCall();
-
-    B30:
-        UnresolvedCall();
-        UnresolvedCall();
+        if (x0 == 0) goto B18;
+        MusicScoreMaker.Ingame.Views.NotesPreview.Dispose(/* … */);
         if (x0 == 0) goto B18;
         MusicScoreMaker.Ingame.Views.MusicScoreEventsPreview.Dispose(/* … */);
         if (w8 == 0) goto B7;
@@ -940,10 +934,10 @@ class MusicScorePreview
     B23:
         MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.GetCurrentMusicScoreStartTicks(/* … */);
         MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.GetShowTicksRange(/* … */);
-        if (w8 != 0) goto B97;
+        if (w8 != 0) goto B113;
         UnresolvedCall();
 
-    B97:
+    B113:
         MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.GetCurrentMusicScoreScale(/* … */);
         MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.GetFocusTicks(/* … */);
         MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.BeginFloatTicksScope(/* … */);
@@ -951,13 +945,8 @@ class MusicScorePreview
         MusicScoreMaker.Ingame.Models.MusicScoreMakerData.EnsureNoteListTicksOrderIfNeeded(/* … */);
         MusicScoreMaker.Ingame.Models.MusicScoreMakerData.ConsumeDrawingOrderDirty(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (x24 == 0) goto B111;
-        if (x8 == 0) goto B101;
-        MusicScoreMaker.Ingame.Views.NotesPreview.UpdateNotes(/* … */);
-        if (x0 == 0) goto B111;
-        MusicScoreMaker.Ingame.Views.LongNoteLinesPreview.UpdateView(/* … */);
-
-    B101:
+        if (x24 == 0) goto B119;
+        MusicScoreMaker.Ingame.Views.NotesPreview.UpdateView(/* … */);
         if (x0 == 0) goto B54;
         MusicScoreMaker.Ingame.Views.MusicScoreEventsPreview.UpdateView(/* … */);
         if (x0 == 0) goto B29;
@@ -977,30 +966,20 @@ class MusicScorePreview
 
     B35:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B103;
+        if ((w0 & (1UL << 0)) != 0) goto B116;
         if (x0 == 0) goto B55;
         MusicScoreMaker.Ingame.Views.InvalidPlacementMarkersView.UpdateMarkers(/* … */);
 
-    B103:
+    B116:
         MusicScoreMaker.Ingame.Views.MusicScorePreview.PublishInvalidPlacementCount(/* … */);
         MusicScoreMaker.Ingame.Views.MusicScorePreview.PublishSelectedObjectEditUIViewEvent(/* … */);
-        if ((w23 & (1UL << 0)) == 0) goto B107;
-        if (x19 == 0) goto B44;
-        if (x8 == 0) goto B39;
-        goto B39;
-
-    B107:
-        if (x19 == 0) goto B44;
-
-    B39:
-        if (x0 == 0) goto B41;
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B41;
-        MusicScoreMaker.Ingame.Views.NotePreviewPool.UpdateSiblingIndices(/* … */);
+        if ((w23 & (1UL << 0)) == 0) goto B41;
+        if (x0 == 0) goto B43;
+        MusicScoreMaker.Ingame.Views.NotesPreview.MarkSiblingIndicesDirty(/* … */);
 
     B41:
         if (x0 == 0) goto B43;
-        MusicScoreMaker.Ingame.Views.LongNoteLinesPreview.EnsureDrawOrderBehindNotes(/* … */);
+        MusicScoreMaker.Ingame.Views.NotesPreview.RefreshNoteDrawingOrder(/* … */);
 
     B43:
 
@@ -1021,10 +1000,6 @@ class MusicScorePreview
         UnresolvedCall();
         goto B56;
 
-    B111:
-        UnresolvedCall();
-        goto B56;
-
     B50:
         UnresolvedCall();
 
@@ -1032,6 +1007,10 @@ class MusicScorePreview
         UnresolvedCall();
 
     B52:
+        UnresolvedCall();
+        goto B56;
+
+    B119:
         UnresolvedCall();
         goto B56;
 
@@ -1078,10 +1057,8 @@ class MusicScorePreview
     B2:
         // cmp w8, #1
         if (ArmCondition.NE) goto B10;
-        if (x21 == 0) goto B11;
         if (x0 == 0) goto B11;
-        MusicScoreMaker.Ingame.Views.NotePreviewPool.ReleaseAll(/* … */);
-        UnresolvedCall();
+        MusicScoreMaker.Ingame.Views.NotesPreview.Refresh(/* … */);
         if (x0 == 0) goto B11;
         MusicScoreMaker.Ingame.Views.MusicScoreEventsPreview.Refresh(/* … */);
         UnresolvedCall();
@@ -1225,13 +1202,10 @@ class MusicScorePreview
 
     private void RefreshNoteDrawingOrderEvent(RefreshNoteDrawingOrderEvent obj)
     {
-        if (x19 == 0) goto B3;
-        if (x0 == 0) goto B15;
-        MusicScoreMaker.Ingame.Views.NotePreviewPool.UpdateSiblingIndices(/* … */);
-
-    B15:
         if (x0 == 0) goto B3;
-        TailCall(Sekai.MusicScoreMaker.Ingame.Views.LongNoteLinesPreview.EnsureDrawOrderBehindNotes);
+        MusicScoreMaker.Ingame.Views.NotesPreview.MarkSiblingIndicesDirty(/* … */);
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.MusicScoreMaker.Ingame.Views.NotesPreview.RefreshNoteDrawingOrder);
 
     B3:
         return;
@@ -1239,9 +1213,8 @@ class MusicScorePreview
 
     public void SetHideNoInGameNotes(bool hide)
     {
-        if (x8 == 0) goto B2;
         if (x0 == 0) goto B2;
-        TailCall(Sekai.MusicScoreMaker.Ingame.Views.NotePreviewPool.SetHideNoInGameSprite);
+        TailCall(Sekai.MusicScoreMaker.Ingame.Views.NotesPreview.SetHideNoInGameSprite);
 
     B2:
         return;
@@ -1265,12 +1238,28 @@ class MusicScorePreview
     B2:
         if (x0 == 0) goto B22;
         MusicScoreMaker.Ingame.Views.NotesPreview.Setup(/* … */);
-        if (x0 == 0) goto B22;
-        MusicScoreMaker.Ingame.Views.MusicScoreEventsPreview.Setup(/* … */);
+        if (x20 == 0) goto B22;
+        if ((w8 & (1UL << 0)) == 0) goto B44;
+        if (x8 == 0) goto B45;
+
+    B43:
+        MusicScoreMaker.Ingame.Views.MusicScoreEventsPreview.CreateFocusTicksBalloon(/* … */);
         if (w8 == 0) goto B11;
+
+    B7:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B12;
         goto B14;
+
+    B44:
+        UnresolvedCall();
+        if (x8 != 0) goto B43;
+
+    B45:
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        MusicScoreMaker.Ingame.Views.MusicScoreEventsPreview.CreateFocusTicksBalloon(/* … */);
+        if (w8 != 0) goto B7;
 
     B11:
         UnresolvedCall();
@@ -1304,12 +1293,13 @@ class MusicScorePreview
         UnresolvedCall();
 
     B19:
-        if (w8 != 0) goto B38;
+        if (w8 != 0) goto B46;
         UnresolvedCall();
 
-    B38:
+    B46:
         UnityEngine.Object.FindObjectsByType<object>(/* … */);
-        TailCall(Unresolved);
+        UnresolvedCall();
+        return;
 
     B22:
         UnresolvedCall();

@@ -10,7 +10,7 @@ class RankLivePointResult
 
     private UniTask ApplyTierResult(UserRankMatchPutResponseJson json, MasterRankMatchSeason masterSeason, CancellationToken token)
     {
-        // Async MoveNext: 2284 bytes, 150 blocks, 63 conditional branches.
+        // Async MoveNext: 2292 bytes, 150 blocks, 63 conditional branches.
         // Async call: Sekai.RankLive.RankLiveResultPointRewardView.PlayTierPointAnimationAsync x1
         // Async call: Sekai.RankLive.RankLiveResultPointRewardView.SetActiveNoRankDemotion x1
         // Async call: Sekai.RankLive.UserRankMatchPutResponseJson.get_TierChangeType x1
@@ -19,7 +19,7 @@ class RankLivePointResult
         // Async call: Sekai.Result.RankLivePointResult.ApplyTierResultCaseTierUp x1
         // Async call: Sekai.Result.RankLivePointResult.TierResult..ctor x1
         // Async call: Sekai.Result.RankLivePointResult.TierResult.IsNotDemotionRank x1
-        // Generated implementations: 2, 2296 bytes total.
+        // Generated implementations: 2, 2304 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -58,14 +58,14 @@ class RankLivePointResult
 
     private UniTask ApplyTierResultCaseTierUp(RankLivePointResult.TierResult result, MasterRankMatchSeason masterSeason, CancellationToken token)
     {
-        // Async MoveNext: 3468 bytes, 242 blocks, 101 conditional branches.
+        // Async MoveNext: 3476 bytes, 242 blocks, 101 conditional branches.
         // Async call: Sekai.RankLive.RankLiveResultPointRewardView.DeactivateAllTierPoints x2
         // Async call: Sekai.RankLive.RankLiveResultPointRewardView.PlayTierPointAnimationAsync x2
         // Async call: Sekai.RankLive.RankLiveResultPointRewardView.PlayTierUpAsync x2
         // Async call: Sekai.RankLive.RankLiveResultPointRewardView.UpdateInfomationBoard x2
         // Async call: Sekai.RankMatchUtility.IsBestGrade x3
         // Async call: Sekai.Result.RankLivePointResult.ShowGradeUpDialog x1
-        // Generated implementations: 2, 3480 bytes total.
+        // Generated implementations: 2, 3488 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -303,7 +303,7 @@ class RankLivePointResult
 
     public UniTask StartAnimation(UserRankMatchPutResponseJson resultTierJson, UserRankMatchPutResponseJson bonusPointResultTierJson, RankLiveBonusPointResultJson bonusPointJson, CancellationToken token)
     {
-        // Async MoveNext: 7608 bytes, 523 blocks, 198 conditional branches.
+        // Async MoveNext: 7632 bytes, 523 blocks, 198 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x4
@@ -335,7 +335,7 @@ class RankLivePointResult
         // Async call: System.String.Format x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x2
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 3, 7720 bytes total.
+        // Generated implementations: 3, 7744 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

@@ -20,6 +20,23 @@ class ProfileContentViewBase
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
+    public virtual UniTask PlayAnimation(CancellationToken ct)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return Result();
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return Result();
+    }
+
     private Vector2 Sekai.CustomProfile.IContentAccesable.get_CachedLocalPosition()
     {
         return Result();
@@ -48,6 +65,23 @@ class ProfileContentViewBase
     private void Sekai.CustomProfile.IContentAccesable.set_CachedRotation(Quaternion value)
     {
         return;
+    }
+
+    public virtual UniTask StopAnimation()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return Result();
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return Result();
     }
 
     public virtual bool get_Duplicatable()

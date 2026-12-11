@@ -90,6 +90,11 @@ class CustomProfileSelectMemberSubWindow
         UnresolvedCall();
     }
 
+    public void SetMemorializationPublishBaseTime(long baseTime)
+    {
+        return;
+    }
+
     public override void Setup(CustomProfileSubWindowData data)
     {
         // Generated implementations: 1, 4 bytes total.
@@ -185,7 +190,7 @@ class CustomProfileSelectMemberSubWindow
 
     private void ShowFilterDialog()
     {
-        // Generated implementations: 2, 952 bytes total.
+        // Generated implementations: 2, 1000 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -252,8 +257,11 @@ class CustomProfileSelectMemberSubWindow
         CharacterFilterDialog.Setup(/* … */);
         if (x8 == 0) goto B40;
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 == 0) goto B40;
-        TailCall(Sekai.CustomProfileMemberFilterDialog.SetFilterRarityTypes);
+        if (x21 == 0) goto B40;
+        CustomProfileMemberFilterDialog.SetFilterRarityTypes(/* … */);
+        if (x0 == 0) goto B40;
+        if (x8 == 0) goto B40;
+        TailCall(Sekai.CustomProfileMemberFilterDialog.SetFilterIllustVariants);
 
     B22:
         if (x8 == 0) goto B40;
@@ -262,7 +270,9 @@ class CustomProfileSelectMemberSubWindow
         if (x19 == 0) goto B40;
         CharacterFilterDialog.Setup(/* … */);
         if (x0 == 0) goto B40;
-        TailCall(Sekai.CustomProfileMemberFilterDialog.SetActiveRarityFilter);
+        CustomProfileMemberFilterDialog.SetActiveRarityFilter(/* … */);
+        if (x0 == 0) goto B40;
+        TailCall(Sekai.CustomProfileMemberFilterDialog.SetActiveIllustVariantFilter);
 
     B27:
         if (x0 == 0) goto B40;
@@ -318,6 +328,7 @@ class CustomProfileSelectMemberSubWindow
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x0 == 0) goto B36;
@@ -333,9 +344,9 @@ class CustomProfileSelectMemberSubWindow
         CharacterUtility.GetAllCharacterIds(/* … */);
         if (x0 == 0) goto B36;
         // cmp w21, w8
-        if (ArmCondition.NE) goto B29;
+        if (ArmCondition.NE) goto B51;
         if (x8 == 0) goto B36;
-        if (x19 == 0) goto B36;
+        if (x21 == 0) goto B36;
         if (w8 != 0) goto B13;
         UnresolvedCall();
 
@@ -343,7 +354,15 @@ class CustomProfileSelectMemberSubWindow
         EnumUtility.GetValues<__Il2CppFullySharedGenericStructType>(/* … */);
         if (x0 == 0) goto B36;
         // cmp w8, w9
-        goto B30;
+        if (ArmCondition.NE) goto B51;
+        if (x8 == 0) goto B36;
+        if (w8 != 0) goto B47;
+        UnresolvedCall();
+
+    B47:
+        CardList.IsAllFilterIllustVariants(/* … */);
+        if (x20 != 0) goto B52;
+        goto B36;
 
     B15:
         if (x8 == 0) goto B36;
@@ -364,7 +383,26 @@ class CustomProfileSelectMemberSubWindow
         UnresolvedCall();
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x8 == 0) goto B32;
+        if (x8 == 0) goto B53;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+
+    B33:
+        UnresolvedCall();
+        if (w8 != 0) goto B24;
+
+    B34:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B25;
+        goto B26;
+
+    B51:
+        if (x20 == 0) goto B36;
+
+    B52:
+        TailCall(Sekai.UIPartsFilterButton.set_Filter);
+
+    B53:
+        UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B33;
 
     B23:
@@ -384,25 +422,6 @@ class CustomProfileSelectMemberSubWindow
         CP.LogUtility.LogError(/* … */);
         return;
 
-    B29:
-
-    B30:
-        if (x20 == 0) goto B36;
-        TailCall(Sekai.UIPartsFilterButton.set_Filter);
-
-    B32:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B23;
-
-    B33:
-        UnresolvedCall();
-        if (w8 != 0) goto B24;
-
-    B34:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B25;
-        goto B26;
-
     B36:
         UnresolvedCall();
     }
@@ -413,6 +432,15 @@ class CustomProfileSelectMemberSubWindow
         return Result();
 
     B5:
+        UnresolvedCall();
+    }
+
+    public CardList.FilterIllustVariant[] get_IllustVariantFilter()
+    {
+        if (x8 == 0) goto B2;
+        return Result();
+
+    B2:
         UnresolvedCall();
     }
 

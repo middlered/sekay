@@ -790,6 +790,7 @@ class ScreenLayerGachaSelect
     B19:
         if (x0 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
+        UnresolvedCall();
         return;
 
     B21:
@@ -957,6 +958,35 @@ class ScreenLayerGachaSelect
         return;
 
     B12:
+        UnresolvedCall();
+    }
+
+    private void OnCloseMemorialAnimationDialog()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if (w8 == 0) goto B6;
+
+    B2:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B7;
+
+    B3:
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.GachaAppealContentPlayer.ResumeAutoProgress);
+
+    B5:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B6:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B3;
+
+    B7:
+        return;
+
+    B8:
         UnresolvedCall();
     }
 
@@ -1277,6 +1307,76 @@ class ScreenLayerGachaSelect
         TailCall(Sekai.GachaHeaderExtension.Setup);
 
     B12:
+        UnresolvedCall();
+    }
+
+    private void OnRequestMemorialAnimation(int cardId)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w19 != 0) goto B6;
+        goto B19;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w19 == 0) goto B19;
+
+    B6:
+        if ((w0 & (1UL << 0)) != 0) goto B19;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B23;
+        MasterDataManager.GetMasterCard(/* … */);
+        if (x0 == 0) goto B19;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B23;
+        MasterDataManager.GetMasterCardMemorialization(/* … */);
+        if (x0 == 0) goto B19;
+        if (x0 == 0) goto B23;
+        GachaAppealContentPlayer.SuspendAutoProgress(/* … */);
+        if (w8 != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B23;
+        ScreenManager.ShowDialog<object>(/* … */);
+        if (w8 == 0) goto B20;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B21;
+
+    B17:
+        if (x0 == 0) goto B23;
+        TailCall(Sekai.GachaAppealContentPlayer.ResumeAutoProgress);
+
+    B19:
+        return;
+
+    B20:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B17;
+
+    B21:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x21 == 0) goto B23;
+        DialogBase.add_OnClose(/* … */);
+        TailCall(Sekai.GachaMemorialAnimationPreviewDialog.Setup);
+
+    B23:
         UnresolvedCall();
     }
 
@@ -1612,6 +1712,7 @@ class ScreenLayerGachaSelect
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x8 == 0) goto B61;
@@ -1642,6 +1743,9 @@ class ScreenLayerGachaSelect
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         if (x0 == 0) goto B81;
         GachaAppealContentPlayer.Create(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -1849,6 +1953,7 @@ class ScreenLayerGachaSelect
     B84:
         UnresolvedCall();
         goto B151;
+        goto B124;
         goto B124;
         goto B124;
         goto B124;

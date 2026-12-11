@@ -14,12 +14,12 @@ class MusicScoreMakerPublishExecutor
 
     public UniTask<bool> ExecuteAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1496 bytes, 65 blocks, 20 conditional branches.
+        // Async MoveNext: 1500 bytes, 65 blocks, 20 conditional branches.
         // Async call: Sekai.MusicScoreMaker.OutGame.Publish.MusicScoreMakerPublishConfirmDialog.ShowAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Publish.MusicScoreMakerPublishExecutor.ExecuteRequestAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Publish.MusicScoreMakerPublishExecutor.ShowPublishCompletedDialogAsync x1
         // Async call: System.String.IsNullOrEmpty x1
-        // Generated implementations: 2, 1588 bytes total.
+        // Generated implementations: 2, 1592 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -41,7 +41,7 @@ class MusicScoreMakerPublishExecutor
 
     private UniTask<UserCustomMusicScorePublishedResponse> ExecuteRequestAsync(MusicScorePublishRequestData requestData)
     {
-        // Async MoveNext: 2740 bytes, 178 blocks, 58 conditional branches.
+        // Async MoveNext: 2748 bytes, 178 blocks, 58 conditional branches.
         // Async call: Sekai.ApiData.UserCustomMusicScorePublishRequest..ctor x1
         // Async call: Sekai.MusicScoreMaker.Common.GZipJsonHelper.CompressJsonToString x2
         // Async call: Sekai.MusicScoreMaker.Ingame.Models.NoteAndComboCountInfo.Calculate x1
@@ -54,7 +54,7 @@ class MusicScoreMakerPublishExecutor
         // Async call: Sekai.WordingManager.Get x2
         // Async call: System.Enum.ToString x1
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 2, 2832 bytes total.
+        // Generated implementations: 2, 2840 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -76,16 +76,17 @@ class MusicScoreMakerPublishExecutor
 
     private UniTask<bool> ShowPublishCompletedDialogAsync(UserCustomMusicScorePublishedResponse publishedResponse, CancellationToken ct)
     {
-        // Async MoveNext: 1784 bytes, 100 blocks, 37 conditional branches.
+        // Async MoveNext: 1668 bytes, 98 blocks, 36 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterMusicAll x1
         // Async call: Sekai.MasterMusicAllModel..ctor x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Publish.MusicScoreMakerPublishCompletedDialog.ShowAsync x1
         // Async call: Sekai.MusicUtility.GetJacketResourceInfo x1
         // Async call: System.Enum.TryParse<__Il2CppFullySharedGenericStructType> x1
         // Async call: System.Object..ctor x1
         // Async call: System.String.Concat x1
-        // Generated implementations: 2, 1876 bytes total.
+        // Generated implementations: 2, 1760 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

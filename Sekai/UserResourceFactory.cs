@@ -305,6 +305,7 @@ class UserResourceFactory
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         if (x0 == 0) goto B45;
         CallIndirect(x9);
+        UIPartsCardThumbnail.SetMemorialEffect(/* … */);
         UIPartsCardThumbnail.set_Interactable(/* … */);
         goto B18;
 
@@ -355,6 +356,7 @@ class UserResourceFactory
     B48:
         UnresolvedCall();
         goto B85;
+        goto B79;
         goto B79;
         goto B79;
         goto B79;

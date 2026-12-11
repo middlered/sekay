@@ -249,6 +249,7 @@ class OutGameController
         // Async call: Sekai.MusicCacheSettingDataModel..ctor x1
         // Async call: Sekai.MusicCacheSettingDataModel.get_CacheNumType x1
         // Async call: Sekai.MusicCacheSettingDataModel.get_Exists x1
+        // Async call: Sekai.OutGameController.<>c__DisplayClass47_0..ctor x1
         // Async call: Sekai.ScreenLayerAssetRemoving.ResetGauge x1
         // Async call: Sekai.ScreenLayerAssetRemoving.Setup x1
         // Async call: Sekai.ScreenManager.ReleaseAssetRemovingScreen x1
@@ -256,7 +257,6 @@ class OutGameController
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Generated implementations: 4, 2708 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
@@ -272,7 +272,7 @@ class OutGameController
 
     private UniTask DownloadStartApp()
     {
-        // Async MoveNext: 4604 bytes, 281 blocks, 100 conditional branches.
+        // Async MoveNext: 4520 bytes, 274 blocks, 96 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.AdditionalDownloadConfirmDialog.Setup x1
@@ -284,7 +284,10 @@ class OutGameController
         // Async call: Sekai.LimitedTitleLocalCacheData.DeleteCache x1
         // Async call: Sekai.LimitedTitleLocalCacheData.LoadFromStorage x1
         // Async call: Sekai.LimitedTitleLocalCacheData.SaveToStorage x1
+        // Async call: Sekai.OutGameController.IsTutorialDL x2
         // Async call: Sekai.OutGameController.ProcessAfterDownload x1
+        // Async call: Sekai.OutGameController.<>c__DisplayClass42_0..ctor x1
+        // Async call: Sekai.OutGameController.<>c__DisplayClass42_1..ctor x1
         // Async call: Sekai.PersistentDataUtility.Delete<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.ScreenLayerLoading.SetupCategoryDownload x1
         // Async call: Sekai.ScreenLayerLoading.StartDownload x1
@@ -295,7 +298,7 @@ class OutGameController
         // Async call: Sekai.TitleUtility.GetDownloadRequireLimitedTitles x1
         // Async call: Sekai.TutorialManager.ShowDownloadDialog x1
         // Async call: Sekai.TutorialManager.get_IsRequireDownloadSelect x1
-        // Async call: Sekai.TutorialManager.get_IsTutorial x4
+        // Async call: Sekai.TutorialManager.get_IsTutorial x2
         // Async call: System.Action..ctor x3
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
@@ -306,8 +309,7 @@ class OutGameController
         // Async call: System.Enum.ToString x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Math.Round x1
-        // Async call: System.Object..ctor x2
-        // Generated implementations: 7, 5236 bytes total.
+        // Generated implementations: 7, 5152 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1369,6 +1371,8 @@ class OutGameController
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x3
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
+        // Async call: Sekai.OutGameController.<>c__DisplayClass49_0..ctor x1
+        // Async call: Sekai.OutGameController.<>c__DisplayClass49_1..ctor x1
         // Async call: Sekai.ReconnectSubWindowDialog.Setup x1
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.Show2ButtonDialog<object> x1
@@ -1389,7 +1393,6 @@ class OutGameController
         // Async call: System.Action..ctor x2
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x3
-        // Async call: System.Object..ctor x2
         // Generated implementations: 8, 5864 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();

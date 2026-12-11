@@ -28,7 +28,6 @@ class TimeEventButton
     {
         if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
-        UnresolvedCall();
 
     B15:
         // cmp w8, #1
@@ -40,7 +39,7 @@ class TimeEventButton
         if (x0 == 0) goto B14;
         CallIndirect(x9);
         DG.Tweening.TweenExtensions.IsInitialized(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B12;
+        if ((w0 & (1UL << 0)) != 0) goto B17;
         if (x0 == 0) goto B14;
         CallIndirect(x9);
         if (x0 == 0) goto B14;
@@ -50,9 +49,8 @@ class TimeEventButton
         if (x0 == 0) goto B14;
         CallIndirect(x9);
 
-    B12:
+    B17:
         UnresolvedCall();
-        DG.Tweening.TweenSettingsExtensions.SetDelay<object>(/* … */);
         TailCall(DG.Tweening.TweenExtensions.Restart);
 
     B13:
@@ -384,6 +382,7 @@ class TimeEventButton
         DG.Tweening.TweenSettingsExtensions.SetAutoKill<object>(/* … */);
         DG.Tweening.TweenExtensions.Pause<object>(/* … */);
         UnresolvedCall();
+        DG.Tweening.TweenSettingsExtensions.AppendInterval(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         DG.Tweening.TweenSettingsExtensions.AppendCallback(/* … */);

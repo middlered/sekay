@@ -10,13 +10,13 @@ class SelectCardState
         TailCall(Unresolved);
     }
 
-    private SelectContentInfo BuildData(UserCard card, CardMemberType type, bool specialTraining, bool showDetail)
+    private SelectContentInfo BuildData(UserCard card, CardMemberType type, bool specialTraining, bool showDetail, bool useMemorial)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         CallConstructor<CustomProfile.GenerateCardMemberData>(/* … */);
         CP.BinarySerializer.Serialize<__Il2CppFullySharedGenericType>(/* … */);
@@ -24,9 +24,103 @@ class SelectCardState
         return Result();
     }
 
+    private bool IsReachedMemorialMovieLimit()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B17;
+        if (w8 == 0) goto B18;
+
+    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B19;
+
+    B3:
+        if (w8 == 0) goto B20;
+
+    B4:
+        // cmp w22, #1
+        if (ArmCondition.LT) goto B21;
+
+    B5:
+        if (x0 == 0) goto B24;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B7:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B11;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B12;
+        goto B13;
+
+    B11:
+        if ((w9 & (1UL << 0)) != 0) goto B13;
+
+    B12:
+        UnresolvedCall();
+
+    B13:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B23;
+        if ((w8 & (1UL << 0)) == 0) goto B7;
+        // cmp w25, w22
+        if (ArmCondition.NE) goto B7;
+
+    B16:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        goto B22;
+
+    B17:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B18:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+
+    B19:
+        UnresolvedCall();
+        if (w8 != 0) goto B4;
+
+    B20:
+        UnresolvedCall();
+        // cmp w22, #1
+        if (ArmCondition.GE) goto B5;
+
+    B21:
+
+    B22:
+        return Result();
+
+    B23:
+        UnresolvedCall();
+
+    B24:
+        UnresolvedCall();
+        goto B26;
+        goto B26;
+
+    B26:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B29;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x19 == 0) goto B22;
+        UnresolvedCall();
+
+    B29:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
     public void OnEnter()
     {
-        // Generated implementations: 2, 352 bytes total.
+        // Generated implementations: 2, 384 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -62,10 +156,12 @@ class SelectCardState
         _ = CustomProfile.CustomProfileSelectMemberSubWindow.SortType;
         if (x0 == 0) goto B42;
         _ = CustomProfile.CustomProfileSelectMemberSubWindow.SortOrderBy;
-        if (w8 != 0) goto B10;
+        if (x0 == 0) goto B42;
+        _ = CustomProfile.CustomProfileSelectMemberSubWindow.IllustVariantFilter;
+        if (w8 != 0) goto B45;
         UnresolvedCall();
 
-    B10:
+    B45:
         CustomProfile.CustomProfileUtility.GetSelectableUserCards(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B42;
@@ -259,28 +355,34 @@ class SelectCardState
         UnresolvedCall();
     }
 
-    private void OnSelectedCard(UserCard selectedCard, bool afterSpecialTraining)
+    private void OnSelectedCard(UserCard selectedCard, bool afterSpecialTraining, bool isMemorial)
     {
-        // Generated implementations: 1, 108 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 112 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x22 == 0) goto B7;
+        if (x21 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
+        if (w20 == 0) goto B13;
+        CustomProfile.SelectCardState.IsReachedMemorialMovieLimit(/* … */);
+        if (w0 == 0) goto B13;
+        TailCall(Sekai.CustomProfile.SelectCardState.ShowMemorialAnimationLimitErrorDialog);
+
+    B13:
         if (x8 == 0) goto B7;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B6:
+    B15:
         TailCall(Sekai.CustomProfile.CustomProfileUtility.OpenSelectMemberCardTypeDialog);
 
     B7:
@@ -294,55 +396,79 @@ class SelectCardState
 
     private void OnUpdateItem(int dataIndex, int itemIndex, GameObject instance)
     {
-        // Generated implementations: 1, 228 bytes total.
+        // Generated implementations: 1, 92 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B18:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x0 == 0) goto B16;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B22;
+        if (x23 == 0) goto B16;
+        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x24 == 0) goto B16;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        if (x0 == 0) goto B16;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x23 == 0) goto B16;
+        UnresolvedCall();
+        if (x0 == 0) goto B16;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+
+    B22:
+        if (x0 == 0) goto B16;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x21 == 0) goto B16;
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x19 == 0) goto B16;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
+        if (x0 == 0) goto B16;
+        CustomProfile.MemberCardButton.Refresh(/* … */);
+        return;
+
+    B16:
+        UnresolvedCall();
+    }
+
+    private void ShowMemorialAnimationLimitErrorDialog()
+    {
         if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
+        if (w8 != 0) goto B4;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B16;
-        UnresolvedCall();
-        if (x0 == 0) goto B16;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B11;
-        if (x22 == 0) goto B16;
-        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x23 == 0) goto B16;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        if (x0 == 0) goto B16;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B16;
-        UnresolvedCall();
-        if (x0 == 0) goto B16;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
 
-    B11:
+    B4:
+        WordingManager.Get(/* … */);
+        if (w8 != 0) goto B6;
         UnresolvedCall();
-        CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B16;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
-        if (x0 == 0) goto B16;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B16;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B16;
-        CustomProfile.MemberCardButton.Refresh(/* … */);
-        return;
 
-    B16:
+    B6:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.ScreenManager.ShowSubWindowDialog<object>);
+
+    B8:
         UnresolvedCall();
     }
 

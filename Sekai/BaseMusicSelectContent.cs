@@ -112,14 +112,7 @@ class BaseMusicSelectContent
 
     B2:
         if (x0 == 0) goto B12;
-        // cmp w8, #2
-        if (ArmCondition.NE) goto B20;
-        goto B21;
-
-    B20:
-        CallIndirect(x9);
-
-    B21:
+        MusicSelectListView.GetHighlightDataIndex(/* … */);
         if (x8 == 0) goto B12;
         CP.MathUtility.Wrap(/* … */);
         if (x0 == 0) goto B12;
@@ -190,7 +183,7 @@ class BaseMusicSelectContent
         if (ArmCondition.LO) goto B6;
         // cmp x8, x1
         if (ArmCondition.NE) goto B6;
-        return;
+        TailCall(Sekai.MusicSelectListCell.LoadJacket);
 
     B6:
         UnresolvedCall();
@@ -240,17 +233,8 @@ class BaseMusicSelectContent
         UI.ListView.OnExcuteAllCell(/* … */);
         if (x0 == 0) goto B11;
         UI.ListView.SetContentFirstIndex(/* … */);
-        if (x19 == 0) goto B11;
-        // cmp w8, #2
-        if (ArmCondition.NE) goto B22;
-        goto B23;
-
-    B22:
-        CallIndirect(x9);
-
-    B23:
-        MusicSelectListView.StartHighlightListViewItem(/* … */);
-        return;
+        if (x0 == 0) goto B11;
+        TailCall(Sekai.MusicSelectListView.SkipHighlightTweenListViewItem);
 
     B11:
         UnresolvedCall();
@@ -383,17 +367,8 @@ class BaseMusicSelectContent
         UI.ListView.CreateViewItem(/* … */);
         if (x0 == 0) goto B17;
         UI.ListView.SetContentFirstIndex(/* … */);
-        if (x19 == 0) goto B17;
-        // cmp w8, #2
-        if (ArmCondition.NE) goto B28;
-        goto B29;
-
-    B28:
-        CallIndirect(x9);
-
-    B29:
-        MusicSelectListView.StartHighlightListViewItem(/* … */);
-        return;
+        if (x0 == 0) goto B17;
+        TailCall(Sekai.MusicSelectListView.SkipHighlightTweenListViewItem);
 
     B17:
         UnresolvedCall();

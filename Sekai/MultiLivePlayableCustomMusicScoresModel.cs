@@ -361,11 +361,11 @@ class MultiLivePlayableCustomMusicScoresModel
         UnresolvedCall();
         UnresolvedCall();
         if (x24 == 0) goto B22;
-        if (x1 != 0) goto B23;
+        if (x1 != 0) goto B72;
 
     B22:
 
-    B23:
+    B72:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -667,11 +667,11 @@ class MultiLivePlayableCustomMusicScoresModel
         if (x19 == 0) goto B11;
         UnresolvedCall();
         if (x8 == 0) goto B6;
-        goto B7;
+        goto B12;
 
     B6:
 
-    B7:
+    B12:
         UnresolvedCall();
         _ = ApiData.UserCustomMusicScorePublishedResponse.ResolvedUserName;
         UnresolvedCall();

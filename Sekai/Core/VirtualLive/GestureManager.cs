@@ -64,13 +64,29 @@ class GestureManager
 
     B8:
         if (x8 == 0) goto B117;
-        if (x0 == 0) goto B7;
+        if (x20 == 0) goto B153;
         // cmp w11, w10
         if (ArmCondition.LO) goto B153;
         // cmp x9, x8
         if (ArmCondition.NE) goto B153;
-        _ = Core.VirtualLive.GyroCamera.IsEnableEyeGuidance;
+        if ((w8 & (1UL << 0)) == 0) goto B181;
+        if (w8 == 0) goto B182;
+
+    B179:
+        UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B153;
+        goto B18;
+
+    B181:
+        UnresolvedCall();
+        if (w8 != 0) goto B179;
+
+    B182:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B153;
+
+    B18:
         if (x8 == 0) goto B117;
         if (x8 == 0) goto B117;
         _ = UnityEngine.Screen.width;
@@ -95,9 +111,9 @@ class GestureManager
 
     B29:
 
-    B173:
-        // cmp x27, x8
-        if (ArmCondition.GE) goto B175;
+    B184:
+        // cmp x28, x8
+        if (ArmCondition.GE) goto B186;
 
     B31:
         _ = UnityEngine.RaycastHit.collider;
@@ -110,7 +126,7 @@ class GestureManager
 
     B35:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B173;
+        if (w0 == 0) goto B184;
         if (x25 == 0) goto B117;
         if (x0 == 0) goto B117;
         CallIndirect(x9);
@@ -221,7 +237,7 @@ class GestureManager
         if (w0 == 0) goto B29;
         // fcmp s8, s9
         if (ArmCondition.MI) goto B29;
-        goto B173;
+        goto B184;
 
     B85:
         if (w8 != 0) goto B87;
@@ -274,7 +290,7 @@ class GestureManager
 
     B109:
 
-    B175:
+    B186:
         if (w8 != 0) goto B112;
         UnresolvedCall();
 
@@ -603,12 +619,16 @@ class GestureManager
         _ = UnityEngine.Screen.dpi;
         if (x8 == 0) goto B18;
         if (x8 == 0) goto B18;
-        if (x0 == 0) goto B9;
+        if (x20 == 0) goto B9;
         // cmp w11, w10
         if (ArmCondition.LO) goto B9;
         // cmp x9, x8
         if (ArmCondition.NE) goto B9;
-        Core.VirtualLive.GyroCamera.OnPinchScale(/* … */);
+        if (x0 == 0) goto B18;
+        Core.ValueController.Clear(/* … */);
+        // fcmp s0, s1
+        // fcmp s0, #0.0
+        Core.VirtualLive.GyroCamera.UpdateCameraScale(/* … */);
 
     B9:
         if ((w8 & (1UL << 0)) == 0) goto B14;

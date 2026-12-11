@@ -8,6 +8,26 @@ class MultiLiveMatchingRoomPlayerCell
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
+    public void DetachMoviePlayer()
+    {
+        Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.CardMemorialImageCoverMoviePlayer.Detach);
+
+    B2:
+        return;
+    }
+
+    public void DetachMoviePlayerAndRestoreCover()
+    {
+        Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.CardMemorialImageCoverMoviePlayer.DetachAndRestoreCover);
+
+    B2:
+        return;
+    }
+
     public void Empty(int index)
     {
         if ((w8 & (1UL << 0)) != 0) goto B16;
@@ -45,6 +65,71 @@ class MultiLiveMatchingRoomPlayerCell
         TailCall(UnityEngine.GameObject.SetActive);
 
     B2:
+        UnresolvedCall();
+    }
+
+    public void PlayMemorialMovie(CardMemorialImageCoverMoviePlayer coverPlayer, CardMemorialMoviePlayerData movieData)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B6;
+        if (x20 == 0) goto B9;
+        if (x0 == 0) goto B7;
+        _ = System.Threading.CancellationTokenSource.Token;
+        CardMemorialImageCoverMoviePlayer.IsPlayRequestInProgress(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B7;
+
+    B6:
+        return;
+
+    B7:
+        Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B21;
+        _ = System.Threading.CancellationTokenSource.Token;
+        TailCall(Sekai.CardMemorialImageCoverMoviePlayer.Play);
+
+    B9:
+        if (x8 == 0) goto B17;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+
+    B11:
+        if (w8 == 0) goto B19;
+
+    B12:
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+
+    B13:
+        UnresolvedCall();
+
+    B14:
+        if (w8 != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        TailCall(CP.LogUtility.LogError);
+
+    B17:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+
+    B18:
+        UnresolvedCall();
+        if (w8 != 0) goto B12;
+
+    B19:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B13;
+        goto B14;
+
+    B21:
         UnresolvedCall();
     }
 
@@ -160,6 +245,7 @@ class MultiLiveMatchingRoomPlayerCell
         if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B43:
         MultiLive.PlayerInfo.PlayerEquals(/* … */);
@@ -241,24 +327,33 @@ class MultiLiveMatchingRoomPlayerCell
         if (x0 == 0) goto B42;
         UnityEngine.GameObject.SetActive(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B40;
-        if (w8 == 0) goto B41;
+        if (w8 == 0) goto B54;
 
-    B38:
+    B52:
         ColorUtility.GetMultiLivePlayerColor(/* … */);
-        if (x19 == 0) goto B42;
-
-    B39:
-        CallIndirect(x9);
-        return;
+        if (x20 != 0) goto B55;
+        goto B42;
 
     B40:
         UnresolvedCall();
-        if (w8 != 0) goto B38;
+        if (w8 != 0) goto B52;
 
-    B41:
+    B54:
         UnresolvedCall();
         ColorUtility.GetMultiLivePlayerColor(/* … */);
-        if (x19 != 0) goto B39;
+        if (x20 == 0) goto B42;
+
+    B55:
+        CallIndirect(x9);
+        if (x8 == 0) goto B57;
+        return;
+
+    B57:
+        if (x8 == 0) goto B42;
+        UnresolvedCall();
+        CallConstructor<CardMemorialImageCoverMoviePlayer>(/* … */);
+        UnresolvedCall();
+        return;
 
     B42:
         UnresolvedCall();
@@ -267,6 +362,7 @@ class MultiLiveMatchingRoomPlayerCell
     public void SetupCheerfulCarnival(PlayerInfo data)
     {
         if ((w8 & (1UL << 0)) != 0) goto B29;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
@@ -326,6 +422,14 @@ class MultiLiveMatchingRoomPlayerCell
         UIPartsMultiLiveDifficulty.Hide(/* … */);
         if (x0 == 0) goto B24;
         CallIndirect(x9);
+        if (x8 == 0) goto B40;
+        return;
+
+    B40:
+        if (x8 == 0) goto B24;
+        UnresolvedCall();
+        CallConstructor<CardMemorialImageCoverMoviePlayer>(/* … */);
+        UnresolvedCall();
         return;
 
     B24:
@@ -374,6 +478,23 @@ class MultiLiveMatchingRoomPlayerCell
         UnresolvedCall();
     }
 
+    public UniTask StopMoviePlayerAsync()
+    {
+        // Async MoveNext: 992 bytes, 60 blocks, 25 conditional branches.
+        // Async call: Sekai.CardMemorialImageCoverMoviePlayer.StopAsync x1
+        // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
+        // Generated implementations: 2, 1004 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     public void UpdatePlayerStatus()
     {
         if ((w8 & (1UL << 0)) == 0) goto B13;
@@ -399,6 +520,15 @@ class MultiLiveMatchingRoomPlayerCell
         TailCall(UnityEngine.GameObject.SetActive);
 
     B9:
+        UnresolvedCall();
+    }
+
+    public CustomImage get_CardImage()
+    {
+        if (x8 == 0) goto B2;
+        return Result();
+
+    B2:
         UnresolvedCall();
     }
 
@@ -439,9 +569,47 @@ class MultiLiveMatchingRoomPlayerCell
         UnresolvedCall();
     }
 
+    public CardMemorialImageCoverMoviePlayer get_CoverMoviePlayer()
+    {
+        return Result();
+    }
+
+    public CardMemorialMoviePlayerData get_MoviePlayerData()
+    {
+        if (x8 == 0) goto B2;
+        return Result();
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public RectTransform get_MoviePlayerParent()
+    {
+        return Result();
+    }
+
     public MultilivePlayerCellOverlay get_Overlay()
     {
         return Result();
+    }
+
+    public bool get_ShouldPlayMemorialAnimation()
+    {
+        if (x19 == 0) goto B8;
+        if (x8 == 0) goto B6;
+        if (x0 == 0) goto B7;
+        _ = CardViewDataBase.ShouldPlayMemorialAnimation;
+        if (w0 == 0) goto B7;
+        if (x8 == 0) goto B8;
+
+    B6:
+        return Result();
+
+    B7:
+        return Result();
+
+    B8:
+        UnresolvedCall();
     }
 
     public RectTransform get_StampRect()

@@ -962,6 +962,9 @@ class MemberContentList
         if (x8 == 0) goto B35;
         if (x0 == 0) goto B35;
         UIPartsCardInfoView.SetActiveMasterLv(/* … */);
+        if (x8 == 0) goto B35;
+        if (x0 == 0) goto B35;
+        UIPartsCardThumbnail.SetMemorialEffect(/* … */);
         if (x8 == 0) goto B51;
         CallIndirect(x9);
 

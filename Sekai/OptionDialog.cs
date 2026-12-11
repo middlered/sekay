@@ -402,16 +402,21 @@ class OptionDialog
 
     public void Setup(int tabIndex = 0, bool canAssetSetting = false, bool canBlockListSetting = false, bool showCustomScoreTab = false, bool showCommunicationTab = true)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B20:
         LiveSettingData.LoadFromStorage(/* … */);
         UnresolvedCall();
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         UnresolvedCall();
+        if (w8 == 0) goto B22;
+        TimeUtility.GetCurrentTimestamp(/* … */);
         if (w24 == 0) goto B12;
+
+    B8:
         if (x0 == 0) goto B5;
         UI.CustomIndexToggleGroup.EnableToggle(/* … */);
         if (w23 != 0) goto B14;
@@ -420,6 +425,11 @@ class OptionDialog
         if (x0 == 0) goto B5;
         UI.CustomIndexToggleGroup.DisableToggle(/* … */);
         goto B16;
+
+    B22:
+        UnresolvedCall();
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        if (w24 != 0) goto B8;
 
     B12:
         if (x0 == 0) goto B5;

@@ -15,7 +15,7 @@ class PlayerFrameListCell
 
     B2:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B9;
+        if (w0 != 0) goto B15;
 
     B3:
         if (w8 == 0) goto B11;
@@ -38,9 +38,12 @@ class PlayerFrameListCell
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B3;
 
-    B9:
+    B15:
+        if (x20 == 0) goto B13;
         if (x0 == 0) goto B13;
-        PlayerFrameSinglePartsView.ClearSprites(/* … */);
+        UnityEngine.UI.Image.set_type(/* … */);
+        PlayerFrameSinglePartsView.GetAllImages(/* … */);
+        PlayerFrameUtility.ClearImages(/* … */);
         if (w8 != 0) goto B4;
 
     B11:
@@ -73,10 +76,10 @@ class PlayerFrameListCell
 
     B16:
         if (x19 == 0) goto B10;
-        if (x0 == 0) goto B19;
+        if (x0 == 0) goto B26;
         PlayerFrameCombinationLoader.Dispose(/* … */);
 
-    B19:
+    B26:
         PlayerFrameCombination6PartsView.GetAllImages(/* … */);
         TailCall(Sekai.PlayerFrameUtility.ClearImages);
 
@@ -138,7 +141,9 @@ class PlayerFrameListCell
 
     B70:
         if (x0 == 0) goto B96;
-        PlayerFrameSinglePartsView.Hide(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B96;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B96;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B96;
@@ -176,7 +181,9 @@ class PlayerFrameListCell
         if (x0 == 0) goto B96;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B96;
-        PlayerFrameSinglePartsView.Show(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B96;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B96;
         PlayerFrameSinglePartsView.Setup(/* … */);
         if (x0 == 0) goto B96;

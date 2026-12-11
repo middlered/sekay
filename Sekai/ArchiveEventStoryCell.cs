@@ -189,7 +189,7 @@ class ArchiveEventStoryCell
         UnresolvedCall();
 
     B54:
-        if (x22 != 0) goto B58;
+        if (x22 != 0) goto B123;
         if (w9 != 0) goto B57;
         UnresolvedCall();
 
@@ -198,13 +198,14 @@ class ArchiveEventStoryCell
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B58:
+    B123:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B101;
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        goto B102;
 
     B59:
         CallIndirect(x8);
@@ -233,21 +234,13 @@ class ArchiveEventStoryCell
 
     B75:
         if (x20 == 0) goto B103;
-        if (w8 != 0) goto B111;
-        UnresolvedCall();
+        if (w8 == 0) goto B133;
+        if (x1 == 0) goto B134;
 
-    B111:
-        if (x1 != 0) goto B113;
-        if (w9 != 0) goto B112;
-        UnresolvedCall();
-
-    B112:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B113:
-        TailCall(ImprovedLinq.Any<__Il2CppFullySharedGenericType>);
+    B126:
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B138;
+        goto B137;
 
     B114:
         CallIndirect(x8);
@@ -271,7 +264,20 @@ class ArchiveEventStoryCell
         CallIndirect(x9);
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x8 == 0) goto B92;
+        if (x8 == 0) goto B130;
+        if ((w8 & (1UL << 0)) != 0) goto B86;
+
+    B93:
+        UnresolvedCall();
+        if (w8 != 0) goto B87;
+
+    B94:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B88;
+        goto B89;
+
+    B130:
+        UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B93;
 
     B86:
@@ -291,19 +297,6 @@ class ArchiveEventStoryCell
         CP.LogUtility.LogError(/* … */);
         goto B102;
 
-    B92:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B86;
-
-    B93:
-        UnresolvedCall();
-        if (w8 != 0) goto B87;
-
-    B94:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B88;
-        goto B89;
-
     B96:
         CallIndirect(x8);
         if (w0 != 0) goto B75;
@@ -320,12 +313,33 @@ class ArchiveEventStoryCell
         if (x20 == 0) goto B103;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-
-    B101:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B137;
+        StoryViewUtility.HasUnreadPairEpisode(/* … */);
+        goto B102;
+
+    B133:
+        UnresolvedCall();
+        if (x1 != 0) goto B126;
+
+    B134:
+        if (w9 != 0) goto B136;
+        UnresolvedCall();
+
+    B136:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B138;
+
+    B137:
 
     B102:
         return Result();
+
+    B138:
+        TailCall(Sekai.StoryViewUtility.HasUnreadPairEpisode);
 
     B103:
         UnresolvedCall();

@@ -898,26 +898,29 @@ class NPCCommonSomeCharacterTalkUtility
     {
         if (x0 == 0) goto B15;
         if (x8 == 0) goto B11;
-        if (x9 == 0) goto B5;
+        if (x9 == 0) goto B17;
         // cmp w9, #4
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B17;
         return Result();
 
-    B5:
+    B17:
         if (x0 == 0) goto B8;
         CallIndirect(x9);
-        if (w0 != 0) goto B10;
+        if (w0 != 0) goto B18;
 
     B7:
         return Result();
 
     B8:
-        if (x8 == 0) goto B10;
+        if (x8 == 0) goto B18;
         if ((w8 & (1UL << 0)) == 0) goto B11;
 
-    B10:
-        Mysekai.NPCTalkReservationUtility.IsHoldingOtherPlanReservation(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B12;
+    B18:
+        _ = Mysekai.NPCAvatarPresenter.ActionModel;
+        if (x0 == 0) goto B12;
+        if (x8 == 0) goto B12;
+        // cmp x8, x21
+        if (ArmCondition.EQ) goto B12;
 
     B11:
         return Result();
@@ -926,7 +929,16 @@ class NPCCommonSomeCharacterTalkUtility
         if (x0 == 0) goto B15;
         Mysekai.NPCHFSMController.TryCancel(/* … */);
         if (w0 == 0) goto B7;
-        Mysekai.NPCTalkReservationUtility.DiscardReservationForPlan(/* … */);
+        _ = Mysekai.NPCAvatarPresenter.ActionModel;
+        if (x0 == 0) goto B26;
+        if (x8 == 0) goto B26;
+        // cmp x8, x2
+        if (ArmCondition.NE) goto B26;
+        _ = Mysekai.NPCAvatarPresenter.ActionModel;
+        if (x0 == 0) goto B15;
+        UnresolvedCall();
+
+    B26:
         Mysekai.NPCCommonSomeCharacterTalkUtility.StartGatheringMove(/* … */);
         return Result();
 

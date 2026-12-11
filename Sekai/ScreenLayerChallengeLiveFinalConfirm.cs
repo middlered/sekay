@@ -207,6 +207,36 @@ class ScreenLayerChallengeLiveFinalConfirm
         UnresolvedCall();
     }
 
+    private void ExecuteWillExit()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        ScreenLayer.ScreenWillExitDone(/* … */);
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B9;
+        ScreenManager.GetNextUIScreenType(/* … */);
+        // cmp w0, #0x59
+        if (ArmCondition.EQ) goto B7;
+        // cmp w0, #0x46
+        if (ArmCondition.NE) goto B8;
+
+    B7:
+        ScreenLayer.ScreenWillExitDone(/* … */);
+        TailCall(Sekai.ScreenLayerChallengeLiveFinalConfirm.StartChangeUIScreen);
+
+    B8:
+        return;
+
+    B9:
+        UnresolvedCall();
+    }
+
     private void OnApplyOption()
     {
         if ((w8 & (1UL << 0)) == 0) goto B7;
@@ -609,37 +639,53 @@ class ScreenLayerChallengeLiveFinalConfirm
 
     protected override void OnExited()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        // Generated implementations: 1, 192 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B46;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B46:
+        if (x0 == 0) goto B31;
+        ChallengeLiveFinalConfirmDeckView.StopLeaderMemorialAnimationAsync(/* … */);
+        if (w8 == 0) goto B49;
+        if (x2 != 0) goto B53;
+        goto B50;
+
+    B49:
+        UnresolvedCall();
+        if (x2 != 0) goto B53;
+
+    B50:
+        if (w9 != 0) goto B52;
+        UnresolvedCall();
+
+    B52:
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B53:
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         ScreenLayerChallengeLiveFinalConfirm.SaveSelectedMusicData(/* … */);
-        if (w8 == 0) goto B5;
+        if (w8 != 0) goto B55;
+        UnresolvedCall();
 
-    B2:
-        _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
-        goto B31;
-
-    B4:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        ScreenLayerChallengeLiveFinalConfirm.SaveSelectedMusicData(/* … */);
-        if (w8 != 0) goto B2;
-
-    B5:
-        UnresolvedCall();
+    B55:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B31;
-
-    B6:
         ScreenManager.GetNextUIScreenType(/* … */);
         // cmp w0, #2
-        if (ArmCondition.EQ) goto B27;
+        if (ArmCondition.EQ) goto B57;
         // cmp w0, #0x102
-        if (ArmCondition.EQ) goto B27;
+        if (ArmCondition.EQ) goto B57;
         // cmp w0, #0x46
         if (ArmCondition.NE) goto B42;
         if (x0 == 0) goto B31;
@@ -684,7 +730,7 @@ class ScreenLayerChallengeLiveFinalConfirm
     B26:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B27:
+    B57:
         return;
 
     B28:
@@ -711,7 +757,7 @@ class ScreenLayerChallengeLiveFinalConfirm
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B27;
+        if (x19 == 0) goto B57;
         UnresolvedCall();
 
     B40:
@@ -871,14 +917,14 @@ class ScreenLayerChallengeLiveFinalConfirm
 
     private void OnFinishedPreChangeUIScreenAPI(APICoreParam param)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B19:
-        if (x19 == 0) goto B16;
+    B24:
+        if (x20 == 0) goto B16;
         // cmp w8, #0x12
-        if (ArmCondition.NE) goto B20;
-        if (w8 == 0) goto B21;
+        if (ArmCondition.NE) goto B25;
+        if (w8 == 0) goto B28;
         // cmp w9, #0x46
         if (ArmCondition.NE) goto B12;
         if (w8 != 0) goto B8;
@@ -889,10 +935,14 @@ class ScreenLayerChallengeLiveFinalConfirm
         if (x0 == 0) goto B16;
         TailCall(Sekai.ScreenManager.BackUIScreen);
 
-    B20:
-        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
+    B25:
+        ScreenLayer.ScreenWillExitDone(/* … */);
+        if (x0 == 0) goto B16;
+        ChallengeLiveFinalConfirmDeckView.EnableLeaderMemorialAnimation(/* … */);
+        if (x0 == 0) goto B16;
+        TailCall(Sekai.ChallengeLiveFinalConfirmDeckView.UpdateLeaderMemorialAnimation);
 
-    B21:
+    B28:
         TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
 
     B12:
@@ -928,14 +978,15 @@ class ScreenLayerChallengeLiveFinalConfirm
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B63;
-        if ((w8 & (1UL << 0)) == 0) goto B64;
+        if ((w8 & (1UL << 0)) == 0) goto B87;
+        if (w8 == 0) goto B88;
 
-    B62:
-        if (x20 != 0) goto B6;
-        goto B60;
+    B86:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B89;
+        goto B93;
 
-    B63:
+    B87:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -951,13 +1002,31 @@ class ScreenLayerChallengeLiveFinalConfirm
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B62;
+        UnresolvedCall();
+        if (w8 != 0) goto B86;
 
-    B64:
+    B88:
         UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B93;
+
+    B89:
+        if (w8 != 0) goto B91;
+        UnresolvedCall();
+
+    B91:
+        TimeUtility.GetCurrentTimestamp(/* … */);
         if (x20 == 0) goto B60;
+        DeckEditCardSelector.SetMemorializationPublishBaseTime(/* … */);
 
-    B6:
+    B93:
+        if (x0 == 0) goto B60;
+        ChallengeLiveFinalConfirmDeckView.EnableLeaderMemorialAnimation(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B96;
+        UnresolvedCall();
+
+    B96:
+        if (x20 == 0) goto B60;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         System.Delegate.Combine(/* … */);
@@ -965,14 +1034,14 @@ class ScreenLayerChallengeLiveFinalConfirm
         // cmp x9, x1
         if (ArmCondition.NE) goto B9;
         // cmp x9, x1
-        if (ArmCondition.EQ) goto B65;
+        if (ArmCondition.EQ) goto B97;
 
     B9:
         UnresolvedCall();
 
     B10:
 
-    B65:
+    B97:
         UnresolvedCall();
         EventUtility.CreateCurrentEventTotalPowerDataModel(/* … */);
         UnresolvedCall();
@@ -1141,32 +1210,72 @@ class ScreenLayerChallengeLiveFinalConfirm
 
     public override void OnWillExit()
     {
+        // Generated implementations: 1, 136 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B11:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B13;
+        if (w8 == 0) goto B23;
+
+    B13:
+        ScreenLayer.ScreenWillExitDone(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 == 0) goto B18;
+        if (x21 != 0) goto B22;
+        goto B19;
+
+    B18:
+        UnresolvedCall();
+        if (x21 != 0) goto B22;
+
+    B19:
+        if (w9 != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B22:
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+
+    B23:
+        return;
+    }
+
+    private UniTask OnWillExitAsync()
+    {
+        // Async MoveNext: 2152 bytes, 120 blocks, 43 conditional branches.
+        // Async call: CP.LogUtility.LogError x2
+        // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAny x1
+        // Async call: Sekai.ChallengeLiveFinalConfirmDeckView.StopLeaderMemorialAnimationAsync x1
+        // Async call: Sekai.ScreenManager.DisableTapScreen x1
+        // Async call: Sekai.ScreenManager.get_Instance x1
+        // Async call: System.String.Format x2
+        // Async call: System.TimeSpan.FromSeconds x1
+        // Generated implementations: 2, 2164 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
-        ScreenLayer.ScreenWillExitDone(/* … */);
-        if (w8 != 0) goto B4;
         UnresolvedCall();
-
-    B4:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B9;
-        ScreenManager.GetNextUIScreenType(/* … */);
-        // cmp w0, #0x59
-        if (ArmCondition.EQ) goto B7;
-        // cmp w0, #0x46
-        if (ArmCondition.NE) goto B8;
-
-    B7:
-        ScreenLayer.ScreenWillExitDone(/* … */);
-        TailCall(Sekai.ScreenLayerChallengeLiveFinalConfirm.StartChangeUIScreen);
-
-    B8:
-        return;
-
-    B9:
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
     }
 
     private void PutDeckAPI()

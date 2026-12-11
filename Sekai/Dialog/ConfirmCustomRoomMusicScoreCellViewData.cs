@@ -28,6 +28,11 @@ class ConfirmCustomRoomMusicScoreCellViewData
         return Result();
     }
 
+    public bool get_IsPlus()
+    {
+        return Result();
+    }
+
     public bool get_IsReady()
     {
         return Result();
@@ -89,6 +94,11 @@ class ConfirmCustomRoomMusicScoreCellViewData
     }
 
     public void set_IsOfficial(bool value)
+    {
+        return;
+    }
+
+    public void set_IsPlus(bool value)
     {
         return;
     }

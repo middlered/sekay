@@ -52,12 +52,12 @@ class MoviePlayer
         if (w8 == 0) goto B14;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B15;
-        goto B18;
+        goto B25;
 
     B14:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B18;
+        if (w0 == 0) goto B25;
 
     B15:
         if (x8 == 0) goto B23;
@@ -66,16 +66,9 @@ class MoviePlayer
         if (x22 == 0) goto B23;
         UnresolvedCall();
 
-    B18:
+    B25:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B20;
-        UnresolvedCall();
-
-    B20:
-        if (x8 == 0) goto B23;
-        if (x0 == 0) goto B23;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        Movie.Player.MovieBasePlayer.SetMovieFile(/* … */);
+        Movie.Player.MoviePlayer.Initialize(/* … */);
         return Result();
 
     B23:
@@ -119,6 +112,10 @@ class MoviePlayer
 
     B2:
         if (x8 == 0) goto B5;
+        if (x1 == 0) goto B3;
+        TailCall(Sekai.Movie.Player.MoviePlayer.SetMovieMemory);
+
+    B3:
         if (x0 == 0) goto B5;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         Movie.Player.MovieBasePlayer.SetMovieFile(/* … */);
@@ -158,12 +155,15 @@ class MoviePlayer
 
     public UniTask<bool> Prepare()
     {
-        // Async MoveNext: 824 bytes, 42 blocks, 15 conditional branches.
+        // Async MoveNext: 1380 bytes, 75 blocks, 27 conditional branches.
+        // Async call: CP.LogUtility.WriteLog x1
         // Async call: CriWare.CriMana.Player.Prepare x1
         // Async call: Sekai.Movie.Player.MovieBasePlayer.WaitStatus x1
+        // Async call: Sekai.Movie.Player.MoviePlayer.WaitStopCompletionIfStopProcessing x1
+        // Async call: System.String.Concat x1
         // Async call: UnityEngine.Behaviour.get_isActiveAndEnabled x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 916 bytes total.
+        // Generated implementations: 2, 1472 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
@@ -184,12 +184,15 @@ class MoviePlayer
 
     public UniTask<bool> PrepareForRendering()
     {
-        // Async MoveNext: 824 bytes, 42 blocks, 15 conditional branches.
+        // Async MoveNext: 1380 bytes, 75 blocks, 27 conditional branches.
+        // Async call: CP.LogUtility.WriteLog x1
         // Async call: CriWare.CriMana.Player.PrepareForRendering x1
         // Async call: Sekai.Movie.Player.MovieBasePlayer.WaitStatus x1
+        // Async call: Sekai.Movie.Player.MoviePlayer.WaitStopCompletionIfStopProcessing x1
+        // Async call: System.String.Concat x1
         // Async call: UnityEngine.Behaviour.get_isActiveAndEnabled x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 916 bytes total.
+        // Generated implementations: 2, 1472 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
@@ -208,6 +211,51 @@ class MoviePlayer
         return Result();
     }
 
+    public bool ReleaseMemoryBuffer()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B18;
+        if (x8 == 0) goto B18;
+        if (w8 == 0) goto B7;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B8;
+        goto B10;
+
+    B7:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B10;
+
+    B8:
+        _ = Movie.Player.MoviePlayer.Status;
+        if (w0 == 0) goto B10;
+        return Result();
+
+    B10:
+        if (x8 == 0) goto B19;
+        if (x20 == 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        System.IntPtr.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B18;
+        if (w8 != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        System.Runtime.InteropServices.Marshal.FreeHGlobal(/* … */);
+
+    B18:
+        return Result();
+
+    B19:
+        UnresolvedCall();
+    }
+
     public void Resume()
     {
         if (x8 == 0) goto B6;
@@ -221,6 +269,66 @@ class MoviePlayer
         return;
 
     B6:
+        UnresolvedCall();
+    }
+
+    public UniTask<bool> SeekAndPrepareForRendering(int frameNumber)
+    {
+        // Async MoveNext: 1656 bytes, 98 blocks, 38 conditional branches.
+        // Async call: CP.LogUtility.WriteLog x2
+        // Async call: CriWare.CriMana.Player.PrepareForRendering x1
+        // Async call: CriWare.CriMana.Player.SetSeekPosition x1
+        // Async call: CriWare.CriMana.Player.StopForSeek x1
+        // Async call: Sekai.Movie.Player.MovieBasePlayer.WaitStatus x2
+        // Async call: System.String.Concat x2
+        // Async call: UnityEngine.Behaviour.get_isActiveAndEnabled x1
+        // Async call: UnityEngine.Object.op_Equality x1
+        // Generated implementations: 2, 1748 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private void SetMovieMemory(MovieMemoryBuffer buffer)
+    {
+        if (x8 == 0) goto B5;
+        if (x1 == 0) goto B5;
+        if (x0 == 0) goto B5;
+        CriWare.CriMana.Player.SetData(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        return;
+
+    B5:
+        UnresolvedCall();
+
+    B6:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        CP.LogUtility.LogError(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<Movie.Player.MoviePlayerException>(/* … */);
+        UnresolvedCall();
         UnresolvedCall();
     }
 
@@ -259,6 +367,16 @@ class MoviePlayer
         return Result();
     }
 
+    private void StopForSeek()
+    {
+        if (x8 == 0) goto B3;
+        if (x0 == 0) goto B3;
+        TailCall(CriWare.CriMana.Player.StopForSeek);
+
+    B3:
+        UnresolvedCall();
+    }
+
     public UniTask WaitEnd()
     {
         // Async MoveNext: 732 bytes, 35 blocks, 13 conditional branches.
@@ -268,6 +386,33 @@ class MoviePlayer
         UnresolvedCall();
 
     B3:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private UniTask<bool> WaitStopCompletionIfStopProcessing(string callerName)
+    {
+        // Async MoveNext: 980 bytes, 52 blocks, 19 conditional branches.
+        // Async call: CP.LogUtility.WriteLog x1
+        // Async call: CriWare.CriMana.Player.get_status x1
+        // Async call: Sekai.Movie.Player.MovieBasePlayer.WaitStatus x1
+        // Async call: System.String.Concat x1
+        // Generated implementations: 2, 1072 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

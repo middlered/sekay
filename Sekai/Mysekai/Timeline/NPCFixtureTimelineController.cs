@@ -19,15 +19,10 @@ class NPCFixtureTimelineController
 
     public NPCFixtureTimelineController()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B5:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
+    B8:
         UnresolvedCall();
         TailCall(System.Object..ctor);
     }
@@ -387,107 +382,6 @@ class NPCFixtureTimelineController
         UnresolvedCall();
     }
 
-    private void CaptureBeforeActionPositions()
-    {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
-        if (x0 == 0) goto B26;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
-        if (x0 == 0) goto B26;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-
-    B5:
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B20;
-        if ((w9 & (1UL << 0)) != 0) goto B9;
-        UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B11;
-
-    B9:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
-
-    B10:
-        UnresolvedCall();
-
-    B11:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x20 == 0) goto B22;
-        Mysekai.NPCAvatarPresenter.GetViewTransform(/* … */);
-        if (w8 != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B5;
-        if (x21 == 0) goto B23;
-        _ = UnityEngine.Transform.position;
-        UnityEngine.AI.NavMesh.SamplePosition(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B18;
-        _ = UnityEngine.AI.NavMeshHit.position;
-
-    B18:
-        if (x0 == 0) goto B24;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        goto B5;
-
-    B20:
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-
-    B21:
-        return;
-
-    B22:
-        UnresolvedCall();
-        goto B25;
-
-    B23:
-        UnresolvedCall();
-        goto B25;
-
-    B24:
-        UnresolvedCall();
-
-    B25:
-
-    B26:
-        UnresolvedCall();
-        goto B37;
-        goto B37;
-        goto B37;
-        goto B37;
-        goto B37;
-        goto B37;
-        goto B37;
-        goto B37;
-        goto B37;
-        goto B37;
-        goto B37;
-
-    B37:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B40;
-        UnresolvedCall();
-        UnresolvedCall();
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B21;
-        UnresolvedCall();
-
-    B40:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-    }
-
     public void ChangeLoopFlag(bool state)
     {
         if (x0 == 0) goto B5;
@@ -649,16 +543,13 @@ class NPCFixtureTimelineController
 
     public void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B31;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B31:
+    B35:
         Mysekai.Timeline.NPCFixtureTimelineController.DisposeTweet(/* … */);
-        if (x0 == 0) goto B17;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
         Mysekai.Timeline.NPCFixtureTimelineController.SetCharacterEnableTalk(/* … */);
         Mysekai.Timeline.NPCFixtureTimelineController.SetParentBefore(/* … */);
         Mysekai.Timeline.NPCFixtureTimelineController.SetEnableNavMeshAgent(/* … */);
@@ -1576,33 +1467,29 @@ class NPCFixtureTimelineController
         return Result();
     }
 
-    private UniTask MoveToBeforePositionAsync(CancellationToken ct)
+    private UniTask MoveToExitNavMeshPositionAsync(CancellationToken ct)
     {
-        // Async MoveNext: 2600 bytes, 164 blocks, 61 conditional branches.
+        // Async MoveNext: 2336 bytes, 142 blocks, 54 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Cysharp.Threading.Tasks.UniTask<__Il2CppFullySharedGenericType>.op_Implicit x1
         // Async call: Sekai.Mysekai.NPCAvatarMoveExecutor.NoUseNavmeshMoveAsync x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.GetViewTransform x1
         // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController.SlideToPositionAndReturnToIdleAsync x1
-        // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController.TryGetActionPoint x1
+        // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController.TryGetExitNavMeshPosition x1
         // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController.TryGetWalkSpeed x1
-        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Async call: UnityEngine.AI.NavMesh.SamplePosition x1
-        // Async call: UnityEngine.AI.NavMeshHit.get_position x1
-        // Async call: UnityEngine.GameObject.get_transform x1
-        // Async call: UnityEngine.Object.op_Equality x2
+        // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.Quaternion.LookRotation x1
-        // Async call: UnityEngine.Transform.get_position x2
+        // Async call: UnityEngine.Transform.get_position x1
         // Async call: UnityEngine.Transform.get_rotation x1
-        // Generated implementations: 2, 2612 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        // Generated implementations: 2, 2348 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
-    B4:
+    B2:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3339,14 +3226,13 @@ class NPCFixtureTimelineController
 
     public UniTask SetupAsync(string timelineAssetBundleName, string timelineFileName, FixtureController fixture, ICollection<NPCAvatarPresenter> characters, NPCAvatarPresenter mainCharacter, List<FixtureNpcActionLocateData> fixtureNpcActionLocateDataList, Action onEndCallback, CancellationToken ct)
     {
-        // Async MoveNext: 3112 bytes, 176 blocks, 62 conditional branches.
+        // Async MoveNext: 3100 bytes, 175 blocks, 62 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.AssetBundleUtility.UnloadAssetBundle x1
         // Async call: Sekai.Mysekai.FixtureController.add_FixtureTimelineDispose x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetIKEnabled x1
         // Async call: Sekai.Mysekai.Timeline.FixtureTimelineDataStore.Add x1
         // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController.CanPlayFixtureTimeline x1
-        // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController.CaptureBeforeActionPositions x1
         // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController.Dispose x3
         // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController.LoadTimelineBundleExclusiveAsync x1
         // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController.SetCharacterEnableTalk x1
@@ -3357,7 +3243,7 @@ class NPCFixtureTimelineController
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x2
         // Async call: System.String.Concat x2
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 3124 bytes total.
+        // Generated implementations: 2, 3112 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -3585,6 +3471,103 @@ class NPCFixtureTimelineController
         return Result();
 
     B14:
+        UnresolvedCall();
+    }
+
+    private bool TryGetExitNavMeshPosition(NPCAvatarPresenter npc, out Vector3 exitPosition)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        if (x21 == 0) goto B39;
+        Mysekai.Timeline.NPCFixtureTimelineController.TryGetActionPoint(/* … */);
+        if (w0 == 0) goto B38;
+        if (x8 == 0) goto B39;
+        if (w8 == 0) goto B10;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B11;
+
+    B9:
+        goto B38;
+
+    B10:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B9;
+
+    B11:
+        if (x8 == 0) goto B39;
+        if (x0 == 0) goto B39;
+        _ = UnityEngine.GameObject.transform;
+        if (x0 == 0) goto B39;
+        _ = UnityEngine.Transform.position;
+        _ = Mysekai.Site.SiteManager.IsExistInstance;
+        if (w0 == 0) goto B34;
+        _ = Mysekai.Site.SiteManager.Instance;
+        if (x0 == 0) goto B39;
+        _ = Mysekai.FixtureController.LocatedSiteType;
+        if (x21 == 0) goto B39;
+        Mysekai.Site.SiteManager.GetSite(/* … */);
+        CP.GameObjectUtility.IsNull<object>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B34;
+        if (x20 == 0) goto B39;
+        if (x9 == 0) goto B23;
+
+    B21:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B25;
+        if (ArmCondition.NE) goto B21;
+
+    B23:
+        UnresolvedCall();
+        CallIndirect(x8);
+        if (x0 != 0) goto B26;
+        goto B34;
+
+    B25:
+        CallIndirect(x8);
+        if (x0 == 0) goto B34;
+
+    B26:
+        if (x9 == 0) goto B30;
+
+    B28:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B31;
+        if (ArmCondition.NE) goto B28;
+
+    B30:
+        UnresolvedCall();
+        goto B32;
+
+    B31:
+
+    B32:
+        CallIndirect(x8);
+        if (x0 == 0) goto B39;
+        _ = Mysekai.MysekaiSiteModel.SitePosition;
+
+    B34:
+        if (w8 != 0) goto B36;
+        UnresolvedCall();
+
+    B36:
+        UnityEngine.AI.NavMesh.SamplePosition(/* … */);
+        if (w0 == 0) goto B38;
+        _ = UnityEngine.AI.NavMeshHit.position;
+
+    B38:
+        return Result();
+
+    B39:
         UnresolvedCall();
     }
 

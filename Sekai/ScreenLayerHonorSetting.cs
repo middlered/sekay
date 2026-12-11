@@ -1368,7 +1368,7 @@ class ScreenLayerHonorSetting
     private bool ExecuteHonorAPI()
     {
         // Generated implementations: 2, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B80;
+        if ((w8 & (1UL << 0)) != 0) goto B96;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1391,9 +1391,9 @@ class ScreenLayerHonorSetting
         UnresolvedCall();
         UnresolvedCall();
 
-    B80:
+    B96:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHonorSetting.<>c__DisplayClass54_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B73;
         if (x8 == 0) goto B6;
@@ -1580,6 +1580,7 @@ class ScreenLayerHonorSetting
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x19 == 0) goto B12;
@@ -1593,6 +1594,9 @@ class ScreenLayerHonorSetting
     B6:
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B11;
+        if (x8 == 0) goto B12;
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
         if (x8 == 0) goto B12;
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
@@ -1676,17 +1680,17 @@ class ScreenLayerHonorSetting
 
     private void OnClickFilter()
     {
-        // Generated implementations: 1, 160 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        // Generated implementations: 1, 156 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHonorSetting.<>c__DisplayClass32_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
@@ -2279,8 +2283,8 @@ class ScreenLayerHonorSetting
 
     private void OnSelectHonor(HonorSettingCell cell)
     {
-        // Generated implementations: 6, 1132 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B73;
+        // Generated implementations: 6, 1120 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B90;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2303,9 +2307,9 @@ class ScreenLayerHonorSetting
         UnresolvedCall();
         UnresolvedCall();
 
-    B73:
+    B90:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHonorSetting.<>c__DisplayClass44_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B67;
         UnresolvedCall();
         UnresolvedCall();
@@ -2319,7 +2323,7 @@ class ScreenLayerHonorSetting
         // cmp w8, #2
         if (ArmCondition.NE) goto B76;
         UnresolvedCall();
-        CallConstructor<ScreenLayerHonorSetting.<>c__DisplayClass44_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (w8 != 0) goto B11;
         UnresolvedCall();
 
@@ -2683,8 +2687,8 @@ class ScreenLayerHonorSetting
 
     private void OpenHonorBackgroundAndWordSelectDialog(HonorSettingCell cell)
     {
-        // Generated implementations: 3, 648 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 644 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2698,9 +2702,9 @@ class ScreenLayerHonorSetting
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B28:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHonorSetting.<>c__DisplayClass45_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();

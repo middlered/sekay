@@ -23,22 +23,22 @@ class ContentSortFilterConfig
 
     public void Load(ContentListType pageKey)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B16:
+    B19:
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         UnresolvedCall();
-        if (x23 == 0) goto B15;
-        if (x8 != 0) goto B5;
+        if (x8 == 0) goto B15;
+        if (x9 != 0) goto B5;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x23 == 0) goto B15;
+        if (x8 == 0) goto B15;
 
     B5:
         if (x0 == 0) goto B15;

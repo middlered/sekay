@@ -317,7 +317,7 @@ class AssetBundleMetaManager
 
     private IEnumerator UpdateAllClientMeta(List<string> info)
     {
-        // Generated implementations: 8, 1860 bytes total.
+        // Generated implementations: 8, 1796 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -366,14 +366,8 @@ class AssetBundleMetaManager
         if (w0 == 0) goto B22;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B29;
-        if ((w8 & (1UL << 0)) != 0) goto B35;
-        UnresolvedCall();
-
-    B35:
-        if (x8 == 0) goto B39;
-        if (x0 == 0) goto B29;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B39;
+        AssetBundleManager.ExistsClientBundleFile(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B42;
         if (x8 == 0) goto B29;
         if (x0 == 0) goto B29;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -391,7 +385,7 @@ class AssetBundleMetaManager
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         return;
 
-    B39:
+    B42:
         if (x8 == 0) goto B29;
         if (x0 == 0) goto B29;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);

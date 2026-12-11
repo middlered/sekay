@@ -226,6 +226,21 @@ class MusicViewDataBase
         UnresolvedCall();
     }
 
+    public bool GetIsPlus(MusicDifficulty difficultyType)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B5;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w0 == 0) goto B5;
+        return Result();
+
+    B5:
+        return Result();
+    }
+
     public MasterReleaseCondition GetMasterReleaseCondition()
     {
         // cmp w8, #1
@@ -2457,7 +2472,11 @@ class MusicViewDataBase
 
     private void SetupPlayLevelTable(int validDifficultyCount)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2466,38 +2485,39 @@ class MusicViewDataBase
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B43:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B29;
         goto B5;
 
-    B30:
-        if (x22 == 0) goto B29;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+    B45:
         if (x0 == 0) goto B29;
 
     B5:
         _ = MasterMusicAllModel.MusicDifficulties;
         if (x0 == 0) goto B29;
-        if (x9 == 0) goto B33;
+        if (x9 == 0) goto B46;
 
     B8:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B34;
+        if (ArmCondition.EQ) goto B47;
         if (ArmCondition.NE) goto B8;
 
-    B33:
+    B46:
         UnresolvedCall();
         CallIndirect(x9);
-        // cmp w21, w0
+        // cmp w22, w0
         if (ArmCondition.LT) goto B13;
         goto B28;
 
-    B34:
+    B47:
         CallIndirect(x9);
-        // cmp w21, w0
+        // cmp w22, w0
         if (ArmCondition.GE) goto B28;
 
     B13:
@@ -2514,27 +2534,36 @@ class MusicViewDataBase
     B36:
         UnresolvedCall();
         CallIndirect(x9);
-        if (x0 != 0) goto B38;
+        if (x0 != 0) goto B49;
         goto B29;
 
     B37:
         CallIndirect(x9);
         if (x0 == 0) goto B29;
 
-    B38:
-        if (x8 == 0) goto B29;
+    B49:
+        if (x0 == 0) goto B29;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         _ = MasterMusicDifficultyModel.PlayLevel;
-        if (w24 == 0) goto B30;
-        if (x22 == 0) goto B29;
+        if (w25 == 0) goto B54;
+        if (x24 == 0) goto B29;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        if (x0 != 0) goto B5;
+        if (x0 == 0) goto B29;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        goto B45;
 
-    B29:
-        UnresolvedCall();
+    B54:
+        if (x24 == 0) goto B29;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        if (x0 == 0) goto B29;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        goto B45;
 
     B28:
         return;
+
+    B29:
+        UnresolvedCall();
     }
 
     private void SetupSRankScore()
@@ -2660,6 +2689,11 @@ class MusicViewDataBase
     public bool get_IsCollaboration()
     {
         // cmp x8, #0
+        return Result();
+    }
+
+    private Dictionary<MusicDifficulty, bool> get_IsPlusTable()
+    {
         return Result();
     }
 
@@ -2805,6 +2839,11 @@ class MusicViewDataBase
     }
 
     private void set_HighScoreTable(Dictionary<MusicDifficulty, int> value)
+    {
+        TailCall(Unresolved);
+    }
+
+    private void set_IsPlusTable(Dictionary<MusicDifficulty, bool> value)
     {
         TailCall(Unresolved);
     }

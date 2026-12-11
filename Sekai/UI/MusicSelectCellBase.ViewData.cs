@@ -32,6 +32,43 @@ class MusicSelectCellBase.ViewData
         return Result();
     }
 
+    public bool GetIsPlus(MusicDifficulty difficulty)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
+
+    B2:
+        if (x0 != 0) goto B6;
+        goto B12;
+
+    B4:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        if (x0 == 0) goto B12;
+
+    B6:
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B12;
+        if (x8 == 0) goto B12;
+        if (x0 == 0) goto B14;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B14;
+
+    B11:
+        return Result();
+
+    B12:
+        if (x0 == 0) goto B11;
+        MusicViewDataBase.GetIsPlus(/* … */);
+        return Result();
+
+    B14:
+        UnresolvedCall();
+    }
+
     public int GetPlayLevel(MusicDifficulty difficulty)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;

@@ -165,7 +165,7 @@ class AreaDecorationCacheData
 
     public IEnumerator LoadBundleAsync(MonoBehaviour executor, Action onError)
     {
-        // Generated implementations: 6, 636 bytes total.
+        // Generated implementations: 6, 720 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

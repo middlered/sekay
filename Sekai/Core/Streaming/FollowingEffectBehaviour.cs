@@ -3,6 +3,23 @@ namespace Sekai.Core.Streaming;
 
 class FollowingEffectBehaviour
 {
+    static FollowingEffectBehaviour()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnityEngine.Shader.PropertyToID(/* … */);
+        UnityEngine.Shader.PropertyToID(/* … */);
+        UnityEngine.Shader.PropertyToID(/* … */);
+        UnityEngine.Shader.PropertyToID(/* … */);
+        return Result();
+    }
+
     public FollowingEffectBehaviour()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -12,10 +29,10 @@ class FollowingEffectBehaviour
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         TailCall(UnityEngine.Playables.PlayableBehaviour..ctor);
     }
 
@@ -37,6 +54,158 @@ class FollowingEffectBehaviour
         _ = UnityEngine.ParticleSystem.MinMaxGradient.colorMin;
         _ = UnityEngine.ParticleSystem.MinMaxGradient.colorMax;
         TailCall(UnityEngine.ParticleSystem.MinMaxGradient..ctor);
+    }
+
+    private void ApplyColorAdjustment()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
+        if (x8 == 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        // fcmp s3, s0
+        // fcmp s1, s2
+        if (ArmCondition.PL) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        // fcmp s2, s0
+        // fcmp s3, s2
+        if (ArmCondition.PL) goto B12;
+        // fcmp s3, s0
+        // fcmp s1, s0
+        if (ArmCondition.PL) goto B12;
+
+    B11:
+        return;
+
+    B12:
+        if (x8 != 0) goto B14;
+        UnresolvedCall();
+        CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
+        UnresolvedCall();
+
+    B14:
+        if (x8 == 0) goto B29;
+        goto B18;
+
+    B16:
+        UnityEngine.MaterialPropertyBlock.SetFloat(/* … */);
+        UnityEngine.Renderer.SetPropertyBlock(/* … */);
+
+    B17:
+        if (x8 == 0) goto B29;
+
+    B18:
+        // cmp x22, x9
+        if (ArmCondition.GE) goto B11;
+        if (w8 == 0) goto B22;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B17;
+        goto B23;
+
+    B22:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B17;
+
+    B23:
+        if (x20 == 0) goto B29;
+        UnityEngine.Renderer.GetPropertyBlock(/* … */);
+        if (w8 != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
+        if (x21 == 0) goto B29;
+        UnityEngine.MaterialPropertyBlock.SetFloat(/* … */);
+        if (x0 == 0) goto B29;
+        UnityEngine.MaterialPropertyBlock.SetFloat(/* … */);
+        if (x0 != 0) goto B16;
+
+    B29:
+        UnresolvedCall();
+    }
+
+    public void ApplyFadeAlpha(float weight)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B8;
+        // fcmp s9, s0
+        // fcmp s9, #0.0
+        // fcmp s8, s0
+        if (ArmCondition.MI) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
+
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        // fcmp s9, s2
+        // fcmp s9, #0.0
+        // fcmp s0, s1
+        // fcmp s0, s1
+        // fcmp s1, s0
+        if (ArmCondition.PL) goto B9;
+
+    B8:
+        return;
+
+    B9:
+        if (x8 != 0) goto B11;
+        UnresolvedCall();
+        CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
+        UnresolvedCall();
+
+    B11:
+        if (x8 == 0) goto B24;
+        goto B14;
+
+    B13:
+        if (x8 == 0) goto B24;
+
+    B14:
+        // cmp x22, x9
+        if (ArmCondition.GE) goto B8;
+        if (w8 == 0) goto B18;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B13;
+        goto B19;
+
+    B18:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B13;
+
+    B19:
+        if (x20 == 0) goto B24;
+        UnityEngine.Renderer.GetPropertyBlock(/* … */);
+        if (w8 != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        if (x21 == 0) goto B24;
+        UnityEngine.MaterialPropertyBlock.SetFloat(/* … */);
+        UnityEngine.Renderer.SetPropertyBlock(/* … */);
+        goto B13;
+
+    B24:
+        UnresolvedCall();
     }
 
     private void ApplyFixedStartingPointAim()
@@ -443,10 +612,11 @@ class FollowingEffectBehaviour
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B19;
-        if (x8 == 0) goto B19;
+        if (x8 == 0) goto B27;
+        if (x8 == 0) goto B27;
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
@@ -454,15 +624,19 @@ class FollowingEffectBehaviour
         // fcmp s0, s1
         // fcmp s0, s1
         // fcmp s1, s0
-        if (ArmCondition.MI) goto B19;
+        if (ArmCondition.MI) goto B27;
         if (x21 == 0) goto B20;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B19;
+        if (ArmCondition.LT) goto B27;
         goto B11;
+
+    B24:
+        Core.Streaming.FollowingEffectBehaviour.ApplyAlphaToGradient(/* … */);
+        UnityEngine.ParticleSystem.MainModule.set_startColor(/* … */);
 
     B10:
         // cmp x22, x8
-        if (ArmCondition.GE) goto B19;
+        if (ArmCondition.GE) goto B27;
 
     B11:
         if (w8 == 0) goto B14;
@@ -481,11 +655,11 @@ class FollowingEffectBehaviour
         if (w0 == 0) goto B10;
         if (x20 == 0) goto B20;
         _ = UnityEngine.ParticleSystem.main;
-        Core.Streaming.FollowingEffectBehaviour.ApplyAlphaToGradient(/* … */);
-        UnityEngine.ParticleSystem.MainModule.set_startColor(/* … */);
-        goto B10;
+        if (w8 != 0) goto B24;
+        UnresolvedCall();
+        goto B24;
 
-    B19:
+    B27:
         return;
 
     B20:
@@ -717,6 +891,53 @@ class FollowingEffectBehaviour
         UnresolvedCall();
 
     B16:
+        UnresolvedCall();
+    }
+
+    private void ClearRendererProperties()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B15;
+        if (x8 == 0) goto B15;
+        goto B6;
+
+    B5:
+        if (x8 == 0) goto B17;
+
+    B6:
+        // cmp x23, x9
+        if (ArmCondition.GE) goto B16;
+        if (w8 == 0) goto B10;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B5;
+        goto B11;
+
+    B10:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B5;
+
+    B11:
+        if (x8 == 0) goto B17;
+        // cmp x23, x9
+        if (ArmCondition.HS) goto B18;
+        if (x0 == 0) goto B17;
+        UnityEngine.Renderer.SetPropertyBlock(/* … */);
+        goto B5;
+
+    B15:
+        return;
+
+    B16:
+        TailCall(Unresolved);
+
+    B17:
+        UnresolvedCall();
+
+    B18:
         UnresolvedCall();
     }
 
@@ -1266,13 +1487,14 @@ class FollowingEffectBehaviour
 
     public override void OnPlayableDestroy(Playable playable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B2:
+    B14:
         Core.Streaming.FollowingEffectBehaviour.UnsubscribeFrameRendering(/* … */);
         UnityEngine.Playables.PlayableBehaviour.OnPlayableDestroy(/* … */);
         Core.Streaming.FollowingEffectBehaviour.RestoreOriginalGradients(/* … */);
+        Core.Streaming.FollowingEffectBehaviour.ClearRendererProperties(/* … */);
         if (x8 == 0) goto B4;
         CallIndirect(x9);
 
@@ -1538,6 +1760,7 @@ class FollowingEffectBehaviour
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -1559,7 +1782,12 @@ class FollowingEffectBehaviour
         UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         Core.Streaming.FollowingEffectBehaviour.CacheOriginalRendererEnabled(/* … */);
-        if (x0 == 0) goto B56;
+        Core.Streaming.FollowingEffectBehaviour.ApplyColorAdjustment(/* … */);
+        if (x22 == 0) goto B56;
+        if (w8 != 0) goto B62;
+        UnresolvedCall();
+
+    B62:
         Core.Streaming.FollowingEffectBehaviour.CollectSubEmitterSystems(/* … */);
         UnresolvedCall();
         Core.Streaming.FollowingEffectBehaviour.CollectSelfDrivenParticleSystems(/* … */);
@@ -1843,9 +2071,19 @@ class FollowingEffectBehaviour
         TailCall(Sekai.Core.Streaming.FollowingEffectBehaviour.ApplyFollowTargetVisibility);
     }
 
+    public bool get_HasFadeOut()
+    {
+        return Result();
+    }
+
     public Action get_OnDestroy()
     {
         return Result();
+    }
+
+    public void set_HasFadeOut(bool value)
+    {
+        return;
     }
 
     public void set_OnDestroy(Action value)

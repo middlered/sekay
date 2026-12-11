@@ -329,25 +329,6 @@ class DeckEditCardSelectDialog
 
     B2:
         if (x20 == 0) goto B91;
-        if (x9 == 0) goto B7;
-
-    B5:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
-        if (ArmCondition.NE) goto B5;
-
-    B7:
-        UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B10;
-        goto B91;
-
-    B9:
-        CallIndirect(x8);
-        if (x0 == 0) goto B91;
-
-    B10:
-        if (x20 == 0) goto B91;
         if (x9 == 0) goto B15;
 
     B13:
@@ -472,10 +453,29 @@ class DeckEditCardSelectDialog
     B92:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B66;
+        if (x0 != 0) goto B95;
         goto B91;
 
     B93:
+        CallIndirect(x8);
+        if (x0 == 0) goto B91;
+
+    B95:
+        if (x20 == 0) goto B91;
+        if (x9 == 0) goto B100;
+
+    B98:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B102;
+        if (ArmCondition.NE) goto B98;
+
+    B100:
+        UnresolvedCall();
+        CallIndirect(x8);
+        if (x0 != 0) goto B66;
+        goto B91;
+
+    B102:
         CallIndirect(x8);
         if (x0 == 0) goto B91;
 
@@ -501,44 +501,60 @@ class DeckEditCardSelectDialog
 
     B74:
         if (x20 == 0) goto B91;
-        if (x9 == 0) goto B79;
+        if (x9 == 0) goto B104;
 
     B77:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B81;
+        if (ArmCondition.EQ) goto B105;
         if (ArmCondition.NE) goto B77;
 
-    B79:
+    B104:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x8 != 0) goto B82;
-        goto B87;
-
-    B81:
-        CallIndirect(x8);
-        if (x8 == 0) goto B87;
-
-    B82:
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B85;
-        if (x0 != 0) goto B88;
+        if (x21 != 0) goto B106;
         goto B91;
 
-    B85:
-        // cmp x10, x9
+    B105:
+        CallIndirect(x8);
+        if (x21 == 0) goto B91;
+
+    B106:
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B108;
+        // cmp x9, x8
         if (ArmCondition.EQ) goto B89;
 
-    B87:
+    B108:
+        if (x9 == 0) goto B112;
+
+    B109:
+
+    B110:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B113;
+        if (ArmCondition.NE) goto B110;
+
+    B112:
+        UnresolvedCall();
+        CallIndirect(x8);
+        if (x0 != 0) goto B114;
+        goto B91;
+
+    B113:
+        CallIndirect(x8);
         if (x0 == 0) goto B91;
 
-    B88:
+    B114:
+        if (x25 == 0) goto B91;
         CardList.Initialize(/* … */);
         return;
 
     B89:
         if (x8 == 0) goto B91;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (x0 != 0) goto B88;
+        if (x21 == 0) goto B91;
+        if (x9 != 0) goto B109;
+        goto B112;
 
     B91:
         UnresolvedCall();
@@ -1349,7 +1365,7 @@ class DeckEditCardSelectDialog
         UnresolvedCall();
     }
 
-    private void OnFilterOK(CardList.FilterUnit unit, CardList.FilterAttribute attribute, CardList.FilterEpisode episode, CardList.FilterAnotherCutIn anotherCutIn, CardRarityFilterType[] rarities, SkillFilterType[] skills, CardList.SortKey key, int[] unCheckedCharacterIds)
+    private void OnFilterOK(CardList.FilterUnit unit, CardList.FilterAttribute attribute, CardList.FilterEpisode episode, CardList.FilterAnotherCutIn anotherCutIn, CardRarityFilterType[] rarities, SkillFilterType[] skills, CardList.SortKey key, int[] unCheckedCharacterIds, CardList.FilterMemorial memorial)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -1423,14 +1439,14 @@ class DeckEditCardSelectDialog
     B31:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B34;
+        if (x0 != 0) goto B84;
         goto B83;
 
     B33:
         CallIndirect(x8);
         if (x0 == 0) goto B83;
 
-    B34:
+    B84:
         if (x28 == 0) goto B83;
         if (x9 == 0) goto B39;
 
@@ -1521,10 +1537,29 @@ class DeckEditCardSelectDialog
     B71:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B74;
+        if (x0 != 0) goto B85;
         goto B83;
 
     B73:
+        CallIndirect(x8);
+        if (x0 == 0) goto B83;
+
+    B85:
+        if (x28 == 0) goto B83;
+        if (x9 == 0) goto B90;
+
+    B88:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B92;
+        if (ArmCondition.NE) goto B88;
+
+    B90:
+        UnresolvedCall();
+        CallIndirect(x8);
+        if (x0 != 0) goto B74;
+        goto B83;
+
+    B92:
         CallIndirect(x8);
         if (x0 == 0) goto B83;
 
@@ -1594,6 +1629,29 @@ class DeckEditCardSelectDialog
 
     B4:
         UnresolvedCall();
+    }
+
+    public void RefreshMemorializationIcons()
+    {
+        if (x8 == 0) goto B9;
+
+    B2:
+        // cmp w20, w9
+        if (ArmCondition.GE) goto B7;
+        if (x8 == 0) goto B6;
+        if (x0 == 0) goto B6;
+        CardViewDataBase.RefreshMemorialization(/* … */);
+        if (x8 != 0) goto B2;
+
+    B6:
+        UnresolvedCall();
+
+    B7:
+        if (x0 == 0) goto B6;
+        TailCall(Sekai.CardList.UpdateListView);
+
+    B9:
+        return;
     }
 
     private void Reset()
@@ -1878,6 +1936,15 @@ class DeckEditCardSelectDialog
         TailCall(Unresolved);
     }
 
+    public void SetMemorializationPublishBaseTime(long baseTime)
+    {
+        if (x8 == 0) goto B2;
+        return;
+
+    B2:
+        UnresolvedCall();
+    }
+
     public void Setup()
     {
         if ((w8 & (1UL << 0)) != 0) goto B9;
@@ -2132,6 +2199,12 @@ class DeckEditCardSelectDialog
         if (x24 == 0) goto B84;
         // cmp w8, #0
         CardViewDataBase.SetEventBonus(/* … */);
+        if (x8 == 0) goto B84;
+        // cmp w27, w9
+        if (ArmCondition.HS) goto B91;
+        if (x8 == 0) goto B84;
+        if (x0 == 0) goto B84;
+        CardViewDataBase.RefreshMemorialization(/* … */);
         if (x8 != 0) goto B20;
 
     B84:

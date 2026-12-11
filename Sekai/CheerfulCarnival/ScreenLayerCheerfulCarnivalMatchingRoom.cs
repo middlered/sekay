@@ -422,6 +422,8 @@ class ScreenLayerCheerfulCarnivalMatchingRoom
         UnresolvedCall();
         if (x0 == 0) goto B23;
         CheerfulCarnival.MatchingRoomPartyView.Initialize(/* … */);
+        if (x0 == 0) goto B23;
+        CheerfulCarnival.MatchingRoomPartyView.SetupMoviePlayerContainer(/* … */);
         CheerfulCarnival.ScreenLayerCheerfulCarnivalMatchingRoom.BootMatchingController(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -1295,7 +1297,41 @@ class ScreenLayerCheerfulCarnivalMatchingRoom
 
     public override void OnWillExit()
     {
-        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+
+    B3:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        return;
+    }
+
+    private UniTask OnWillExitAsync()
+    {
+        // Async MoveNext: 1932 bytes, 118 blocks, 44 conditional branches.
+        // Async call: CP.LogUtility.LogError x2
+        // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAny x1
+        // Async call: Sekai.CheerfulCarnival.MatchingRoomPartyView.DetachAllMoviePlayers x1
+        // Async call: Sekai.CheerfulCarnival.MatchingRoomPartyView.ReturnAllMoviePlayers x1
+        // Async call: Sekai.CheerfulCarnival.MatchingRoomPartyView.StopFinalConfirmMoviePlaybackAsync x1
+        // Async call: Sekai.ScreenLayer.ScreenWillExitDone x1
+        // Async call: System.String.Format x1
+        // Async call: System.TimeSpan.FromSeconds x1
+        // Generated implementations: 2, 1944 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
     }
 
     private void RemoveScreenCellPhone()
@@ -1376,18 +1412,20 @@ class ScreenLayerCheerfulCarnivalMatchingRoom
 
     public void Restart()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B33:
         Multiplay.MultiLiveUtility.RemoveMusicSelectBackground(/* … */);
         Multiplay.MultiLiveUtility.RemoveCheerfulCarnivalVersusMatchAnimation(/* … */);
         Multiplay.MultiLiveUtility.ShowStampScreen(/* … */);
         UnresolvedCall();
+        if (x0 == 0) goto B29;
+        CheerfulCarnival.MatchingRoomPartyView.SetupMoviePlayerContainer(/* … */);
         if (x21 == 0) goto B29;
         if (x9 == 0) goto B7;
 

@@ -76,20 +76,13 @@ class SearchDetailContent
         if (x8 == 0) goto B5;
         if (x10 == 0) goto B5;
         if (x10 == 0) goto B24;
-        goto B25;
+        goto B30;
 
     B24:
 
-    B25:
+    B30:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B27;
-        UnresolvedCall();
-
-    B27:
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
+        CallConstructor<MusicScoreMaker.OutGame.Search.Category.Content.SearchResultMusicScoreListSelectBootData>(/* … */);
         TailCall(Sekai.MusicScoreMaker.OutGame.Common.Content.ContentPresenterBase<__Il2CppFullySharedGenericType, object, object, object>.PushContentWithTapGuard);
 
     B5:

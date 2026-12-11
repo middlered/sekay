@@ -18,11 +18,7 @@ class MasterLoginBonusLive2DModel
         MasterDataManager.GetLoginBonusSystemLive2D(/* … */);
         if (x0 == 0) goto B5;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B21;
-        UnresolvedCall();
-
-    B21:
-        CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
+        _ = MasterLoginBonusLive2D.UnitType;
         return Result();
 
     B5:
@@ -39,10 +35,10 @@ class MasterLoginBonusLive2DModel
         UnresolvedCall();
 
     B10:
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B22:
+    B25:
         TailCall(CP.LogUtility.LogError);
 
     B13:

@@ -11,13 +11,13 @@ class ExchangeTicketTimeLimitNoticeDialog
     protected override void Awake()
     {
         // Generated implementations: 1, 436 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
-        DialogBase.AwakeProcess(/* … */);
+    B8:
+        DialogBase.Awake(/* … */);
         if (x8 == 0) goto B5;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);

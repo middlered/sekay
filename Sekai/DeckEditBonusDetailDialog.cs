@@ -5,7 +5,7 @@ class DeckEditBonusDetailDialog
 {
     public DeckEditBonusDetailDialog()
     {
-        TailCall(Sekai.Common1ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     protected override void Awake()

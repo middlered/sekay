@@ -25,7 +25,7 @@ class TopController
     public void EnableResultSchedule()
     {
         // Generated implementations: 2, 56 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -34,9 +34,9 @@ class TopController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.TopController.<>c__DisplayClass47_0>(/* … */);
         if (x0 == 0) goto B9;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B9;
@@ -101,7 +101,7 @@ class TopController
     private void OnEnable()
     {
         // Generated implementations: 2, 56 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -110,9 +110,9 @@ class TopController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.TopController.<>c__DisplayClass53_0>(/* … */);
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x19 == 0) goto B7;
         UnresolvedCall();
@@ -135,10 +135,10 @@ class TopController
 
     public UniTask RefreshAsync(MasterEvent eventData, string rankingText)
     {
-        // Async MoveNext: 1492 bytes, 95 blocks, 40 conditional branches.
+        // Async MoveNext: 1500 bytes, 95 blocks, 40 conditional branches.
         // Async call: Sekai.CheerfulCarnival.TopController.RefreshAsyncInternal x1
         // Async call: Sekai.CheerfulCarnival.TopController.RefreshScheduleAsync x1
-        // Generated implementations: 2, 1504 bytes total.
+        // Generated implementations: 2, 1512 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -154,7 +154,7 @@ class TopController
 
     private UniTask RefreshAsyncInternal(MasterEvent eventData, string rankingText)
     {
-        // Async MoveNext: 3416 bytes, 226 blocks, 70 conditional branches.
+        // Async MoveNext: 3424 bytes, 226 blocks, 70 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
@@ -190,7 +190,7 @@ class TopController
         // Async call: UnityEngine.Transform.set_localScale x1
         // Async call: UnityEngine.UI.Graphic.get_rectTransform x1
         // Async call: UnityEngine.UI.RawImage.set_texture x2
-        // Generated implementations: 4, 3628 bytes total.
+        // Generated implementations: 4, 3500 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -206,7 +206,7 @@ class TopController
 
     public UniTask RefreshScheduleAsync(MasterEvent eventData, GetUserTeamPointResponce.Data[] data)
     {
-        // Async MoveNext: 1992 bytes, 137 blocks, 50 conditional branches.
+        // Async MoveNext: 2004 bytes, 137 blocks, 50 conditional branches.
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.CheerfulCarnival.ResultScheduleUnit.RefreshAggregate x1
         // Async call: Sekai.CheerfulCarnival.ResultScheduleUnit.RefreshForNotYetAnnounced x1
@@ -220,7 +220,7 @@ class TopController
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x3
-        // Generated implementations: 4, 2108 bytes total.
+        // Generated implementations: 4, 2120 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

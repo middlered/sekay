@@ -16,10 +16,10 @@ class PlayerFrameCombination6PartsView
 
     public void Dispose()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B3;
         PlayerFrameCombinationLoader.Dispose(/* … */);
 
-    B2:
+    B3:
         PlayerFrameCombination6PartsView.GetAllImages(/* … */);
         TailCall(Sekai.PlayerFrameUtility.ClearImages);
     }
@@ -381,10 +381,10 @@ class PlayerFrameCombination6PartsView
 
     private void OnDestroy()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B3;
         PlayerFrameCombinationLoader.Dispose(/* … */);
 
-    B2:
+    B3:
         PlayerFrameCombination6PartsView.GetAllImages(/* … */);
         TailCall(Sekai.PlayerFrameUtility.ClearImages);
     }

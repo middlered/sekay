@@ -71,7 +71,7 @@ class LobbyMultiplayController
         // Async call: CP.Realtime.MultiplayCore<object>.TakeOverRoomModule x1
         // Async call: CP.Realtime.MultiplayCore<object>.get_InRoom x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
-        // Async call: Sekai.SuperVirtualLive.LobbyRoomBase..ctor x1
+        // Async call: Sekai.SuperVirtualLive.LobbyRoom..ctor x1
         // Async call: Sekai.SuperVirtualLive.MultiplayControllerBase.CheckConnectionStatus x1
         // Async call: Sekai.SuperVirtualLive.MultiplayControllerBase.StartRejoin x1
         // Async call: Sekai.SuperVirtualLive.MultiplayControllerBase.StopRejoin x1

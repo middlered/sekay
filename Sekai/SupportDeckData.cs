@@ -189,15 +189,15 @@ class SupportDeckData
     public bool ContainsCard(int cardId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<SupportDeckData.<>c__DisplayClass27_0>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -214,7 +214,7 @@ class SupportDeckData
 
     B2:
         if (x8 == 0) goto B73;
-        // cmp w8, #0x19
+        // cmp w8, #0x1e
         if (ArmCondition.NE) goto B73;
         UnresolvedCall();
         CallConstructor<ApiData.UserWorldBloomSupportDeck>(/* … */);
@@ -293,6 +293,21 @@ class SupportDeckData
         if (x10 == 0) goto B48;
         // cmp w9, #0x18
         if (ArmCondition.LS) goto B49;
+        if (x10 == 0) goto B48;
+        // cmp w9, #0x19
+        if (ArmCondition.EQ) goto B49;
+        if (x10 == 0) goto B48;
+        // cmp w9, #0x1a
+        if (ArmCondition.LS) goto B49;
+        if (x10 == 0) goto B48;
+        // cmp w9, #0x1b
+        if (ArmCondition.EQ) goto B49;
+        if (x10 == 0) goto B48;
+        // cmp w9, #0x1c
+        if (ArmCondition.LS) goto B49;
+        if (x10 == 0) goto B48;
+        // cmp w9, #0x1d
+        if (ArmCondition.EQ) goto B49;
         if (x8 == 0) goto B48;
         return Result();
 
@@ -559,7 +574,7 @@ class SupportDeckData
 
     B2:
         if (x20 == 0) goto B23;
-        // cmp w8, #0x19
+        // cmp w8, #0x1e
         if (ArmCondition.NE) goto B7;
         if (w8 == 0) goto B18;
         if (x19 != 0) goto B22;
@@ -632,6 +647,16 @@ class SupportDeckData
         if (x19 == 0) goto B26;
         SupportDeckData.GetConvertedUserWorldBloomSupportDeck(/* … */);
         if (x0 == 0) goto B31;
+        // cmp w8, w9
+        if (ArmCondition.NE) goto B51;
+        // cmp w8, w9
+        if (ArmCondition.NE) goto B51;
+        // cmp w8, w9
+        if (ArmCondition.NE) goto B51;
+        // cmp w8, w9
+        if (ArmCondition.NE) goto B51;
+        // cmp w8, w9
+        if (ArmCondition.NE) goto B51;
         // cmp w8, w9
         if (ArmCondition.NE) goto B51;
         // cmp w8, w9
@@ -865,15 +890,15 @@ class SupportDeckData
 
     public void SetMember(CardDeckCutOutViewDataBase cardDeckData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<SupportDeckData.<>c__DisplayClass17_0>(/* … */);
         if (x21 == 0) goto B17;
         UnresolvedCall();
         if (x8 == 0) goto B17;

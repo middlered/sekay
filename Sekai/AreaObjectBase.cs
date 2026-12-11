@@ -235,31 +235,43 @@ class AreaObjectBase
     protected Vector3 ConvertCellToCalcPosition(float x, float y, float cellOffsetX, float cellOffsetY)
     {
         if ((w8 & (1UL << 0)) == 0) goto B45;
-        if ((w8 & (1UL << 0)) == 0) goto B55;
+        if ((w8 & (1UL << 0)) == 0) goto B60;
 
-    B50:
-        if (x8 == 0) goto B21;
+    B58:
+        if (x0 == 0) goto B21;
 
-    B51:
+    B59:
         // fcmp s10, s0
         // fcmp s9, s0
-        if (x9 == 0) goto B56;
-        // cmp w8, w10
-        if (ArmCondition.GE) goto B10;
-        if (ArmCondition.HS) goto B26;
-        if (x8 == 0) goto B10;
+        AreaGridData.Cell(/* … */);
+        if (x0 == 0) goto B10;
         goto B20;
+
+    B45:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B58;
+
+    B60:
+        UnresolvedCall();
+        if (x0 != 0) goto B59;
+
+    B21:
+        UnresolvedCall();
+        goto B40;
 
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if (x19 == 0) goto B57;
+        if (x19 == 0) goto B24;
         if (x0 == 0) goto B13;
         UnresolvedCall();
         if (x0 == 0) goto B27;
 
     B13:
-        if (w8 == 0) goto B24;
+        if (w8 == 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B16;
@@ -268,7 +280,7 @@ class AreaObjectBase
 
     B16:
         // tst w8, #0xfffffffe
-        if (ArmCondition.EQ) goto B25;
+        if (ArmCondition.EQ) goto B26;
         UnresolvedCall();
         if (w8 != 0) goto B19;
         UnresolvedCall();
@@ -278,29 +290,6 @@ class AreaObjectBase
 
     B20:
         return Result();
-
-    B45:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B50;
-
-    B55:
-        UnresolvedCall();
-        if (x8 != 0) goto B51;
-
-    B21:
-        UnresolvedCall();
-        goto B40;
-
-    B56:
-        UnresolvedCall();
-        goto B40;
-
-    B57:
-        UnresolvedCall();
-        goto B40;
 
     B24:
         UnresolvedCall();
@@ -404,20 +393,15 @@ class AreaObjectBase
 
     protected float GetGridShadow(int cellPosX, int cellPosY)
     {
-        if (x9 == 0) goto B7;
-        if (x8 == 0) goto B7;
-        // cmp w9, w10
-        if (ArmCondition.GE) goto B19;
-        if (ArmCondition.HS) goto B20;
-        if (x8 == 0) goto B19;
+        if (x0 == 0) goto B7;
+        AreaGridData.Cell(/* … */);
+        if (x0 == 0) goto B24;
+        return Result();
 
-    B19:
+    B24:
         return Result();
 
     B7:
-        UnresolvedCall();
-
-    B20:
         UnresolvedCall();
     }
 

@@ -15,9 +15,20 @@ class CardListSortDropdown
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
-    public void Setup(CardList.FilterUnit filterUnit, CardList.FilterAttribute filterAttribute, CardList.FilterEpisode filterEpisode, CardRarityFilterType[] filterRarity, SkillFilterType[] filterSkill, CardList.SortKey sortKey, int[] unCheckedCharacterIds, Action<CardList.SortKey> onCallback, bool shouldShowEventSupportBonus = false, CardList.FilterCostumeType[] costumes)
+    public void SetInteractable(bool interactable)
     {
-        // Generated implementations: 6, 1504 bytes total.
+        if (x0 == 0) goto B3;
+        UnityEngine.UI.Selectable.set_interactable(/* … */);
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.UI.CustomDropdown.SetDisabledLook);
+
+    B3:
+        UnresolvedCall();
+    }
+
+    public void Setup(CardList.FilterUnit filterUnit, CardList.FilterAttribute filterAttribute, CardList.FilterEpisode filterEpisode, CardRarityFilterType[] filterRarity, SkillFilterType[] filterSkill, CardList.SortKey sortKey, int[] unCheckedCharacterIds, Action<CardList.SortKey> onCallback, bool shouldShowEventSupportBonus = false, CardList.FilterCostumeType[] costumes, CardList.FilterAnotherCutIn anotherCutIn = (CardList.FilterAnotherCutIn)0, CardList.FilterMemorial memorial = (CardList.FilterMemorial)0, CardList.SortKey[] allowedSortKeys)
+    {
+        // Generated implementations: 6, 1836 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -48,6 +59,7 @@ class CardListSortDropdown
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B40;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B40;
@@ -175,6 +187,7 @@ class CardListSortDropdown
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -185,6 +198,8 @@ class CardListSortDropdown
     B4:
         WordingManager.Get(/* … */);
         if (x19 == 0) goto B6;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        WordingManager.Get(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         WordingManager.Get(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);

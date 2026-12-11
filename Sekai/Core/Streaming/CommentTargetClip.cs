@@ -5,6 +5,25 @@ class CommentTargetClip
 {
     public CommentTargetClip()
     {
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B3:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
         TailCall(UnityEngine.Playables.PlayableAsset..ctor);
     }
 
@@ -76,12 +95,47 @@ class CommentTargetClip
         UnresolvedCall();
     }
 
+    public bool get_ApplyTargetHeightToOwn()
+    {
+        return Result();
+    }
+
+    public List<StreamingLiveTargetArea> get_Areas()
+    {
+        return Result();
+    }
+
     public float get_HeightOffset()
     {
         return Result();
     }
 
     public string get_ObjectPath()
+    {
+        return Result();
+    }
+
+    public List<StreamingLiveTargetArea> get_OtherAreas()
+    {
+        return Result();
+    }
+
+    public Vector3 get_OtherOffset()
+    {
+        return Result();
+    }
+
+    public StreamingLiveOtherCommentPlacement get_OtherPlacement()
+    {
+        return Result();
+    }
+
+    public Vector3 get_OwnOffset()
+    {
+        return Result();
+    }
+
+    public StreamingLiveOwnCommentPlacement get_OwnPlacement()
     {
         return Result();
     }

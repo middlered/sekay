@@ -150,11 +150,15 @@ class ScreenLayerCharacterArchive
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B20;
-        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B21;
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x9 == 0) goto B52;
+        if (x8 == 0) goto B52;
+        // cmp w10, w11
+        if (ArmCondition.HS) goto B20;
+        if (x0 == 0) goto B52;
         // cmp w19, #0
-        CharacterArchive.CharacterArchiveTabCategoryTab.SelectTab(/* … */);
+        UnityEngine.UI.Image.set_sprite(/* … */);
         goto B5;
 
     B17:
@@ -162,6 +166,10 @@ class ScreenLayerCharacterArchive
 
     B18:
         return;
+
+    B52:
+        UnresolvedCall();
+        goto B22;
 
     B20:
         UnresolvedCall();
@@ -219,7 +227,7 @@ class ScreenLayerCharacterArchive
 
     private BaseCharacterArchivePageState CreateMysekaiState()
     {
-        // Generated implementations: 2, 56 bytes total.
+        // Generated implementations: 2, 48 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -254,7 +262,7 @@ class ScreenLayerCharacterArchive
         UnresolvedCall();
     }
 
-    private BaseCharacterArchivePageState CreateVoiceState()
+    private BaseCharacterArchivePageState CreateVoiceState(long memorializationPublishBaseTime)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -277,6 +285,22 @@ class ScreenLayerCharacterArchive
         UnresolvedCall();
     }
 
+    private string GetNoContentsMessage(bool isFiltered)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        // cmp w19, #0
+        TailCall(Sekai.WordingManager.Get);
+    }
+
     private void HideScreen()
     {
         TailCall(DG.Tweening.ShortcutExtensions46.DOFade);
@@ -297,9 +321,9 @@ class ScreenLayerCharacterArchive
         UnresolvedCall();
     }
 
-    private void InitializeStateMachine()
+    private void InitializeStateMachine(long memorializationPublishBaseTime)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -311,42 +335,42 @@ class ScreenLayerCharacterArchive
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 != 0) goto B4;
+    B16:
+        if (x21 != 0) goto B17;
         UnresolvedCall();
         CallConstructor<FSM.SpecificTypeStateMachine<__Il2CppFullySharedGenericType, object>>(/* … */);
         UnresolvedCall();
 
-    B4:
+    B17:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<CharacterArchive.State.CardState>(/* … */);
-        if (x20 == 0) goto B13;
+        if (x21 == 0) goto B13;
         FSM.SpecificTypeStateMachine<__Il2CppFullySharedGenericType, object>.Add(/* … */);
         CharacterArchive.ScreenLayerCharacterArchive.CreateCostumePageController(/* … */);
-        if (x20 == 0) goto B13;
+        if (x21 == 0) goto B13;
         FSM.SpecificTypeStateMachine<__Il2CppFullySharedGenericType, object>.Add(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<CharacterArchive.State.StampState>(/* … */);
-        if (x20 == 0) goto B13;
+        if (x21 == 0) goto B13;
         FSM.SpecificTypeStateMachine<__Il2CppFullySharedGenericType, object>.Add(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<CharacterArchive.State.AnotherVocalState>(/* … */);
-        if (x20 == 0) goto B13;
+        if (x21 == 0) goto B13;
         FSM.SpecificTypeStateMachine<__Il2CppFullySharedGenericType, object>.Add(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<CharacterArchive.State.AreaTalkState>(/* … */);
-        if (x20 == 0) goto B13;
+        if (x21 == 0) goto B13;
         FSM.SpecificTypeStateMachine<__Il2CppFullySharedGenericType, object>.Add(/* … */);
         CharacterArchive.ScreenLayerCharacterArchive.CreateVoiceState(/* … */);
-        if (x20 == 0) goto B13;
+        if (x21 == 0) goto B13;
         FSM.SpecificTypeStateMachine<__Il2CppFullySharedGenericType, object>.Add(/* … */);
         CharacterArchive.ScreenLayerCharacterArchive.CreateMysekaiState(/* … */);
         if (x20 == 0) goto B13;
@@ -385,7 +409,7 @@ class ScreenLayerCharacterArchive
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
         // Generated implementations: 1, 112 bytes total.
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B40;
         if (w8 == 0) goto B5;
 
     B2:
@@ -393,7 +417,8 @@ class ScreenLayerCharacterArchive
         if (x0 != 0) goto B6;
         goto B25;
 
-    B4:
+    B40:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -442,7 +467,14 @@ class ScreenLayerCharacterArchive
         if (x0 == 0) goto B25;
         UI.UIPartsCommonButton.Hide(/* … */);
         if (x0 == 0) goto B25;
+        UI.UIPartsCommonButton.Hide(/* … */);
+        if (x0 == 0) goto B25;
         CharacterArchive.CharacterArchiveUnitTabController.Initialize(/* … */);
+        if (w8 != 0) goto B46;
+        UnresolvedCall();
+
+    B46:
+        TimeUtility.GetCurrentTimestamp(/* … */);
         CharacterArchive.ScreenLayerCharacterArchive.InitializeStateMachine(/* … */);
         UnresolvedCall();
         CallConstructor<GetUserActionSetAPI>(/* … */);
@@ -731,10 +763,49 @@ class ScreenLayerCharacterArchive
 
     public void SetActiveNoContentsMessage(bool isActive)
     {
-        if (x0 == 0) goto B5;
-        TailCall(UnityEngine.GameObject.SetActive);
+        TailCall(Sekai.CharacterArchive.ScreenLayerCharacterArchive.SetActiveNoContentsMessage);
+    }
+
+    public void SetActiveNoContentsMessage(bool isActive, bool isFiltered)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B6;
+        goto B12;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
 
     B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B12;
+
+    B6:
+        if (x22 == 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B9:
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        // cmp w21, #0
+        WordingManager.Get(/* … */);
+        UI.CustomTextMesh.SetText(/* … */);
+
+    B12:
+        if (x0 == 0) goto B14;
+        TailCall(UnityEngine.GameObject.SetActive);
+
+    B14:
         UnresolvedCall();
     }
 

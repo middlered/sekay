@@ -234,10 +234,7 @@ class FarAvatarGroup
         // cmp w8, w9
         if (ArmCondition.HS) goto B22;
         if (x23 == 0) goto B21;
-        _ = UnityEngine.Component.transform;
-        Utility.AvatarUtility.CreateRenderAvatar(/* … */);
-        Core.VirtualLive.FarBaseAvatar.SetupMesh(/* … */);
-        Core.VirtualLive.FarBaseAvatar.SetupAnimation(/* … */);
+        Core.VirtualLive.FarBaseAvatar.Setup(/* … */);
         if (x0 == 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
@@ -263,7 +260,7 @@ class FarAvatarGroup
         UnityEngine.Transform.SetParent(/* … */);
         if (x0 == 0) goto B21;
         UnresolvedCall();
-        // cmp w25, #7
+        // cmp w24, #7
         if (ArmCondition.LT) goto B8;
         return;
 
@@ -282,33 +279,20 @@ class FarAvatarGroup
 
     B2:
         if (x0 == 0) goto B7;
-        goto B4;
-
-    B11:
-        if (w8 == 0) goto B16;
-
-    B12:
-        Core.VirtualLive.FarBaseAvatar.ChangeMotion(/* … */);
-        if (x0 == 0) goto B7;
 
     B4:
         // cmp w20, w8
-        if (ArmCondition.GE) goto B17;
+        if (ArmCondition.GE) goto B22;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B7;
-        if ((w8 & (1UL << 0)) != 0) goto B11;
-        UnresolvedCall();
-        goto B11;
-
-    B16:
-        UnresolvedCall();
-        goto B12;
-
-    B17:
-        return;
+        if (x0 == 0) goto B7;
+        Core.VirtualLive.FarBaseAvatar.EndAdjustRhythm(/* … */);
+        if (x0 != 0) goto B4;
 
     B7:
         UnresolvedCall();
+
+    B22:
+        return;
     }
 
     public void FinishJumpMode()
@@ -455,9 +439,8 @@ class FarAvatarGroup
         if ((w8 & (1UL << 0)) != 0) goto B4;
         if (x0 == 0) goto B11;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
-        UnityEngine.SkinnedMeshRenderer.BakeMesh(/* … */);
+        Core.VirtualLive.FarBaseAvatar.BakeMesh(/* … */);
         goto B4;
 
     B10:
@@ -986,7 +969,8 @@ class FarAvatarGroup
         // cmp w20, w8
         if (ArmCondition.GE) goto B8;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B7;
+        if (x0 == 0) goto B7;
+        Core.VirtualLive.FarBaseAvatar.StartAdjustRhythm(/* … */);
         if (x0 != 0) goto B4;
 
     B7:

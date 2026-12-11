@@ -5,7 +5,7 @@ class MysekaiSystemFixtureActionService
 {
     public MysekaiSystemFixtureActionService()
     {
-        TailCall(System.Object..ctor);
+        TailCall(Sekai.Service.ServiceBase..ctor);
     }
 
     public UniTask<UserMysekaiSystemFixtureActionResponse> ExecuteAPI(int systemFixtureId, CancellationToken ct)

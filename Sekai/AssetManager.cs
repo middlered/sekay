@@ -140,6 +140,35 @@ class AssetManager
         UnresolvedCall();
     }
 
+    public void AbortDownloadIncludingCurrent(AssetManager.BundleElement element)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B5;
+        if (x0 == 0) goto B8;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
+        // cmp x8, x20
+        if (ArmCondition.EQ) goto B6;
+
+    B5:
+        return;
+
+    B6:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        UnresolvedCall();
+        CallConstructor<AssetBundleManager.DownloadEventHandler>(/* … */);
+        if (x22 == 0) goto B8;
+        TailCall(Sekai.AssetBundleManager.AbortDownloadingRequest);
+
+    B8:
+        UnresolvedCall();
+    }
+
     public void AbortLoadAll()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -1104,73 +1133,7 @@ class AssetManager
 
     public void DownloadAssetBundle(string bundleName, bool showDLIndicator, Action<AssetManager.BundleElement> onFinished)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B21;
-        AssetBundleManager.CheckNeedsDownload(/* … */);
-        if (w0 == 0) goto B8;
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B15;
-        if (w8 == 0) goto B10;
-        UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B11;
-        goto B15;
-
-    B8:
-        CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B21;
-        TailCall(Sekai.AssetBundleMetaManager.SaveClientAssetBundleMetaMapCore);
-
-    B10:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B15;
-
-    B11:
-        if (w8 != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B21;
-        ScreenManager.ShowNetworkIndicatorScreen(/* … */);
-        UnresolvedCall();
-
-    B15:
-        if (x0 == 0) goto B21;
-        UnresolvedCall();
-        if (x8 == 0) goto B18;
-        return;
-
-    B18:
-        if ((w8 & (1UL << 0)) != 0) goto B20;
-        UnresolvedCall();
-
-    B20:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
-
-    B21:
-        UnresolvedCall();
+        TailCall(Sekai.AssetManager.DownloadAssetBundleWithElement);
     }
 
     public UniTask<AssetManager.BundleElement> DownloadAssetBundleAsync(string bundleName, bool showDLIndicator, CancellationToken ct)
@@ -1178,7 +1141,7 @@ class AssetManager
         // Async MoveNext: 1392 bytes, 69 blocks, 25 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
-        // Async call: Sekai.AssetManager.DownloadAssetBundle x1
+        // Async call: Sekai.AssetManager.DownloadAssetBundleWithElement x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
@@ -1203,17 +1166,94 @@ class AssetManager
         return Result();
     }
 
-    private IEnumerator DownloadMain()
+    public AssetManager.BundleElement DownloadAssetBundleWithElement(string bundleName, bool showDLIndicator, Action<AssetManager.BundleElement> onFinished)
     {
-        // Generated implementations: 6, 1604 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
 
     B2:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B22;
+        AssetBundleManager.CheckNeedsDownloadWithDependencies(/* … */);
+        if (w0 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
+        if (w8 == 0) goto B10;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B11;
+        goto B15;
+
+    B8:
+        CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B22;
+        AssetBundleMetaManager.SaveClientAssetBundleMetaMapCore(/* … */);
+        goto B21;
+
+    B10:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B15;
+
+    B11:
+        if (w8 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B22;
+        ScreenManager.ShowNetworkIndicatorScreen(/* … */);
+        UnresolvedCall();
+
+    B15:
+        if (x0 == 0) goto B22;
+        UnresolvedCall();
+        if (x8 != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        UnresolvedCall();
+        CallConstructor<AssetManager.<DownloadMain>d__77>(/* … */);
+        if (x22 == 0) goto B22;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
+
+    B21:
         return Result();
+
+    B22:
+        UnresolvedCall();
+    }
+
+    private IEnumerator DownloadMain()
+    {
+        // Generated implementations: 6, 1392 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+
+    B3:
+        UnresolvedCall();
+        CallConstructor<AssetManager.<DownloadMain>d__77>(/* … */);
+        if (x20 == 0) goto B5;
+        UnresolvedCall();
+        return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public bool Exists(string assetName)
@@ -1304,10 +1344,10 @@ class AssetManager
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B82;
+        if (w8 != 0) goto B83;
         UnresolvedCall();
 
-    B82:
+    B83:
         LruAssetCache.InitializeAll(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -1562,10 +1602,10 @@ class AssetManager
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B59;
+        if (w8 != 0) goto B60;
         UnresolvedCall();
 
-    B59:
+    B60:
         LruAssetCache.InitializeAll(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -1891,7 +1931,7 @@ class AssetManager
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_AssetManager__LoadAssetBundle_object_ (Sekai_AssetManager_o* __this, System_String_o* bundleName, System_String_o* fileName, const MethodInfo_465D754* method) // Native signature
+    Il2CppObject* Sekai_AssetManager__LoadAssetBundle_object_ (Sekai_AssetManager_o* __this, System_String_o* bundleName, System_String_o* fileName, const MethodInfo_4769C10* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -2040,7 +2080,7 @@ class AssetManager
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B36;
-        AssetBundleManager.CheckNeedsDownload(/* … */);
+        AssetBundleManager.CheckNeedsDownloadWithDependencies(/* … */);
         if (w0 == 0) goto B10;
         // cmp w8, #1
         if (ArmCondition.NE) goto B16;
@@ -2071,12 +2111,13 @@ class AssetManager
         if (x0 == 0) goto B36;
         UnresolvedCall();
         if (x8 != 0) goto B21;
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
 
-    B20:
+    B43:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AssetManager.<DownloadMain>d__77>(/* … */);
+        if (x24 == 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
@@ -2100,12 +2141,13 @@ class AssetManager
         if (x8 != 0) goto B34;
 
     B31:
-        if ((w8 & (1UL << 0)) != 0) goto B41;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
 
-    B41:
+    B45:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AssetManager.<LoadMain>d__79>(/* … */);
+        if (x24 == 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2255,7 +2297,7 @@ class AssetManager
         UnresolvedCall();
     }
 
-    System_Collections_IEnumerator_o* Sekai_AssetManager__LoadAssetBundleAsync_object_ (Sekai_AssetManager_o* __this, System_String_o* bundleName, System_String_o* fileName, System_Action_T__o* onFinish, const MethodInfo_465DAB8* method) // Native signature
+    System_Collections_IEnumerator_o* Sekai_AssetManager__LoadAssetBundleAsync_object_ (Sekai_AssetManager_o* __this, System_String_o* bundleName, System_String_o* fileName, System_Action_T__o* onFinish, const MethodInfo_4769F74* method) // Native signature
     {
         if (x8 == 0) goto B5;
         if ((w8 & (1UL << 0)) != 0) goto B9;
@@ -2305,16 +2347,20 @@ class AssetManager
 
     private IEnumerator LoadMain(AssetManager.BundleElementLoadDevice device)
     {
-        // Generated implementations: 6, 1924 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        // Generated implementations: 6, 1656 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AssetManager.<LoadMain>d__79>(/* … */);
+        if (x21 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B9:
+        UnresolvedCall();
     }
 
     public T LoadResource<T>(string resourceName)
@@ -2779,31 +2825,34 @@ class AssetManager
     B4:
         if (w8 == 0) goto B17;
 
-    B5:
-        if ((w8 & (1UL << 0)) != 0) goto B7;
-        UnresolvedCall();
+    B22:
+        if ((w8 & (1UL << 0)) == 0) goto B26;
+        if (w8 == 0) goto B27;
 
-    B7:
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
+    B24:
         CP.LogUtility.LogError(/* … */);
+        if (x8 != 0) goto B28;
+        goto B29;
+
+    B26:
+        UnresolvedCall();
+        if (w8 != 0) goto B24;
+
+    B27:
+        UnresolvedCall();
+        CP.LogUtility.LogError(/* … */);
+        if (x8 == 0) goto B29;
+
+    B28:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+
+    B29:
         // cmp w8, #3
         if (ArmCondition.LE) goto B12;
+
+    B10:
         if (x19 == 0) goto B18;
         return;
-
-    B12:
-        if ((w8 & (1UL << 0)) != 0) goto B21;
-        UnresolvedCall();
-
-    B21:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
 
     B15:
         UnresolvedCall();
@@ -2811,11 +2860,23 @@ class AssetManager
 
     B16:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B22;
 
     B17:
         UnresolvedCall();
-        goto B5;
+        goto B22;
+
+    B12:
+        if ((w8 & (1UL << 0)) != 0) goto B30;
+        UnresolvedCall();
+
+    B30:
+        UnresolvedCall();
+        CallConstructor<AssetManager.<OnDownloadRetry>d__84>(/* … */);
+        if (x21 == 0) goto B18;
+        UnresolvedCall();
+        UnresolvedCall();
+        TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
 
     B18:
         UnresolvedCall();
@@ -2869,16 +2930,20 @@ class AssetManager
 
     private IEnumerator OnDownloadRetry(AssetBundleManager.DownloadInfo downloadInfo)
     {
-        // Generated implementations: 6, 312 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        // Generated implementations: 6, 352 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AssetManager.<OnDownloadRetry>d__84>(/* … */);
+        if (x21 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B9:
+        UnresolvedCall();
     }
 
     protected override void OnInitialize()
@@ -3143,15 +3208,19 @@ class AssetManager
 
     public IEnumerator WaitForAllLoadBundleElementFinished()
     {
-        // Generated implementations: 6, 384 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        // Generated implementations: 6, 388 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AssetManager.<WaitForAllLoadBundleElementFinished>d__97>(/* … */);
+        if (x20 == 0) goto B9;
         UnresolvedCall();
         return Result();
+
+    B9:
+        UnresolvedCall();
     }
 
     public int get_BundleElementAllLoadingCount()

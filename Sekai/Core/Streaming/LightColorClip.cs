@@ -5,12 +5,20 @@ class LightColorClip
 {
     public LightColorClip()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B7:
+    B9:
         UnresolvedCall();
-        CallConstructor<Core.Streaming.LightColorOverridePreset>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B11:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         TailCall(UnityEngine.Playables.PlayableAsset..ctor);
     }

@@ -10,6 +10,8 @@ class MusicScorePublishConfirmModel
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -24,10 +26,10 @@ class MusicScorePublishConfirmModel
         CallConstructor<MusicScoreMaker.OutGame.MusicScorePublishRequestData>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         MusicScoreMaker.Ingame.Models.MusicScoreMakerData.HasThreeOrMoreJudgmentNotesAtSameTicks(/* … */);
         // cmp w0, #0
         MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmModel.ApplyValidDifficulty(/* … */);
@@ -55,7 +57,7 @@ class MusicScorePublishConfirmModel
         UnresolvedCall();
     }
 
-    private void ApplyPlayLevel(int playLevel)
+    private void ApplyPlayLevel(int playLevel, bool isPlus)
     {
         if (x0 == 0) goto B2;
         TailCall(Sekai.MusicScoreMaker.OutGame.MusicScorePublishRequestData.ApplyPlayLevel);
@@ -88,32 +90,44 @@ class MusicScorePublishConfirmModel
 
     public void ApplySelectedDifficulty(MusicDifficulty difficulty)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 372 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B10;
         if (x0 == 0) goto B10;
         MusicScoreMaker.OutGame.MusicScorePublishRequestData.ApplyDifficulty(/* … */);
         UnresolvedCall();
         CallConstructor<MusicScoreMaker.OutGame.MusicScorePlayLevelRangeProvider>(/* … */);
-        // cmp w20, #6
-        if (ArmCondition.NE) goto B5;
+        UnresolvedCall();
+        // cmp w8, #6
+        if (ArmCondition.NE) goto B17;
         MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmModel.GetPlayLevelRangeForRecommend(/* … */);
-        goto B7;
+        goto B18;
 
-    B5:
-        if (x21 == 0) goto B10;
+    B17:
+        if (x1 == 0) goto B10;
         MusicScoreMaker.OutGame.MusicScorePlayLevelRangeProvider.GetPlayLevelRange(/* … */);
 
-    B7:
-        if (w8 != 0) goto B9;
+    B18:
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B9:
+    B19:
         System.Math.Max(/* … */);
         System.Linq.Enumerable.Range(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         TailCall(Sekai.MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmModel.ApplyPlayLevelByIndex);
@@ -332,7 +346,7 @@ class MusicScorePublishConfirmModel
         UnresolvedCall();
     }
 
-    public List<int> get_PlayLevelList()
+    public List<ValueTuple<int, bool>> get_PlayLevelList()
     {
         return Result();
     }
@@ -352,7 +366,7 @@ class MusicScorePublishConfirmModel
         return Result();
     }
 
-    private void set_PlayLevelList(List<int> value)
+    private void set_PlayLevelList(List<ValueTuple<int, bool>> value)
     {
         TailCall(Unresolved);
     }

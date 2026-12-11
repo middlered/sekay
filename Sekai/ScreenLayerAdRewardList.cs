@@ -5,15 +5,15 @@ class ScreenLayerAdRewardList
 {
     public ScreenLayerAdRewardList()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.ScreenLayerAreaShopBase..ctor);
     }
 
     protected void CloseContent()
@@ -54,18 +54,8 @@ class ScreenLayerAdRewardList
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        if (x0 == 0) goto B5;
-        _ = UnityEngine.GameObject.transform;
-        if ((w8 & (1UL << 0)) != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
-        if (x0 == 0) goto B5;
-        UnityEngine.Transform.set_position(/* … */);
+        ScreenLayerAreaShopBase.OnBoot(/* … */);
         return;
-
-    B5:
-        UnresolvedCall();
     }
 
     protected override void OnExitScene()
@@ -90,13 +80,13 @@ class ScreenLayerAdRewardList
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B22:
+    B27:
         ScreenLayerAreaShopBase.OnInitComponent(/* … */);
         // cmp w8, #1
         if (ArmCondition.NE) goto B14;

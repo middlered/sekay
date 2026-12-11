@@ -83,7 +83,7 @@ class UIPartsCharacterRankBadge
         if (x0 == 0) goto B18;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B18;
-        UIPartsDeformationCharacterIcon.set_CharacterId(/* … */);
+        UIPartsDeformationCharacterIcon.UpdateIcon(/* … */);
         return;
 
     B18:

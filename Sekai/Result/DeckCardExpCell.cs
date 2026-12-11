@@ -53,6 +53,47 @@ class DeckCardExpCell
         return Result();
     }
 
+    public void PlayMemorialMovie(CancellationToken token)
+    {
+        // Generated implementations: 1, 192 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B14;
+        _ = DeckCardView.NeedsMoviePlayback;
+        if (w0 == 0) goto B8;
+        if (x0 == 0) goto B14;
+        DeckCardView.PlayMemorialAnimationAsync(/* … */);
+        if (w8 == 0) goto B9;
+        if (x21 != 0) goto B13;
+        goto B10;
+
+    B8:
+        return;
+
+    B9:
+        UnresolvedCall();
+        if (x21 != 0) goto B13;
+
+    B10:
+        if (w9 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B13:
+        TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
+
+    B14:
+        UnresolvedCall();
+    }
+
     public void Setup(int cardId, int deckIndex, UpdateExpResult expResult, int cardIndex)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -90,6 +131,31 @@ class DeckCardExpCell
         TailCall(Sekai.UIPartsGaugeExp.Setup);
 
     B12:
+        UnresolvedCall();
+    }
+
+    public UniTask StopMemorialMovieAsync()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B9;
+        _ = DeckCardView.NeedsMoviePlayback;
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if (x0 == 0) goto B9;
+        DeckCardView.StopMovieAsync(/* … */);
+        return Result();
+
+    B6:
+        if (w8 == 0) goto B8;
+        return Result();
+
+    B8:
+        UnresolvedCall();
+        return Result();
+
+    B9:
         UnresolvedCall();
     }
 

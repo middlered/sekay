@@ -154,13 +154,56 @@ class VirtualShopUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
         if (x8 == 0) goto B16;
-        if (w8 != 0) goto B47;
+        if (w8 == 0) goto B59;
+        if ((w8 & (1UL << 0)) == 0) goto B60;
+
+    B54:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B61;
+        goto B20;
+
+    B16:
+        if (x8 == 0) goto B27;
+        if ((w8 & (1UL << 0)) == 0) goto B28;
+
+    B18:
+        if (w8 == 0) goto B29;
+
+    B19:
+        if ((w8 & (1UL << 0)) != 0) goto B46;
+
+    B56:
         UnresolvedCall();
 
-    B47:
-        _ = VirtualLiveUtility.CurrentVirtualLiveId;
+    B46:
+        if (w8 != 0) goto B58;
+        UnresolvedCall();
+
+    B58:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B59:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B54;
+
+    B60:
+        UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
+
+    B61:
+        if (x9 == 0) goto B20;
+        if (x9 == 0) goto B65;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B7;
+        goto B20;
+
+    B65:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B20;
+
+    B7:
         _ = MasterDataManager.VirtualBoothShops;
         if (x0 == 0) goto B20;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
@@ -180,26 +223,6 @@ class VirtualShopUtility
     B20:
         UnresolvedCall();
 
-    B16:
-        if (x8 == 0) goto B27;
-        if ((w8 & (1UL << 0)) == 0) goto B28;
-
-    B18:
-        if (w8 == 0) goto B29;
-
-    B19:
-        if ((w8 & (1UL << 0)) != 0) goto B49;
-
-    B48:
-        UnresolvedCall();
-
-    B49:
-        if (w8 != 0) goto B51;
-        UnresolvedCall();
-
-    B51:
-        CP.LogUtility.LogError(/* … */);
-
     B24:
         return Result();
 
@@ -218,8 +241,8 @@ class VirtualShopUtility
 
     B29:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B48;
-        goto B49;
+        if ((w8 & (1UL << 0)) == 0) goto B56;
+        goto B46;
     }
 
     public static List<MasterVirtualBoothShop> GetBoothShopsInCurrentVirtualLive()
@@ -314,13 +337,48 @@ class VirtualShopUtility
         if (x8 == 0) goto B19;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (w8 != 0) goto B58;
-        UnresolvedCall();
+        if (w8 == 0) goto B65;
+        if ((w8 & (1UL << 0)) == 0) goto B66;
 
-    B58:
-        _ = VirtualLiveUtility.CurrentVirtualLiveId;
+    B62:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B67;
+        goto B40;
+
+    B19:
+        if (x8 == 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+
+    B21:
+        UnresolvedCall();
+        if (w8 != 0) goto B26;
+
+    B22:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B27;
+        goto B28;
+
+    B65:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B62;
+
+    B66:
+        UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B40;
+
+    B67:
+        if (x9 == 0) goto B40;
+        if (x9 == 0) goto B71;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B7;
+        goto B40;
+
+    B71:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B40;
+
+    B7:
         _ = MasterDataManager.VirtualBoothShops;
         if (x0 == 0) goto B40;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
@@ -344,19 +402,6 @@ class VirtualShopUtility
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         goto B13;
-
-    B19:
-        if (x8 == 0) goto B24;
-        if ((w8 & (1UL << 0)) != 0) goto B25;
-
-    B21:
-        UnresolvedCall();
-        if (w8 != 0) goto B26;
-
-    B22:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B27;
-        goto B28;
 
     B24:
         UnresolvedCall();
@@ -497,6 +542,42 @@ class VirtualShopUtility
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B17;
         goto B18;
+    }
+
+    public static MasterVirtualBoothShop GetGoodsBoothShopInCurrentVirtualLive()
+    {
+        // Generated implementations: 1, 128 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        VirtualShopUtility.GetBoothShopsInCurrentVirtualLive(/* … */);
+        if (x0 == 0) goto B11;
+        if (w9 == 0) goto B6;
+        if (x19 != 0) goto B10;
+        goto B7;
+
+    B6:
+        UnresolvedCall();
+        if (x19 != 0) goto B10;
+
+    B7:
+        if (w10 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B10:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+
+    B11:
+        return Result();
     }
 
     public static string GetItemName(MasterVirtualShopItem item)
@@ -959,7 +1040,7 @@ class VirtualShopUtility
 
     private static bool IsOpenedAmulet()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -968,8 +1049,8 @@ class VirtualShopUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        VirtualShopUtility.GetBoothShopInCurrentVirtualLive(/* … */);
+    B22:
+        VirtualShopUtility.GetGoodsBoothShopInCurrentVirtualLive(/* … */);
         if (x0 == 0) goto B16;
         VirtualShopUtility.GetValidateDateRangeTableOf(/* … */);
         if (x0 == 0) goto B21;
@@ -1028,33 +1109,49 @@ class VirtualShopUtility
     private static bool IsOpenedCollectionBox()
     {
         // Generated implementations: 1, 44 bytes total.
-        if ((w8 & (1UL << 0)) == 0) goto B59;
-        if (w8 == 0) goto B60;
+        if ((w8 & (1UL << 0)) == 0) goto B73;
+        if (w8 == 0) goto B74;
 
-    B58:
-        _ = VirtualLiveUtility.CurrentVirtualLiveId;
+    B71:
+        if ((w8 & (1UL << 0)) == 0) goto B75;
+
+    B72:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B76;
+        goto B36;
+
+    B73:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B71;
+
+    B74:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B72;
+
+    B75:
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B36;
+
+    B76:
+        if (x9 == 0) goto B36;
+        if (x9 == 0) goto B80;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 != 0) goto B6;
         goto B36;
 
-    B59:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B58;
-
-    B60:
-        UnresolvedCall();
-        _ = VirtualLiveUtility.CurrentVirtualLiveId;
+    B80:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B36;
 
@@ -1064,8 +1161,8 @@ class VirtualShopUtility
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if (w0 == 0) goto B13;
         if (x19 == 0) goto B12;
-        if (w8 == 0) goto B62;
-        if (x20 != 0) goto B64;
+        if (w8 == 0) goto B82;
+        if (x1 != 0) goto B84;
         goto B15;
 
     B12:
@@ -1073,28 +1170,28 @@ class VirtualShopUtility
     B13:
         return Result();
 
-    B62:
+    B82:
         UnresolvedCall();
-        if (x20 != 0) goto B64;
+        if (x1 != 0) goto B84;
 
     B15:
-        if (w9 != 0) goto B63;
+        if (w9 != 0) goto B83;
         UnresolvedCall();
 
-    B63:
+    B83:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B64:
+    B84:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x19 == 0) goto B23;
         Utility.CollectionGachaUtility.FindMasterCustomProfileCollectionGachaById(/* … */);
         if (x0 == 0) goto B24;
-        if (w8 != 0) goto B67;
+        if (w9 != 0) goto B87;
         UnresolvedCall();
 
-    B67:
+    B87:
         TimeUtility.IsWithinCurrentTime(/* … */);
         return Result();
 
@@ -1117,10 +1214,10 @@ class VirtualShopUtility
         UnresolvedCall();
 
     B29:
-        if (w8 != 0) goto B69;
+        if (w8 != 0) goto B89;
         UnresolvedCall();
 
-    B69:
+    B89:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -1211,7 +1308,7 @@ class VirtualShopUtility
 
     public static void OpenTimeOverDialog(VirtualBoothShopType target, Action onClickOk)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1219,9 +1316,12 @@ class VirtualShopUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
+        if (w20 == 0) goto B18;
         VirtualShopUtility.GetBoothShopInCurrentVirtualLive(/* … */);
         if (x0 == 0) goto B12;
+
+    B3:
         VirtualShopUtility.GetMasterName(/* … */);
         if (w8 != 0) goto B5;
 
@@ -1243,6 +1343,10 @@ class VirtualShopUtility
         UnresolvedCall();
         if (x19 == 0) goto B14;
         TailCall(Sekai.Common1ButtonDialog.SetWordingText);
+
+    B18:
+        VirtualShopUtility.GetGoodsBoothShopInCurrentVirtualLive(/* … */);
+        if (x0 != 0) goto B3;
 
     B12:
         VirtualShopUtility.GetMasterName(/* … */);

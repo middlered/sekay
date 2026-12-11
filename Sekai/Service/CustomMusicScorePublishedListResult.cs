@@ -194,11 +194,11 @@ class CustomMusicScorePublishedListResult
         if (x21 == 0) goto B25;
         UnresolvedCall();
         if (x22 == 0) goto B9;
-        if (x1 != 0) goto B10;
+        if (x1 != 0) goto B26;
 
     B9:
 
-    B10:
+    B26:
         UnresolvedCall();
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();

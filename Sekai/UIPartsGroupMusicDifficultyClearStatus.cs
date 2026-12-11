@@ -249,7 +249,7 @@ class UIPartsGroupMusicDifficultyClearStatus
         if (ArmCondition.LT) goto B9;
         goto B6;
 
-    B13:
+    B14:
         MusicUtility.GetClearStatus(/* … */);
         MusicDifficultyClearStatusInfo.Setup(/* … */);
         // cmp w23, w8
@@ -257,9 +257,9 @@ class UIPartsGroupMusicDifficultyClearStatus
 
     B6:
         if (x20 == 0) goto B10;
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
-        goto B13;
+        goto B14;
 
     B9:
         return;
@@ -290,27 +290,18 @@ class UIPartsGroupMusicDifficultyClearStatus
 
     public void Setup(MusicSelectCellBase.ViewData viewData)
     {
-        if (x23 == 0) goto B6;
-        // cmp w8, #1
-        if (x1 == 0) goto B15;
-        if (ArmCondition.LT) goto B16;
-
-    B11:
         if (x20 == 0) goto B6;
-        if (x8 == 0) goto B6;
-        UI.MusicSelectCellBase.ViewData.GetClearStatus(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B23;
+
+    B21:
+        if (x0 == 0) goto B6;
         MusicDifficultyClearStatusInfo.Setup(/* … */);
-        // cmp w24, w8
-        if (ArmCondition.LT) goto B11;
-        goto B16;
+        // cmp w21, w8
+        if (ArmCondition.LT) goto B21;
 
-    B15:
-        if (ArmCondition.GE) goto B17;
-
-    B16:
+    B23:
         return;
-
-    B17:
 
     B6:
         UnresolvedCall();
@@ -318,26 +309,18 @@ class UIPartsGroupMusicDifficultyClearStatus
 
     public void Setup(MusicViewDataBase viewData)
     {
-        if (x23 == 0) goto B6;
-        // cmp w8, #1
-        if (x1 == 0) goto B34;
-        if (ArmCondition.LT) goto B35;
-
-    B31:
         if (x20 == 0) goto B6;
-        MusicViewDataBase.GetClearStatus(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B42;
+
+    B40:
+        if (x0 == 0) goto B6;
         MusicDifficultyClearStatusInfo.Setup(/* … */);
-        // cmp w24, w8
-        if (ArmCondition.LT) goto B31;
-        goto B35;
+        // cmp w21, w8
+        if (ArmCondition.LT) goto B40;
 
-    B34:
-        if (ArmCondition.GE) goto B36;
-
-    B35:
+    B42:
         return;
-
-    B36:
 
     B6:
         UnresolvedCall();

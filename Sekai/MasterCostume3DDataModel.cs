@@ -5,13 +5,13 @@ class MasterCostume3DDataModel
 {
     public MasterCostume3DDataModel()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MasterCostume3D>(/* … */);
         TailCall(Unresolved);
     }
 

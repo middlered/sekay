@@ -11,14 +11,18 @@ class MatchingScreenPartyMatching
     private IEnumerator AnnounceDecidedMember()
     {
         // Generated implementations: 6, 860 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.MatchingScreenPartyMatching.<AnnounceDecidedMember>d__32>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private void CloseDialog()
@@ -163,12 +167,13 @@ class MatchingScreenPartyMatching
 
     B23:
         CP.SystemUtility.StopCoroutine(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B25:
+    B29:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.MatchingScreenPartyMatching.<StatusCheck>d__15>(/* … */);
+        if (x21 == 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
@@ -336,8 +341,8 @@ class MatchingScreenPartyMatching
 
     private void OnClickPublishRoom()
     {
-        // Generated implementations: 2, 64 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 68 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -348,9 +353,9 @@ class MatchingScreenPartyMatching
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.MatchingScreenPartyMatching.<>c__DisplayClass21_0>(/* … */);
         if (x20 == 0) goto B8;
         UnresolvedCall();
         if (x8 == 0) goto B8;
@@ -390,30 +395,31 @@ class MatchingScreenPartyMatching
         if (x0 == 0) goto B16;
         ScreenLayerHeader.set_EnableBackUIScreen(/* … */);
         CP.SystemUtility.StopCoroutine(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B8:
+    B17:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.MatchingScreenPartyMatching.<AnnounceDecidedMember>d__32>(/* … */);
+        if (x21 == 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B12;
-        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
+        if (w9 == 0) goto B22;
 
-    B10:
+    B20:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
 
     B11:
         return;
 
-    B12:
+    B21:
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if (w9 != 0) goto B20;
 
-    B13:
+    B22:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B11;
@@ -601,14 +607,18 @@ class MatchingScreenPartyMatching
     private IEnumerator StatusCheck()
     {
         // Generated implementations: 6, 628 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.MatchingScreenPartyMatching.<StatusCheck>d__15>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private void UpdateFriendInviteButtonView()

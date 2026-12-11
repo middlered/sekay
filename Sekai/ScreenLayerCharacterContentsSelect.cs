@@ -34,7 +34,7 @@ class ScreenLayerCharacterContentsSelect
         if (x0 == 0) goto B9;
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (x0 == 0) goto B9;
-        return;
+        TailCall(Sekai.ScreenLayerBondsCharacterSelect.Reset);
 
     B9:
         UnresolvedCall();

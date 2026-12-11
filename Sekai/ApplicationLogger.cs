@@ -71,15 +71,15 @@ class ApplicationLogger
 
     B2:
         CP.FileUtility.Exists(/* … */);
-        if (w0 == 0) goto B4;
+        if (w0 == 0) goto B146;
         CP.FileUtility.DeleteFile(/* … */);
 
-    B4:
+    B146:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
+        CallConstructor<ApplicationLogFile>(/* … */);
         ApplicationLogger.GetUserInformation(/* … */);
         ApplicationLogger.AesEncrypt(/* … */);
+        if (x20 == 0) goto B19;
         ApplicationLogFile.Write(/* … */);
         if (x21 == 0) goto B19;
         if ((w8 & (1UL << 0)) != 0) goto B7;
@@ -87,8 +87,8 @@ class ApplicationLogger
 
     B7:
         CP.FileUtility.GetFilePaths(/* … */);
-        if (w8 == 0) goto B142;
-        if (x21 == 0) goto B143;
+        if (w8 == 0) goto B149;
+        if (x22 == 0) goto B150;
 
     B9:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
@@ -106,17 +106,17 @@ class ApplicationLogger
         UnresolvedCall();
         CallIndirect(x9);
         if (x0 != 0) goto B22;
-        goto B107;
+        goto B170;
 
-    B142:
+    B149:
         UnresolvedCall();
-        if (x21 != 0) goto B9;
+        if (x22 != 0) goto B9;
 
-    B143:
-        if (w9 != 0) goto B144;
+    B150:
+        if (w9 != 0) goto B151;
         UnresolvedCall();
 
-    B144:
+    B151:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -128,7 +128,7 @@ class ApplicationLogger
 
     B145:
         CallIndirect(x9);
-        if (x0 == 0) goto B107;
+        if (x0 == 0) goto B170;
 
     B22:
 
@@ -149,7 +149,7 @@ class ApplicationLogger
     B29:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B95;
-        if (x22 == 0) goto B109;
+        if (x21 == 0) goto B107;
         if (x9 == 0) goto B35;
 
     B33:
@@ -165,41 +165,35 @@ class ApplicationLogger
 
     B37:
         CallIndirect(x8);
-        if (w8 != 0) goto B39;
+        if (w8 != 0) goto B153;
         UnresolvedCall();
 
-    B39:
+    B153:
         System.IO.Path.GetFileName(/* … */);
         System.String.Format(/* … */);
         ApplicationLogger.AesEncrypt(/* … */);
         ApplicationLogFile.Write(/* … */);
-        if (x24 == 0) goto B110;
+        if (x23 == 0) goto B109;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B42;
-        UnresolvedCall();
-
-    B42:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        _ = System.Environment.CurrentManagedThreadId;
-        UnresolvedCall();
-        if (x9 == 0) goto B46;
+        CallConstructor<ApplicationLogFile>(/* … */);
+        if (x23 == 0) goto B110;
+        ApplicationLogFile.ReadDesc(/* … */);
+        if (x0 == 0) goto B171;
+        if (x9 == 0) goto B157;
 
     B44:
         // cmp x11, x1
         if (ArmCondition.EQ) goto B47;
         if (ArmCondition.NE) goto B44;
 
-    B46:
+    B157:
         UnresolvedCall();
-        goto B48;
+        goto B158;
 
     B47:
 
-    B48:
-        CallIndirect(x8);
+    B158:
+        CallIndirect(x9);
         if (x0 == 0) goto B66;
 
     B49:
@@ -218,8 +212,8 @@ class ApplicationLogger
 
     B55:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B67;
-        if (x24 == 0) goto B84;
+        if ((w0 & (1UL << 0)) == 0) goto B162;
+        if (x23 == 0) goto B84;
         if (x9 == 0) goto B61;
 
     B59:
@@ -236,21 +230,21 @@ class ApplicationLogger
     B63:
         CallIndirect(x8);
         if (x0 == 0) goto B85;
-        // cmp x8, x26
-        if (ArmCondition.GE) goto B69;
+        // cmp x8, x25
+        if (ArmCondition.GE) goto B163;
         ApplicationLogFile.Write(/* … */);
-        if (x23 != 0) goto B49;
+        if (x22 != 0) goto B49;
 
     B66:
         UnresolvedCall();
         goto B112;
 
-    B67:
-        if (x25 != 0) goto B70;
-        goto B77;
+    B162:
+        if (x24 != 0) goto B70;
+        goto B164;
 
-    B69:
-        if (x25 == 0) goto B77;
+    B163:
+        if (x24 == 0) goto B164;
 
     B70:
         if (x9 == 0) goto B74;
@@ -269,20 +263,20 @@ class ApplicationLogger
     B76:
         CallIndirect(x8);
 
-    B77:
-        if (x24 != 0) goto B108;
+    B164:
+        if (x23 != 0) goto B108;
         // cmp w19, #9
-        if (ArmCondition.EQ) goto B80;
+        if (ArmCondition.EQ) goto B165;
         if (w19 != 0) goto B95;
 
-    B80:
-        if ((w23 & (1UL << 0)) != 0) goto B94;
+    B165:
+        if ((w22 & (1UL << 0)) != 0) goto B169;
         System.String.Format(/* … */);
         ApplicationLogger.AesEncrypt(/* … */);
         ApplicationLogFile.Write(/* … */);
-        if (x22 == 0) goto B111;
-        if (x22 != 0) goto B23;
-        goto B107;
+        if (x21 == 0) goto B111;
+        if (x21 != 0) goto B23;
+        goto B170;
 
     B84:
         UnresolvedCall();
@@ -302,10 +296,10 @@ class ApplicationLogger
         if (ArmCondition.NE) goto B105;
         UnresolvedCall();
         UnresolvedCall();
-        if (x25 != 0) goto B70;
-        goto B77;
+        if (x24 != 0) goto B70;
+        goto B164;
 
-    B94:
+    B169:
         ApplicationLogger.AesEncrypt(/* … */);
         ApplicationLogFile.Write(/* … */);
 
@@ -336,6 +330,14 @@ class ApplicationLogger
     B106:
         UnresolvedCall();
         goto B130;
+
+    B170:
+        UnresolvedCall();
+        goto B112;
+
+    B171:
+        UnresolvedCall();
+        goto B112;
 
     B107:
         UnresolvedCall();
@@ -371,16 +373,18 @@ class ApplicationLogger
         goto B135;
         goto B135;
         goto B135;
-        goto B135;
-        goto B135;
-        goto B135;
         goto B129;
+        goto B135;
+        goto B135;
+        goto B135;
+        goto B135;
+        goto B135;
+        goto B135;
         goto B135;
 
     B129:
 
     B130:
-        goto B135;
         goto B135;
         goto B135;
         goto B135;
@@ -888,15 +892,14 @@ class ApplicationLogger
         UnresolvedCall();
         CallConstructor<System.Text.StringBuilder>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B10:
+    B13:
         _ = System.DateTime.Now;
         ApplicationLogger.CreateLogFilePath(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
+        CallConstructor<ApplicationLogFile>(/* … */);
         UnresolvedCall();
         ApplicationLogger.InitializeWording(/* … */);
         ApplicationLogger.DeleteExceededFile(/* … */);
@@ -1035,8 +1038,7 @@ class ApplicationLogger
         if ((w0 & (1UL << 0)) != 0) goto B6;
         ApplicationLogger.CreateLogFilePath(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
+        CallConstructor<ApplicationLogFile>(/* … */);
         UnresolvedCall();
         ApplicationLogger.DeleteExceededFile(/* … */);
 

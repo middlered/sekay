@@ -10,7 +10,7 @@ class GenerateCardMemberData
         return Result();
     }
 
-    public GenerateCardMemberData(UserCard userCard, CardMemberType type, bool useAfterSpecialTraining, bool showDetail)
+    public GenerateCardMemberData(UserCard userCard, CardMemberType type, bool useAfterSpecialTraining, bool showDetail, bool useMemorial = false)
     {
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();

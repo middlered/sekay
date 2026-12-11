@@ -755,8 +755,7 @@ class RankMatchMatchingRoom
         if (x0 == 0) goto B4;
         if (x0 == 0) goto B4;
         CP.Realtime.SyncProperty.PackToObject(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
+        RankLive.Realtime.Utility.RankMatchRoomMatchmakerUtility.CreateJoinRankMatchRoomPayload(/* … */);
         RankLive.Room.RankMatchMatchingRoom.JoinRankMatchRoom(/* … */);
         return;
 
@@ -1833,7 +1832,7 @@ class RankMatchMatchingRoom
         CP.Realtime.SyncProperty.ClearAll(/* … */);
         if (x0 == 0) goto B15;
         CP.Realtime.SyncProperty.ClearSendData(/* … */);
-        Multiplay.MultiLiveUtility.CreateMyBasicInfo(/* … */);
+        RankLive.Realtime.Utility.RankMatchRoomMatchmakerUtility.CreateBasicInfo(/* … */);
         if (x21 == 0) goto B15;
         CP.Realtime.SyncProperty.AddSendData<__Il2CppFullySharedGenericType>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;

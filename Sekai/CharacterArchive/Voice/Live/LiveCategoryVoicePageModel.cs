@@ -352,14 +352,16 @@ class LiveCategoryVoicePageModel
     B2:
         if (x19 == 0) goto B28;
         _ = MasterCharacterArchiveVoiceModel.AssetName;
-        if (w9 != 0) goto B32;
+        if (w9 != 0) goto B33;
         UnresolvedCall();
 
-    B32:
+    B33:
         AssetBundleNames.GetLiveCutinVoiceAssetBundleName(/* … */);
         _ = MasterCharacterArchiveVoiceModel.AssetName;
         UnresolvedCall();
-        CallConstructor<CharacterArchive.Voice.VoiceAssetInfo>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         _ = MasterCharacterArchiveVoiceModel.Id;
         if (x22 == 0) goto B28;
         if (x9 == 0) goto B10;
@@ -501,14 +503,16 @@ class LiveCategoryVoicePageModel
         if (x23 == 0) goto B31;
         MasterDataManager.GetMasterCharacter2D(/* … */);
         if (x0 == 0) goto B31;
-        if (w9 != 0) goto B35;
+        if (w9 != 0) goto B36;
         UnresolvedCall();
 
-    B35:
+    B36:
         AssetBundleNames.GetSystemVoiceBundleName(/* … */);
         _ = MasterLiveClearVoiceModel.VoiceFileName;
         UnresolvedCall();
-        CallConstructor<CharacterArchive.Voice.VoiceAssetInfo>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = MasterGameCharacterUnitModel.GameCharacterId;
         if (x24 == 0) goto B31;
@@ -759,7 +763,7 @@ class LiveCategoryVoicePageModel
         UnresolvedCall();
         CallConstructor<MasterGameCharacterUnitModel>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x21 == 0) goto B19;
+        if (x25 == 0) goto B19;
         _ = MasterGameCharacterUnitModel.GameCharacterId;
         System.Enum.ToString(/* … */);
         if (x20 == 0) goto B19;
@@ -776,21 +780,25 @@ class LiveCategoryVoicePageModel
         _ = MasterCharacterArchiveVoiceModel.ExternalId;
         UnresolvedCall();
         CallConstructor<MasterInGameCutInCharactersModel>(/* … */);
-        if (x20 == 0) goto B19;
+        if (x27 == 0) goto B19;
         _ = MasterInGameCutInCharactersModel.AssetBundleName1;
-        if (w9 != 0) goto B29;
+        if (w9 != 0) goto B40;
         UnresolvedCall();
 
-    B29:
+    B40:
         AssetBundleNames.GetLiveCutinVoiceAssetBundleName(/* … */);
         _ = MasterInGameCutInCharactersModel.AssetBundleName1;
         UnresolvedCall();
-        CallConstructor<CharacterArchive.Voice.VoiceAssetInfo>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         _ = MasterInGameCutInCharactersModel.AssetBundleName2;
         AssetBundleNames.GetLiveCutinVoiceAssetBundleName(/* … */);
         _ = MasterInGameCutInCharactersModel.AssetBundleName2;
         UnresolvedCall();
-        CallConstructor<CharacterArchive.Voice.VoiceAssetInfo>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = MasterCharacterArchiveVoiceModel.GameCharacterId;
         if (x20 == 0) goto B19;
@@ -799,13 +807,13 @@ class LiveCategoryVoicePageModel
         // cmp w8, #1
         if (ArmCondition.NE) goto B16;
         _ = MasterCharacterArchiveVoiceModel.GameCharacterId;
-        if (x27 == 0) goto B19;
+        if (x22 == 0) goto B19;
         // cmp w0, w8
-        goto B32;
+        goto B43;
 
     B16:
 
-    B32:
+    B43:
         _ = MasterCharacterArchiveVoiceModel.DisplayPhrase;
         _ = MasterCharacterArchiveVoiceModel.DisplayPhrase2;
         UnresolvedCall();
@@ -813,7 +821,7 @@ class LiveCategoryVoicePageModel
         UnresolvedCall();
         CallConstructor<Character2DModel>(/* … */);
         _ = MasterCharacterArchiveVoiceModel.GroupId;
-        if (x26 == 0) goto B19;
+        if (x21 == 0) goto B19;
         UserLiveCharacterArchiveVoiceModel.IsAlreadyRead(/* … */);
         CharacterArchive.Voice.Live.LiveCategoryVoicePageModel.CreatePairCutInReleaseCondition(/* … */);
         UnresolvedCall();

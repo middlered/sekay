@@ -581,41 +581,28 @@ class MultiFixtureActionLowerState
     B44:
         UnresolvedCall();
         if (x8 == 0) goto B64;
-        if (x20 == 0) goto B64;
-        if ((w8 & (1UL << 0)) != 0) goto B48;
+        if (x0 == 0) goto B64;
+        Mysekai.NPCAvatarAIModel.SetTweetId(/* … */);
+        if (x8 == 0) goto B64;
+        if (x0 == 0) goto B64;
+        Mysekai.NPCAvatarAIModel.SetAITalkDataDirectly(/* … */);
+        if (x8 == 0) goto B64;
+        Mysekai.NPCActionPointApproach.GetFixtureLookTarget(/* … */);
+        if (w8 != 0) goto B71;
         UnresolvedCall();
 
-    B48:
-        if (x23 == 0) goto B56;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
+    B71:
+        Mysekai.MysekaiUtility.GetRotateTime(/* … */);
         if (x0 == 0) goto B64;
-        MasterDataManager.GetMasterMysekaiCharacterTalkPreActionByTalkId(/* … */);
-        if (x0 == 0) goto B56;
-        if (x8 != 0) goto B57;
-        goto B64;
+        Mysekai.NPCAvatarPresenter.DoLookAtAsync(/* … */);
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        goto B63;
 
     B53:
         if (x0 == 0) goto B64;
         _ = Mysekai.NPCAvatarPresenter.ActionModel;
         if (x0 == 0) goto B63;
         TailCall(Sekai.Mysekai.NPCActionModel.DissolvePendingRecruitedSubCharacters);
-
-    B56:
-        if (x8 == 0) goto B64;
-
-    B57:
-        if (x0 == 0) goto B64;
-        Mysekai.NPCAvatarAIModel.SetAITalkDataDirectly(/* … */);
-        if (x8 == 0) goto B64;
-        Mysekai.NPCActionPointApproach.GetFixtureLookTarget(/* … */);
-        if (w9 != 0) goto B61;
-        UnresolvedCall();
-
-    B61:
-        Mysekai.MysekaiUtility.GetRotateTime(/* … */);
-        if (x0 == 0) goto B64;
-        Mysekai.NPCAvatarPresenter.DoLookAtAsync(/* … */);
-        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
 
     B63:
         return;
@@ -748,6 +735,9 @@ class MultiFixtureActionLowerState
         Mysekai.FixtureManager.ReleaseUsingFixture(/* … */);
 
     B53:
+        if (x8 == 0) goto B58;
+        if (x0 == 0) goto B58;
+        Mysekai.NPCAvatarAIModel.SetTweetId(/* … */);
         if (x8 == 0) goto B58;
         if (x0 == 0) goto B58;
         Mysekai.NPCAvatarAIModel.ClearAITalkData(/* … */);
@@ -1042,15 +1032,13 @@ class MultiFixtureActionLowerState
         Mysekai.NPCTweetUtility.HideTweet(/* … */);
         Mysekai.NPCAvatarPresenter.ResetFacial(/* … */);
         if (x8 == 0) goto B65;
-        goto B66;
+        goto B118;
 
     B65:
 
-    B66:
+    B118:
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCLowerStateBase>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<Mysekai.SubFixtureActionLowerState>(/* … */);
         if (x0 == 0) goto B77;
         Mysekai.NPCHFSMController.ForceTransitionToLower(/* … */);
         if (x0 == 0) goto B78;

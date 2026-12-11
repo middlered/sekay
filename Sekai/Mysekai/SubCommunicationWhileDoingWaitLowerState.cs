@@ -23,8 +23,8 @@ class SubCommunicationWhileDoingWaitLowerState
         if (x8 == 0) goto B6;
         if (x0 == 0) goto B6;
         Mysekai.NPCAvatarAIModel.ClearAITalkData(/* … */);
-        if (x0 == 0) goto B6;
-        _ = Mysekai.NPCAvatarPresenter.ActionModel;
+        if (x8 == 0) goto B6;
+        if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.NPCActionModel.SetSkipNextRest);
 

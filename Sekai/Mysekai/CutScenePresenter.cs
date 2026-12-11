@@ -1294,7 +1294,7 @@ class CutScenePresenter
         // Async MoveNext: 2464 bytes, 145 blocks, 54 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
-        // Async call: Sekai.AssetBundleManager.CheckNeedsDownload x1
+        // Async call: Sekai.AssetBundleManager.CheckNeedsDownloadWithDependencies x1
         // Async call: Sekai.AssetManager.DownloadAssetBundle x1
         // Async call: Sekai.Mysekai.CutSceneView.CollectBgmBundle x1
         // Async call: Sekai.SoundManager.IsLoadedSoundBundle x1

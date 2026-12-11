@@ -376,6 +376,23 @@ class ScreenLayerPlayerProfile
         UnresolvedCall();
     }
 
+    protected override void OnFinishStartAnimation()
+    {
+        ScreenLayer.OnFinishStartAnimation(/* … */);
+        if (x8 == 0) goto B4;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B4;
+        if (x8 == 0) goto B4;
+        return;
+
+    B4:
+        if (x0 == 0) goto B6;
+        TailCall(Sekai.UserProfileView.PlayMemorialAnimation);
+
+    B6:
+        UnresolvedCall();
+    }
+
     private void OnFinishUserProfileAPI(APICore<PutUserProfileRequest, SuiteUserCommonResponse> apiCore)
     {
         return;
@@ -503,7 +520,38 @@ class ScreenLayerPlayerProfile
 
     public override void OnWillExit()
     {
-        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+
+    B3:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        return;
+    }
+
+    private UniTask OnWillExitAsync()
+    {
+        // Async MoveNext: 1760 bytes, 102 blocks, 41 conditional branches.
+        // Async call: CP.LogUtility.LogError x2
+        // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAny x1
+        // Async call: Sekai.ScreenLayer.ScreenWillExitDone x1
+        // Async call: Sekai.UserProfileView.DisposeMoviesAsync x1
+        // Async call: System.String.Format x1
+        // Async call: System.TimeSpan.FromSeconds x1
+        // Generated implementations: 2, 1772 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
     }
 
     private void UpdateProfielAPI(string newCommenct, string newTwitterId)

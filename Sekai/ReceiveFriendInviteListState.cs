@@ -254,14 +254,14 @@ class ReceiveFriendInviteListState
         // cmp w8, #1
         if (ArmCondition.LT) goto B7;
 
-    B18:
+    B19:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         CallConstructor<ReceiveFriendInviteViewData>(/* … */);
         if (x23 == 0) goto B15;
         UnresolvedCall();
         // cmp w22, w8
-        if (ArmCondition.LT) goto B18;
+        if (ArmCondition.LT) goto B19;
 
     B7:
         if (w8 == 0) goto B14;

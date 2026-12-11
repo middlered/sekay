@@ -163,10 +163,12 @@ class CustomDropdown
     B12:
         _ = TMPro.TMP_Dropdown.IsExpanded;
         if ((w0 & (1UL << 0)) != 0) goto B8;
-        if (w8 != 0) goto B15;
+        CallIndirect(x9);
+        if (w0 == 0) goto B8;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B15:
+    B26:
         UI.CustomSelectableDefine.PlaySE(/* … */);
         TMPro.TMP_Dropdown.OnPointerClick(/* … */);
         UI.CustomDropdown.SetLayout(/* … */);
@@ -262,6 +264,38 @@ class CustomDropdown
         TailCall(UnityEngine.Transform.set_localPosition);
 
     B7:
+        UnresolvedCall();
+    }
+
+    public void SetDisabledLook(bool isDisabled)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w20 == 0) goto B6;
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        // fcmp s1, s2
+        // fcmp s1, #0.0
+        goto B7;
+
+    B6:
+
+    B7:
+        if (x0 == 0) goto B10;
+        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        Extensions.GraphicExtensions.SetTintInChildren(/* … */);
+        if (x0 == 0) goto B10;
+        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        Extensions.GraphicExtensions.SetTintInChildren(/* … */);
+        Extensions.GraphicExtensions.SetTintInChildren(/* … */);
+        return;
+
+    B10:
         UnresolvedCall();
     }
 

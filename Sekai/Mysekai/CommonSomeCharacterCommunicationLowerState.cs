@@ -5,12 +5,12 @@ class CommonSomeCharacterCommunicationLowerState
 {
     public CommonSomeCharacterCommunicationLowerState(NPCAvatarPresenter presenter, NPCAvatarModel model, NPCUpperStateResult arrivalContext, MasterMysekaiCharacterTalk masterTalk, NPCAvatarAITalkData talkData, IReadOnlyList<NPCAvatarAITalkData> memberTalkDatas, long planId, IReadOnlyList<NPCAvatarPresenter> reservedMembers)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -20,10 +20,7 @@ class CommonSomeCharacterCommunicationLowerState
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<Mysekai.NPCLowerStateBase>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -166,10 +163,10 @@ class CommonSomeCharacterCommunicationLowerState
 
     private List<NPCAvatarPresenter> ClearIssuedReservations()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         Mysekai.NPCTalkReservationUtility.ClearReservations(/* … */);
         if (x0 == 0) goto B4;
         return Result();
@@ -196,15 +193,15 @@ class CommonSomeCharacterCommunicationLowerState
         if ((w9 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
-        goto B10;
+        goto B19;
 
     B8:
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B9:
         UnresolvedCall();
 
-    B10:
+    B19:
         UnresolvedCall();
         UnresolvedCall();
         Mysekai.NPCTalkReservationUtility.IsHoldingReservation(/* … */);
@@ -446,7 +443,7 @@ class CommonSomeCharacterCommunicationLowerState
         if ((w0 & (1UL << 0)) != 0) goto B4;
         if (x8 == 0) goto B27;
         // cmp w9, w8
-        if (ArmCondition.NE) goto B17;
+        if (ArmCondition.NE) goto B28;
 
     B14:
         _ = Mysekai.NPCAvatarPresenter.NavMeshAgent;
@@ -455,7 +452,7 @@ class CommonSomeCharacterCommunicationLowerState
         if ((w0 & (1UL << 0)) != 0) goto B4;
         goto B21;
 
-    B17:
+    B28:
         Mysekai.NPCTalkReservationUtility.IsHoldingReservation(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B4;
         Mysekai.CommonSomeCharacterCommunicationLowerState.IsMemberOnPlan(/* … */);
@@ -684,10 +681,10 @@ class CommonSomeCharacterCommunicationLowerState
         if (x1 == 0) goto B7;
         if (x8 == 0) goto B7;
         // cmp w9, w8
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B8;
         return Result();
 
-    B4:
+    B8:
         Mysekai.NPCTalkReservationUtility.IsHoldingReservation(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
         return Result();
@@ -715,15 +712,15 @@ class CommonSomeCharacterCommunicationLowerState
         if (x8 == 0) goto B14;
 
     B7:
-        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B15;
         // cmp w12, w11
-        if (ArmCondition.LO) goto B11;
+        if (ArmCondition.LO) goto B15;
         // cmp x10, x9
-        if (ArmCondition.NE) goto B11;
+        if (ArmCondition.NE) goto B15;
         // cmp x8, x9
         if (ArmCondition.EQ) goto B13;
 
-    B11:
+    B15:
         TailCall(Sekai.Mysekai.NPCTalkReservationUtility.IsHoldingReservation);
 
     B12:
@@ -843,20 +840,7 @@ class CommonSomeCharacterCommunicationLowerState
         _ = Mysekai.NPCAvatarPresenter.CurrentStateType;
         // cmp w0, #4
         if (ArmCondition.EQ) goto B24;
-        if ((w8 & (1UL << 0)) != 0) goto B18;
-        UnresolvedCall();
-
-    B18:
-        if (w20 == 0) goto B23;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B34;
-        Mysekai.AvatarDataStore.FindNPC(/* … */);
-        if (x0 == 0) goto B23;
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B23;
-        Mysekai.NPCAvatarPresenter.ResetFacial(/* … */);
-
-    B23:
+        Mysekai.NPCTweetUtility.ResetTweetExpression(/* … */);
 
     B24:
         if (x8 == 0) goto B34;
@@ -871,10 +855,10 @@ class CommonSomeCharacterCommunicationLowerState
         Mysekai.NPCActionModel.SetSkipNextRest(/* … */);
 
     B30:
-        if ((w8 & (1UL << 0)) != 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
 
-    B32:
+    B40:
         Mysekai.NPCTalkReservationUtility.ClearReservations(/* … */);
         if (x0 == 0) goto B34;
         Mysekai.CommonSomeCharacterCommunicationLowerState.DissolvePartner(/* … */);
@@ -950,24 +934,8 @@ class CommonSomeCharacterCommunicationLowerState
 
     private void ResetTweetExpression()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
-        if (w20 == 0) goto B7;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B8;
-        Mysekai.AvatarDataStore.FindNPC(/* … */);
-        if (x0 == 0) goto B7;
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B7;
-        Mysekai.NPCAvatarPresenter.ResetFacial(/* … */);
-
-    B7:
+        Mysekai.NPCTweetUtility.ResetTweetExpression(/* … */);
         return;
-
-    B8:
-        UnresolvedCall();
     }
 
     private void RestoreApproachingCharacters()
@@ -1360,16 +1328,8 @@ class CommonSomeCharacterCommunicationLowerState
         Mysekai.NPCTalkReservationUtility.CanReserve(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        _ = UnityEngine.Time.time;
-        if (x19 == 0) goto B13;
-        _ = Mysekai.NPCAvatarPresenter.ActionModel;
-        if (x0 == 0) goto B13;
-        _ = Mysekai.NPCAvatarPresenter.ActionModel;
-        if (x0 == 0) goto B14;
-        Mysekai.NPCActionModel.TrySetTalkReservation(/* … */);
+        CallConstructor<Mysekai.NPCTalkReservation>(/* … */);
+        Mysekai.NPCTalkReservationUtility.TryReserve(/* … */);
         if (w0 == 0) goto B13;
         if (x0 == 0) goto B14;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
@@ -1563,7 +1523,7 @@ class CommonSomeCharacterCommunicationLowerState
         if ((w0 & (1UL << 0)) != 0) goto B14;
         if (x8 == 0) goto B38;
         // cmp w9, w8
-        if (ArmCondition.NE) goto B26;
+        if (ArmCondition.NE) goto B39;
 
     B24:
         Mysekai.CommonSomeCharacterCommunicationLowerState.CanStartFinalApproach(/* … */);
@@ -1571,7 +1531,7 @@ class CommonSomeCharacterCommunicationLowerState
         Mysekai.CommonSomeCharacterCommunicationLowerState.StartFinalApproach(/* … */);
         goto B14;
 
-    B26:
+    B39:
         Mysekai.NPCTalkReservationUtility.IsHoldingReservation(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B14;
         Mysekai.CommonSomeCharacterCommunicationLowerState.IsMemberOnPlan(/* … */);
@@ -1616,26 +1576,13 @@ class CommonSomeCharacterCommunicationLowerState
         _ = UnityEngine.Time.deltaTime;
         _ = ClientConfig.Mysekai.CommunicationWhileDoingWaitTime;
         // fcmp s8, s0
-        if (ArmCondition.MI) goto B13;
+        if (ArmCondition.MI) goto B17;
         Mysekai.CommonSomeCharacterCommunicationLowerState.HideTweetUi(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
-        if (w20 == 0) goto B11;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B14;
-        Mysekai.AvatarDataStore.FindNPC(/* … */);
-        if (x0 == 0) goto B11;
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B11;
-        Mysekai.NPCAvatarPresenter.ResetFacial(/* … */);
-
-    B11:
+        Mysekai.NPCTweetUtility.ResetTweetExpression(/* … */);
 
     B12:
 
-    B13:
+    B17:
         return;
 
     B14:

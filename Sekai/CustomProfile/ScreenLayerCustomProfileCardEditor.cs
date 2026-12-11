@@ -40,11 +40,11 @@ class ScreenLayerCustomProfileCardEditor
 
     public void ApplyToCard(ProfileContentViewBase content, Vector3 position, Quaternion rotation)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B65;
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B29;
+    B65:
+        if (x19 == 0) goto B29;
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
         if (x0 == 0) goto B29;
         _ = CustomProfile.ProfileCardView.RectTransform;
@@ -115,14 +115,15 @@ class ScreenLayerCustomProfileCardEditor
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B29;
         _ = UnityEngine.GameObject.activeSelf;
-        if (w0 == 0) goto B40;
+        if (w0 == 0) goto B67;
         if (x0 == 0) goto B29;
         CustomProfile.ContentHierarchyView.AddContentToFront(/* … */);
         if (x0 == 0) goto B29;
-        TailCall(Sekai.CustomProfile.ContentHierarchyView.SelectTo);
+        CustomProfile.ContentHierarchyView.SelectTo(/* … */);
 
-    B40:
-        return;
+    B67:
+        _ = UnityEngine.MonoBehaviour.destroyCancellationToken;
+        TailJumpIndirect(x3);
 
     B29:
         UnresolvedCall();
@@ -577,13 +578,13 @@ class ScreenLayerCustomProfileCardEditor
         FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo(/* … */);
         // cmp w20, #3
         if (ArmCondition.NE) goto B10;
-        UnresolvedCall();
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B11;
         // cmp w11, w10
         if (ArmCondition.LO) goto B11;
         // cmp x9, x8
         if (ArmCondition.NE) goto B11;
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         CustomProfile.CustomProfileSelectMemberSubWindow.SetupFilterSortData(/* … */);
 
     B10:
@@ -656,6 +657,81 @@ class ScreenLayerCustomProfileCardEditor
         UnresolvedCall();
     }
 
+    private UniTask DisposeCardViewAnimations()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if (x8 == 0) goto B20;
+        UnresolvedCall();
+        if (x28 == 0) goto B20;
+        if (x0 == 0) goto B21;
+
+    B9:
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        if (x8 == 0) goto B20;
+        // cmp x21, x8
+        if (ArmCondition.GE) goto B25;
+        if (x28 == 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        if (x0 == 0) goto B20;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B20;
+        CallIndirect(x9);
+        // cmp x21, x8
+        if (ArmCondition.HS) goto B28;
+        UnresolvedCall();
+        if (x28 != 0) goto B9;
+
+    B20:
+        UnresolvedCall();
+
+    B21:
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        if (x8 == 0) goto B20;
+        // cmp w8, #1
+        if (ArmCondition.GE) goto B29;
+
+    B25:
+        if (w8 != 0) goto B27;
+        UnresolvedCall();
+
+    B27:
+        Cysharp.Threading.Tasks.UniTask.WhenAll(/* … */);
+        return Result();
+
+    B28:
+        UnresolvedCall();
+
+    B29:
+        if (x19 == 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
+        UnresolvedCall();
+
+    B32:
+        if (x0 == 0) goto B20;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B20;
+        CallIndirect(x9);
+        UnresolvedCall();
+    }
+
     private ProfileContentViewBase DuplicateContent(IContentAccesable source)
     {
         // Generated implementations: 2, 96 bytes total.
@@ -712,9 +788,9 @@ class ScreenLayerCustomProfileCardEditor
         // cmp w8, #0xb
         if (ArmCondition.LE) goto B87;
         // cmp w8, #0xc
-        if (ArmCondition.EQ) goto B155;
+        if (ArmCondition.EQ) goto B158;
         // cmp w8, #0xd
-        if (ArmCondition.EQ) goto B156;
+        if (ArmCondition.EQ) goto B159;
         // cmp w8, #0xe
         if (ArmCondition.NE) goto B46;
         // cmp w11, w10
@@ -828,9 +904,9 @@ class ScreenLayerCustomProfileCardEditor
     B119:
         goto B147;
 
-    B155:
+    B158:
         UnresolvedCall();
-        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<>c__DisplayClass97_0>(/* … */);
+        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<>c__DisplayClass98_0>(/* … */);
         if (x20 == 0) goto B77;
         // cmp w11, w9
         if (ArmCondition.HS) goto B130;
@@ -858,9 +934,9 @@ class ScreenLayerCustomProfileCardEditor
         CallConstructor<CustomProfile.GenerateCollectionData>(/* … */);
         goto B149;
 
-    B156:
+    B159:
         UnresolvedCall();
-        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<>c__DisplayClass97_1>(/* … */);
+        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<>c__DisplayClass98_1>(/* … */);
         if (x20 == 0) goto B77;
         // cmp w11, w9
         if (ArmCondition.HS) goto B138;
@@ -1079,7 +1155,9 @@ class ScreenLayerCustomProfileCardEditor
         CallConstructor<CustomProfile.DuplicateCommand>(/* … */);
         if (x0 == 0) goto B38;
         CustomProfile.EditCommandController.Execute(/* … */);
-        TailCall(Sekai.CustomProfile.ScreenLayerCustomProfileCardEditor.UpdateUndoRedoStatus);
+        CustomProfile.ScreenLayerCustomProfileCardEditor.UpdateUndoRedoStatus(/* … */);
+        _ = UnityEngine.MonoBehaviour.destroyCancellationToken;
+        TailJumpIndirect(x3);
 
     B24:
         UnresolvedCall();
@@ -1426,12 +1504,12 @@ class ScreenLayerCustomProfileCardEditor
     private IEnumerator IntervalProcessCoroutine(Action action, Func<bool> continueCondition, float intervalTimeSec, float decreaseLoopPerSec)
     {
         // Generated implementations: 6, 484 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<IntervalProcessCoroutine>d__138>(/* … */);
+        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<IntervalProcessCoroutine>d__141>(/* … */);
         if (x22 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
@@ -1627,12 +1705,12 @@ class ScreenLayerCustomProfileCardEditor
 
     B180:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B228;
+        if ((w8 & (1UL << 0)) != 0) goto B237;
         UnresolvedCall();
 
-    B228:
+    B237:
         UnresolvedCall();
-        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<OnBootCoroutine>d__128>(/* … */);
+        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<OnBootCoroutine>d__131>(/* … */);
         if (x20 == 0) goto B154;
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
@@ -1642,9 +1720,9 @@ class ScreenLayerCustomProfileCardEditor
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B230:
+    B238:
         UnresolvedCall();
-        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<>c__DisplayClass120_0>(/* … */);
+        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<>c__DisplayClass121_0>(/* … */);
         if (x8 == 0) goto B154;
         if (w8 != 0) goto B182;
         UnresolvedCall();
@@ -1656,13 +1734,13 @@ class ScreenLayerCustomProfileCardEditor
         // cmp w20, #3
         if (ArmCondition.GT) goto B190;
         // cmp w20, #1
-        if (ArmCondition.EQ) goto B233;
+        if (ArmCondition.EQ) goto B241;
         // cmp w20, #2
-        if (ArmCondition.EQ) goto B235;
+        if (ArmCondition.EQ) goto B243;
         // cmp w20, #3
         if (ArmCondition.NE) goto B209;
         UnresolvedCall();
-        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<>c__DisplayClass120_3>(/* … */);
+        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<>c__DisplayClass121_3>(/* … */);
         if (x23 == 0) goto B154;
         UnresolvedCall();
         if (x8 == 0) goto B154;
@@ -1684,13 +1762,13 @@ class ScreenLayerCustomProfileCardEditor
 
     B190:
         // cmp w20, #4
-        if (ArmCondition.EQ) goto B234;
+        if (ArmCondition.EQ) goto B242;
         // cmp w20, #5
-        if (ArmCondition.EQ) goto B236;
+        if (ArmCondition.EQ) goto B244;
         // cmp w20, #6
         if (ArmCondition.NE) goto B209;
         UnresolvedCall();
-        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<>c__DisplayClass120_6>(/* … */);
+        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<>c__DisplayClass121_6>(/* … */);
         if (x23 == 0) goto B154;
         UnresolvedCall();
         if (x8 == 0) goto B154;
@@ -1710,9 +1788,9 @@ class ScreenLayerCustomProfileCardEditor
         if (x8 != 0) goto B68;
         goto B154;
 
-    B233:
+    B241:
         UnresolvedCall();
-        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<>c__DisplayClass120_1>(/* … */);
+        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<>c__DisplayClass121_1>(/* … */);
         if (x23 == 0) goto B154;
         UnresolvedCall();
         if (x8 == 0) goto B154;
@@ -1732,9 +1810,9 @@ class ScreenLayerCustomProfileCardEditor
         if (x8 != 0) goto B79;
         goto B154;
 
-    B234:
+    B242:
         UnresolvedCall();
-        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<>c__DisplayClass120_4>(/* … */);
+        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<>c__DisplayClass121_4>(/* … */);
         if (x23 == 0) goto B154;
         UnresolvedCall();
         if (x8 == 0) goto B154;
@@ -1754,9 +1832,9 @@ class ScreenLayerCustomProfileCardEditor
         if (x8 != 0) goto B90;
         goto B154;
 
-    B235:
+    B243:
         UnresolvedCall();
-        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<>c__DisplayClass120_2>(/* … */);
+        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<>c__DisplayClass121_2>(/* … */);
         if (x23 == 0) goto B154;
         UnresolvedCall();
         if (x8 == 0) goto B154;
@@ -1776,9 +1854,9 @@ class ScreenLayerCustomProfileCardEditor
         if (x8 != 0) goto B101;
         goto B154;
 
-    B236:
+    B244:
         UnresolvedCall();
-        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<>c__DisplayClass120_5>(/* … */);
+        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<>c__DisplayClass121_5>(/* … */);
         if (x23 == 0) goto B154;
         UnresolvedCall();
         if (x8 == 0) goto B154;
@@ -1802,7 +1880,7 @@ class ScreenLayerCustomProfileCardEditor
         if (x0 == 0) goto B154;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         // cmp w20, #0xb
-        if (ArmCondition.NE) goto B230;
+        if (ArmCondition.NE) goto B238;
         if (w8 != 0) goto B211;
         UnresolvedCall();
 
@@ -1912,12 +1990,12 @@ class ScreenLayerCustomProfileCardEditor
     private IEnumerator OnBootCoroutine()
     {
         // Generated implementations: 6, 1336 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<OnBootCoroutine>d__128>(/* … */);
+        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<OnBootCoroutine>d__131>(/* … */);
         if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
@@ -1964,16 +2042,16 @@ class ScreenLayerCustomProfileCardEditor
     private void OnCheckBackScreen(bool isWaitAnimation)
     {
         // Generated implementations: 1, 288 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
-        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<>c__DisplayClass133_0>(/* … */);
+        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<>c__DisplayClass136_0>(/* … */);
         if (x19 == 0) goto B13;
         UnresolvedCall();
         CustomProfile.ScreenLayerCustomProfileCardEditor.BuildCardData(/* … */);
@@ -2035,7 +2113,7 @@ class ScreenLayerCustomProfileCardEditor
     private void OnCheckSaveImagePermission()
     {
         // Generated implementations: 2, 76 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2046,9 +2124,9 @@ class ScreenLayerCustomProfileCardEditor
         UnresolvedCall();
         UnresolvedCall();
 
-    B31:
+    B33:
         UnresolvedCall();
-        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<>c__DisplayClass145_0>(/* … */);
+        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<>c__DisplayClass148_0>(/* … */);
         if (x20 == 0) goto B30;
         UnresolvedCall();
         ScreenShotUtility.CheckPermission(/* … */);
@@ -2370,6 +2448,7 @@ class ScreenLayerCustomProfileCardEditor
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B49:
         if (x8 == 0) goto B44;
@@ -2393,6 +2472,11 @@ class ScreenLayerCustomProfileCardEditor
         UnresolvedCall();
         CallConstructor<CustomProfile.CustomProfileSelectMemberSubWindow.FilterSortData>(/* … */);
         UnresolvedCall();
+        if (w8 != 0) goto B69;
+        UnresolvedCall();
+
+    B69:
+        TimeUtility.GetCurrentTimestamp(/* … */);
         if (x8 == 0) goto B44;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
@@ -2496,10 +2580,33 @@ class ScreenLayerCustomProfileCardEditor
         UnresolvedCall();
         if (x0 == 0) goto B44;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo(/* … */);
-        return;
+        if (x23 == 0) goto B44;
+
+    B72:
+        if ((w8 & (1UL << 0)) != 0) goto B74;
+        UnresolvedCall();
+
+    B74:
+        if (x8 == 0) goto B44;
+        // cmp w20, w8
+        if (ArmCondition.GE) goto B82;
+        if (x23 == 0) goto B44;
+        if ((w8 & (1UL << 0)) != 0) goto B79;
+        UnresolvedCall();
+
+    B79:
+        if (x0 == 0) goto B44;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        _ = UnityEngine.MonoBehaviour.destroyCancellationToken;
+        if (x23 == 0) goto B44;
+        CallIndirect(x9);
+        if (x23 != 0) goto B72;
 
     B44:
         UnresolvedCall();
+
+    B82:
+        return;
 
     B45:
         UnresolvedCall();
@@ -2617,7 +2724,7 @@ class ScreenLayerCustomProfileCardEditor
     private void OnPostScreenShotProcess(Texture2D texture)
     {
         // Generated implementations: 3, 704 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2625,9 +2732,9 @@ class ScreenLayerCustomProfileCardEditor
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<>c__DisplayClass116_0>(/* … */);
+        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<>c__DisplayClass117_0>(/* … */);
         if (x19 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
@@ -2940,78 +3047,55 @@ class ScreenLayerCustomProfileCardEditor
 
     public override void OnWillExit()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
+        UnresolvedCall();
+
+    B32:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        return;
+    }
+
+    private UniTask OnWillExitAsync()
+    {
+        // Async MoveNext: 2560 bytes, 198 blocks, 72 conditional branches.
+        // Async call: CP.LogUtility.LogError x2
+        // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAny x1
+        // Async call: Sekai.CustomProfile.CustomProfileMenu.ReleaseAllButtonEvents x1
+        // Async call: Sekai.CustomProfile.CustomProfileUtility.get_SnapToggleState x1
+        // Async call: Sekai.CustomProfile.CustomProfileUtility.set_SnapToggleState x1
+        // Async call: Sekai.CustomProfile.ScreenLayerCustomProfileCardEditor.DisposeCardViewAnimations x1
+        // Async call: Sekai.CustomProfile.ScreenLayerCustomProfileCardEditor.RemoveScreenEditParameterIfActive x1
+        // Async call: Sekai.ScreenLayer.ScreenWillExitDone x1
+        // Async call: System.String.Format x1
+        // Async call: System.TimeSpan.FromSeconds x1
+        // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x1
+        // Async call: UnityEngine.Events.UnityEventBase.RemoveAllListeners x5
+        // Generated implementations: 2, 2572 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
 
     B2:
-        _ = CustomProfile.CustomProfileUtility.SnapToggleState;
-        if (x8 != 0) goto B6;
-        goto B28;
-
-    B4:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B5:
         UnresolvedCall();
-        _ = CustomProfile.CustomProfileUtility.SnapToggleState;
-        if (x8 == 0) goto B28;
-
-    B6:
-        // cmp w0, w20
-        if (ArmCondition.EQ) goto B10;
-        if (w8 != 0) goto B9;
         UnresolvedCall();
-
-    B9:
-        CustomProfile.CustomProfileUtility.set_SnapToggleState(/* … */);
-
-    B10:
-        if (x0 == 0) goto B28;
-        UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
-        CustomProfile.ScreenLayerCustomProfileCardEditor.RemoveScreenEditParameterIfActive(/* … */);
-        if (x0 == 0) goto B28;
         UnresolvedCall();
-        if (x0 == 0) goto B28;
-        UnresolvedCall();
-        if (x8 == 0) goto B28;
-        if (x0 == 0) goto B28;
-        UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
-        if (x8 == 0) goto B28;
-        if (x0 == 0) goto B28;
-        UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
-        if (x8 == 0) goto B28;
-        if (x0 == 0) goto B28;
-        UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
-        if (x8 == 0) goto B28;
-        if (x0 == 0) goto B28;
-        UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
-        if (x8 == 0) goto B28;
-        if (x0 == 0) goto B28;
-        UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
-        if (x0 == 0) goto B28;
-        CustomProfile.CustomProfileMenu.ReleaseAllButtonEvents(/* … */);
-        if (x0 == 0) goto B28;
-        UnresolvedCall();
-        if (x0 == 0) goto B28;
-        UnresolvedCall();
-        if (x0 == 0) goto B28;
-        UnresolvedCall();
-        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
-
-    B28:
-        UnresolvedCall();
+        return Result();
     }
 
     private IEnumerator OverwriteBackCallBackCoroutine(bool isWaitAnimation)
     {
         // Generated implementations: 7, 668 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<OverwriteBackCallBackCoroutine>d__140>(/* … */);
+        CallConstructor<CustomProfile.ScreenLayerCustomProfileCardEditor.<OverwriteBackCallBackCoroutine>d__143>(/* … */);
         if (x21 == 0) goto B5;
         UnresolvedCall();
         return Result();

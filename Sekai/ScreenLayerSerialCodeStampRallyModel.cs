@@ -160,12 +160,12 @@ class ScreenLayerSerialCodeStampRallyModel
 
     public UniTask ExecuteReceiveAPI()
     {
-        // Async MoveNext: 1060 bytes, 57 blocks, 18 conditional branches.
+        // Async MoveNext: 1072 bytes, 59 blocks, 20 conditional branches.
         // Async call: Sekai.MasterSerialCodeCampaignModel.get_Id x1
-        // Async call: Sekai.ScreenLayerSerialCodeStampRallyModel.get_CancellationToken x1
         // Async call: Sekai.Service.SerialCodeCampaignService..ctor x1
         // Async call: Sekai.Service.SerialCodeCampaignService.ExecuteReceiveAPI x1
-        // Generated implementations: 2, 1072 bytes total.
+        // Async call: System.Threading.CancellationTokenSource.get_Token x1
+        // Generated implementations: 2, 1084 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

@@ -110,11 +110,11 @@ class SupportDeckEditView
         if (ArmCondition.GE) goto B14;
         // cmp w10, w11
         if (ArmCondition.HS) goto B27;
-        if (x10 == 0) goto B14;
-        if (x9 == 0) goto B25;
-        // cmp w11, w20
-        if (ArmCondition.LS) goto B27;
+        if (x9 == 0) goto B14;
         if (x19 == 0) goto B25;
+        if (x10 == 0) goto B25;
+        // cmp w11, w12
+        if (ArmCondition.HS) goto B27;
         TailCall(Sekai.SupportDeckEditCardCell.Setup);
 
     B14:

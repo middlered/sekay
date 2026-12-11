@@ -217,7 +217,7 @@ class TicketExchangeCell
 
     private void SetupThumbnail(UserResource resource, string thumbnailAssetBundleName)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B28;
         if (w8 == 0) goto B6;
 
     B2:
@@ -232,7 +232,8 @@ class TicketExchangeCell
         Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
         goto B18;
 
-    B5:
+    B28:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         if (w8 != 0) goto B2;
@@ -279,6 +280,14 @@ class TicketExchangeCell
         UnresolvedCall();
         if (x0 == 0) goto B24;
         UIPartsThumbnail.Stretch(/* … */);
+        if (x0 == 0) goto B33;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B33;
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B33;
+        UIPartsCardThumbnail.SetMemorialEffect(/* … */);
+
+    B33:
         if (x20 == 0) goto B24;
         _ = UserResource.ResourceType;
         // cmp w0, #9

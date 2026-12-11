@@ -158,12 +158,12 @@ class LightColorTrack
         if (ArmCondition.HS) goto B54;
 
     B53:
-        goto B86;
+        goto B87;
 
     B54:
         // cmp x9, x8
 
-    B86:
+    B87:
         UnresolvedCall();
         Core.Streaming.LightColorMixer.SetUp(/* … */);
         UnityEngine.Playables.ScriptPlayable<object>.op_Implicit(/* … */);

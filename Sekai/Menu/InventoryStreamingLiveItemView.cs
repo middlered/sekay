@@ -5,7 +5,14 @@ class InventoryStreamingLiveItemView
 {
     public InventoryStreamingLiveItemView()
     {
-        TailCall(Sekai.Menu.InventoryBaseView..ctor);
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        UnresolvedCall();
+        CallConstructor<Service.MaterialExchangeDataService>(/* … */);
+        UnresolvedCall();
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     private void CreateData()
@@ -205,7 +212,11 @@ class InventoryStreamingLiveItemView
         if (ArmCondition.LO) goto B10;
         // cmp x8, x1
         if (ArmCondition.NE) goto B10;
-        Menu.InventoryImportantItemCell.Setup(/* … */);
+        Menu.InventoryCell.Setup(/* … */);
+        if (x21 == 0) goto B9;
+        if (x0 == 0) goto B9;
+        // cmp w8, #0x1e
+        UI.CustomImage.SetActive(/* … */);
         return;
 
     B9:
@@ -226,7 +237,7 @@ class InventoryStreamingLiveItemView
         if (ArmCondition.LO) goto B6;
         // cmp x8, x1
         if (ArmCondition.NE) goto B6;
-        TailCall(Sekai.Menu.InventoryCell.Initialize);
+        return;
 
     B6:
         UnresolvedCall();
@@ -256,7 +267,12 @@ class InventoryStreamingLiveItemView
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
         UI.ListView.CreateViewItem(/* … */);
-        TailCall(Sekai.Menu.InventoryBaseView.ResetListViewContentPosition);
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        if (x19 == 0) goto B10;
+        TailCall(Sekai.UI.ListView.SetContentPosition);
 
     B10:
         UnresolvedCall();

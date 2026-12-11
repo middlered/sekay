@@ -94,6 +94,8 @@ class ApprovalPendingFriendListItem
         if (x1 == 0) goto B8;
         if (x0 == 0) goto B80;
         CallIndirect(x9);
+        if (x0 == 0) goto B80;
+        UIPartsCardThumbnail.SetMemorialEffect(/* … */);
 
     B8:
         if (x8 != 0) goto B11;

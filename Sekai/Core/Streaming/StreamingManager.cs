@@ -360,7 +360,7 @@ class StreamingManager
         if (x0 == 0) goto B77;
         UnityEngine.GameObject.GetComponentInChildren<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if ((w26 & (1UL << 0)) != 0) goto B6;
+        if ((w27 & (1UL << 0)) != 0) goto B6;
         UnityEngine.GameObject.GetComponentInChildren<__Il2CppFullySharedGenericType>(/* … */);
         Core.Streaming.StreamingManager.SetupAssetbundleArchive(/* … */);
 
@@ -407,17 +407,10 @@ class StreamingManager
         UnresolvedCall();
         if (x0 == 0) goto B77;
         Streaming.ReceiveStatusAccepter.Setup(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x8 == 0) goto B77;
         if (x24 == 0) goto B77;
         UnresolvedCall();
-        UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x24 == 0) goto B77;
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x24 == 0) goto B77;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -425,7 +418,15 @@ class StreamingManager
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x24 == 0) goto B77;
+        if (x25 == 0) goto B77;
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x25 == 0) goto B77;
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x25 == 0) goto B77;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);

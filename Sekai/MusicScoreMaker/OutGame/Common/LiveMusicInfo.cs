@@ -51,7 +51,7 @@ class LiveMusicInfo
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;
-        AssetBundleManager.CheckNeedsDownload(/* … */);
+        AssetBundleManager.CheckNeedsDownloadWithDependencies(/* … */);
         return;
 
     B12:

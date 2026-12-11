@@ -345,7 +345,7 @@ class ScenarioBackgroundMovie
 
     public UniTask<bool> Release()
     {
-        // Async MoveNext: 1896 bytes, 98 blocks, 28 conditional branches.
+        // Async MoveNext: 1900 bytes, 98 blocks, 28 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
@@ -355,7 +355,7 @@ class ScenarioBackgroundMovie
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>..ctor x1
         // Async call: System.String.Format x1
         // Async call: UnityEngine.Object.op_Equality x2
-        // Generated implementations: 3, 1996 bytes total.
+        // Generated implementations: 3, 2000 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -376,13 +376,13 @@ class ScenarioBackgroundMovie
 
     private UniTask ReleaseWithFallbackAsync()
     {
-        // Async MoveNext: 1608 bytes, 95 blocks, 36 conditional branches.
+        // Async MoveNext: 1612 bytes, 95 blocks, 36 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Movie.MovieManager.ForceFree x1
         // Async call: Sekai.Movie.MovieManager.IsMoviePreloaded x1
         // Async call: Sekai.ScenarioBackgroundMovie.Release x1
-        // Generated implementations: 2, 1620 bytes total.
+        // Generated implementations: 2, 1624 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

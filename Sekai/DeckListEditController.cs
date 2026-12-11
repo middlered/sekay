@@ -486,9 +486,7 @@ class DeckListEditController
 
     B5:
         if (x0 == 0) goto B10;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B10;
-        TailCall(UnityEngine.GameObject.SetActive);
+        TailCall(Sekai.SupportDeckEditView.Hide);
 
     B8:
         UnresolvedCall();
@@ -520,9 +518,7 @@ class DeckListEditController
 
     B5:
         if (x0 == 0) goto B10;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B10;
-        TailCall(UnityEngine.GameObject.SetActive);
+        TailCall(Sekai.SupportDeckEditView.Hide);
 
     B8:
         UnresolvedCall();
@@ -730,29 +726,19 @@ class DeckListEditController
 
     public void MoveNextSupportDeck()
     {
-        if (x19 == 0) goto B5;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
+        if (x0 == 0) goto B7;
+        TailCall(Sekai.SupportDeckEditView.MoveNextDeck);
 
-    B3:
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.UI.UIPartsFlexibleTabGroup<object>.MoveNextTab);
-
-    B5:
+    B7:
         UnresolvedCall();
     }
 
     public void MovePrevSupportDeck()
     {
-        if (x19 == 0) goto B5;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
+        if (x0 == 0) goto B7;
+        TailCall(Sekai.SupportDeckEditView.MovePrevDeck);
 
-    B3:
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.UI.UIPartsFlexibleTabGroup<object>.MovePrevTab);
-
-    B5:
+    B7:
         UnresolvedCall();
     }
 
@@ -1345,15 +1331,15 @@ class DeckListEditController
         if (x8 == 0) goto B35;
         // cmp w9, #5
         if (ArmCondition.EQ) goto B38;
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B18:
+    B47:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<SupportDeckData.<>c__DisplayClass27_0>(/* … */);
         if (x25 == 0) goto B35;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -1973,24 +1959,13 @@ class DeckListEditController
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x19 == 0) goto B14;
-        UnresolvedCall();
-        SupportDeckEditView.SetupView(/* … */);
-        SupportDeckEditView.SetupListSize(/* … */);
-        SupportDeckEditView.SetActiveArrowButtons(/* … */);
-        TailCall(Sekai.SupportDeckEditView.SetCallback);
+        CallConstructor<SupportDeckEditView.ViewData>(/* … */);
+        if (x0 == 0) goto B14;
+        TailCall(Sekai.SupportDeckEditView.Initialize);
 
     B11:
         if (x0 == 0) goto B14;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B14;
-        TailCall(UnityEngine.GameObject.SetActive);
+        TailCall(Sekai.SupportDeckEditView.Hide);
 
     B14:
         UnresolvedCall();
@@ -2032,9 +2007,7 @@ class DeckListEditController
 
     B13:
         if (x0 == 0) goto B22;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B22;
-        TailCall(UnityEngine.GameObject.SetActive);
+        TailCall(Sekai.SupportDeckEditView.Hide);
 
     B16:
         UnresolvedCall();
@@ -2043,9 +2016,7 @@ class DeckListEditController
 
     B17:
         if (x0 == 0) goto B22;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B22;
-        UnityEngine.GameObject.SetActive(/* … */);
+        SupportDeckEditView.Show(/* … */);
         if (x0 == 0) goto B22;
         TailCall(Sekai.SupportDeckEditView.ResetListAnchorAll);
 
@@ -2221,16 +2192,14 @@ class DeckListEditController
 
     B6:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B8;
+        if ((w0 & (1UL << 0)) == 0) goto B9;
 
     B7:
         return;
 
-    B8:
-        if (x20 == 0) goto B11;
+    B9:
         if (x0 == 0) goto B11;
-        UnresolvedCall();
-        TailCall(Sekai.SupportDeckEditView.SetupSupportDeckView);
+        TailCall(Sekai.SupportDeckEditView.UpdateView);
 
     B11:
         UnresolvedCall();

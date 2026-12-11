@@ -164,7 +164,18 @@ class MultiplayControllerBase
 
     B16:
         if ((w20 & (1UL << 0)) == 0) goto B22;
-        SuperVirtualLive.ConnectionStorageCache.Delete(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B51;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B51:
+        if (w8 != 0) goto B53;
+        UnresolvedCall();
+
+    B53:
+        TemporaryCacheDataUtility.Delete<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
 
     B22:
         if (x0 == 0) goto B24;
@@ -260,9 +271,8 @@ class MultiplayControllerBase
 
     public UniTask ExitRoom()
     {
-        // Async MoveNext: 992 bytes, 61 blocks, 25 conditional branches.
-        // Async call: Sekai.SuperVirtualLive.MultiplayControllerBase.LeaveRoomAsync x1
-        // Generated implementations: 2, 1004 bytes total.
+        // Async MoveNext: 1100 bytes, 63 blocks, 26 conditional branches.
+        // Generated implementations: 2, 1112 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -545,19 +555,15 @@ class MultiplayControllerBase
 
     protected IEnumerator Rejoin()
     {
-        // Generated implementations: 7, 1280 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        // Generated implementations: 7, 1264 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B11:
+    B14:
         UnresolvedCall();
-        CallConstructor<SuperVirtualLive.MultiplayControllerBase.<Rejoin>d__52>(/* … */);
-        if (x20 == 0) goto B13;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B13:
-        UnresolvedCall();
     }
 
     protected void SaveConnectData()
@@ -575,16 +581,20 @@ class MultiplayControllerBase
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B123;
-        _ = CP.Realtime.MultiplayCore<object>.InRoom;
-        if ((w0 & (1UL << 0)) == 0) goto B122;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B37;
+        _ = CP.Realtime.MultiplayCore<object>.InRoom;
+        if ((w0 & (1UL << 0)) == 0) goto B137;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B38;
         UnresolvedCall();
-        CallConstructor<SuperVirtualLive.ConnectionStorageCache>(/* … */);
-        if (x8 == 0) goto B38;
+        if ((w8 & (1UL << 0)) != 0) goto B128;
+        UnresolvedCall();
+
+    B128:
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         if (x8 == 0) goto B39;
-        if (x20 == 0) goto B40;
+        if (x8 == 0) goto B40;
         UnresolvedCall();
         if (x8 == 0) goto B41;
         if (x0 == 0) goto B42;
@@ -609,28 +619,39 @@ class MultiplayControllerBase
         if (x8 == 0) goto B52;
         if (x0 == 0) goto B53;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
-        if (x21 == 0) goto B120;
+        if (x23 == 0) goto B133;
         if (x8 == 0) goto B54;
         // cmp w8, #4
-        if (ArmCondition.NE) goto B120;
-        if (w8 != 0) goto B119;
+        if (ArmCondition.NE) goto B133;
+        if (w8 != 0) goto B130;
         UnresolvedCall();
 
-    B119:
+    B130:
         StreamingLive.Utility.StreamingLiveUtility.HasLiveTicket(/* … */);
-        goto B121;
+        if ((w8 & (1UL << 0)) == 0) goto B134;
 
-    B120:
+    B131:
+        if (w8 != 0) goto B136;
+        goto B135;
 
-    B121:
-        SuperVirtualLive.ConnectionStorageCache.SaveToStorage(/* … */);
+    B133:
+        if ((w8 & (1UL << 0)) != 0) goto B131;
 
-    B122:
-        return;
-
-    B123:
+    B134:
         UnresolvedCall();
-        goto B89;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B136;
+
+    B135:
+        UnresolvedCall();
+
+    B136:
+        TemporaryCacheDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+
+    B137:
+        return;
 
     B37:
         UnresolvedCall();
@@ -741,10 +762,10 @@ class MultiplayControllerBase
         if (w0 == 0) goto B88;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B124;
+        if (w8 != 0) goto B138;
         UnresolvedCall();
 
-    B124:
+    B138:
         CP.LogUtility.LogException(/* … */);
         return;
 
@@ -983,13 +1004,12 @@ class MultiplayControllerBase
         LiveTransitioner.Destroy(/* … */);
 
     B22:
-        if ((w8 & (1UL << 0)) != 0) goto B39;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
 
-    B39:
+    B41:
         UnresolvedCall();
-        CallConstructor<SuperVirtualLive.MultiplayControllerBase.<Rejoin>d__52>(/* … */);
-        if (x21 == 0) goto B25;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);

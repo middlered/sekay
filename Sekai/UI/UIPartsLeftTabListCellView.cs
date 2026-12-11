@@ -96,7 +96,7 @@ class UIPartsLeftTabListCellView
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B25;
         _ = UnityEngine.GameObject.activeSelf;
-        if ((w0 & (1UL << 0)) != 0) goto B39;
+        if ((w0 & (1UL << 0)) != 0) goto B42;
         if (x0 == 0) goto B25;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B25;
@@ -104,9 +104,24 @@ class UIPartsLeftTabListCellView
         if (x0 == 0) goto B25;
         UI.UIPartsCommonBalloon.Initialize(/* … */);
 
-    B39:
+    B42:
+        if (x20 == 0) goto B25;
         if (x0 == 0) goto B25;
-        TailCall(Sekai.UI.UIPartsCommonBalloon.Setup);
+        UI.CustomTextMesh.SetText(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B46;
+        CallIndirect(x9);
+
+    B46:
+        UI.UIPartsCommonBalloon.SetCanvas(/* … */);
+        if (x0 == 0) goto B25;
+        UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
+        if (x0 == 0) goto B49;
+        DG.Tweening.TweenExtensions.Kill(/* … */);
+
+    B49:
+        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
+        TailCall(Unresolved);
 
     B22:
         if (x0 == 0) goto B25;

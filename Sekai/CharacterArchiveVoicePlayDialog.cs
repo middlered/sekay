@@ -10,12 +10,8 @@ class CharacterArchiveVoicePlayDialog
 
     protected override void CloseProcess()
     {
-        if (x0 == 0) goto B11;
-        System.Threading.CancellationTokenSource.Cancel(/* … */);
-        if (x0 == 0) goto B3;
-        System.Threading.CancellationTokenSource.Cancel(/* … */);
-
-    B3:
+        Extensions.CancellationTokenSourceExtensions.SafeCancel(/* … */);
+        Extensions.CancellationTokenSourceExtensions.SafeCancel(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -104,12 +100,13 @@ class CharacterArchiveVoicePlayDialog
 
     private UniTask InitializeAsset(IReadOnlyList<string> assetBundleNames, Action onFailed)
     {
-        // Async MoveNext: 3180 bytes, 218 blocks, 87 conditional branches.
+        // Async MoveNext: 3140 bytes, 219 blocks, 87 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.AssetManager.DownloadAssetBundle x1
         // Async call: Sekai.CharacterArchive.Voice.CharacterArchiveVoicePlayDialogViewData.get_IsPair x1
         // Async call: Sekai.CharacterArchive.Voice.VoiceAssetInfo.get_ShouldDownloadAssetBundle x2
+        // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.SoundManager.IsLoadedSoundBundle x2
         // Async call: Sekai.SoundManager.LoadSoundBundle x2
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
@@ -117,9 +114,8 @@ class CharacterArchiveVoicePlayDialog
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
-        // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 5, 3336 bytes total.
+        // Generated implementations: 5, 3296 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -275,16 +271,15 @@ class CharacterArchiveVoicePlayDialog
 
     private void OnFailedInitializeAsset()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x0 == 0) goto B7;
-        System.Threading.CancellationTokenSource.Cancel(/* … */);
+    B9:
+        Extensions.CancellationTokenSourceExtensions.SafeCancel(/* … */);
         CallIndirect(x9);
         if (w8 != 0) goto B5;
         UnresolvedCall();
@@ -610,12 +605,12 @@ class CharacterArchiveVoicePlayDialog
 
     private UniTask WaitInitialize(UniTask voicePlayTask)
     {
-        // Async MoveNext: 1804 bytes, 109 blocks, 46 conditional branches.
+        // Async MoveNext: 1764 bytes, 110 blocks, 46 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
+        // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 3, 2012 bytes total.
+        // Generated implementations: 3, 1972 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

@@ -17,15 +17,21 @@ class TutorialWaitLowerState
 
     protected override void OnEnter()
     {
-        if (w20 == 0) goto B5;
-        if (x21 == 0) goto B6;
-        _ = Mysekai.NPCAvatarPresenter.CurrentStateType;
+        if (w1 == 0) goto B15;
+        if (x8 == 0) goto B6;
+        if (x9 == 0) goto B12;
+        if (x9 == 0) goto B12;
+        goto B13;
+
+    B12:
+
+    B13:
         Mysekai.NPCAvatarAITalkDataFactory.CreateTutorialWaitingTalkData(/* … */);
         if (x8 == 0) goto B6;
         if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.NPCAvatarAIModel.ForceSetAITalkData);
 
-    B5:
+    B15:
         return;
 
     B6:

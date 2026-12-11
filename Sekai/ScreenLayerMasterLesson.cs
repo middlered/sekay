@@ -1234,7 +1234,7 @@ class ScreenLayerMasterLesson
         if (x20 == 0) goto B12;
         CallIndirect(x9);
         if (x0 == 0) goto B12;
-        UIPartsCardSmallStill.UpdateMasterLevel(/* … */);
+        CardThumbnailArea.UpdateMasterLevel(/* … */);
         if (w8 != 0) goto B9;
         UnresolvedCall();
 

@@ -28,8 +28,10 @@ class BookMarkListItem
         if (x22 == 0) goto B26;
         UnresolvedCall();
         if (w20 == 0) goto B14;
+        // cmp w20, #6
+        if (ArmCondition.EQ) goto B29;
         // cmp w20, #4
-        if (ArmCondition.NE) goto B19;
+        if (ArmCondition.NE) goto B35;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B26;
         if (x0 == 0) goto B26;
@@ -46,8 +48,19 @@ class BookMarkListItem
         if (w0 == 0) goto B21;
         if (x21 == 0) goto B26;
         WorldBloomChapterUtility.GetChapterEpisodeTitle(/* … */);
-        if (x0 != 0) goto B25;
-        goto B26;
+        goto B37;
+
+    B29:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B26;
+        if (x0 == 0) goto B26;
+        MasterDataManager.GetMasterPairStoryEpisode(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x20 == 0) goto B26;
+        if (x0 == 0) goto B26;
+        MasterDataManager.GetMasterGameCharacterUnitGroup(/* … */);
+        WorldBloomPairUtility.GetPairName(/* … */);
+        goto B37;
 
     B14:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -55,12 +68,10 @@ class BookMarkListItem
         if (x0 == 0) goto B26;
         MasterDataManager.GetMasterUnitStoryEpisode(/* … */);
         if (x0 == 0) goto B26;
-        if (x0 != 0) goto B25;
-        goto B26;
+        goto B38;
 
-    B19:
-        if (x0 != 0) goto B25;
-        goto B26;
+    B35:
+        goto B38;
 
     B21:
         if (w8 != 0) goto B23;
@@ -71,9 +82,11 @@ class BookMarkListItem
         if (x21 == 0) goto B26;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x0 == 0) goto B26;
 
-    B25:
+    B37:
+
+    B38:
+        if (x0 == 0) goto B26;
         UI.CustomTextMesh.SetText(/* … */);
         return;
 

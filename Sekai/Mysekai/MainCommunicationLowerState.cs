@@ -129,7 +129,7 @@ class MainCommunicationLowerState
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
         UnresolvedCall();
-        CallConstructor<Mysekai.NPCLowerStateBase>(/* … */);
+        CallConstructor<Mysekai.SubCommunicationLowerState>(/* … */);
         if (x0 == 0) goto B83;
         Mysekai.NPCHFSMController.ForceTransitionToLower(/* … */);
         if (x0 == 0) goto B84;

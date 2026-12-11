@@ -819,7 +819,7 @@ class ScreenLayerGachaItemExchange
 
     private void OnClickDialogOK()
     {
-        // Async MoveNext: 3104 bytes, 211 blocks, 74 conditional branches.
+        // Async MoveNext: 3100 bytes, 211 blocks, 74 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Sekai.GachaItemExchangeConfirmDialog.get_SubstituteCostCount x1
@@ -839,7 +839,7 @@ class ScreenLayerGachaItemExchange
         // Async call: System.Action..ctor x1
         // Async call: System.String.op_Equality x1
         // Async call: UnityEngine.Object.op_Inequality x2
-        // Generated implementations: 3, 3288 bytes total.
+        // Generated implementations: 3, 3284 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1515,8 +1515,9 @@ class ScreenLayerGachaItemExchange
         UnresolvedCall();
         if (x20 == 0) goto B47;
         UI.CustomTextMesh.SetWordingText(/* … */);
+        if (x8 == 0) goto B4;
         if (x0 == 0) goto B4;
-        ScreenLayerHeader.InitializeExtension(/* … */);
+        CallIndirect(x9);
 
     B4:
         return;

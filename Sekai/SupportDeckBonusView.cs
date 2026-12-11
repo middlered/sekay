@@ -8,20 +8,97 @@ class SupportDeckBonusView
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
-    public void Setup(SupportDeckBonusView.ViewData viewData)
+    private static bool ApplyIconTexture(UITextureLoader loader, AssetManager.BundleElement element)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
 
     B2:
+        if (x0 == 0) goto B16;
+        _ = UI.UITextureLoader.RawImage;
+        if (w8 == 0) goto B6;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B7;
+
+    B5:
+        goto B15;
+
+    B6:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+
+    B7:
+        if (x20 == 0) goto B16;
+        if (x20 == 0) goto B10;
+        // cmp x9, x8
+        if (ArmCondition.EQ) goto B12;
+
+    B10:
+        if (x19 == 0) goto B16;
+        goto B14;
+
+    B12:
+        UnityEngine.Sprites.DataUtility.GetOuterUV(/* … */);
+        _ = UnityEngine.Sprite.texture;
+        if (x19 == 0) goto B16;
+        UnityEngine.UI.RawImage.set_texture(/* … */);
+
+    B14:
+        UnityEngine.UI.RawImage.set_uvRect(/* … */);
+
+    B15:
+        return Result();
+
+    B16:
+        UnresolvedCall();
+    }
+
+    public void Setup(SupportDeckBonusView.ViewData viewData)
+    {
+        // Generated implementations: 2, 16 bytes total.
+        if ((w8 & (1UL << 0)) == 0) goto B53;
+        if (x8 == 0) goto B54;
+
+    B50:
+        if (x8 == 0) goto B55;
+
+    B51:
+        if (x0 != 0) goto B56;
+        goto B32;
+
+    B53:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 != 0) goto B50;
+
+    B54:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (x8 != 0) goto B51;
+
+    B55:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B32;
+
+    B56:
+        UnresolvedCall();
+        if (x0 == 0) goto B32;
+        UnresolvedCall();
         if (x19 == 0) goto B32;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         EventUtility.GetIconTextureLoader(/* … */);

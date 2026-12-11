@@ -20,7 +20,7 @@ class BlockUserItemView
         if (x19 == 0) goto B71;
         if (x0 == 0) goto B71;
         UI.CustomTextMesh.SetText(/* … */);
-        if (w9 == 0) goto B74;
+        if (w8 == 0) goto B90;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B10;
 
@@ -31,7 +31,7 @@ class BlockUserItemView
         if (x8 != 0) goto B16;
         goto B14;
 
-    B74:
+    B90:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B6;
@@ -44,6 +44,8 @@ class BlockUserItemView
     B12:
         if (x0 == 0) goto B71;
         CallIndirect(x9);
+        if (x0 == 0) goto B71;
+        UIPartsCardThumbnail.SetMemorialEffect(/* … */);
         if (x8 != 0) goto B16;
 
     B14:

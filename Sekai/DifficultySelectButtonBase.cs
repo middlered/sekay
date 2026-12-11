@@ -126,12 +126,16 @@ class DifficultySelectButtonBase
     B15:
         UnresolvedCall();
         if (x8 == 0) goto B20;
-        if (x0 == 0) goto B26;
-        if (x8 != 0) goto B28;
-        _ = MasterMusicDifficultyModel.PlayLevel;
-        System.Int32.ToString(/* … */);
-        if (x21 != 0) goto B29;
-        goto B51;
+        if (x9 != 0) goto B16;
+        if ((w9 & (1UL << 0)) == 0) goto B67;
+
+    B16:
+        if (x0 == 0) goto B51;
+        TMPro.TMP_Text.set_enableWordWrapping(/* … */);
+        if (x8 == 0) goto B51;
+        // cmp w9, #6
+        if (x9 == 0) goto B58;
+        goto B60;
 
     B20:
         UnresolvedCall();
@@ -149,31 +153,59 @@ class DifficultySelectButtonBase
         UnresolvedCall();
 
     B24:
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B57;
         UnresolvedCall();
 
-    B25:
+    B57:
         CP.LogUtility.LogError(/* … */);
         return;
 
-    B26:
-        if ((w9 & (1UL << 0)) == 0) goto B49;
-        if (x8 == 0) goto B50;
+    B58:
+        if (x0 == 0) goto B60;
+        _ = MasterMusicDifficultyModel.PlayLevel;
+        if (x8 == 0) goto B51;
 
-    B28:
-        System.Int32.ToString(/* … */);
+    B60:
+        if (x9 == 0) goto B63;
+        if (x8 != 0) goto B68;
+        goto B51;
+
+    B63:
+        if (x8 == 0) goto B27;
+        if (x8 != 0) goto B68;
+        goto B51;
+
+    B45:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+
+    B46:
+        UnresolvedCall();
+        if (w8 != 0) goto B23;
+
+    B47:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B5;
+        goto B24;
+
+    B67:
+        TailJumpIndirect(x5);
+
+    B27:
+        if (x8 == 0) goto B51;
+
+    B68:
+        if (w9 != 0) goto B69;
+        UnresolvedCall();
+
+    B69:
+        MusicUtility.FormatPlayLevelWithPlusFontSize(/* … */);
         if (x21 == 0) goto B51;
-
-    B29:
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
         if (x8 == 0) goto B51;
-        if (w8 != 0) goto B32;
-        UnresolvedCall();
-
-    B32:
         MusicUtility.GetDifficultyString(/* … */);
         if (x21 == 0) goto B51;
         CallIndirect(x9);
@@ -189,10 +221,10 @@ class DifficultySelectButtonBase
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
-        if (w9 != 0) goto B39;
+        if (w8 != 0) goto B73;
         UnresolvedCall();
 
-    B39:
+    B73:
         ColorUtility.GetDifficultyColor(/* … */);
         if (x20 == 0) goto B51;
         CallIndirect(x9);
@@ -203,28 +235,7 @@ class DifficultySelectButtonBase
         if (x8 == 0) goto B51;
         if (x0 == 0) goto B51;
         // cmp x8, #0
-        UI.CustomTextMesh.SetActive(/* … */);
-        return;
-
-    B45:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B22;
-
-    B46:
-        UnresolvedCall();
-        if (w8 != 0) goto B23;
-
-    B47:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        goto B24;
-
-    B49:
-        TailJumpIndirect(x5);
-
-    B50:
-        System.Int32.ToString(/* … */);
-        if (x21 != 0) goto B29;
+        TailCall(Sekai.UI.CustomTextMesh.SetActive);
 
     B51:
         UnresolvedCall();

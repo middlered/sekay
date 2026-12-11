@@ -45,7 +45,7 @@ class VirtualLiveSelectView
         // Async MoveNext: 3052 bytes, 157 blocks, 56 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
-        // Async call: Sekai.AssetBundleManager.CheckNeedsDownload x1
+        // Async call: Sekai.AssetBundleManager.CheckNeedsDownloadWithDependencies x1
         // Async call: Sekai.AssetBundleNames.GetVirtualLiveBannerBundleName x3
         // Async call: Sekai.AssetManager.DownloadAssetBundle x1
         // Async call: Sekai.AssetManager.LoadAssetBundleAsync x1

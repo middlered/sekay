@@ -231,7 +231,26 @@ class PlayerFrameSinglePartsView
 
     B2:
         if (x21 == 0) goto B29;
-        PlayerFrameModel.GetAssetBundleName(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B33;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B33:
+        if (x9 == 0) goto B36;
+        if (x8 == 0) goto B37;
+
+    B35:
+        System.Int32.ToString(/* … */);
+        goto B38;
+
+    B36:
+        if (x8 != 0) goto B35;
+
+    B37:
+
+    B38:
+        UnresolvedCall();
+        System.String.Format(/* … */);
         if (x8 == 0) goto B8;
         System.String.op_Inequality(/* … */);
         if (w0 == 0) goto B7;
@@ -291,13 +310,15 @@ class PlayerFrameSinglePartsView
         if (x0 == 0) goto B29;
         CallIndirect(x9);
         if (x0 == 0) goto B29;
-        TailJumpIndirect(x2);
+        CallIndirect(x9);
+        return;
 
     B27:
         if (x0 == 0) goto B29;
         UnityEngine.UI.Image.set_type(/* … */);
         PlayerFrameSinglePartsView.GetAllImages(/* … */);
-        TailCall(Sekai.PlayerFrameUtility.ClearImages);
+        PlayerFrameUtility.ClearImages(/* … */);
+        return;
 
     B29:
         UnresolvedCall();

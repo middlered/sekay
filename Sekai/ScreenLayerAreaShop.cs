@@ -5,7 +5,7 @@ class ScreenLayerAreaShop
 {
     public ScreenLayerAreaShop()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.ScreenLayerAreaShopBase..ctor);
     }
 
     protected void CloseContent()
@@ -150,18 +150,8 @@ class ScreenLayerAreaShop
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        if (x0 == 0) goto B5;
-        _ = UnityEngine.GameObject.transform;
-        if ((w8 & (1UL << 0)) != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
-        if (x0 == 0) goto B5;
-        UnityEngine.Transform.set_position(/* … */);
+        ScreenLayerAreaShopBase.OnBoot(/* … */);
         return;
-
-    B5:
-        UnresolvedCall();
     }
 
     protected override void OnExitScene()
@@ -251,7 +241,7 @@ class ScreenLayerAreaShop
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -265,7 +255,7 @@ class ScreenLayerAreaShop
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         ScreenLayerAreaShopBase.OnInitComponent(/* … */);
         if (x8 == 0) goto B19;
         ScreenLayerAreaShop.CreateItemList(/* … */);
@@ -515,16 +505,16 @@ class ScreenLayerAreaShop
     protected void ShowContent(Action onFinish)
     {
         // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerAreaShop.<>c__DisplayClass32_0>(/* … */);
         if (x21 == 0) goto B9;
         UnresolvedCall();
         if (x0 == 0) goto B9;

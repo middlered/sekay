@@ -3,7 +3,7 @@ namespace Sekai.Dialog;
 
 class ChangeCustomRoomMusicScoreCell.ViewData
 {
-    private ViewData(bool isOfficialScore, string musicScoreId, string musicScoreName, string authorName, MusicDifficulty musicDifficulty, MusicClearStatus clearStatus, int playLevel, int playerIndex, bool isMyScore, bool showsClearStatus)
+    private ViewData(bool isOfficialScore, string musicScoreId, string musicScoreName, string authorName, MusicDifficulty musicDifficulty, MusicClearStatus clearStatus, int playLevel, int playerIndex, bool isMyScore, bool showsClearStatus, bool isPlus = false)
     {
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -22,20 +22,20 @@ class ChangeCustomRoomMusicScoreCell.ViewData
         if (x22 == 0) goto B11;
         if (x8 == 0) goto B11;
         _ = ApiData.UserCustomMusicScorePublishedResponse.ResolvedUserName;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B12:
         Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B13;
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
     B9:
         WordingManager.Get(/* … */);
 
-    B10:
+    B13:
         CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
         ApiData.UserCustomMusicScorePublishedResponse.GetClearStatus(/* … */);
         UnresolvedCall();
@@ -52,11 +52,11 @@ class ChangeCustomRoomMusicScoreCell.ViewData
 
     public static ChangeCustomRoomMusicScoreCell.ViewData CreateOfficialData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();

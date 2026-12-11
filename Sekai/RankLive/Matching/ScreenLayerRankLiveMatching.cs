@@ -37,12 +37,19 @@ class ScreenLayerRankLiveMatching
         if (ArmCondition.NE) goto B12;
         if (x0 == 0) goto B13;
         UnresolvedCall();
-        if (x0 == 0) goto B13;
+        if (x19 == 0) goto B13;
         // cmp w11, w10
         if (ArmCondition.LO) goto B13;
         // cmp x9, x8
         if (ArmCondition.NE) goto B13;
-        TailCall(Sekai.RankLive.Matching.MatchingState.get_CurrentState);
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
+        if (x0 == 0) goto B13;
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
 
     B12:
         return Result();
@@ -168,11 +175,15 @@ class ScreenLayerRankLiveMatching
         ScreenManager.AddScreen(/* … */);
         if (x8 == 0) goto B57;
         if (x19 == 0) goto B57;
-        if (x0 == 0) goto B57;
-        RankLive.Matching.StampOrganizer.Teardown(/* … */);
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B57;
-        UnityEngine.GameObject.SetActive(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B96;
+        UnresolvedCall();
+
+    B96:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         if (x0 == 0) goto B57;
         RankLive.Matching.MatchingView.HideSearchView(/* … */);
         if (x8 == 0) goto B57;
@@ -207,14 +218,12 @@ class ScreenLayerRankLiveMatching
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 2376 bytes, 135 blocks, 47 conditional branches.
+        // Async MoveNext: 2420 bytes, 135 blocks, 47 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.DeckUtility.GetMainUserDeck x1
         // Async call: Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>.Add x4
-        // Async call: Sekai.RankLive.Matching.MatchingState..ctor x1
         // Async call: Sekai.RankLive.Matching.MatchingView.HideSearchView x1
-        // Async call: Sekai.RankLive.Matching.OtherScreenState..ctor x2
         // Async call: Sekai.RankMatchUtility.GetMasterRankMatchSeasonImmediatelyBefore x1
         // Async call: Sekai.RankMatchUtility.GetMasterRankMatchSeasonInSession x1
         // Async call: Sekai.RankMatchUtility.TryGetPlayableTimeOf x1
@@ -227,7 +236,7 @@ class ScreenLayerRankLiveMatching
         // Async call: Sekai.TimeUtility.GetCurrentTimestamp x1
         // Async call: System.Action..ctor x2
         // Async call: System.Delegate.Combine x2
-        // Async call: System.Object..ctor x3
+        // Async call: System.Object..ctor x6
         // Async call: UnityEngine.CanvasGroup.set_alpha x1
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x2
         // Async call: UnityEngine.Component.get_gameObject x2
@@ -235,7 +244,7 @@ class ScreenLayerRankLiveMatching
         // Async call: UnityEngine.Events.UnityEvent.AddListener x1
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 3, 2468 bytes total.
+        // Generated implementations: 3, 2512 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -391,100 +400,66 @@ class ScreenLayerRankLiveMatching
 
     public override void OnWillExit()
     {
-        // Generated implementations: 1, 160 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B33;
+        UnresolvedCall();
+
+    B33:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        return;
+    }
+
+    private UniTask OnWillExitAsync()
+    {
+        // Async MoveNext: 3332 bytes, 204 blocks, 75 conditional branches.
+        // Async call: CP.LogUtility.LogError x2
+        // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAny x1
+        // Async call: Cysharp.Threading.Tasks.UniTask<__Il2CppFullySharedGenericType>.AsUniTask x1
+        // Async call: Cysharp.Threading.Tasks.UniTaskCompletionSource..ctor x1
+        // Async call: Cysharp.Threading.Tasks.UniTaskCompletionSource.get_Task x1
+        // Async call: Sekai.OutGameController.PlayBgm x1
+        // Async call: Sekai.RankLive.Matching.MatchingView.HideAsync x1
+        // Async call: Sekai.RankLive.Matching.ScreenLayerRankLiveMatching.SafelyDisconnect x1
+        // Async call: Sekai.RankLive.Matching.ScreenLayerRankLiveMatching.<>c__DisplayClass43_0..ctor x1
+        // Async call: Sekai.RankLive.Matching.TopView.get_OnClickkInfo x1
+        // Async call: Sekai.ScreenLayer.ScreenWillExitDone x1
+        // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
+        // Async call: Sekai.ScreenManager.HideBackground x1
+        // Async call: Sekai.ScreenManager.get_Instance x2
+        // Async call: System.Action..ctor x3
+        // Async call: System.Delegate.Remove x2
+        // Async call: System.String.Format x1
+        // Async call: System.TimeSpan.FromSeconds x1
+        // Async call: UnityEngine.Events.UnityEventBase.RemoveAllListeners x1
+        // Async call: UnityEngine.Object.op_Inequality x1
+        // Generated implementations: 3, 3372 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B29;
-        if (x8 == 0) goto B29;
-        if (x0 == 0) goto B29;
-        UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
-        if (x0 == 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w8, #2
-        if (ArmCondition.EQ) goto B13;
-        if (x0 == 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w8, #3
-        if (ArmCondition.EQ) goto B13;
-        if ((w8 & (1UL << 0)) != 0) goto B31;
-        UnresolvedCall();
-
-    B31:
-        if (x0 == 0) goto B29;
-        OutGameController.PlayBgm(/* … */);
-
-    B13:
-        if (w8 != 0) goto B15;
-        UnresolvedCall();
-
-    B15:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B29;
-        ScreenManager.GetLayerComponent<object>(/* … */);
-        if (w8 != 0) goto B18;
-        UnresolvedCall();
-
-    B18:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B28;
-        if (x20 == 0) goto B29;
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        System.Delegate.Remove(/* … */);
-        if (x0 == 0) goto B22;
-        // cmp x9, x1
-        if (ArmCondition.NE) goto B25;
-
-    B22:
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        System.Delegate.Remove(/* … */);
-        if (x0 == 0) goto B26;
-        // cmp x9, x1
-        if (ArmCondition.NE) goto B25;
-        // cmp x9, x1
-        if (ArmCondition.EQ) goto B27;
-
-    B25:
-        UnresolvedCall();
-
-    B26:
-
-    B27:
-        UnresolvedCall();
-
-    B28:
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        TailCall(Sekai.RankLive.Matching.ScreenLayerRankLiveMatching.SafelyDisconnect);
-
-    B29:
-        UnresolvedCall();
+        return Result();
     }
 
     public UniTask PlayNotFixedOpponentNoticeView(NotFixReason notFixReason)
     {
-        // Async MoveNext: 1312 bytes, 81 blocks, 33 conditional branches.
+        // Async MoveNext: 1224 bytes, 74 blocks, 29 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
+        // Async call: Sekai.RankLive.Matching.ScreenLayerRankLiveMatching.StopNotFixedOpponentNoticeView x1
         // Async call: Sekai.RankMatchUtility.GetCorrespondWordingKey x1
         // Async call: Sekai.ScreenManager.ShowSubWindowDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.WordingManager.Get x1
         // Async call: System.TimeSpan.FromSeconds x1
-        // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1324 bytes total.
+        // Generated implementations: 2, 1236 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

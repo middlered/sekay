@@ -1113,10 +1113,10 @@ class MultiLiveUtility
         if (x20 == 0) goto B155;
         if (x0 == 0) goto B156;
         MasterDataManager.GetMasterGameCharacter(/* … */);
-        if (w8 != 0) goto B365;
+        if (w8 != 0) goto B420;
         UnresolvedCall();
 
-    B365:
+    B420:
         CostumeUtility.GetWearingCostumeFromCard(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x26 == 0) goto B157;
@@ -1197,7 +1197,7 @@ class MultiLiveUtility
     B379:
         // cmp w9, w8
         if (ArmCondition.NE) goto B381;
-        if (x27 != 0) goto B56;
+        if (x27 != 0) goto B423;
         UnresolvedCall();
         goto B360;
 
@@ -1205,7 +1205,7 @@ class MultiLiveUtility
         if (x27 == 0) goto B195;
         UnresolvedCall();
 
-    B56:
+    B423:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1271,12 +1271,12 @@ class MultiLiveUtility
         UnresolvedCall();
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.LT) goto B399;
+        if (ArmCondition.LT) goto B424;
         goto B81;
 
     B396:
         // cmp x23, x8
-        if (ArmCondition.GE) goto B399;
+        if (ArmCondition.GE) goto B424;
 
     B81:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
@@ -1319,7 +1319,7 @@ class MultiLiveUtility
         UnresolvedCall();
         goto B396;
 
-    B399:
+    B424:
         _ = UserCharacterCostume3D.UnitType;
         if (x8 == 0) goto B173;
         if (x8 == 0) goto B174;
@@ -1344,7 +1344,7 @@ class MultiLiveUtility
         // cmp w8, #1
         if (ArmCondition.LT) goto B408;
 
-    B109:
+    B425:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B134;
         MasterDataManager.GetMasterCard(/* … */);
@@ -1362,19 +1362,20 @@ class MultiLiveUtility
         // cmp x24, x8
         if (ArmCondition.HS) goto B128;
         // cmp x24, x8
-        if (ArmCondition.LT) goto B109;
+        if (ArmCondition.LT) goto B425;
 
     B408:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B409;
         UserDataManager.GetUserPlayerFrame(/* … */);
         if (x0 == 0) goto B416;
-        goto B417;
+        goto B426;
 
     B416:
 
-    B417:
+    B426:
         UnresolvedCall();
+        CardMemorialUtility.ShouldPlayMemorialAnimation(/* … */);
 
     B124:
         return Result();
@@ -1727,6 +1728,7 @@ class MultiLiveUtility
     B211:
         UnresolvedCall();
         goto B360;
+        goto B354;
         goto B354;
         goto B354;
         goto B354;
@@ -2367,6 +2369,22 @@ class MultiLiveUtility
 
     B10:
         UnresolvedCall();
+    }
+
+    public static MenuScreenType GetMultiRoomSelectScreenType()
+    {
+        EventUtility.GetMasterEventInSession(/* … */);
+        if (x0 == 0) goto B4;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B4;
+        EventUtility.IsPlayableEvent(/* … */);
+        if (w0 == 0) goto B4;
+        EventUtility.IsParticipatedCheerfulCarnival(/* … */);
+        // cmp w0, #0
+        return Result();
+
+    B4:
+        return Result();
     }
 
     public static float GetResultAutoDisconnectTime()
@@ -3762,27 +3780,19 @@ class MultiLiveUtility
 
     public static void TransitionMatchingRoom(MenuScreenType roomSelectScreen, MenuScreenType matchingScreen)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B22:
         Multiplay.MultiLiveUtility.RemoveMusicSelectBackground(/* … */);
-        if (w8 == 0) goto B5;
-
-    B2:
-        _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
-        goto B19;
-
-    B4:
+        if (w20 == 0) goto B8;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
-        UnresolvedCall();
-        Multiplay.MultiLiveUtility.RemoveMusicSelectBackground(/* … */);
-        if (w8 != 0) goto B2;
 
-    B5:
-        UnresolvedCall();
+    B25:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B19;
-
-    B6:
         ScreenManager.GetCurrentUIScreenType(/* … */);
         // cmp w0, w20
         if (ArmCondition.NE) goto B8;
@@ -3805,9 +3815,20 @@ class MultiLiveUtility
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B19;
         ScreenManager.PushScreenStack(/* … */);
+        if (w20 == 0) goto B31;
+        if (w8 != 0) goto B29;
+        UnresolvedCall();
+
+    B29:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B19;
         ScreenManager.PushScreenStack(/* … */);
+
+    B31:
+        if (w8 != 0) goto B33;
+        UnresolvedCall();
+
+    B33:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B19;
         ScreenManager.ChangeUIScreen(/* … */);
@@ -3830,7 +3851,7 @@ class MultiLiveUtility
     B2:
         _ = ScreenManager.Instance;
         if (x0 != 0) goto B6;
-        goto B19;
+        goto B40;
 
     B4:
         UnresolvedCall();
@@ -3839,7 +3860,7 @@ class MultiLiveUtility
     B5:
         UnresolvedCall();
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B19;
+        if (x0 == 0) goto B40;
 
     B6:
         ScreenManager.GetCurrentUIScreenType(/* … */);
@@ -3851,41 +3872,51 @@ class MultiLiveUtility
         EventUtility.GetMasterEventInSession(/* … */);
         if (x0 == 0) goto B10;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B24;
-        if (w8 == 0) goto B25;
-
-    B22:
-        _ = ScreenManager.Instance;
-        if (x0 != 0) goto B15;
-        goto B19;
+        if (ArmCondition.NE) goto B10;
+        EventUtility.IsPlayableEvent(/* … */);
+        if (w0 == 0) goto B10;
+        EventUtility.IsParticipatedCheerfulCarnival(/* … */);
+        // cmp w0, #0
+        if (w8 != 0) goto B30;
+        goto B29;
 
     B10:
-        if (w8 != 0) goto B22;
-        goto B25;
+        if (w8 != 0) goto B30;
 
-    B24:
-        EventUtility.IsPlayableEvent(/* … */);
-        // cmp w0, #0
-        if (w8 != 0) goto B22;
-
-    B25:
+    B29:
         UnresolvedCall();
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B19;
 
-    B15:
+    B30:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B40;
         ScreenManager.ClearScreenStack(/* … */);
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B19;
+        if (x0 == 0) goto B40;
+        ScreenManager.PushScreenStack(/* … */);
+        if (w19 == 0) goto B36;
+        if (w8 != 0) goto B34;
+        UnresolvedCall();
+
+    B34:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B40;
         ScreenManager.PushScreenStack(/* … */);
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B19;
-        ScreenManager.PushScreenStack(/* … */);
+        if (x0 == 0) goto B40;
+        goto B39;
+
+    B36:
+        if (w8 != 0) goto B37;
+        UnresolvedCall();
+
+    B37:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B19;
+        if (x0 == 0) goto B40;
+
+    B39:
         TailCall(Sekai.ScreenManager.ChangeUIScreen);
 
-    B19:
+    B40:
         UnresolvedCall();
     }
 

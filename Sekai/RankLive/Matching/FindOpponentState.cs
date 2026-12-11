@@ -11,12 +11,14 @@ class FindOpponentState
 
     private UniTask GoToFixOpponentState()
     {
-        // Async MoveNext: 1164 bytes, 83 blocks, 35 conditional branches.
+        // Async MoveNext: 1236 bytes, 90 blocks, 40 conditional branches.
         // Async call: Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo x1
-        // Async call: Sekai.RankLive.Matching.FindOpponentView.StopCountDown x1
-        // Async call: Sekai.RankLive.Matching.MatchingView.StepFindOpponentViewAnimation x1
+        // Async call: Sekai.RankLive.Matching.FindOpponentView.ChangeToNextAnimation x1
         // Async call: Sekai.RankMatchUtility.UpdateLocalCachePenaltyReport x1
-        // Generated implementations: 2, 1176 bytes total.
+        // Async call: System.Threading.CancellationTokenSource.Cancel x1
+        // Async call: System.Threading.CancellationTokenSource.Dispose x1
+        // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x1
+        // Generated implementations: 2, 1248 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -30,26 +32,21 @@ class FindOpponentState
 
     private void OnClickFixOpponentButton()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B54;
+        if ((w8 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B54:
+    B67:
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B27;
         _ = RankLive.Realtime.RankMatchRoomMatchingController.IsMasterClient;
-        if (w0 == 0) goto B57;
+        if (w0 == 0) goto B71;
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B27;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B61;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B61:
-        CallConstructor<RankLive.Realtime.Request<__Il2CppFullySharedGenericStructType>>(/* … */);
+        CallConstructor<RankLive.Realtime.DecideMusicDifficultyRequest>(/* … */);
         if (x20 == 0) goto B27;
         if (x9 == 0) goto B10;
 
@@ -67,7 +64,7 @@ class FindOpponentState
     B12:
         CallIndirect(x8);
 
-    B57:
+    B71:
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B27;
         if (x8 == 0) goto B27;
@@ -76,11 +73,7 @@ class FindOpponentState
         if (x8 == 0) goto B27;
         System.Int64.ToString(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B64;
-        UnresolvedCall();
-
-    B64:
-        CallConstructor<RankLive.Realtime.Request<__Il2CppFullySharedGenericStructType>>(/* … */);
+        CallConstructor<RankLive.Realtime.UpdatePlayerStatusRequest>(/* … */);
         if (x20 == 0) goto B27;
         if (x9 == 0) goto B23;
 
@@ -111,8 +104,20 @@ class FindOpponentState
         if (x8 == 0) goto B11;
         if (x8 == 0) goto B11;
         if (x8 == 0) goto B11;
+        if (x19 == 0) goto B11;
+        if (x0 == 0) goto B20;
+        _ = System.Threading.CancellationTokenSource.IsCancellationRequested;
+        if ((w0 & (1UL << 0)) == 0) goto B21;
+
+    B20:
+        return;
+
+    B21:
         if (x0 == 0) goto B11;
-        TailCall(Sekai.RankLive.Matching.FindOpponentView.StopCountDown);
+        System.Threading.CancellationTokenSource.Cancel(/* … */);
+        if (x0 == 0) goto B11;
+        System.Threading.CancellationTokenSource.Dispose(/* … */);
+        TailCall(Unresolved);
 
     B11:
         UnresolvedCall();
@@ -173,7 +178,7 @@ class FindOpponentState
     B105:
         if (x0 == 0) goto B67;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo(/* … */);
-        return;
+        goto B147;
 
     B81:
 
@@ -185,10 +190,48 @@ class FindOpponentState
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x20 == 0) goto B67;
-        RankLive.Matching.FindOpponentView.add_OnClickOk(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B126;
+        UnresolvedCall();
+
+    B126:
+        goto B128;
+
+    B127:
+        UnresolvedCall();
+        // cmp x0, x23
+        if (ArmCondition.EQ) goto B131;
+
+    B128:
+        System.Delegate.Combine(/* … */);
+        if (x0 == 0) goto B127;
+        // cmp x9, x1
+        if (ArmCondition.EQ) goto B127;
+        goto B137;
+
+    B131:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        RankLive.Matching.FindOpponentView.add_OnTimeUpCountDown(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B133;
+        UnresolvedCall();
+
+    B133:
+        goto B135;
+
+    B134:
+        UnresolvedCall();
+        // cmp x0, x22
+        if (ArmCondition.EQ) goto B138;
+
+    B135:
+        System.Delegate.Combine(/* … */);
+        if (x0 == 0) goto B134;
+        // cmp x9, x1
+        if (ArmCondition.EQ) goto B134;
+
+    B137:
+        UnresolvedCall();
+
+    B138:
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B67;
         if (x20 == 0) goto B67;
@@ -229,16 +272,37 @@ class FindOpponentState
     B55:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x8 != 0) goto B62;
+        if (x8 != 0) goto B140;
         goto B67;
 
     B57:
         CallIndirect(x8);
         if (x8 == 0) goto B67;
 
+    B140:
+        if (x20 == 0) goto B67;
+        if ((w8 & (1UL << 0)) == 0) goto B145;
+        if (w8 == 0) goto B146;
+
+    B143:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B147;
+
     B62:
         if (x0 == 0) goto B67;
-        TailCall(Sekai.RankLive.Matching.ScreenLayerRankLiveMatching.StopNotFixedOpponentNoticeView);
+        TailJumpIndirect(x2);
+
+    B145:
+        UnresolvedCall();
+        if (w8 != 0) goto B143;
+
+    B146:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B62;
+
+    B147:
+        return;
 
     B67:
         UnresolvedCall();
@@ -266,15 +330,62 @@ class FindOpponentState
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x20 == 0) goto B62;
-        RankLive.Matching.FindOpponentView.remove_OnClickOk(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B112;
+        UnresolvedCall();
+
+    B112:
+        goto B114;
+
+    B113:
+        UnresolvedCall();
+        // cmp x0, x23
+        if (ArmCondition.EQ) goto B117;
+
+    B114:
+        System.Delegate.Remove(/* … */);
+        if (x0 == 0) goto B113;
+        // cmp x9, x1
+        if (ArmCondition.EQ) goto B113;
+        goto B123;
+
+    B117:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        RankLive.Matching.FindOpponentView.remove_OnTimeUpCountDown(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B119;
+        UnresolvedCall();
+
+    B119:
+        goto B121;
+
+    B120:
+        UnresolvedCall();
+        // cmp x0, x22
+        if (ArmCondition.EQ) goto B84;
+
+    B121:
+        System.Delegate.Remove(/* … */);
+        if (x0 == 0) goto B120;
+        // cmp x9, x1
+        if (ArmCondition.EQ) goto B120;
+
+    B123:
+        UnresolvedCall();
+
+    B84:
         if (x8 == 0) goto B62;
         if (x8 == 0) goto B62;
         if (x8 == 0) goto B62;
+        if (x20 == 0) goto B62;
+        if (x0 == 0) goto B130;
+        _ = System.Threading.CancellationTokenSource.IsCancellationRequested;
+        if ((w0 & (1UL << 0)) != 0) goto B130;
         if (x0 == 0) goto B62;
-        RankLive.Matching.FindOpponentView.StopCountDown(/* … */);
+        System.Threading.CancellationTokenSource.Cancel(/* … */);
+        if (x0 == 0) goto B62;
+        System.Threading.CancellationTokenSource.Dispose(/* … */);
+        UnresolvedCall();
+
+    B130:
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B62;
         if (x20 == 0) goto B62;
@@ -341,8 +452,13 @@ class FindOpponentState
     B96:
         if (x8 == 0) goto B62;
         if (x8 == 0) goto B62;
+        if (x19 == 0) goto B62;
         if (x0 == 0) goto B62;
-        TailCall(Sekai.RankLive.Matching.MatchingView.HideFindOpponentView);
+        RankLive.Matching.FindOpponentView.HideRelatedView(/* … */);
+        if (x0 == 0) goto B62;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B62;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B62:
         UnresolvedCall();

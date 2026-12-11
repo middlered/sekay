@@ -103,9 +103,15 @@ class ScreenLayerEventStorySelect
         if (x20 == 0) goto B18;
         UI.ListView.SetContentPosition(/* … */);
         // cmp w8, #1
-        if (ArmCondition.NE) goto B24;
+        if (ArmCondition.NE) goto B26;
         if (x0 == 0) goto B18;
         SideStoryListView.CreateStoryList(/* … */);
+
+    B26:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B24;
+        if (x0 == 0) goto B18;
+        PairStoryListView.CreateStoryList(/* … */);
 
     B24:
         WorldBloomChapterUtility.IsFinalChapterEvent(/* … */);
@@ -346,6 +352,23 @@ class ScreenLayerEventStorySelect
         UnresolvedCall();
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
         return;
+    }
+
+    private void OnClickBookMarkList()
+    {
+        // Generated implementations: 2, 756 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B4;
+        TailCall(Sekai.BookMarkService.ExecuteGetBookMark);
+
+    B4:
+        UnresolvedCall();
     }
 
     private void OnClickRelatedMusicInfoButton()
@@ -812,8 +835,9 @@ class ScreenLayerEventStorySelect
 
     protected override void OnInitComponent()
     {
-        // Generated implementations: 4, 360 bytes total.
+        // Generated implementations: 2, 40 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B127;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -876,6 +900,12 @@ class ScreenLayerEventStorySelect
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B21;
         UnresolvedCall();
+        if (x0 == 0) goto B157;
+        PairStoryListView.Setup(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B158;
+        UnresolvedCall();
         if (x8 == 0) goto B37;
 
     B11:
@@ -919,6 +949,16 @@ class ScreenLayerEventStorySelect
     B21:
         UnresolvedCall();
         goto B125;
+
+    B157:
+        UnresolvedCall();
+        goto B125;
+
+    B158:
+        UnresolvedCall();
+        goto B125;
+        goto B31;
+        goto B31;
         goto B31;
         goto B31;
         goto B31;
@@ -994,6 +1034,9 @@ class ScreenLayerEventStorySelect
         if (x0 == 0) goto B123;
         MasterDataManager.GetMasterEventStory(/* … */);
         if (x0 == 0) goto B123;
+        UnresolvedCall();
+        CallConstructor<BookMarkService>(/* … */);
+        UnresolvedCall();
         UnresolvedCall();
         CallConstructor<BookMarkService>(/* … */);
         UnresolvedCall();
@@ -1108,6 +1151,9 @@ class ScreenLayerEventStorySelect
         // cmp w8, #1
         if (ArmCondition.NE) goto B154;
         StoryViewUtility.HasSideStory(/* … */);
+        StoryViewUtility.HasPairStory(/* … */);
+        // cmp w0, #0
+        // cmp w8, #1
         if (x0 == 0) goto B123;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B123;
@@ -1116,6 +1162,18 @@ class ScreenLayerEventStorySelect
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B123;
         UnresolvedCall();
+        if (x8 == 0) goto B123;
+        if (x8 == 0) goto B123;
+        // tst w9, #0xfffffffe
+        if (ArmCondition.EQ) goto B173;
+        if (x0 == 0) goto B123;
+        UI.UIPartsSelectorCellBase<object>.SetActive(/* … */);
+        if (x8 == 0) goto B123;
+        if (x8 == 0) goto B123;
+        // cmp w9, #2
+        if (ArmCondition.LS) goto B173;
+        if (x0 == 0) goto B123;
+        UI.UIPartsSelectorCellBase<object>.SetActive(/* … */);
         if (x0 == 0) goto B123;
         UI.UIPartsTabGroup.Setup(/* … */);
         if (x20 == 0) goto B123;
@@ -1185,6 +1243,9 @@ class ScreenLayerEventStorySelect
     B123:
         UnresolvedCall();
 
+    B173:
+        UnresolvedCall();
+
     B124:
         UnresolvedCall();
         UnresolvedCall();
@@ -1215,6 +1276,20 @@ class ScreenLayerEventStorySelect
         TailCall(Unresolved);
 
     B7:
+        UnresolvedCall();
+    }
+
+    private void OnPlayBookMarkFromList(UserStoryEpisodeBookmark userStoryEpisodeBookmark, BookMarkService selectedBookMarkService)
+    {
+        if (x2 == 0) goto B4;
+        // cmp w8, #6
+        if (ArmCondition.NE) goto B3;
+        TailCall(Sekai.ScreenLayerEventStorySelect.ShowPairStoryPlayConfirmDialog);
+
+    B3:
+        TailJumpIndirect(x3);
+
+    B4:
         UnresolvedCall();
     }
 
@@ -1364,6 +1439,12 @@ class ScreenLayerEventStorySelect
         // cmp w9, #1
         ChapterStoryListView.Setup(/* … */);
         // cmp w8, #1
+        if (ArmCondition.NE) goto B15;
+        if (x0 == 0) goto B11;
+        PairStoryListView.CreateStoryList(/* … */);
+
+    B15:
+        // cmp w8, #1
         if (ArmCondition.NE) goto B12;
         if (x8 == 0) goto B12;
         ScreenLayerEventStorySelect.SetupVirtualLiveBanner(/* … */);
@@ -1403,6 +1484,8 @@ class ScreenLayerEventStorySelect
         if (x0 == 0) goto B14;
         SideStoryListView.Hide(/* … */);
         if (x0 == 0) goto B14;
+        PairStoryListView.Hide(/* … */);
+        if (x0 == 0) goto B14;
         MasterEvent.IsWorldBloomEvent(/* … */);
         if (w0 == 0) goto B9;
         WorldBloomChapterUtility.IsFinalChapterEvent(/* … */);
@@ -1440,10 +1523,18 @@ class ScreenLayerEventStorySelect
         SideStoryListView.Hide(/* … */);
         if (x0 == 0) goto B23;
         ChapterStoryListView.Hide(/* … */);
-        // cmp w20, #1
+        if (x0 == 0) goto B23;
+        PairStoryListView.Hide(/* … */);
+        // cmp w20, #2
         if (ArmCondition.EQ) goto B9;
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B29;
         if (w20 != 0) goto B11;
         TailCall(Sekai.ScreenLayerEventStorySelect.SetActiveEventStoryListView);
+
+    B29:
+        if (x0 == 0) goto B23;
+        TailCall(Sekai.PairStoryListView.Show);
 
     B9:
         if (x0 == 0) goto B23;
@@ -1802,6 +1893,36 @@ class ScreenLayerEventStorySelect
 
     B35:
         UnresolvedCall();
+    }
+
+    private void ShowPairStoryPlayConfirmDialog(UserStoryEpisodeBookmark userStoryEpisodeBookmark)
+    {
+        // Async MoveNext: 2068 bytes, 131 blocks, 41 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
+        // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
+        // Async call: Sekai.AssetBundleNames.GetEventStoryEpisodeImageName x1
+        // Async call: Sekai.AssetBundleNames.GetEventStoryScenarioName x1
+        // Async call: Sekai.AssetBundleNames.GetUnitStoryVoiceBundleName x1
+        // Async call: Sekai.BookMarkService.PostBookMarkLinkClickLogAsync x1
+        // Async call: Sekai.MasterDataManager.GetMasterEventStory x1
+        // Async call: Sekai.MasterDataManager.GetMasterPairStoryEpisode x1
+        // Async call: Sekai.ScreenLayerStorySelectBase.PlayScenario x1
+        // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
+        // Async call: Sekai.ScreenManager.get_Instance x1
+        // Async call: Sekai.StoryReadConfirmDialog.SetupAsync x1
+        // Async call: Sekai.StorySelectCell.ViewData..ctor x1
+        // Async call: Sekai.UserDataManager.GetUserPairEpisodeStatus x1
+        // Generated implementations: 2, 2080 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        return;
     }
 
     protected override void ShowPlayConfirmDialog(UserStoryEpisodeBookmark userStoryEpisodeBookmark)

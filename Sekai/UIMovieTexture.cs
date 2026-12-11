@@ -64,7 +64,7 @@ class UIMovieTexture
 
     public override UniTask<MovieLoadResult> Load(string assetBundleName)
     {
-        // Async MoveNext: 4096 bytes, 272 blocks, 94 conditional branches.
+        // Async MoveNext: 4104 bytes, 273 blocks, 94 conditional branches.
         // Async call: CP.LogUtility.LogError x3
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Sekai.AssetBundleNames.GetMovieAssetBundleName x1
@@ -79,7 +79,7 @@ class UIMovieTexture
         // Async call: UnityEngine.Object.GetInstanceID x3
         // Async call: UnityEngine.Object.op_Equality x5
         // Async call: UnityEngine.Object.op_Inequality x6
-        // Generated implementations: 2, 4188 bytes total.
+        // Generated implementations: 2, 4196 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();

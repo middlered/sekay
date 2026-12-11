@@ -1001,41 +1001,19 @@ class PlayerView
         UnresolvedCall();
         // cmp w8, #2
         if (ArmCondition.NE) goto B12;
-        if (x21 == 0) goto B63;
-        if ((w8 & (1UL << 0)) == 0) goto B92;
-        if (w9 == 0) goto B93;
-
-    B89:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w8 != 0) goto B94;
-
-    B90:
+        if (x0 == 0) goto B63;
+        _ = SuperVirtualLive.PlayerManager.LobbyFieldView;
         if (w9 == 0) goto B70;
-
-    B68:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B21;
 
     B12:
         // cmn w20, #1
-        if (ArmCondition.NE) goto B109;
+        if (ArmCondition.NE) goto B120;
         _ = SuperVirtualLive.PlayerView.IsSitting;
-        if ((w0 & (1UL << 0)) != 0) goto B109;
+        if ((w0 & (1UL << 0)) != 0) goto B120;
         if (x0 == 0) goto B63;
         TailJumpIndirect(x2);
-
-    B92:
-        UnresolvedCall();
-        if (w9 != 0) goto B89;
-
-    B93:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w8 == 0) goto B90;
-
-    B94:
-        if (x8 == 0) goto B63;
-        if (w9 != 0) goto B68;
 
     B70:
         UnresolvedCall();
@@ -1077,14 +1055,25 @@ class PlayerView
         if (x21 == 0) goto B63;
         Avatar.AvatarBase.ChangeMotion(/* … */);
         SuperVirtualLive.PlayerView.UpdateFootStamp(/* … */);
-        if (x21 == 0) goto B63;
-        if ((w8 & (1UL << 0)) == 0) goto B102;
-        if (w9 == 0) goto B103;
+        if (x0 == 0) goto B63;
+        _ = SuperVirtualLive.PlayerManager.LobbyFieldView;
+        if (x0 == 0) goto B63;
+        if (x8 == 0) goto B63;
+        // cmp w9, w20
+        if (ArmCondition.LS) goto B64;
+        if (x22 == 0) goto B63;
+        DG.Tweening.ShortcutExtensions.DOMove(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Join(/* … */);
+        UnityEngine.Quaternion.LookRotation(/* … */);
+        UnityEngine.Quaternion.Internal_ToEulerRad(/* … */);
+        UnityEngine.Quaternion.Internal_MakePositive(/* … */);
+        DG.Tweening.ShortcutExtensions.DORotate(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Join(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B118;
+        UnresolvedCall();
 
-    B99:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B104;
-        goto B63;
+    B118:
+        goto B83;
 
     B41:
         if (w9 != 0) goto B43;
@@ -1099,39 +1088,10 @@ class PlayerView
         _ = UnityEngine.Transform.forward;
         DG.Tweening.ShortcutExtensions.DOMove(/* … */);
         DG.Tweening.TweenSettingsExtensions.Join(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B101;
+        if ((w8 & (1UL << 0)) != 0) goto B119;
         UnresolvedCall();
 
-    B101:
-        goto B83;
-
-    B102:
-        UnresolvedCall();
-        if (w9 != 0) goto B99;
-
-    B103:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B63;
-
-    B104:
-        if (x8 == 0) goto B63;
-        if (x8 == 0) goto B63;
-        if (x8 == 0) goto B63;
-        // cmp w9, w20
-        if (ArmCondition.LS) goto B64;
-        if (x22 == 0) goto B63;
-        DG.Tweening.ShortcutExtensions.DOMove(/* … */);
-        DG.Tweening.TweenSettingsExtensions.Join(/* … */);
-        UnityEngine.Quaternion.LookRotation(/* … */);
-        UnityEngine.Quaternion.Internal_ToEulerRad(/* … */);
-        UnityEngine.Quaternion.Internal_MakePositive(/* … */);
-        DG.Tweening.ShortcutExtensions.DORotate(/* … */);
-        DG.Tweening.TweenSettingsExtensions.Join(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B108;
-        UnresolvedCall();
-
-    B108:
+    B119:
 
     B83:
         DG.Tweening.ShortcutExtensions.DOLocalRotate(/* … */);
@@ -1145,7 +1105,7 @@ class PlayerView
         UnresolvedCall();
         UnresolvedCall();
 
-    B109:
+    B120:
         return;
 
     B63:
@@ -1171,49 +1131,27 @@ class PlayerView
         UnresolvedCall();
 
     B61:
-        if ((w8 & (1UL << 0)) != 0) goto B85;
-        if (w20 == 0) goto B85;
+        if ((w8 & (1UL << 0)) != 0) goto B114;
+        if (w20 == 0) goto B114;
         if (x8 == 0) goto B59;
         if (x0 == 0) goto B59;
         UnresolvedCall();
         UnresolvedCall();
         // cmp w8, #2
-        if (ArmCondition.NE) goto B85;
-        if (x23 == 0) goto B59;
-        if ((w8 & (1UL << 0)) == 0) goto B86;
-        if (w8 == 0) goto B87;
-
-    B82:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B88;
-
-    B83:
-        if (w8 == 0) goto B90;
-
-    B84:
+        if (ArmCondition.NE) goto B114;
+        if (x0 == 0) goto B59;
+        _ = SuperVirtualLive.PlayerManager.LobbyFieldView;
+        if (w9 == 0) goto B115;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
 
-    B85:
+    B114:
         return;
 
-    B86:
-        UnresolvedCall();
-        if (w8 != 0) goto B82;
-
-    B87:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B83;
-
-    B88:
-        if (x8 == 0) goto B59;
-        if (w8 != 0) goto B84;
-
-    B90:
+    B115:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B85;
+        if ((w0 & (1UL << 0)) != 0) goto B114;
 
     B18:
         if (x8 == 0) goto B59;
@@ -1233,27 +1171,9 @@ class PlayerView
         Avatar.AvatarBase.ChangeMotion(/* … */);
         if (x0 == 0) goto B59;
         _ = UnityEngine.Transform.position;
-        if (x20 == 0) goto B59;
-        if ((w8 & (1UL << 0)) == 0) goto B96;
-        if (w9 == 0) goto B97;
-
-    B94:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B98;
-        goto B59;
-
-    B96:
-        UnresolvedCall();
-        if (w9 != 0) goto B94;
-
-    B97:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B59;
-
-    B98:
-        if (x8 == 0) goto B59;
-        if (x8 == 0) goto B59;
+        if (x0 == 0) goto B59;
+        _ = SuperVirtualLive.PlayerManager.LobbyFieldView;
+        if (x0 == 0) goto B59;
         if (x0 == 0) goto B59;
         _ = SuperVirtualLive.LobbySlide.Center;
         if ((w8 & (1UL << 0)) != 0) goto B72;
@@ -1266,7 +1186,7 @@ class PlayerView
     B41:
         // fcmp s0, s1
         if (ArmCondition.LE) goto B73;
-        goto B100;
+        goto B118;
 
     B73:
         if ((w8 & (1UL << 0)) != 0) goto B74;
@@ -1274,36 +1194,18 @@ class PlayerView
 
     B74:
 
-    B100:
-        if (x23 == 0) goto B59;
-        if ((w8 & (1UL << 0)) == 0) goto B105;
-        if (w8 == 0) goto B106;
-
-    B103:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B107;
-        goto B59;
-
-    B105:
-        UnresolvedCall();
-        if (w8 != 0) goto B103;
-
-    B106:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B59;
-
-    B107:
-        if (x8 == 0) goto B59;
-        if (x8 == 0) goto B59;
+    B118:
+        if (x0 == 0) goto B59;
+        _ = SuperVirtualLive.PlayerManager.LobbyFieldView;
+        if (x0 == 0) goto B59;
         if (x8 == 0) goto B59;
         UnityEngine.Quaternion.LookRotation(/* … */);
         UnityEngine.Quaternion.Internal_ToEulerRad(/* … */);
         UnityEngine.Quaternion.Internal_MakePositive(/* … */);
-        if (w8 != 0) goto B109;
+        if (w8 != 0) goto B120;
         UnresolvedCall();
 
-    B109:
+    B120:
         DG.Tweening.DOTween.Sequence(/* … */);
         DG.Tweening.ShortcutExtensions.DOMove(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetEase<object>(/* … */);
@@ -1332,7 +1234,7 @@ class PlayerView
 
     public void SetSittingSwing(int swingId)
     {
-        // Generated implementations: 3, 1624 bytes total.
+        // Generated implementations: 3, 1628 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B89;
         UnresolvedCall();
         UnresolvedCall();
@@ -1362,18 +1264,9 @@ class PlayerView
         UnresolvedCall();
         // cmp w8, #2
         if (ArmCondition.NE) goto B13;
-        if (x20 == 0) goto B87;
-        if ((w8 & (1UL << 0)) == 0) goto B114;
-        if (w9 == 0) goto B115;
-
-    B112:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w8 != 0) goto B116;
-
-    B113:
+        if (x0 == 0) goto B87;
+        _ = SuperVirtualLive.PlayerManager.LobbyFieldView;
         if (w9 == 0) goto B95;
-
-    B94:
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B23;
 
@@ -1386,19 +1279,6 @@ class PlayerView
         if ((w0 & (1UL << 0)) != 0) goto B84;
         if (x0 == 0) goto B87;
         TailJumpIndirect(x2);
-
-    B114:
-        UnresolvedCall();
-        if (w9 != 0) goto B112;
-
-    B115:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w8 == 0) goto B113;
-
-    B116:
-        if (x8 == 0) goto B87;
-        if (w9 != 0) goto B94;
 
     B95:
         UnresolvedCall();
@@ -1427,7 +1307,7 @@ class PlayerView
         if (x0 == 0) goto B87;
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 31)) != 0) goto B123;
+        if ((w8 & (1UL << 31)) != 0) goto B142;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B87;
@@ -1439,41 +1319,9 @@ class PlayerView
         if (x21 == 0) goto B87;
         Avatar.AvatarBase.ChangeMotion(/* … */);
         SuperVirtualLive.PlayerView.UpdateFootStamp(/* … */);
-        if (x21 == 0) goto B87;
-        if ((w8 & (1UL << 0)) == 0) goto B129;
-        if (w9 == 0) goto B130;
-
-    B121:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B131;
-        goto B87;
-
-    B123:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B87;
-        UnresolvedCall();
-        if (x21 == 0) goto B87;
-        if ((w8 & (1UL << 0)) == 0) goto B133;
-        if (w9 == 0) goto B134;
-
-    B127:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B135;
-        goto B87;
-
-    B129:
-        UnresolvedCall();
-        if (w9 != 0) goto B121;
-
-    B130:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B87;
-
-    B131:
-        if (x8 == 0) goto B87;
-        if (x8 == 0) goto B87;
+        if (x0 == 0) goto B87;
+        _ = SuperVirtualLive.PlayerManager.LobbyFieldView;
+        if (x0 == 0) goto B87;
         if (x9 == 0) goto B87;
         if (x8 == 0) goto B87;
         // cmp w9, w10
@@ -1516,18 +1364,14 @@ class PlayerView
         if (x8 != 0) goto B82;
         goto B87;
 
-    B133:
+    B142:
         UnresolvedCall();
-        if (w9 != 0) goto B127;
-
-    B134:
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B87;
         UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B87;
-
-    B135:
-        if (x8 == 0) goto B87;
-        if (x8 == 0) goto B87;
+        if (x0 == 0) goto B87;
+        _ = SuperVirtualLive.PlayerManager.LobbyFieldView;
+        if (x0 == 0) goto B87;
         if (x8 == 0) goto B87;
         // cmp w9, w10
         if (ArmCondition.HS) goto B88;
@@ -1951,28 +1795,10 @@ class PlayerView
         UnresolvedCall();
         // cmp w8, #2
         if (ArmCondition.NE) goto B9;
-        if (x20 == 0) goto B53;
-        if ((w8 & (1UL << 0)) == 0) goto B71;
-        if (w9 == 0) goto B72;
-
-    B69:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B73;
-        goto B53;
-
-    B71:
-        UnresolvedCall();
-        if (w9 != 0) goto B69;
-
-    B72:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B53;
-
-    B73:
-        if (x8 == 0) goto B53;
-        if (x8 == 0) goto B53;
         if (x0 == 0) goto B53;
+        _ = SuperVirtualLive.PlayerManager.LobbyFieldView;
+        if (x0 == 0) goto B53;
+        if (x8 == 0) goto B53;
         _ = UnityEngine.Transform.position;
         if (x0 == 0) goto B53;
         _ = UnityEngine.Transform.forward;
@@ -2080,40 +1906,18 @@ class PlayerView
         UnresolvedCall();
         UnresolvedCall();
         // cmp w8, #2
-        if (ArmCondition.NE) goto B111;
-        if (x20 == 0) goto B68;
-        if ((w8 & (1UL << 0)) == 0) goto B88;
-        if (w9 == 0) goto B89;
-
-    B86:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w8 != 0) goto B90;
-
-    B87:
+        if (ArmCondition.NE) goto B120;
+        if (x0 == 0) goto B68;
+        _ = SuperVirtualLive.PlayerManager.LobbyFieldView;
         if (w9 == 0) goto B73;
-
-    B72:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
-        goto B111;
-
-    B88:
-        UnresolvedCall();
-        if (w9 != 0) goto B86;
-
-    B89:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w8 == 0) goto B87;
-
-    B90:
-        if (x8 == 0) goto B68;
-        if (w9 != 0) goto B72;
+        goto B120;
 
     B73:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B111;
+        if ((w0 & (1UL << 0)) != 0) goto B120;
 
     B17:
         if (x8 == 0) goto B68;
@@ -2122,52 +1926,16 @@ class PlayerView
         UnresolvedCall();
         // cmp w8, #7
         if (ArmCondition.NE) goto B46;
-        if (x20 == 0) goto B68;
-        if ((w8 & (1UL << 0)) == 0) goto B97;
-        if (w9 == 0) goto B98;
-
-    B95:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B99;
-        goto B68;
-
-    B97:
-        UnresolvedCall();
-        if (w9 != 0) goto B95;
-
-    B98:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B68;
-
-    B99:
-        if (x8 == 0) goto B68;
-        if (x8 == 0) goto B68;
+        if (x0 == 0) goto B68;
+        _ = SuperVirtualLive.PlayerManager.LobbyFieldView;
+        if (x0 == 0) goto B68;
         // cmp w8, #1
         if (ArmCondition.NE) goto B46;
         if (x0 == 0) goto B68;
         _ = UnityEngine.Transform.position;
-        if (x20 == 0) goto B68;
-        if ((w8 & (1UL << 0)) == 0) goto B106;
-        if (w9 == 0) goto B107;
-
-    B104:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B108;
-        goto B68;
-
-    B106:
-        UnresolvedCall();
-        if (w9 != 0) goto B104;
-
-    B107:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B68;
-
-    B108:
-        if (x8 == 0) goto B68;
-        if (x8 == 0) goto B68;
+        if (x0 == 0) goto B68;
+        _ = SuperVirtualLive.PlayerManager.LobbyFieldView;
+        if (x0 == 0) goto B68;
         if (x20 == 0) goto B68;
         // cmp w8, #1
         if (ArmCondition.LT) goto B46;
@@ -2180,11 +1948,11 @@ class PlayerView
         if (ArmCondition.LT) goto B43;
 
     B46:
-        if (w8 == 0) goto B111;
+        if (w8 == 0) goto B120;
         TailCall(Sekai.SuperVirtualLive.PlayerView.StopFloat);
 
     B80:
-        if ((w8 & (1UL << 0)) != 0) goto B111;
+        if ((w8 & (1UL << 0)) != 0) goto B120;
         if (x8 == 0) goto B68;
         if (x0 == 0) goto B68;
         UnresolvedCall();
@@ -2222,7 +1990,7 @@ class PlayerView
         SuperVirtualLive.PlayerView.UpdateFootStamp(/* … */);
         SuperVirtualLive.PlayerView.PlayFloat(/* … */);
 
-    B111:
+    B120:
         return;
 
     B68:
@@ -2811,49 +2579,31 @@ class PlayerView
         UnresolvedCall();
 
     B27:
-        if ((w8 & (1UL << 0)) != 0) goto B44;
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         if (x8 == 0) goto B25;
         if (x0 == 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B44;
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         if (x8 == 0) goto B25;
         // cmp w9, #1
-        if (ArmCondition.NE) goto B44;
+        if (ArmCondition.NE) goto B48;
         if (x0 == 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         // cmp w8, #2
-        if (ArmCondition.NE) goto B44;
-        if (x20 == 0) goto B25;
-        if ((w8 & (1UL << 0)) == 0) goto B40;
-        if (w9 == 0) goto B41;
-
-    B38:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B42;
-        goto B25;
-
-    B40:
-        UnresolvedCall();
-        if (w9 != 0) goto B38;
-
-    B41:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B25;
-
-    B42:
-        if (x8 == 0) goto B25;
-        if (x8 == 0) goto B25;
+        if (ArmCondition.NE) goto B48;
+        if (x0 == 0) goto B25;
+        _ = SuperVirtualLive.PlayerManager.LobbyFieldView;
+        if (x0 == 0) goto B25;
         if (x0 == 0) goto B25;
         SuperVirtualLive.LobbySlide.CanPlay(/* … */);
-        if (w0 == 0) goto B44;
+        if (w0 == 0) goto B48;
         if (x8 == 0) goto B25;
         if (x0 == 0) goto B25;
         SuperVirtualLive.PlayerNotifyProperty<__Il2CppFullySharedGenericType>.Set(/* … */);
 
-    B44:
+    B48:
         return;
 
     B25:

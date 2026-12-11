@@ -5,7 +5,7 @@ class CharacterCostumeFilterDialog
 {
     public CharacterCostumeFilterDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.Common2ButtonDialog..ctor);
     }
 
     public CharacterCostumeFilterSettingData GetCharacterCostumeFilterConfig()
@@ -50,8 +50,7 @@ class CharacterCostumeFilterDialog
         if (x0 == 0) goto B6;
         UnresolvedCall();
         ApplicationLocalSettings.SaveToStorage(/* … */);
-        CP.SystemUtility.SafeCallback(/* … */);
-        TailJumpIndirect(x2);
+        TailCall(Sekai.Common2ButtonDialog.OnClickOK);
 
     B6:
         UnresolvedCall();

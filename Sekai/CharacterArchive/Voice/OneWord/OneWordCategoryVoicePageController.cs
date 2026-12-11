@@ -54,15 +54,9 @@ class OneWordCategoryVoicePageController
         if (x0 == 0) goto B6;
         System.String.Replace(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterArchive.Voice.CharacterArchiveVoicePlayDialogVoiceConfiguration>(/* … */);
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B6;
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<CharacterArchive.Voice.CharacterArchiveVoicePlayDialogViewData>(/* … */);
         return Result();
 
     B6:
@@ -71,17 +65,17 @@ class OneWordCategoryVoicePageController
 
     private void DownloadVoiceAssetBundle(VoicePageOneWordCellViewData viewData)
     {
-        // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B22;
+        // Generated implementations: 1, 32 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B22:
+    B23:
         UnresolvedCall();
-        CallConstructor<CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageController.<>c__DisplayClass27_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
@@ -89,8 +83,8 @@ class OneWordCategoryVoicePageController
         if (x8 == 0) goto B17;
         if (x8 == 0) goto B17;
         if (x0 == 0) goto B17;
-        AssetBundleManager.CheckNeedsDownload(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B18;
+        AssetBundleManager.CheckNeedsDownloadWithDependencies(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B25;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B17;
         if (x8 == 0) goto B17;
@@ -99,17 +93,16 @@ class OneWordCategoryVoicePageController
         if (x19 == 0) goto B17;
         TailCall(Sekai.AssetManager.DownloadAssetBundle);
 
-    B18:
-        if (x20 == 0) goto B17;
-        _ = CharacterArchive.Voice.OneWord.VoicePageOneWordCellViewData.IsLive2DTalk;
-        if (w0 == 0) goto B20;
+    B25:
+        if (x1 == 0) goto B17;
+        if (x8 == 0) goto B27;
         if (x8 == 0) goto B17;
-        if (w8 == 0) goto B21;
+        if (w8 == 0) goto B28;
 
-    B20:
+    B27:
         TailCall(Sekai.CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageController.PlayTextOnlyVoice);
 
-    B21:
+    B28:
         TailCall(Sekai.CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageController.PlayLive2DTalk);
 
     B17:
@@ -140,8 +133,10 @@ class OneWordCategoryVoicePageController
 
     private void OnClickOneWordPlayTypeButton()
     {
+        if (x8 == 0) goto B7;
+        // cmp w9, #0
         if (x0 == 0) goto B7;
-        CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageModel.SwitchVoicePlayType(/* … */);
+        Extensions.ApplicationLocalSettingsExtensions.SaveToStorage(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -184,20 +179,19 @@ class OneWordCategoryVoicePageController
     {
         if (x1 == 0) goto B9;
         // cmp w8, #9
-        if (ArmCondition.NE) goto B12;
+        if (ArmCondition.NE) goto B18;
         TailCall(Sekai.CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageController.ShowDownloadErrorDialog);
 
-    B12:
+    B18:
         if (x2 == 0) goto B9;
-        _ = CharacterArchive.Voice.OneWord.VoicePageOneWordCellViewData.IsLive2DTalk;
-        if (w8 == 0) goto B14;
+        if (x8 == 0) goto B20;
         if (x8 == 0) goto B9;
-        if (w8 == 0) goto B15;
+        if (w8 == 0) goto B21;
 
-    B14:
+    B20:
         TailCall(Sekai.CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageController.PlayTextOnlyVoice);
 
-    B15:
+    B21:
         TailCall(Sekai.CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageController.PlayLive2DTalk);
 
     B9:
@@ -241,10 +235,7 @@ class OneWordCategoryVoicePageController
         if (x0 == 0) goto B15;
         _ = MasterCharacterArchiveVoiceModel.IsNextGrade;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<CharacterArchive.ScreenLayerCharacterArchiveLive2DVoicePlayer.Configuration>(/* … */);
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B15;
         ScreenManager.FadeOutLayer(/* … */);
@@ -259,10 +250,7 @@ class OneWordCategoryVoicePageController
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x20 == 0) goto B15;
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x0 == 0) goto B15;
-        TailCall(Sekai.TalkWindow.Init);
+        TailCall(Sekai.CharacterArchive.ScreenLayerCharacterArchiveLive2DVoicePlayer.Initialize);
 
     B15:
         UnresolvedCall();
@@ -315,15 +303,14 @@ class OneWordCategoryVoicePageController
     private void PlayVoice(VoicePageOneWordCellViewData viewData)
     {
         if (x1 == 0) goto B6;
-        _ = CharacterArchive.Voice.OneWord.VoicePageOneWordCellViewData.IsLive2DTalk;
-        if (w0 == 0) goto B9;
+        if (x8 == 0) goto B13;
         if (x8 == 0) goto B6;
-        if (w8 == 0) goto B10;
+        if (w8 == 0) goto B14;
 
-    B9:
+    B13:
         TailCall(Sekai.CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageController.PlayTextOnlyVoice);
 
-    B10:
+    B14:
         TailCall(Sekai.CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageController.PlayLive2DTalk);
 
     B6:
@@ -391,8 +378,8 @@ class OneWordCategoryVoicePageController
 
     private void Sekai.CharacterArchive.Voice.IVoicePageController.OpenFilerDialog(Action onDecideFilter)
     {
-        // Generated implementations: 1, 80 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        // Generated implementations: 1, 76 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -400,10 +387,10 @@ class OneWordCategoryVoicePageController
         UnresolvedCall();
         UnresolvedCall();
 
-    B17:
+    B21:
         UnresolvedCall();
-        CallConstructor<CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageController.<>c__DisplayClass22_0>(/* … */);
-        if (x20 == 0) goto B14;
+        CallConstructor<System.Object>(/* … */);
+        if (x19 == 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -413,13 +400,20 @@ class OneWordCategoryVoicePageController
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B14;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
+        if (x20 == 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
+        if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
-        _ = CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageModel.CurrentCharacterFilterData;
-        if (x0 == 0) goto B14;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B14;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B14;
-        TailCall(Sekai.CharacterArchive.CharacterArchiveVoiceOneWordCategoryFilterDialog.Setup);
+        CharacterArchive.CharacterArchiveVoiceOneWordCategoryFilterDialog.Setup(/* … */);
+        return;
 
     B14:
         UnresolvedCall();
@@ -462,35 +456,38 @@ class OneWordCategoryVoicePageController
 
     private IEnumerator Sekai.CharacterArchive.Voice.IVoicePageController.UpdateCells(CharacterArchivePageBase page, int pageIndex)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageController.<Sekai-CharacterArchive-Voice-IVoicePageController-UpdateCells>d__18>(/* … */);
-        if (x22 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     private void Sekai.CharacterArchive.Voice.IVoicePageController.UpdatePageIndex(int pageIndex)
     {
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageModel.UpdatePage);
+        if (x19 == 0) goto B8;
+        CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageModel.GetViewDataList(/* … */);
+        TailCall(Unresolved);
 
-    B5:
+    B8:
         UnresolvedCall();
     }
 
     private UnitType Sekai.CharacterArchive.Voice.IVoicePageController.get_CurrentFilterUnitType()
     {
+        if (x19 == 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
-        _ = CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageModel.CurrentCharacterFilterData;
-        if (x0 == 0) goto B7;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B7;
         return Result();
 
     B7:
@@ -577,10 +574,31 @@ class OneWordCategoryVoicePageController
 
     public bool get_ExistsViewData()
     {
-        if (x0 == 0) goto B14;
-        TailCall(Sekai.CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageModel.get_ExistsViewData);
+        if (x19 == 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        UnresolvedCall();
 
-    B14:
+    B18:
+        if (x19 == 0) goto B26;
+        if (x9 == 0) goto B23;
+
+    B21:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B24;
+        if (ArmCondition.NE) goto B21;
+
+    B23:
+        UnresolvedCall();
+        goto B25;
+
+    B24:
+
+    B25:
+        CallIndirect(x8);
+        // cmp w0, #0
+        return Result();
+
+    B26:
         UnresolvedCall();
     }
 

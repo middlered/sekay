@@ -30,6 +30,68 @@ class MusicScoreDetailInfoView
         UnresolvedCall();
     }
 
+    private void FitLevelPlate()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B23;
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x21 == 0) goto B23;
+        if (x0 == 0) goto B23;
+        _ = UnityEngine.RectOffset.horizontal;
+        if (x0 == 0) goto B23;
+        CallIndirect(x9);
+        if (x0 == 0) goto B23;
+        CallIndirect(x9);
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if (x0 == 0) goto B23;
+        _ = UnityEngine.RectTransform.sizeDelta;
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+
+    B16:
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        if (x21 == 0) goto B23;
+        // fcmp s1, s0
+        _ = UnityEngine.RectTransform.sizeDelta;
+        UnityEngine.RectTransform.set_sizeDelta(/* … */);
+        if (x20 == 0) goto B23;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B22;
+
+    B20:
+        if (x19 == 0) goto B23;
+        _ = UnityEngine.RectTransform.sizeDelta;
+        UnityEngine.RectTransform.set_sizeDelta(/* … */);
+        // cmp w21, w8
+        if (ArmCondition.LT) goto B20;
+
+    B22:
+        return;
+
+    B23:
+        UnresolvedCall();
+    }
+
     public void Hide()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
@@ -66,6 +128,57 @@ class MusicScoreDetailInfoView
 
     B2:
         TailCall(Sekai.Extensions.AnimatorExtensions.InitializeState);
+    }
+
+    private void KeepLevelBaseline()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B19;
+        CallIndirect(x9);
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+
+    B11:
+        if (x8 == 0) goto B19;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
+        if (x0 == 0) goto B19;
+        _ = UI.CustomTextMesh.FontSize;
+        if (w8 != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        MusicUtility.GetPlusLiftSize(/* … */);
+
+    B17:
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        if (x20 == 0) goto B19;
+        CallIndirect(x9);
+        return;
+
+    B19:
+        UnresolvedCall();
     }
 
     public void OnPause()
@@ -144,6 +257,11 @@ class MusicScoreDetailInfoView
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x8 == 0) goto B8;
@@ -154,7 +272,29 @@ class MusicScoreDetailInfoView
         if (x0 == 0) goto B62;
         // cmp w20, #0
         UI.CustomTextMesh.set_FontSize(/* … */);
-        if ((w20 & (1UL << 0)) == 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B82;
+        UnresolvedCall();
+
+    B82:
+        if ((w8 & (1UL << 0)) != 0) goto B84;
+        UnresolvedCall();
+
+    B84:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B86;
+        UnresolvedCall();
+
+    B86:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B89;
+        if (x0 == 0) goto B62;
+        _ = UI.CustomTextMesh.FontSize;
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+
+    B89:
+        if ((w20 & (1UL << 0)) == 0) goto B93;
+        if (x21 == 0) goto B62;
+        UI.CustomTextMesh.set_FontSize(/* … */);
         UnresolvedCall();
         System.String.Format(/* … */);
         goto B17;
@@ -173,20 +313,29 @@ class MusicScoreDetailInfoView
         UnresolvedCall();
 
     B13:
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B92;
         UnresolvedCall();
 
-    B15:
+    B92:
         TailCall(CP.LogUtility.LogError);
 
-    B16:
+    B93:
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        if (x21 == 0) goto B62;
+        UI.CustomTextMesh.set_FontSize(/* … */);
 
     B17:
         if (x8 == 0) goto B62;
-        System.Int32.ToString(/* … */);
+        if (w9 != 0) goto B97;
+        UnresolvedCall();
+
+    B97:
+        MusicUtility.FormatPlayLevel(/* … */);
         System.String.Concat(/* … */);
-        if (x20 == 0) goto B62;
+        if (x21 == 0) goto B62;
         UI.CustomTextMesh.SetText(/* … */);
+        MusicScoreMaker.OutGame.MusicScoreDetailInfoView.KeepLevelBaseline(/* … */);
+        MusicScoreMaker.OutGame.MusicScoreDetailInfoView.FitLevelPlate(/* … */);
         if (x8 == 0) goto B62;
         if (x0 == 0) goto B62;
         UI.CustomTextMesh.SetText(/* … */);

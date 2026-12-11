@@ -34,9 +34,8 @@ class ScreenLayerMusicScoreMakerCreatePresenter
         if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
         CallIndirect(x9);
-        if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
-        TailCall(Sekai.MusicScoreMaker.OutGame.Common.ScreenBackground.Dispose);
+        TailCall(Sekai.MusicScoreMaker.OutGame.Create.ScreenLayerMusicScoreMakerCreateView.Dispose);
 
     B12:
         UnresolvedCall();
@@ -90,11 +89,12 @@ class ScreenLayerMusicScoreMakerCreatePresenter
 
     public UniTask<bool> OnBackBeforeContentAsync()
     {
-        // Async MoveNext: 1008 bytes, 65 blocks, 25 conditional branches.
+        // Async MoveNext: 1004 bytes, 62 blocks, 23 conditional branches.
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryPresenterBase.RequestBackAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryPresenterBase.get_IsEnableBackContent x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Create.ScreenLayerMusicScoreMakerCreatePresenter.get_Category x2
         // Async call: System.Threading.CancellationToken.get_None x1
-        // Generated implementations: 2, 1100 bytes total.
+        // Generated implementations: 2, 1096 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -166,20 +166,15 @@ class ScreenLayerMusicScoreMakerCreatePresenter
 
     public void Setup(ScreenLayerMusicScoreMakerCreateView view)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
-        if (x20 == 0) goto B11;
         if (x0 == 0) goto B11;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (x0 == 0) goto B11;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (x0 == 0) goto B11;
-        MusicScoreMaker.OutGame.Common.ScreenBackground.Initialize(/* … */);
+        MusicScoreMaker.OutGame.Create.ScreenLayerMusicScoreMakerCreateView.Setup(/* … */);
         if (w8 != 0) goto B8;
         UnresolvedCall();
 
@@ -198,10 +193,11 @@ class ScreenLayerMusicScoreMakerCreatePresenter
 
     public UniTask SetupCategoryAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1576 bytes, 107 blocks, 44 conditional branches.
+        // Async MoveNext: 1560 bytes, 103 blocks, 42 conditional branches.
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryPresenterBase.OnEnterAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryPresenterBase.SetupAsync x1
-        // Generated implementations: 2, 1588 bytes total.
+        // Async call: Sekai.MusicScoreMaker.OutGame.Create.ScreenLayerMusicScoreMakerCreatePresenter.get_Category x2
+        // Generated implementations: 2, 1572 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

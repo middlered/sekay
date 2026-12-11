@@ -43,6 +43,16 @@ class SortFilterSettingData
         return Result();
     }
 
+    public CardList.FilterIllustVariant[] get_FilterIllustVariants()
+    {
+        return Result();
+    }
+
+    public CardList.FilterMemorial get_FilterMemorial()
+    {
+        return Result();
+    }
+
     public CardList.FilterUnit get_FilterUnit()
     {
         return Result();
@@ -94,6 +104,16 @@ class SortFilterSettingData
     }
 
     public void set_FilterEpisode(CardList.FilterEpisode value)
+    {
+        return;
+    }
+
+    public void set_FilterIllustVariants(CardList.FilterIllustVariant[] value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_FilterMemorial(CardList.FilterMemorial value)
     {
         return;
     }

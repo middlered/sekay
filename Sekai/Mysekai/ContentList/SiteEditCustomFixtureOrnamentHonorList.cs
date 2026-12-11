@@ -461,23 +461,22 @@ class SiteEditCustomFixtureOrnamentHonorList
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B10;
         // cmp w8, #4
-        if (ArmCondition.EQ) goto B7;
+        if (ArmCondition.EQ) goto B14;
         // cmp w8, #3
-        if (ArmCondition.NE) goto B9;
+        if (ArmCondition.NE) goto B15;
         goto B11;
 
-    B7:
+    B14:
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B10;
-        return Result();
-
-    B12:
-        goto B11;
+        if ((w0 & (1UL << 0)) != 0) goto B9;
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B16;
 
     B9:
         return Result();
@@ -486,6 +485,12 @@ class SiteEditCustomFixtureOrnamentHonorList
 
     B11:
         TailCall(System.String.op_Equality);
+
+    B15:
+        return Result();
+
+    B16:
+        goto B11;
     }
 
     private bool IsValidFilter(UserResource target)

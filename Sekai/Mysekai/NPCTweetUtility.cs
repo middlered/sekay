@@ -31,28 +31,13 @@ class NPCTweetUtility
         if (x0 == 0) goto B25;
         Mysekai.AvatarDataStore.FindNPC(/* … */);
         if (x0 == 0) goto B6;
-        _ = Mysekai.NPCHFSMController.EnableFileLog;
-        if (w0 == 0) goto B18;
-        if (w8 != 0) goto B15;
-        UnresolvedCall();
-
-    B15:
-        Mysekai.NPCAvatarEyeDataStore.FindBy(/* … */);
-        if (w8 != 0) goto B17;
-        UnresolvedCall();
-
-    B17:
-        Mysekai.NPCAvatarDefaultFacialDataStore.FindBy(/* … */);
-        Mysekai.NPCAvatarEyeDataStore.FindBy(/* … */);
-
-    B18:
         Mysekai.NPCAvatarPresenter.ChangeEyePattern(/* … */);
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B23;
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B21:
+    B26:
         Mysekai.NPCAvatarDefaultFacialDataStore.FindBy(/* … */);
         goto B24;
 

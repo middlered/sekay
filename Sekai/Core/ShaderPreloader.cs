@@ -107,7 +107,7 @@ class ShaderPreloader
         if (w0 == 0) goto B8;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B13;
-        AssetBundleManager.CheckNeedsDownload(/* … */);
+        AssetBundleManager.CheckNeedsDownloadWithDependencies(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B9;
 
     B8:

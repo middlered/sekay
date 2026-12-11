@@ -10,7 +10,7 @@ class SpecialTrainingConfirmDialog
 
     private IEnumerator LoadAssets(CardThumbnailViewDataBase data)
     {
-        // Generated implementations: 6, 880 bytes total.
+        // Generated implementations: 6, 916 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

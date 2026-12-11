@@ -49,7 +49,7 @@ class UIPartsAdRewardListCell
         // Async MoveNext: 1232 bytes, 74 blocks, 22 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
-        // Async call: Sekai.AssetBundleManager.CheckNeedsDownload x1
+        // Async call: Sekai.AssetBundleManager.CheckNeedsDownloadWithDependencies x1
         // Async call: Sekai.AssetManager.DownloadAssetBundle x1
         // Async call: Sekai.AssetManager.LoadAssetBundle x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1

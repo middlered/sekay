@@ -52,7 +52,7 @@ class Penlight
     {
         if ((w8 & (1UL << 0)) == 0) goto B65;
         _ = UnityEngine.Component.gameObject;
-        if (w9 == 0) goto B66;
+        if (w9 == 0) goto B71;
 
     B63:
         if (x0 != 0) goto B67;
@@ -63,41 +63,65 @@ class Penlight
         _ = UnityEngine.Component.gameObject;
         if (w9 != 0) goto B63;
 
-    B66:
+    B71:
         UnresolvedCall();
-        if (x21 == 0) goto B44;
+        if (x22 == 0) goto B44;
 
     B67:
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B44;
-        goto B49;
+        goto B73;
 
     B7:
         if (x8 == 0) goto B44;
 
-    B49:
-        // cmp x25, x9
-        if (ArmCondition.GE) goto B57;
-        if (x0 == 0) goto B50;
+    B73:
+        // cmp x27, x9
+        if (ArmCondition.GE) goto B89;
+        if (x0 == 0) goto B74;
         UnityEngine.Renderer.GetPropertyBlock(/* … */);
 
-    B50:
-        if (x21 == 0) goto B32;
-        if (w8 != 0) goto B53;
-        UnresolvedCall();
+    B74:
+        if (x22 == 0) goto B32;
+        if (w8 == 0) goto B80;
+        if ((w8 & (1UL << 0)) == 0) goto B81;
 
-    B53:
-        _ = Core.VirtualLive.PenlightColorData.ExistMasterPenlightColor;
-        if ((w8 & (1UL << 0)) == 0) goto B55;
-        if (w9 != 0) goto B25;
+    B77:
+        if (w8 == 0) goto B82;
+
+    B78:
+        if (x8 != 0) goto B83;
+        goto B87;
+
+    B80:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B77;
+
+    B81:
+        UnresolvedCall();
+        if (w8 != 0) goto B78;
+
+    B82:
+        UnresolvedCall();
+        if (x8 == 0) goto B87;
+
+    B83:
+        if (w9 != 0) goto B85;
+        UnresolvedCall();
+        if (x8 == 0) goto B44;
+
+    B85:
+        _ = MasterPenlightColorModel.IsExist;
+        if ((w8 & (1UL << 0)) == 0) goto B87;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
     B25:
         if (x11 == 0) goto B44;
         goto B31;
 
-    B55:
-        if (w9 != 0) goto B29;
+    B87:
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
     B29:
@@ -108,28 +132,28 @@ class Penlight
 
     B32:
         if (x8 == 0) goto B44;
-        // cmp x25, x9
+        // cmp x27, x9
         if (ArmCondition.HS) goto B45;
         if (x0 == 0) goto B7;
         UnityEngine.Renderer.SetPropertyBlock(/* … */);
         goto B7;
 
-    B57:
-        if (x21 == 0) goto B44;
+    B89:
+        if (x22 == 0) goto B44;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B60;
+        if (ArmCondition.LT) goto B91;
 
     B39:
-        if (w8 != 0) goto B58;
+        if (w8 != 0) goto B50;
         UnresolvedCall();
 
-    B58:
-        if (x20 == 0) goto B44;
+    B50:
+        if (x21 == 0) goto B44;
         UnityEngine.Renderer.set_enabled(/* … */);
-        // cmp w22, w8
+        // cmp w23, w8
         if (ArmCondition.LT) goto B39;
 
-    B60:
+    B91:
         return;
 
     B44:
@@ -145,10 +169,10 @@ class Penlight
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         Core.VirtualLive.PenlightColorData.GetRandom(/* … */);
         Core.VirtualLive.Penlight.ChangeColor(/* … */);
         return;
@@ -216,13 +240,12 @@ class Penlight
         UnresolvedCall();
         CallConstructor<UnityEngine.MaterialPropertyBlock>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B10:
+    B11:
         Core.VirtualLive.Penlight.ChangeColor(/* … */);
-        Core.VirtualLive.Penlight.ChangeAlpha(/* … */);
-        return;
+        TailCall(Sekai.Core.VirtualLive.Penlight.ChangeAlpha);
 
     B8:
         UnresolvedCall();

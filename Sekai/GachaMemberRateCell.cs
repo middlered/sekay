@@ -306,7 +306,7 @@ class GachaMemberRateCell
 
     B14:
         if (x19 == 0) goto B46;
-        // cmp w25, #1
+        // cmp w22, #1
         if (ArmCondition.LT) goto B38;
         if (x21 == 0) goto B61;
         if (x0 == 0) goto B46;
@@ -319,9 +319,10 @@ class GachaMemberRateCell
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnityEngine.U2D.SpriteAtlas.GetSprite(/* … */);
-        if (x22 == 0) goto B46;
-        GachaOmakeIcon.SetImage(/* … */);
-        // cmp w25, #1
+        if (x25 == 0) goto B46;
+        if (x0 == 0) goto B46;
+        UnityEngine.UI.Image.set_sprite(/* … */);
+        // cmp w22, #1
         if (ArmCondition.EQ) goto B38;
         if (x0 == 0) goto B46;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -333,9 +334,10 @@ class GachaMemberRateCell
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnityEngine.U2D.SpriteAtlas.GetSprite(/* … */);
-        if (x22 == 0) goto B46;
-        GachaOmakeIcon.SetImage(/* … */);
-        // cmp w25, #2
+        if (x25 == 0) goto B46;
+        if (x0 == 0) goto B46;
+        UnityEngine.UI.Image.set_sprite(/* … */);
+        // cmp w22, #2
         if (ArmCondition.EQ) goto B38;
         if (x0 == 0) goto B46;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -348,7 +350,8 @@ class GachaMemberRateCell
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnityEngine.U2D.SpriteAtlas.GetSprite(/* … */);
         if (x20 == 0) goto B46;
-        GachaOmakeIcon.SetImage(/* … */);
+        if (x0 == 0) goto B46;
+        UnityEngine.UI.Image.set_sprite(/* … */);
 
     B38:
         return;

@@ -5,11 +5,11 @@ class CommunicationWhileDoingWaitLowerState
 {
     public CommunicationWhileDoingWaitLowerState(NPCAvatarPresenter presenter, NPCAvatarModel model, NPCUpperStateResult arrivalContext, MasterMysekaiCharacterTalk masterTalk, NPCAvatarAITalkData talkData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -19,10 +19,7 @@ class CommunicationWhileDoingWaitLowerState
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<Mysekai.NPCLowerStateBase>(/* … */);
         UnresolvedCall();
         TailCall(Unresolved);
     }
@@ -211,15 +208,15 @@ class CommunicationWhileDoingWaitLowerState
         if ((w9 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
-        goto B10;
+        goto B19;
 
     B8:
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B19;
 
     B9:
         UnresolvedCall();
 
-    B10:
+    B19:
         UnresolvedCall();
         UnresolvedCall();
         Mysekai.NPCTalkReservationUtility.IsHoldingReservation(/* … */);
@@ -421,7 +418,7 @@ class CommunicationWhileDoingWaitLowerState
         if ((w0 & (1UL << 0)) != 0) goto B5;
         if (x8 == 0) goto B34;
         // cmp w9, w8
-        if (ArmCondition.NE) goto B27;
+        if (ArmCondition.NE) goto B57;
 
     B18:
         _ = Mysekai.NPCAvatarPresenter.NavMeshAgent;
@@ -443,7 +440,7 @@ class CommunicationWhileDoingWaitLowerState
         if (ArmCondition.LE) goto B5;
         goto B30;
 
-    B27:
+    B57:
         Mysekai.NPCTalkReservationUtility.IsHoldingReservation(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
         Mysekai.CommunicationWhileDoingWaitLowerState.IsSubCharacterOnPlan(/* … */);
@@ -698,10 +695,10 @@ class CommunicationWhileDoingWaitLowerState
         if (x1 == 0) goto B7;
         if (x8 == 0) goto B7;
         // cmp w9, w8
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B8;
         return Result();
 
-    B4:
+    B8:
         Mysekai.NPCTalkReservationUtility.IsHoldingReservation(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
         return Result();
@@ -725,13 +722,13 @@ class CommunicationWhileDoingWaitLowerState
 
     B5:
         if (x8 == 0) goto B20;
-        if (x9 == 0) goto B9;
+        if (x9 == 0) goto B21;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B9;
+        if (ArmCondition.LO) goto B21;
         // cmp x9, x8
         if (ArmCondition.EQ) goto B19;
 
-    B9:
+    B21:
         TailCall(Sekai.Mysekai.NPCTalkReservationUtility.IsHoldingReservation);
 
     B10:
@@ -860,16 +857,13 @@ class CommunicationWhileDoingWaitLowerState
         Mysekai.NPCAvatarAIModel.SetAITalkDataDirectly(/* … */);
         if (x0 == 0) goto B37;
         _ = Mysekai.NPCAvatarAITalkData.TargetFixture;
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B38;
         if (x8 == 0) goto B37;
         if (x9 == 0) goto B37;
         Mysekai.FixtureController.SetNPCOnlyTalkUsingFlag(/* … */);
 
-    B27:
-        if ((w8 & (1UL << 0)) != 0) goto B29;
-        UnresolvedCall();
-
-    B29:
+    B38:
+        Mysekai.NPCTalkReservationUtility.IssuePlanId(/* … */);
         _ = UnityEngine.Time.time;
         if (x21 == 0) goto B37;
         UnresolvedCall();
@@ -1400,14 +1394,8 @@ class CommunicationWhileDoingWaitLowerState
         if (x8 == 0) goto B33;
         Mysekai.NPCCommonSomeCharacterTalkUtility.IsReachable(/* … */);
         if (w0 == 0) goto B32;
-        if (x0 == 0) goto B33;
-        _ = Mysekai.NPCAvatarPresenter.ActionModel;
-        if (x0 == 0) goto B18;
-        if (x8 == 0) goto B18;
-        // cmp x8, x22
-        if (ArmCondition.NE) goto B8;
-
-    B18:
+        Mysekai.NPCTalkReservationUtility.IsHoldingOtherPlanReservation(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B8;
         if (x8 == 0) goto B33;
         if (x0 == 0) goto B33;
         Mysekai.NPCHFSMController.TryCancel(/* … */);
@@ -1530,25 +1518,14 @@ class CommunicationWhileDoingWaitLowerState
         Mysekai.NPCAvatarAITalkDataFactory.TryCreateWaitingWithCommunicationTalkData(/* … */);
         if (w0 == 0) goto B19;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        _ = UnityEngine.Time.time;
-        if (x19 == 0) goto B18;
-        _ = Mysekai.NPCAvatarPresenter.ActionModel;
-        if (x0 == 0) goto B19;
-        _ = Mysekai.NPCAvatarPresenter.ActionModel;
-        if (x0 == 0) goto B20;
-        Mysekai.NPCActionModel.TrySetTalkReservation(/* … */);
+        CallConstructor<Mysekai.NPCTalkReservation>(/* … */);
+        Mysekai.NPCTalkReservationUtility.TryReserve(/* … */);
         if (w0 == 0) goto B19;
         if (x0 == 0) goto B20;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B17;
+        if ((w0 & (1UL << 0)) != 0) goto B18;
         if (x0 == 0) goto B20;
         UnresolvedCall();
-
-    B17:
-        return Result();
 
     B18:
 
@@ -1931,7 +1908,7 @@ class CommunicationWhileDoingWaitLowerState
         if ((w0 & (1UL << 0)) != 0) goto B16;
         if (x8 == 0) goto B47;
         // cmp w9, w8
-        if (ArmCondition.NE) goto B31;
+        if (ArmCondition.NE) goto B62;
 
     B29:
         Mysekai.CommunicationWhileDoingWaitLowerState.CanStartFinalApproach(/* … */);
@@ -1939,7 +1916,7 @@ class CommunicationWhileDoingWaitLowerState
         Mysekai.CommunicationWhileDoingWaitLowerState.StartFinalApproach(/* … */);
         goto B16;
 
-    B31:
+    B62:
         Mysekai.NPCTalkReservationUtility.IsHoldingReservation(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B16;
         Mysekai.CommunicationWhileDoingWaitLowerState.IsSubCharacterOnPlan(/* … */);

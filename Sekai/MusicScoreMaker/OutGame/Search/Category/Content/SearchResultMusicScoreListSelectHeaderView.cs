@@ -143,10 +143,15 @@ class SearchResultMusicScoreListSelectHeaderView
         MasterDataManager.GetMasterMusicAll(/* … */);
         if (x0 == 0) goto B39;
         if (x8 == 0) goto B39;
+        if (x22 == 0) goto B39;
         if (x0 == 0) goto B39;
-        MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.FilteredMusicElementCell.Setup(/* … */);
+        UI.CustomTextMesh.SetText(/* … */);
         if (x0 == 0) goto B39;
-        MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.FilteredMusicElementCell.Show(/* … */);
+        TMPro.TextMeshProUGUI.CalculateLayoutInputHorizontal(/* … */);
+        if (x0 == 0) goto B39;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B39;
+        UnityEngine.GameObject.SetActive(/* … */);
         // cmn w8, #1
         if (ArmCondition.EQ) goto B23;
 
@@ -168,7 +173,9 @@ class SearchResultMusicScoreListSelectHeaderView
 
     B20:
         if (x0 == 0) goto B39;
-        MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.FilteredMusicElementCell.Hide(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B39;
+        UnityEngine.GameObject.SetActive(/* … */);
         // cmn w8, #1
         if (ArmCondition.NE) goto B13;
 
@@ -188,17 +195,22 @@ class SearchResultMusicScoreListSelectHeaderView
     B29:
         MusicScoreMaker.OutGame.Search.Category.Content.SearchResultMusicScoreListSelectHeaderView.GetSearchCategoryText(/* … */);
         if (x21 == 0) goto B39;
-        MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.FilteredMusicElementCell.Setup(/* … */);
         if (x0 == 0) goto B39;
-        MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.FilteredMusicElementCell.Show(/* … */);
-        if (w8 == 0) goto B46;
+        UI.CustomTextMesh.SetText(/* … */);
+        if (x0 == 0) goto B39;
+        TMPro.TextMeshProUGUI.CalculateLayoutInputHorizontal(/* … */);
+        if (x0 == 0) goto B39;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B39;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (w9 == 0) goto B60;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B38;
 
     B36:
         TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);
 
-    B46:
+    B60:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B36;

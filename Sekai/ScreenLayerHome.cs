@@ -104,6 +104,154 @@ class ScreenLayerHome
         UnresolvedCall();
     }
 
+    private void ApplyDisplayMode(ScreenLayerHome.HomeDisplayMode mode)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B6;
+        goto B45;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B45;
+
+    B6:
+        // cmp w20, #1
+        ScreenManager.EnableRenderArea(/* … */);
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B11;
+        ScreenLayerHome.SetMemberIllustUiVisible(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        CP.GameObjectUtility.OrNull<object>(/* … */);
+        if (x0 == 0) goto B15;
+        HomeMemberIllustView.Show(/* … */);
+        goto B15;
+
+    B11:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B33;
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+
+    B13:
+        CP.GameObjectUtility.OrNull<object>(/* … */);
+        if (x0 == 0) goto B15;
+
+    B14:
+        HomeMemberIllustView.Hide(/* … */);
+
+    B15:
+        if (w8 == 0) goto B22;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B23;
+
+    B17:
+        if (w8 == 0) goto B25;
+
+    B18:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B26;
+
+    B19:
+        if (w9 == 0) goto B28;
+
+    B20:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B29;
+        goto B31;
+
+    B22:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B17;
+
+    B23:
+        if (x0 == 0) goto B45;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (w8 != 0) goto B18;
+
+    B25:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B19;
+
+    B26:
+        if (x0 == 0) goto B45;
+        // cmp w20, #1
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (w9 != 0) goto B20;
+
+    B28:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B31;
+
+    B29:
+        // cmp w20, #1
+        if (w8 == 0) goto B36;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B37;
+
+    B31:
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B39;
+
+    B32:
+        TailCall(Sekai.ScreenLayerHome.RefreshMemberIllustAreaTalkBadge);
+
+    B33:
+        ScreenLayerHome.SetMemberIllustUiVisible(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+
+    B34:
+        UnresolvedCall();
+        CP.GameObjectUtility.OrNull<object>(/* … */);
+        if (x0 != 0) goto B14;
+        goto B15;
+
+    B36:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B31;
+
+    B37:
+        if (x0 == 0) goto B45;
+        UnityEngine.UI.Image.set_sprite(/* … */);
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B32;
+
+    B39:
+        if (w9 == 0) goto B43;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B44;
+
+    B41:
+        if (x0 == 0) goto B45;
+        TailCall(UnityEngine.GameObject.SetActive);
+
+    B43:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B41;
+
+    B44:
+        return;
+
+    B45:
+        UnresolvedCall();
+    }
+
     protected override void Awake()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
@@ -112,7 +260,7 @@ class ScreenLayerHome
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B39;
+        if (x0 != 0) goto B45;
         goto B36;
 
     B4:
@@ -138,13 +286,13 @@ class ScreenLayerHome
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B36;
 
-    B39:
+    B45:
         ScreenManager.GetLayerComponent<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B36;
         ScreenLayerArea.Play(/* … */);
         if (x8 == 0) goto B36;
-        if (x22 == 0) goto B36;
+        if (x23 == 0) goto B36;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         System.Delegate.Combine(/* … */);
@@ -182,22 +330,22 @@ class ScreenLayerHome
         if (x0 == 0) goto B36;
         ScreenManager.GetLayerComponent<object>(/* … */);
         UnresolvedCall();
-        if (x20 == 0) goto B36;
+        if (x21 == 0) goto B36;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         System.Delegate.Combine(/* … */);
-        if (x0 == 0) goto B43;
+        if (x0 == 0) goto B49;
         // cmp x9, x1
         if (ArmCondition.NE) goto B37;
         // cmp x9, x1
         if (ArmCondition.NE) goto B37;
         UnresolvedCall();
-        if (x20 != 0) goto B26;
+        if (x21 != 0) goto B26;
         goto B36;
 
-    B43:
+    B49:
         UnresolvedCall();
-        if (x20 == 0) goto B36;
+        if (x21 == 0) goto B36;
 
     B26:
         UnresolvedCall();
@@ -242,6 +390,44 @@ class ScreenLayerHome
         UnresolvedCall();
     }
 
+    private bool CanShowMemberIllust(bool isPreferred)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (w20 == 0) goto B5;
+        if (w8 == 0) goto B6;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B7;
+
+    B5:
+        return Result();
+
+    B6:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+
+    B7:
+        if (x0 == 0) goto B9;
+        TailCall(Sekai.HomeMemberIllustView.HasAnyDisplaySlot);
+
+    B9:
+        UnresolvedCall();
+    }
+
+    private void CancelMemberIllustModeSwitchToArea()
+    {
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
+        if (x0 == 0) goto B3;
+        TailCall(System.Threading.CancellationTokenSource.Cancel);
+
+    B3:
+        return;
+    }
+
     public void ChangeArea(int areaId, bool forceReloadResource = false)
     {
         if (x8 == 0) goto B12;
@@ -273,14 +459,14 @@ class ScreenLayerHome
     public void ChangeAreaAndFocusShop(MenuScreenType screenType, int areaId, int shopId = 0, object commonValue, bool open = false)
     {
         // Generated implementations: 2, 316 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B15:
+    B16:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<>c__DisplayClass174_0>(/* … */);
+        CallConstructor<ScreenLayerHome.<>c__DisplayClass287_0>(/* … */);
         if (x20 == 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
@@ -309,12 +495,12 @@ class ScreenLayerHome
     private IEnumerator ChangeScreen(MenuScreenType targetScreenType, object commonValue)
     {
         // Generated implementations: 6, 1200 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<ChangeScreen>d__176>(/* … */);
+        CallConstructor<ScreenLayerHome.<ChangeScreen>d__289>(/* … */);
         if (x22 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
@@ -439,14 +625,20 @@ class ScreenLayerHome
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;
         UserDataManager.CheckUnreadArchiveEventStory(/* … */);
+        StoryViewUtility.HasUnreadArchivePairEpisode(/* … */);
         EventUtility.CheckNewArchiveEvent(/* … */);
-        if (x8 == 0) goto B9;
+        if (x0 == 0) goto B9;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B9;
         _ = UnityEngine.Component.gameObject;
         GachaUtility.CanSpinAnyColorfulPassOrDailyFreeGacha(/* … */);
-        if (x19 == 0) goto B9;
+        if (x20 == 0) goto B9;
         UnityEngine.GameObject.SetActive(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
+        ScreenLayerHome.RefreshMemberIllustAreaTalkBadge(/* … */);
+
+    B19:
         return;
 
     B9:
@@ -752,7 +944,7 @@ class ScreenLayerHome
 
     private UniTask CheckObtainMaterialAutoExchangeMusicVocal()
     {
-        // Async MoveNext: 2328 bytes, 133 blocks, 52 conditional branches.
+        // Async MoveNext: 2332 bytes, 133 blocks, 52 conditional branches.
         // Async call: Sekai.DialogUtility.ShowGetResourceScrollDialogAsync x2
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.ScreenLayerHome.CreateAutoExchangeVocalDisplayResources x1
@@ -761,7 +953,7 @@ class ScreenLayerHome
         // Async call: System.Linq.Enumerable.Distinct<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x2
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 4, 2480 bytes total.
+        // Generated implementations: 4, 2484 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -801,7 +993,7 @@ class ScreenLayerHome
     private void CheckUnreadStory()
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -811,9 +1003,9 @@ class ScreenLayerHome
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<>c__DisplayClass139_0>(/* … */);
+        CallConstructor<ScreenLayerHome.<>c__DisplayClass252_0>(/* … */);
         System.Enum.ToString(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
@@ -834,10 +1026,154 @@ class ScreenLayerHome
         UnresolvedCall();
     }
 
+    private void CleanupMemberIllustEffect()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        Extensions.CancellationTokenSourceExtensions.SafeCancel(/* … */);
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnityEngine.Object.op_Inequality(/* … */);
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B7;
+        if (w8 != 0) goto B11;
+        goto B10;
+
+    B7:
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w8 != 0) goto B11;
+
+    B10:
+        UnresolvedCall();
+
+    B11:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B17;
+        if (w8 == 0) goto B20;
+
+    B13:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B21;
+
+    B14:
+        if (w8 == 0) goto B24;
+
+    B15:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B25;
+        goto B28;
+
+    B17:
+        if (w8 != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        UnityEngine.Object.Destroy(/* … */);
+        UnresolvedCall();
+        if (w8 != 0) goto B13;
+
+    B20:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B14;
+
+    B21:
+        if (w8 != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        UnityEngine.Object.Destroy(/* … */);
+        UnresolvedCall();
+        if (w8 != 0) goto B15;
+
+    B24:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B28;
+
+    B25:
+        if (w8 != 0) goto B27;
+        UnresolvedCall();
+
+    B27:
+        UnityEngine.Object.Destroy(/* … */);
+        UnresolvedCall();
+
+    B28:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w20 == 0) goto B32;
+        if (w8 != 0) goto B31;
+        UnresolvedCall();
+
+    B31:
+        AssetBundleUtility.UnloadAssetBundle(/* … */);
+
+    B32:
+        if (w21 == 0) goto B36;
+        if (w8 != 0) goto B35;
+        UnresolvedCall();
+
+    B35:
+        TailCall(Sekai.AssetBundleUtility.UnloadAssetBundle);
+
+    B36:
+        return;
+    }
+
+    private UniTask CloseEnterLoadingCoverAsync(CancellationToken ct)
+    {
+        // Async MoveNext: 1072 bytes, 58 blocks, 25 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
+        // Async call: Sekai.HomeMemberIllustEnterLoadingCover.Release x1
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Generated implementations: 2, 1084 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private UniTask CompleteBootAfterPreloadAsync(int generation, bool skipEnterPreload)
+    {
+        // Async MoveNext: 1384 bytes, 88 blocks, 35 conditional branches.
+        // Async call: CP.LogUtility.LogException x1
+        // Async call: Sekai.HomeMemberIllustEnterPreparer.PreloadOnBootAsync x1
+        // Async call: Sekai.ScreenLayer.ScreenBootDone x1
+        // Async call: Sekai.ScreenLayerHome.EnsureMemberIllustViewOnBoot x1
+        // Async call: Sekai.ScreenLayerHome.get_EnterPreparer x1
+        // Generated implementations: 2, 1396 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     private static UserResource[] CreateAutoExchangeVocalDisplayResources(UserObtainedMaterialAutoExchangeMusicVocal[] exchanges, HashSet<int> alreadyOwnedMusicVocalIds, long receivedAt, out HashSet<int> duplicatedMusicVocalIds)
     {
         // Generated implementations: 16, 1560 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B129;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -896,9 +1232,9 @@ class ScreenLayerHome
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B129:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<>c__DisplayClass106_0>(/* … */);
+        CallConstructor<ScreenLayerHome.<>c__DisplayClass217_0>(/* … */);
         if (w8 == 0) goto B5;
         if (x24 != 0) goto B9;
         goto B6;
@@ -1245,6 +1581,93 @@ class ScreenLayerHome
         UnresolvedCall();
     }
 
+    private void CreateHomeMemberIllustView()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (w8 == 0) goto B16;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B17;
+
+    B8:
+        if (x8 == 0) goto B23;
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+
+    B10:
+        if (w8 == 0) goto B25;
+
+    B11:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+
+    B12:
+        UnresolvedCall();
+
+    B13:
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        TailCall(CP.LogUtility.LogError);
+
+    B16:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B8;
+
+    B17:
+        _ = UnityEngine.Component.transform;
+        if (w8 != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        UnityEngine.Object.Instantiate<object>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B27;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B27;
+        UnityEngine.Transform.SetSiblingIndex(/* … */);
+        if (x0 == 0) goto B27;
+        TailCall(Sekai.HomeMemberIllustView.Hide);
+
+    B23:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+
+    B24:
+        UnresolvedCall();
+        if (w8 != 0) goto B11;
+
+    B25:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B12;
+        goto B13;
+
+    B27:
+        UnresolvedCall();
+    }
+
     private CommonTextListCellViewData[] CreateWebPurchaseListViewDataArray(MasterBillingShopItem[] reflectedItems)
     {
         // Generated implementations: 1, 108 bytes total.
@@ -1272,6 +1695,23 @@ class ScreenLayerHome
     B8:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         TailCall(System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>);
+    }
+
+    internal UniTask DebugStallAsync(HomeStallPoint point, CancellationToken ct)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return Result();
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return Result();
     }
 
     private void DisableAreaOperation()
@@ -1330,6 +1770,37 @@ class ScreenLayerHome
         return;
 
     B29:
+        UnresolvedCall();
+    }
+
+    public void DisposePreloadedMemberIllustEnterResources()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (x0 == 0) goto B9;
+        HomeMemberIllustView.DisposePreparedResources(/* … */);
+        if (x0 == 0) goto B9;
+        TailCall(Sekai.HomeMemberIllustView.ReleaseHeldMemorialMovie);
+
+    B9:
         UnresolvedCall();
     }
 
@@ -1615,6 +2086,195 @@ class ScreenLayerHome
         UnresolvedCall();
     }
 
+    private void EnsureMemberIllustUiCanvasGroups()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B6;
+        goto B8;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B8;
+
+    B6:
+        if (w8 == 0) goto B11;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B12;
+
+    B8:
+        if (w8 == 0) goto B19;
+
+    B9:
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B20;
+
+    B10:
+        return;
+
+    B11:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B8;
+
+    B12:
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B14:
+        if (x20 == 0) goto B32;
+        UnityEngine.GameObject.TryGetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B17;
+        goto B18;
+
+    B17:
+        UnityEngine.GameObject.AddComponent<object>(/* … */);
+
+    B18:
+        UnresolvedCall();
+        if (w8 != 0) goto B9;
+
+    B19:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B10;
+
+    B20:
+        if (w8 == 0) goto B23;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B10;
+        goto B24;
+
+    B23:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B10;
+
+    B24:
+        if (x0 == 0) goto B32;
+        _ = UnityEngine.Component.gameObject;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B27:
+        if (x20 == 0) goto B32;
+        UnityEngine.GameObject.TryGetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B30;
+        goto B31;
+
+    B30:
+        UnityEngine.GameObject.AddComponent<object>(/* … */);
+
+    B31:
+        UnresolvedCall();
+        return;
+
+    B32:
+        UnresolvedCall();
+    }
+
+    private void EnsureMemberIllustViewOnBoot()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B18;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B18;
+
+    B6:
+        ApplicationLocalSettings.LoadFromStorage(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        HomeMemberIllustConstants.IsHomeMemberIllustPublished(/* … */);
+        if (w0 == 0) goto B18;
+        if (x20 == 0) goto B11;
+        // cmp x8, x1
+        if (ArmCondition.EQ) goto B14;
+
+    B11:
+        if (x21 == 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        goto B18;
+
+    B14:
+        // cmp x8, x9
+        if (ArmCondition.NE) goto B23;
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
+
+    B16:
+        ScreenLayerHome.CreateHomeMemberIllustView(/* … */);
+        if (w8 == 0) goto B19;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B20;
+
+    B18:
+        return;
+
+    B19:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B18;
+
+    B20:
+        if (x0 == 0) goto B22;
+        TailCall(Sekai.HomeMemberIllustView.Setup);
+
+    B22:
+        UnresolvedCall();
+
+    B23:
+        UnresolvedCall();
+    }
+
+    private void EnsureRenderAreaForDisplayMode()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B9;
+        TailCall(Sekai.ScreenManager.EnableRenderArea);
+
+    B8:
+        return;
+
+    B9:
+        UnresolvedCall();
+    }
+
     private UniTask ExecuteAutoSelectPanelMission()
     {
         // Async MoveNext: 1844 bytes, 111 blocks, 44 conditional branches.
@@ -1812,6 +2472,48 @@ class ScreenLayerHome
         return Result();
     }
 
+    private UniTask FadeOutModeEffectAsync(CancellationToken ct)
+    {
+        // Async MoveNext: 1908 bytes, 116 blocks, 44 conditional branches.
+        // Async call: CP.GameObjectUtility.IsNull<object> x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
+        // Async call: Sekai.AssetBundleUtility.UnloadAssetBundle x1
+        // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCancel x1
+        // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
+        // Async call: System.Threading.CancellationTokenSource.Dispose x1
+        // Async call: System.Threading.CancellationTokenSource.get_Token x1
+        // Async call: System.TimeSpan.FromSeconds x1
+        // Async call: UnityEngine.Object.Destroy x1
+        // Async call: UnityEngine.Object.op_Equality x1
+        // Async call: UnityEngine.ParticleSystem.Stop x1
+        // Generated implementations: 2, 1920 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private void FallBackToAreaOnEnter()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B2;
+        return;
+
+    B2:
+        ScreenLayerHome.RecoverFromInterruptedModeSwitch(/* … */);
+        if (x0 == 0) goto B4;
+        HomeMemberIllustView.ReleaseHeldMemorialMovie(/* … */);
+        TailCall(Sekai.ScreenLayerHome.ApplyDisplayMode);
+
+    B4:
+        UnresolvedCall();
+    }
+
     private KeyValuePair<Tuple<string, int>, UserMissionStatus>[] GetCompleteBonusMissions()
     {
         // Generated implementations: 1, 380 bytes total.
@@ -1845,6 +2547,217 @@ class ScreenLayerHome
         TailCall(System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>);
 
     B10:
+        UnresolvedCall();
+    }
+
+    private static CanvasGroup GetOrAddCanvasGroup(GameObject target)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B6;
+        UnityEngine.GameObject.TryGetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B5;
+        return Result();
+
+    B5:
+        UnityEngine.GameObject.AddComponent<object>(/* … */);
+        return Result();
+
+    B6:
+        UnresolvedCall();
+    }
+
+    public override object GetStackObject()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if ((w9 & (1UL << 0)) == 0) goto B4;
+        UnresolvedCall();
+        return Result();
+
+    B4:
+        UnresolvedCall();
+        return Result();
+    }
+
+    private bool HasAnyUnreadActionSet()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B31;
+        if (x8 == 0) goto B31;
+        if (x0 == 0) goto B28;
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
+        if (x0 == 0) goto B31;
+        System.Collections.Generic.Dictionary.ValueCollection<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B7:
+        System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B27;
+        if ((w9 & (1UL << 0)) != 0) goto B11;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B12;
+        goto B13;
+
+    B11:
+        if ((w9 & (1UL << 0)) != 0) goto B13;
+
+    B12:
+        UnresolvedCall();
+
+    B13:
+        UnresolvedCall();
+        UnresolvedCall();
+        ScreenLayerHome.IsAvailableArea(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        if (x21 == 0) goto B30;
+        if (w8 != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        AreaUtility.CheckDisplayTimeLineType(/* … */);
+        if (w0 == 0) goto B21;
+        ScreenLayerHome.HasUnreadScenario(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B27;
+
+    B21:
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        if (w8 != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
+        AreaUtility.CheckDisplayTimeLineType(/* … */);
+        if (w0 == 0) goto B7;
+        ScreenLayerHome.HasUnreadScenario(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B7;
+
+    B27:
+        System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
+        goto B29;
+
+    B28:
+
+    B29:
+        return Result();
+
+    B30:
+        UnresolvedCall();
+
+    B31:
+        UnresolvedCall();
+        goto B36;
+        goto B36;
+        goto B36;
+        goto B36;
+        goto B36;
+
+    B36:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B39;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x19 == 0) goto B29;
+        UnresolvedCall();
+
+    B39:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    private static bool HasUnreadScenario(UserActionSet[] actionSets, AreaTimeType areaTimeType)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B19;
+        // cmp w8, #0
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B18;
+        goto B7;
+
+    B5:
+        AreaUtility.IsMatchAreaTimeType(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B18;
+
+    B6:
+        // cmp w8, w9
+        if (ArmCondition.GE) goto B18;
+
+    B7:
+        if (x9 == 0) goto B19;
+        System.String.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        // cmp w27, w8
+        if (ArmCondition.HS) goto B20;
+        if (x8 == 0) goto B19;
+        if (x0 == 0) goto B19;
+        MasterDataManager.GetMasterActionSet(/* … */);
+        if (x0 == 0) goto B6;
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
+        if (x8 == 0) goto B6;
+        if (x8 == 0) goto B6;
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+        goto B5;
+
+    B18:
+        return Result();
+
+    B19:
+        UnresolvedCall();
+
+    B20:
+        UnresolvedCall();
+    }
+
+    private static bool HasUnreadScenarioInTime(UserArea userArea, AreaTimeType areaTimeType)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B8;
+        if (w8 == 0) goto B6;
+        AreaUtility.CheckDisplayTimeLineType(/* … */);
+        if (w0 == 0) goto B7;
+
+    B5:
+        TailCall(Sekai.ScreenLayerHome.HasUnreadScenario);
+
+    B6:
+        UnresolvedCall();
+        AreaUtility.CheckDisplayTimeLineType(/* … */);
+        if (w0 != 0) goto B5;
+
+    B7:
+        return Result();
+
+    B8:
         UnresolvedCall();
     }
 
@@ -1992,7 +2905,7 @@ class ScreenLayerHome
 
     private UniTask InitComponentAsync()
     {
-        // Async MoveNext: 3612 bytes, 251 blocks, 101 conditional branches.
+        // Async MoveNext: 3904 bytes, 278 blocks, 114 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.AreaController.RefreshMemoryEffect x1
         // Async call: Sekai.AreaController.get_IsChangingArea x1
@@ -2002,6 +2915,7 @@ class ScreenLayerHome
         // Async call: Sekai.ScreenLayerHome.HideUICover x1
         // Async call: Sekai.ScreenLayerHome.PlayCurrentAreaBGM x1
         // Async call: Sekai.ScreenLayerHome.Refund x1
+        // Async call: Sekai.ScreenLayerHome.ReleaseMemberIllustEnterFocusHold x3
         // Async call: Sekai.ScreenLayerHome.ReturnTitleDialog x1
         // Async call: Sekai.ScreenLayerHome.SetEnableAreaObjectTap x1
         // Async call: Sekai.ScreenLayerHome.ShowHomeContents x1
@@ -2010,8 +2924,9 @@ class ScreenLayerHome
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.TimeUtility.IsDateChange x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 3, 3812 bytes total.
+        // Generated implementations: 3, 4104 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -2021,6 +2936,67 @@ class ScreenLayerHome
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+    }
+
+    private ValueTuple<GameObject, ParticleSystem[]> InstantiateEffectFromBundle(AssetBundleLoader loader, string prefabName)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x21 == 0) goto B18;
+        UnresolvedCall();
+        CallIndirect(x8);
+        if (w8 == 0) goto B6;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B7;
+
+    B5:
+        goto B17;
+
+    B6:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B5;
+
+    B7:
+        if (x0 == 0) goto B18;
+        _ = UnityEngine.Component.transform;
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        UnityEngine.Object.Instantiate<object>(/* … */);
+        if (x0 == 0) goto B18;
+        UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B18;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B16;
+
+    B14:
+        if (x21 == 0) goto B18;
+        _ = UnityEngine.ParticleSystem.main;
+        UnityEngine.ParticleSystem.MainModule.set_playOnAwake(/* … */);
+        UnityEngine.ParticleSystem.Stop(/* … */);
+        UnityEngine.ParticleSystem.Clear(/* … */);
+        // cmp w22, w8
+        if (ArmCondition.LT) goto B14;
+
+    B16:
+        UnityEngine.LayerMask.NameToLayer(/* … */);
+        CP.GameObjectUtility.ChangeLayer(/* … */);
+
+    B17:
+        CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        return Result();
+
+    B18:
+        UnresolvedCall();
     }
 
     private static bool IsAreaBootCompleted()
@@ -2071,6 +3047,63 @@ class ScreenLayerHome
         UnresolvedCall();
     }
 
+    private static bool IsAvailableArea(UserArea userArea)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B20;
+        if (x8 == 0) goto B8;
+        if (x9 == 0) goto B9;
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B10;
+
+    B6:
+
+    B7:
+        return Result();
+
+    B8:
+        return Result();
+
+    B9:
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
+
+    B10:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B20;
+        MasterDataManager.GetMasterArea(/* … */);
+        if (x0 == 0) goto B7;
+        if (w8 == 0) goto B15;
+        AreaUtility.IsLimitedArea(/* … */);
+        if (w0 != 0) goto B16;
+        goto B19;
+
+    B15:
+        UnresolvedCall();
+        AreaUtility.IsLimitedArea(/* … */);
+        if (w0 == 0) goto B19;
+
+    B16:
+        if (w8 != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        TimeUtility.IsWithinCurrentTime(/* … */);
+        if (w0 == 0) goto B7;
+
+    B19:
+        return Result();
+
+    B20:
+        UnresolvedCall();
+    }
+
     private static bool IsCautionTargetResource(UserResource resource, HashSet<int> duplicatedMusicVocalIds)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -2092,6 +3125,31 @@ class ScreenLayerHome
         UnresolvedCall();
     }
 
+    private bool IsCurrentModeSwitchFlow(CancellationTokenSource flowCts)
+    {
+        // cmp x8, x1
+        return Result();
+    }
+
+    private bool IsCurrentModeSwitchFlowToken(CancellationToken ct)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B5;
+        _ = System.Threading.CancellationTokenSource.Token;
+        if (w9 == 0) goto B6;
+        TailCall(System.Threading.CancellationToken.op_Equality);
+
+    B5:
+        return Result();
+
+    B6:
+        UnresolvedCall();
+        TailCall(System.Threading.CancellationToken.op_Equality);
+    }
+
     private static bool IsDuplicatedAutoExchangeVocal(int appearanceCount, int musicVocalId, HashSet<int> obtainedMusicVocalIds)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -2108,6 +3166,81 @@ class ScreenLayerHome
         return Result();
 
     B6:
+        UnresolvedCall();
+    }
+
+    private bool IsEffectLoaded(bool loaded)
+    {
+        return Result();
+    }
+
+    private static bool IsHomeCoveredByLoadingOrFade()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B6;
+        goto B12;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B12;
+
+    B6:
+        ScreenManager.IsActiveScreen(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B8;
+        return Result();
+
+    B8:
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B12;
+        TailCall(Sekai.ScreenManager.get_IsPlayFading);
+
+    B12:
+        UnresolvedCall();
+    }
+
+    private bool IsMemberIllustPreferred(ApplicationLocalSettings settings, object stackObject)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        HomeMemberIllustConstants.IsHomeMemberIllustPublished(/* … */);
+        if (w0 == 0) goto B7;
+        if (x19 == 0) goto B5;
+        // cmp x8, x1
+        if (ArmCondition.EQ) goto B8;
+
+    B5:
+        if (x20 == 0) goto B10;
+        return Result();
+
+    B7:
+        return Result();
+
+    B8:
+        // cmp x8, x9
+        if (ArmCondition.NE) goto B11;
+        UnresolvedCall();
+        // cmp w8, #1
+        return Result();
+
+    B10:
+        UnresolvedCall();
+
+    B11:
         UnresolvedCall();
     }
 
@@ -2205,9 +3338,12 @@ class ScreenLayerHome
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x19 == 0) goto B8;
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
         System.String.op_Equality(/* … */);
@@ -2225,10 +3361,129 @@ class ScreenLayerHome
         UnresolvedCall();
     }
 
+    private UniTask LoadIllustAndEnterModeAsync(CancellationToken ct)
+    {
+        // Async MoveNext: 4304 bytes, 282 blocks, 109 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
+        // Async call: Sekai.HomeMemberIllustEnterPreparer.LoadCurrentIllustWithLimitAsync x1
+        // Async call: Sekai.HomeMemberIllustEnterPreparer.TryStartMovieWithLimitAsync x1
+        // Async call: Sekai.HomeMemberIllustView.EnsureIllustVisible x2
+        // Async call: Sekai.HomeMemberIllustView.HasHeldMemorialMovieForCurrentSlot x1
+        // Async call: Sekai.HomeMemberIllustView.HideIllust x1
+        // Async call: Sekai.HomeMemberIllustView.PlayCutInAsync x1
+        // Async call: Sekai.HomeMemberIllustView.ResumeHeldMemorialMovie x1
+        // Async call: Sekai.HomeMemberIllustView.SetContentAlpha x1
+        // Async call: Sekai.ScreenLayerHome.ApplyDisplayMode x1
+        // Async call: Sekai.ScreenLayerHome.CloseEnterLoadingCoverAsync x1
+        // Async call: Sekai.ScreenLayerHome.FadeOutModeEffectAsync x1
+        // Async call: Sekai.ScreenLayerHome.FallBackToAreaOnEnter x1
+        // Async call: Sekai.ScreenLayerHome.StartModeSwitchEffectAsync x1
+        // Async call: Sekai.ScreenLayerHome.WaitWhileMemberIllustEnterFocusOnHoldAsync x1
+        // Async call: Sekai.ScreenLayerHome.get_EnterPreparer x2
+        // Async call: Sekai.ScreenManager.EnableRenderArea x2
+        // Async call: Sekai.ScreenManager.get_Instance x2
+        // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x2
+        // Generated implementations: 2, 4316 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private UniTask LoadIllustAndSwitchModeAsync(CancellationToken ct)
+    {
+        // Async MoveNext: 5404 bytes, 351 blocks, 136 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
+        // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
+        // Async call: Sekai.HomeMemberIllustView.EnsureIllustVisible x1
+        // Async call: Sekai.HomeMemberIllustView.FadeContentAlphaAsync x1
+        // Async call: Sekai.HomeMemberIllustView.HideIllust x1
+        // Async call: Sekai.HomeMemberIllustView.LoadCurrentIllustAsync x1
+        // Async call: Sekai.HomeMemberIllustView.PlayCutInAsync x1
+        // Async call: Sekai.HomeMemberIllustView.PreloadMemorialMovieAsync x1
+        // Async call: Sekai.HomeMemberIllustView.PrepareCutIn x1
+        // Async call: Sekai.HomeMemberIllustView.ResumeHeldMemorialMovie x1
+        // Async call: Sekai.HomeMemberIllustView.SetContentAlpha x1
+        // Async call: Sekai.HomeMemberIllustView.StartMemorialMovieImmediateAsync x1
+        // Async call: Sekai.HomeMemberIllustView.StopMemorialMovieAsync x1
+        // Async call: Sekai.HomeMemberIllustView.get_IsMemorialMovieHeld x1
+        // Async call: Sekai.ScreenLayerHome.ApplyDisplayMode x1
+        // Async call: Sekai.ScreenLayerHome.FadeOutModeEffectAsync x1
+        // Async call: Sekai.ScreenLayerHome.StartModeSwitchEffectAsync x1
+        // Async call: Sekai.ScreenLayerHome.WaitWhileMemberIllustEnterFocusOnHoldAsync x1
+        // Async call: Sekai.ScreenManager.EnableRenderArea x2
+        // Async call: Sekai.ScreenManager.get_Instance x2
+        // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
+        // Async call: System.TimeSpan.FromSeconds x1
+        // Async call: UnityEngine.Time.get_realtimeSinceStartup x1
+        // Generated implementations: 2, 5416 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
         // Generated implementations: 1, 8 bytes total.
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B49;
+        if ((w8 & (1UL << 0)) == 0) goto B50;
+
+    B47:
+        if (x0 != 0) goto B52;
+        goto B51;
+
+    B49:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B47;
+
+    B50:
+        UnresolvedCall();
+        if (x0 != 0) goto B52;
+
+    B51:
+        UnresolvedCall();
+        CallConstructor<HomeMemberIllustEnterPreparer>(/* … */);
+        UnresolvedCall();
+        if (x20 == 0) goto B39;
+
+    B52:
+        HomeMemberIllustEnterPreparer.BeginBoot(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B58;
+        if ((w8 & (1UL << 0)) == 0) goto B61;
+
+    B54:
+        CP.GameObjectUtility.OrNull<object>(/* … */);
+        if (x0 == 0) goto B56;
+
+    B55:
+        HomeMemberIllustView.ReturnFromParking(/* … */);
+
+    B56:
+        if ((w20 & (1UL << 0)) == 0) goto B63;
         if (w8 == 0) goto B5;
 
     B2:
@@ -2236,13 +3491,21 @@ class ScreenLayerHome
         if (x0 != 0) goto B41;
         goto B39;
 
-    B4:
+    B58:
+        if (w8 != 0) goto B60;
         UnresolvedCall();
+
+    B60:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B54;
+
+    B61:
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        CP.GameObjectUtility.OrNull<object>(/* … */);
+        if (x0 != 0) goto B55;
+        goto B56;
+
+    B63:
         if (w8 != 0) goto B2;
 
     B5:
@@ -2252,13 +3515,13 @@ class ScreenLayerHome
 
     B41:
         ScreenManager.HideBackground(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B42;
+        if ((w8 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
 
-    B42:
+    B64:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B39;
+        if (x21 == 0) goto B39;
         UnresolvedCall();
         if (x0 == 0) goto B39;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -2290,12 +3553,12 @@ class ScreenLayerHome
         if (w8 == 0) goto B23;
         _ = ScreenManager.ExistsInstance;
         if (w0 != 0) goto B24;
-        goto B35;
+        goto B65;
 
     B23:
         UnresolvedCall();
         _ = ScreenManager.ExistsInstance;
-        if (w0 == 0) goto B35;
+        if (w0 == 0) goto B65;
 
     B24:
         if (w8 != 0) goto B26;
@@ -2305,11 +3568,11 @@ class ScreenLayerHome
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B39;
         ScreenManager.IsActiveScreen(/* … */);
-        if (w0 == 0) goto B35;
+        if (w0 == 0) goto B65;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B39;
         UserDataManager.GetCharacterMissionAll(/* … */);
-        if (x0 == 0) goto B35;
+        if (x0 == 0) goto B65;
         if (w8 != 0) goto B32;
         UnresolvedCall();
 
@@ -2317,13 +3580,24 @@ class ScreenLayerHome
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B39;
         ScreenManager.GetLayerComponent<object>(/* … */);
-        if (x0 == 0) goto B35;
+        if (x0 == 0) goto B65;
         ScreenLayerInsertNoti.UpdateCharacterMissionData(/* … */);
 
-    B35:
-        ScreenLayer.ScreenBootDone(/* … */);
+    B65:
+        if ((w8 & (1UL << 0)) != 0) goto B67;
+        UnresolvedCall();
+
+    B67:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         if (x0 == 0) goto B39;
-        TailCall(Sekai.FriendInviteNoticeMonitor.Run);
+        FriendInviteNoticeMonitor.Run(/* … */);
+        return;
 
     B37:
         UnresolvedCall();
@@ -2520,6 +3794,76 @@ class ScreenLayerHome
         UnresolvedCall();
     }
 
+    private void OnClickMemberIllustSwitchButton()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
+        if (x0 == 0) goto B10;
+        TailCall(System.Threading.CancellationTokenSource.Cancel);
+
+    B5:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B9:
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        Cysharp.Threading.Tasks.UniTaskVoid.Forget(/* … */);
+
+    B10:
+        return;
+
+    B11:
+        if (w8 == 0) goto B14;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B15;
+        goto B20;
+
+    B14:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B20;
+
+    B15:
+        if (x0 == 0) goto B21;
+        HomeMemberIllustView.HasAnyDisplaySlot(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B9;
+
+    B20:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        TailCall(Sekai.DialogUtility.ShowCommon2ButtonDialog);
+
+    B21:
+        UnresolvedCall();
+    }
+
+    private void OnClickMemberIllustUiHideButton()
+    {
+        TailCall(Sekai.ScreenLayerHome.SetMemberIllustUiVisible);
+    }
+
     public void OnClickMission()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
@@ -2567,7 +3911,7 @@ class ScreenLayerHome
     private void OnClickPlayStoryButton(int lastOpenedSpecialStoryCellViewDataId, int specialStoryId, UniTaskCompletionSource<MasterSpecialStoryEpisode> uniTaskCompletionSource)
     {
         // Generated implementations: 3, 176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2580,9 +3924,9 @@ class ScreenLayerHome
         UnresolvedCall();
         UnresolvedCall();
 
-    B29:
+    B30:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<>c__DisplayClass187_0>(/* … */);
+        CallConstructor<ScreenLayerHome.<>c__DisplayClass300_0>(/* … */);
         if (x19 == 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
@@ -2595,6 +3939,13 @@ class ScreenLayerHome
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (x0 == 0) goto B21;
         NewsUtility.ExistUnreads(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B33;
+        goto B34;
+
+    B33:
+        HomeMemberIllustConstants.HasNewMemorialIllust(/* … */);
+
+    B34:
         if (x21 == 0) goto B21;
         UnityEngine.GameObject.SetActive(/* … */);
         if (w20 == 0) goto B15;
@@ -2713,7 +4064,7 @@ class ScreenLayerHome
 
     private void OnDestroy()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2725,6 +4076,38 @@ class ScreenLayerHome
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+
+    B49:
+        if (x0 == 0) goto B51;
+        DG.Tweening.TweenExtensions.Kill(/* … */);
+
+    B51:
+        HomeMemberIllustEnterLoadingCover.Release(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B53;
+        UnresolvedCall();
+
+    B53:
+        CP.GameObjectUtility.OrNull<object>(/* … */);
+        if (w8 == 0) goto B56;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B57;
+        goto B2;
+
+    B56:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B2;
+
+    B57:
+        if (x20 == 0) goto B41;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
+        _ = UnityEngine.Component.gameObject;
+        if (w9 != 0) goto B61;
+        UnresolvedCall();
+
+    B61:
+        UnityEngine.Object.Destroy(/* … */);
 
     B2:
         if (w8 != 0) goto B4;
@@ -3029,7 +4412,7 @@ class ScreenLayerHome
 
     private void OnFinishTutorialEndApi()
     {
-        // Generated implementations: 1, 508 bytes total.
+        // Generated implementations: 1, 512 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -3064,6 +4447,7 @@ class ScreenLayerHome
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x0 == 0) goto B32;
@@ -3077,13 +4461,48 @@ class ScreenLayerHome
         if (x8 == 0) goto B32;
         _ = TutorialManager.IsTutorial;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B9;
+        if (ArmCondition.NE) goto B44;
         ScreenLayerHome.ShowUICover(/* … */);
 
-    B9:
+    B44:
         UnresolvedCall();
         CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
         UnresolvedCall();
+        Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
+        if (w9 == 0) goto B49;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B50;
+
+    B46:
+        if (w9 == 0) goto B52;
+
+    B47:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B53;
+        goto B55;
+
+    B49:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B46;
+
+    B50:
+        if (x0 == 0) goto B32;
+        HomeMemberIllustView.SetSlotChangeLocked(/* … */);
+        if (w9 != 0) goto B47;
+
+    B52:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B55;
+
+    B53:
+        HomeMemberIllustConstants.IsHomeMemberIllustPublished(/* … */);
+        if (x20 == 0) goto B32;
+        CardMemorialUnpublishedLayout.Apply(/* … */);
+
+    B55:
+        HomeMemberIllustConstants.RefreshHeaderMenuBadge(/* … */);
         if (x0 == 0) goto B32;
         HomeBannerList.Setup(/* … */);
         if (x0 == 0) goto B32;
@@ -3129,19 +4548,36 @@ class ScreenLayerHome
         if (x0 == 0) goto B32;
         ScreenLayerHeader.HeaderSwap(/* … */);
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B39;
+        if (ArmCondition.NE) goto B58;
+        ScreenLayerHome.DisposePreloadedMemberIllustEnterResources(/* … */);
+        HomeMemberIllustEnterLoadingCover.Release(/* … */);
+        return;
+
+    B58:
+        if ((w8 & (1UL << 0)) == 0) goto B61;
+        ScreenLayerHome.SetupHomeMemberIllust(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B62;
+        goto B28;
+
+    B61:
+        // cmp x8, #0
+        ScreenLayerHome.SetupHomeMemberIllust(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B28;
+
+    B62:
+        HomeMemberIllustEnterLoadingCover.Release(/* … */);
+
+    B28:
         ScreenLayerHome.CheckNeedRefreshArea(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B38;
+        if ((w8 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
 
-    B38:
+    B63:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-
-    B39:
         return;
 
     B32:
@@ -3150,19 +4586,83 @@ class ScreenLayerHome
 
     private void OnInstantiateArea()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.HI) goto B4;
-        ScreenLayerHome.SetEnableAreaObjectTap(/* … */);
+        if (ArmCondition.LS) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B9;
 
     B4:
+        return;
+
+    B8:
+        ScreenLayerHome.SetEnableAreaObjectTap(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
+
+    B9:
+        ScreenLayerHome.RefreshMemberIllustAreaTalkBadge(/* … */);
+        return;
+    }
+
+    public IEnumerator OnPrepareBeforeEnter(object stackObject)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if (w8 == 0) goto B6;
+
+    B2:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B7;
+
+    B3:
+        if (x0 != 0) goto B9;
+        goto B8;
+
+    B5:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B6:
+        UnresolvedCall();
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+
+    B7:
+        UnresolvedCall();
+        if (x0 != 0) goto B9;
+
+    B8:
+        UnresolvedCall();
+        CallConstructor<HomeMemberIllustEnterPreparer>(/* … */);
+        UnresolvedCall();
+        if (x21 == 0) goto B10;
+
+    B9:
+        HomeMemberIllustEnterPreparer.PrepareBeforeEnterAsync(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.ToCoroutine);
+
+    B10:
+        UnresolvedCall();
+    }
+
+    private void OnPressMemberIllust()
+    {
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
+        TailCall(Sekai.ScreenLayerHome.ShowMemberIllustUiHideButtonTemporarily);
+
+    B2:
         return;
     }
 
@@ -3182,7 +4682,102 @@ class ScreenLayerHome
 
     public override void OnWillExit()
     {
-        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+
+    B3:
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        Cysharp.Threading.Tasks.UniTaskVoid.Forget(/* … */);
+        return;
+    }
+
+    private UniTaskVoid OnWillExitAsync()
+    {
+        // Async MoveNext: 1296 bytes, 82 blocks, 31 conditional branches.
+        // Async call: CP.LogUtility.LogException x1
+        // Async call: Sekai.HomeMemberIllustView.CancelSwipeChangeAndWaitAsync x1
+        // Async call: Sekai.ScreenLayerHome.OnWillExitImpl x1
+        // Async call: UnityEngine.Object.op_Inequality x1
+        // Generated implementations: 2, 1308 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        return Result();
+    }
+
+    private void OnWillExitImpl()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        HomeMemberIllustEnterLoadingCover.Release(/* … */);
+        // cmp w8, #0
+        if (x0 == 0) goto B4;
+        System.Threading.CancellationTokenSource.Cancel(/* … */);
+
+    B4:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B20;
+        ScreenManager.EnableRenderArea(/* … */);
+        if (w8 == 0) goto B11;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B12;
+        goto B17;
+
+    B11:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B17;
+
+    B12:
+        if (x0 == 0) goto B18;
+        _ = System.Threading.CancellationTokenSource.Token;
+        if (x0 == 0) goto B20;
+
+    B14:
+        HomeMemberIllustView.FadeOutAndStopMemorialMovieAsync(/* … */);
+        if (w8 != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow(/* … */);
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget<__Il2CppFullySharedGenericType>(/* … */);
+
+    B17:
+        ScreenLayerHome.CleanupMemberIllustEffect(/* … */);
+        ScreenLayer.ScreenWillExitDone(/* … */);
+        return;
+
+    B18:
+        if (w8 == 0) goto B21;
+        _ = System.Threading.CancellationToken.None;
+        if (x0 != 0) goto B14;
+
+    B20:
+        UnresolvedCall();
+
+    B21:
+        UnresolvedCall();
+        _ = System.Threading.CancellationToken.None;
+        if (x0 != 0) goto B14;
+        goto B20;
     }
 
     private AppRatingDialog OpenAppReviewDialog()
@@ -3235,12 +4830,12 @@ class ScreenLayerHome
 
     B2:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<ChangeScreen>d__176>(/* … */);
+        CallConstructor<ScreenLayerHome.<ChangeScreen>d__289>(/* … */);
         if (x22 == 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
@@ -3248,6 +4843,31 @@ class ScreenLayerHome
         return;
 
     B10:
+        UnresolvedCall();
+    }
+
+    private void OpenMemberIllustSetting()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B6;
+
+    B3:
+        TailCall(Sekai.ScreenManager.PushUIScreen);
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B3;
+
+    B6:
         UnresolvedCall();
     }
 
@@ -3280,10 +4900,128 @@ class ScreenLayerHome
         UnresolvedCall();
     }
 
+    private void PlayMemberIllustEffectOnSwipe(bool isLeftSwipe)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
+
+    B2:
+        if ((w8 & (1UL << 0)) == 0) goto B6;
+        goto B11;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+
+    B6:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B26;
+        ScreenManager.EnableRenderArea(/* … */);
+
+    B11:
+        Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
+        if (x0 == 0) goto B14;
+        _ = System.Threading.CancellationTokenSource.Token;
+        UnresolvedCall();
+        if (x0 != 0) goto B17;
+        goto B26;
+
+    B14:
+        if (w8 != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        _ = System.Threading.CancellationToken.None;
+        UnresolvedCall();
+        if (x0 == 0) goto B26;
+
+    B17:
+        if (w8 == 0) goto B27;
+        UnresolvedCall();
+        if (w8 != 0) goto B20;
+        UnresolvedCall();
+
+    B20:
+        System.Threading.CancellationTokenSource.CreateLinkedTokenSource(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B26;
+        _ = System.Threading.CancellationTokenSource.Token;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
+        Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget<__Il2CppFullySharedGenericType>(/* … */);
+        return;
+
+    B26:
+        UnresolvedCall();
+
+    B27:
+        UnresolvedCall();
+    }
+
+    private UniTask PlayMemberIllustEffectOnSwipeAsync(bool isLeftSwipe, CancellationToken ct)
+    {
+        // Async MoveNext: 2364 bytes, 172 blocks, 72 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
+        // Async call: Sekai.HomeMemberIllustView.SetTopPriorityChild x1
+        // Async call: Sekai.ScreenLayerHome.SpawnSlideEffectsAsync x1
+        // Async call: Sekai.ScreenLayerHome.StopSlideEffects x2
+        // Async call: System.TimeSpan.FromSeconds x1
+        // Async call: UnityEngine.GameObject.get_transform x1
+        // Async call: UnityEngine.Object.op_Equality x2
+        // Async call: UnityEngine.Object.op_Inequality x2
+        // Async call: UnityEngine.ParticleSystem.Play x1
+        // Async call: UnityEngine.ParticleSystem.Stop x1
+        // Generated implementations: 2, 2376 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     private void PlayTopicDialog(List<MasterTopic> topicList, Action<bool> onFinish)
     {
-        // Generated implementations: 10, 516 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B131;
+        // Generated implementations: 11, 552 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B135;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3335,10 +5073,10 @@ class ScreenLayerHome
         UnresolvedCall();
         UnresolvedCall();
 
-    B131:
+    B135:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<>c__DisplayClass112_0>(/* … */);
-        if (x22 == 0) goto B101;
+        CallConstructor<ScreenLayerHome.<>c__DisplayClass223_0>(/* … */);
+        if (x23 == 0) goto B101;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3349,19 +5087,19 @@ class ScreenLayerHome
         if (x20 == 0) goto B101;
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B12;
-        if (w8 != 0) goto B105;
+        if (w8 != 0) goto B136;
         UnresolvedCall();
 
-    B105:
+    B136:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x23 == 0) goto B101;
+        if (x22 == 0) goto B101;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B101;
         FacilityReleaseDialog.Setup(/* … */);
         UnresolvedCall();
-        goto B29;
+        goto B139;
 
     B12:
         System.String.op_Equality(/* … */);
@@ -3375,42 +5113,42 @@ class ScreenLayerHome
         if (x0 == 0) goto B101;
         if (x21 == 0) goto B101;
         AreaController.BootSetupUserAreaList(/* … */);
-        if (w8 != 0) goto B106;
+        if (w8 != 0) goto B137;
         UnresolvedCall();
 
-    B106:
+    B137:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x23 == 0) goto B101;
+        if (x22 == 0) goto B101;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B101;
         FacilityReleaseDialog.Setup(/* … */);
         UnresolvedCall();
-        goto B29;
+        goto B139;
 
     B23:
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B33;
-        if (w8 != 0) goto B107;
+        if (w8 != 0) goto B138;
         UnresolvedCall();
 
-    B107:
+    B138:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x23 == 0) goto B101;
+        if (x22 == 0) goto B101;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B101;
         FacilityReleaseDialog.Setup(/* … */);
         UnresolvedCall();
 
-    B29:
+    B139:
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B31;
 
-    B30:
+    B140:
+        if (w8 != 0) goto B31;
         UnresolvedCall();
 
     B31:
@@ -3421,9 +5159,9 @@ class ScreenLayerHome
 
     B33:
         System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B50;
+        if (w0 == 0) goto B143;
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<>c__DisplayClass112_1>(/* … */);
+        CallConstructor<ScreenLayerHome.<>c__DisplayClass223_1>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B101;
         MasterDataManager.GetMasterReleaseCondition(/* … */);
@@ -3446,7 +5184,7 @@ class ScreenLayerHome
         // cmp w0, #0x15
         if (ArmCondition.NE) goto B63;
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<>c__DisplayClass112_2>(/* … */);
+        CallConstructor<ScreenLayerHome.<>c__DisplayClass223_2>(/* … */);
         if (x28 == 0) goto B101;
         UnresolvedCall();
         UnresolvedCall();
@@ -3460,6 +5198,29 @@ class ScreenLayerHome
         if (x9 == 0) goto B101;
         if (x9 == 0) goto B101;
         goto B80;
+
+    B143:
+        System.String.op_Equality(/* … */);
+        if (w0 == 0) goto B50;
+        WorldBloomPairUtility.TryResolveUnlockPairStory(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B61;
+        if (w8 != 0) goto B147;
+        UnresolvedCall();
+
+    B147:
+        _ = ScreenManager.Instance;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x26 == 0) goto B101;
+        ScreenManager.ShowSubWindowDialog<object>(/* … */);
+        if (w8 != 0) goto B150;
+        UnresolvedCall();
+
+    B150:
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B152;
+        System.Int32.ToString(/* … */);
+        goto B57;
 
     B50:
         if (x8 == 0) goto B52;
@@ -3479,6 +5240,11 @@ class ScreenLayerHome
     B55:
         System.Int32.ToString(/* … */);
         goto B57;
+
+    B152:
+        if (x23 == 0) goto B101;
+        StoryUnlockDialog.Setup(/* … */);
+        goto B140;
 
     B56:
         System.Int32.ToString(/* … */);
@@ -3590,8 +5356,7 @@ class ScreenLayerHome
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         if (x0 == 0) goto B101;
         StoryUnlockDialog.Setup(/* … */);
-        if (w8 != 0) goto B31;
-        goto B30;
+        goto B140;
 
     B99:
         if (x8 == 0) goto B101;
@@ -3600,6 +5365,50 @@ class ScreenLayerHome
 
     B101:
         UnresolvedCall();
+    }
+
+    internal UniTask PredownloadMemberIllustEffectBundleAsync(CancellationToken ct)
+    {
+        // Async MoveNext: 1296 bytes, 68 blocks, 27 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
+        // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
+        // Async call: Sekai.AssetBundleManager.CheckNeedsDownloadWithDependencies x1
+        // Async call: Sekai.AssetManager.DownloadAssetBundle x1
+        // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
+        // Generated implementations: 4, 1328 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public UniTask PreloadMemberIllustEnterResourcesAsync(CancellationToken ct)
+    {
+        // Async MoveNext: 1124 bytes, 75 blocks, 30 conditional branches.
+        // Async call: Sekai.ApplicationLocalSettings.LoadFromStorage x1
+        // Async call: Sekai.HomeMemberIllustEnterPreparer.PreloadEnterAssetsAsync x1
+        // Async call: Sekai.HomeMemberIllustView.RefreshDisplaySlots x1
+        // Async call: Sekai.ScreenLayerHome.CanShowMemberIllust x1
+        // Async call: Sekai.ScreenLayerHome.get_EnterPreparer x1
+        // Async call: UnityEngine.Object.op_Equality x1
+        // Generated implementations: 2, 1136 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
     }
 
     private void ProgressTutorialNavigation(TutorialManager.NavigatinType navigatin)
@@ -3802,6 +5611,27 @@ class ScreenLayerHome
         return Result();
     }
 
+    private void RecoverFromInterruptedModeSwitch()
+    {
+        // Generated implementations: 3, 836 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        ScreenLayerHome.<RecoverFromInterruptedModeSwitch>g__SafeStep|176_0(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        ScreenLayerHome.<RecoverFromInterruptedModeSwitch>g__SafeStep|176_0(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        TailCall(Sekai.ScreenLayerHome.<RecoverFromInterruptedModeSwitch>g__SafeStep|176_0);
+    }
+
     private UniTask ReflectWebPayments()
     {
         // Async MoveNext: 2196 bytes, 134 blocks, 54 conditional branches.
@@ -3823,6 +5653,36 @@ class ScreenLayerHome
         return Result();
     }
 
+    private void RefreshMemberIllustAreaTalkBadge()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        ScreenLayerHome.HasAnyUnreadActionSet(/* … */);
+        if (x20 == 0) goto B8;
+        TailCall(UnityEngine.GameObject.SetActive);
+
+    B8:
+        UnresolvedCall();
+    }
+
     private void Refund()
     {
         // Async MoveNext: 1128 bytes, 63 blocks, 25 conditional branches.
@@ -3839,6 +5699,57 @@ class ScreenLayerHome
         UnresolvedCall();
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
         return;
+    }
+
+    private void ReleaseMemberIllustEnterFocusHold()
+    {
+        return;
+    }
+
+    private void ReleaseModeSwitchFlowState()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if (w8 == 0) goto B6;
+
+    B2:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B7;
+
+    B3:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B9;
+
+    B4:
+        return;
+
+    B5:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B6:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B3;
+
+    B7:
+        if (x0 == 0) goto B13;
+        HomeMemberIllustView.SetSlotChangeLocked(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
+
+    B9:
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B13;
+        ScreenManager.EnableTapScreen(/* … */);
+        return;
+
+    B13:
+        UnresolvedCall();
     }
 
     private void ReturnTitleDialog()
@@ -3886,6 +5797,31 @@ class ScreenLayerHome
 
     B12:
         UnresolvedCall();
+    }
+
+    private UniTask RunModeSwitchFlowAsync(Func<CancellationToken, UniTask> flow, ScreenLayerHome.HomeDisplayMode targetMode)
+    {
+        // Async MoveNext: 2028 bytes, 139 blocks, 51 conditional branches.
+        // Async call: CP.LogUtility.LogException x1
+        // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
+        // Async call: Sekai.HomeMemberIllustView.SetSlotChangeLocked x1
+        // Async call: Sekai.ScreenLayerHome.IsCurrentModeSwitchFlow x2
+        // Async call: Sekai.ScreenLayerHome.RecoverFromInterruptedModeSwitch x2
+        // Async call: Sekai.ScreenLayerHome.get_MemberIllustView x1
+        // Async call: System.Threading.CancellationTokenSource..ctor x1
+        // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
+        // Async call: System.Threading.CancellationTokenSource.get_Token x2
+        // Generated implementations: 2, 2040 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
     }
 
     private void SetAreaName()
@@ -4016,6 +5952,47 @@ class ScreenLayerHome
         UnresolvedCall();
     }
 
+    private void SetMemberIllustUiVisible(bool visible)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        ScreenLayerHome.EnsureMemberIllustUiCanvasGroups(/* … */);
+        if (w8 == 0) goto B6;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B7;
+
+    B4:
+        ScreenLayerHome.UpdateMemberIllustUiHideButton(/* … */);
+        if (w19 == 0) goto B11;
+
+    B5:
+        TailCall(Sekai.HeaderUtility.ShowHeader);
+
+    B6:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B4;
+
+    B7:
+        if (x0 == 0) goto B12;
+        // cmp w19, #0
+        UnityEngine.CanvasGroup.set_alpha(/* … */);
+        if (x0 == 0) goto B12;
+        UnityEngine.CanvasGroup.set_interactable(/* … */);
+        if (x0 == 0) goto B12;
+        UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
+        ScreenLayerHome.UpdateMemberIllustUiHideButton(/* … */);
+        if (w19 != 0) goto B5;
+
+    B11:
+        TailCall(Sekai.HeaderUtility.HideHeader);
+
+    B12:
+        UnresolvedCall();
+    }
+
     private UniTask SetupAppealBalloonAsync()
     {
         // Async MoveNext: 792 bytes, 40 blocks, 14 conditional branches.
@@ -4042,6 +6019,98 @@ class ScreenLayerHome
         TailCall(Sekai.HomeBannerList.Pause);
 
     B3:
+        UnresolvedCall();
+    }
+
+    private void SetupHomeMemberIllust()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B10;
+        if (w8 == 0) goto B11;
+
+    B6:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B12;
+
+    B7:
+        ScreenLayerHome.CreateHomeMemberIllustView(/* … */);
+        if (w8 == 0) goto B13;
+
+    B8:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B14;
+
+    B9:
+        return;
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
+        if (w8 != 0) goto B6;
+
+    B11:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B7;
+
+    B12:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
+        ScreenLayerHome.CreateHomeMemberIllustView(/* … */);
+        if (w8 != 0) goto B8;
+
+    B13:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B9;
+
+    B14:
+        if (x0 == 0) goto B22;
+        HomeMemberIllustView.Setup(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B22;
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x20 == 0) goto B22;
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x20 == 0) goto B22;
+        UnresolvedCall();
+        ApplicationLocalSettings.LoadFromStorage(/* … */);
+        ScreenLayerHome.ShouldEnterMemberIllustMode(/* … */);
+        if (w0 == 0) goto B20;
+        ScreenLayerHome.SkipAlphaInStartAnimation(/* … */);
+        ScreenLayerHome.SwitchToMemberIllustMode(/* … */);
+        goto B21;
+
+    B20:
+        ScreenLayerHome.DisposePreloadedMemberIllustEnterResources(/* … */);
+        ScreenLayerHome.ApplyDisplayMode(/* … */);
+
+    B21:
+        return;
+
+    B22:
         UnresolvedCall();
     }
 
@@ -4186,6 +6255,102 @@ class ScreenLayerHome
 
     B17:
         UnresolvedCall();
+    }
+
+    internal bool ShouldEnterMemberIllustMode(ApplicationLocalSettings settings)
+    {
+        TailCall(Sekai.ScreenLayerHome.ShouldEnterMemberIllustMode);
+    }
+
+    internal bool ShouldEnterMemberIllustMode(ApplicationLocalSettings settings, object stackObject)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        HomeMemberIllustConstants.IsHomeMemberIllustPublished(/* … */);
+        if (w0 == 0) goto B8;
+        if (x20 == 0) goto B5;
+        // cmp x8, x1
+        if (ArmCondition.EQ) goto B17;
+
+    B5:
+        if (x21 == 0) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
+        goto B10;
+
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+
+    B9:
+        UnresolvedCall();
+
+    B10:
+        if ((w20 & (1UL << 0)) == 0) goto B13;
+        if (w8 == 0) goto B14;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B15;
+
+    B13:
+        return Result();
+
+    B14:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B13;
+
+    B15:
+        if (x0 == 0) goto B20;
+        TailCall(Sekai.HomeMemberIllustView.HasAnyDisplaySlot);
+
+    B17:
+        // cmp x8, x9
+        if (ArmCondition.NE) goto B21;
+        UnresolvedCall();
+        // cmp w8, #1
+        if ((w8 & (1UL << 0)) == 0) goto B9;
+        goto B10;
+
+    B20:
+        UnresolvedCall();
+
+    B21:
+        UnresolvedCall();
+    }
+
+    private bool ShouldHoldMemberIllustEnterFocus()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B2;
+        return Result();
+
+    B2:
+        // cmp x8, #0
+        return Result();
+    }
+
+    private bool ShouldRestoreViewOnEnterEffectInterrupted(CancellationToken ct)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B6;
+        _ = System.Threading.CancellationTokenSource.Token;
+        if (w9 == 0) goto B7;
+        System.Threading.CancellationToken.op_Equality(/* … */);
+        if (w0 == 0) goto B6;
+
+    B5:
+        // cmp w8, #1
+
+    B6:
+        return Result();
+
+    B7:
+        UnresolvedCall();
+        System.Threading.CancellationToken.op_Equality(/* … */);
+        if (w0 != 0) goto B5;
+        goto B6;
     }
 
     private static bool ShouldWaitForAreaHomeRefreshAPI(ScreenLayerArea area)
@@ -4393,8 +6558,8 @@ class ScreenLayerHome
         // Async call: Sekai.ScreenLayerHome.GetCompleteBonusMissions x1
         // Async call: Sekai.ScreenLayerHome.ShowBonusMissionSelectableRewardDialog x1
         // Async call: Sekai.ScreenLayerHome.ShowReceivedEventMissionRewardsSubWindowDialog x1
-        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass100_0..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Object.op_Inequality x1
         // Generated implementations: 3, 1816 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
@@ -4462,7 +6627,7 @@ class ScreenLayerHome
     private void ShowEverydayPassAlert(Action<bool> onFinish)
     {
         // Generated implementations: 2, 272 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4471,9 +6636,9 @@ class ScreenLayerHome
         UnresolvedCall();
         UnresolvedCall();
 
-    B32:
+    B33:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<>c__DisplayClass183_0>(/* … */);
+        CallConstructor<ScreenLayerHome.<>c__DisplayClass296_0>(/* … */);
         if (x20 == 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
@@ -4612,13 +6777,15 @@ class ScreenLayerHome
 
     private UniTask ShowHomeContents()
     {
-        // Async MoveNext: 14184 bytes, 869 blocks, 336 conditional branches.
+        // Async MoveNext: 14628 bytes, 899 blocks, 345 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x7
         // Async call: Sekai.ApplicationLocalSettings.LoadFromStorage x1
         // Async call: Sekai.AreaUtility.CheckDisplayTimeLineType x1
         // Async call: Sekai.AreaUtility.IsLimitedArea x1
         // Async call: Sekai.AreaUtility.get_BootAreaId x3
+        // Async call: Sekai.HomeCardMemorialNotificationPresenter..ctor x1
+        // Async call: Sekai.HomeCardMemorialNotificationPresenter.ShowNotificationDialogAsync x1
         // Async call: Sekai.MasterAreaModel..ctor x1
         // Async call: Sekai.MasterAreaModel.get_EndAt x1
         // Async call: Sekai.MasterAreaModel.get_Id x1
@@ -4635,6 +6802,7 @@ class ScreenLayerHome
         // Async call: Sekai.ScreenLayerHome.HideUICover x1
         // Async call: Sekai.ScreenLayerHome.HomeStartPostProcess x1
         // Async call: Sekai.ScreenLayerHome.ReceiveVirtualLiveTotalCheerPointSurplusReward x1
+        // Async call: Sekai.ScreenLayerHome.ReleaseMemberIllustEnterFocusHold x1
         // Async call: Sekai.ScreenLayerHome.SetupMissionNoti x1
         // Async call: Sekai.ScreenLayerHome.ShowBonusMissionUnclaimedRewardDialogs x1
         // Async call: Sekai.ScreenLayerHome.ShowCanEntryOfflineEventDialog x1
@@ -4655,9 +6823,12 @@ class ScreenLayerHome
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x7
         // Async call: System.Object..ctor x2
+        // Async call: System.Threading.CancellationTokenSource.Cancel x1
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x2
         // Async call: System.Threading.CancellationTokenSource.get_Token x3
-        // Generated implementations: 17, 14764 bytes total.
+        // Async call: UnityEngine.Component.get_gameObject x1
+        // Async call: UnityEngine.GameObject.SetActive x1
+        // Generated implementations: 17, 15208 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -4671,7 +6842,7 @@ class ScreenLayerHome
 
     private UniTask ShowLoginBonus()
     {
-        // Async MoveNext: 3304 bytes, 212 blocks, 78 conditional branches.
+        // Async MoveNext: 3308 bytes, 212 blocks, 78 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.AreaController.get_IsChangingArea x1
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x3
@@ -4695,7 +6866,7 @@ class ScreenLayerHome
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
-        // Generated implementations: 3, 3344 bytes total.
+        // Generated implementations: 3, 3348 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -4809,10 +6980,10 @@ class ScreenLayerHome
     {
         // Async MoveNext: 1260 bytes, 70 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass261_0..ctor x1
         // Async call: Sekai.UIUtility.ShowRewardDialog x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Generated implementations: 4, 1292 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
@@ -4825,6 +6996,46 @@ class ScreenLayerHome
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+    }
+
+    private void ShowMemberIllustUiHideButtonTemporarily()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (x0 == 0) goto B8;
+        DG.Tweening.TweenExtensions.Kill(/* … */);
+
+    B8:
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        DG.Tweening.DOTween.Sequence(/* … */);
+        UnresolvedCall();
+        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Append(/* … */);
+        DG.Tweening.TweenSettingsExtensions.AppendInterval(/* … */);
+        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
+        TailCall(DG.Tweening.TweenSettingsExtensions.Append);
     }
 
     public void ShowMissionNoti()
@@ -4849,7 +7060,7 @@ class ScreenLayerHome
     private NewsDialog ShowNewsDialog(int lastOpenedSpecialStoryCellViewDataId, UniTaskCompletionSource<MasterSpecialStoryEpisode> uniTaskCompletionSource)
     {
         // Generated implementations: 2, 256 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4858,9 +7069,9 @@ class ScreenLayerHome
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<>c__DisplayClass188_0>(/* … */);
+        CallConstructor<ScreenLayerHome.<>c__DisplayClass301_0>(/* … */);
         if (x20 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
@@ -5046,11 +7257,11 @@ class ScreenLayerHome
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.FriendInviteRewardDialog.Setup x1
         // Async call: Sekai.FriendUtility.ExecuteForApprovalStatus x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass213_0..ctor x1
         // Async call: Sekai.ScreenManager.Show2ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Generated implementations: 4, 2256 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
@@ -5202,6 +7413,7 @@ class ScreenLayerHome
         // Async call: Sekai.ScreenLayerHeader.ShowScreen x1
         // Async call: Sekai.ScreenLayerHome.DisableAreaOperation x1
         // Async call: Sekai.ScreenLayerHome.EnableAreaOperation x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass266_0..ctor x1
         // Async call: Sekai.ScreenLayerSerialCodeStampRally.WaitFinish x1
         // Async call: Sekai.ScreenLayerSerialCodeStampRallyBootData..ctor x1
         // Async call: Sekai.ScreenManager.AddScreen x1
@@ -5211,7 +7423,6 @@ class ScreenLayerHome
         // Async call: System.Action..ctor x2
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
-        // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
         // Generated implementations: 7, 3596 bytes total.
@@ -5307,13 +7518,13 @@ class ScreenLayerHome
         // Async call: Sekai.CommonVerticalTextListDialog.Setup x1
         // Async call: Sekai.ScreenLayerHeader.UpdatePlayerInfo x1
         // Async call: Sekai.ScreenLayerHome.CreateWebPurchaseListViewDataArray x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass199_0..ctor x1
         // Async call: Sekai.ScreenManager.CreateChainDialogPlayer x1
         // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: Sekai.WordingManager.Get x1
         // Async call: System.Action..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Async call: System.String.Concat x1
         // Async call: UnityEngine.Object.op_Inequality x1
         // Generated implementations: 5, 2060 bytes total.
@@ -5336,10 +7547,10 @@ class ScreenLayerHome
         // Async call: Sekai.ChainDialogPlayer.ChainSubWindowDialog<object> x1
         // Async call: Sekai.ChainDialogPlayer.Play x1
         // Async call: Sekai.ItemPurchasedSubWindowDialog.Setup x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass198_0..ctor x1
         // Async call: Sekai.WordingManager.Get x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Async call: System.String.Format x1
         // Generated implementations: 4, 1648 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
@@ -5368,6 +7579,338 @@ class ScreenLayerHome
         UnresolvedCall();
 
     B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private void SkipAlphaInStartAnimation()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B13;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B13;
+
+    B6:
+        if (x8 == 0) goto B14;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B13;
+        if (w8 == 0) goto B12;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B13;
+
+    B10:
+        if (x0 == 0) goto B14;
+        TailCall(UnityEngine.CanvasGroup.set_alpha);
+
+    B12:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B10;
+
+    B13:
+        return;
+
+    B14:
+        UnresolvedCall();
+    }
+
+    private UniTask SpawnMemberIllustEffectAsync(CancellationToken ct)
+    {
+        // Async MoveNext: 3056 bytes, 191 blocks, 67 conditional branches.
+        // Async call: CP.GameObjectUtility.ChangeLayer x1
+        // Async call: CP.LogUtility.WriteLog x1
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
+        // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
+        // Async call: Sekai.AssetBundleUtility.UnloadAssetBundle x1
+        // Async call: Sekai.AssetManager.LoadAssetBundle x1
+        // Async call: Sekai.AssetManager.LoadAssetBundleAndDownload x1
+        // Async call: Sekai.ScreenLayerHome.IsEffectLoaded x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass165_0..ctor x1
+        // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
+        // Async call: UnityEngine.Component.get_transform x3
+        // Async call: UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType> x1
+        // Async call: UnityEngine.GameObject.get_transform x2
+        // Async call: UnityEngine.LayerMask.NameToLayer x1
+        // Async call: UnityEngine.Object.Instantiate<object> x1
+        // Async call: UnityEngine.Object.op_Inequality x4
+        // Async call: UnityEngine.RectTransform.get_anchorMax x1
+        // Async call: UnityEngine.RectTransform.get_anchorMin x1
+        // Async call: UnityEngine.RectTransform.get_offsetMax x1
+        // Async call: UnityEngine.RectTransform.get_offsetMin x1
+        // Async call: UnityEngine.RectTransform.get_pivot x1
+        // Async call: UnityEngine.RectTransform.set_anchorMax x1
+        // Async call: UnityEngine.RectTransform.set_anchorMin x1
+        // Async call: UnityEngine.RectTransform.set_offsetMax x1
+        // Async call: UnityEngine.RectTransform.set_offsetMin x1
+        // Async call: UnityEngine.RectTransform.set_pivot x1
+        // Async call: UnityEngine.Time.get_realtimeSinceStartup x1
+        // Async call: UnityEngine.Transform.GetSiblingIndex x1
+        // Async call: UnityEngine.Transform.SetSiblingIndex x1
+        // Async call: UnityEngine.Transform.get_parent x1
+        // Generated implementations: 4, 3172 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private UniTask SpawnSlideEffectsAsync(CancellationToken ct)
+    {
+        // Async MoveNext: 2444 bytes, 157 blocks, 56 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
+        // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
+        // Async call: Sekai.AssetBundleUtility.UnloadAssetBundle x1
+        // Async call: Sekai.AssetManager.LoadAssetBundle x1
+        // Async call: Sekai.AssetManager.LoadAssetBundleAndDownload x1
+        // Async call: Sekai.HomeMemberIllustView.EnsureRectMask x1
+        // Async call: Sekai.HomeMemberIllustView.SetTopPriorityChild x2
+        // Async call: Sekai.ScreenLayerHome.InstantiateEffectFromBundle x2
+        // Async call: Sekai.ScreenLayerHome.StopSlideEffects x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass149_0..ctor x1
+        // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
+        // Async call: UnityEngine.GameObject.get_transform x2
+        // Async call: UnityEngine.Object.op_Equality x4
+        // Async call: UnityEngine.Object.op_Inequality x4
+        // Generated implementations: 4, 2476 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private UniTask<float> StartModeSwitchEffectAsync(CancellationToken ct)
+    {
+        // Async MoveNext: 1000 bytes, 55 blocks, 21 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Sekai.ScreenLayerHome.SpawnMemberIllustEffectAsync x1
+        // Async call: Sekai.SoundManager.PlaySEOneShot x1
+        // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
+        // Async call: UnityEngine.Time.get_realtimeSinceStartup x1
+        // Generated implementations: 2, 1092 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private void StopSlideEffects(bool immediate = true)
+    {
+        if (x21 == 0) goto B5;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B5;
+
+    B3:
+        if (x0 == 0) goto B11;
+        UnityEngine.ParticleSystem.Stop(/* … */);
+        // cmp w22, w8
+        if (ArmCondition.LT) goto B3;
+
+    B5:
+        if (x20 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B10;
+
+    B8:
+        if (x0 == 0) goto B11;
+        UnityEngine.ParticleSystem.Stop(/* … */);
+        // cmp w21, w8
+        if (ArmCondition.LT) goto B8;
+
+    B10:
+        return;
+
+    B11:
+        UnresolvedCall();
+    }
+
+    private UniTaskVoid SwitchDisplayModeWithEffectAsync()
+    {
+        // Async MoveNext: 1452 bytes, 84 blocks, 35 conditional branches.
+        // Async call: Sekai.ScreenLayerHome.RunModeSwitchFlowAsync x2
+        // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
+        // Generated implementations: 2, 1464 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        return Result();
+    }
+
+    private void SwitchToAreaMode()
+    {
+        TailCall(Sekai.ScreenLayerHome.ApplyDisplayMode);
+    }
+
+    private UniTask SwitchToAreaModeAsync(CancellationToken ct)
+    {
+        // Async MoveNext: 1784 bytes, 120 blocks, 49 conditional branches.
+        // Async call: Sekai.HomeMemberIllustView.FadeContentAlphaAsync x1
+        // Async call: Sekai.HomeMemberIllustView.StopMemorialMovieAsync x1
+        // Async call: Sekai.ScreenLayerHome.ApplyDisplayMode x1
+        // Async call: Sekai.ScreenManager.DisableTapScreen x1
+        // Async call: Sekai.ScreenManager.EnableRenderArea x1
+        // Async call: Sekai.ScreenManager.get_Instance x2
+        // Async call: UnityEngine.Object.op_Inequality x2
+        // Generated implementations: 2, 1796 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private void SwitchToMemberIllustMode()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B6;
+
+    B3:
+        TailCall(Sekai.ScreenLayerHome.ApplyDisplayMode);
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B3;
+
+    B6:
+        if (x0 == 0) goto B16;
+        HomeMemberIllustView.Show(/* … */);
+        if (x0 == 0) goto B16;
+        HomeMemberIllustView.HasHeldMemorialMovieForCurrentSlot(/* … */);
+        if (w0 == 0) goto B13;
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B16;
+        ScreenManager.EnableRenderArea(/* … */);
+
+    B13:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        return;
+
+    B16:
+        UnresolvedCall();
+    }
+
+    private UniTask SwitchToMemberIllustModeAsync(CancellationToken ct)
+    {
+        // Async MoveNext: 2056 bytes, 128 blocks, 50 conditional branches.
+        // Async call: Sekai.HomeMemberIllustView.PreloadCurrentIllustAsync x1
+        // Async call: Sekai.HomeMemberIllustView.PreloadMemorialMovieAsync x1
+        // Async call: Sekai.ScreenLayerHome.ApplyDisplayMode x1
+        // Async call: Sekai.ScreenLayerHome.LoadIllustAndSwitchModeAsync x1
+        // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
+        // Async call: UnityEngine.Object.op_Equality x1
+        // Generated implementations: 2, 2068 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private UniTask SwitchToMemberIllustModeWithEnterEffectAsync(CancellationToken ct)
+    {
+        // Async MoveNext: 1520 bytes, 100 blocks, 41 conditional branches.
+        // Async call: Sekai.HomeMemberIllustEnterLoadingCover.Release x1
+        // Async call: Sekai.HomeMemberIllustView.Hide x1
+        // Async call: Sekai.ScreenLayerHome.ApplyDisplayMode x1
+        // Async call: Sekai.ScreenLayerHome.LoadIllustAndEnterModeAsync x1
+        // Async call: Sekai.ScreenLayerHome.ShouldRestoreViewOnEnterEffectInterrupted x1
+        // Async call: Sekai.ScreenManager.EnableRenderArea x1
+        // Async call: Sekai.ScreenManager.get_Instance x1
+        // Async call: UnityEngine.Object.op_Inequality x1
+        // Generated implementations: 2, 1532 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5816,12 +8359,12 @@ class ScreenLayerHome
         // Async call: Cysharp.Threading.Tasks.UniTaskCompletionSource<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCompletionSource<__Il2CppFullySharedGenericType>.get_Task x1
         // Async call: Sekai.Common1ButtonDialog.SetMessageBodyText x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass193_0..ctor x1
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.Service.ReadCustomMusicScoreBanInfoService..ctor x1
         // Async call: Sekai.Service.ReadCustomMusicScoreBanInfoService.ExecuteAsync x1
         // Async call: System.Action..ctor x1
-        // Async call: System.Object..ctor x1
         // Generated implementations: 3, 1580 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -6112,6 +8655,97 @@ class ScreenLayerHome
         UnresolvedCall();
     }
 
+    private void UpdateMemberIllustUiHideButton(bool visible)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B4;
+        DG.Tweening.TweenExtensions.Kill(/* … */);
+
+    B4:
+        UnresolvedCall();
+        if (w8 == 0) goto B7;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B8;
+
+    B6:
+        return;
+
+    B7:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
+
+    B8:
+        if (x0 == 0) goto B13;
+        UnityEngine.CanvasGroup.set_ignoreParentGroups(/* … */);
+        if ((w20 & (1UL << 0)) != 0) goto B12;
+        if (x0 == 0) goto B13;
+        TailCall(UnityEngine.CanvasGroup.set_alpha);
+
+    B12:
+        TailCall(Sekai.ScreenLayerHome.ShowMemberIllustUiHideButtonTemporarily);
+
+    B13:
+        UnresolvedCall();
+    }
+
+    private UniTask WaitForMemberIllustEnterFocusReleasedAsync(CancellationToken ct)
+    {
+        // Async MoveNext: 1588 bytes, 90 blocks, 38 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x2
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
+        // Generated implementations: 3, 1608 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private UniTask WaitWhileMemberIllustEnterFocusOnHoldAsync(CancellationToken ct)
+    {
+        // Async MoveNext: 956 bytes, 58 blocks, 25 conditional branches.
+        // Async call: Sekai.ScreenLayerHome.WaitForMemberIllustEnterFocusReleasedAsync x1
+        // Generated implementations: 2, 968 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private HomeMemberIllustEnterPreparer get_EnterPreparer()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (x0 == 0) goto B4;
+
+    B2:
+        return Result();
+
+    B3:
+        UnresolvedCall();
+        if (x0 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        CallConstructor<HomeMemberIllustEnterPreparer>(/* … */);
+        UnresolvedCall();
+        return Result();
+    }
+
     public ScreenLayerHome.HomeInitializeMode get_InitializeMode()
     {
         return Result();
@@ -6166,6 +8800,20 @@ class ScreenLayerHome
         CallIndirect(x8);
         // cmp w0, #0
         return Result();
+    }
+
+    internal bool get_IsMemberIllustEnterFocusOnHold()
+    {
+        return Result();
+    }
+
+    internal HomeMemberIllustView get_MemberIllustView()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        TailCall(CP.GameObjectUtility.OrNull<object>);
     }
 
     private bool get_shouldShowMysekaiColorfulPassExpireDialog()

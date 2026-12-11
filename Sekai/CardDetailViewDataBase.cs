@@ -218,11 +218,11 @@ class CardDetailViewDataBase
         UserDataManager.GetCard(/* … */);
         if (x0 == 0) goto B53;
         UserCardExtensions.UserCardEpisodeSecond(/* … */);
-        goto B54;
+        goto B109;
 
     B53:
 
-    B54:
+    B109:
         UnresolvedCall();
         CallConstructor<UserCardEpisodeModel>(/* … */);
         UnresolvedCall();

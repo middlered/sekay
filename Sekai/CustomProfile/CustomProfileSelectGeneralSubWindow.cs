@@ -5,7 +5,15 @@ class CustomProfileSelectGeneralSubWindow
 {
     public CustomProfileSelectGeneralSubWindow()
     {
-        TailCall(Sekai.CustomProfile.CustomProfileSelectorSubWindowBase..ctor);
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B7:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        TailCall(Sekai.SubWindowDialog..ctor);
     }
 
     private SelectContentInfo BuildData(string resourceFolderPath, string fileName, string viewName, int resourceID)
@@ -24,7 +32,7 @@ class CustomProfileSelectGeneralSubWindow
 
     private UniTaskVoid OnSelectedItemAsync(int dataIndex)
     {
-        // Async MoveNext: 1644 bytes, 97 blocks, 33 conditional branches.
+        // Async MoveNext: 1636 bytes, 97 blocks, 33 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCompletionSource..ctor x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCompletionSource.get_Task x1
         // Async call: Sekai.CustomProfile.CustomProfileSelectContentTypeDialog.Create x1
@@ -36,7 +44,7 @@ class CustomProfileSelectGeneralSubWindow
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x2
-        // Generated implementations: 4, 1732 bytes total.
+        // Generated implementations: 4, 1724 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -85,10 +93,10 @@ class CustomProfileSelectGeneralSubWindow
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B94;
+        if (w8 != 0) goto B95;
         UnresolvedCall();
 
-    B94:
+    B95:
         CustomProfile.CustomProfileUtility.GetAllGeneralMasterData(/* … */);
         UnresolvedCall();
         if (w8 == 0) goto B8;

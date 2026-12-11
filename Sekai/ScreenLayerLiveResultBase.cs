@@ -660,9 +660,10 @@ class ScreenLayerLiveResultBase
 
     protected override void OnExited()
     {
-        // Async MoveNext: 996 bytes, 73 blocks, 28 conditional branches.
+        // Async MoveNext: 1008 bytes, 74 blocks, 28 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.OutGameController.PlayBgm x1
+        // Async call: Sekai.ScreenLayerLiveResultBase.StopMemorialMovies x1
         // Async call: Sekai.ScreenManager.GetLoadingScreenHoldingCount x1
         // Async call: Sekai.ScreenManager.GetNextUIScreenType x1
         // Async call: Sekai.ScreenManager.ReleaseLoadingScreen x1
@@ -671,7 +672,7 @@ class ScreenLayerLiveResultBase
         // Async call: System.Action..ctor x1
         // Async call: System.Delegate.Remove x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1008 bytes total.
+        // Generated implementations: 2, 1020 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -685,25 +686,37 @@ class ScreenLayerLiveResultBase
 
     protected virtual void OnFinishAllScreen()
     {
+        // Generated implementations: 1, 144 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B11;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
 
     B11:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B16;
         TailCall(Sekai.ScreenLayerLiveResultBase.TransitionEventResult);
 
-    B4:
-        if (w8 != 0) goto B6;
+    B16:
+        if (w8 == 0) goto B19;
+        if (x20 == 0) goto B20;
+
+    B18:
+        TailCall(Sekai.ScreenLayerLiveResultBase.TransitionToHomeWithLoadingCover);
+
+    B19:
+        UnresolvedCall();
+        if (x20 != 0) goto B18;
+
+    B20:
+        if (w9 != 0) goto B22;
         UnresolvedCall();
 
-    B6:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B8;
-        TailCall(Sekai.ScreenManager.ChangeUIScreen);
-
-    B8:
+    B22:
         UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        TailCall(Sekai.ScreenLayerLiveResultBase.TransitionToHomeWithLoadingCover);
     }
 
     protected override void OnFinishStartAnimation()
@@ -778,28 +791,38 @@ class ScreenLayerLiveResultBase
 
     protected virtual void OnProgressEvent()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        // Generated implementations: 1, 172 bytes total.
+        if ((w8 & (1UL << 0)) == 0) goto B13;
+        if (w8 == 0) goto B14;
 
-    B2:
-        _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
-        goto B8;
+    B10:
+        if (x20 == 0) goto B15;
 
-    B4:
+    B11:
+        if (x19 == 0) goto B8;
+
+    B12:
+        TailCall(Sekai.ScreenLayerLiveResultBase.TransitionToHomeWithLoadingCover);
+
+    B13:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B5:
         UnresolvedCall();
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B8;
+        UnresolvedCall();
+        if (w8 != 0) goto B10;
 
-    B6:
-        ScreenManager.RemoveScreen(/* … */);
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B8;
-        TailCall(Sekai.ScreenManager.ChangeUIScreen);
+    B14:
+        UnresolvedCall();
+        if (x20 != 0) goto B11;
+
+    B15:
+        if (w9 != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        if (x19 != 0) goto B12;
 
     B8:
         UnresolvedCall();
@@ -1529,6 +1552,81 @@ class ScreenLayerLiveResultBase
         return Result();
     }
 
+    protected void StopMemorialMovies()
+    {
+        // Generated implementations: 1, 192 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        CallIndirect(x9);
+        if (w8 == 0) goto B5;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B24;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B24;
+
+    B6:
+        if (x19 == 0) goto B25;
+        _ = Result.ExpReward.DeckCardExpCells;
+        if (x0 == 0) goto B25;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B24;
+        goto B13;
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B11:
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+
+    B12:
+        // cmp x25, x8
+        if (ArmCondition.GE) goto B24;
+
+    B13:
+        if (w8 == 0) goto B16;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B12;
+        goto B17;
+
+    B16:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B12;
+
+    B17:
+        if (x20 == 0) goto B25;
+        Result.DeckCardExpCell.StopMemorialMovieAsync(/* … */);
+        if (w8 == 0) goto B21;
+        if (x22 != 0) goto B11;
+        goto B22;
+
+    B21:
+        UnresolvedCall();
+        if (x22 != 0) goto B11;
+
+    B22:
+        if (w9 != 0) goto B10;
+        UnresolvedCall();
+        goto B10;
+
+    B24:
+        return;
+
+    B25:
+        UnresolvedCall();
+    }
+
     protected void TransitionEventResult()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
@@ -1553,6 +1651,40 @@ class ScreenLayerLiveResultBase
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B8;
         TailCall(Sekai.ScreenManager.AddScreen);
+
+    B8:
+        UnresolvedCall();
+    }
+
+    protected void TransitionToHomeWithLoadingCover(Action transition)
+    {
+        // Generated implementations: 1, 164 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B8;
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+
+    B7:
+        return;
 
     B8:
         UnresolvedCall();
@@ -1611,5 +1743,5 @@ class ScreenLayerLiveResultBase
         return;
     }
 
-    // Generated implementations without a unique parent method: 2.
+    // Generated implementations without a unique parent method: 4.
 }

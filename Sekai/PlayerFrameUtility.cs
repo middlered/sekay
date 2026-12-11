@@ -83,16 +83,33 @@ class PlayerFrameUtility
         if (x19 == 0) goto B7;
         _ = PlayerFrameModel.IsCombination;
         if (w0 == 0) goto B6;
-        _ = PlayerFrameModel.IsColorSettingCompleted;
-        if ((w0 & (1UL << 0)) != 0) goto B6;
-        _ = PlayerFrameModel.PlayerFrameId;
-        _ = PlayerFrameModel.AttachStatus;
-        _ = PlayerFrameModel.PartsCount;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        if (x8 == 0) goto B16;
+        if (x9 == 0) goto B14;
+        // cmp w9, #0
+        if (ArmCondition.LE) goto B14;
+
+    B6:
+        return Result();
+
+    B14:
+        if (x8 == 0) goto B17;
+
+    B15:
+        goto B18;
+
+    B16:
+        if (x8 != 0) goto B15;
+
+    B17:
+
+    B18:
         PlayerFrameUtility.CreateMainUnitPartsLayout(/* … */);
         UnresolvedCall();
         CallConstructor<PlayerFrameModel>(/* … */);
-
-    B6:
         return Result();
 
     B7:

@@ -384,7 +384,7 @@ class GeneralTalkCategoryMysekaiPagePresenter
 
     public IEnumerator UpdateCells(CharacterArchivePageBase page, int pageIndex)
     {
-        // Generated implementations: 6, 1024 bytes total.
+        // Generated implementations: 6, 936 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

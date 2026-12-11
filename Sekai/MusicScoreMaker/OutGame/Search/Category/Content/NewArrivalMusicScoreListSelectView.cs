@@ -103,13 +103,12 @@ class NewArrivalMusicScoreListSelectView
 
     public override UniTask RefreshAsync()
     {
-        // Async MoveNext: 1644 bytes, 109 blocks, 45 conditional branches.
-        // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.NewArrivalMusicScoreListSelectView.<>n__0 x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.NewArrivalMusicScoreListSelectView.RefreshFilterTab x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.NewArrivalMusicScoreListSelectView.SetupFilterButtonIcon x1
+        // Async MoveNext: 1796 bytes, 121 blocks, 51 conditional branches.
         // Async call: Sekai.MusicScoreMaker.Outgame.CommonMusicScoreListView.Refresh x1
         // Async call: Sekai.MusicScoreMaker.Outgame.MusicScoreListView<object, object, object, object>.ResetScrollContentPosition x1
-        // Generated implementations: 2, 1656 bytes total.
+        // Async call: Sekai.UI.GenericTabList<object, object>.Refresh x1
+        // Async call: Sekai.UIPartsFilterButton.set_Filter x1
+        // Generated implementations: 2, 1808 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -159,13 +158,13 @@ class NewArrivalMusicScoreListSelectView
 
     public UniTask SetupAsync(Action<int> onSelectMusicScore, Action<int> onSelectFilter, Action onClickFilterButton, Action<SortOrderBy> onChangeSortOrder)
     {
-        // Async MoveNext: 1164 bytes, 74 blocks, 30 conditional branches.
-        // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.NewArrivalMusicScoreListSelectView.SetupFilterButtonIcon x1
+        // Async MoveNext: 1176 bytes, 76 blocks, 31 conditional branches.
         // Async call: Sekai.MusicScoreMaker.Outgame.MusicScoreListView<object, object, object, object>.Setup x1
         // Async call: Sekai.UI.GenericTabList<object, object>.Setup x1
         // Async call: Sekai.UIPartsFilterButton.SetCallback x1
+        // Async call: Sekai.UIPartsFilterButton.set_Filter x1
         // Async call: Sekai.UIPartsSortOrder.Setup x1
-        // Generated implementations: 2, 1176 bytes total.
+        // Generated implementations: 2, 1188 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

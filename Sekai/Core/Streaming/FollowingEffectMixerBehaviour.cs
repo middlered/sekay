@@ -17,12 +17,19 @@ class FollowingEffectMixerBehaviour
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnityEngine.Playables.PlayableExtensions.GetInputCount<__Il2CppFullySharedGenericStructType>(/* … */);
         // cmp w0, #1
         if (ArmCondition.LT) goto B9;
         goto B5;
+
+    B11:
+        Core.Streaming.FollowingEffectBehaviour.ApplyMixedAlpha(/* … */);
+
+    B12:
+        Core.Streaming.FollowingEffectBehaviour.ApplyFadeAlpha(/* … */);
 
     B4:
         // cmp w21, w22
@@ -38,7 +45,12 @@ class FollowingEffectMixerBehaviour
         UnityEngine.Playables.ScriptPlayable<object>.op_Explicit(/* … */);
         UnityEngine.Playables.ScriptPlayable<object>.GetBehaviour(/* … */);
         if (x0 == 0) goto B4;
+        UnityEngine.Playables.PlayableExtensions.GetPlayState<__Il2CppFullySharedGenericStructType>(/* … */);
+        // cmp w0, #1
+        if (ArmCondition.EQ) goto B11;
         Core.Streaming.FollowingEffectBehaviour.ApplyMixedAlpha(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B12;
         goto B4;
 
     B9:

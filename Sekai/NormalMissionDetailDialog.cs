@@ -507,11 +507,18 @@ class NormalMissionDetailDialog
 
     private void SetTransitionTypeAreaShop(MenuScreenType type, int areaId, int shopId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 48 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x19 == 0) goto B10;
         if (x8 == 0) goto B4;
         CallIndirect(x9);
 
@@ -526,8 +533,11 @@ class NormalMissionDetailDialog
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B10;
         ScreenManager.GetLayerComponent<object>(/* … */);
-        if (x0 == 0) goto B10;
-        ScreenLayerHome.ChangeAreaAndFocusShop(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        Utility.ScreenUtility.RunWhenHomeActiveAsync(/* … */);
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         return;
 
     B10:

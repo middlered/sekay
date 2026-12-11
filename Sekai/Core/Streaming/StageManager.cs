@@ -1292,19 +1292,27 @@ class StageManager
         UnresolvedCall();
     }
 
+    private void OnDisable()
+    {
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B4;
+        _ = UnityEngine.GameObject.activeInHierarchy;
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+    }
+
     private void OnStop(Action onStop)
     {
-        if (x1 == 0) goto B2;
-        CallIndirect(x8);
+        if (x1 == 0) goto B10;
+        CallIndirect(x9);
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B7;
-        UnresolvedCall();
-
-    B7:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
+    B10:
+        TailCall(Sekai.Core.Streaming.StageManager.UnloadUnusedAssets);
     }
 
     private string PathResolveFunc(string videoName, MovieType movieType)
@@ -1625,7 +1633,7 @@ class StageManager
 
     public void PreLoadMusic(int musicSetListIndex, Action onStop, Action onPause, Action onResume)
     {
-        // Generated implementations: 1, 152 bytes total.
+        // Generated implementations: 1, 72 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
@@ -1792,7 +1800,7 @@ class StageManager
         if (w0 != 0) goto B18;
 
     B15:
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B19;
         goto B12;
 
     B17:
@@ -1804,7 +1812,7 @@ class StageManager
         UnityEngine.AI.NavMeshDataInstance.Remove(/* … */);
         if (x0 == 0) goto B12;
 
-    B6:
+    B19:
         Core.Streaming.MovieMaterialManager.Release(/* … */);
         if (x19 == 0) goto B11;
         // cmp w8, #1
@@ -3047,13 +3055,48 @@ class StageManager
 
     public void UnloadUnusedAssets(bool isUnloadAssets = true, bool isGcCollect = true)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w1 & (1UL << 0)) != 0) goto B9;
+        if (w20 != 0) goto B9;
+
+    B8:
+        return;
+
+    B9:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B11;
+        return;
+
+    B11:
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B5:
+    B12:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
+        UnresolvedCall();
+        UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
+        if (x0 != 0) goto B8;
+        return;
+        goto B15;
+
+    B15:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B19;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w0 == 0) goto B18;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B18:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B19:
+        UnresolvedCall();
+        UnresolvedCall();
     }
 
     private IEnumerator UnloadUnusedAssetsAndGcCollectCoroutine(bool isUnloadAssets, bool isGcCollect)
@@ -3076,19 +3119,26 @@ class StageManager
         return;
 
     B13:
-        if ((w8 & (1UL << 0)) == 0) goto B15;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
 
     B14:
         return;
 
-    B15:
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+    B16:
+        TailCall(Sekai.Core.Streaming.StageManager.UnloadUnusedAssets);
+    }
+
+    private IEnumerator UnloadUnusedAssetsRunnerCoroutine(bool isUnloadAssets, bool isGcCollect)
+    {
+        // Generated implementations: 7, 640 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
-    B10:
+    B2:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
+        UnresolvedCall();
+        return Result();
     }
 
     public void UpdateCharacterSpotlight(int index, float intensity)
@@ -3208,18 +3258,12 @@ class StageManager
     B7:
         // fcmp s0, s1
         // cmp w9, w8
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B21;
         // fcmp s0, s1
-        if (ArmCondition.LT) goto B13;
-        if ((w8 & (1UL << 0)) != 0) goto B15;
-        UnresolvedCall();
+        if (ArmCondition.LT) goto B21;
+        TailCall(Sekai.Core.Streaming.StageManager.UnloadUnusedAssets);
 
-    B15:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
-
-    B13:
+    B21:
         return;
 
     B14:
@@ -3254,23 +3298,17 @@ class StageManager
         // fcmp s0, s1
         // fcmp s0, #0.0
         if (ArmCondition.LE) goto B14;
-        if (w8 == 0) goto B6;
+        if (w8 == 0) goto B18;
         return;
 
     B14:
-        if ((w8 & (1UL << 0)) == 0) goto B15;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
 
-    B6:
+    B18:
         return;
 
-    B15:
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-        UnresolvedCall();
-
-    B12:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
+    B19:
+        TailCall(Sekai.Core.Streaming.StageManager.UnloadUnusedAssets);
 
     B11:
         UnresolvedCall();

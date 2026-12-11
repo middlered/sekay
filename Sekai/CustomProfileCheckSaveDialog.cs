@@ -5,7 +5,7 @@ class CustomProfileCheckSaveDialog
 {
     public CustomProfileCheckSaveDialog()
     {
-        TailCall(Sekai.Common1ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     protected override void Awake()
@@ -35,7 +35,8 @@ class CustomProfileCheckSaveDialog
 
     protected override void OnClickOK()
     {
-        TailCall(Sekai.Common1ButtonDialog.OnClickOK);
+        CP.SystemUtility.SafeCallback(/* … */);
+        TailJumpIndirect(x2);
     }
 
     protected override void OnFinishCloseAnimationCallback()

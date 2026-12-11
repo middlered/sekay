@@ -30,10 +30,11 @@ class GachaCharacterSelectMemberContent
 
     protected virtual UniTask CreateSelectCharacterCell(CardRarityType rarity, float rarityRate)
     {
-        // Async MoveNext: 2460 bytes, 137 blocks, 53 conditional branches.
+        // Async MoveNext: 2308 bytes, 135 blocks, 52 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x2
         // Async call: Sekai.GachaCharacterSelectMemberContent.GetTargetListCaseSelectCharacterGacha x1
+        // Async call: Sekai.GachaMemberRateTopCell.SetupForSelectCharacterGacha x1
         // Async call: Sekai.GachaUtility.GetRarityTotalWeight x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindAll x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -45,7 +46,7 @@ class GachaCharacterSelectMemberContent
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.Object.set_name x1
-        // Generated implementations: 4, 2556 bytes total.
+        // Generated implementations: 4, 2404 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

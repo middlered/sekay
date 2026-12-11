@@ -435,12 +435,13 @@ class ScreenLayerScenario
 
     B10:
         _ = ScreenManager.Instance;
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B30:
+    B31:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerScenario.<UnloadSoundBundle>d__118>(/* … */);
+        if (x21 == 0) goto B27;
         UnresolvedCall();
         if (x20 == 0) goto B27;
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
@@ -1113,6 +1114,15 @@ class ScreenLayerScenario
         return;
 
     B5:
+        UnresolvedCall();
+    }
+
+    public void SetListBookMarkServices(BookMarkService[] listBookMarkServices)
+    {
+        if (x8 == 0) goto B2;
+        TailCall(Unresolved);
+
+    B2:
         UnresolvedCall();
     }
 
@@ -1997,14 +2007,18 @@ class ScreenLayerScenario
     private IEnumerator UnloadSoundBundle()
     {
         // Generated implementations: 6, 1652 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerScenario.<UnloadSoundBundle>d__118>(/* … */);
+        if (x20 == 0) goto B9;
         UnresolvedCall();
         return Result();
+
+    B9:
+        UnresolvedCall();
     }
 
     private void Update()
@@ -2086,6 +2100,15 @@ class ScreenLayerScenario
         return Result();
 
     B5:
+        UnresolvedCall();
+    }
+
+    public StoryType get_UserStoryEpisodeBookmarkStoryType()
+    {
+        if (x8 == 0) goto B2;
+        return Result();
+
+    B2:
         UnresolvedCall();
     }
 

@@ -298,7 +298,7 @@ class UIPartsChapterDetailPanel
     public void Setup(UIPartsChapterDetailPanel.ViewData viewData, UIPartsWorldBloomEventTopGroupViewModel.ChapterCountType chapterCountType, bool isFinale)
     {
         // Generated implementations: 1, 160 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B36;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -310,9 +310,9 @@ class UIPartsChapterDetailPanel
         UnresolvedCall();
         UnresolvedCall();
 
-    B36:
+    B40:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UI.WorldBloom.UIPartsChapterDetailPanel.<>c__DisplayClass29_0>(/* … */);
         if (x23 == 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();

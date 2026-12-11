@@ -18,29 +18,42 @@ class DifficultySelectButton
         UnresolvedCall();
     }
 
-    public void Setup(MusicDifficulty musicDifficulty, int playLevel, Action onClick)
+    public void Setup(MusicDifficulty musicDifficulty, int playLevel, Action onClick, bool isPlus = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
         UIPartsMusicDifficulty.Setup(/* … */);
         Extensions.MusicDifficultyExtensions.IsAppend(/* … */);
-        if (x22 == 0) goto B14;
+        if (x24 == 0) goto B14;
         UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B14;
+        TMPro.TMP_Text.set_enableWordWrapping(/* … */);
+        if (x0 == 0) goto B14;
+        TMPro.TMP_Text.set_enableWordWrapping(/* … */);
         Extensions.MusicDifficultyExtensions.IsAppend(/* … */);
-        if (w0 == 0) goto B8;
-        System.Int32.ToString(/* … */);
-        if (x22 == 0) goto B14;
+        if (w0 == 0) goto B25;
+        if (x24 == 0) goto B14;
+        if (w8 != 0) goto B24;
+        UnresolvedCall();
+
+    B24:
+        MusicUtility.FormatPlayLevelWithPlusFontSize(/* … */);
         UI.CustomTextMesh.SetText(/* … */);
         if (x0 == 0) goto B14;
         UI.CustomTextMesh.SetActive(/* … */);
         if (x0 != 0) goto B11;
         goto B14;
 
-    B8:
-        System.Int32.ToString(/* … */);
-        if (x22 == 0) goto B14;
+    B25:
+        if (x24 == 0) goto B14;
+        if (w8 != 0) goto B28;
+        UnresolvedCall();
+
+    B28:
+        MusicUtility.FormatPlayLevelWithPlusFontSize(/* … */);
         UI.CustomTextMesh.SetText(/* … */);
         if (x0 == 0) goto B14;
         UI.CustomTextMesh.SetActive(/* … */);

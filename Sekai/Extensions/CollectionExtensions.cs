@@ -27,7 +27,7 @@ class CollectionExtensions
         UnresolvedCall();
     }
 
-    void Sekai_Extensions_CollectionExtensions__ForEach___Il2CppFullySharedGenericType_ (System_Collections_Generic_IEnumerable_T__o* ie, System_Action_T__int__o* action, const MethodInfo_4663AE0* method) // Native signature
+    void Sekai_Extensions_CollectionExtensions__ForEach___Il2CppFullySharedGenericType_ (System_Collections_Generic_IEnumerable_T__o* ie, System_Action_T__int__o* action, const MethodInfo_476FF9C* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -251,7 +251,7 @@ class CollectionExtensions
         UnresolvedCall();
     }
 
-    void Sekai_Extensions_CollectionExtensions__ForEach___Il2CppFullySharedGenericType_ (System_Collections_Generic_IEnumerable_T__o* ie, System_Action_T__o* action, const MethodInfo_46639F4* method) // Native signature
+    void Sekai_Extensions_CollectionExtensions__ForEach___Il2CppFullySharedGenericType_ (System_Collections_Generic_IEnumerable_T__o* ie, System_Action_T__o* action, const MethodInfo_476FEB0* method) // Native signature
     {
         if (x8 == 0) goto B6;
         if ((w8 & (1UL << 0)) == 0) goto B7;
@@ -285,7 +285,7 @@ class CollectionExtensions
         UnresolvedCall();
     }
 
-    bool Sekai_Extensions_CollectionExtensions__IsNullOrEmpty___Il2CppFullySharedGenericType_ (System_Collections_Generic_ICollection_T__o* ie, const MethodInfo_466406C* method) // Native signature
+    bool Sekai_Extensions_CollectionExtensions__IsNullOrEmpty___Il2CppFullySharedGenericType_ (System_Collections_Generic_ICollection_T__o* ie, const MethodInfo_4770528* method) // Native signature
     {
         if (x8 == 0) goto B9;
         if (x19 == 0) goto B10;
@@ -321,7 +321,7 @@ class CollectionExtensions
         return Result();
     }
 
-    bool Sekai_Extensions_CollectionExtensions__IsNullOrEmpty___Il2CppFullySharedGenericType_ (System_Collections_Generic_IEnumerable_T__o* ie, const MethodInfo_4664134* method) // Native signature
+    bool Sekai_Extensions_CollectionExtensions__IsNullOrEmpty___Il2CppFullySharedGenericType_ (System_Collections_Generic_IEnumerable_T__o* ie, const MethodInfo_47705F0* method) // Native signature
     {
         if (x8 == 0) goto B3;
         if (x0 == 0) goto B4;
@@ -338,7 +338,7 @@ class CollectionExtensions
         return Result();
     }
 
-    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_Extensions_CollectionExtensions__RandomPick___Il2CppFullySharedGenericType_ (System_Collections_Generic_IEnumerable_T__o* source, const MethodInfo_4664190* method) // Native signature
+    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_Extensions_CollectionExtensions__RandomPick___Il2CppFullySharedGenericType_ (System_Collections_Generic_IEnumerable_T__o* source, const MethodInfo_477064C* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -372,7 +372,7 @@ class CollectionExtensions
         UnresolvedCall();
     }
 
-    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_Extensions_CollectionExtensions__RandomPick___Il2CppFullySharedGenericType_ (System_Collections_Generic_List_T__o* ie, const MethodInfo_46642EC* method) // Native signature
+    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_Extensions_CollectionExtensions__RandomPick___Il2CppFullySharedGenericType_ (System_Collections_Generic_List_T__o* ie, const MethodInfo_47707A8* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
@@ -424,7 +424,7 @@ class CollectionExtensions
         UnresolvedCall();
     }
 
-    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_Extensions_CollectionExtensions__RandomPick___Il2CppFullySharedGenericType_ (Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_array* ie, const MethodInfo_4664498* method) // Native signature
+    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_Extensions_CollectionExtensions__RandomPick___Il2CppFullySharedGenericType_ (Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_array* ie, const MethodInfo_4770954* method) // Native signature
     {
         if (x8 == 0) goto B4;
         if (x8 == 0) goto B5;

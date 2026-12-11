@@ -5,7 +5,7 @@ class AuthoringToolSynchronizeMessage
 {
     public AuthoringToolSynchronizeMessage()
     {
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Streaming.AuthoringToolMessageBase>(/* … */);
         return Result();
     }
 

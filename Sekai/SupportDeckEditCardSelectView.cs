@@ -20,7 +20,7 @@ class SupportDeckEditCardSelectView
 
     public void Setup(MasterEvent masterEvent, SupportDeckData supportDeckData, CardDeckCutOutViewDataBase currentData, CardDeckCutOutViewDataBase changedData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -29,27 +29,29 @@ class SupportDeckEditCardSelectView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x27 == 0) goto B23;
+    B54:
+        if (x23 == 0) goto B38;
         SupportDeckData.GetSupportDeckBonus(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (w8 != 0) goto B39;
+        if (w8 == 0) goto B57;
+        goto B58;
+
+    B57:
         UnresolvedCall();
 
-    B39:
+    B58:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        if (x0 == 0) goto B23;
+        CallConstructor<SupportDeckBonusView.ViewData>(/* … */);
+        if (x0 == 0) goto B38;
         SupportDeckBonusView.Setup(/* … */);
-        if (x23 == 0) goto B23;
+        if (x24 == 0) goto B38;
         CardViewDataBase.ExistsCard(/* … */);
         if (w0 == 0) goto B24;
         UnresolvedCall();
         CallConstructor<SupportDeckData>(/* … */);
         UnresolvedCall();
         CallConstructor<CardDeckCutOutViewDataBase>(/* … */);
-        if (x19 == 0) goto B23;
+        if (x19 == 0) goto B38;
         SupportDeckData.SetMember(/* … */);
         SupportDeckData.GetSupportDeckBonus(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
@@ -68,7 +70,7 @@ class SupportDeckEditCardSelectView
     B15:
         if (w8 == 0) goto B37;
 
-    B16:
+    B62:
         System.Decimal.Truncate(/* … */);
         System.Decimal.op_Explicit(/* … */);
         if (w8 != 0) goto B43;
@@ -90,35 +92,31 @@ class SupportDeckEditCardSelectView
         UnresolvedCall();
 
     B49:
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B63;
         UnresolvedCall();
 
-    B22:
+    B63:
         System.Decimal.Truncate(/* … */);
         System.Decimal.op_Explicit(/* … */);
         ColorUtility.GetChangedValueTextColor(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        if (x0 != 0) goto B27;
-
-    B23:
-        UnresolvedCall();
+        CallConstructor<SupportDeckBonusView.ViewData>(/* … */);
+        if (x0 == 0) goto B38;
+        goto B27;
 
     B24:
-        if (w8 != 0) goto B51;
+        if (w8 != 0) goto B65;
         UnresolvedCall();
 
-    B51:
+    B65:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        if (x0 == 0) goto B23;
+        CallConstructor<SupportDeckBonusView.ViewData>(/* … */);
+        if (x0 == 0) goto B38;
 
     B27:
         SupportDeckBonusView.Setup(/* … */);
         // cmp x9, x8
-        if (ArmCondition.NE) goto B38;
+        if (ArmCondition.NE) goto B67;
         return;
 
     B52:
@@ -140,13 +138,16 @@ class SupportDeckEditCardSelectView
 
     B36:
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B62;
 
     B37:
         UnresolvedCall();
-        goto B16;
+        goto B62;
 
     B38:
+        UnresolvedCall();
+
+    B67:
         UnresolvedCall();
     }
 

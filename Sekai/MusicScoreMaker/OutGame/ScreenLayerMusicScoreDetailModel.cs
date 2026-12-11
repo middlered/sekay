@@ -5,10 +5,10 @@ class ScreenLayerMusicScoreDetailModel
 {
     public ScreenLayerMusicScoreDetailModel(MusicScoreData musicScoreData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
         CallConstructor<MusicScoreMaker.OutGame.MusicScoreDetailViewData>(/* … */);
         UnresolvedCall();
@@ -19,8 +19,8 @@ class ScreenLayerMusicScoreDetailModel
     public void AddPreviewCurrentMusicTime(float time)
     {
         if (x8 == 0) goto B3;
-        if (x8 == 0) goto B3;
-        return;
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.MusicScoreMaker.OutGame.MusicScorePreviewInfoViewData.AddCurrentMusicTime);
 
     B3:
         UnresolvedCall();

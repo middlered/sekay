@@ -418,7 +418,7 @@ class StreamingExpressionMixerBehaviour
     B2:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-        goto B42;
+        goto B54;
 
     B4:
         UnresolvedCall();
@@ -432,7 +432,7 @@ class StreamingExpressionMixerBehaviour
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B42;
+        if ((w0 & (1UL << 0)) != 0) goto B54;
 
     B6:
         if (x8 == 0) goto B43;
@@ -459,7 +459,7 @@ class StreamingExpressionMixerBehaviour
     B16:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B20;
-        goto B42;
+        goto B54;
 
     B18:
         if (w8 != 0) goto B16;
@@ -467,18 +467,18 @@ class StreamingExpressionMixerBehaviour
     B19:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B42;
+        if ((w0 & (1UL << 0)) != 0) goto B54;
 
     B20:
         if (w8 == 0) goto B38;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        goto B42;
+        goto B54;
 
     B38:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B42;
+        if ((w0 & (1UL << 0)) != 0) goto B54;
 
     B24:
         UnresolvedCall();
@@ -487,48 +487,28 @@ class StreamingExpressionMixerBehaviour
         if (w8 == 0) goto B28;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B29;
-        goto B42;
+        goto B54;
 
     B28:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B42;
+        if ((w0 & (1UL << 0)) != 0) goto B54;
 
     B29:
         if (x20 == 0) goto B43;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B33;
+        if (ArmCondition.NE) goto B53;
         if (x22 == 0) goto B43;
         // cmp w8, w9
-        if (ArmCondition.NE) goto B42;
+        if (ArmCondition.NE) goto B54;
 
-    B33:
+    B53:
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B49;
-        if (w9 == 0) goto B50;
-
-    B48:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B39;
-        goto B51;
-
-    B49:
-        UnresolvedCall();
-        if (w9 != 0) goto B48;
-
-    B50:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B51;
-
-    B39:
-        if (x8 == 0) goto B43;
-
-    B51:
+        Core.Streaming.StreamingExpressionTrack.GetNeutralPresetData(/* … */);
         Core.Streaming.StreamingExpressionMixerBehaviour.Setup(/* … */);
 
-    B42:
+    B54:
         return;
 
     B43:

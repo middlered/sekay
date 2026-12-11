@@ -265,7 +265,7 @@ class MusicScoreMakerView
 
     B20:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B44;
+        if (w0 != 0) goto B48;
 
     B21:
         if (w9 == 0) goto B30;
@@ -273,7 +273,7 @@ class MusicScoreMakerView
     B22:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B3;
-        goto B46;
+        goto B50;
 
     B24:
         UnresolvedCall();
@@ -290,11 +290,9 @@ class MusicScoreMakerView
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B21;
 
-    B44:
-        if (x20 == 0) goto B33;
-        MusicScoreMaker.Ingame.Views.QuantizeSettingsView.InitializeQuantizeDivisionDropdown(/* … */);
-        MusicScoreMaker.Ingame.Views.QuantizeSettingsView.UpdateUI(/* … */);
-        MusicScoreMaker.Ingame.Views.QuantizeSettingsView.SetupEventDispatcher(/* … */);
+    B48:
+        if (x0 == 0) goto B33;
+        MusicScoreMaker.Ingame.Views.QuantizeSettingsView.Setup(/* … */);
         if (w9 != 0) goto B22;
 
     B30:
@@ -302,12 +300,9 @@ class MusicScoreMakerView
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B3;
 
-    B46:
-        if (x19 == 0) goto B33;
-        MusicScoreMaker.Ingame.Views.ZoomScaleInputView.InitializeInputField(/* … */);
-        MusicScoreMaker.Ingame.Views.ZoomScaleInputView.SetupEventDispatcher(/* … */);
-        MusicScoreMaker.Ingame.Views.ZoomScaleInputView.UpdateScaleDisplay(/* … */);
-        MusicScoreMaker.Ingame.Views.ZoomScaleInputView.UpdateZoomButtonsState(/* … */);
+    B50:
+        if (x0 == 0) goto B33;
+        MusicScoreMaker.Ingame.Views.ZoomScaleInputView.Setup(/* … */);
         return;
 
     B33:
@@ -639,7 +634,7 @@ class MusicScoreMakerView
 
     public UniTask Setup(CancellationToken cancellationToken, int musicId = 0)
     {
-        // Async MoveNext: 2528 bytes, 133 blocks, 47 conditional branches.
+        // Async MoveNext: 2660 bytes, 135 blocks, 48 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x8
         // Async call: Sekai.ClientConfig.MusicScoreMaker.get_LongNoteLinePoolCount x1
         // Async call: Sekai.MusicScoreMaker.Ingame.Events.MusicScoreMakerEventDispatcher.Register<object> x7
@@ -648,7 +643,6 @@ class MusicScoreMakerView
         // Async call: Sekai.MusicScoreMaker.Ingame.Views.ClipboardButtonView.Setup x1
         // Async call: Sekai.MusicScoreMaker.Ingame.Views.InvalidPlacementMessageView.Setup x1
         // Async call: Sekai.MusicScoreMaker.Ingame.Views.MusicPlayTimeView.Setup x1
-        // Async call: Sekai.MusicScoreMaker.Ingame.Views.MusicScoreMakerBackground2DView.SetupAsync x1
         // Async call: Sekai.MusicScoreMaker.Ingame.Views.MusicScoreMakerView.InitializeToolWindowViews x1
         // Async call: Sekai.MusicScoreMaker.Ingame.Views.MusicScoreMakerView.SetScoreDisplayScale x1
         // Async call: Sekai.MusicScoreMaker.Ingame.Views.MusicScoreMakerView.SetToolWindowChildScale x2
@@ -661,7 +655,7 @@ class MusicScoreMakerView
         // Async call: UnityEngine.Events.UnityAction..ctor x1
         // Async call: UnityEngine.Events.UnityEvent.AddListener x1
         // Async call: UnityEngine.Object.op_Inequality x2
-        // Generated implementations: 2, 2540 bytes total.
+        // Generated implementations: 2, 2672 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -691,15 +685,15 @@ class MusicScoreMakerView
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B9;
         _ = UnityEngine.GameObject.activeSelf;
-        if (w0 != 0) goto B10;
+        if (w0 != 0) goto B11;
         // cmp w21, w8
         if (ArmCondition.LT) goto B3;
 
     B7:
         return Result();
 
-    B10:
-        CallIndirect(x9);
+    B11:
+        MusicScoreMaker.Ingame.Views.SubWindowSlideAnimationController.ExecuteBackKeyProcess(/* … */);
         return Result();
 
     B9:
@@ -717,10 +711,9 @@ class MusicScoreMakerView
 
     public UniTask UpdateBackground2DJacketAsync(int musicId, CancellationToken ct)
     {
-        // Async MoveNext: 1044 bytes, 66 blocks, 28 conditional branches.
-        // Async call: Sekai.MusicScoreMaker.Ingame.Views.MusicScoreMakerBackground2DView.SetJacketAsync x1
+        // Async MoveNext: 1184 bytes, 68 blocks, 29 conditional branches.
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1056 bytes total.
+        // Generated implementations: 2, 1196 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -915,12 +908,8 @@ class MusicScoreMakerView
     public Dictionary<int, NotePreview> get_NoteDict()
     {
         if (x8 == 0) goto B3;
-        if (x8 == 0) goto B3;
-        if (x8 == 0) goto B13;
-        return Result();
-
-    B13:
-        return Result();
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.MusicScoreMaker.Ingame.Views.NotesPreview.get_NoteDict);
 
     B3:
         UnresolvedCall();

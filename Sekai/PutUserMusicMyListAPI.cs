@@ -31,7 +31,7 @@ class PutUserMusicMyListAPI
         UnresolvedCall();
 
     B17:
-        if (x1 == 0) goto B20;
+        if (x1 == 0) goto B21;
         System.Delegate.Combine(/* … */);
         if (x0 == 0) goto B7;
         UnresolvedCall();
@@ -47,9 +47,9 @@ class PutUserMusicMyListAPI
     B8:
         UnresolvedCall();
 
-    B20:
+    B21:
         UnresolvedCall();
-        CallConstructor<PutUserMusicMyListRequest>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();

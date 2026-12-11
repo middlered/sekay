@@ -10,32 +10,53 @@ class StorySelectEventCell
 
     protected override void SetEpisodeNoLabel(StorySelectCell.ViewData viewData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B31;
+    B36:
+        if (x20 == 0) goto B31;
         if ((w8 & (1UL << 0)) != 0) goto B4;
         if (x8 == 0) goto B31;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B10;
-        if (x20 == 0) goto B10;
+        if (ArmCondition.NE) goto B44;
+        if (x21 == 0) goto B10;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B45;
+        // cmp x10, x9
+        if (ArmCondition.NE) goto B45;
+        if (x9 == 0) goto B43;
+
+    B41:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B27;
+        if (ArmCondition.NE) goto B41;
+
+    B43:
+        UnresolvedCall();
+        goto B28;
+
+    B44:
+        if (x21 == 0) goto B10;
+
+    B45:
         // cmp w11, w10
         if (ArmCondition.LO) goto B10;
-        // cmp x10, x9
-        if (ArmCondition.EQ) goto B22;
+        // cmp x9, x8
+        if (ArmCondition.EQ) goto B49;
 
     B10:
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B47;
         UnresolvedCall();
 
-    B12:
+    B47:
         WordingManager.Get(/* … */);
-        if (x21 == 0) goto B31;
+        if (x20 == 0) goto B31;
         if (x9 == 0) goto B17;
 
     B15:
@@ -45,15 +66,15 @@ class StorySelectEventCell
 
     B17:
         UnresolvedCall();
-        goto B19;
+        goto B48;
 
     B18:
 
-    B19:
+    B48:
         CallIndirect(x8);
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x20 == 0) goto B31;
+        if (x21 == 0) goto B31;
         UI.CustomTextMesh.SetText(/* … */);
         if (x0 == 0) goto B31;
         UnityEngine.Behaviour.set_enabled(/* … */);
@@ -61,17 +82,14 @@ class StorySelectEventCell
     B4:
         return;
 
-    B22:
-        if (x9 == 0) goto B26;
-
-    B24:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B27;
-        if (ArmCondition.NE) goto B24;
-
-    B26:
-        UnresolvedCall();
-        goto B28;
+    B49:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B31;
+        MasterDataManager.GetMasterGameCharacterUnitGroup(/* … */);
+        if (x0 == 0) goto B10;
+        WorldBloomPairUtility.GetPairName(/* … */);
+        if (x20 == 0) goto B31;
+        goto B29;
 
     B27:
 
@@ -79,6 +97,8 @@ class StorySelectEventCell
         CallIndirect(x8);
         WorldBloomChapterUtility.GetChapterEpisodeTitle(/* … */);
         if (x0 == 0) goto B31;
+
+    B29:
         UI.CustomTextMesh.SetText(/* … */);
         if (x0 == 0) goto B31;
         TailCall(UnityEngine.Behaviour.set_enabled);
@@ -171,8 +191,9 @@ class StorySelectEventCell
     B11:
         CallIndirect(x9);
         if (x8 == 0) goto B59;
-        // cmp w9, #2
-        if (ArmCondition.NE) goto B19;
+        // cmp w9, #5
+        // ccmp w9, #2, #4, ne
+        if (ArmCondition.NE) goto B62;
         if (x22 == 0) goto B59;
         if (x9 == 0) goto B27;
 
@@ -182,11 +203,11 @@ class StorySelectEventCell
         if (ArmCondition.NE) goto B16;
         goto B27;
 
-    B19:
-        if (w8 != 0) goto B21;
+    B62:
+        if (w9 != 0) goto B64;
         UnresolvedCall();
 
-    B21:
+    B64:
         AssetBundleNames.GetStoryEpisodeImageName(/* … */);
         if (x8 == 0) goto B59;
         if (x22 == 0) goto B59;

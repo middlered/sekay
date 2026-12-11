@@ -25,7 +25,8 @@ class AuthoringToolMessageBase
         // cmp w8, #5
         if (ArmCondition.NE) goto B6;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Streaming.AuthoringToolFileUploadMessage>(/* … */);
+        if (x20 == 0) goto B7;
         Streaming.AuthoringToolFileUploadMessage.Parse(/* … */);
         // cmp w0, #0
 

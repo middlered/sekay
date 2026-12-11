@@ -33,7 +33,7 @@ class CommonMultiButtonDialog
 
     public virtual void Initialize(Dictionary<string, Action> actionDic, DialogSize dialogSize = (DialogSize)3, bool allowCloseExternal = true)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B51;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -46,8 +46,10 @@ class CommonMultiButtonDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B51:
-        DialogBase.Initialize(/* … */);
+    B52:
+        DialogBase.SetupDialogSize(/* … */);
+        DialogBase.SetActiveBackground(/* … */);
+        DialogBase.SetCloseExternal(/* … */);
         if (x0 == 0) goto B23;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B5;
@@ -179,7 +181,9 @@ class CommonMultiButtonDialog
         if (x22 == 0) goto B54;
         UnresolvedCall();
         UnresolvedCall();
-        DialogBase.Initialize(/* … */);
+        DialogBase.SetupDialogSize(/* … */);
+        DialogBase.SetActiveBackground(/* … */);
+        DialogBase.SetCloseExternal(/* … */);
         if (x0 == 0) goto B54;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
@@ -361,7 +365,6 @@ class CommonMultiButtonDialog
 
     protected override void OnCloseExternal()
     {
-        DialogBase.OnCloseExternal(/* … */);
         TailJumpIndirect(x2);
     }
 

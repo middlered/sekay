@@ -205,7 +205,7 @@ class CollectionGachaPageSet
         Utility.CollectionGachaUtility.FindMasterCustomProfileCollectionGachaById(/* … */);
         if (x0 == 0) goto B9;
 
-    B19:
+    B23:
         Utility.CollectionGachaUtility.FindMasterCustomProfileCollectionGachaDetailByGachaId(/* … */);
         if (x0 == 0) goto B10;
         Utility.CollectionGachaUtility.FindMasterCustomProfileCollectionGachaBehaviourByGachaId(/* … */);
@@ -215,7 +215,7 @@ class CollectionGachaPageSet
     B7:
         if (x0 == 0) goto B13;
         Utility.CollectionGachaUtility.FindMasterCustomProfileCollectionGachaById(/* … */);
-        if (x0 != 0) goto B19;
+        if (x0 != 0) goto B23;
 
     B9:
         goto B12;

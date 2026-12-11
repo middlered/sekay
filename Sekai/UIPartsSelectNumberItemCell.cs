@@ -186,8 +186,16 @@ class UIPartsSelectNumberItemCell
         if (x0 == 0) goto B10;
         UIPartsItemThumbnail.Setup(/* … */);
         if (x20 == 0) goto B10;
-        if (x0 == 0) goto B10;
-        UIPartsItemThumbnail.SetupCountText(/* … */);
+        if (x21 == 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B16:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x21 == 0) goto B10;
+        CallIndirect(x9);
         if (x0 == 0) goto B10;
         CallIndirect(x9);
         UIPartsSelectNumberItemCell.SetSlider(/* … */);
@@ -202,7 +210,8 @@ class UIPartsSelectNumberItemCell
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B10;
         UI.UIPartsNumericInputField.Initialize(/* … */);
-        TailCall(Sekai.UIPartsSelectNumberItemCell.UpdateItemSelectNumDisplay);
+        UIPartsSelectNumberItemCell.UpdateItemSelectNumDisplay(/* … */);
+        return;
 
     B10:
         UnresolvedCall();

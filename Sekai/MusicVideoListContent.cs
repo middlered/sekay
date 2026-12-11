@@ -5,7 +5,7 @@ class MusicVideoListContent
 {
     public MusicVideoListContent()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.BaseMusicSelectContent..ctor);
     }
 
     public override void ClearContentView()
@@ -57,28 +57,17 @@ class MusicVideoListContent
 
     protected override void CreateItemDataList(CategoryTabType tabType)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B13;
-        if (x21 == 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        UnresolvedCall();
 
-    B11:
-        if (w8 == 0) goto B15;
+    B18:
+        _ = BaseMusicSelectContent._allMusicViewDataBases;
+        if (w9 != 0) goto B20;
+        UnresolvedCall();
 
-    B12:
+    B20:
         MusicUtility.CreateMusicVideoItemDataList(/* … */);
         TailCall(Unresolved);
-
-    B13:
-        UnresolvedCall();
-        if (x21 != 0) goto B11;
-
-    B14:
-        CallIndirect(x9);
-        UnresolvedCall();
-        if (w8 != 0) goto B12;
-
-    B15:
-        UnresolvedCall();
-        goto B12;
     }
 
     private void Decide(MusicItemData data)
@@ -140,10 +129,10 @@ class MusicVideoListContent
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B17;
         UnityEngine.GameObject.SetActive(/* … */);
-        if ((w20 & (1UL << 0)) == 0) goto B19;
+        if ((w20 & (1UL << 0)) == 0) goto B20;
         TailJumpIndirect(x2);
 
-    B19:
+    B20:
         TailCall(Sekai.BaseMusicSelectContent.SetCellData);
 
     B17:
@@ -184,14 +173,12 @@ class MusicVideoListContent
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         if (x22 == 0) goto B20;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
-        if (x1 == 0) goto B26;
-        goto B17;
+        if (x1 != 0) goto B39;
+        _ = BaseMusicSelectContent._allMusicViewDataBases;
+        if (w9 != 0) goto B36;
+        UnresolvedCall();
 
-    B26:
-        if (x22 == 0) goto B31;
-        if (w8 == 0) goto B32;
-
-    B28:
+    B36:
         MusicUtility.CreateMusicVideoItemDataList(/* … */);
         MusicUtility.SortMusicItemDataList(/* … */);
         UnresolvedCall();
@@ -202,7 +189,7 @@ class MusicVideoListContent
     B9:
         if (x8 == 0) goto B20;
         // cmp w21, w8
-        if (ArmCondition.GE) goto B30;
+        if (ArmCondition.GE) goto B19;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x0 == 0) goto B20;
@@ -214,9 +201,8 @@ class MusicVideoListContent
         if (x24 == 0) goto B20;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
         if ((w0 & (1UL << 31)) != 0) goto B9;
-        goto B17;
 
-    B30:
+    B39:
 
     B17:
         UnresolvedCall();
@@ -224,14 +210,8 @@ class MusicVideoListContent
     B18:
         return;
 
-    B31:
-        CallIndirect(x9);
-        UnresolvedCall();
-        if (w8 != 0) goto B28;
-
-    B32:
-        UnresolvedCall();
-        goto B28;
+    B19:
+        goto B17;
 
     B20:
         UnresolvedCall();
@@ -239,10 +219,7 @@ class MusicVideoListContent
 
     protected override void UpdateSelectedDataDisplay(MusicItemData data)
     {
-        if (x8 == 0) goto B5;
-        CallIndirect(x9);
-
-    B5:
+        BaseMusicSelectContent.PlayBgm(/* … */);
         if (x8 == 0) goto B2;
         TailJumpIndirect(x3);
 

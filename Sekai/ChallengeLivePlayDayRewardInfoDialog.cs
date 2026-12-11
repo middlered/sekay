@@ -5,7 +5,7 @@ class ChallengeLivePlayDayRewardInfoDialog
 {
     public ChallengeLivePlayDayRewardInfoDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.Common1ButtonDialog..ctor);
     }
 
     public void Setup(UserChallengeLivePlayDay challengeLivePlayStatus, MasterChallengeLivePlayDayReward[] playDayRewards)

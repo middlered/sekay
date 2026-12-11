@@ -110,7 +110,7 @@ class UIPartsHonorSettingHonorFrame
     public HonorRarity get_Rarity()
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -118,9 +118,9 @@ class UIPartsHonorSettingHonorFrame
         UnresolvedCall();
         UnresolvedCall();
 
-    B21:
+    B22:
         UnresolvedCall();
-        CallConstructor<UIPartsHonorSettingHonorFrame.<>c__DisplayClass3_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x0 == 0) goto B19;
         _ = MasterHonor.Rarity;
         if ((w8 & (1UL << 0)) != 0) goto B5;

@@ -168,11 +168,19 @@ class FacilityReleaseDialog
 
     private void SetTransitionTypeAreaShop(MenuScreenType type, int areaId, int shopId, object commonValue)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 48 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x19 == 0) goto B17;
+        UnresolvedCall();
         if (x8 == 0) goto B4;
         CallIndirect(x9);
 
@@ -186,9 +194,16 @@ class FacilityReleaseDialog
         ScreenManager.GetCurrentUIScreenType(/* … */);
         // cmp w8, #2
         if (ArmCondition.NE) goto B10;
-        if (w9 != 0) goto B14;
+        if (w9 != 0) goto B24;
         UnresolvedCall();
-        goto B14;
+
+    B24:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B17;
+        ScreenManager.GetLayerComponent<object>(/* … */);
+        if (x0 == 0) goto B17;
+        ScreenLayerHome.ChangeAreaAndFocusShop(/* … */);
+        goto B28;
 
     B10:
         if (w9 != 0) goto B12;
@@ -198,13 +213,16 @@ class FacilityReleaseDialog
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B17;
         ScreenManager.ChangeUIScreen(/* … */);
-
-    B14:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B17;
         ScreenManager.GetLayerComponent<object>(/* … */);
-        if (x0 == 0) goto B17;
-        ScreenLayerHome.ChangeAreaAndFocusShop(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        Utility.ScreenUtility.RunWhenHomeActiveAsync(/* … */);
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+
+    B28:
         return;
 
     B17:

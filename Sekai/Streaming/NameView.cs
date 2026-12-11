@@ -151,11 +151,15 @@ class NameView
         Streaming.NameView.CleckCollision(/* … */);
         if (x0 == 0) goto B22;
         _ = UnityEngine.TextMesh.color;
-        if ((w20 & (1UL << 0)) == 0) goto B28;
+        if ((w20 & (1UL << 0)) == 0) goto B39;
 
-    B28:
+    B39:
+        // fcmp s4, s3
+        if (ArmCondition.EQ) goto B41;
         if (x0 == 0) goto B22;
         UnityEngine.TextMesh.set_color(/* … */);
+
+    B41:
         if (x0 == 0) goto B22;
         _ = UnityEngine.Camera.fieldOfView;
         UnresolvedCall();

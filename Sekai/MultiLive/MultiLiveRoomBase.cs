@@ -1008,7 +1008,7 @@ class MultiLiveRoomBase
         UnresolvedCall();
     }
 
-    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_MultiLive_MultiLiveRoomBase__GetPlayerProperty___Il2CppFullySharedGenericType_ (Sekai_MultiLive_MultiLiveRoomBase_o* __this, CP_Realtime_Player_o* player, System_String_o* key, const MethodInfo_46C85B0* method) // Native signature
+    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_MultiLive_MultiLiveRoomBase__GetPlayerProperty___Il2CppFullySharedGenericType_ (Sekai_MultiLive_MultiLiveRoomBase_o* __this, CP_Realtime_Player_o* player, System_String_o* key, const MethodInfo_47D4AE0* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -1051,7 +1051,7 @@ class MultiLiveRoomBase
         UnresolvedCall();
     }
 
-    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_MultiLive_MultiLiveRoomBase__GetPlayerProperty___Il2CppFullySharedGenericType_ (Sekai_MultiLive_MultiLiveRoomBase_o* __this, System_String_o* userId, System_String_o* key, const MethodInfo_46C8748* method) // Native signature
+    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_MultiLive_MultiLiveRoomBase__GetPlayerProperty___Il2CppFullySharedGenericType_ (Sekai_MultiLive_MultiLiveRoomBase_o* __this, System_String_o* userId, System_String_o* key, const MethodInfo_47D4C78* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -2371,13 +2371,14 @@ class MultiLiveRoomBase
 
     public void SendLobbyIdAndTotalPowerLimit(int multiLiveLobbyId, Nullable<int> totalPowerLowerLimit, Nullable<int> totalPowerUpperLimit)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B21:
+    B23:
+        if (w22 == 0) goto B26;
         if (x0 == 0) goto B17;
         CP.Realtime.SyncProperty.ClearSendData(/* … */);
         if (x0 == 0) goto B17;
@@ -2417,6 +2418,8 @@ class MultiLiveRoomBase
         if (x20 == 0) goto B17;
         CP.Realtime.SyncProperty.AddSendData(/* … */);
         CallIndirect(x9);
+
+    B26:
         return;
 
     B17:

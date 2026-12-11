@@ -741,7 +741,7 @@ class ScenarioPlayer
     private void BgLayerAlphaFade(float target, float duration, Action onFinished)
     {
         // Generated implementations: 3, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -753,9 +753,9 @@ class ScenarioPlayer
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<>c__DisplayClass344_0>(/* … */);
+        CallConstructor<ScenarioPlayer.<>c__DisplayClass347_0>(/* … */);
         if (x19 == 0) goto B7;
         UnresolvedCall();
         if (x0 == 0) goto B7;
@@ -890,12 +890,12 @@ class ScenarioPlayer
 
     public void CharacterMoveTo(int characterId, ScenarioCharacterLayout.Side targetSide, float offsetX, float duration, Action onFinished)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<CharacterMoveToCoroutine>d__314>(/* … */);
+        CallConstructor<ScenarioPlayer.<CharacterMoveToCoroutine>d__317>(/* … */);
         if (x23 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
@@ -908,12 +908,12 @@ class ScenarioPlayer
     private IEnumerator CharacterMoveToCoroutine(int characterId, ScenarioCharacterLayout.Side targetSide, float offsetX, float duration, Action onFinished)
     {
         // Generated implementations: 6, 452 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<CharacterMoveToCoroutine>d__314>(/* … */);
+        CallConstructor<ScenarioPlayer.<CharacterMoveToCoroutine>d__317>(/* … */);
         if (x23 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
@@ -926,15 +926,15 @@ class ScenarioPlayer
     private void CheckAndChangeCostume(int characterId, string costumeType)
     {
         // Generated implementations: 1, 32 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B53;
+        if ((w8 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B53:
+    B54:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<>c__DisplayClass234_0>(/* … */);
+        CallConstructor<ScenarioPlayer.<>c__DisplayClass237_0>(/* … */);
         if (x23 == 0) goto B15;
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
@@ -1428,12 +1428,12 @@ class ScenarioPlayer
 
     public void CreateFirstLayout(Action onFinished)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<CreateFirstLayoutCoroutine>d__304>(/* … */);
+        CallConstructor<ScenarioPlayer.<CreateFirstLayoutCoroutine>d__307>(/* … */);
         if (x21 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
@@ -1446,12 +1446,12 @@ class ScenarioPlayer
     private IEnumerator CreateFirstLayoutCoroutine(Action onFinished)
     {
         // Generated implementations: 7, 2084 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<CreateFirstLayoutCoroutine>d__304>(/* … */);
+        CallConstructor<ScenarioPlayer.<CreateFirstLayoutCoroutine>d__307>(/* … */);
         if (x21 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
@@ -2295,15 +2295,15 @@ class ScenarioPlayer
     private void HideCharacter(int characterId, float delay, Action onFinished)
     {
         // Generated implementations: 1, 80 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B15:
+    B16:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<>c__DisplayClass310_0>(/* … */);
+        CallConstructor<ScenarioPlayer.<>c__DisplayClass313_0>(/* … */);
         if (x20 == 0) goto B8;
         UnresolvedCall();
         if (x0 == 0) goto B8;
@@ -3089,9 +3089,9 @@ class ScenarioPlayer
         UnresolvedCall();
     }
 
-    private UniTask JumpBookMark(UserStoryEpisodeBookmark userStoryEpisodeBookmark)
+    private UniTask JumpBookMark(UserStoryEpisodeBookmark userStoryEpisodeBookmark, BookMarkService selectedBookMarkService)
     {
-        // Async MoveNext: 1712 bytes, 114 blocks, 37 conditional branches.
+        // Async MoveNext: 1820 bytes, 126 blocks, 42 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.ApplicationLocalSettings.LoadFromStorage x1
         // Async call: Sekai.ApplicationLocalSettings.SaveToStorage x1
@@ -3105,11 +3105,12 @@ class ScenarioPlayer
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.StoryReadConfirmDialog.SetupAsync x1
-        // Generated implementations: 2, 1724 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        // Generated implementations: 2, 1832 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3121,16 +3122,16 @@ class ScenarioPlayer
     private void LoadLayoutBackGround(ScenarioCueData cueData)
     {
         // Generated implementations: 1, 100 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B21:
+    B22:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<>c__DisplayClass355_0>(/* … */);
+        CallConstructor<ScenarioPlayer.<>c__DisplayClass358_0>(/* … */);
         if (x20 == 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
@@ -4041,12 +4042,12 @@ class ScenarioPlayer
     private IEnumerator LoadLayoutFrom(ScenarioCueData cueData)
     {
         // Generated implementations: 6, 1252 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<LoadLayoutFrom>d__353>(/* … */);
+        CallConstructor<ScenarioPlayer.<LoadLayoutFrom>d__356>(/* … */);
         if (x21 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
@@ -4234,12 +4235,12 @@ class ScenarioPlayer
     public IEnumerator LoadMovie(List<string> backgroundMovieBundleNames)
     {
         // Generated implementations: 8, 2672 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<LoadMovie>d__190>(/* … */);
+        CallConstructor<ScenarioPlayer.<LoadMovie>d__192>(/* … */);
         if (x21 == 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
@@ -4252,7 +4253,7 @@ class ScenarioPlayer
     private bool LoadSimpleBg(AssetBundleLoader loader, float duration)
     {
         // Generated implementations: 1, 188 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B39;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4263,9 +4264,9 @@ class ScenarioPlayer
         UnresolvedCall();
         UnresolvedCall();
 
-    B39:
+    B52:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<>c__DisplayClass333_0>(/* … */);
+        CallConstructor<ScenarioPlayer.<>c__DisplayClass336_0>(/* … */);
         if (x21 == 0) goto B30;
         UnresolvedCall();
         // fcmp s8, #0.0
@@ -4445,12 +4446,12 @@ class ScenarioPlayer
     private IEnumerator MonitoringMovieTexture(UIMovieTexture movieTexture)
     {
         // Generated implementations: 6, 492 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<MonitoringMovieTexture>d__266>(/* … */);
+        CallConstructor<ScenarioPlayer.<MonitoringMovieTexture>d__269>(/* … */);
         if (x21 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
@@ -4463,15 +4464,15 @@ class ScenarioPlayer
     private ScenarioSnippet NextSnippet(int index)
     {
         // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<>c__DisplayClass172_0>(/* … */);
+        CallConstructor<ScenarioPlayer.<>c__DisplayClass174_0>(/* … */);
         if (x21 == 0) goto B5;
         if (x8 == 0) goto B5;
         UnresolvedCall();
@@ -4792,7 +4793,8 @@ class ScenarioPlayer
     private void OnClickBookMark()
     {
         // Generated implementations: 3, 392 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B55;
+        if ((w8 & (1UL << 0)) != 0) goto B57;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4803,9 +4805,9 @@ class ScenarioPlayer
         UnresolvedCall();
         UnresolvedCall();
 
-    B55:
+    B57:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<>c__DisplayClass206_0>(/* … */);
+        CallConstructor<ScenarioPlayer.<>c__DisplayClass209_0>(/* … */);
         if (x20 == 0) goto B28;
         UnresolvedCall();
         if (w8 == 0) goto B6;
@@ -4846,14 +4848,26 @@ class ScenarioPlayer
         // cmp w8, w10
         if (ArmCondition.HS) goto B29;
         if (x8 == 0) goto B28;
-        goto B53;
+        goto B58;
 
     B52:
 
-    B53:
+    B58:
         ScenarioPlayer.HideMenuAndShowMenuButton(/* … */);
+        if (x25 != 0) goto B64;
         UnresolvedCall();
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x0 == 0) goto B28;
+        if (x26 == 0) goto B62;
+        UnresolvedCall();
+        if (x0 == 0) goto B65;
+
+    B62:
+        if (w8 == 0) goto B29;
+        UnresolvedCall();
+
+    B64:
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -4867,6 +4881,10 @@ class ScenarioPlayer
         UnresolvedCall();
 
     B29:
+        UnresolvedCall();
+
+    B65:
+        UnresolvedCall();
         UnresolvedCall();
     }
 
@@ -5350,7 +5368,7 @@ class ScenarioPlayer
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B102;
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<>c__DisplayClass332_0>(/* … */);
+        CallConstructor<ScenarioPlayer.<>c__DisplayClass335_0>(/* … */);
         if (x0 == 0) goto B47;
         ScenarioBackgroundMovie.Initialize(/* … */);
         if (x8 == 0) goto B48;
@@ -5699,7 +5717,7 @@ class ScenarioPlayer
     private void OnPoppedMusicVideoScene(ScenarioSnippet snippet)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5708,9 +5726,9 @@ class ScenarioPlayer
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
+    B26:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<>c__DisplayClass263_0>(/* … */);
+        CallConstructor<ScenarioPlayer.<>c__DisplayClass266_0>(/* … */);
         if (x19 == 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
@@ -6022,12 +6040,12 @@ class ScenarioPlayer
         UnresolvedCall();
 
     B4:
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
 
-    B23:
+    B24:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<PlayCore>d__359>(/* … */);
+        CallConstructor<ScenarioPlayer.<PlayCore>d__362>(/* … */);
         if (x21 == 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
@@ -6075,12 +6093,12 @@ class ScenarioPlayer
     private IEnumerator PlayCore(Action onFinished)
     {
         // Generated implementations: 6, 1672 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<PlayCore>d__359>(/* … */);
+        CallConstructor<ScenarioPlayer.<PlayCore>d__362>(/* … */);
         if (x21 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
@@ -6159,7 +6177,7 @@ class ScenarioPlayer
     private void PlayMusicVideo(ScenarioSnippet snippet, ScenarioSnippetSpecialEffect specialEff)
     {
         // Generated implementations: 2, 76 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -6173,9 +6191,9 @@ class ScenarioPlayer
         UnresolvedCall();
         UnresolvedCall();
 
-    B29:
+    B30:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<>c__DisplayClass256_0>(/* … */);
+        CallConstructor<ScenarioPlayer.<>c__DisplayClass259_0>(/* … */);
         if (x19 == 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
@@ -6387,12 +6405,12 @@ class ScenarioPlayer
     private IEnumerator PlaySnippetUntil(int startSequenceId, Action onFinished)
     {
         // Generated implementations: 6, 640 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<PlaySnippetUntil>d__352>(/* … */);
+        CallConstructor<ScenarioPlayer.<PlaySnippetUntil>d__355>(/* … */);
         if (x22 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
@@ -6405,12 +6423,12 @@ class ScenarioPlayer
     private IEnumerator PlayTalkEffect(ScenarioSnippet snippet, ScenarioSnippetSpecialEffect specialEff)
     {
         // Generated implementations: 6, 364 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<PlayTalkEffect>d__228>(/* … */);
+        CallConstructor<ScenarioPlayer.<PlayTalkEffect>d__231>(/* … */);
         if (x22 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
@@ -6444,12 +6462,12 @@ class ScenarioPlayer
     private IEnumerator PlayTalkSound(ScenarioSnippet snippet, ScenarioSnippetSound sound)
     {
         // Generated implementations: 6, 400 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<PlayTalkSound>d__229>(/* … */);
+        CallConstructor<ScenarioPlayer.<PlayTalkSound>d__232>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -6461,12 +6479,12 @@ class ScenarioPlayer
 
     public void PlayUntil(int startSequenceId, Action onFinished)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B15:
+    B16:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<PlaySnippetUntil>d__352>(/* … */);
+        CallConstructor<ScenarioPlayer.<PlaySnippetUntil>d__355>(/* … */);
         if (x23 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -6532,15 +6550,15 @@ class ScenarioPlayer
     private ScenarioSnippet PrevSnippet(int index)
     {
         // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<>c__DisplayClass171_0>(/* … */);
+        CallConstructor<ScenarioPlayer.<>c__DisplayClass173_0>(/* … */);
         if (x21 == 0) goto B5;
         if (x8 == 0) goto B5;
         UnresolvedCall();
@@ -6880,6 +6898,7 @@ class ScenarioPlayer
     public void SetBookMarkService(BookMarkService bookMarkService)
     {
         UnresolvedCall();
+        UnresolvedCall();
         if (x8 == 0) goto B2;
         // cmp x19, #0
 
@@ -6967,15 +6986,15 @@ class ScenarioPlayer
     private void SetCharacterShake(ScenarioSnippetCharacterLayout layoutData, ScenarioSnippet snippet, Action<ScenarioModelView> onFinished)
     {
         // Generated implementations: 1, 84 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B26:
+    B27:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<>c__DisplayClass239_0>(/* … */);
+        CallConstructor<ScenarioPlayer.<>c__DisplayClass242_0>(/* … */);
         if (x19 == 0) goto B18;
         UnresolvedCall();
         if (x20 == 0) goto B18;
@@ -7047,6 +7066,11 @@ class ScenarioPlayer
 
     B10:
         UnresolvedCall();
+    }
+
+    public void SetListBookMarkServices(BookMarkService[] listBookMarkServices)
+    {
+        TailCall(Unresolved);
     }
 
     public void SetReferenceStudio(ScenarioStudio refStudio)
@@ -7209,15 +7233,15 @@ class ScenarioPlayer
     public void ShowBackground(ScenarioPlayer.BgType backgroundType, string bundleName, string fileName, Action onFinished, float duration = 0)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B13:
+    B14:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<>c__DisplayClass331_0>(/* … */);
+        CallConstructor<ScenarioPlayer.<>c__DisplayClass334_0>(/* … */);
         if (x22 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
@@ -7350,16 +7374,16 @@ class ScenarioPlayer
     private void ShowSimpleSelectable(ScenarioSnippet snippet, ScenarioSnippetSpecialEffect specialEff)
     {
         // Generated implementations: 1, 64 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B30:
+    B31:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<>c__DisplayClass267_0>(/* … */);
+        CallConstructor<ScenarioPlayer.<>c__DisplayClass270_0>(/* … */);
         if (x20 == 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
@@ -7499,12 +7523,12 @@ class ScenarioPlayer
     private IEnumerator SnippetActionChangeMotion(ScenarioSnippet snippet)
     {
         // Generated implementations: 6, 656 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<SnippetActionChangeMotion>d__243>(/* … */);
+        CallConstructor<ScenarioPlayer.<SnippetActionChangeMotion>d__246>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -7517,12 +7541,12 @@ class ScenarioPlayer
     private IEnumerator SnippetActionCharacterLayout(ScenarioSnippet snippet)
     {
         // Generated implementations: 10, 3996 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<SnippetActionCharacterLayout>d__237>(/* … */);
+        CallConstructor<ScenarioPlayer.<SnippetActionCharacterLayout>d__240>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -7535,12 +7559,12 @@ class ScenarioPlayer
     private IEnumerator SnippetActionCharacterLayoutMode(ScenarioSnippet snippet)
     {
         // Generated implementations: 6, 380 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<SnippetActionCharacterLayoutMode>d__286>(/* … */);
+        CallConstructor<ScenarioPlayer.<SnippetActionCharacterLayoutMode>d__289>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -7553,12 +7577,12 @@ class ScenarioPlayer
     private IEnumerator SnippetActionInputName(ScenarioSnippet snippet)
     {
         // Generated implementations: 7, 652 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<SnippetActionInputName>d__241>(/* … */);
+        CallConstructor<ScenarioPlayer.<SnippetActionInputName>d__244>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -7571,12 +7595,12 @@ class ScenarioPlayer
     private IEnumerator SnippetActionNone(ScenarioSnippet snippet)
     {
         // Generated implementations: 6, 320 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<SnippetActionNone>d__223>(/* … */);
+        CallConstructor<ScenarioPlayer.<SnippetActionNone>d__226>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -7589,12 +7613,12 @@ class ScenarioPlayer
     private IEnumerator SnippetActionSound(ScenarioSnippet snippet)
     {
         // Generated implementations: 9, 3564 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<SnippetActionSound>d__285>(/* … */);
+        CallConstructor<ScenarioPlayer.<SnippetActionSound>d__288>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -7607,12 +7631,12 @@ class ScenarioPlayer
     private IEnumerator SnippetActionSpecialEffect(ScenarioSnippet snippet)
     {
         // Generated implementations: 32, 8792 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<SnippetActionSpecialEffect>d__248>(/* … */);
+        CallConstructor<ScenarioPlayer.<SnippetActionSpecialEffect>d__251>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -7625,12 +7649,12 @@ class ScenarioPlayer
     private IEnumerator SnippetActionTalk(ScenarioSnippet snippet)
     {
         // Generated implementations: 7, 3392 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<SnippetActionTalk>d__225>(/* … */);
+        CallConstructor<ScenarioPlayer.<SnippetActionTalk>d__228>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -7643,12 +7667,12 @@ class ScenarioPlayer
     private IEnumerator SpecialEffectChangeCharacterShader(ScenarioSnippet snippet, ScenarioSnippetSpecialEffect specialEff)
     {
         // Generated implementations: 6, 1236 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<SpecialEffectChangeCharacterShader>d__269>(/* … */);
+        CallConstructor<ScenarioPlayer.<SpecialEffectChangeCharacterShader>d__272>(/* … */);
         if (x22 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -8371,12 +8395,12 @@ class ScenarioPlayer
     private IEnumerator TalkMotionChangeSyncVoiceTime(ScenarioSnippet snippet)
     {
         // Generated implementations: 6, 528 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<TalkMotionChangeSyncVoiceTime>d__233>(/* … */);
+        CallConstructor<ScenarioPlayer.<TalkMotionChangeSyncVoiceTime>d__236>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -8682,12 +8706,12 @@ class ScenarioPlayer
     private IEnumerator WaitAllFinished()
     {
         // Generated implementations: 6, 292 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<WaitAllFinished>d__296>(/* … */);
+        CallConstructor<ScenarioPlayer.<WaitAllFinished>d__299>(/* … */);
         if (x20 == 0) goto B4;
         UnresolvedCall();
         return Result();
@@ -8699,12 +8723,12 @@ class ScenarioPlayer
     private IEnumerator WaitCharacterLoaded(int characterId, Action<int> onError)
     {
         // Generated implementations: 6, 364 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<WaitCharacterLoaded>d__307>(/* … */);
+        CallConstructor<ScenarioPlayer.<WaitCharacterLoaded>d__310>(/* … */);
         if (x22 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -8717,12 +8741,12 @@ class ScenarioPlayer
     private IEnumerator WaitCharacterLoadedThroughTimeOut(int characterId, float timeoutSecond)
     {
         // Generated implementations: 6, 316 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<WaitCharacterLoadedThroughTimeOut>d__308>(/* … */);
+        CallConstructor<ScenarioPlayer.<WaitCharacterLoadedThroughTimeOut>d__311>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         return Result();
@@ -8733,12 +8757,12 @@ class ScenarioPlayer
 
     private IEnumerator WaitDelay(float delayTime, Action onFinish, bool enableTapSkip = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<WaitDelay>d__299>(/* … */);
+        CallConstructor<ScenarioPlayer.<WaitDelay>d__302>(/* … */);
         if (x22 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -8750,12 +8774,12 @@ class ScenarioPlayer
 
     private IEnumerator WaitDelay(float delayTime, bool enableTapSkip = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<WaitDelay>d__298>(/* … */);
+        CallConstructor<ScenarioPlayer.<WaitDelay>d__301>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         return Result();
@@ -8767,12 +8791,12 @@ class ScenarioPlayer
     private IEnumerator WaitDelaySnippet(ScenarioSnippet snippet, bool enableTapSkip = false)
     {
         // Generated implementations: 7, 1004 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<WaitDelaySnippet>d__297>(/* … */);
+        CallConstructor<ScenarioPlayer.<WaitDelaySnippet>d__300>(/* … */);
         if (x22 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -8785,12 +8809,12 @@ class ScenarioPlayer
     private IEnumerator WaitOtherFinished(ScenarioSnippet snippet)
     {
         // Generated implementations: 6, 328 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<WaitOtherFinished>d__295>(/* … */);
+        CallConstructor<ScenarioPlayer.<WaitOtherFinished>d__298>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -8803,12 +8827,12 @@ class ScenarioPlayer
     private IEnumerator WaitTime(float waitTime)
     {
         // Generated implementations: 6, 296 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<WaitTime>d__300>(/* … */);
+        CallConstructor<ScenarioPlayer.<WaitTime>d__303>(/* … */);
         if (x19 == 0) goto B4;
         return Result();
 
@@ -8941,12 +8965,12 @@ class ScenarioPlayer
     private IEnumerator onFinishAnswerDialog(ScenarioSnippet snippet)
     {
         // Generated implementations: 6, 340 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<ScenarioPlayer.<onFinishAnswerDialog>d__268>(/* … */);
+        CallConstructor<ScenarioPlayer.<onFinishAnswerDialog>d__271>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();

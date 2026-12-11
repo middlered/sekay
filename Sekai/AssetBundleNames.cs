@@ -604,13 +604,7 @@ class AssetBundleNames
         System.String.Format(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        if (x8 == 0) goto B9;
-        if (x0 == 0) goto B10;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        AssetBundleManager.ExistsBundleFile(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B9;
         return Result();
 
@@ -875,6 +869,21 @@ class AssetBundleNames
     B5:
         // cmp w19, #0
         TailCall(System.String.Concat);
+    }
+
+    public static string GetCardMemorialMovieInfoName(string assetBundleName)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        TailCall(Cysharp.Text.ZString.Concat<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>);
     }
 
     public static string GetCardStoryScenarioBundleName(string bundleName)
@@ -1636,6 +1645,37 @@ class AssetBundleNames
         return Result();
     }
 
+    public static string GetEffectMemorialBundleName()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        TailCall(Unresolved);
+    }
+
+    public static string GetEffectMemorialCardBundleName(string bundleName)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        TailCall(Unresolved);
+    }
+
     public static string GetEmoticonAssetBundleName(string asset)
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
@@ -2254,28 +2294,12 @@ class AssetBundleNames
         System.String.Replace(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B33;
-        if ((w8 & (1UL << 0)) != 0) goto B44;
-        UnresolvedCall();
-
-    B44:
-        if (x8 == 0) goto B13;
-        if (x0 == 0) goto B33;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        AssetBundleManager.ExistsBundleFile(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B25;
-
-    B13:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B33;
-        if ((w8 & (1UL << 0)) != 0) goto B49;
-        UnresolvedCall();
-
-    B49:
-        if (x8 == 0) goto B19;
-        if (x0 == 0) goto B33;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B58;
-
-    B19:
+        AssetBundleManager.ExistsBundleFile(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         if (x0 == 0) goto B33;
         UnresolvedCall();
@@ -2294,19 +2318,10 @@ class AssetBundleNames
     B25:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B33;
-        if ((w8 & (1UL << 0)) != 0) goto B54;
-        UnresolvedCall();
+        AssetBundleManager.ExistsBundleFile(/* … */);
+        // cmp w0, #0
 
-    B54:
-        if (x8 == 0) goto B57;
-        if (x0 == 0) goto B33;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        // tst w0, #1
-        goto B58;
-
-    B57:
-
-    B58:
+    B63:
         return Result();
 
     B33:
@@ -2347,28 +2362,12 @@ class AssetBundleNames
         System.String.Replace(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B39;
-        if ((w8 & (1UL << 0)) != 0) goto B50;
-        UnresolvedCall();
-
-    B50:
-        if (x8 == 0) goto B13;
-        if (x0 == 0) goto B39;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        AssetBundleManager.ExistsBundleFile(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B27;
-
-    B13:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B39;
-        if ((w8 & (1UL << 0)) != 0) goto B55;
-        UnresolvedCall();
-
-    B55:
-        if (x8 == 0) goto B19;
-        if (x0 == 0) goto B39;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B63;
-
-    B19:
+        AssetBundleManager.ExistsBundleFile(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B69;
         System.String.Concat(/* … */);
         if (x8 == 0) goto B35;
         if ((w8 & (1UL << 0)) == 0) goto B36;
@@ -2392,19 +2391,10 @@ class AssetBundleNames
     B27:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B39;
-        if ((w8 & (1UL << 0)) != 0) goto B60;
-        UnresolvedCall();
+        AssetBundleManager.ExistsBundleFile(/* … */);
+        // cmp w0, #0
 
-    B60:
-        if (x8 == 0) goto B64;
-        if (x0 == 0) goto B39;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        // tst w0, #1
-
-    B63:
-        return Result();
-
-    B64:
+    B69:
         return Result();
 
     B35:
@@ -2455,7 +2445,7 @@ class AssetBundleNames
         System.String.Concat(/* … */);
         System.String.Concat(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 != 0) goto B55;
+        if (x0 != 0) goto B77;
         goto B43;
 
     B7:
@@ -2467,27 +2457,16 @@ class AssetBundleNames
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B43;
 
-    B55:
-        if ((w8 & (1UL << 0)) != 0) goto B57;
-        UnresolvedCall();
-
-    B57:
-        if (x8 == 0) goto B14;
-        if (x0 == 0) goto B43;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B75;
-
-    B14:
+    B77:
+        AssetBundleManager.ExistsBundleFile(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B81;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B43;
-        if ((w8 & (1UL << 0)) != 0) goto B62;
-        UnresolvedCall();
+        AssetBundleManager.ExistsBundleFile(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B20;
 
-    B62:
-        if (x8 == 0) goto B20;
-        if (x0 == 0) goto B43;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B34;
+    B34:
+        goto B81;
 
     B20:
         if (x20 == 0) goto B43;
@@ -2497,31 +2476,12 @@ class AssetBundleNames
         System.String.Replace(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B43;
-        if ((w8 & (1UL << 0)) != 0) goto B67;
-        UnresolvedCall();
-
-    B67:
-        if (x8 == 0) goto B28;
-        if (x0 == 0) goto B43;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B75;
-
-    B28:
+        AssetBundleManager.ExistsBundleFile(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B81;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B43;
-        if ((w8 & (1UL << 0)) != 0) goto B72;
-        UnresolvedCall();
-
-    B72:
-        if (x8 == 0) goto B35;
-        if (x0 == 0) goto B43;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B35;
-
-    B34:
-        goto B75;
-
-    B35:
+        AssetBundleManager.ExistsBundleFile(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         if (x0 == 0) goto B43;
         if (x20 == 0) goto B38;
@@ -2538,7 +2498,7 @@ class AssetBundleNames
         CP.LogUtility.LogError(/* … */);
         System.String.Format(/* … */);
 
-    B75:
+    B81:
         return Result();
 
     B43:
@@ -2565,32 +2525,26 @@ class AssetBundleNames
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
-        if ((w8 & (1UL << 0)) != 0) goto B28;
-        UnresolvedCall();
-
-    B28:
-        if (x8 == 0) goto B8;
-        if (x0 == 0) goto B20;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        AssetBundleManager.ExistsBundleFile(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B16;
-
-    B8:
         System.String.Concat(/* … */);
         if (x8 == 0) goto B17;
         if ((w8 & (1UL << 0)) == 0) goto B18;
 
     B10:
-        if (w8 == 0) goto B33;
+        if (w8 == 0) goto B37;
 
-    B31:
+    B35:
         if ((w8 & (1UL << 0)) != 0) goto B13;
+
+    B12:
         UnresolvedCall();
 
     B13:
-        if (w8 != 0) goto B32;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B32:
+    B36:
         CP.LogUtility.LogError(/* … */);
 
     B16:
@@ -2602,11 +2556,12 @@ class AssetBundleNames
 
     B18:
         UnresolvedCall();
-        if (w8 != 0) goto B31;
+        if (w8 != 0) goto B35;
 
-    B33:
+    B37:
         UnresolvedCall();
-        goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
+        goto B13;
 
     B20:
         UnresolvedCall();
@@ -2623,18 +2578,8 @@ class AssetBundleNames
         System.String.Concat(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        if (x8 == 0) goto B17;
-        if (x0 == 0) goto B10;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B18;
-
-    B17:
-
-    B18:
+        AssetBundleManager.ExistsBundleFile(/* … */);
+        // cmp w0, #0
         return Result();
 
     B10:
@@ -2659,28 +2604,12 @@ class AssetBundleNames
         System.String.Replace(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B35;
-        if ((w8 & (1UL << 0)) != 0) goto B46;
-        UnresolvedCall();
-
-    B46:
-        if (x8 == 0) goto B9;
-        if (x0 == 0) goto B35;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        AssetBundleManager.ExistsBundleFile(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B23;
-
-    B9:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B35;
-        if ((w8 & (1UL << 0)) != 0) goto B51;
-        UnresolvedCall();
-
-    B51:
-        if (x8 == 0) goto B15;
-        if (x0 == 0) goto B35;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B59;
-
-    B15:
+        AssetBundleManager.ExistsBundleFile(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B65;
         System.String.Concat(/* … */);
         if (x8 == 0) goto B31;
         if ((w8 & (1UL << 0)) == 0) goto B32;
@@ -2704,19 +2633,10 @@ class AssetBundleNames
     B23:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B35;
-        if ((w8 & (1UL << 0)) != 0) goto B56;
-        UnresolvedCall();
+        AssetBundleManager.ExistsBundleFile(/* … */);
+        // cmp w0, #0
 
-    B56:
-        if (x8 == 0) goto B60;
-        if (x0 == 0) goto B35;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        // tst w0, #1
-
-    B59:
-        return Result();
-
-    B60:
+    B65:
         return Result();
 
     B31:
@@ -2754,28 +2674,12 @@ class AssetBundleNames
         System.String.Replace(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B35;
-        if ((w8 & (1UL << 0)) != 0) goto B46;
-        UnresolvedCall();
-
-    B46:
-        if (x8 == 0) goto B9;
-        if (x0 == 0) goto B35;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        AssetBundleManager.ExistsBundleFile(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B23;
-
-    B9:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B35;
-        if ((w8 & (1UL << 0)) != 0) goto B51;
-        UnresolvedCall();
-
-    B51:
-        if (x8 == 0) goto B15;
-        if (x0 == 0) goto B35;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B59;
-
-    B15:
+        AssetBundleManager.ExistsBundleFile(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B65;
         System.String.Concat(/* … */);
         if (x8 == 0) goto B31;
         if ((w8 & (1UL << 0)) == 0) goto B32;
@@ -2799,19 +2703,10 @@ class AssetBundleNames
     B23:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B35;
-        if ((w8 & (1UL << 0)) != 0) goto B56;
-        UnresolvedCall();
+        AssetBundleManager.ExistsBundleFile(/* … */);
+        // cmp w0, #0
 
-    B56:
-        if (x8 == 0) goto B60;
-        if (x0 == 0) goto B35;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        // tst w0, #1
-
-    B59:
-        return Result();
-
-    B60:
+    B65:
         return Result();
 
     B31:
@@ -2850,32 +2745,26 @@ class AssetBundleNames
         System.String.Format(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
-        if ((w8 & (1UL << 0)) != 0) goto B28;
-        UnresolvedCall();
-
-    B28:
-        if (x8 == 0) goto B8;
-        if (x0 == 0) goto B20;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        AssetBundleManager.ExistsBundleFile(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B16;
-
-    B8:
         System.String.Concat(/* … */);
         if (x8 == 0) goto B17;
         if ((w8 & (1UL << 0)) == 0) goto B18;
 
     B10:
-        if (w8 == 0) goto B33;
+        if (w8 == 0) goto B37;
 
-    B31:
+    B35:
         if ((w8 & (1UL << 0)) != 0) goto B13;
+
+    B12:
         UnresolvedCall();
 
     B13:
-        if (w8 != 0) goto B32;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B32:
+    B36:
         CP.LogUtility.LogError(/* … */);
 
     B16:
@@ -2887,11 +2776,12 @@ class AssetBundleNames
 
     B18:
         UnresolvedCall();
-        if (w8 != 0) goto B31;
+        if (w8 != 0) goto B35;
 
-    B33:
+    B37:
         UnresolvedCall();
-        goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
+        goto B13;
 
     B20:
         UnresolvedCall();
@@ -2916,31 +2806,25 @@ class AssetBundleNames
         System.String.Format(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B28;
-        if ((w8 & (1UL << 0)) != 0) goto B37;
-        UnresolvedCall();
-
-    B37:
-        if (x8 == 0) goto B12;
-        if (x0 == 0) goto B28;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        AssetBundleManager.ExistsBundleFile(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B20;
-
-    B12:
         if (x8 == 0) goto B25;
         if ((w8 & (1UL << 0)) == 0) goto B26;
 
     B14:
-        if (w8 == 0) goto B43;
+        if (w8 == 0) goto B48;
 
-    B40:
-        if ((w8 & (1UL << 0)) != 0) goto B41;
+    B45:
+        if ((w8 & (1UL << 0)) != 0) goto B46;
+
+    B16:
         UnresolvedCall();
 
-    B41:
-        if (w8 != 0) goto B42;
+    B46:
+        if (w8 != 0) goto B47;
         UnresolvedCall();
 
-    B42:
+    B47:
         CP.LogUtility.LogError(/* … */);
 
     B20:
@@ -2973,11 +2857,12 @@ class AssetBundleNames
 
     B26:
         UnresolvedCall();
-        if (w8 != 0) goto B40;
+        if (w8 != 0) goto B45;
 
-    B43:
+    B48:
         UnresolvedCall();
-        goto B40;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
+        goto B46;
 
     B28:
         UnresolvedCall();
@@ -3000,33 +2885,27 @@ class AssetBundleNames
         System.String.Format(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
-        if ((w8 & (1UL << 0)) != 0) goto B28;
-        UnresolvedCall();
-
-    B28:
-        if (x8 == 0) goto B8;
-        if (x0 == 0) goto B20;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        AssetBundleManager.ExistsBundleFile(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B16;
-
-    B8:
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x8 == 0) goto B17;
         if ((w8 & (1UL << 0)) == 0) goto B18;
 
     B10:
-        if (w8 == 0) goto B33;
+        if (w8 == 0) goto B37;
 
-    B31:
+    B35:
         if ((w8 & (1UL << 0)) != 0) goto B13;
+
+    B12:
         UnresolvedCall();
 
     B13:
-        if (w8 != 0) goto B32;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B32:
+    B36:
         CP.LogUtility.LogError(/* … */);
 
     B16:
@@ -3038,11 +2917,12 @@ class AssetBundleNames
 
     B18:
         UnresolvedCall();
-        if (w8 != 0) goto B31;
+        if (w8 != 0) goto B35;
 
-    B33:
+    B37:
         UnresolvedCall();
-        goto B31;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
+        goto B13;
 
     B20:
         UnresolvedCall();
@@ -3059,16 +2939,8 @@ class AssetBundleNames
         System.String.Format(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        if (x8 == 0) goto B8;
-        if (x0 == 0) goto B10;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        AssetBundleManager.ExistsBundleFile(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
-
-    B8:
 
     B9:
         return Result();
@@ -3138,31 +3010,25 @@ class AssetBundleNames
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
-        if ((w8 & (1UL << 0)) != 0) goto B29;
-        UnresolvedCall();
-
-    B29:
-        if (x8 == 0) goto B8;
-        if (x0 == 0) goto B20;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        AssetBundleManager.ExistsBundleFile(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B16;
-
-    B8:
         if (x8 == 0) goto B17;
         if ((w8 & (1UL << 0)) == 0) goto B18;
 
     B10:
-        if (w8 == 0) goto B35;
+        if (w8 == 0) goto B40;
 
-    B32:
-        if ((w8 & (1UL << 0)) != 0) goto B33;
+    B37:
+        if ((w8 & (1UL << 0)) != 0) goto B38;
+
+    B12:
         UnresolvedCall();
 
-    B33:
-        if (w8 != 0) goto B34;
+    B38:
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
-    B34:
+    B39:
         CP.LogUtility.LogError(/* … */);
 
     B16:
@@ -3174,11 +3040,12 @@ class AssetBundleNames
 
     B18:
         UnresolvedCall();
-        if (w8 != 0) goto B32;
+        if (w8 != 0) goto B37;
 
-    B35:
+    B40:
         UnresolvedCall();
-        goto B32;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
+        goto B38;
 
     B20:
         UnresolvedCall();
@@ -3209,13 +3076,7 @@ class AssetBundleNames
         System.String.Format(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        if (x8 == 0) goto B9;
-        if (x0 == 0) goto B10;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        AssetBundleManager.ExistsBundleFile(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B9;
         return Result();
 
@@ -3242,28 +3103,20 @@ class AssetBundleNames
 
     public static string GetLiveTimelinelName(int musicId, string bundleName, bool isConvertNotExistFileToDefaultFile = true)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B20:
         System.Int32.ToString(/* … */);
         System.String.Format(/* … */);
-        if (w21 == 0) goto B10;
+        if (w20 == 0) goto B10;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
-        if ((w8 & (1UL << 0)) != 0) goto B17;
-        UnresolvedCall();
-
-    B17:
-        if (x8 == 0) goto B9;
-        if (x0 == 0) goto B11;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        AssetBundleManager.ExistsBundleFile(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B10;
-
-    B9:
         System.String.Format(/* … */);
 
     B10:
@@ -3440,6 +3293,69 @@ class AssetBundleNames
         TailCall(System.String.Format);
     }
 
+    public static string GetMemorialCardClipSizeName(string assetBundleName)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        TailCall(Cysharp.Text.ZString.Concat<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>);
+    }
+
+    public static string GetMemorialCardFullSizeName(string assetBundleName)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        TailCall(Cysharp.Text.ZString.Concat<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>);
+    }
+
+    public static string GetMemorialCardHighQualitySizeName(string assetBundleName)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        TailCall(Cysharp.Text.ZString.Concat<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>);
+    }
+
+    public static string GetMemorialVoiceBundleName(string bundleName)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        TailCall(Unresolved);
+    }
+
     public static string GetMenuBGMName(string bundleName)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -3527,18 +3443,8 @@ class AssetBundleNames
     B21:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B29;
-        if ((w8 & (1UL << 0)) != 0) goto B33;
-        UnresolvedCall();
-
-    B33:
-        if (x8 == 0) goto B36;
-        if (x0 == 0) goto B29;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B37;
-
-    B36:
-
-    B37:
+        AssetBundleManager.ExistsBundleFile(/* … */);
+        // cmp w0, #0
         return Result();
 
     B29:
@@ -3571,13 +3477,7 @@ class AssetBundleNames
         System.String.Format(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        if (x8 == 0) goto B9;
-        if (x0 == 0) goto B10;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        AssetBundleManager.ExistsBundleFile(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B9;
         return Result();
 
@@ -3637,18 +3537,8 @@ class AssetBundleNames
         System.String.Concat(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        if (x8 == 0) goto B17;
-        if (x0 == 0) goto B10;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B18;
-
-    B17:
-
-    B18:
+        AssetBundleManager.ExistsBundleFile(/* … */);
+        // cmp w0, #0
         return Result();
 
     B10:
@@ -3666,13 +3556,7 @@ class AssetBundleNames
         System.String.Format(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        if (x8 == 0) goto B9;
-        if (x0 == 0) goto B10;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        AssetBundleManager.ExistsBundleFile(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B9;
         return Result();
 
@@ -4837,13 +4721,7 @@ class AssetBundleNames
         System.String.Format(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        if (x8 == 0) goto B9;
-        if (x0 == 0) goto B10;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        AssetBundleManager.ExistsBundleFile(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B9;
         return Result();
 
@@ -5048,16 +4926,8 @@ class AssetBundleNames
         System.String.Format(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B14;
-        if ((w8 & (1UL << 0)) != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
-        if (x8 == 0) goto B12;
-        if (x0 == 0) goto B14;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        AssetBundleManager.ExistsBundleFile(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B13;
-
-    B12:
 
     B13:
         return Result();
@@ -5812,13 +5682,7 @@ class AssetBundleNames
         System.String.Format(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        if (x8 == 0) goto B9;
-        if (x0 == 0) goto B10;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        AssetBundleManager.ExistsBundleFile(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B9;
         return Result();
 

@@ -85,6 +85,18 @@ class CardDeckCutOutViewDataBase
         UnresolvedCall();
     }
 
+    public static CardDeckCutOutViewDataBase CreateOtherUserCardDeckCutOutViewData(UserCard userCard, bool isSpecialTraining, UserCardMemorialization[] memorializations)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<CardViewDataBase>(/* … */);
+        CardViewDataBase.ApplyOtherUserMemorialization(/* … */);
+        return Result();
+    }
+
     public void DisposeAssetBundle()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;

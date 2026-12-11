@@ -5,7 +5,59 @@ class DeckEditCardSelectCardList
 {
     public DeckEditCardSelectCardList()
     {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B3:
         TailCall(Sekai.CardList..ctor);
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B3;
+
+    B5:
+        UnresolvedCall();
+        TailCall(Sekai.CardList..ctor);
+    }
+
+    protected override void OnCreateCell(ListViewItem item, int listIndex)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        CardList.OnCreateCell(/* … */);
+        if (x19 == 0) goto B9;
+        // cmp w10, w9
+        if (ArmCondition.LO) goto B10;
+        // cmp x8, x1
+        if (ArmCondition.NE) goto B10;
+        if (x0 == 0) goto B9;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B9;
+        if (x8 == 0) goto B9;
+        _ = CardViewDataBase.IsMemorialized;
+        UI.CardListCell.SetMemorialIcons(/* … */);
+        return;
+
+    B9:
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+    }
+
+    private void SetupMemorialIcons(CardListCell cell, CardThumbnailViewDataBase viewData)
+    {
+        if (x2 == 0) goto B4;
+        if (x8 == 0) goto B4;
+        _ = CardViewDataBase.IsMemorialized;
+        if (x19 == 0) goto B4;
+        TailCall(Sekai.UI.CardListCell.SetMemorialIcons);
+
+    B4:
+        UnresolvedCall();
     }
 
     protected override List<CardList.CellData> SortCellDataList(List<CardList.CellData> sortList)

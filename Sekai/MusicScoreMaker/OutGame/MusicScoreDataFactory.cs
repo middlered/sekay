@@ -142,7 +142,7 @@ class MusicScoreDataFactory
 
     public static IEnumerable<BookmarkedMusicScoreData> CreateBookmarkedMusicScoreDataList(IEnumerable<UserCustomMusicScorePublishedBookmarkResponse> bookmarkResponses)
     {
-        // Generated implementations: 3, 208 bytes total.
+        // Generated implementations: 3, 220 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -219,7 +219,15 @@ class MusicScoreDataFactory
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B4;
-        MusicScoreMaker.OutGame.MusicScorePlayLevelRangeProvider.GetPlayLevelRange(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B13:
+        MusicScoreMaker.OutGame.MusicScorePlayLevelRangeProvider.GetPlayLevelRangeForAll(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         return Result();

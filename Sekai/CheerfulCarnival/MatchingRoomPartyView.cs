@@ -89,6 +89,24 @@ class MatchingRoomPartyView
         UnresolvedCall();
     }
 
+    public void DetachAllMoviePlayers()
+    {
+        if (x8 == 0) goto B5;
+
+    B2:
+        // cmp w20, w9
+        if (ArmCondition.GE) goto B6;
+        if (x0 == 0) goto B5;
+        MultiLiveMatchingRoomPlayerCell.DetachMoviePlayer(/* … */);
+        if (x8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+
+    B6:
+        return;
+    }
+
     public void EnterAnimation()
     {
         if (x8 == 0) goto B5;
@@ -324,6 +342,41 @@ class MatchingRoomPartyView
         UnresolvedCall();
     }
 
+    private void PlayFinalConfirmMemorialAnimation()
+    {
+        if (x8 == 0) goto B5;
+
+    B2:
+        // cmp w20, w9
+        if (ArmCondition.GE) goto B6;
+        if (x0 == 0) goto B5;
+        MultiLiveFinalConfirmationPlayerCell.PlayMemorialAnimation(/* … */);
+        if (x8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+
+    B6:
+        return;
+    }
+
+    public UniTask ReturnAllMoviePlayers()
+    {
+        // Async MoveNext: 1032 bytes, 65 blocks, 27 conditional branches.
+        // Async call: Sekai.ImageCoverMoviePlayerContainer.ReturnAll x1
+        // Async call: UnityEngine.Object.op_Equality x1
+        // Generated implementations: 2, 1044 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     private void SetFinalConfirmPartyInfo(List<PlayerInfo> partyInfo)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -457,6 +510,43 @@ class MatchingRoomPartyView
         UnresolvedCall();
     }
 
+    public void SetupMoviePlayerContainer(ImageCoverMoviePlayerContainer container)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        if (w8 == 0) goto B5;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
+        goto B7;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B7;
+
+    B6:
+        return;
+
+    B7:
+        if (x8 == 0) goto B14;
+        if (x0 == 0) goto B14;
+        ImageCoverMoviePlayerContainer.Setup(/* … */);
+        if (x8 == 0) goto B14;
+
+    B11:
+        // cmp w20, w9
+        if (ArmCondition.GE) goto B6;
+        if (x0 == 0) goto B14;
+        MultiLiveMatchingRoomPlayerCell.DetachMoviePlayer(/* … */);
+        if (x8 != 0) goto B11;
+
+    B14:
+        UnresolvedCall();
+    }
+
     public void SetupReady(string userId, bool isReady)
     {
         // Generated implementations: 1, 36 bytes total.
@@ -517,7 +607,20 @@ class MatchingRoomPartyView
 
     public void ShowFinalConfirmView(bool isAnimation = false)
     {
-        if ((w1 & (1UL << 0)) == 0) goto B2;
+        if (x8 == 0) goto B4;
+
+    B9:
+        // cmp x21, x9
+        if (ArmCondition.GE) goto B12;
+        if (x0 == 0) goto B4;
+        MultiLiveFinalConfirmationPlayerCell.PlayMemorialAnimation(/* … */);
+        if (x8 != 0) goto B9;
+
+    B4:
+        UnresolvedCall();
+
+    B12:
+        if ((w20 & (1UL << 0)) == 0) goto B2;
         UnresolvedCall();
         CheerfulCarnival.MatchingRoomPartyView.UpdateStampPosition(/* … */);
         TailCall(DG.Tweening.ShortcutExtensions46.DOFade);
@@ -525,9 +628,6 @@ class MatchingRoomPartyView
     B2:
         if (x0 == 0) goto B4;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
-
-    B4:
-        UnresolvedCall();
     }
 
     public void ShowLiveBonus()
@@ -696,6 +796,23 @@ class MatchingRoomPartyView
         UnresolvedCall();
     }
 
+    public UniTask StopFinalConfirmMoviePlaybackAsync()
+    {
+        // Async MoveNext: 1164 bytes, 80 blocks, 33 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
+        // Async call: Sekai.MultiLiveFinalConfirmationPlayerCell.StopMemorialAnimationAsync x2
+        // Generated implementations: 2, 1176 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     public void UpdateLiveBonus(string userId, LiveBonusInfo lbInfo)
     {
         // Generated implementations: 1, 36 bytes total.
@@ -738,6 +855,203 @@ class MatchingRoomPartyView
         return;
 
     B13:
+        UnresolvedCall();
+    }
+
+    private void UpdateMoviePlayers(List<PlayerInfo> partyMembers)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w9 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B67;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w9 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B67;
+
+    B6:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x19 == 0) goto B33;
+        // cmp w8, #1
+        if (x21 == 0) goto B13;
+        if (ArmCondition.LT) goto B17;
+        goto B11;
+
+    B10:
+        // cmp w22, w8
+        if (ArmCondition.GE) goto B17;
+
+    B11:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B10;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
+        goto B10;
+
+    B13:
+        if (ArmCondition.LT) goto B17;
+
+    B15:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B73;
+        // cmp w22, w8
+        if (ArmCondition.LT) goto B15;
+
+    B17:
+        if (x8 == 0) goto B33;
+        goto B21;
+
+    B19:
+        MultiLiveMatchingRoomPlayerCell.DetachMoviePlayer(/* … */);
+
+    B20:
+        if (x8 == 0) goto B33;
+
+    B21:
+        // cmp w22, w9
+        if (ArmCondition.GE) goto B34;
+        if (x8 == 0) goto B33;
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B27;
+        // cmp w22, w8
+        if (ArmCondition.GE) goto B29;
+
+    B25:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        System.String.op_Inequality(/* … */);
+        if (w8 != 0) goto B30;
+        goto B20;
+
+    B27:
+        if (x21 == 0) goto B33;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
+        // cmp w22, w8
+        if (ArmCondition.LT) goto B25;
+
+    B29:
+        if (w8 == 0) goto B20;
+
+    B30:
+        if (x8 == 0) goto B33;
+        // cmp w22, w9
+        if (ArmCondition.HS) goto B72;
+        if (x0 != 0) goto B19;
+
+    B33:
+        UnresolvedCall();
+
+    B34:
+        if (x0 == 0) goto B33;
+        ImageCoverMoviePlayerContainer.ReturnInactive(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B67;
+        goto B39;
+
+    B37:
+        _ = MultiLiveMatchingRoomPlayerCell.MoviePlayerData;
+        MultiLiveMatchingRoomPlayerCell.PlayMemorialMovie(/* … */);
+
+    B38:
+        // cmp x9, x8
+        if (ArmCondition.GE) goto B67;
+
+    B39:
+        if (x8 == 0) goto B33;
+        // cmp x21, x8
+        if (ArmCondition.GE) goto B59;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B55;
+        if (x8 == 0) goto B33;
+        // cmp x21, x9
+        if (ArmCondition.HS) goto B72;
+        if (x0 == 0) goto B33;
+        _ = MultiLiveMatchingRoomPlayerCell.ShouldPlayMemorialAnimation;
+        if ((w0 & (1UL << 0)) == 0) goto B55;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B33;
+        // cmp x21, x9
+        if (ArmCondition.HS) goto B72;
+        if (x0 == 0) goto B33;
+        _ = MultiLiveMatchingRoomPlayerCell.CardImage;
+        if (x22 == 0) goto B33;
+        ImageCoverMoviePlayerContainer.RentCoverPlayer(/* … */);
+        if (x0 == 0) goto B38;
+        if (x8 == 0) goto B33;
+        // cmp x21, x9
+        if (ArmCondition.HS) goto B72;
+        if (x21 != 0) goto B37;
+        goto B33;
+
+    B55:
+        if (x8 == 0) goto B33;
+        // cmp x21, x9
+        if (ArmCondition.HS) goto B72;
+        if (x0 == 0) goto B33;
+        MultiLiveMatchingRoomPlayerCell.DetachMoviePlayerAndRestoreCover(/* … */);
+        goto B38;
+
+    B59:
+        if (x8 == 0) goto B68;
+        if ((w8 & (1UL << 0)) == 0) goto B69;
+
+    B61:
+        if (w8 == 0) goto B70;
+
+    B62:
+        if ((w8 & (1UL << 0)) != 0) goto B64;
+
+    B63:
+        UnresolvedCall();
+
+    B64:
+        if (w8 != 0) goto B66;
+        UnresolvedCall();
+
+    B66:
+        CP.LogUtility.LogError(/* … */);
+
+    B67:
+        return;
+
+    B68:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B61;
+
+    B69:
+        UnresolvedCall();
+        if (w8 != 0) goto B62;
+
+    B70:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B63;
+        goto B64;
+
+    B72:
+        UnresolvedCall();
+
+    B73:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
     }
 
@@ -945,7 +1259,7 @@ class MatchingRoomPartyView
 
     B13:
         // cmp w22, w9
-        if (ArmCondition.GE) goto B18;
+        if (ArmCondition.GE) goto B23;
         // cmp w22, w9
         if (ArmCondition.HS) goto B21;
         if (x0 == 0) goto B17;
@@ -955,9 +1269,10 @@ class MatchingRoomPartyView
     B17:
         UnresolvedCall();
 
-    B18:
+    B23:
         UnresolvedCall();
         CheerfulCarnival.MatchingRoomPartyView.SetFinalConfirmPartyInfo(/* … */);
+        CheerfulCarnival.MatchingRoomPartyView.UpdateMoviePlayers(/* … */);
         if (w20 == 0) goto B20;
         CheerfulCarnival.MatchingRoomPartyView.UpdateStampPosition(/* … */);
 

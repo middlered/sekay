@@ -8,6 +8,17 @@ class ScreenLayerMusicVideoConfirm
         TailCall(Sekai.ScreenLayerDeckEditBase..ctor);
     }
 
+    private void CancelChangeUIScreen()
+    {
+        ScreenLayer.ScreenWillExitDone(/* … */);
+        if (x19 == 0) goto B2;
+        ScreenLayerMusicVideoConfirm.GetMemorialMovieTargetCardViews(/* … */);
+        TailCall(Sekai.DeckMemorialMoviePlaybackController.Update);
+
+    B2:
+        return;
+    }
+
     private void ChangeView()
     {
         // cmp w8, #1
@@ -184,6 +195,161 @@ class ScreenLayerMusicVideoConfirm
         return Result();
     }
 
+    private void ExecuteWillExit()
+    {
+        // Generated implementations: 1, 180 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        ScreenLayerDeckEditBase.OnWillExit(/* … */);
+        ScreenLayerMusicVideoConfirm.ChangeView(/* … */);
+        if (x0 == 0) goto B24;
+        DeckListEditController.ResetState(/* … */);
+        MVOnlyDeckCacheData.LoadFromStorage(/* … */);
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B24;
+        ScreenManager.GetNextUIScreenType(/* … */);
+        // cmp w8, #0xc
+        if (ArmCondition.HI) goto B23;
+        // tst w8, w9
+        if (ArmCondition.EQ) goto B23;
+        ScreenLayer.ScreenWillExitDone(/* … */);
+        _ = ScreenLayerDeckEditBase.DeckListData;
+        if (x0 == 0) goto B24;
+        DeckListView.DeckListData.DisabledSaveDeck(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B19;
+        if (x0 == 0) goto B24;
+        _ = DeckListEditController.CurrentDeckData;
+        if (x0 == 0) goto B24;
+        DeckView.DeckData.EnabledSaveDeck(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        if (x0 == 0) goto B24;
+        _ = DeckListEditController.CurrentDeckData;
+        if (x0 == 0) goto B24;
+        DeckView.DeckData.ConvertMVOnlyDeckCharacterLocalData(/* … */);
+        if (x20 == 0) goto B24;
+        UnresolvedCall();
+        MVOnlyDeckCacheData.SaveToStorage(/* … */);
+        goto B22;
+
+    B19:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (w8 != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
+        DeckUtility.ShowNotSavedDeckDialog(/* … */);
+
+    B22:
+        MVOnlyDeckCacheData.SaveIsMusicVideoUseOnlyDeck(/* … */);
+
+    B23:
+        return;
+
+    B24:
+        UnresolvedCall();
+    }
+
+    private IReadOnlyList<DeckCardView> GetAllDeckCardViews()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        if (w8 == 0) goto B5;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B6;
+        goto B9;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B9;
+
+    B6:
+        if (x8 == 0) goto B27;
+        if (w8 == 0) goto B12;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B13;
+
+    B9:
+        if (w9 == 0) goto B17;
+
+    B10:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B18;
+
+    B11:
+        return Result();
+
+    B12:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B9;
+
+    B13:
+        if (x8 == 0) goto B27;
+        if (x0 == 0) goto B27;
+        DeckListView.GetDeckCardViews(/* … */);
+        if (x20 == 0) goto B27;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
+        if (w9 != 0) goto B10;
+
+    B17:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B11;
+
+    B18:
+        if (x8 == 0) goto B27;
+        if (w9 == 0) goto B22;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B11;
+        goto B23;
+
+    B22:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B11;
+
+    B23:
+        if (x8 == 0) goto B27;
+        if (x0 == 0) goto B27;
+        DeckListView.GetDeckCardViews(/* … */);
+        if (x20 == 0) goto B27;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
+        return Result();
+
+    B27:
+        UnresolvedCall();
+    }
+
     protected override IDeckEditCardSelectViewModel GetCardSelectDataShip(CardDeckCutOutViewDataBase data)
     {
         if ((w8 & (1UL << 0)) != 0) goto B19;
@@ -262,6 +428,105 @@ class ScreenLayerMusicVideoConfirm
         UnresolvedCall();
     }
 
+    private IReadOnlyList<DeckCardView> GetMemorialMovieTargetCardViews()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        // cmp w8, #0
+        if (w8 == 0) goto B5;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B9;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B9;
+
+    B6:
+        if (x19 == 0) goto B33;
+        if (w8 == 0) goto B20;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B21;
+
+    B9:
+        if (x8 == 0) goto B16;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
+
+    B11:
+        if (w8 == 0) goto B18;
+
+    B12:
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+
+    B13:
+        UnresolvedCall();
+
+    B14:
+
+    B15:
+        return Result();
+
+    B16:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+
+    B17:
+        UnresolvedCall();
+        if (w8 != 0) goto B12;
+
+    B18:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B13;
+        goto B14;
+
+    B20:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B9;
+
+    B21:
+        if (x0 == 0) goto B33;
+        DeckListView.GetDeckCardViews(/* … */);
+        if (x0 == 0) goto B33;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B15;
+        if (x19 == 0) goto B33;
+        UnresolvedCall();
+        // cmp w8, #2
+        if (ArmCondition.LT) goto B15;
+        UnresolvedCall();
+        // cmp w8, #3
+        if (ArmCondition.LT) goto B15;
+        UnresolvedCall();
+        // cmp w8, #4
+        if (ArmCondition.LT) goto B15;
+        UnresolvedCall();
+        // cmp w8, #5
+        if (ArmCondition.LT) goto B15;
+        UnresolvedCall();
+        // cmp x8, x9
+        // ccmp x8, x9, #4, ge
+        if (ArmCondition.EQ) goto B15;
+
+    B31:
+        UnresolvedCall();
+        // cmp x23, x8
+        if (ArmCondition.LT) goto B31;
+        goto B15;
+
+    B33:
+        UnresolvedCall();
+    }
+
     private bool IsWatchableMvVocal(MasterMusicVocalModel vocal)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -314,11 +579,12 @@ class ScreenLayerMusicVideoConfirm
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
+        ScreenLayerDeckEditBase.ApplyMemorializationPublishBaseTime(/* … */);
         ScreenLayer.ScreenBootDone(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -401,16 +667,16 @@ class ScreenLayerMusicVideoConfirm
 
     private void OnClickMVOnlyDeckEditCardSelectDecide(CardDeckCutOutViewDataBase data)
     {
-        // Generated implementations: 1, 108 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 72 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerMusicVideoConfirm.<>c__DisplayClass57_0>(/* … */);
         if (x21 == 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
@@ -485,7 +751,13 @@ class ScreenLayerMusicVideoConfirm
 
     B9:
         if (x0 == 0) goto B5;
-        TailCall(Sekai.MusicVideoConfirmContent.OnEventSetDeck);
+        MusicVideoConfirmContent.OnEventSetDeck(/* … */);
+        if (x20 == 0) goto B12;
+        ScreenLayerMusicVideoConfirm.GetMemorialMovieTargetCardViews(/* … */);
+        TailCall(Sekai.DeckMemorialMoviePlaybackController.Update);
+
+    B12:
+        return;
 
     B5:
         UnresolvedCall();
@@ -549,8 +821,11 @@ class ScreenLayerMusicVideoConfirm
 
     protected override void OnExited()
     {
-        // Generated implementations: 1, 16 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 208 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B35;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -559,12 +834,36 @@ class ScreenLayerMusicVideoConfirm
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B35:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerMusicVideoConfirm.<>c__DisplayClass72_0>(/* … */);
+        if (x21 == 0) goto B44;
+        ScreenLayerMusicVideoConfirm.GetAllDeckCardViews(/* … */);
+        DeckMemorialMoviePlaybackController.StopAsync(/* … */);
+        if (w8 == 0) goto B39;
+        if (x23 != 0) goto B43;
+        goto B40;
+
+    B39:
+        UnresolvedCall();
+        if (x23 != 0) goto B43;
+
+    B40:
+        if (w9 != 0) goto B42;
+        UnresolvedCall();
+
+    B42:
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B43:
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+
+    B44:
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B11;
+        if (w0 != 0) goto B45;
 
     B4:
         if (w8 == 0) goto B13;
@@ -586,9 +885,10 @@ class ScreenLayerMusicVideoConfirm
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B4;
 
-    B11:
+    B45:
+        if (x8 == 0) goto B29;
         if (x0 == 0) goto B29;
-        ScreenLayerMusicVideoCellPhone.StopAllEffect(/* … */);
+        SoloLiveTransitionEffectContent.StopAllEffect(/* … */);
         if (w8 != 0) goto B5;
 
     B13:
@@ -608,13 +908,12 @@ class ScreenLayerMusicVideoConfirm
     B17:
         ScreenManager.GetNextUIScreenType(/* … */);
         if (x19 == 0) goto B29;
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
 
-    B20:
+    B47:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        _ = System.Environment.CurrentManagedThreadId;
+        CallConstructor<ScreenLayerMusicVideoConfirm.<get_ExcludePlayAreaBgmScreenTypes>d__22>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.All<__Il2CppFullySharedGenericType>(/* … */);
@@ -628,12 +927,12 @@ class ScreenLayerMusicVideoConfirm
 
     B25:
         // cmp w8, #2
-        if (ArmCondition.NE) goto B28;
+        if (ArmCondition.NE) goto B49;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B29;
         TailCall(Sekai.UserDataManager.SetMusicVideoWatchedDataFromMemorial);
 
-    B28:
+    B49:
         return;
 
     B29:
@@ -647,7 +946,14 @@ class ScreenLayerMusicVideoConfirm
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 52 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B84;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -657,7 +963,50 @@ class ScreenLayerMusicVideoConfirm
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B84:
+        if (x0 != 0) goto B86;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        CallConstructor<DeckMemorialMoviePlaybackController>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B67;
+
+    B86:
+        DeckMemorialMoviePlaybackController.ResetState(/* … */);
+        if (w8 == 0) goto B89;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B90;
+        goto B98;
+
+    B89:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B98;
+
+    B90:
+        if (x8 == 0) goto B100;
+        if ((w8 & (1UL << 0)) == 0) goto B101;
+
+    B92:
+        if (w8 == 0) goto B102;
+
+    B93:
+        if ((w8 & (1UL << 0)) != 0) goto B95;
+
+    B94:
+        UnresolvedCall();
+
+    B95:
+        if (w8 != 0) goto B97;
+        UnresolvedCall();
+
+    B97:
+        CP.LogUtility.LogError(/* … */);
+
+    B98:
+        ScreenLayerMusicVideoConfirm.GetAllDeckCardViews(/* … */);
+        DeckMemorialMoviePlaybackController.DeactivateInternalMoviePlayers(/* … */);
         if (w8 == 0) goto B6;
         if (w8 == 0) goto B14;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -673,12 +1022,12 @@ class ScreenLayerMusicVideoConfirm
         if (x0 == 0) goto B67;
         ScreenManager.GetPrevUIScreenType(/* … */);
         // cmp w0, #0x65
-        if (ArmCondition.EQ) goto B70;
+        if (ArmCondition.EQ) goto B71;
         // cmp w0, #0x61
-        if (ArmCondition.NE) goto B71;
+        if (ArmCondition.NE) goto B106;
         if (x8 == 0) goto B67;
-        if (w8 != 0) goto B22;
-        goto B24;
+        if (w9 != 0) goto B104;
+        goto B108;
 
     B14:
         UnresolvedCall();
@@ -690,20 +1039,33 @@ class ScreenLayerMusicVideoConfirm
         DeckEditCardSelector.Initialize(/* … */);
         goto B73;
 
-    B70:
-        if (x8 == 0) goto B67;
-        if (w8 == 0) goto B24;
+    B100:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B92;
 
-    B22:
+    B101:
+        UnresolvedCall();
+        if (w8 != 0) goto B93;
+
+    B102:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B94;
+        goto B95;
+
+    B71:
+        if (x8 == 0) goto B67;
+        if (w9 == 0) goto B108;
+
+    B104:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B25;
         goto B73;
 
-    B71:
+    B106:
         if (x8 == 0) goto B67;
-        if (w8 != 0) goto B22;
+        if (w9 != 0) goto B104;
 
-    B24:
+    B108:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B73;
@@ -756,14 +1118,17 @@ class ScreenLayerMusicVideoConfirm
         ScreenLayerMusicVideoCellPhone.SetupFinalConfirm(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B67;
-        ScreenLayerMusicVideoCellPhone.set_OnClickChangeVocal(/* … */);
+        if (x22 == 0) goto B67;
+        if (x0 == 0) goto B67;
+        UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B67;
-        ScreenLayerMusicVideoCellPhone.set_OnClickStart(/* … */);
+        if (x22 == 0) goto B67;
         if (x0 == 0) goto B67;
-        ScreenLayerMusicVideoCellPhone.PlayButtonEffect(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B67;
+        if (x0 == 0) goto B67;
+        SoloLiveTransitionEffectContent.PlayButtonEffect(/* … */);
         if (x8 == 0) goto B67;
         if (x0 == 0) goto B67;
         _ = MasterMusicVocalModel.AssetBundleName;
@@ -942,78 +1307,66 @@ class ScreenLayerMusicVideoConfirm
 
     public override void OnWillExit()
     {
-        // Generated implementations: 2, 192 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
+        // Generated implementations: 1, 136 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        ScreenLayerDeckEditBase.OnWillExit(/* … */);
-        ScreenLayerMusicVideoConfirm.ChangeView(/* … */);
-        if (x0 == 0) goto B24;
-        DeckListEditController.ResetState(/* … */);
-        MVOnlyDeckCacheData.LoadFromStorage(/* … */);
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
+    B27:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B29;
+        if (w8 == 0) goto B23;
 
-    B5:
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B24;
-        ScreenManager.GetNextUIScreenType(/* … */);
-        // cmp w8, #0xc
-        if (ArmCondition.HI) goto B23;
-        // tst w8, w9
-        if (ArmCondition.EQ) goto B23;
+    B29:
         ScreenLayer.ScreenWillExitDone(/* … */);
-        _ = ScreenLayerDeckEditBase.DeckListData;
-        if (x0 == 0) goto B24;
-        DeckListView.DeckListData.DisabledSaveDeck(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B19;
-        if (x0 == 0) goto B24;
-        _ = DeckListEditController.CurrentDeckData;
-        if (x0 == 0) goto B24;
-        DeckView.DeckData.EnabledSaveDeck(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B19;
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B25:
+    B31:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        if (w8 == 0) goto B34;
+        if (x21 != 0) goto B38;
+        goto B35;
+
+    B34:
+        UnresolvedCall();
+        if (x21 != 0) goto B38;
+
+    B35:
+        if (w9 != 0) goto B37;
+        UnresolvedCall();
+
+    B37:
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B38:
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
-        if (x0 == 0) goto B24;
-        _ = DeckListEditController.CurrentDeckData;
-        if (x0 == 0) goto B24;
-        DeckView.DeckData.ConvertMVOnlyDeckCharacterLocalData(/* … */);
-        if (x20 == 0) goto B24;
-        UnresolvedCall();
-        MVOnlyDeckCacheData.SaveToStorage(/* … */);
-        goto B22;
-
-    B19:
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if (w8 != 0) goto B21;
-        UnresolvedCall();
-
-    B21:
-        DeckUtility.ShowNotSavedDeckDialog(/* … */);
-
-    B22:
-        MVOnlyDeckCacheData.SaveIsMusicVideoUseOnlyDeck(/* … */);
 
     B23:
         return;
+    }
 
-    B24:
+    private UniTask OnWillExitAsync()
+    {
+        // Async MoveNext: 1156 bytes, 68 blocks, 28 conditional branches.
+        // Async call: Sekai.DeckMemorialMoviePlaybackController.StopWithTimeoutAsync x1
+        // Async call: Sekai.ScreenLayerMusicVideoConfirm.GetAllDeckCardViews x1
+        // Generated implementations: 2, 1168 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
     }
 
     private void SetMVOnlyDeckEditCardSelect(CardDeckCutOutViewDataBase data)
@@ -1084,7 +1437,7 @@ class ScreenLayerMusicVideoConfirm
 
     protected override void SetupView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1093,47 +1446,121 @@ class ScreenLayerMusicVideoConfirm
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         UnresolvedCall();
         CallConstructor<MusicVideoConfirmContent.ContentData>(/* … */);
-        if (x20 == 0) goto B14;
+        if (x20 == 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B24;
         MusicVideoConfirmContent.Initialize(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B14;
+        if (x20 == 0) goto B25;
         UnresolvedCall();
         MVOnlyDeckCacheData.LoadFromStorage(/* … */);
-        if (x0 == 0) goto B14;
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B26;
+        if (x0 == 0) goto B27;
         // cmp w8, #0
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B14;
+        if (x21 == 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B14;
+        if (x21 == 0) goto B29;
         UnresolvedCall();
         ScreenLayerDeckEditBase.SetupView(/* … */);
-        if (x8 == 0) goto B14;
-        if (w8 != 0) goto B12;
+        if (x8 == 0) goto B30;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B12:
+    B18:
         DeckUtility.GetMainDeckId(/* … */);
         DeckView.DeckData.ConvertDeckIdToDeckIndex(/* … */);
-        if (x21 == 0) goto B14;
+        if (x21 == 0) goto B31;
         DeckListView.SetMainDeck(/* … */);
         ScreenLayerMusicVideoConfirm.SetupMVOnlyDeckView(/* … */);
-        TailCall(Sekai.ScreenLayerMusicVideoConfirm.ChangeView);
+        ScreenLayerMusicVideoConfirm.ChangeView(/* … */);
 
-    B14:
+    B20:
+        if (x20 == 0) goto B22;
+        ScreenLayerMusicVideoConfirm.GetMemorialMovieTargetCardViews(/* … */);
+        TailCall(Sekai.DeckMemorialMoviePlaybackController.Update);
+
+    B22:
+        return;
+
+    B23:
+        UnresolvedCall();
+        goto B51;
+
+    B24:
+        UnresolvedCall();
+        goto B51;
+
+    B25:
+        UnresolvedCall();
+        goto B51;
+
+    B26:
+        UnresolvedCall();
+        goto B51;
+
+    B27:
+        UnresolvedCall();
+        goto B51;
+
+    B28:
+        UnresolvedCall();
+        goto B51;
+
+    B29:
+        UnresolvedCall();
+        goto B51;
+
+    B30:
+        UnresolvedCall();
+        goto B51;
+
+    B31:
+        UnresolvedCall();
+        goto B51;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+
+    B46:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B49;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x20 == 0) goto B20;
+        UnresolvedCall();
+
+    B49:
+        UnresolvedCall();
+        if (x20 != 0) goto B50;
+        UnresolvedCall();
+
+    B50:
+        UnresolvedCall();
+
+    B51:
         UnresolvedCall();
     }
 
@@ -1166,10 +1593,11 @@ class ScreenLayerMusicVideoConfirm
 
     private UniTask StartChangeUIScreen()
     {
-        // Async MoveNext: 780 bytes, 38 blocks, 14 conditional branches.
+        // Async MoveNext: 808 bytes, 44 blocks, 16 conditional branches.
         // Async call: Sekai.ScreenLayer.ScreenWillExitDone x1
         // Async call: Sekai.ScreenLayerDeckEditBase.ExecuteEditAPI x1
-        // Generated implementations: 2, 792 bytes total.
+        // Async call: Sekai.ScreenLayerMusicVideoConfirm.CancelChangeUIScreen x1
+        // Generated implementations: 2, 820 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1233,6 +1661,16 @@ class ScreenLayerMusicVideoConfirm
         return;
     }
 
+    private void UpdateMemorialAnimations()
+    {
+        if (x19 == 0) goto B2;
+        ScreenLayerMusicVideoConfirm.GetMemorialMovieTargetCardViews(/* … */);
+        TailCall(Sekai.DeckMemorialMoviePlaybackController.Update);
+
+    B2:
+        return;
+    }
+
     protected virtual void UpdateSelectedDataDisplay()
     {
         ScreenLayerMusicVideoConfirm.SetupVocalBgm(/* … */);
@@ -1276,18 +1714,32 @@ class ScreenLayerMusicVideoConfirm
     private IEnumerable<MenuScreenType> get_ExcludePlayAreaBgmScreenTypes()
     {
         // Generated implementations: 8, 660 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        _ = System.Environment.CurrentManagedThreadId;
+        CallConstructor<ScreenLayerMusicVideoConfirm.<get_ExcludePlayAreaBgmScreenTypes>d__22>(/* … */);
         return Result();
     }
 
     protected override bool get_IsAvailableCostumeSelection()
     {
+        return Result();
+    }
+
+    private bool get_IsMemorialMovieUpdateSuppressed()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B2;
+        return Result();
+
+    B2:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
+        // cmp w8, #2
+        return Result();
+
+    B4:
         return Result();
     }
 

@@ -282,9 +282,10 @@ class UIPartsWorldBloomEventBonusValueGroup
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
-        if (x0 == 0) goto B7;
         // cmp w20, #0
-        UI.UIPartsCommonButton.SetWordingKey(/* … */);
+        if (x9 == 0) goto B7;
+        if (x0 == 0) goto B7;
+        UI.CustomTextMesh.SetWordingText(/* … */);
         if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
         TailCall(Sekai.UI.CustomButton.SetActive);

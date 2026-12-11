@@ -10,33 +10,24 @@ class LightRotationBehaviour
 
     private float GetEvaluateTimeForCurve(AnimationCurve curve, double clipTime)
     {
-        if (x1 == 0) goto B8;
-        if ((w8 & (1UL << 0)) == 0) goto B8;
+        if (x1 == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B13;
         _ = UnityEngine.AnimationCurve.length;
         // cmp w0, #1
-        if (ArmCondition.LT) goto B8;
-        _ = UnityEngine.AnimationCurve.keys;
+        if (ArmCondition.LT) goto B13;
         _ = UnityEngine.AnimationCurve.length;
-        if (x20 == 0) goto B9;
-        // cmp w8, w9
-        if (ArmCondition.HS) goto B10;
+        UnityEngine.AnimationCurve.get_Item(/* … */);
         _ = UnityEngine.Keyframe.time;
         // fcmp s0, #0.0
-        if (ArmCondition.LE) goto B7;
+        if (ArmCondition.LE) goto B8;
         // fcmp s1, s0
         // fcmp s1, #0.0
-
-    B7:
-        return Result();
 
     B8:
         return Result();
 
-    B9:
-        UnresolvedCall();
-
-    B10:
-        UnresolvedCall();
+    B13:
+        return Result();
     }
 
     public float GetLoopDuration()
@@ -48,7 +39,7 @@ class LightRotationBehaviour
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
 
-    B3:
+    B19:
         return Result();
 
     B4:
@@ -58,20 +49,17 @@ class LightRotationBehaviour
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B3;
+        if ((w0 & (1UL << 0)) != 0) goto B19;
 
     B6:
         if (x8 == 0) goto B15;
-        if (x8 == 0) goto B3;
-        if (x9 == 0) goto B3;
+        if (x8 == 0) goto B19;
+        if (x9 == 0) goto B19;
         if (w9 == 0) goto B16;
         if (x8 == 0) goto B15;
-        if (x21 == 0) goto B15;
-        _ = UnityEngine.AnimationCurve.keys;
-        _ = UnityEngine.AnimationCurve.length;
         if (x20 == 0) goto B15;
-        // cmp w8, w9
-        if (ArmCondition.HS) goto B16;
+        _ = UnityEngine.AnimationCurve.length;
+        UnityEngine.AnimationCurve.get_Item(/* … */);
         _ = UnityEngine.Keyframe.time;
         return Result();
 

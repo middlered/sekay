@@ -143,6 +143,22 @@ class MultiplayControllerBase<object>
         UnresolvedCall();
     }
 
+    protected bool HandOverKickedToScreenHook()
+    {
+        if (x8 == 0) goto B2;
+        goto B4;
+
+    B2:
+        if (x8 == 0) goto B5;
+
+    B4:
+        CallIndirect(x9);
+        return Result();
+
+    B5:
+        return Result();
+    }
+
     public void InvokeDisconnectError()
     {
         CallIndirect(x9);

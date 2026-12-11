@@ -17,10 +17,10 @@ class CardTotalPowerChangeSubWindowDialog
         UnresolvedCall();
     }
 
-    public void Setup(CardThumbnailViewDataBase viewData, int beforeTotalPower, int afterTotalPower)
+    public void Setup(CardThumbnailViewDataBase viewData, int beforeTotalPower, int afterTotalPower, bool showMemorialEffect = true)
     {
         // Generated implementations: 2, 420 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -31,10 +31,10 @@ class CardTotalPowerChangeSubWindowDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B32:
+    B34:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x22 == 0) goto B28;
+        if (x23 == 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B28;
@@ -46,10 +46,15 @@ class CardTotalPowerChangeSubWindowDialog
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x23 == 0) goto B28;
+        if (x24 == 0) goto B28;
         CallIndirect(x9);
         if (x0 == 0) goto B28;
         UIPartsCardThumbnail.set_Interactable(/* … */);
+        if ((w22 & (1UL << 0)) != 0) goto B39;
+        if (x0 == 0) goto B28;
+        UIPartsCardThumbnail.SetMemorialEffect(/* … */);
+
+    B39:
         if (x0 == 0) goto B28;
         TailCall(Sekai.UIPartsNumberChanger.SetUpChangeAfterColorFormat);
 
@@ -69,7 +74,7 @@ class CardTotalPowerChangeSubWindowDialog
         UnresolvedCall();
 
     B18:
-        goto B27;
+        goto B41;
 
     B19:
         UnresolvedCall();
@@ -88,7 +93,7 @@ class CardTotalPowerChangeSubWindowDialog
 
     B26:
 
-    B27:
+    B41:
         CP.LogUtility.LogError(/* … */);
         return;
 

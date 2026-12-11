@@ -118,7 +118,8 @@ class UIPartsHashTag
 
     B2:
         if (x19 == 0) goto B8;
-        if (x8 == 0) goto B6;
+        _ = UI.UIPartsHashTagViewModel.IsSelectable;
+        if (w8 == 0) goto B6;
         if (x0 == 0) goto B8;
         UnityEngine.UI.Selectable.set_interactable(/* … */);
         UnresolvedCall();

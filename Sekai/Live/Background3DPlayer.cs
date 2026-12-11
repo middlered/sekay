@@ -356,14 +356,14 @@ class Background3DPlayer
 
     B71:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B72;
+        if (w0 == 0) goto B75;
 
-    B72:
+    B75:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B74;
+        if ((w8 & (1UL << 0)) != 0) goto B76;
         UnresolvedCall();
 
-    B74:
+    B76:
         UnresolvedCall();
         CallConstructor<NodeBase>(/* … */);
         UnresolvedCall();
@@ -374,7 +374,12 @@ class Background3DPlayer
         CallConstructor<Live.LightNode>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<Live.StageNode>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B78;
+        UnresolvedCall();
+
+    B78:
+        UnresolvedCall();
+        CallConstructor<NodeBase>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Live.CharacterNode>(/* … */);
@@ -391,7 +396,7 @@ class Background3DPlayer
     B17:
         if (w8 == 0) goto B38;
         UnresolvedCall();
-        if (x25 == 0) goto B20;
+        if (x24 == 0) goto B20;
         UnresolvedCall();
         if (x0 == 0) goto B39;
 
@@ -399,7 +404,7 @@ class Background3DPlayer
         // tst w8, #0xfffffffe
         if (ArmCondition.EQ) goto B38;
         UnresolvedCall();
-        if (x24 == 0) goto B23;
+        if (x22 == 0) goto B23;
         UnresolvedCall();
         if (x0 == 0) goto B39;
 
@@ -407,7 +412,7 @@ class Background3DPlayer
         // cmp w8, #2
         if (ArmCondition.LS) goto B38;
         UnresolvedCall();
-        if (x23 == 0) goto B26;
+        if (x22 == 0) goto B26;
         UnresolvedCall();
         if (x0 == 0) goto B39;
 

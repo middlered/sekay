@@ -60,7 +60,16 @@ class LiveMultiplayControllerBase
         if (x0 == 0) goto B7;
         _ = System.Threading.CancellationTokenSource.Token;
         if (x19 == 0) goto B7;
-        TailCall(Sekai.SuperVirtualLive.LiveGroupBase.Connect);
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return;
 
     B7:
         UnresolvedCall();
@@ -102,19 +111,28 @@ class LiveMultiplayControllerBase
 
     public void ExecuteCheerMessageAPI(VirtualLiveCurrencyType currencyType, int messageId, int quantity, Action onSuccess, Action onFailed, string requestId)
     {
-        if (x26 == 0) goto B12;
+        if (x0 == 0) goto B12;
         _ = CP.Realtime.Room.MyPlayer;
-        SuperVirtualLive.RoomBase.CheckPlayerFlag(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B35;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B35:
+        if (x26 == 0) goto B9;
+        if (x0 == 0) goto B12;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        Multiplay.MultiplayUtility.IsFlagValid(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B9;
         if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
-        TailCall(Sekai.Core.VirtualLive.VirtualLiveAPIManager.ExecuteCheerMessageAPI);
+        Core.VirtualLive.VirtualLiveAPIManager.ExecuteCheerMessageAPI(/* … */);
+        goto B40;
 
     B9:
-        if (x19 == 0) goto B31;
-        TailJumpIndirect(x2);
+        if (x19 == 0) goto B40;
+        CallIndirect(x8);
 
-    B31:
+    B40:
         return;
 
     B12:
@@ -123,13 +141,32 @@ class LiveMultiplayControllerBase
 
     public void ExecuteCheerPointAPI(bool isForce = false)
     {
+        if (x0 == 0) goto B20;
+        _ = CP.Realtime.Room.MyPlayer;
+        if ((w8 & (1UL << 0)) != 0) goto B51;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B51:
+        if (x20 == 0) goto B62;
+        if (x0 == 0) goto B20;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        Multiplay.MultiplayUtility.IsFlagValid(/* … */);
+        if (w0 == 0) goto B62;
         if (x20 == 0) goto B20;
         _ = CP.Realtime.Room.MyPlayer;
-        SuperVirtualLive.RoomBase.CheckPlayerFlag(/* … */);
-        if (w0 == 0) goto B47;
+        if ((w8 & (1UL << 0)) != 0) goto B56;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B56:
+        if (x21 == 0) goto B15;
         if (x0 == 0) goto B20;
-        _ = SuperVirtualLive.RoomBase.MyPlayerIsPurePrivateRoomMember;
-        if (w0 == 0) goto B15;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B16;
         if (x0 == 0) goto B20;
         SuperVirtualLive.RoomBase.GetPrivateMemberCountInLive(/* … */);
         goto B16;
@@ -138,10 +175,10 @@ class LiveMultiplayControllerBase
 
     B16:
         if (x8 == 0) goto B20;
-        if (x0 == 0) goto B47;
-        TailCall(Sekai.Core.VirtualLive.VirtualLiveAPIManager.ExecuteCheerPointAPI);
+        if (x0 == 0) goto B62;
+        Core.VirtualLive.VirtualLiveAPIManager.ExecuteCheerPointAPI(/* … */);
 
-    B47:
+    B62:
         return;
 
     B20:

@@ -181,15 +181,9 @@ class WorldBloomRecommendedDeckOrganizationDialog
 
     private UniTask<List<WorldBloomRecommendedDeckOrganizationDialog.RecommendData>> GetBestMembersAsync(List<WorldBloomRecommendedDeckOrganizationDialog.RecommendData> entries, WorldBloomRecommendedDeckOrganizationDialog.RecommendUnitType recommendUnitType, WorldBloomRecommendedDeckOrganizationDialog.RecommendAttributeType recommendAttributeType)
     {
-        // Async MoveNext: 3412 bytes, 182 blocks, 61 conditional branches.
+        // Async MoveNext: 3432 bytes, 184 blocks, 62 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SwitchToThreadPool x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
-        // Async call: Sekai.WorldBloomRecommendedDeckOrganizationDialog.ConvertUnitType x1
-        // Async call: Sekai.WorldBloomRecommendedDeckOrganizationDialog.<>c__DisplayClass21_0..ctor x1
-        // Async call: Sekai.WorldBloomRecommendedDeckOrganizationDialog.<>c__DisplayClass21_1..ctor x1
-        // Async call: Sekai.WorldBloomRecommendedDeckOrganizationDialog.<>c__DisplayClass21_2..ctor x1
-        // Async call: Sekai.WorldBloomRecommendedDeckOrganizationDialog.<>c__DisplayClass21_3..ctor x1
-        // Async call: Sekai.WorldBloomRecommendedDeckOrganizationDialog.<>c__DisplayClass21_4..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindAll x3
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove x1
@@ -197,8 +191,9 @@ class WorldBloomRecommendedDeckOrganizationDialog
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Sort x4
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x5
         // Async call: System.Comparison<__Il2CppFullySharedGenericType>..ctor x5
+        // Async call: System.Object..ctor x5
         // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x5
-        // Generated implementations: 12, 4552 bytes total.
+        // Generated implementations: 12, 4572 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -314,20 +309,18 @@ class WorldBloomRecommendedDeckOrganizationDialog
 
     protected override void OnClickOK()
     {
-        // Async MoveNext: 10488 bytes, 623 blocks, 208 conditional branches.
+        // Async MoveNext: 10448 bytes, 623 blocks, 208 conditional branches.
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x10
+        // Async call: Sekai.DialogBase.Close x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.ReleaseNetworkIndicatorScreen x1
         // Async call: Sekai.ScreenManager.ShowNetworkIndicatorScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x4
-        // Async call: Sekai.WorldBloomRecommendedDeckOrganizationDialog.<>n__0 x1
         // Async call: Sekai.WorldBloomRecommendedDeckOrganizationDialog.CreateLeaderRecommendData x1
         // Async call: Sekai.WorldBloomRecommendedDeckOrganizationDialog.CreateRecommendData x1
         // Async call: Sekai.WorldBloomRecommendedDeckOrganizationDialog.GetBestMembers x1
         // Async call: Sekai.WorldBloomRecommendedDeckOrganizationDialog.GetBestMembersAsync x7
-        // Async call: Sekai.WorldBloomRecommendedDeckOrganizationDialog.<>c__DisplayClass14_0..ctor x1
-        // Async call: Sekai.WorldBloomRecommendedDeckOrganizationDialog.<>c__DisplayClass14_1..ctor x1
         // Async call: System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add x5
         // Async call: System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains x1
@@ -341,7 +334,8 @@ class WorldBloomRecommendedDeckOrganizationDialog
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x11
         // Async call: System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.ToHashSet<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 15, 12100 bytes total.
+        // Async call: System.Object..ctor x2
+        // Generated implementations: 15, 12060 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

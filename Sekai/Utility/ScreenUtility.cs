@@ -3,6 +3,101 @@ namespace Sekai.Utility;
 
 class ScreenUtility
 {
+    private static bool IsHomeActive(ScreenLayerHome home)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return Result();
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (x19 == 0) goto B9;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B9;
+        TailCall(UnityEngine.GameObject.get_activeInHierarchy);
+
+    B9:
+        UnresolvedCall();
+    }
+
+    private static bool IsHomeActiveOrWaitOver(ScreenLayerHome home, float deadline)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return Result();
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (x19 == 0) goto B11;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B11;
+        _ = UnityEngine.GameObject.activeInHierarchy;
+        if ((w0 & (1UL << 0)) == 0) goto B10;
+        return Result();
+
+    B10:
+        _ = UnityEngine.Time.realtimeSinceStartup;
+        // fcmp s0, s8
+        return Result();
+
+    B11:
+        UnresolvedCall();
+    }
+
+    public static UniTask RunWhenHomeActiveAsync(ScreenLayerHome home, Action onHomeActive)
+    {
+        // Async MoveNext: 1672 bytes, 110 blocks, 43 conditional branches.
+        // Async call: CP.LogUtility.LogError x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
+        // Async call: Sekai.Utility.ScreenUtility.IsHomeActive x1
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
+        // Async call: UnityEngine.Component.get_gameObject x1
+        // Async call: UnityEngine.GameObject.get_activeInHierarchy x1
+        // Async call: UnityEngine.MonoBehaviour.get_destroyCancellationToken x1
+        // Async call: UnityEngine.Object.op_Equality x1
+        // Async call: UnityEngine.Time.get_realtimeSinceStartup x1
+        // Generated implementations: 3, 1700 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     public static void ToAnotherVocalShop(int targetMusicId = 0, int targetMusicVocalId = 0)
     {
         // Generated implementations: 2, 288 bytes total.
@@ -110,8 +205,11 @@ class ScreenUtility
 
     public static void ToCostumeShop()
     {
-        // Generated implementations: 2, 288 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 348 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B46;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -126,18 +224,23 @@ class ScreenUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B46:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B36;
         MasterDataManager.GetMasterShopMap(/* … */);
-        if (x0 == 0) goto B25;
-        if (w9 == 0) goto B39;
-        if (x19 != 0) goto B43;
+        if (x0 == 0) goto B47;
+        if (w9 == 0) goto B48;
+        if (x20 != 0) goto B43;
         goto B40;
 
-    B39:
+    B47:
+        goto B52;
+
+    B48:
         UnresolvedCall();
-        if (x19 != 0) goto B43;
+        if (x20 != 0) goto B43;
 
     B40:
         if (w10 != 0) goto B42;
@@ -150,13 +253,13 @@ class ScreenUtility
 
     B43:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B14;
-        if (x20 != 0) goto B18;
+        if (w8 == 0) goto B50;
+        if (x21 != 0) goto B51;
         goto B15;
 
-    B14:
+    B50:
         UnresolvedCall();
-        if (x20 != 0) goto B18;
+        if (x21 != 0) goto B51;
 
     B15:
         if (w9 != 0) goto B17;
@@ -167,9 +270,13 @@ class ScreenUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B18:
+    B51:
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 == 0) goto B25;
+
+    B52:
+        if (x19 == 0) goto B36;
+        UnresolvedCall();
+        if (x8 == 0) goto B25;
         if (w8 != 0) goto B21;
         UnresolvedCall();
 
@@ -180,8 +287,19 @@ class ScreenUtility
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B36;
         ScreenManager.GetLayerComponent<object>(/* … */);
-        if (x0 == 0) goto B36;
-        ScreenLayerHome.ChangeAreaAndFocusShop(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B56;
+        UnresolvedCall();
+
+    B56:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         return;
 
     B25:
@@ -189,17 +307,19 @@ class ScreenUtility
         if ((w8 & (1UL << 0)) == 0) goto B34;
 
     B27:
-        if (w8 == 0) goto B35;
+        if (w8 == 0) goto B59;
 
-    B28:
+    B57:
         if ((w8 & (1UL << 0)) != 0) goto B30;
+
+    B29:
         UnresolvedCall();
 
     B30:
-        if (w8 != 0) goto B32;
+        if (w8 != 0) goto B58;
         UnresolvedCall();
 
-    B32:
+    B58:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -209,11 +329,12 @@ class ScreenUtility
 
     B34:
         UnresolvedCall();
-        if (w8 != 0) goto B28;
+        if (w8 != 0) goto B57;
 
-    B35:
+    B59:
         UnresolvedCall();
-        goto B28;
+        if ((w8 & (1UL << 0)) == 0) goto B29;
+        goto B30;
 
     B36:
         UnresolvedCall();

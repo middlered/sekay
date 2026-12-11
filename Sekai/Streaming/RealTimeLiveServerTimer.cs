@@ -82,8 +82,8 @@ class RealTimeLiveServerTimer
     B3:
         if (w8 == 0) goto B12;
 
-    B4:
-        System.DateTime.AddSeconds(/* … */);
+    B14:
+        System.DateTime.AddTicks(/* … */);
         if (w8 != 0) goto B13;
         UnresolvedCall();
 
@@ -109,16 +109,16 @@ class RealTimeLiveServerTimer
 
     B11:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B14;
 
     B12:
         UnresolvedCall();
-        goto B4;
+        goto B14;
     }
 
     public bool Setup()
     {
-        // Generated implementations: 2, 292 bytes total.
+        // Generated implementations: 2, 360 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -167,8 +167,8 @@ class RealTimeLiveServerTimer
     B2:
         if (w8 == 0) goto B6;
 
-    B3:
-        System.DateTime.AddSeconds(/* … */);
+    B7:
+        System.DateTime.AddTicks(/* … */);
         return Result();
 
     B4:
@@ -178,11 +178,11 @@ class RealTimeLiveServerTimer
 
     B5:
         UnresolvedCall();
-        if (w8 != 0) goto B3;
+        if (w8 != 0) goto B7;
 
     B6:
         UnresolvedCall();
-        goto B3;
+        goto B7;
     }
 
     public float get_ElapsedSeconds()

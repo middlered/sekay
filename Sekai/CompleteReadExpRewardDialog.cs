@@ -200,7 +200,25 @@ class CompleteReadExpRewardDialog
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        DialogBase.add_OnOpen(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B24;
+        UnresolvedCall();
+
+    B24:
+        goto B26;
+
+    B25:
+        UnresolvedCall();
+        // cmp x0, x21
+        if (ArmCondition.EQ) goto B29;
+
+    B26:
+        System.Delegate.Combine(/* … */);
+        if (x0 == 0) goto B25;
+        // cmp x9, x1
+        if (ArmCondition.EQ) goto B25;
+        UnresolvedCall();
+
+    B29:
         return;
 
     B18:
@@ -236,7 +254,7 @@ class CompleteReadExpRewardDialog
 
     protected override void Update()
     {
-        TailCall(Sekai.DialogBase.Update);
+        return;
     }
 
 }

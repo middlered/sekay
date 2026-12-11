@@ -17,7 +17,7 @@ class MusicScorePreviewInfoViewData
     public void Apply(MusicScoreData musicScoreData)
     {
         // Generated implementations: 3, 380 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -34,9 +34,9 @@ class MusicScorePreviewInfoViewData
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B26:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicScoreMaker.OutGame.MusicScorePreviewInfoViewData.<>c__DisplayClass65_0>(/* … */);
         if (x20 == 0) goto B20;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B25;

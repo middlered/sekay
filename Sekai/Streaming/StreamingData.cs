@@ -142,7 +142,7 @@ class StreamingData
         return;
     }
 
-    System_Object_array* Sekai_Streaming_StreamingData__ReadArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Object_array** values, const MethodInfo_46F4CA4* method) // Native signature
+    System_Object_array* Sekai_Streaming_StreamingData__ReadArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Object_array** values, const MethodInfo_480126C* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
@@ -174,7 +174,7 @@ class StreamingData
         UnresolvedCall();
     }
 
-    int32_t Sekai_Streaming_StreamingData__ReadArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Collections_Generic_List_T__o** values, const MethodInfo_46F4D64* method) // Native signature
+    int32_t Sekai_Streaming_StreamingData__ReadArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Collections_Generic_List_T__o** values, const MethodInfo_480132C* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
@@ -203,7 +203,7 @@ class StreamingData
         UnresolvedCall();
     }
 
-    void Sekai_Streaming_StreamingData__ReadArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Collections_Generic_List_T__o* values, int32_t length, const MethodInfo_46F4F00* method) // Native signature
+    void Sekai_Streaming_StreamingData__ReadArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Collections_Generic_List_T__o* values, int32_t length, const MethodInfo_48014C8* method) // Native signature
     {
         if (x8 == 0) goto B3;
         // cmp w20, #1
@@ -250,7 +250,7 @@ class StreamingData
         UnresolvedCall();
     }
 
-    void Sekai_Streaming_StreamingData__ReadArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Object_array* values, const MethodInfo_46F4E2C* method) // Native signature
+    void Sekai_Streaming_StreamingData__ReadArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Object_array* values, const MethodInfo_48013F4* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
@@ -354,7 +354,7 @@ class StreamingData
         UnresolvedCall();
     }
 
-    bool Sekai_Streaming_StreamingData__WriteArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Collections_Generic_List_T__o* values, const MethodInfo_46F5038* method) // Native signature
+    bool Sekai_Streaming_StreamingData__WriteArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Collections_Generic_List_T__o* values, const MethodInfo_4801600* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
@@ -367,7 +367,7 @@ class StreamingData
         UnresolvedCall();
     }
 
-    bool Sekai_Streaming_StreamingData__WriteArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Collections_Generic_List_T__o* values, int32_t length, const MethodInfo_46F5090* method) // Native signature
+    bool Sekai_Streaming_StreamingData__WriteArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Collections_Generic_List_T__o* values, int32_t length, const MethodInfo_4801658* method) // Native signature
     {
         if (x8 == 0) goto B3;
         if (x22 != 0) goto B4;

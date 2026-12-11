@@ -132,22 +132,22 @@ class Common
 
     public UniTask Transtion(Object ownerObject, MenuSettingData.MenuTransitionType type, MenuSettingData.Setting.Argument argument)
     {
-        // Async MoveNext: 3124 bytes, 224 blocks, 81 conditional branches.
+        // Async MoveNext: 3224 bytes, 235 blocks, 85 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.InheritTopDialog.Setup x1
-        // Async call: Sekai.Menu.Transition.Common.IsCheckActiveScreen x10
+        // Async call: Sekai.Menu.Transition.Common.IsCheckActiveScreen x11
         // Async call: Sekai.Menu.Transition.Common.ShowNewsDialog x1
         // Async call: Sekai.NewsUtility.UpdateAsync x1
         // Async call: Sekai.OptionDialog.Setup x1
         // Async call: Sekai.SceneManager.RequestScene x1
         // Async call: Sekai.ScreenManager.ChangeUIScreen x1
         // Async call: Sekai.ScreenManager.IsActiveScreen x1
-        // Async call: Sekai.ScreenManager.PushUIScreen x9
+        // Async call: Sekai.ScreenManager.PushUIScreen x10
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x4
-        // Async call: Sekai.ScreenManager.get_Instance x15
+        // Async call: Sekai.ScreenManager.get_Instance x16
         // Async call: Sekai.SupportDialog.Setup x1
         // Async call: System.Action..ctor x4
-        // Generated implementations: 2, 3136 bytes total.
+        // Generated implementations: 2, 3236 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

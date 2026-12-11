@@ -151,16 +151,7 @@ class AdRewardManager
         // cmn w21, #1
         if (ArmCondition.EQ) goto B26;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B62;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B62:
-        if (w8 != 0) goto B64;
-        UnresolvedCall();
-
-    B64:
-        CallConstructor<APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        CallConstructor<PutUserAdRewardAPI>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);

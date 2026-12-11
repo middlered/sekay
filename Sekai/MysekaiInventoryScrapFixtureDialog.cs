@@ -44,7 +44,7 @@ class MysekaiInventoryScrapFixtureDialog
 
     public UniTask Setup(UIPartsSelectNumberItemCell.ViewData viewData, string description, UIPartsFixtureThumbnail.FixtureThumbnailData data, int selectedNum)
     {
-        // Async MoveNext: 1008 bytes, 62 blocks, 26 conditional branches.
+        // Async MoveNext: 1016 bytes, 62 blocks, 26 conditional branches.
         // Async call: Sekai.MysekaiInventoryScrapFixtureDialog.SetupBase x1
         // Async call: Sekai.MysekaiInventoryScrapFixtureDialog.SetupFixture x1
         if ((w8 & (1UL << 0)) != 0) goto B4;
@@ -63,7 +63,7 @@ class MysekaiInventoryScrapFixtureDialog
 
     public UniTask Setup(UIPartsSelectNumberItemCell.ViewData viewData, string description, string word, string title, ResourceBoxDetail resourceBoxDetail, int selectedNum)
     {
-        // Async MoveNext: 992 bytes, 62 blocks, 26 conditional branches.
+        // Async MoveNext: 1000 bytes, 62 blocks, 26 conditional branches.
         // Async call: Sekai.MysekaiInventoryScrapFixtureDialog.SetupBase x1
         // Async call: Sekai.MysekaiInventoryScrapFixtureDialog.SetupOther x1
         if ((w8 & (1UL << 0)) != 0) goto B4;
@@ -84,11 +84,12 @@ class MysekaiInventoryScrapFixtureDialog
 
     private UniTask SetupBase(UIPartsSelectNumberItemCell.ViewData viewData, string description)
     {
-        // Async MoveNext: 1404 bytes, 86 blocks, 34 conditional branches.
+        // Async MoveNext: 1296 bytes, 84 blocks, 33 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiInventoryUtility.SetSelectedNum x1
+        // Async call: Sekai.MysekaiInventoryScrapFixtureDialog.SetCellData x1
         // Async call: System.Int32.ToString x2
         // Async call: System.String.op_Inequality x1
-        // Generated implementations: 2, 1416 bytes total.
+        // Generated implementations: 2, 1308 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -127,7 +128,7 @@ class MysekaiInventoryScrapFixtureDialog
         UnresolvedCall();
         if (x8 == 0) goto B23;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MysekaiInventoryScrapFixtureDialog.<>c__DisplayClass19_1>(/* … */);
         if (x22 == 0) goto B34;
         UnresolvedCall();
         if (x0 == 0) goto B34;

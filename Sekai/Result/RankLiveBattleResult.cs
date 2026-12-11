@@ -5,12 +5,12 @@ class RankLiveBattleResult
 {
     public RankLiveBattleResult()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.Result.ResultScreenBase..ctor);
     }
 
     public void HideResult(CancellationToken token)
     {
-        // Generated implementations: 1, 40 bytes total.
+        // Generated implementations: 1, 12 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -42,15 +42,13 @@ class RankLiveBattleResult
 
     public void ShowResult()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B34;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B34:
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B28;
-        UnityEngine.GameObject.SetActive(/* … */);
+    B38:
+        Result.ResultScreenBase.SetActive(/* … */);
         if (x0 == 0) goto B28;
         UnityEngine.CanvasGroup.set_alpha(/* … */);
         if (x8 == 0) goto B28;
@@ -93,10 +91,10 @@ class RankLiveBattleResult
         UnresolvedCall();
 
     B21:
-        if (w8 != 0) goto B37;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B37:
+    B40:
         TailCall(CP.LogUtility.LogError);
 
     B24:

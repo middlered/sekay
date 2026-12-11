@@ -178,8 +178,11 @@ class CostumeSelectReleaseConditionsSubWindowDialog
 
     private void TransitionCostumeShop()
     {
-        // Generated implementations: 1, 88 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 148 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B40;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -192,20 +195,26 @@ class CostumeSelectReleaseConditionsSubWindowDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B40:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B30;
         MasterDataManager.GetMasterShopMap(/* … */);
-        if (x0 == 0) goto B19;
+        if (x0 == 0) goto B42;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (x0 == 0) goto B19;
-        if (w9 == 0) goto B33;
-        if (x19 != 0) goto B37;
+        if (x0 == 0) goto B42;
+        if (w9 == 0) goto B44;
+        if (x20 != 0) goto B37;
         goto B34;
 
-    B33:
+    B42:
+        if (x19 != 0) goto B45;
+        goto B30;
+
+    B44:
         UnresolvedCall();
-        if (x19 != 0) goto B37;
+        if (x20 != 0) goto B37;
 
     B34:
         if (w10 != 0) goto B36;
@@ -218,7 +227,11 @@ class CostumeSelectReleaseConditionsSubWindowDialog
 
     B37:
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 == 0) goto B19;
+        if (x19 == 0) goto B30;
+
+    B45:
+        UnresolvedCall();
+        if (x8 == 0) goto B19;
         if (w8 != 0) goto B15;
         UnresolvedCall();
 
@@ -229,40 +242,46 @@ class CostumeSelectReleaseConditionsSubWindowDialog
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B30;
         ScreenManager.GetLayerComponent<object>(/* … */);
-        if (x0 == 0) goto B30;
-        ScreenLayerHome.ChangeAreaAndFocusShop(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        Utility.ScreenUtility.RunWhenHomeActiveAsync(/* … */);
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         return;
 
     B19:
-        if (x8 == 0) goto B27;
-        if ((w8 & (1UL << 0)) == 0) goto B28;
-
-    B21:
-        if (w8 == 0) goto B29;
-
-    B22:
-        if ((w8 & (1UL << 0)) != 0) goto B24;
-        UnresolvedCall();
-
-    B24:
-        if (w8 != 0) goto B26;
-        UnresolvedCall();
-
-    B26:
-        CP.LogUtility.LogError(/* … */);
-        return;
-
-    B27:
-        UnresolvedCall();
+        if (x8 == 0) goto B50;
         if ((w8 & (1UL << 0)) != 0) goto B21;
 
     B28:
         UnresolvedCall();
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B51;
 
-    B29:
+    B48:
         UnresolvedCall();
-        goto B22;
+        if ((w8 & (1UL << 0)) == 0) goto B23;
+        goto B24;
+
+    B50:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B28;
+
+    B21:
+        if (w8 == 0) goto B48;
+
+    B51:
+        if ((w8 & (1UL << 0)) != 0) goto B24;
+
+    B23:
+        UnresolvedCall();
+
+    B24:
+        if (w8 != 0) goto B52;
+        UnresolvedCall();
+
+    B52:
+        CP.LogUtility.LogError(/* … */);
+        return;
 
     B30:
         UnresolvedCall();

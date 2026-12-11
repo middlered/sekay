@@ -69,9 +69,7 @@ class LobbyFieldView
         if (ArmCondition.HS) goto B32;
         // fcmp s0, s8
         if (ArmCondition.LE) goto B8;
-        // cmp w9, #1
-        if (ArmCondition.NE) goto B6;
-        UnresolvedCall();
+        SuperVirtualLive.LobbySwing.StopSwing(/* … */);
         if (x8 != 0) goto B6;
 
     B30:
@@ -382,7 +380,7 @@ class LobbyFieldView
         // cmp w8, #1
         if (ArmCondition.LT) goto B33;
 
-    B63:
+    B65:
         UnresolvedCall();
         CallConstructor<SuperVirtualLive.LobbyBench>(/* … */);
         if (x28 == 0) goto B38;
@@ -395,7 +393,7 @@ class LobbyFieldView
         if (ArmCondition.HS) goto B48;
         UnresolvedCall();
         // cmp x24, x8
-        if (ArmCondition.LT) goto B63;
+        if (ArmCondition.LT) goto B65;
 
     B33:
         if (x8 == 0) goto B38;

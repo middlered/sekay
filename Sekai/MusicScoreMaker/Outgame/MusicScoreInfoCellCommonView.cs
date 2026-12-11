@@ -89,7 +89,7 @@ class MusicScoreInfoCellCommonView
         return;
     }
 
-    private void SetAllMusicData(string titleName, MusicDifficulty difficulty, int difficultyLevelName)
+    private void SetAllMusicData(string titleName, MusicDifficulty difficulty, int difficultyLevelName, bool isPlus)
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;

@@ -75,10 +75,10 @@ class AvatarManager
         MasterDataManager.GetMasterPenlightColor(/* … */);
         UnresolvedCall();
         CallConstructor<MasterPenlightColorModel>(/* … */);
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B8:
+    B9:
         CallConstructor<Core.VirtualLive.PenlightColorData>(/* … */);
         if (x0 == 0) goto B7;
         Core.VirtualLive.FarAvatarGroup.ChangePenlightColor(/* … */);
@@ -536,13 +536,8 @@ class AvatarManager
         // cmp w22, #3
         if (ArmCondition.NE) goto B39;
         if (x8 == 0) goto B65;
-        if (x22 == 0) goto B65;
-        if ((w8 & (1UL << 0)) != 0) goto B88;
-        UnresolvedCall();
-
-    B88:
-        if (x8 == 0) goto B90;
-        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        if (x0 == 0) goto B65;
+        _ = Core.VirtualLive.VirtualLiveOverrideCostData.ResourceId;
         goto B90;
 
     B39:
@@ -1544,8 +1539,8 @@ class AvatarManager
         // cmp w1, #3
         if (ArmCondition.NE) goto B22;
         if (x8 == 0) goto B7;
-        if (x8 == 0) goto B7;
-        return;
+        if (x0 == 0) goto B7;
+        TailCall(Sekai.Core.VirtualLive.VirtualLiveOverrideCostData.Use);
 
     B19:
         if (x8 == 0) goto B7;

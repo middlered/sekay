@@ -5,7 +5,7 @@ class DoubleSkillInfoDialog
 {
     public DoubleSkillInfoDialog()
     {
-        TailCall(Sekai.Common1ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     public void Setup(CardViewDataBase cardViewData)

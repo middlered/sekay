@@ -66,7 +66,8 @@ class GachaCategoryVoicePageController
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B14;
         SoundManager.PlaySE(/* … */);
-        if (x8 == 0) goto B9;
+        _ = CharacterArchive.State.VoicePageGachaCellViewData.IsAcquiredCard;
+        if ((w0 & (1UL << 0)) == 0) goto B9;
         if (x8 == 0) goto B14;
         if (w8 == 0) goto B10;
         TailCall(Sekai.CharacterArchive.State.GachaCategoryVoicePageController.PlayGachaVoice);

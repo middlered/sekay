@@ -12,13 +12,13 @@ class PatchUserTutorialAPI
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B8:
+    B9:
         CallConstructor<APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<UserTutorialRequest>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         System.Enum.ToString(/* … */);
         if (x20 == 0) goto B6;

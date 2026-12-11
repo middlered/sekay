@@ -357,16 +357,16 @@ class InventoryItemDetailDialog
 
     private void SetupVirtualLiveTransitionItem(InventoryItemDataBase.Setting setting)
     {
-        // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<InventoryItemDetailDialog.<>c__DisplayClass23_0>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();

@@ -459,7 +459,7 @@ class ScreenLayerPracticeItemSelect
         // cmp w8, #1
         if (ArmCondition.NE) goto B8;
         if (x0 == 0) goto B6;
-        TailCall(Sekai.UIPartsCardSmallStill.Unload);
+        TailCall(Sekai.CardThumbnailArea.Unload);
 
     B8:
         return;
@@ -490,7 +490,15 @@ class ScreenLayerPracticeItemSelect
 
     public override void OnWillExit()
     {
-        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        Cysharp.Threading.Tasks.UniTaskVoid.Forget(/* … */);
+        return;
     }
 
     protected override void SetButtonCallback()
@@ -511,16 +519,17 @@ class ScreenLayerPracticeItemSelect
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B5;
+        if (x20 == 0) goto B8;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B5;
+        if (ArmCondition.LO) goto B8;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.EQ) goto B9;
 
-    B5:
+    B8:
         return;
 
-    B6:
+    B9:
+        CallConstructor<ScreenLayerPracticeItemSelectBase.DataShip>(/* … */);
         return;
     }
 

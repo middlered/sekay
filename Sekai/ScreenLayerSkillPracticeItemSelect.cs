@@ -782,7 +782,7 @@ class ScreenLayerSkillPracticeItemSelect
     {
         if (x1 == 0) goto B3;
         if (x0 == 0) goto B3;
-        UIPartsCardSmallStill.Setup(/* … */);
+        CardThumbnailArea.Setup(/* … */);
         TailJumpIndirect(x2);
 
     B3:

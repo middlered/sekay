@@ -33,6 +33,8 @@ class BlockUserViewData
     B10:
         UnresolvedCall();
         if (x8 == 0) goto B33;
+        CardMemorialUtility.CanShowOtherUserMemorialEffect(/* … */);
+        if (x8 == 0) goto B33;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B18;
         if (x8 == 0) goto B29;
@@ -100,6 +102,11 @@ class BlockUserViewData
     }
 
     public UserProfileHonor[] get_HonorInfoes()
+    {
+        return Result();
+    }
+
+    public bool get_IsOtherUserMemorialAnimationEnabled()
     {
         return Result();
     }

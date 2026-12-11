@@ -6,74 +6,23 @@ class MasterGameCharacterUnitModel
     public MasterGameCharacterUnitModel(MasterGameCharacterUnit master)
     {
         CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B60;
+        if (x20 == 0) goto B71;
         UnresolvedCall();
-        if (x20 == 0) goto B63;
-        if ((w8 & (1UL << 0)) != 0) goto B41;
-        UnresolvedCall();
+        if (x0 == 0) goto B8;
+        _ = MasterGameCharacterUnit.UnitType;
+        if (x0 == 0) goto B8;
+        _ = MasterGameCharacterUnit.SkinColor;
+        if (x0 == 0) goto B8;
+        _ = MasterGameCharacterUnit.SkinShadowColor1;
+        if (x0 == 0) goto B8;
+        _ = MasterGameCharacterUnit.SkinShadowColor2;
+        if (x0 == 0) goto B8;
+        _ = MasterGameCharacterUnit.Color;
 
-    B41:
-        CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
-        if (x20 == 0) goto B63;
-        if ((w8 & (1UL << 0)) != 0) goto B44;
-        UnresolvedCall();
-
-    B44:
-        if (w8 != 0) goto B45;
-        UnresolvedCall();
-
-    B45:
-        ColorUtility.Create(/* … */);
-        if (x20 == 0) goto B63;
-        if ((w8 & (1UL << 0)) == 0) goto B50;
-        if (w9 == 0) goto B51;
-
-    B48:
-        ColorUtility.Create(/* … */);
-        if (x20 != 0) goto B52;
-        goto B63;
-
-    B50:
-        UnresolvedCall();
-        if (w9 != 0) goto B48;
-
-    B51:
-        UnresolvedCall();
-        ColorUtility.Create(/* … */);
-        if (x20 == 0) goto B63;
-
-    B52:
-        if ((w8 & (1UL << 0)) == 0) goto B61;
-        if (w9 == 0) goto B62;
-
-    B54:
-        ColorUtility.Create(/* … */);
-        if (x20 == 0) goto B63;
-
-    B55:
-        if ((w8 & (1UL << 0)) != 0) goto B57;
-        UnresolvedCall();
-
-    B57:
-        if (w9 != 0) goto B59;
-        UnresolvedCall();
-
-    B59:
-        ColorUtility.Create(/* … */);
-
-    B60:
+    B71:
         return Result();
 
-    B61:
-        UnresolvedCall();
-        if (w9 != 0) goto B54;
-
-    B62:
-        UnresolvedCall();
-        ColorUtility.Create(/* … */);
-        if (x20 != 0) goto B55;
-
-    B63:
+    B8:
         UnresolvedCall();
     }
 

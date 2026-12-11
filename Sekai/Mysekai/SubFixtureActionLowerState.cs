@@ -49,8 +49,13 @@ class SubFixtureActionLowerState
 
     private void FinishArrival()
     {
-        if (x0 == 0) goto B2;
-        Mysekai.NPCAvatarPresenter.ChangeStateTypeOnly(/* … */);
+        if (x20 == 0) goto B2;
+        if (x8 == 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        Mysekai.NPCAvatarPresenter.UpdateCurrentStateType(/* … */);
+        Mysekai.NPCAvatarPresenter.UpdateIKState(/* … */);
+
+    B7:
         return;
 
     B2:
@@ -238,23 +243,26 @@ class SubFixtureActionLowerState
 
     private bool IsMainOnSharedPlan(NPCAvatarPresenter main)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B14;
-        _ = Mysekai.NPCAvatarPresenter.ActionModel;
-        if (x0 == 0) goto B6;
-        // cmp x9, x8
-        if (ArmCondition.NE) goto B7;
+    B15:
+        if (x20 == 0) goto B14;
+        if (x9 == 0) goto B19;
+        if (x8 == 0) goto B21;
+        // cmp x10, x8
+        if (ArmCondition.NE) goto B8;
         goto B13;
 
-    B6:
-        // cmp x9, x8
+    B19:
+        if (x8 != 0) goto B12;
+        goto B13;
+
+    B21:
+        // cmp x10, x8
         if (ArmCondition.EQ) goto B13;
 
-    B7:
-        if (x9 == 0) goto B12;
+    B8:
         if (x9 == 0) goto B12;
         // cmp w13, w12
         if (ArmCondition.LO) goto B12;
@@ -275,14 +283,19 @@ class SubFixtureActionLowerState
 
     protected override void OnEnter()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
 
-    B2:
-        if (x8 == 0) goto B14;
-        if (x0 == 0) goto B40;
-        Mysekai.NPCAvatarPresenter.ChangeStateTypeOnly(/* … */);
+    B41:
+        if (x0 == 0) goto B14;
+        if (x20 == 0) goto B40;
+        if (x8 == 0) goto B40;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        Mysekai.NPCAvatarPresenter.UpdateCurrentStateType(/* … */);
+        Mysekai.NPCAvatarPresenter.UpdateIKState(/* … */);
         if (x0 == 0) goto B39;
+
+    B5:
         _ = Mysekai.FixtureController.ActionPoints;
         if (x0 == 0) goto B39;
         if (x0 == 0) goto B40;
@@ -328,15 +341,37 @@ class SubFixtureActionLowerState
     B23:
         // fcmp s0, s1
         if (ArmCondition.LE) goto B39;
-        if (x0 == 0) goto B40;
-        _ = Mysekai.NPCAvatarPresenter.NavMeshAgent;
+        if (x22 == 0) goto B40;
+        if ((w8 & (1UL << 0)) == 0) goto B52;
+        if (w8 == 0) goto B53;
+
+    B50:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B54;
+
+    B51:
         if ((w8 & (1UL << 0)) == 0) goto B29;
+
+    B26:
         if (w8 == 0) goto B30;
 
     B27:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B31;
         goto B37;
+
+    B52:
+        UnresolvedCall();
+        if (w8 != 0) goto B50;
+
+    B53:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B51;
+
+    B54:
+        if (x8 == 0) goto B40;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
 
     B29:
         UnresolvedCall();
@@ -355,8 +390,13 @@ class SubFixtureActionLowerState
         if (w0 == 0) goto B37;
         if (x0 == 0) goto B40;
         Mysekai.NPCAvatarPresenter.SetupMoveNavMesh(/* … */);
-        if (x0 == 0) goto B40;
-        Mysekai.NPCAvatarPresenter.ChangeStateTypeOnly(/* … */);
+        if (x21 == 0) goto B40;
+        if (x8 == 0) goto B40;
+        if ((w8 & (1UL << 0)) != 0) goto B60;
+        Mysekai.NPCAvatarPresenter.UpdateCurrentStateType(/* … */);
+        Mysekai.NPCAvatarPresenter.UpdateIKState(/* … */);
+
+    B60:
         UnityEngine.AI.NavMeshAgent.SetDestination(/* … */);
         goto B16;
 
@@ -383,24 +423,15 @@ class SubFixtureActionLowerState
         Mysekai.SubFixtureActionLowerState.UpdateMainPlanWatchdog(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B9;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B4;
+        if (ArmCondition.EQ) goto B11;
         if (w8 != 0) goto B9;
         TailCall(Sekai.Mysekai.SubFixtureActionLowerState.UpdateMovingToActionPoint);
-
-    B4:
-        if (x0 == 0) goto B10;
-        _ = Mysekai.NPCAvatarPresenter.ActionModel;
-        if (x0 == 0) goto B10;
-        _ = Mysekai.NPCActionModel.IsRotating;
-        if ((w0 & (1UL << 0)) != 0) goto B9;
-        if (x0 == 0) goto B10;
-        Mysekai.NPCAvatarPresenter.ChangeStateTypeOnly(/* … */);
 
     B9:
         return;
 
-    B10:
-        UnresolvedCall();
+    B11:
+        TailCall(Sekai.Mysekai.SubFixtureActionLowerState.UpdateRotating);
     }
 
     private void StartRotating()
@@ -412,26 +443,40 @@ class SubFixtureActionLowerState
         if (x0 == 0) goto B13;
         Mysekai.NPCAvatarPresenter.Stop(/* … */);
         Mysekai.SubFixtureActionLowerState.GetActionPoint(/* … */);
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B21;
         if (x0 == 0) goto B13;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B13;
         _ = UnityEngine.Transform.forward;
         if (x0 == 0) goto B13;
         _ = Mysekai.NPCAvatarPresenter.Position;
-        if (w9 != 0) goto B9;
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B9:
+    B17:
         Mysekai.MysekaiUtility.GetRotateTime(/* … */);
-        if (x0 == 0) goto B13;
-        Mysekai.NPCAvatarPresenter.DoLookAtAsync(/* … */);
-        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
-        return;
+        if (x20 == 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+        UnresolvedCall();
 
-    B11:
-        if (x0 == 0) goto B13;
-        Mysekai.NPCAvatarPresenter.ChangeStateTypeOnly(/* … */);
+    B20:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        goto B26;
+
+    B21:
+        if (x20 == 0) goto B13;
+        if (x8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+        Mysekai.NPCAvatarPresenter.UpdateCurrentStateType(/* … */);
+        Mysekai.NPCAvatarPresenter.UpdateIKState(/* … */);
+
+    B25:
+
+    B26:
         return;
 
     B13:
@@ -441,34 +486,37 @@ class SubFixtureActionLowerState
     private void UpdateMainPlanWatchdog()
     {
         if (x8 == 0) goto B18;
-        if (x20 == 0) goto B17;
-        // cmp x20, x8
+        if (x19 == 0) goto B17;
+        // cmp x19, x8
         if (ArmCondition.EQ) goto B17;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
-    B5:
-        _ = Mysekai.NPCAvatarPresenter.ActionModel;
-        if (x0 == 0) goto B8;
-        // cmp x9, x8
-        if (ArmCondition.NE) goto B9;
+    B22:
+        if (x9 == 0) goto B25;
+        if (x8 == 0) goto B27;
+        // cmp x10, x8
+        if (ArmCondition.NE) goto B10;
         goto B16;
 
-    B8:
-        // cmp x9, x8
+    B25:
+        if (x8 != 0) goto B28;
+        goto B16;
+
+    B27:
+        // cmp x10, x8
         if (ArmCondition.EQ) goto B16;
 
-    B9:
-        if (x9 == 0) goto B14;
-        if (x9 == 0) goto B14;
+    B10:
+        if (x9 == 0) goto B28;
         // cmp w13, w12
-        if (ArmCondition.LO) goto B14;
+        if (ArmCondition.LO) goto B28;
         // cmp x11, x10
-        if (ArmCondition.NE) goto B14;
+        if (ArmCondition.NE) goto B28;
         // cmp x9, x8
         if (ArmCondition.EQ) goto B16;
 
-    B14:
+    B28:
         _ = UnityEngine.Time.deltaTime;
         // fcmp s0, s1
         if (ArmCondition.MI) goto B17;
@@ -484,19 +532,41 @@ class SubFixtureActionLowerState
 
     private void UpdateMovingToActionPoint()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
 
-    B2:
-        if (x0 == 0) goto B27;
-        _ = Mysekai.NPCAvatarPresenter.NavMeshAgent;
+    B28:
+        if (x22 == 0) goto B27;
+        if ((w8 & (1UL << 0)) == 0) goto B33;
+        if (w8 == 0) goto B34;
+
+    B31:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B35;
+
+    B32:
         if ((w8 & (1UL << 0)) == 0) goto B7;
+
+    B4:
         if (w8 == 0) goto B8;
 
     B5:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B9;
         goto B19;
+
+    B33:
+        UnresolvedCall();
+        if (w8 != 0) goto B31;
+
+    B34:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B32;
+
+    B35:
+        if (x8 == 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
 
     B7:
         UnresolvedCall();
@@ -559,13 +629,18 @@ class SubFixtureActionLowerState
 
     private void UpdateRotating()
     {
-        if (x0 == 0) goto B6;
-        _ = Mysekai.NPCAvatarPresenter.ActionModel;
+        if (x8 == 0) goto B6;
+        if (x8 == 0) goto B6;
         if (x0 == 0) goto B6;
         _ = Mysekai.NPCActionModel.IsRotating;
         if ((w0 & (1UL << 0)) != 0) goto B5;
-        if (x0 == 0) goto B6;
-        Mysekai.NPCAvatarPresenter.ChangeStateTypeOnly(/* … */);
+        if (x20 == 0) goto B6;
+        if (x8 == 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        Mysekai.NPCAvatarPresenter.UpdateCurrentStateType(/* … */);
+        Mysekai.NPCAvatarPresenter.UpdateIKState(/* … */);
+
+    B14:
 
     B5:
         return;

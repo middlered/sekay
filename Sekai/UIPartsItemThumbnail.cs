@@ -394,6 +394,15 @@ class UIPartsItemThumbnail
         UnresolvedCall();
     }
 
+    public void SetEnableLongPress(bool isEnable)
+    {
+        if (x8 == 0) goto B2;
+        return;
+
+    B2:
+        UnresolvedCall();
+    }
+
     public void SetHashTagSE(SeType seType)
     {
         if (x0 == 0) goto B5;

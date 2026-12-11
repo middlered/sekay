@@ -43,7 +43,7 @@ class ShopBaseView
         // Async MoveNext: 1540 bytes, 89 blocks, 32 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
-        // Async call: Sekai.AssetBundleManager.CheckNeedsDownload x1
+        // Async call: Sekai.AssetBundleManager.CheckNeedsDownloadWithDependencies x1
         // Async call: Sekai.AssetBundleNames.GetCrystalShopThumbnailAssetBundleName x3
         // Async call: Sekai.AssetManager.DownloadAssetBundle x1
         // Async call: Sekai.AssetManager.LoadAssetBundle x1

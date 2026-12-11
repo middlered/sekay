@@ -476,6 +476,7 @@ class MysekaiFixtureUtility
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -484,12 +485,32 @@ class MysekaiFixtureUtility
         if (x0 == 0) goto B6;
         _ = Mysekai.FixtureController.ActionPoints;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B14;
-        goto B34;
+        if ((w0 & (1UL << 0)) != 0) goto B52;
+        _ = Mysekai.FixtureController.FixtureId;
+        if (w8 == 0) goto B48;
+        if ((w8 & (1UL << 0)) == 0) goto B49;
+
+    B43:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B50;
+        goto B35;
 
     B6:
         System.String.Format(/* … */);
-        if (x8 == 0) goto B23;
+        if (x8 == 0) goto B47;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+
+    B24:
+        UnresolvedCall();
+        if (w8 != 0) goto B9;
+
+    B25:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B10;
+        goto B11;
+
+    B47:
+        UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B24;
 
     B8:
@@ -509,7 +530,20 @@ class MysekaiFixtureUtility
         CP.LogUtility.LogError(/* … */);
         goto B34;
 
-    B14:
+    B48:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B43;
+
+    B49:
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B35;
+
+    B50:
+        MasterDataManager.GetMasterFixture(/* … */);
+        if (x0 == 0) goto B52;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B52;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B35;
         if (x0 == 0) goto B35;
@@ -531,18 +565,10 @@ class MysekaiFixtureUtility
         if (x0 != 0) goto B28;
         goto B35;
 
-    B23:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+    B52:
 
-    B24:
-        UnresolvedCall();
-        if (w8 != 0) goto B9;
-
-    B25:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+    B34:
+        return Result();
 
     B38:
         CallIndirect(x9);
@@ -561,9 +587,7 @@ class MysekaiFixtureUtility
         _ = Mysekai.PlayerAvatarPresenter.Position;
         _ = UnityEngine.AI.NavMeshHit.position;
         Mysekai.MoveUtility.CanNavmeshMoveTargetPosition(/* … */);
-
-    B34:
-        return Result();
+        goto B34;
 
     B35:
         UnresolvedCall();
@@ -1057,7 +1081,7 @@ class MysekaiFixtureUtility
         // Async MoveNext: 1244 bytes, 65 blocks, 25 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
-        // Async call: Sekai.AssetBundleManager.CheckNeedsDownload x1
+        // Async call: Sekai.AssetBundleManager.CheckNeedsDownloadWithDependencies x1
         // Async call: Sekai.AssetManager.DownloadAssetBundle x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1

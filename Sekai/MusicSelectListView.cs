@@ -176,7 +176,7 @@ class MusicSelectListView
         return Result();
     }
 
-    Cysharp_Threading_Tasks_UniTask_o Sekai_MusicSelectListView__ExecuteShuffleAsync___Il2CppFullySharedGenericType_ (Sekai_MusicSelectListView_o* __this, Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o listViewItem, float power, System_Threading_CancellationToken_o ct, const MethodInfo_46C9E88* method) // Native signature
+    Cysharp_Threading_Tasks_UniTask_o Sekai_MusicSelectListView__ExecuteShuffleAsync___Il2CppFullySharedGenericType_ (Sekai_MusicSelectListView_o* __this, Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o listViewItem, float power, System_Threading_CancellationToken_o ct, const MethodInfo_47D63B8* method) // Native signature
     {
         if (x8 != 0) goto B6;
         UnresolvedCall();

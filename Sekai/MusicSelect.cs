@@ -123,7 +123,10 @@ class MusicSelect
         if (x0 == 0) goto B11;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if (x23 == 0) goto B21;
-        _ = MusicViewDataBase.MusicId;
+        if (x0 == 0) goto B26;
+        _ = MasterMusicAllModel.Id;
+
+    B26:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if (w0 == 0) goto B21;
         if (x8 == 0) goto B11;
@@ -156,7 +159,14 @@ class MusicSelect
 
     B2:
         if (x0 == 0) goto B14;
-        MusicSelectListView.GetHighlightDataIndex(/* … */);
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B23;
+        goto B24;
+
+    B23:
+        CallIndirect(x9);
+
+    B24:
         if (x8 == 0) goto B14;
         CP.MathUtility.Wrap(/* … */);
         if (x0 == 0) goto B14;
@@ -200,7 +210,7 @@ class MusicSelect
     private void OnCheckMusicCell(bool isCheck, int index)
     {
         // Generated implementations: 1, 192 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -209,9 +219,9 @@ class MusicSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B23:
+    B25:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicSelect.<>c__DisplayClass64_0>(/* … */);
         if (x20 == 0) goto B22;
         if (x0 == 0) goto B22;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -286,17 +296,21 @@ class MusicSelect
 
     public void ResetScrollVelocity()
     {
-        if (w8 == 0) goto B26;
+        if (w8 == 0) goto B31;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B28;
+        if (ArmCondition.NE) goto B36;
         if (x0 == 0) goto B10;
         TailCall(Sekai.UI.MusicSelectGridView.ResetScrollVelocity);
 
-    B26:
-        if (x0 == 0) goto B10;
-        TailCall(Sekai.MusicSelectListView.ResetScrollVelocity);
+    B31:
+        if (x8 == 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
+        UnresolvedCall();
 
-    B28:
+    B34:
+        if (x19 == 0) goto B10;
+
+    B36:
         return;
 
     B10:
@@ -360,15 +374,18 @@ class MusicSelect
     {
         // cmp w8, #1
         if (ArmCondition.EQ) goto B6;
-        if (w8 != 0) goto B23;
+        if (w8 != 0) goto B29;
+        if (x20 == 0) goto B9;
         if (x0 == 0) goto B9;
-        TailCall(Sekai.MusicSelectListView.SetUserInteractable);
+        UnityEngine.CanvasGroup.set_interactable(/* … */);
+        if (x0 == 0) goto B9;
+        TailCall(UnityEngine.CanvasGroup.set_blocksRaycasts);
 
     B6:
         if (x0 == 0) goto B9;
         TailCall(Sekai.UI.MusicSelectGridView.SetUserInteractable);
 
-    B23:
+    B29:
         return;
 
     B9:
@@ -472,16 +489,16 @@ class MusicSelect
 
     B2:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B28;
+        if ((w0 & (1UL << 0)) == 0) goto B38;
         if (x0 == 0) goto B27;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B27;
         UnityEngine.GameObject.SetActive(/* … */);
         TailCall(Unresolved);
 
-    B28:
+    B38:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicSelect.<>c__DisplayClass53_0>(/* … */);
         if (x0 == 0) goto B27;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B27;
@@ -522,8 +539,17 @@ class MusicSelect
         UI.ListView.CreateViewItem(/* … */);
         if (x0 == 0) goto B27;
         UI.ListView.SetContentFirstIndex(/* … */);
-        if (x0 == 0) goto B27;
-        TailCall(Sekai.MusicSelectListView.SkipHighlightTweenListViewItem);
+        if (x19 == 0) goto B27;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B42;
+        goto B43;
+
+    B42:
+        CallIndirect(x9);
+
+    B43:
+        MusicSelectListView.StartHighlightListViewItem(/* … */);
+        return;
 
     B27:
         UnresolvedCall();
@@ -589,13 +615,16 @@ class MusicSelect
         if (ArmCondition.NE) goto B10;
         if (x0 == 0) goto B9;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        MusicSelectListCell.UpdateViewData(/* … */);
+        if (x0 == 0) goto B9;
+        UnresolvedCall();
+        if (x0 == 0) goto B9;
+        UI.MusicSelectListCellNeutralContents.UpdateViewData(/* … */);
         return;
 
-    B10:
+    B9:
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
     }
 
@@ -740,7 +769,7 @@ class MusicSelect
 
     public bool get_ExistsReleasedMusic()
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 148 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

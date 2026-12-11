@@ -191,6 +191,32 @@ class MasterMusicAllModel
         return Result();
     }
 
+    public bool GetIsPlusByDifficulty(MusicDifficulty difficulty)
+    {
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x21 == 0) goto B6;
+        _ = MasterMusicAllModel.MusicDifficulties;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B5;
+
+    B5:
+        return Result();
+
+    B6:
+        UnresolvedCall();
+    }
+
     private MasterCollaborationModeModel GetMasterCollaborationModeModel()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;

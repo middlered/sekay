@@ -5,7 +5,7 @@ class CustomRoomRuleSettingCheckDialog
 {
     public CustomRoomRuleSettingCheckDialog()
     {
-        TailCall(Sekai.Common1ButtonDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     private void InitializeUI(CustomRoomSettingData initial, Nullable<int> inputTotalPowerMax, Nullable<int> inputTotalPowerMin)

@@ -652,12 +652,12 @@ class ScreenLayerStorySelectBase
 
     protected void PlayScenario(StorySelectCell.ViewData data, bool isPlayVoice, bool isConsecutive, int bookmarkSeaquenceId = 0)
     {
-        // Async MoveNext: 924 bytes, 29 blocks, 11 conditional branches.
+        // Async MoveNext: 1116 bytes, 45 blocks, 18 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.ConsecutiveScenarioPlayer..ctor x1
         // Async call: Sekai.ConsecutiveScenarioPlayer.Play x1
         // Async call: System.Action..ctor x6
-        // Generated implementations: 2, 936 bytes total.
+        // Generated implementations: 2, 1128 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -692,8 +692,11 @@ class ScreenLayerStorySelectBase
 
     private StoryType SelectTypeToStoryType(ScreenLayerStorySelect.StorySelectType storySelectType)
     {
-        // cmp w1, #2
-        // cmp w1, #3
+        // cmp w8, #3
+        if (ArmCondition.HI) goto B3;
+        return Result();
+
+    B3:
         return Result();
     }
 

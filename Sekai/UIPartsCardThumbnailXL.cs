@@ -144,7 +144,8 @@ class UIPartsCardThumbnailXL
 
     public override void Setup(CardThumbnailViewDataBase data, Action<CardThumbnailViewDataBase> onClick, Action<CardThumbnailViewDataBase> onLongPress)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -154,32 +155,45 @@ class UIPartsCardThumbnailXL
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B34:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B20;
+        if (x21 == 0) goto B20;
         _ = CardViewDataBase.FileSuffixName;
         UnresolvedCall();
         if (x8 == 0) goto B20;
         if (x8 == 0) goto B12;
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B35;
         UnresolvedCall();
 
-    B24:
+    B35:
         AssetBundleNames.GetMemberSmallName(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x23 == 0) goto B20;
+        if (x25 == 0) goto B20;
         AssetManager.LoadAssetBundleAsync(/* … */);
         UIPartsCardThumbnail.SetupParamaters(/* … */);
         _ = CardViewDataBase.ShouldShowAfterTrainingView;
         if (x8 == 0) goto B20;
         if (x8 == 0) goto B20;
         if (x0 == 0) goto B20;
-        TailCall(Sekai.UIPartsCardInfoView.RefreshRarity);
+        UIPartsCardInfoView.RefreshRarity(/* … */);
+        System.String.op_Equality(/* … */);
+        if (w0 == 0) goto B41;
+        if (x0 == 0) goto B20;
+        _ = CardViewDataBase.IsMemorialized;
+        if (w0 == 0) goto B41;
+        if (x0 == 0) goto B20;
+        _ = CardViewDataBase.ShouldPlayMemorialAnimation;
+        goto B42;
+
+    B41:
+
+    B42:
+        TailCall(Sekai.UIPartsCardThumbnail.SetMemorialEffect);
 
     B12:
         UnresolvedCall();
@@ -193,10 +207,10 @@ class UIPartsCardThumbnailXL
     B16:
         if (w8 == 0) goto B21;
         UnresolvedCall();
-        if (w8 != 0) goto B26;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B26:
+    B43:
         CP.LogUtility.LogError(/* … */);
         return;
 

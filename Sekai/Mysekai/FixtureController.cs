@@ -1617,6 +1617,28 @@ class FixtureController
         UnresolvedCall();
     }
 
+    private bool HasExitNavMeshNearEndLoc(FixtureAttachPoint actionPoint, float siteHeight)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B8;
+        if (x0 == 0) goto B8;
+        _ = UnityEngine.GameObject.transform;
+        if (x0 == 0) goto B8;
+        _ = UnityEngine.Transform.position;
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        UnityEngine.AI.NavMesh.SamplePosition(/* … */);
+        return Result();
+
+    B8:
+        UnresolvedCall();
+    }
+
     public UniTask HideEffect(string name, CancellationToken ct)
     {
         // Async MoveNext: 2352 bytes, 144 blocks, 57 conditional branches.
@@ -2406,7 +2428,7 @@ class FixtureController
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x24 == 0) goto B34;
+        if (x22 == 0) goto B34;
         _ = Mysekai.MysekaiSiteModel.SitePosition;
         if (x0 == 0) goto B66;
         _ = UnityEngine.GameObject.transform;
@@ -2512,6 +2534,8 @@ class FixtureController
     B64:
         _ = Mysekai.TileData.IsNull;
         if ((w0 & (1UL << 0)) != 0) goto B46;
+        Mysekai.FixtureController.HasExitNavMeshNearEndLoc(/* … */);
+        if (w0 == 0) goto B47;
         Mysekai.FixtureController.IsUsingActionSlot(/* … */);
         goto B47;
 

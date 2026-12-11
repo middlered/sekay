@@ -44,6 +44,11 @@ class CardThumbnailViewDataBase
         return Result();
     }
 
+    public bool get_IsAnimatedVariant()
+    {
+        return Result();
+    }
+
     public bool get_IsNotShowLeaderLabel()
     {
         return Result();
@@ -52,6 +57,11 @@ class CardThumbnailViewDataBase
     public CardThumbnailViewDataBase.DispParamType get_ParamType()
     {
         return Result();
+    }
+
+    public void set_IsAnimatedVariant(bool value)
+    {
+        return;
     }
 
     public void set_IsNotShowLeaderLabel(bool value)

@@ -208,11 +208,14 @@ class UserLiveCharacterArchiveVoiceModel
     public bool IsAlreadyRead(MasterCharacterArchiveVoiceModel characterArchiveVoice)
     {
         if (x1 == 0) goto B7;
-        _ = MasterCharacterArchiveVoiceModel.GroupId;
+        if (x8 == 0) goto B12;
         TailCall(Sekai.UserLiveCharacterArchiveVoiceModel.IsAlreadyRead);
 
     B7:
         return Result();
+
+    B12:
+        UnresolvedCall();
     }
 
     public bool IsAlreadyRead(int archiveVoiceGroupId)

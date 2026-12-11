@@ -87,10 +87,10 @@ class AssetBundleUtility
         // Async MoveNext: 3076 bytes, 172 blocks, 69 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
-        // Async call: Sekai.AssetBundleManager.CheckNeedsDownload x1
+        // Async call: Sekai.AssetBundleManager.CheckNeedsDownloadWithDependencies x1
         // Async call: Sekai.AssetBundleUtility.RemoveDownloadBundleName x1
         // Async call: Sekai.AssetManager.AbortDownload x1
-        // Async call: Sekai.AssetManager.DownloadAssetBundle x1
+        // Async call: Sekai.AssetManager.DownloadAssetBundleWithElement x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add x1
         // Async call: System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains x1
@@ -474,7 +474,7 @@ class AssetBundleUtility
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_AssetBundleUtility__LoadAsset_object_ (System_String_o* bundleName, System_String_o* resourceName, bool disposeAssetBundle, const MethodInfo_465D34C* method) // Native signature
+    Il2CppObject* Sekai_AssetBundleUtility__LoadAsset_object_ (System_String_o* bundleName, System_String_o* resourceName, bool disposeAssetBundle, const MethodInfo_4769808* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -500,7 +500,7 @@ class AssetBundleUtility
         UnresolvedCall();
     }
 
-    System_Object_array* Sekai_AssetBundleUtility__LoadAsset_object_ (System_String_o* bundleName, System_String_array* resourceNames, const MethodInfo_465D1D0* method) // Native signature
+    System_Object_array* Sekai_AssetBundleUtility__LoadAsset_object_ (System_String_o* bundleName, System_String_array* resourceNames, const MethodInfo_476968C* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -838,9 +838,9 @@ class AssetBundleUtility
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
-        // Async call: Sekai.AssetBundleManager.CheckNeedsDownload x1
+        // Async call: Sekai.AssetBundleManager.CheckNeedsDownloadWithDependencies x1
         // Async call: Sekai.AssetBundleUtility.RemoveDownloadBundleName x4
-        // Async call: Sekai.AssetManager.DownloadAssetBundle x1
+        // Async call: Sekai.AssetManager.DownloadAssetBundleWithElement x1
         // Async call: Sekai.AssetManager.LoadAssetBundle x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add x2

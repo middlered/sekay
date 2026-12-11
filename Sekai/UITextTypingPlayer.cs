@@ -59,7 +59,15 @@ class UITextTypingPlayer
     {
         UnresolvedCall();
         CP.SystemUtility.StopCoroutine(/* … */);
-        UITextTypingPlayer.PlayCore(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         if (x19 == 0) goto B4;
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
@@ -74,14 +82,22 @@ class UITextTypingPlayer
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B9:
+    B10:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CP.SystemUtility.StopCoroutine(/* … */);
-        UITextTypingPlayer.PlayCore(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B8;
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
@@ -92,21 +108,17 @@ class UITextTypingPlayer
 
     public IEnumerator PlayCore(string text, Action onFinished)
     {
-        // Generated implementations: 6, 860 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 6, 856 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<UITextTypingPlayer.<PlayCore>d__29>(/* … */);
-        if (x22 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     public UITextTypingPlayer.State get_CurrentState()

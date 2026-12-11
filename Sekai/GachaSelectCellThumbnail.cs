@@ -231,6 +231,7 @@ class GachaSelectCellThumbnail
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         GachaSelectCellThumbnail.Clear(/* … */);
@@ -241,12 +242,25 @@ class GachaSelectCellThumbnail
         _ = UnityEngine.Component.transform;
         Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
         UnresolvedCall();
+        if (x0 == 0) goto B14;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B14;
+        // cmp x9, x8
+        if (ArmCondition.EQ) goto B15;
+
+    B14:
         if (w8 == 0) goto B7;
+
+    B5:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B8;
 
     B6:
         TailCall(Sekai.GachaSelectCellThumbnail.SetCardTypeSymbol);
+
+    B15:
+        UIPartsCardThumbnail.SetMemorialEffect(/* … */);
+        if (w8 != 0) goto B5;
 
     B7:
         UnresolvedCall();
